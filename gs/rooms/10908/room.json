@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 10908,
+    "title": [
+      "[Classy Ceiling-Holders]"
+    ],
+    "description": [
+      "Pieces of wood serving as wall-covering samples hang from the ceiling, clicking against each other in the slight breeze.  The sound is very like windchimes, putting you at ease as you shop.  The rich scent of wood fills the air, pleasing to the nose and to the soul."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10907": "east",
+      "10909": "north"
+    },
+    "timeto": {
+      "10907": 0.2,
+      "10909": 0.2
+    },
+    "uid": [
+      2300023
+    ]
+  }
+}

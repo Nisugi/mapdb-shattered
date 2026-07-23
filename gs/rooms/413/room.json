@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 413,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "Recreational fishermen have beached their vessels on this sandy stretch of beach.  To the south, you can see the wooden palisade that surrounds the Landing."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "412": "west",
+      "414": "east",
+      "7906": "go dinghy"
+    },
+    "timeto": {
+      "412": 0.2,
+      "414": 0.2,
+      "7906": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      740,
+      222,
+      750,
+      232
+    ],
+    "tags": [
+      "creature:kobold",
+      "creature:rolton",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some sovyn clove",
+      "strand of seaweed",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      9001
+    ]
+  }
+}

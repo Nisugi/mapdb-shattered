@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 21359,
+    "title": [
+      "[Red Forest, Deep Woods]"
+    ],
+    "description": [
+      "A field of hollow stumps and broken trees litters the ground for miles, expanding out in a huge foliage wasteland.  Giant misshapen footprints can be seen along the dirt, some of their deep pits holding pools of stagnant water."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "21357": "west",
+      "21362": "southeast",
+      "21363": "northeast"
+    },
+    "timeto": {
+      "21357": 0.2,
+      "21362": 0.2,
+      "21363": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      632,
+      472,
+      646,
+      486
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480250
+    ]
+  }
+}

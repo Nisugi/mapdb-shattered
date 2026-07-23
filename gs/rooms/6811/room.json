@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 6811,
+    "title": [
+      "[Wehntoph, Northern Face]"
+    ],
+    "description": [
+      "The terrain takes a turn for the worse above you.  While the hike down is no picnic, there are clear paths to follow.  The mountain face is steep, covered with thorny shrubs, and the few roots you might use to pull yourself up look weak and unsupporting."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, southwest, northwest"
+    ],
+    "location": "the northern slopes of Wehntoph",
+    "wayto": {
+      "6810": "northwest",
+      "6812": "east",
+      "6816": "southeast",
+      "6817": "southwest"
+    },
+    "timeto": {
+      "6810": 0.2,
+      "6812": 0.2,
+      "6816": 0.2,
+      "6817": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      618,
+      1333,
+      628,
+      1343
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:ogre warrior",
+      "creature:puma",
+      "creature:wind witch",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some alder bark",
+      "some angelica root",
+      "some bolmara lichen",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      4302026
+    ]
+  }
+}

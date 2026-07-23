@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 7077,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Feeling around in the dark, you discover a cold stone altar.  It's covered with a rough, dried crust that you suspect is old blood as well as some sticky patches that appear to be fresher.  Deep grooves are cut into the surface, and you can imagine the blood pouring down during a sacrifice.  The shackles at the four corners of the altar are smooth to the touch, not rusty at all."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7076": "go posts"
+    },
+    "timeto": {
+      "7076": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      649,
+      982,
+      659,
+      992
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      44051
+    ]
+  }
+}

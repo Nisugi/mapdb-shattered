@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22118,
+    "title": [
+      "[Angargreft, Hanging Gardens]"
+    ],
+    "description": [
+      "What remains of a pair of enormous stone doors lies in pitted wreckage to either side of a ragged acid-pocked gash leading deeper into the cyclopean mausoleum.  The ruddy stone of the floor is etched deep with smooth gullies formed by the same corrosive substance.  Over the doorway, a graven bar features a spray of ominous-looking runes."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22117": "northeast",
+      "22119": "go gash"
+    },
+    "timeto": {
+      "22117": 0.2,
+      "22119": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      860,
+      227,
+      876,
+      243
+    ],
+    "uid": [
+      7503478
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 15964,
+    "title": [
+      "[Pinefar Preserve, Pine Bluff]"
+    ],
+    "description": [
+      "The edge of the bluff looks like it could be the edge of the world, with the distant slopes of Pinefar Mountains stretching away majestically.  There is a fairly clear view of the Lodge presiding over its snowy lawn with aplomb.  The pines resume close to the precipice in a thick growth that protects the cottages built around their feet."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "the Pinefar Trading Post",
+    "wayto": {
+      "15963": "down",
+      "15970": "northwest"
+    },
+    "timeto": {
+      "15963": 0.2,
+      "15970": 0.2
+    },
+    "uid": [
+      707064
+    ]
+  }
+}

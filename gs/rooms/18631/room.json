@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 18631,
+    "title": [
+      "[Cleric Guild, Training Foyer]"
+    ],
+    "description": [
+      "Intricate marquetry of naturally hued woods, incorporating palest pine, purple-grey haon, vivid red cedar, and dusky ebonwood, forms the walls of this grandly proportioned foyer.  Assorted training rooms and their attendant equipment can be glimpsed further inside the training annex.  The dry, herbal scents of cedar and sandalwood fill the air, the aroma more intense near the lamps set along each wall."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17722": "out",
+      "18632": "climb staircase",
+      "18751": "west"
+    },
+    "timeto": {
+      "17722": 0.2,
+      "18632": 0.2,
+      "18751": 0.2
+    },
+    "image": "vo-cleric_guild-1275418702.png",
+    "image_coords": [
+      140,
+      199,
+      184,
+      243
+    ],
+    "tags": [
+      "cleric alchemy administrator"
+    ]
+  }
+}

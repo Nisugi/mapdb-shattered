@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 415,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "You can no longer see the land gates of Wehnimer's from this dirt path, although you can still hear the din of the town on the other side of the wooden palisades.  To the west and southwest lies the untamed land that surrounds Wehnimer's Landing.  To the west, the large wooden fence in front of the Wehnimer's Jousting Arena fills your view."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, northwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "221": "southeast",
+      "416": "south",
+      "417": "northwest"
+    },
+    "timeto": {
+      "221": 0.2,
+      "416": 0.2,
+      "417": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      576,
+      169,
+      586,
+      179
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:kobold",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some murkweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      9007
+    ]
+  }
+}

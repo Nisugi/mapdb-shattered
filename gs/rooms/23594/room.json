@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23594,
+    "title": [
+      "[Endeltime Estates, The Passing]"
+    ],
+    "description": [
+      "A rusted iron gate dominates the open, dirt-packed road, its bars bent and broken beneath the wrought metal raven adorning the top, its gilt-pronged eye sockets gouged by heavy vines piercing through the available space.  The crumbling facades surrounding the gate cast ominous shadows through the broken windows, each one marked by a faded blood red sigil."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "23591": "north",
+      "23593": "west",
+      "23595": "east",
+      "23598": "south"
+    },
+    "timeto": {
+      "23591": 0.2,
+      "23593": 0.2,
+      "23595": 0.2,
+      "23598": 0.2
+    },
+    "uid": [
+      8086023
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 3126,
+    "title": [
+      "[Abandoned Farm, Field]"
+    ],
+    "description": [
+      "A fallen apple tree spans a steep, icy ravine, and snow blankets the ground evenly, hiding any and all traces of undergrowth or life.  A small boulder pokes its top out of the clean, white snow, as if struggling from being smothered."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3125": "go tree",
+      "3127": "east"
+    },
+    "timeto": {
+      "3125": 0.2,
+      "3127": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      919,
+      760,
+      929,
+      770
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124101
+    ]
+  }
+}

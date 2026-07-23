@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 10448,
+    "title": [
+      "[Guardian Keep, Grassy Sward]"
+    ],
+    "description": [
+      "Various tents have been strategically placed near the bubbling fresh water fountain that provides for the needs of the merchants in this grassy area.  The occasional passerby wanders up to the fountain and scoops out a drink before ambling off to complete other errands.",
+      "Various tents have been strategically placed near the bubbling fresh water fountain that provides for the needs of the merchants in this grassy area.  The bubbling fountain attracts the occasional nighttime passerby who wanders up to the fountain and quenches his or her thirst before ambling off to complete other errands."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "10445": "north",
+      "10447": "east",
+      "10449": "west",
+      "10451": "south",
+      "13630": "go silk tent",
+      "13633": "go pavilion",
+      "17307": "go shop"
+    },
+    "timeto": {
+      "10445": 0.2,
+      "10447": 0.2,
+      "10449": 0.2,
+      "10451": 0.2,
+      "13630": 0.2,
+      "13633": 0.2,
+      "17307": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "luckbloom blossom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21443,
+    "title": [
+      "[Den of Rot, Village]"
+    ],
+    "description": [
+      "Suspended between two doorless huts is a bloated disease-ridden body hanging from a quartet of ropes, one tied about each limb.  They are drawn so tight as to provide neither the body nor the ropes any slack.  To the northeast, the path bends toward a cavern wall, but flickering light along the moist stone betrays the existence of a tunnel in that direction."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21442": "northwest",
+      "21444": "northeast"
+    },
+    "timeto": {
+      "21442": 0.2,
+      "21444": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      148,
+      800,
+      194,
+      841
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132226
+    ]
+  }
+}

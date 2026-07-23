@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21436,
+    "title": [
+      "[Den of Rot, Flood Barrier]"
+    ],
+    "description": [
+      "A long stone barrier stretches along the mucky bank of the wide underground river to the north.  Judging from the boggy, sucking ground, the low wall is not enough to prevent occasional flooding from the watercourse, but it keeps the lower terrain from being entirely underwater."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21434": "east",
+      "21437": "west"
+    },
+    "timeto": {
+      "21434": 0.2,
+      "21437": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      221,
+      582,
+      265,
+      628
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132216
+    ]
+  }
+}

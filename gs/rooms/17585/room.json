@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 17585,
+    "title": [
+      "[Jineve's Cookery, Backyard]"
+    ],
+    "description": [
+      "Surrounded on all sides by tufts of wide-bladed beach grass, the backyard's center is filled with fine grains of white sand that glisten in the sunlight.  Burning merrily in the center is a crackling fire that is built within a small pit and ringed by blackened stones.  An open archway leads into a small stucco-faced store.",
+      "Surrounded on all sides by tufts of wide-bladed beach grass, which are briefly illuminated by the flicker of fireflies, the backyard's center is filled with fine grains of white sand.  Burning merrily in the center is a crackling fire that is built within a small pit and ringed by blackened stones.  An open archway leads into a small stucco-faced store."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "wayto": {
+      "17584": "go archway"
+    },
+    "timeto": {
+      "17584": 0.2
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24495,
+    "title": [
+      "[Titan's Crown, Tempest Isle]"
+    ],
+    "description": [
+      "Lightning flashes cast an eerie glow across the landscape, each strike accompanied by thunderous rumbles that vibrate the very air with its sound.  And within those moments of light, the truly massive scale of the zorchar-veined obsidian spires of the large ring at the center of the island can be appreciated."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24491": "go ring",
+      "24490": "west",
+      "24496": "east"
+    },
+    "timeto": {
+      "24491": 0.2,
+      "24490": 0.2,
+      "24496": 0.2
+    },
+    "uid": [
+      13150413
+    ]
+  }
+}

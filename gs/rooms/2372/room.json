@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2372,
+    "title": [
+      "[Icemule, Enchantment Alley]"
+    ],
+    "description": [
+      "The north wall of the city is thickly rimed with ice, giving its carved surface an irony unintended by its artisan creators.  The lifesize bas-relief mural depicts a small cadre of robed halfling mages huddled together on the slopes of Mount Aenatumgana vanquishing a force of ice elementals."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2371": "east",
+      "2373": "west"
+    },
+    "timeto": {
+      "2371": 0.2,
+      "2373": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      386,
+      254,
+      406,
+      274
+    ],
+    "uid": [
+      735003
+    ]
+  }
+}

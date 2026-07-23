@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 13077,
+    "title": [
+      "[Forest, Snowflake Path]"
+    ],
+    "description": [
+      "A brisk, cool breeze blows across the path, sending swirls of powdery snow into spirals around the trees.  Squirrels scamper among the branches, dislodging crystals of frost that glisten as they fall."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "13076": "southwest",
+      "13078": "northwest"
+    },
+    "timeto": {
+      "13076": 0.2,
+      "13078": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      343,
+      1191,
+      363,
+      1211
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "meta:forage-sensed:night:2022-09",
+      "moonflowers",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      704155
+    ]
+  }
+}

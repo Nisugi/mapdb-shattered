@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8769,
+    "title": [
+      "[Liabo Circle, Voln's Way]"
+    ],
+    "description": [
+      "Along the side of the street is an odd monument in brass, iron and stone.  It looks like nothing more than a ten foot tall cube with a sneering face on each side.  Several pigeons have shown their own love of art in the manner of connoisseur birds."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8759": "east",
+      "8770": "west"
+    },
+    "timeto": {
+      "8759": 0.2,
+      "8770": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      560,
+      1262,
+      578,
+      1280
+    ],
+    "uid": [
+      701064
+    ]
+  }
+}

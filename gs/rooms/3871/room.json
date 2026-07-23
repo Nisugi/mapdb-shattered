@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 3871,
+    "title": [
+      "[Cobblestone Path]"
+    ],
+    "description": [
+      "The sandy path leads up to the front of a large sandstone building surrounded by tall island grasses and small banana trees still too young to bear fruit.  Bright green shutters frame each window while a sturdy iron-banded door presents itself as the entrance.  A rusting iron stand surrounded by a ring of colorful island flowers rests along one side of the path adorned, with a tattered and faded stuffed parrot that sits upon it.",
+      "The sandy path leads up to the front of a large sandstone building surrounded by tall island grasses and small banana trees still too young to bear fruit.  Green shutters frame each window while a sturdy iron-banded door presents itself as the entrance.  An old iron stand with a ring of island flowers planted around it sits rusting along one side of the path, and a spluttering torch attached to the top of it illuminates the way."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "wayto": {
+      "3869": "southwest",
+      "16497": "go building"
+    },
+    "timeto": {
+      "3869": 0.2,
+      "16497": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1180,
+      590,
+      1190,
+      600
+    ],
+    "tags": [
+      "some acantha leaf"
+    ]
+  }
+}

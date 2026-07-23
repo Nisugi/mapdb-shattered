@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24425,
+    "title": [
+      "[Stormpeak Base, Lake's Edge]"
+    ],
+    "description": [
+      "Abundantly moist and spongy underfoot, a nauseating mixture of fish, flora, and rotting vegetation seeps into the air with each step, and an audible *SQUISH* alerts any awaiting predators of your presence.  Vultures soar high in the skies above, waiting for their next meal to appear within striking distance.  To the east, a shimmering lake serves as a large repository for the runoff from the majestic waterfall visible in the distance."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24424": "go lake",
+      "24434": "southwest"
+    },
+    "timeto": {
+      "24424": 0.2,
+      "24434": 0.2
+    },
+    "uid": [
+      13150007
+    ]
+  }
+}

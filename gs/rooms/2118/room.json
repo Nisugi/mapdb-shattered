@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 2118,
+    "title": [
+      "[Teras Isle, Volcanic Slope]"
+    ],
+    "description": [
+      "Rough rock claws like an angry beast and the slope quickly steepens.  The island stands out below you like a map upon a table: the dark jumble of the Greymist, the lighter tones of the grasslands, and the blue of the surrounding sea.",
+      "Rough rock claws like an angry beast and the slope quickly steepens.  The island stands out below you like a map upon a table: the dark green jumble of the Greymist, the lighter tones of the grasslands, and the deep blue of the surrounding sea."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2117": "down",
+      "12584": "go bed"
+    },
+    "timeto": {
+      "2117": 0.2,
+      "12584": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      498,
+      216,
+      508,
+      226
+    ],
+    "uid": [
+      3009012
+    ]
+  }
+}

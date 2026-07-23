@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19502,
+    "title": [
+      "[Black Banyan, Southerly Limb]"
+    ],
+    "description": [
+      "The blackened limb is brittle with fire-damage and stripped of all of its bark, its scorched surface presenting a flat pathway of net-festooned char.  At the very end of the destruction is a melted slab of metal and glass."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19501": "northeast"
+    },
+    "timeto": {
+      "19501": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1027,
+      964,
+      1063,
+      1001
+    ]
+  }
+}

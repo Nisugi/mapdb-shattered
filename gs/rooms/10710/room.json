@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 10710,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "Humanoid leg bones have been laid together to form a walkway between the walls.  A few of the bones have been jarred out of place and now present hazards to travellers.  The outer wall bulges out slightly as if rammed from the inside.  The night mist hangs low to the ground, swirling with the slightest disturbance.",
+      "Humanoid leg bones have been laid together to form a walkway between the walls.  A few of the bones have been jarred out of place and now present hazards to travellers.  The outer wall bulges out slightly as if rammed from the inside."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10709": "north",
+      "10711": "south",
+      "10716": "go gate"
+    },
+    "timeto": {
+      "10709": 0.2,
+      "10711": 0.2,
+      "10716": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      601,
+      173,
+      611,
+      185
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011008
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 16905,
+    "title": [
+      "[Municipal Building, Hallway]"
+    ],
+    "description": [
+      "Dingy white stone walls meet dark grey tiled floor, creating a rather drab backdrop to a few sparse steel-framed chairs.  Most of the doors along the hallway have identifying signs tacked on or next to them, though a few are missing."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "16843": "west",
+      "16907": "go metal door"
+    },
+    "timeto": {
+      "16843": 0.2,
+      "16907": 0.2
+    },
+    "uid": [
+      13014055
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19586,
+    "title": [
+      "[Cleric Guild, Meditation Room]"
+    ],
+    "description": [
+      "Chaotic swirls of colored glaes cover the cavern, giving an effect made more dizzying by the intense heat.  A pencil thin river of lava threads a meandering path through the floor, creating immense natural tiles.  Two passages lead off, one to the northeast and the other to the southwest."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19574": "southwest",
+      "19589": "northeast"
+    },
+    "timeto": {
+      "19574": 0.2,
+      "19589": 0.2
+    }
+  }
+}

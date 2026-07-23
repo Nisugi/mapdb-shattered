@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 8289,
+    "title": [
+      "[Lower Trollfang, Hut]"
+    ],
+    "description": [
+      "A firepit is dug into the floor of this spartan room.  Lumps of charcoal are piled on one side of it, and a flint and striking steel hang from a leather thong attached to a hook on the far wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8288": "out"
+    },
+    "timeto": {
+      "8288": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      12025
+    ]
+  }
+}

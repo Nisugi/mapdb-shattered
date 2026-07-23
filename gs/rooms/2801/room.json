@@ -1,0 +1,86 @@
+{
+  "room": {
+    "id": 2801,
+    "title": [
+      "[A Silent Path]"
+    ],
+    "description": [
+      "While the trail splits into a junction, its accompanying pines are steadfast and in perfect formation.  The way leads off in its various directions bounded on both sides by the arched canopy, like the intersection of naves in a grand temple to silence.  The wind spits in dizzy gusts, as if undecided upon which path to follow."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "the Pinefar Trading Post",
+    "wayto": {
+      "2800": "northeast",
+      "2802": "southwest",
+      "2806": "southeast"
+    },
+    "timeto": {
+      "2800": 0.2,
+      "2802": 0.2,
+      "2806": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      154,
+      927,
+      164,
+      937
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "buckthorn berry",
+      "crowberry",
+      "daggit root",
+      "ephlox moss",
+      "feverfern stalk",
+      "fiddlehead fern",
+      "frostflower",
+      "gok nut",
+      "handful of pinenuts",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "moonflower",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some wyrmwood bark",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "witchwood twig",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "wyrmwood bark",
+      "yew twig"
+    ],
+    "uid": [
+      10000105
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11153,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The smell of rotting organics fills the air as you pick your way though the rotting straw that clutters up the road.  The road looks much the same off to the north and south."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11152": ";e if (bounty? =~ /^You have made contact with the child/); child = GameObj.npcs.find { |npc| npc.noun == 'child' }; else; child = nil; end; move 'north'; if Room.current == Room[11153]; 50.times { break if GameObj.npcs.any? { |npc| npc.id == child.id }; sleep 0.1 } if child; move 'north'; end",
+      "11154": ";e if (bounty? =~ /^You have made contact with the child/); child = GameObj.npcs.find { |npc| npc.noun == 'child' }; else; child = nil; end; move 'south'; if Room.current == Room[11153]; 50.times { break if GameObj.npcs.any? { |npc| npc.id == child.id }; sleep 0.1 } if child; move 'south'; end"
+    },
+    "timeto": {
+      "11152": 0.2,
+      "11154": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1167,
+      684,
+      1182,
+      700
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton"
+    ],
+    "uid": [
+      2102015
+    ]
+  }
+}

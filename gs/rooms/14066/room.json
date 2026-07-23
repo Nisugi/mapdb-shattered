@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 14066,
+    "title": [
+      "[Castle Varunar, Inner Ward]"
+    ],
+    "description": [
+      "A stout wooden structure lies just to the north.  Judging from the soot-stained chimney and rusted iron ingots stacked just outside the door, it was likely the castle smithy at one time."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14064": "east",
+      "14067": "go door",
+      "14068": "west"
+    },
+    "timeto": {
+      "14064": 0.2,
+      "14067": 0.2,
+      "14068": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      704,
+      226,
+      712,
+      234
+    ],
+    "tags": [
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4750036
+    ]
+  }
+}

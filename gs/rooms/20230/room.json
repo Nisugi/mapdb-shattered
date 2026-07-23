@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20230,
+    "title": [
+      "[New Look, Skin Care]"
+    ],
+    "description": [
+      "Wooden screens divide this large tent into smaller spaces, but they don't block the howls of agony coming from every corner.  A raised pallet partially obscured by a thin gauze curtain rests conveniently near a set of freestanding shelves.  Stored haphazardly therein are cyclamen roots, a bowl of birch sap, some sheep dung, a bottle of lemon juice, and a tub of quicklime."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20228": "south",
+      "20231": "go screen",
+      "20232": "northwest",
+      "20235": "northeast"
+    },
+    "timeto": {
+      "20228": 0.2,
+      "20231": 0.2,
+      "20232": 0.2,
+      "20235": 0.2
+    },
+    "uid": [
+      9006427
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 5191,
+    "title": [
+      "[Vornavian Coast, The Lagoon]"
+    ],
+    "description": [
+      "The edge of the forest here has been burned back away from the beach, probably the result of an uncontrolled camp fire.  Through the blackened branches and tree stumps, young saplings and squat bushes have begun to grow in the wake of the destruction.  Animals shun this area of beach."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5190": "south",
+      "5192": "east"
+    },
+    "timeto": {
+      "5190": 0.2,
+      "5192": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      532,
+      170,
+      542,
+      180
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "dark shambler",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "withered black mushroom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      4217213
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 15618,
+    "title": [
+      "[Wizard Guild, Branch]"
+    ],
+    "description": [
+      "Three passages meet in this branching hallway.  To the northeast stands a slender archway of pink-flecked granite that flickers occasionally with a hazy reddish aura.  A white marble arch is set into the northwest wall, ornately carved and shot through with meandering veins of gold.  The corridor continues to the south, framed by polished oak paneled walls."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "15599": "south",
+      "16934": "go marble arch",
+      "16937": "go granite arch"
+    },
+    "timeto": {
+      "15599": 0.2,
+      "16934": 0.2,
+      "16937": 0.2
+    },
+    "image": "TI-Wizard-Guild.gif",
+    "image_coords": [
+      55,
+      581,
+      81,
+      607
+    ]
+  }
+}

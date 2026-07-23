@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19488,
+    "title": [
+      "[Abandoned Church, Chancel]"
+    ],
+    "description": [
+      "Unlike the rest of the church, the chancel is restored almost to its former glory.  Varnished wood paneling encloses the room, with religious relics displayed upon it.  A glossy stone floor leads up to a gold-inlaid ironwood lectern and branches off toward the east and west.  To the north of the chancel is an ornate crown-shaped altar carved from white oak, which creates a dominating presence in the church.  Behind the altar is a stained-glass mosaic of the Great Drakes, their forms barely visible due to the lack of moonlight."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19258": "south",
+      "19489": "climb stairwell"
+    },
+    "timeto": {
+      "19258": 0.2,
+      "19489": 0.2
+    }
+  }
+}

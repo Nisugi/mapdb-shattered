@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7048,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "The passage turns abruptly at an odd angle.  Stale air is trapped in this section of tunnel, and your breathing becomes shallow and labored."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7047": "southwest",
+      "7049": "northwest"
+    },
+    "timeto": {
+      "7047": 0.2,
+      "7049": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      190,
+      872,
+      200,
+      882
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42507
+    ]
+  }
+}

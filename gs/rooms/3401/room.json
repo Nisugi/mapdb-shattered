@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3401,
+    "title": [
+      "[Crumpy's Slightly Used Stuff]"
+    ],
+    "description": [
+      "Stacks of moth-eaten rugs and other floor coverings are strewn about, covering every horizontal surface in this part of the cramped shop.  The smell of rot and mildew here is overpowering."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3398": "southwest",
+      "3400": "northwest"
+    },
+    "timeto": {
+      "3398": 0.2,
+      "3400": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      761,
+      1143,
+      797,
+      1179
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4049011
+    ]
+  }
+}

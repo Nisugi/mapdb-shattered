@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 613,
+    "title": [
+      "[Ta'Illistim, Aerie Wey]"
+    ],
+    "description": [
+      "The noise from the docks to the east swirls in on the breeze, the shouts and jests of the sailors creating a merry, if businesslike, atmosphere.  A small stone cottage stands back from the wey, a maoral sign tacked to its door."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "612": "west",
+      "614": "north",
+      "13311": "go cottage"
+    },
+    "timeto": {
+      "612": 0.2,
+      "614": 0.2,
+      "13311": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1053,
+      203,
+      1076,
+      224
+    ],
+    "uid": [
+      13101048
+    ]
+  }
+}

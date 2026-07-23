@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2782,
+    "title": [
+      "[Pinefar, Infirmary]"
+    ],
+    "description": [
+      "The room is aromatic, scented with bunches of herbs that hang from the beamed ceiling like garland.  An oak counter is cluttered with glass canisters filled with all sorts of powders and leaves, and a bed sits against the far wall, the two pieces being the room's only furnishings.  A window sporting a white linen drape offers a view of the snowy landscape.",
+      "The room is aromatic, scented with bunches of herbs that hang from the beamed ceiling like garland.  An oak counter is cluttered with glass canisters filled with all sorts of powders and leaves, and a bed sits against the far wall, the two pieces being the room's only furnishings.  A window sporting a white linen drape offers a view of the moonlit, snowy landscape."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the Pinefar Trading Post",
+    "wayto": {
+      "2777": "southeast"
+    },
+    "timeto": {
+      "2777": 0.2
+    },
+    "image": "imt-PinefarTradingPost-1615312810.png",
+    "image_coords": [
+      65,
+      155,
+      163,
+      212
+    ],
+    "tags": [
+      "herbalist"
+    ],
+    "uid": [
+      4564010
+    ]
+  }
+}

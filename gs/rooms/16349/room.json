@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 16349,
+    "title": [
+      "[Herbalist, Salesroom]"
+    ],
+    "description": [
+      "The acrid smell of cooking acantha fills your nostrils the moment you step inside the cottage.  Various herbs and flowers hang drying from a line that has been strung back and forth across the room.  Wicker baskets of all shapes and sizes have been laid out across the counter, offering all types of remedies."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "12302": "out",
+      "16350": "go arch"
+    },
+    "timeto": {
+      "12302": 0.2,
+      "16350": 0.2
+    },
+    "tags": [
+      "herbalist",
+      "meta:forage-sensed:day:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      3201901
+    ]
+  }
+}

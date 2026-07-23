@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11270,
+    "title": [
+      "[Zoo, Slate Path]"
+    ],
+    "description": [
+      "Several dozen large koi swim aimlessly about in one of the tanks, occasionally stopping to search the sandy bottom for anything edible.  Their white bodies with patchworks of gold, red, black, orange and yellow must have made some of them extremely valuable to their owners.  The other tank is filled with a variety of greenery and scattered about the bottom are clams and other freshwater shellfish."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11269": "west",
+      "11271": "east"
+    },
+    "timeto": {
+      "11269": 0.2,
+      "11271": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      481,
+      816,
+      491,
+      826
+    ],
+    "tags": [
+      "creature:crocodile",
+      "creature:monkey"
+    ],
+    "uid": [
+      377054
+    ]
+  }
+}

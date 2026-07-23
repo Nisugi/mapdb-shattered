@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 22948,
+    "title": [
+      "[The Graveyard Temporalis]"
+    ],
+    "description": [
+      "A small, worn-down shack sits as far back off the path as it can go, backing right up to the iron fence separating town from graveyard.  It looks more like a storage shed than anything else, with chained and locked double doors in the front, a window on either side, and a single round window in what must be a mighty small attic.  Vines have clamored over and around it, but all simply cling there, dead and grey."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22947": "northeast",
+      "22949": "southwest"
+    },
+    "timeto": {
+      "22947": 0.2,
+      "22949": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      695,
+      761,
+      717,
+      783
+    ],
+    "tags": [
+      "auroral starflowers",
+      "black vampire lily",
+      "cerulean starflowers",
+      "dark cyan mistbloom",
+      "deep plum direbloom",
+      "gold-cored ruby starflowers",
+      "Gosaena's grace dianthus",
+      "inky scorpidium moss",
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "misty pink dreamphlox",
+      "Mularosian whip vine",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "red-black amaranth",
+      "resurrection fern",
+      "rust scorpidium moss",
+      "saffron alpestris",
+      "sapphire blue rose",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "spectral violet dreamphlox",
+      "velvet martagon lily",
+      "velvety onyx rose",
+      "vert drake claw root",
+      "violet-tipped starflowers",
+      "wraith's hand dianthus"
+    ],
+    "uid": [
+      8083353
+    ]
+  }
+}

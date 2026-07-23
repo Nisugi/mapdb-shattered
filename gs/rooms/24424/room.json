@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24424,
+    "title": [
+      "[Stormpeak Base, Shimmer Lake]"
+    ],
+    "description": [
+      "Vivid accents of purple columbine and pink windflowers interspersed between lavish clumps of feather grass surround the lake and elicit a visual explosion alongside the dramatic blue-green water.  Rippling shadows of the silhouetted Dragonspine dance across the glassy surface, a natural camoflauge to the plentiful orefish that call this place home.  Thick with river birch and silver maples, the surrounding wetlands serve as a partial barricade from the gusting winds beyond the area's perimeter."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24425": "go western shore",
+      "24426": "go southern shore",
+      "24423": "go archway"
+    },
+    "timeto": {
+      "24425": 0.2,
+      "24426": 0.2,
+      "24423": 0.2
+    },
+    "uid": [
+      13150006
+    ]
+  }
+}

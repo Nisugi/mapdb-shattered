@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22390,
+    "title": [
+      "[East Wing, West Stall]"
+    ],
+    "description": [
+      "Freshly scrubbed and tidy, the stall has clean straw bedding strewn about the floor and a small lantern strung from the ceiling provides ample illumination.  An empty bucket and its companion, a long-handled brush, rests against the western wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": false,
+    "wayto": {
+      "22330": "out"
+    },
+    "timeto": {
+      "22330": 0.2
+    },
+    "uid": [
+      8209228
+    ]
+  }
+}

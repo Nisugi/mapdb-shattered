@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 14840,
+    "title": [
+      "[Halcyon Hills, Forest Glade]"
+    ],
+    "description": [
+      "Farther from the tree line, the brush rapidly recedes and gives way to tall, bright green grass.  Multicolored leaves cover the ground in haphazard patterns.  Further to the east a tall silver fence is visible, sunlight reflecting brightly from its surface.  A lone black wolf can be seen off in the distance, resting in the forest.",
+      "Farther from the tree line, the brush rapdily recedes and gives way to tall, bright green grass.  Multicolored leaves cover the ground in haphazard patterns.  Further to the east a tall silver fence is visible, moonlight reflecting brightly from its surface.",
+      "Farther from the tree line, the brush rapdily recedes and gives way to tall, bright green grass.  Multicolored leaves cover the ground in haphazard patterns.  Further to the east a tall silver fence is visible, sunlight reflecting brightly from its surface."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, southwest, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14823": "southwest",
+      "14836": "west",
+      "14839": "south",
+      "14841": "southeast",
+      "14842": "east"
+    },
+    "timeto": {
+      "14823": 0.2,
+      "14836": 0.2,
+      "14839": 0.2,
+      "14841": 0.2,
+      "14842": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      363,
+      555,
+      434,
+      605
+    ],
+    "uid": [
+      101003
+    ]
+  }
+}

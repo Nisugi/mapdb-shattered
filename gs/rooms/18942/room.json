@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18942,
+    "title": [
+      "[The Magic Tart, Tea Room]"
+    ],
+    "description": [
+      "A steady stream of piratical-looking halflings march through this area of the bakery, purchasing packets of spinach tarts.  Their presence awes the visiting children, who clutch their parents' hands while goggling at the ship's natives.  An oak plank table bearing a large steel tray and cups of hot herbal tea separates the pirates from the youthful landlubbers."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18934": "southwest",
+      "18935": "west",
+      "18943": "northwest"
+    },
+    "timeto": {
+      "18934": 0.2,
+      "18935": 0.2,
+      "18943": 0.2
+    }
+  }
+}

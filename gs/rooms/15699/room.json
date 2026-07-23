@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 15699,
+    "title": [
+      "[White Haven, Outside Landing]"
+    ],
+    "description": [
+      "A dark wood railing that is weathered from the intense northern climate surrounds the granite landing, preventing falls to the ground below.  A sturdy oak door carved with mystical runes looms before you."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3410": "climb staircase"
+    },
+    "timeto": {
+      "3410": 0.2
+    },
+    "image": "imt-WhiteHaven2.png",
+    "image_coords": [
+      82,
+      563,
+      159,
+      640
+    ],
+    "uid": [
+      213028
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22976,
+    "title": [
+      "[Gleyminn Anni River, Cavern]"
+    ],
+    "description": [
+      "A faint light to the east illuminates a craggy cave mouth filled by the dark waters of a slow-moving river.  Lanterns have been tucked into niches around the grotto, their flickering flames creating dancing shadows on the limestone.  Water drips slowly from the stalactites overhead, each drop into the river reverberating around the cavern."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "22975": ";e dothistimeout 'push west',5,/you push|you can't push/i;waitrt?",
+      "22977": ";e dothistimeout 'push east',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22975": 0.2,
+      "22977": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1215,
+      838,
+      1235,
+      859
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083407
+    ]
+  }
+}

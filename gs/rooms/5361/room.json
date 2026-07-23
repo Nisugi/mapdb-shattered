@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 5361,
+    "title": [
+      "[Noman's Land, Urgh Pens]"
+    ],
+    "description": [
+      "The walls are more extended rockpiles than any sort of proper fence, but they serve well enough as borders for the pen.  Wooden troughs for fodder are piled in the middle.  Well-gnawed bones surround them."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast"
+    ],
+    "location": "Noman's Land",
+    "wayto": {
+      "5360": "northeast",
+      "5363": "southeast",
+      "5364": "east"
+    },
+    "timeto": {
+      "5360": 0.2,
+      "5363": 0.2,
+      "5364": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      160,
+      493,
+      170,
+      503
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "bright red cranberry",
+      "bur-clover root",
+      "calamia fruit",
+      "motherwort",
+      "murdroot",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some calamia fruit",
+      "some wingstem root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4600003
+    ]
+  }
+}

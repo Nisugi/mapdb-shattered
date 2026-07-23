@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 15,
+    "title": [
+      "[Ta'Illistim, Erissian Var]"
+    ],
+    "description": [
+      "Owls nesting in the library's courtyard trees send their soft hoots floating over the stonework wall and across the cobbled var.  To the south, the bustle of Fraendel Court awaits the intrepid adventurer.",
+      "Birds nesting in the library's courtyard trees send their soft songs floating over the stonework wall and across the cobbled var.  To the south, the bustle of Fraendel Court awaits the intrepid adventurer."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "14": "west",
+      "16": "east",
+      "527": "south"
+    },
+    "timeto": {
+      "14": 0.2,
+      "16": 0.2,
+      "527": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      672,
+      546,
+      694,
+      566
+    ],
+    "uid": [
+      13100089
+    ]
+  }
+}

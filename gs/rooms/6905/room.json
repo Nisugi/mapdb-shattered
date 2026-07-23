@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 6905,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "A single lantern hangs from the ceiling beams.  Its flame burns brightly and constantly, unwavering in the still air.  While its presence is something of a mystery, the light it brings is welcome, showing the dirt on the floor to be unmarred by footprints."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west, northwest"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6903": "northwest",
+      "6904": "west",
+      "6907": "southwest"
+    },
+    "timeto": {
+      "6903": 0.2,
+      "6904": 0.2,
+      "6907": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1157,
+      1436,
+      1167,
+      1446
+    ],
+    "tags": [
+      "cave moss",
+      "creature:giant marmot",
+      "creature:wraith",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37039
+    ]
+  }
+}

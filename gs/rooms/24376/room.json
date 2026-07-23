@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24376,
+    "title": [
+      "[A Narrow Shaft, Ladder]"
+    ],
+    "description": [
+      "A few snowflakes dance through the air near the top of the ladder, and the freezing wind howls mercilessly."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24375": "down",
+      "24377": "up"
+    },
+    "timeto": {
+      "24375": 0.2,
+      "24377": 0.2
+    },
+    "uid": [
+      13018036
+    ]
+  }
+}

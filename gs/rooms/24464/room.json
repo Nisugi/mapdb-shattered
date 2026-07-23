@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24464,
+    "title": [
+      "[Thunder Plateau, Griffin Path]"
+    ],
+    "description": [
+      "Sloping abruptly downward, the landscape shifts with steep drops on both the eastern and western sides of the path.  Lopsided boulders and natural rock sculptures decorate the scenery and add noteworthy visuals to the otherwise drab views in the cloud-covered and rain trodden region."
+    ],
+    "paths": [
+      "Obvious paths: north, down"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24465": "down",
+      "24463": "north"
+    },
+    "timeto": {
+      "24465": 0.2,
+      "24463": 0.2
+    },
+    "uid": [
+      13150309
+    ]
+  }
+}

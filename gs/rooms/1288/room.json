@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 1288,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "You are on the southern bank of a wide, slow moving stream.  Spanning the water is a stone bridge that arcs gracefully to the northern shore."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1287": "go bridge",
+      "1289": "southeast"
+    },
+    "timeto": {
+      "1287": 0.2,
+      "1289": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1007,
+      544,
+      1017,
+      554
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16024
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24649,
+    "title": [
+      "[Castle Mitch, Courtyard]"
+    ],
+    "description": [
+      "Beneath a chipped stone arch, cracked and root-lifted pavement stones depart from the tangled foliage of the environs.  The path winds its way past a fountain displaying a leering goblin figure that has water trickling from its twisted features and terminates at the towering castle's doors.  Nearly lost in the shadows of the soaring ramparts, a dark alley slips between the walls and the castle to parts unknown."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "417": "go arch",
+      "24650": "go alley",
+      "24653": "go doors"
+    },
+    "timeto": {
+      "417": 0.2,
+      "24650": 0.2,
+      "24653": 0.2
+    },
+    "uid": [
+      13040101
+    ]
+  }
+}

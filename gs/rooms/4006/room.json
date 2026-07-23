@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 4006,
+    "title": [
+      "[Griffin's Keen, Inner Trail]"
+    ],
+    "description": [
+      "The valley below is not much more than a ravine cut through snow and ice, but it seems a much better place to be than this precipitous, wind-swept trail.  The sloped outer edge of the path could easily claim the most careful climber."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "wayto": {
+      "4005": "down",
+      "4609": "up"
+    },
+    "timeto": {
+      "4005": 0.2,
+      "4609": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      744,
+      249,
+      754,
+      259
+    ]
+  }
+}

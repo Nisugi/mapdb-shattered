@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18796,
+    "title": [
+      "[Spitfire, Main Deck Starboard]"
+    ],
+    "description": [
+      "\"Ahoy t' deck!\" comes a call from the rigging high above where a crow's nest can be seen perched among the yards of the mainmast.  The breeze blowing in from the open sea carries off the rest of the garbled message.  A group of thickly muscled sailors works intently, polishing railing and checking tack for wear.  One, a particularly robust halfling, oversees their efforts, barking orders in her loud, raspy voice."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18775": "west",
+      "18782": "north",
+      "18797": "go door",
+      "18799": "go stairs"
+    },
+    "timeto": {
+      "18775": 0.2,
+      "18782": 0.2,
+      "18797": 0.2,
+      "18799": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      162,
+      384,
+      198,
+      420
+    ]
+  }
+}

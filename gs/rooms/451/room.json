@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 451,
+    "title": [
+      "[Melgorehn's Reach, Lake Eonak]"
+    ],
+    "description": [
+      "You are on the bank of a beautiful mountain lake that is fed by a waterfall gushing from the mountain side.  There is a path which seems to actually lead up the side of the mountain."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Melgorehn's Reach",
+    "wayto": {
+      "450": "southwest",
+      "13038": "go trail",
+      "14726": "go path"
+    },
+    "timeto": {
+      "450": 0.2,
+      "13038": 0.2,
+      "14726": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      684,
+      624,
+      694,
+      634
+    ],
+    "tags": [
+      "blue whortleberry",
+      "broken twig",
+      "handful of pinenuts",
+      "pine cone",
+      "pine needles",
+      "some pine needles",
+      "stick",
+      "sticks",
+      "wild gooseberry",
+      "yew twig"
+    ],
+    "uid": [
+      52020
+    ]
+  }
+}

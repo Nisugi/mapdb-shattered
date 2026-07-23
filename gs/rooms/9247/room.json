@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 9247,
+    "title": [
+      "[Northern Caravansary, SW Corner]"
+    ],
+    "description": [
+      "Stacked beneath and about a merchant wagon are scores of barrels and hogsheads, all tightly sealed and bound together with ropes.  A crudely fashioned sign depicting a pile of animals with 'X's' for eyes hangs above the door that the steps lead up to."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9246": "north",
+      "9248": "east",
+      "9256": "northeast",
+      "9271": "go steps"
+    },
+    "timeto": {
+      "9246": 0.2,
+      "9248": 0.2,
+      "9256": 0.2,
+      "9271": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      35,
+      463,
+      45,
+      473
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746012
+    ]
+  }
+}

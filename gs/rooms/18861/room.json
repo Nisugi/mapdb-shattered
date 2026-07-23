@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18861,
+    "title": [
+      "[Spitfire, A Seaward Compartment]"
+    ],
+    "description": [
+      "In this small space, low-hanging beams athwart the ceiling meet the curved outer wall of the Spitfire's hull.  At its base, the wall is punctuated by a series of discolored brass scuppers."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18860": "go door"
+    },
+    "timeto": {
+      "18860": 0.2
+    }
+  }
+}

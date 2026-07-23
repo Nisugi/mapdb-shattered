@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 13323,
+    "title": [
+      "[Highpark, Gatekeeper's Arch]"
+    ],
+    "description": [
+      "A cobbled walk meanders through an imposing arch.  Across the arch's top are living quarters featuring multiple chimneys and windows with diamond-shaped panes, some tinted rich shades of ruby and blue.  Trees frame the stone building and high stone walls stretch away to either side.  The bottom of an iron portcullis is visible at the top of the archway.",
+      "A cobbled walk meanders through the shadowy confines of an imposing arch.  Across the arch's top are living quarters featuring multiple chimneys and windows with diamond-shaped panes, some tinted rich shades of ruby and blue.  Trees frame the stone building and high stone walls stretch away to either side."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "703": "go walk",
+      "13326": "northeast"
+    },
+    "timeto": {
+      "703": 0.2,
+      "13326": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1259,
+      380,
+      1277,
+      395
+    ],
+    "tags": [
+      "honeysuckle vine",
+      "iris blossom",
+      "large sunflower",
+      "large white gardenia",
+      "layer of onion skin",
+      "pink begonia",
+      "pink hydrangea",
+      "pink peony",
+      "purple hydrangea",
+      "small anemone",
+      "small turnip",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sprig of clematis",
+      "stalk of tuberose",
+      "stargazer lily",
+      "stem of freesia flowers",
+      "tendril of vinca"
+    ],
+    "uid": [
+      710101
+    ]
+  }
+}

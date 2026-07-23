@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19960,
+    "title": [
+      "[Sanctum Tower, Third Floor]"
+    ],
+    "description": [
+      "The southern wall of the tower is anchored by a massive bay window that looks out onto the shadow-drenched desert beyond.  Coiled serpents of brass and copper spiral around the entablature above, their slitted emerald eyes silvered by the starlight trickling through the glass-paned frame.  Carpeted in viridian velvet, the passage curves down toward the tower's lower floors.",
+      "The southern wall of the tower is anchored by a massive bay window that looks out onto the red-blushed golden desert beyond.  Coiled serpents of brass and copper spiral around the entablature above, their slitted emerald eyes winking in the daylight that spills through the glass-paned frame.  Carpeted in viridian velvet, the passage curves down toward the tower's lower floors."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, down"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19959": "down",
+      "19968": "northwest",
+      "19969": "northeast"
+    },
+    "timeto": {
+      "19959": 0.2,
+      "19968": 0.2,
+      "19969": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      164,
+      351,
+      179,
+      365
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21155,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "Rough, wooden planks line the inner wall creating makeshift parapets, while long sections of cobblestone pavers are stacked behind.  A featureless figure erected off of the corner of the wall looms outward, watching over the settlement below."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21154": "north",
+      "21156": "east"
+    },
+    "timeto": {
+      "21154": 0.2,
+      "21156": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      706,
+      421,
+      718
+    ]
+  }
+}

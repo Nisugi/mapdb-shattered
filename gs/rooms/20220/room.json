@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20220,
+    "title": [
+      "[Mitch's Outfitting]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20218": "south"
+    },
+    "timeto": {
+      "20218": 0.2
+    }
+  }
+}

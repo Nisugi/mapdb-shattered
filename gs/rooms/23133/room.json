@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 23133,
+    "title": [
+      "[Rack 'Em Up, Lounge]"
+    ],
+    "description": [
+      "Layers of tanned animal hide cover all the walls and windows of this building.  The rooms are sectioned off by elk horn arches held up by whitewashed wooden beams that are covered with bloodstains.  At the center peak of the room dangles a chandelier of skulls that are decorated with a mix of horns and candles, the wax coating everything and dripping down onto a table below."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22828": "go hide-lined door",
+      "23134": "southwest",
+      "23135": "northeast"
+    },
+    "timeto": {
+      "22828": 0.2,
+      "23134": 0.2,
+      "23135": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084620
+    ]
+  }
+}

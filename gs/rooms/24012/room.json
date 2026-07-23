@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24012,
+    "title": [
+      "[The Drowned Moose, Deck Entry]"
+    ],
+    "description": [
+      "Somewhat on the small side, this carrack looks to have once been a fine vessel, although now it is listing heavily to port.  Years of neglect and abuse have rendered this hulk of warped and broken boards ready for the salvage yard.  A crooked companionway leads further into the darkened bowels of this floating ruin."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23984": "go gangplank",
+      "24013": "go companionway"
+    },
+    "timeto": {
+      "23984": 0.2,
+      "24013": 0.2
+    },
+    "uid": [
+      7134171
+    ]
+  }
+}

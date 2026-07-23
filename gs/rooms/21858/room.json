@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21858,
+    "title": [
+      "[Eastern Harbor, Pelican Lane]"
+    ],
+    "description": [
+      "Inlaid with a spiral of white cobblestones, the street spills through a picket fence into the public library's circular courtyard.  Colorful hibiscus blossoms decorate the slats of the fence, while the sound of a burbling fountain draws attention to the open gate that proudly displays a painted wooden sign."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21856": "northwest",
+      "21859": "go gate",
+      "21867": "east"
+    },
+    "timeto": {
+      "21856": 0.2,
+      "21859": 0.2,
+      "21867": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3753,
+      1744,
+      3782,
+      1768
+    ],
+    "uid": [
+      3223008
+    ]
+  }
+}

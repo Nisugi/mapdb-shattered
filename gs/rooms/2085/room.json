@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 2085,
+    "title": [
+      "[Teras Isle, Sumendar Road]"
+    ],
+    "description": [
+      "A broad road, deeply cut from the passage of heavily laden carts and wagons, makes its way through the overgrown forest to the northeast.  The dense foliage allows no moonlight to pass, leaving the forest in total darkness.",
+      "A broad road, deeply cut from the passage of heavily laden carts and wagons, makes its way through the overgrown forest to the northeast.  The dense foliage allows no light to pass, leaving the forest in total darkness."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2067": "southeast",
+      "2082": "west",
+      "2086": "northeast"
+    },
+    "timeto": {
+      "2067": 0.2,
+      "2082": 0.2,
+      "2086": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      562,
+      766,
+      572,
+      776
+    ],
+    "tags": [
+      "small wild rose",
+      "some bur-clover root",
+      "some calamia fruit",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3030221
+    ]
+  }
+}

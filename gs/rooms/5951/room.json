@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 5951,
+    "title": [
+      "[Victory Road]"
+    ],
+    "description": [
+      "Ancient oak trees stand as sentinels along both sides of the road.",
+      "Ancient oak trees stand as sentinels along both sides of the road.  Earlier travelers have carved into some of the boughs with their initials.  Wedged between some branches in the tallest of the magnificent trees lies an over-sized birds nest.  A gentle breeze carries the soft scent of wild roses through the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Victory Road",
+    "wayto": {
+      "5950": "northeast",
+      "10477": "southwest",
+      "13921": "go path"
+    },
+    "timeto": {
+      "5950": 0.2,
+      "10477": 0.2,
+      "13921": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      989,
+      507,
+      999,
+      517
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      14004002
+    ]
+  }
+}

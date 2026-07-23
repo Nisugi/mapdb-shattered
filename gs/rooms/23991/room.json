@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 23991,
+    "title": [
+      "[Seafarers' Shops]"
+    ],
+    "description": [
+      "Expansive in both width and length, the battered teak dock has several slips for visiting ships, each with several salt-stained buoys.  Several deep scratches mar the deck in unusual, circular patterns, as if a giant tentacle had smacked the deck multiple times in succession."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23990": "south",
+      "23992": "north"
+    },
+    "timeto": {
+      "23990": 0.2,
+      "23992": 0.2
+    },
+    "uid": [
+      7134067
+    ]
+  }
+}

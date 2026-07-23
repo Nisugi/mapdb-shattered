@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21474,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "The narrow, curving passageway blocks your view in all directions.  Water trickles down the smooth granite walls and puddles on the ground, where it reflects the greenish light of the glowing patches of fungus.  The air to the north feels both warmer and damper than that to the southwest."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "21473": "southwest",
+      "21475": "north"
+    },
+    "timeto": {
+      "21473": 0.2,
+      "21475": 0.2
+    }
+  }
+}

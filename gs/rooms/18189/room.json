@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18189,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "Underneath a pair of twin cherry blossom trees you see a long bed of pure white trillium blooms just now taking on a pink tinge.  A solitary stone bench has been placed between the trees offering a perfect spot to sit in quiet reflection."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "wayto": {
+      "18188": "northeast",
+      "20742": "south"
+    },
+    "timeto": {
+      "18188": 0.2,
+      "20742": 0.2
+    },
+    "uid": [
+      312025
+    ]
+  }
+}

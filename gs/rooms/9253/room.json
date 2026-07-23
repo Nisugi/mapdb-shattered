@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 9253,
+    "title": [
+      "[Northern Caravansary, East Row]"
+    ],
+    "description": [
+      "A weather-worn hide tent has been pitched by a firepit, and beyond it a row of tents is visible close under the east wall.  Caravan hands seem to choose tents almost at random upon arrival and depart with their bedrolls without a backward glance."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9245": "go pens",
+      "9252": "south",
+      "9254": "north",
+      "9256": "go green",
+      "9259": "southeast",
+      "9261": "east",
+      "9263": "northeast",
+      "9277": "go tent"
+    },
+    "timeto": {
+      "9245": 0.2,
+      "9252": 0.2,
+      "9254": 0.2,
+      "9256": 0.2,
+      "9259": 0.2,
+      "9261": 0.2,
+      "9263": 0.2,
+      "9277": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      193,
+      357,
+      203,
+      367
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746006
+    ]
+  }
+}

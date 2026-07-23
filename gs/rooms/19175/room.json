@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19175,
+    "title": [
+      "[Swamp Stamen]"
+    ],
+    "description": [
+      "The shack has whitewashed walls and a bare, swept dirt floor.  A pair of turned wooden poles stretches across the sides of the space.  One hanging curtain, cut from canvas, leads out the front, and a second hanging drape, cut from leather, leads out the back."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19174": "go curtain",
+      "19176": "go drape"
+    },
+    "timeto": {
+      "19174": 0.2,
+      "19176": 0.2
+    }
+  }
+}

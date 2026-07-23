@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19655,
+    "title": [
+      "[Welkin Hall, Oriel Chamber]"
+    ],
+    "description": [
+      "This northern portion of the common room is separated from the main by several folded screens of dark oak and golden silk.  Resting against the wall is a long pine table, coupled with several high-backed padded chairs stained a dark chestnut hue.  Recesses with scalloped arches are set in even intervals within the walls, each sporting a black iron sconce, with tall candles exuding faint curls of smoke.  Tucked in one such recess is an oak door, while opposite, another reveals a stone staircase that blends with the wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19651": "go screen",
+      "19656": "go staircase",
+      "19657": "go door"
+    },
+    "timeto": {
+      "19651": 0.2,
+      "19656": 0.2,
+      "19657": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      3903,
+      1709,
+      4033,
+      1764
+    ],
+    "uid": [
+      4002204
+    ]
+  }
+}

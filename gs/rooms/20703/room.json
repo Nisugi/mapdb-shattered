@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 20703,
+    "title": [
+      "[Duskruin Arena, Sands Approach]"
+    ],
+    "description": [
+      "Still visible beneath a thin layer of sand, dark stains mar the stone floor, the coloring that of dried blood creating a grisly pathway through the entrance to the arena itself, just visible ahead.  Bright torchlight illuminates the arena beyond, spilling through into the otherwise dark corridor.  A ramp leads slightly downward to another arena entrance."
+    ],
+    "paths": [
+      "Obvious exits: south, down"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20673": "south",
+      "20704": "down"
+    },
+    "timeto": {
+      "20673": 0.2,
+      "20704": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1424,
+      258,
+      1442,
+      277
+    ],
+    "tags": [
+      "arena"
+    ],
+    "uid": [
+      8213015
+    ]
+  }
+}

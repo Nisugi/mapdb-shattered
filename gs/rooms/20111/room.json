@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20111,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "A broken wooden arrow lies on the ground, seeming quite out of place amongst the flowers and grass of the foothills.  The shaft has been ripped almost in half, several small slivers of wood barely keeping it in one piece.  Brightly colored parrot feathers adorn one end of the arrow and a crudely made arrowhead is attached to the other end."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20110": "east",
+      "20112": "west"
+    },
+    "timeto": {
+      "20110": 0.2,
+      "20112": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      560,
+      2321,
+      580,
+      2339
+    ]
+  }
+}

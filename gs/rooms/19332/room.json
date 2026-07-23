@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19332,
+    "title": [
+      "[Tug-of-War, Willow Knoll]"
+    ],
+    "description": [
+      "Rows of willow benches are clustered atop a gently sloping knoll, providing a clear view of a span of trenched swampland below.  Bits and pieces of rope and clothing litter the area, each stained with blood, mud, and a multitude of unrecognized substances."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19330": "south",
+      "19333": "go field",
+      "19334": "northwest"
+    },
+    "timeto": {
+      "19330": 0.2,
+      "19333": 0.2,
+      "19334": 0.2
+    }
+  }
+}

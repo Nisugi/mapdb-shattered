@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 12080,
+    "title": [
+      "[Old Ta'Faendryl, River Bank]"
+    ],
+    "description": [
+      "A thick blanket of reeds and marshy vegetation wends its way alongside the bank of the river.  The ground here is soggy due to the overflow of small rivulets of water from undulating waves seeking to escape the imprisoning walls of the rocky river bed."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12077": "northwest",
+      "12078": "west",
+      "12081": "north",
+      "12085": "east"
+    },
+    "timeto": {
+      "12077": 0.2,
+      "12078": 0.2,
+      "12081": 0.2,
+      "12085": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      788,
+      280,
+      798,
+      290
+    ],
+    "tags": [
+      "some aloeas stem",
+      "some orchil lichen"
+    ],
+    "uid": [
+      17004091
+    ]
+  }
+}

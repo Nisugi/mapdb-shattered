@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16731,
+    "title": [
+      "[Wall of the Ravine]"
+    ],
+    "description": [
+      "Rising from below is the sound of the rushing river, its roar echoing through the ravine.  Dangling over the ledge is the end of a thin hemp rope leading upward that hangs from high above.  It sways back and forth in the wind which gusts through the narrow confines of the ravine.  Scrub brush clings to the wall of the ravine, much of it brown and light olive green, and providing perches for the occasional small bird or curious rodent.  From here, the ravine floor is only a jump away."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16730": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'jump floor'; waitrt?",
+      "16732": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'climb rope'; waitrt?"
+    },
+    "timeto": {
+      "16730": 10.2,
+      "16732": 10.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      431,
+      659,
+      453,
+      681
+    ]
+  }
+}

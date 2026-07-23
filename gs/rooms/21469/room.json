@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21469,
+    "title": [
+      "[Abbey, Minstrels' Gallery]"
+    ],
+    "description": [
+      "Velvet-padded wooden stools are spaced near to the railing of the small balcony, meant to provide rest for the musicians who entertain the abbey's guests.   The traceries of the parapet are ornate and intricate.  Several music stands are stowed to one corner, discreetly out of view of the grand hall below."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21467": "northeast"
+    },
+    "timeto": {
+      "21467": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      153,
+      642,
+      207,
+      700
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4132028
+    ]
+  }
+}

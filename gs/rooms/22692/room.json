@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22692,
+    "title": [
+      "[Rogue Guild, Sewers]"
+    ],
+    "description": [
+      "Pools of prismatic sunlight spill through the open manhole that is recessed into the ceiling, its colorful illumination creating moving patterns upon the smooth, cobblestone walls.  Rising through the opening, a rusted ladder provides egress from the area and is surrounded by large flakes of rust and bits of discarded fabric."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22691": "northwest",
+      "22693": "go ladder",
+      "22694": "east"
+    },
+    "timeto": {
+      "22691": 0.2,
+      "22693": 0.2,
+      "22694": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      536,
+      472,
+      550,
+      487
+    ],
+    "uid": [
+      265008
+    ]
+  }
+}

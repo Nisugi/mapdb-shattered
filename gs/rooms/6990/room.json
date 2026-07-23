@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 6990,
+    "title": [
+      "[Darkstone, Derelict Road]"
+    ],
+    "description": [
+      "Your legs strain as you climb the steep road here, which follows a crevice carved out from the cliff face by a small stream.  Switchbacks make a road a possiblility here, but the progress is agonizingly slow as you track back and forth.  The section below you goes down to the northeast, and the trail winds up the cliff to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6989": "northeast",
+      "6991": "southeast"
+    },
+    "timeto": {
+      "6989": 0.2,
+      "6991": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      210,
+      594,
+      220,
+      604
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:centaur",
+      "creature:roater",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      43059
+    ]
+  }
+}

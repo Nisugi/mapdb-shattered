@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 22085,
+    "title": [
+      "[Eldurhaart, Runed Arch]"
+    ],
+    "description": [
+      "Iceblossom and resting poppy festoon the grey granite arch looming over the entrance of the sprawling village.  Homes and businesses of raw timber are writ large, their doorways wide and tall enough to handle occupants far beyond the breadth of the widest dwarf or tallest giantman.  White stones pave the winding paths among the oversized dwellings and are kept free of debris and snowfall.  The air is laden with the huskiness of incense smoke."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22084": "go arch",
+      "22086": "north"
+    },
+    "timeto": {
+      "22084": 0.2,
+      "22086": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1225,
+      801,
+      1240,
+      815
+    ],
+    "tags": [
+      "angelica root",
+      "bright red cranberry",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "luckbloom blossom",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "sassafras leaf",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark",
+      "yew twig"
+    ],
+    "uid": [
+      7503341
+    ]
+  }
+}

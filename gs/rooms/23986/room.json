@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23986,
+    "title": [
+      "[Flotilla, Obsidian Walkway]"
+    ],
+    "description": [
+      "The expansive deck is stained obsidian here, painted with a bright red dagger-pierced heart and crossed viridian acantha leaves.  A polished modwir houseboat is secured to the outer edge of the flotilla and protected by several cannons, and a series of painted buoys is coiled near the interior edge.  Dozens of nets with crystalline blue fishing floats are piled neatly between racks of secured spears and tridents."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23983": "south",
+      "23985": "west",
+      "23987": "east",
+      "23997": "go gangplank"
+    },
+    "timeto": {
+      "23983": 0.2,
+      "23985": 0.2,
+      "23987": 0.2,
+      "23997": 0.2
+    },
+    "uid": [
+      7134062
+    ]
+  }
+}

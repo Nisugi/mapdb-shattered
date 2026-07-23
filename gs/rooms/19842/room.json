@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19842,
+    "title": [
+      "[Sorcerer Guild, Tub Room]"
+    ],
+    "description": [
+      "Condensation drips from the ceiling and runs down the ironwood walls to disappear into a wide drain grate in the far corner, leaving the floor slick with moisture.  A spacious brass tub has been set into the ironwood plank floor, and hot water swirls and foams within.  A metal vat is securely bolted against the wall with a pipe and a chain hanging down just above the tub."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the town of Icemule Trace",
+    "wayto": {
+      "19835": "west",
+      "19843": "go tub",
+      "19844": "go grate"
+    },
+    "timeto": {
+      "19835": 0.2,
+      "19843": 0.2,
+      "19844": 0.2
+    },
+    "image": "imt-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      921,
+      464,
+      960,
+      502
+    ],
+    "uid": [
+      660009
+    ]
+  }
+}

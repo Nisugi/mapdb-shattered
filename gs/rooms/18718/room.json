@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 18718,
+    "title": [
+      "[Dark Shrine, Chapel]"
+    ],
+    "description": [
+      "Here, surrounded by dark frescoes presenting frightening images of terror, foul beasts and macabre rituals, confronted by the huge, ghastly statue that dominates the center of the chamber, the sense of evil is a palpable force that threatens to smother and consume all that it can."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "18719": "northwest",
+      "18724": "northeast",
+      "23750": ";e fput 'touch statue';fput 'say dyar trog'"
+    },
+    "timeto": {
+      "18719": 0.2,
+      "18724": 0.2,
+      "23750": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      1000,
+      276,
+      1010,
+      286
+    ],
+    "tags": [
+      "lesser vruul"
+    ],
+    "uid": [
+      94038
+    ]
+  }
+}

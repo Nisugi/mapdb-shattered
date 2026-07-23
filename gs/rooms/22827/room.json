@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22827,
+    "title": [
+      "[Vigil's End, Briar Patch]"
+    ],
+    "description": [
+      "Leafy, overhanging boughs cast shadows upon the countless brambles arching over one another to form perilously thorned domes.  Almost hidden by the natural camouflage, a stygian opening creates a break in the tangles of sharp-toothed briars.  A precarious, cobbled path dives southerly toward a stacked stone archway, the unattached portal framing a golden scene that brightens in comparison to the oppressive darkness enclosing the world before it."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22825": "northeast",
+      "22832": "southwest"
+    },
+    "timeto": {
+      "22825": 0.2,
+      "22832": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1324,
+      372,
+      1342,
+      391
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083099
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20192,
+    "title": [
+      "[Veiled Stream, Valley View]"
+    ],
+    "description": [
+      "Flowing with a quiet murmur, a small stream breaks free of a nearby pool, casually cascading over ground that quickly drops into a steeped valley.  From this vantage point, the valley's lush growth is visible in the moonlight, its wealth in life obvious not only in the spread of trees, but also in the sheer volume of squawking, buzzing, grunting, and rustling that fills the night air and echoes up the valley."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "20131": "push s",
+      "20193": "push n"
+    },
+    "timeto": {
+      "20131": 5,
+      "20193": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1060,
+      1079,
+      1079,
+      1099
+    ]
+  }
+}

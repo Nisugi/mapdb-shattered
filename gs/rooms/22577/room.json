@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22577,
+    "title": [
+      "[North 'Haven Quay, White Pier]"
+    ],
+    "description": [
+      "Water-roughened oak and fel piers jut out from a large docking structure.  Several rope-wrapped ironwood posts set at regular intervals are covered in barnacles and salt stains, and the constant susurrus of waves hitting the pilings fills the air.  A stack of unused buoys, each stamped with a green wisp, rests next to a large sign reading, \"North 'Haven Quay, White Pier - Slips 1-5.\""
+    ],
+    "paths": [
+      "Obvious paths: southeast, west, northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "22572": "southeast",
+      "22578": "west",
+      "22582": "northwest"
+    },
+    "timeto": {
+      "22572": 0.2,
+      "22578": 0.2,
+      "22582": 0.2
+    },
+    "uid": [
+      7124006
+    ]
+  }
+}

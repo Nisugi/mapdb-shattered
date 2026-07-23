@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 4284,
+    "title": [
+      "[Hummingbird Pond, Pond Stroll]"
+    ],
+    "description": [
+      "The cobblestone walk parallels the bank of Hummingbird Pond, edged with a lush border of red and white zinnias.  Cottages line up side by side, with flowers blooming on their sod roofs like blossoms woven into a halfling's hair.  Access to the buildings is gained through doors that are perfectly round, giving the homes a slight ambiance of surprise."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4283": "southwest",
+      "4285": "northeast"
+    },
+    "timeto": {
+      "4283": 0.2,
+      "4285": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      895,
+      550,
+      913,
+      568
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701304
+    ]
+  }
+}

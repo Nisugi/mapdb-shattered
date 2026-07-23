@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 11453,
+    "title": [
+      "[Maelstrom Bay, Surface]"
+    ],
+    "description": [
+      "The sea swells break against the jagged, rocky base of a low headland.  A narrow tower with a damaged, blue-tiled roof is visible above the steep headland.  The green waters of Maelstrom Bay, muted in the moonlight, stretch out to the west.  The breaking of the low waves against the headland creates a deep bass sound.",
+      "The sea swells break against the jagged, rocky base of a low headland.  A narrow tower with a damaged, blue-tiled roof is visible above the steep headland.  The green waters of Maelstrom Bay, bright in the sunlight, stretch out to the west.  The breaking of the low waves against the headland creates a deep bass sound."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, west, northwest, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11440": ";e if checkspell(112) then move 'southwest' else move 'swim southwest' end; waitrt?",
+      "11441": ";e if checkspell(112) then move 'west' else move 'swim west' end; waitrt?",
+      "11442": ";e if checkspell(112) then move 'northwest' else move 'swim northwest' end; waitrt?",
+      "11452": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?",
+      "11454": ";e if checkspell(112) then move 'south' else move 'swim south' end; waitrt?",
+      "11476": ";e move 'swim down'; waitrt?"
+    },
+    "timeto": {
+      "11440": 2.0,
+      "11441": 2.0,
+      "11442": 2.0,
+      "11452": 2.0,
+      "11454": 2.0,
+      "11476": 3.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      702,
+      1180,
+      712,
+      1190
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304031
+    ]
+  }
+}

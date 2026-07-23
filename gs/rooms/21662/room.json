@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21662,
+    "title": [
+      "[Cliffwalk, Narrow Ledge]"
+    ],
+    "description": [
+      "Carved directly into the side of the imposing cliff face is a monolithic sculpture of a reptilian being.  Its features are blurred from wind, rain, and the passage of time, but gangly, claw-tipped forelimbs and a thick, scale-carved tail clearly identify the figure as a native inhabitant of these lands.  Silvery reflections undulate off mica flecks imbedded in the rock face, lending a life-like quality to the imposing figure."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21656": "east",
+      "21663": "west"
+    },
+    "timeto": {
+      "21656": 0.2,
+      "21663": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      468,
+      379,
+      481,
+      392
+    ],
+    "uid": [
+      7129006
+    ]
+  }
+}

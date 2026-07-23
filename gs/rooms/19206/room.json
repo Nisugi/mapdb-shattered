@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19206,
+    "title": [
+      "[Feywrot Mire, Ring of the Hexes]"
+    ],
+    "description": [
+      "A thick cover of native grasses have overtaken the moist ground on the downward slope off the narrow path.  Leading down to the edges of the outer swamp, an abundant ground cover of maidencane grows to the height of a man and sways gently with any perceptible winds.  To the inside of the path, several buildings on raised platforms take advantage of a clear patch of earth."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19204": "southwest",
+      "19207": "go archway",
+      "19208": "northeast"
+    },
+    "timeto": {
+      "19204": 0.2,
+      "19207": 0.2,
+      "19208": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      870,
+      575,
+      908,
+      611
+    ]
+  }
+}

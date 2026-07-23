@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19762,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "Tasselled runners embroidered with a lovely floral motif conform to the gentle curve in the corridor.  Adorning the walls between recessed niches are a series of hand-painted murals depicting well-known healers of the past."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19756": "west",
+      "19763": "northeast"
+    },
+    "timeto": {
+      "19756": 0.2,
+      "19763": 0.2
+    }
+  }
+}

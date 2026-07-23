@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 740,
+    "title": [
+      "[Ta'Illistim, Caear Var]"
+    ],
+    "description": [
+      "The glaesine windows of a nearby cottage are thrown open, and voices rich with laughter float out upon the breeze.  Workers pull and push carts bearing cargo towards the airship docks."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "611": "southeast",
+      "741": "southwest",
+      "4019": "go shop"
+    },
+    "timeto": {
+      "611": 0.2,
+      "741": 0.2,
+      "4019": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      899,
+      192,
+      920,
+      213
+    ],
+    "uid": [
+      13101051
+    ]
+  }
+}

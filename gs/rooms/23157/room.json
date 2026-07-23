@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23157,
+    "title": [
+      "[Derelict Abbey, Nave]"
+    ],
+    "description": [
+      "The long epoch of neglect that ensued after the majority of the Sisters of Perpetual Abeyance moved on to other pursuits has not been kind to the interior of the abbey.  Surrounded by an arch-roofed cloister, the drafty nave welcomes curious visitors eager for souvenirs of the order's heyday with offerings neatly exhibited atop a crowded catafalque and in a rectangular willow basket stacked with fastidiously penned documents.  To the south, a windchime fashioned of mismatched keys jingles tinnily from its home above an ivy-besieged transept leading to the refectory."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22813": "go cloister",
+      "23545": "go transept"
+    },
+    "timeto": {
+      "22813": 0.2,
+      "23545": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084701
+    ]
+  }
+}

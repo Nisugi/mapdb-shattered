@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23849,
+    "title": [
+      "[Moonsedge, Dirge Row]"
+    ],
+    "description": [
+      "Hay lies in scattered piles near the entrance to the city's stables.  Although the telltale odors of horse lend their tang to the cold breeze, the smells are as faint as a memory.  Watering troughs along the outside of the building stand unused, their vessels dry and heaped with leaves and other detritus."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23848": "east",
+      "23850": "go stables",
+      "23851": "west"
+    },
+    "timeto": {
+      "23848": 0.2,
+      "23850": 0.2,
+      "23851": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      316,
+      161,
+      338,
+      182
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577006
+    ]
+  }
+}

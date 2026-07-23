@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21066,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "A wooden signpost, topped with a carved monir owl and leaning to one side, marks the transition of a narrow footpath to a rutted, dirt lane dotted with small houses and buildings on the north side.  In one yard, overgrown, prickly bushes flank the entrance to a thatched-roof shop constructed of dark grey stone.  An empty cart with a broken wheel is parked next to a deserted roadside stand."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21064": "west",
+      "21067": "go shop",
+      "21068": "northeast"
+    },
+    "timeto": {
+      "21064": 0.2,
+      "21067": 0.2,
+      "21068": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      637,
+      902,
+      652,
+      914
+    ]
+  }
+}

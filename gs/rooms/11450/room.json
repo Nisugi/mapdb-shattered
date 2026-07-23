@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 11450,
+    "title": [
+      "[Maelstrom Bay, Surface]"
+    ],
+    "description": [
+      "The sea swells break lazily against the stony base of the steep cliff wall.  Birds whirl and screech overhead as they fight for nesting places among the few tufts of scrub brush that cling to the sheer cliff.  The green waters of Maelstrom Bay, muted by the bright moonlight, stretch out to the west.",
+      "The sea swells break lazily against the stony base of the steep cliff wall.  Birds whirl and screech overhead as they fight for nesting places among the few tufts of scrub brush that cling to the sheer cliff.  The green waters of Maelstrom Bay, bright in the sunlight, stretch out to the west."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest, west, northwest, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11438": ";e if checkspell(112) then move 'south' else move 'swim south' end; waitrt?",
+      "11439": ";e if checkspell(112) then move 'west' else move 'swim west' end; waitrt?",
+      "11447": ";e if checkspell(112) then move 'southwest' else move 'swim southwest' end; waitrt?",
+      "11451": ";e if checkspell(112) then move 'north' else move 'swim north' end; waitrt?",
+      "11455": ";e if checkspell(112) then move 'northwest' else move 'swim northwest' end; waitrt?",
+      "11458": ";e move 'swim down'; waitrt?"
+    },
+    "timeto": {
+      "11438": 2.0,
+      "11439": 2.0,
+      "11447": 2.0,
+      "11451": 2.0,
+      "11455": 2.0,
+      "11458": 3.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      729,
+      1261,
+      739,
+      1271
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304018
+    ]
+  }
+}

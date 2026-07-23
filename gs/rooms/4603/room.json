@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 4603,
+    "title": [
+      "[Griffin's Keen, Inner Trail]"
+    ],
+    "description": [
+      "The sound of rushing water provides the bass for the piercing shriek of the wind.  From time to time a sharp squawk or a chorus of shrill caws provide percussion.  The steep, ice-laden trail hugs the mountainside closely as it winds around huge wrinkles in the rock face."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4602": "down",
+      "4604": "up"
+    },
+    "timeto": {
+      "4602": 0.2,
+      "4604": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      691,
+      248,
+      701,
+      258
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302135
+    ]
+  }
+}

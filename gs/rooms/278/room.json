@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 278,
+    "title": [
+      "[Wehnimer's, The Mews]"
+    ],
+    "description": [
+      "The large, barn-like structure that dominates the north side of the block is the city stable.  Through a ground-floor window can be seen the rows of now-empty stalls in the dark interior.  The pavement just outside is strewn with straw and debris that merits a careful step along this part of the road.  To the west is the main square and its cobblestoned bazaar, where furious trading takes place on a daily basis."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "262": "east",
+      "277": "west",
+      "279": "north",
+      "3883": "go stable"
+    },
+    "timeto": {
+      "262": 0.2,
+      "277": 0.2,
+      "279": 0.2,
+      "3883": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      509,
+      350,
+      545,
+      387
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7052
+    ]
+  }
+}

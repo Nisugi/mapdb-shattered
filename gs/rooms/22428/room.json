@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22428,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Fluffy white catkins cling to one of the young aspens that grows to the southeast of the interlacing game trails that converge in this section of the grove.  Growing in clusters around the sapling are dozens of ghostberry shrubs, their thin branches laden with bright white berries and pale pink blossoms.  A rich plum-hued yurt fashioned of woven goat hair rests just off the snow-lined trail in a patch of sunlit alpine grass."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, south, southwest, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22419": "south",
+      "22421": "southwest",
+      "22423": "west",
+      "22425": "east",
+      "22429": "go yurt",
+      "22430": "northeast"
+    },
+    "timeto": {
+      "22419": 0.2,
+      "22421": 0.2,
+      "22423": 0.2,
+      "22425": 0.2,
+      "22429": 0.2,
+      "22430": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      367,
+      381,
+      411,
+      423
+    ],
+    "uid": [
+      8208708
+    ]
+  }
+}

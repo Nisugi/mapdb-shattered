@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 5934,
+    "title": [
+      "[Catacombs, Serpent's Den]"
+    ],
+    "description": [
+      "A huge snake pit dominates this area.",
+      "A huge snake pit dominates this area.  Near the pit lies a pool of murky water filled with more snakes.  It is impossible to determine which direction the reptiles are moving as they splash in the foul smelling fluid."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "5933": "southeast",
+      "5935": "northwest"
+    },
+    "timeto": {
+      "5933": 0.2,
+      "5935": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      315,
+      791,
+      325,
+      801
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14009031
+    ]
+  }
+}

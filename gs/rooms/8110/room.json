@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8110,
+    "title": [
+      "[Luinne Bheinn, Settlement]"
+    ],
+    "description": [
+      "Fields of stunted grain swirl around in the wind.  The dull-yellow rye and wheat reign over most of the barely arable land, oat stalks occupying the remainder.  On the far side of the rye stands a rather large compost heap with a pitchfork stuck into it."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8109": "east",
+      "8111": "west"
+    },
+    "timeto": {
+      "8109": 0.2,
+      "8111": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      985,
+      906,
+      995,
+      916
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251055
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19458,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Moss-covered rocks rise into a high cluster upon the eastern edge of the pathway and are surrounded by thorn-riddled bushes that are devoid of leaves.  Ominous shadows trail across the spongy, softness of the landscape where enormous muddy bubbles rise and burst as underground gases escape from the bosom of the earth.  In tandem to the popping sounds of the mud, the wind whistles through the rocks and carries with it a fetid stench."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest, west, northwest"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19446": "northwest",
+      "19456": "southwest",
+      "19457": "west",
+      "19463": "east",
+      "19464": "north"
+    },
+    "timeto": {
+      "19446": 0.2,
+      "19456": 0.2,
+      "19457": 0.2,
+      "19463": 0.2,
+      "19464": 0.2
+    }
+  }
+}

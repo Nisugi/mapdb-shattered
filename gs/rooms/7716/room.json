@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 7716,
+    "title": [
+      "[Caverns, Tunnel]"
+    ],
+    "description": [
+      "Arcing limestone formations rise into a small dome-like natural chamber here, considerably less cramped than the low surrounding tunnels.  Patches of ever-growing stalactites spread across the ceiling, their small forms slowly releasing a steady trickle of water onto the floor.  Three tunnels lead into the darkness."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, southwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7715": "northeast",
+      "7717": "south",
+      "7718": "southwest"
+    },
+    "timeto": {
+      "7715": 0.2,
+      "7717": 0.2,
+      "7718": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      249,
+      1411,
+      259,
+      1421
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:lesser shade",
+      "creature:pale crab",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2163611
+    ]
+  }
+}

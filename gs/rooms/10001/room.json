@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 10001,
+    "title": [
+      "[Yegharren Valley, Ravine Ledge]"
+    ],
+    "description": [
+      "The precarious ledge winds beneath a jagged overhang of the wall, and the stone under the eternal shadow is dark and cool.  Crude paintings of soaring, monstrous birds cover the moss-tinged wall in the shelter of the ledge, untouched by the howling wind that whistles through the grotto."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9999": "west",
+      "10002": "southeast"
+    },
+    "timeto": {
+      "9999": 0.2,
+      "10002": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1296,
+      744,
+      1306,
+      754
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "some angelica root",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13036117
+    ]
+  }
+}

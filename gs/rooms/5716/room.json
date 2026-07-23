@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 5716,
+    "title": [
+      "[Solhaven Inn, Dining Room]"
+    ],
+    "description": [
+      "White tablecloths and vultite tableware grace the tables in this room.  Surrounding each table are comfortable chairs padded in royal blue.  Brass and crystal lamps hang from the ceiling shedding light on the tables and diners below.  Impeccably dressed waiters bustle around taking care of the diners' every need."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "5713": "go arch",
+      "5715": "south"
+    },
+    "timeto": {
+      "5713": 0.2,
+      "5715": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4740034
+    ]
+  }
+}

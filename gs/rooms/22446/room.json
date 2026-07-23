@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22446,
+    "title": [
+      "[Summit Academy, South Ellipse]"
+    ],
+    "description": [
+      "A current of warm air flows from the walkway that winds south beneath an arched canopy of trees.  As it mixes with the frosty air, a constant breeze swirls through the area.  A narrow flagstone path splits as it leads to both a tile-roofed manor house and a thatch-roofed cobblestone cottage."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22290": "go walkway",
+      "22436": "northeast",
+      "22443": "northwest",
+      "22447": "go house",
+      "22449": "north"
+    },
+    "timeto": {
+      "22290": 0.2,
+      "22436": 0.2,
+      "22443": 0.2,
+      "22447": 0.2,
+      "22449": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      408,
+      435,
+      460,
+      486
+    ],
+    "uid": [
+      8211303
+    ]
+  }
+}

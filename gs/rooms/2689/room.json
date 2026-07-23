@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 2689,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "Bitter gusts of wind drive clouds of loose snow up from an icy slope to the south.  The slope descends amidst jagged cliffs, at the bottom of which the faint image of a trail can be seen.  Overhead, large snowdrifts threaten to dislodge at the slightest opportunity."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2688": "northwest",
+      "2690": "climb slope"
+    },
+    "timeto": {
+      "2688": 0.2,
+      "2690": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      721,
+      607,
+      731,
+      617
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some wyrmwood bark",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561119
+    ]
+  }
+}

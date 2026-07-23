@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 7250,
+    "title": [
+      "[Graveyard, Burial Mound]"
+    ],
+    "description": [
+      "A weathered wooden grave-marker stands here, leaning to one side in the dark soil that shifts damply underfoot.  A ridge of black earth forms a boundary at the west end of the mound, blocking access to the dark bogs in the distance."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7209": "south",
+      "7248": "southeast",
+      "7249": "east"
+    },
+    "timeto": {
+      "7209": 0.2,
+      "7248": 0.2,
+      "7249": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      425,
+      106,
+      435,
+      116
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:tomb wight",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some angelica root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2162104
+    ]
+  }
+}

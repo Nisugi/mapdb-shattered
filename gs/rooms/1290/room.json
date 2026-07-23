@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 1290,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This wide clearing serves as the intersection of several wide paths.  A deep blanket of brown fir needles covers the ground which muffles the tread of passing feet and wheels."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1289": "north",
+      "1291": "southeast",
+      "8531": "west"
+    },
+    "timeto": {
+      "1289": 0.2,
+      "1291": 0.2,
+      "8531": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1035,
+      598,
+      1045,
+      608
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16022
+    ]
+  }
+}

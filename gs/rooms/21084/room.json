@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21084,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "The lane narrows into a footpath overgrown with dry grass at the edge of the village.  To the west, an abandoned, rocky field stretches out behind a crumbling, low stone wall.  The branches of a twisted apple tree, barren of fruit, shelter an overturned plow, the rusted frame hitched to an empty, rotting leather harness."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21081": "west"
+    },
+    "timeto": {
+      "21081": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      802,
+      901,
+      814,
+      914
+    ]
+  }
+}

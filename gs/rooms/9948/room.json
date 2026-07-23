@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 9948,
+    "title": [
+      "[Orcswold, Scrub]"
+    ],
+    "description": [
+      "A patch of thick brambles and weeds covers the side of the sloping hillock, thriving on the seeping water that makes the ground soft beneath your feet.  A few sparrows flit among the brambles, collecting twigs and dried leaves for their hidden nests."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9947": "go trail",
+      "9949": "southeast",
+      "9952": "southwest",
+      "9953": "northwest"
+    },
+    "timeto": {
+      "9947": 0.2,
+      "9949": 0.2,
+      "9952": 0.2,
+      "9953": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      997,
+      805,
+      1005,
+      813
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cactacae spine",
+      "elderberries",
+      "golden buttercup",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "murkweed",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13034330
+    ]
+  }
+}

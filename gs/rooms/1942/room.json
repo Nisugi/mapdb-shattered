@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 1942,
+    "title": [
+      "[Adventurers' Rest, Bar]"
+    ],
+    "description": [
+      "Gleaming mistwood stools are grouped against the long bar.  The stools, and even sections of the bar itself, vary in height to accomodate everyone from Giantman to Halfling comfortably."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "1934": "east"
+    },
+    "timeto": {
+      "1934": 0.2
+    }
+  }
+}

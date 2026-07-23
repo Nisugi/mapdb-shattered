@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 10002,
+    "title": [
+      "[Yegharren Valley, Ravine Ledge]"
+    ],
+    "description": [
+      "The stone ledge is narrow here, but the rough wall of the ravine provides plenty of handholds.  A huge nest built of grass and sticks and mud, large enough for a family of giantmen to sleep in, is tucked into a crevice just off the ledge."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9894": "go nest",
+      "10001": "northwest",
+      "10003": "down"
+    },
+    "timeto": {
+      "9894": 0.2,
+      "10001": 0.2,
+      "10003": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1323,
+      770,
+      1331,
+      778
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "mountain dryan",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "some wild sage",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13036118
+    ]
+  }
+}

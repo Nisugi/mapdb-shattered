@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14850,
+    "title": [
+      "[A Peaceful Garden]"
+    ],
+    "description": [
+      "Moonlight sparkles off of the silver fence in the few places not covered by ivy, and upon the surface of the tranquil lake in the distance.  Water burbles and sprays from an intricately carved marble fountain to the northwest, several silver coins visible beneath the surface.  The sound of someone singing a sorrowful dirge can be heard from somewhere nearby.",
+      "Sunlight sparkles off of the silver fence in the few places not covered by ivy, and upon the surface of the tranquil lake in the distance.  Water burbles and sprays from an intricately carved marble fountain to the northwest, several silver coins visible beneath the surface.  The sound of someone singing a sorrowful dirge can be heard from somewhere nearby."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14845": "west",
+      "14849": "north"
+    },
+    "timeto": {
+      "14845": 0.2,
+      "14849": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      627,
+      616,
+      652,
+      639
+    ],
+    "uid": [
+      101019
+    ]
+  }
+}

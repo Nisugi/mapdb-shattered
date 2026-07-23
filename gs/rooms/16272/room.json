@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 16272,
+    "title": [
+      "[Karazja Jungle, Sacred Path]"
+    ],
+    "description": [
+      "The path swerves sharply around a low, grassy mound.  The mound is covered with strange, spiky ferns.  The jungle foliage has overgrown the crumbling ruins on either side of the tidy path, but has been cut back to keep the pathway clear.  On one side of the path a series of rough, dark red stones and small white bones are arranged in a crude pattern."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "the Karazja Jungle",
+    "wayto": {
+      "16271": "north",
+      "16273": "northeast"
+    },
+    "timeto": {
+      "16271": 0.2,
+      "16273": 0.2
+    },
+    "tags": [
+      "creature:dark panther",
+      "creature:jungle troll",
+      "creature:jungle troll chieftan",
+      "creature:tree viper",
+      "red passionflower",
+      "some pothinir grass",
+      "white passionflower"
+    ]
+  }
+}

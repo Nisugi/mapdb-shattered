@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22729,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Gradually changing in grade from flat to dipped, the passage slowly becomes steep and the cobblestones begin to become less prevalent.  Tiny rivulets of water slip down to the south and create an echoing chorus as they tumble over pebbles and stones."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22728": "east",
+      "22730": "west"
+    },
+    "timeto": {
+      "22728": 0.2,
+      "22730": 0.2
+    },
+    "uid": [
+      265417
+    ]
+  }
+}

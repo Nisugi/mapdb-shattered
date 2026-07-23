@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 3924,
+    "title": [
+      "[Stronghold, Eastern Skew]"
+    ],
+    "description": [
+      "Large boulders litter the passageway, making progress difficult.  The walls, however, show no evidence that the debris originated there, and the ceiling high above is likewise unmarred.  Yet the stone floor is a hazardous tumble, the huge slabs broken and thrust up in places like broken teeth."
+    ],
+    "paths": [
+      "Obvious exits: east, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3584": ";e unless (move 'go door'); echo 'Waiting for the door to open... '; waitfor 'You hear a soft click from the door and it suddenly flies open.'; move 'go door'; end",
+      "3923": "down",
+      "3925": "east"
+    },
+    "timeto": {
+      "3584": 0.2,
+      "3923": 0.2,
+      "3925": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      615,
+      436,
+      625,
+      446
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ],
+    "uid": [
+      4292027
+    ]
+  }
+}

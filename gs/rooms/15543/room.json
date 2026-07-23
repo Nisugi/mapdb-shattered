@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 15543,
+    "title": [
+      "[Milque's Outfitting]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A large cherrywood cabinet and a plain wooden table sit in opposite corners while a worn rug rests on an unfinished wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "15542": "east"
+    },
+    "timeto": {
+      "15542": 0.2
+    }
+  }
+}

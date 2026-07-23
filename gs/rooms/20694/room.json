@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20694,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "Suits of armor in gilded silver, bronze and gold line the passageway as it arches about the exterior of the arena.  A well-worn red rug centers the stone floor between either row, while overhead hang a variety of weapons on display."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20678": "southwest",
+      "20685": "north"
+    },
+    "timeto": {
+      "20678": 0.2,
+      "20685": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1644,
+      492,
+      1674,
+      522
+    ],
+    "uid": [
+      8213012
+    ]
+  }
+}

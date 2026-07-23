@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21075,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Fire damaged buildings line the street next to a chandler's shop, its sign charred and the remains of the roof completely black.  Hardened grey wax spills out of the front door of the shop and on to the cobblestones.  A trail of discarded water buckets lead southwest towards the village well."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21071": "east",
+      "21076": "west"
+    },
+    "timeto": {
+      "21071": 0.2,
+      "21076": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      637,
+      834,
+      650,
+      848
+    ]
+  }
+}

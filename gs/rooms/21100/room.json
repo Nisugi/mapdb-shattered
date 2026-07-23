@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21100,
+    "title": [
+      "[Reim Settlement, Bandit Camp]"
+    ],
+    "description": [
+      "Rusted metal pikes thrust out from the dry, brittle ground, the tall shafts of wood and steel piercing through the dust-filled sky.  A variety of skulls adorn each pike, both human and animal, each one stripped and painted in the same clay that blows across the road with every random gust of wind.  The macabre display is encircled by spiked lengths of wire, the makeshift fence littered with tufts of fur and flesh."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21101": "north"
+    },
+    "timeto": {
+      "21101": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      75,
+      936,
+      88,
+      947
+    ]
+  }
+}

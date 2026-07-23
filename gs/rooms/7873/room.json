@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 7873,
+    "title": [
+      "[Tunnel of Trees]"
+    ],
+    "description": [
+      "Thick, low-hanging branches force you on your belly and you find yourself having to wiggle your way under them.  Fortunately, the ground is relatively clear and covered in soft grass, making your worst worry fall into the range of the odd grass stain."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1213": ";e move 'crawl north'; waitrt?; fput 'stand' unless standing?; waitrt?",
+      "7874": ";e move 'crawl south'; waitrt?; fput 'stand' unless standing?; waitrt?"
+    },
+    "timeto": {
+      "1213": 5.0,
+      "7874": 5.0
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      789,
+      1043,
+      799,
+      1053
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      2122020
+    ]
+  }
+}

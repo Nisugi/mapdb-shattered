@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21505,
+    "title": [
+      "[The Peaceful Porpoise, Passage]"
+    ],
+    "description": [
+      "Scant light, cast from a single bronze torch thrust into a broken iron sconce, casts dim shadows against the passage's craggy walls.  Along with the sound of rustling fabric, footsteps from an unseen source echo up some shale steps."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21503": "go steps",
+      "21788": "down"
+    },
+    "timeto": {
+      "21503": 0.2,
+      "21788": 0.2
+    },
+    "uid": [
+      7118390
+    ]
+  }
+}

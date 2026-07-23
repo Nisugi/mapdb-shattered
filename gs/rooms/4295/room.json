@@ -1,0 +1,108 @@
+{
+  "room": {
+    "id": 4295,
+    "title": [
+      "[Lysierian Hills, Forest Path]"
+    ],
+    "description": [
+      "You can occasionally hear the rustle of movement through the underbrush.  There is an abundance of small game throughout this forest.  A professional hunter could make a good living here.",
+      "The nighttime forest is quiet, devoid of the wildlife that must romp here during the day.  An occasional rustle in the underbrush startles you, leaving you to wonder what kind of creature might roam the darkness around you."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "4294": "northwest",
+      "4296": "southeast"
+    },
+    "timeto": {
+      "4294": 0.2,
+      "4296": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      172,
+      481,
+      182,
+      491
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:black bear",
+      "creature:great boar",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "fragrant white lily",
+      "genkew mushroom",
+      "ginger root",
+      "golden apricot",
+      "golden buttercup",
+      "green pear",
+      "handful of blueberries",
+      "handful of elderberries",
+      "handful of walnuts",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "red cherries",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some angelica root",
+      "some calamia fruit",
+      "some haphip root",
+      "some murkweed",
+      "some torban leaf",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of burdock",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "walnuts",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      92010
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 13171,
+    "title": [
+      "[Tyramia Hollow, Bridge]"
+    ],
+    "description": [
+      "A lane picks up at the foot of a carved wooden bridge spanning a swiftly coursing creek.  Tall sycamore and oak trees leave the lane in shadows, providing a perfect habitat for tall clumps of ferns and immense rhododendron bushes.  To the south, the road disappears into the darkness.  However, the scent of wood smoke betrays the possibility of dwellings hidden from sight.",
+      "A lane picks up at the foot of a carved wooden bridge spanning a swiftly coursing creek.  Tall sycamore and oak trees leave the lane in mottled shadows, providing a perfect habitat for tall clumps of ferns and immense rhododendron bushes.  To the south, the road disappears into the dense foliage.  However, the scent of wood smoke betrays the possibility of dwellings hidden from sight."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13167": "go bridge",
+      "13453": "south"
+    },
+    "timeto": {
+      "13167": 0.2,
+      "13453": 0.2
+    },
+    "image": "en-vo-homes-1264234799.png",
+    "image_coords": [
+      177,
+      568,
+      195,
+      586
+    ],
+    "tags": [
+      "large sunflower",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some haphip root",
+      "stargazer lily",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      710002
+    ]
+  }
+}

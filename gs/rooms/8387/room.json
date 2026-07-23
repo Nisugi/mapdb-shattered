@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 8387,
+    "title": [
+      "[Thanatoph Bowels, Tunnel]"
+    ],
+    "description": [
+      "A dark tunnel leads off to the northeast, its contents hidden in shadow.  Faint echoes reverberate off the earthen walls here, the noises sounding as if something heavy is being dragged along the ground.  It is impossible to determine which direction the sounds are coming from."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8386": "northeast"
+    },
+    "timeto": {
+      "8386": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1156,
+      519,
+      1166,
+      529
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293016
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19615,
+    "title": [
+      "[Summoning Chamber]"
+    ],
+    "description": [
+      "The room shifts and heaves, making it difficult to stay standing on the slick floor.  The walls, floor and ceiling contract and expand, stretching and then snapping back to form an irregular sphere.  The surfaces are mottled and hot, looking and feeling more like raw flesh than anything else.  Veins of glowing crimson liquid run down walls, under the surface, to enter a sucking wound in the center of the floor.  The liquid moves to the sound of a beating heart and barely illuminates the cramped chamber"
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "23458": "go wall"
+    },
+    "timeto": {
+      "23458": 0.2
+    },
+    "image": "ti-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      915,
+      371,
+      956,
+      409
+    ],
+    "tags": [
+      "summoning chamber"
+    ],
+    "uid": [
+      662008
+    ]
+  }
+}

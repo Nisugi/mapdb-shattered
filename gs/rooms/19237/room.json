@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19237,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Small, boarded-up sheds serve as makeshift barns along this relatively cleared stretch of ground.  The sounds and smells of domestic animals filter from within the ramshackle structures.  A wire-enclosed chicken coop is perched high up on stilted supports, offering some protection from the wildlife marauders.  Eyes peer out occasionally from the branches of some spreading oaks, marking the positions of predators hoping to secure a nighttime meal."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19234": "northeast",
+      "19238": "go ivy-strewn wagon",
+      "19239": "go flowery wagon",
+      "19240": "go tent",
+      "19241": "southwest"
+    },
+    "timeto": {
+      "19234": 0.2,
+      "19238": 0.2,
+      "19239": 0.2,
+      "19240": 0.2,
+      "19241": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      751,
+      550,
+      787,
+      587
+    ]
+  }
+}

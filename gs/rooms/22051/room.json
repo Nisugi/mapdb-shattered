@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22051,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Pocked here and there with potholes, the floor of the cavern descends sharply as it turns with the bend of the towering walls.  The niches in the walls are broken by an immense carving of a winged woman inlaid with gold and copper.  Light breaks through a narrow crack in the rock ceiling high above, casting the primitive mosaic in faint luminescence."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22050": "northwest",
+      "22052": "southwest"
+    },
+    "timeto": {
+      "22050": 0.2,
+      "22052": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      605,
+      558,
+      620,
+      574
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503456
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23325,
+    "title": [
+      "[Sewage Drain]"
+    ],
+    "description": [
+      "The gloom begins to lose its battle to the west.  Unfortunately, the odor of decay and rot is still very prevalent.  A few small rodents dart about the refuse, skittering off whenever threatened."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23324": "south",
+      "23326": "north"
+    },
+    "timeto": {
+      "23324": 0.2,
+      "23326": 0.2
+    },
+    "image": "en-vaalor-rogue-guild.png",
+    "image_coords": [
+      1015,
+      947,
+      1055,
+      985
+    ],
+    "uid": [
+      267104
+    ]
+  }
+}

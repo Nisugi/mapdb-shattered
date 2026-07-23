@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 10875,
+    "title": [
+      "[River's Rest, Olive Grove]"
+    ],
+    "description": [
+      "A refreshing breeze blows through the olive trees, riffling through the leaves with the sound of a gossip's whisper.  The lanterns hung from the branches sway slightly, casting strange shadows.  Moonlight filtering through the trees gives an odd hue to the pastel-colored stucco buildings scattered among the trees.",
+      "A refreshing breeze blows through the olive trees, riffling through the leaves with the sound of a gossip's whisper.  The colorful ribbons and banners hanging among the leave ripple sinuously.  The sunlight casts dappled shadows on the pastel-colored stucco buildings scattered among the trees."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "wayto": {
+      "10873": "south",
+      "10874": "southwest",
+      "10876": "west",
+      "16066": "go hut",
+      "16067": "go riverstone shop",
+      "16068": "go stucco shop",
+      "16069": "go simple shop"
+    },
+    "timeto": {
+      "10873": 0.2,
+      "10874": 0.2,
+      "10876": 0.2,
+      "16066": 0.2,
+      "16067": 0.2,
+      "16068": 0.2,
+      "16069": 0.2
+    },
+    "tags": [
+      "some acantha leaf",
+      "some torban leaf"
+    ]
+  }
+}

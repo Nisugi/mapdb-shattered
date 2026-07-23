@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8100,
+    "title": [
+      "[Luinne Bheinn, Outer Watch]"
+    ],
+    "description": [
+      "A crystal clear stream runs next to the path.  Thorny, purple thistle covers the lower part of the steep banks."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8074": "north",
+      "8101": "southeast"
+    },
+    "timeto": {
+      "8074": 0.2,
+      "8101": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      833,
+      840,
+      843,
+      850
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251018
+    ]
+  }
+}

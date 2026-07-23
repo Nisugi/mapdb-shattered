@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 12047,
+    "title": [
+      "[Old Ta'Faendryl, North Valley]"
+    ],
+    "description": [
+      "Massive blocks of granite, toppled columns and shattered statues lie strewn about the landscape like the contents of a child's toy box emptied in a fit of temper.  Scattered down the side of the foothill to the south is a similar assortment of debris, remnants of the structures that once graced its terraced slopes.  A single tower remains at the top of the hill, a noticeably battered survivor of the city's battle with time."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12046": "east",
+      "12048": "west",
+      "12055": "north"
+    },
+    "timeto": {
+      "12046": 0.2,
+      "12048": 0.2,
+      "12055": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      538,
+      307,
+      548,
+      317
+    ],
+    "tags": [
+      "blaestonberry blossom",
+      "crimson dragonstalk",
+      "fennel bulb",
+      "handful of huckleberries",
+      "handful of mustard seeds",
+      "handful of raspberries",
+      "honeysuckle vine",
+      "juicy plum",
+      "large sunflower",
+      "nettle leaf",
+      "pepperthorn root",
+      "rose-marrow root",
+      "small apple",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some barley grass",
+      "some brostheras grass",
+      "some sovyn clove",
+      "some wild sage",
+      "some wiregrass",
+      "spearmint leaf",
+      "sprig of columbine",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of lavender",
+      "sprig of mournbloom",
+      "sprig of wild phlox",
+      "stalk of monkeyflower",
+      "tarweed plant",
+      "wild chokecherry",
+      "wild orchid",
+      "wild pansy blossom",
+      "wood violet"
+    ],
+    "uid": [
+      17004082
+    ]
+  }
+}

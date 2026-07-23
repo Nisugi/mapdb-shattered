@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24201,
+    "title": [
+      "[Czeroth Subterrane, Lake]"
+    ],
+    "description": [
+      "Flat stones stand in short stacks along the western edge of a black lake.  The water has a brackish, mineral smell, but it appears clear and cold.  Winding, serpentine patterns wind through the grit of the shore, partially consumed by the wash of the waves."
+    ],
+    "paths": [
+      "Obvious exits: east, west, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24202": "northwest",
+      "24198": "west",
+      "24215": "east"
+    },
+    "timeto": {
+      "24202": 0.2,
+      "24198": 0.2,
+      "24215": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1645,
+      266,
+      1673,
+      292
+    ],
+    "uid": [
+      13041013
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 13942,
+    "title": [
+      "[Ravelin Meadow]"
+    ],
+    "description": [
+      "Sentinel modwirs stand guard over a waterproof canvas and silk structure, their boughs carefully pruned to frame it artfully.  Riverstones surrounded by a well-manicured lawn make a path to its entrance.  Unbound by containers, drifts of amaranth, columbine, delphinium, and hollyhocks show off perfect blooms to passersby."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the hamlet of Ravelin",
+    "wayto": {
+      "13929": "southeast",
+      "13943": "go structure"
+    },
+    "timeto": {
+      "13929": 0.2,
+      "13943": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      159,
+      520,
+      205,
+      570
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some valerian root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      14200012
+    ]
+  }
+}

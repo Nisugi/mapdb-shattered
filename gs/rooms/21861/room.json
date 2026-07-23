@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21861,
+    "title": [
+      "[The Colonnade, Courtyard]"
+    ],
+    "description": [
+      "A path of red and grey stones leads away from the gate and runs along the spiked iron fence that encircles the round courtyard.  Sprouting from the center of the circular path, lush flowerbeds filled with rare exotic foliage lend their heady perfume to the air.  A colonnade of black-veined grey marble columns supports an elaborate curved entablature and creates an imposing facade for this rounded marble edifice."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21848": "go gate",
+      "21862": "go edifice",
+      "21877": "go walkway"
+    },
+    "timeto": {
+      "21848": 0.2,
+      "21862": 0.2,
+      "21877": 0.2
+    },
+    "tags": [
+      "blue passionflower",
+      "luckbloom blossom",
+      "nightbloom blossom",
+      "onion skin",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "wavepetal blossom",
+      "white passionflower",
+      "yellow heliconia",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      289001
+    ]
+  }
+}

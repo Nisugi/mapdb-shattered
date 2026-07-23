@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 6517,
+    "title": [
+      "[Old Noralgar Road]"
+    ],
+    "description": [
+      "To the southwest, the forest has receded into a distant, impenetrable wall.  Around the road, however, prairie grasses have overtaken the forest's grip on the countryside, and they grow more lush the further one gets from the barrier of trees.  The road barely holds its ground, winding away through the golden verdure like a ribbon rippling in the wind."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6516": "north",
+      "6518": "east"
+    },
+    "timeto": {
+      "6516": 0.2,
+      "6518": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1003,
+      1053,
+      1013,
+      1063
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4286012
+    ]
+  }
+}

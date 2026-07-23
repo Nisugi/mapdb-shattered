@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4412,
+    "title": [
+      "[Well In Hand]"
+    ],
+    "description": [
+      "An arid quality suffuses the air in this part of the shop, making it almost painful to breathe in the dryness.  With each step, the floorboards underfoot protest, and the walls do little to keep out the chill of the underground.  Along the upper edge of the wall, torches sputter and spark."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "4410": "west"
+    },
+    "timeto": {
+      "4410": 0.2
+    }
+  }
+}

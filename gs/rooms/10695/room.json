@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 10695,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "Heavy chains crisscross one another as they pass between the two walls.  The rib cages of various creatures dangle from the chains, swaying slightly with the breeze.  A lone orc skull leans precariously off the top of the inner wall, its jaw open in a soundless scream.  A pair of torches do little to cut through the dark gloom.",
+      "Heavy chains crisscross one another as they pass between the two walls.  The rib cages of various creatures dangle from the chains, swaying slightly with the breeze.  A lone orc skull leans precariously off the top of the inner wall, its jaw open in a soundless scream."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10694": "east",
+      "10696": "west"
+    },
+    "timeto": {
+      "10694": 0.2,
+      "10696": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      447,
+      328,
+      458,
+      339
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some calamia fruit",
+      "some mistweed",
+      "some motherwort",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011015
+    ]
+  }
+}

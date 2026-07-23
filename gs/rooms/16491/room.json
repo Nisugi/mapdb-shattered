@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 16491,
+    "title": [
+      "[Rogue Guild, A Dark Alley]"
+    ],
+    "description": [
+      "This narrow, dark alley winds between the stone rear wall of the gaming hall on one side and the heavy wooden structure of an old warehouse on the other.  Various piles of crates and boards are stacked throughout, forming a maze of dark niches and passageways, and the smattering of light that reaches the alley from far above is not enough to dispel the deep shadows."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16490": "go passage",
+      "16555": "north"
+    },
+    "timeto": {
+      "16490": 0.2,
+      "16555": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      474,
+      710,
+      512,
+      747
+    ],
+    "tags": [
+      "rogue guild window"
+    ],
+    "uid": [
+      261021
+    ]
+  }
+}

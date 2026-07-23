@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5789,
+    "title": [
+      "[Zaerthu Tunnels, Narrow Passage]"
+    ],
+    "description": [
+      "Free of stalactites and worn smooth by water, the ceiling of the passage lowers dramatically to the northeast. Luminous insects cast an intermittent dim yellow light on the oppressively low rock, the creatures' movements erratic in the stronger and somewhat fresher current of air coming from the northeast."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Zaerthu Tunnels",
+    "wayto": {
+      "5784": "south",
+      "5788": "northeast"
+    },
+    "timeto": {
+      "5784": 0.2,
+      "5788": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      348,
+      813,
+      358,
+      823
+    ],
+    "tags": [
+      "murdroot",
+      "pothinir grass",
+      "some bur-clover root",
+      "some pothinir grass",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13009041
+    ]
+  }
+}

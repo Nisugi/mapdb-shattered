@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 3952,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "It appears that some of the ceiling has fallen, partially damming up the noxious liquid that could only be called water by a distant stretch of the imagination.  You shudder, as you realize that in order to pass, you are going to have to wade, for at least a few feet."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "3951": "south",
+      "3953": "north"
+    },
+    "timeto": {
+      "3951": 0.2,
+      "3953": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      585,
+      275,
+      595,
+      286
+    ]
+  }
+}

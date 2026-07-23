@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22970,
+    "title": [
+      "[Gleyminn Anni River, Cliff Face]"
+    ],
+    "description": [
+      "The river runs straight into a wall of grey stone piled up into lofty cliffs, which from upstream may have appeared as a dark mass of clouds, before vanishing into a subterranean passageway.  Lianas blanket most of the cliff face, covering the rough fissures and deep crevices."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "wayto": {
+      "22969": ";e dothistimeout 'push north',5,/you push|you can't push/i;waitrt?",
+      "22971": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22969": 4.2,
+      "22971": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1097,
+      761,
+      1119,
+      783
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083401
+    ]
+  }
+}

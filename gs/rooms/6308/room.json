@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 6308,
+    "title": [
+      "[Dirt Mines, Mud Pits]"
+    ],
+    "description": [
+      "Dark silt fills this small chamber almost to the roof.  The silt appears like solid ground, but everything that touches it seems to be sinking very slowly.  A weary traveller taking a nap here might wake up six feet under."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6307": "southeast",
+      "6309": "west"
+    },
+    "timeto": {
+      "6307": 0.2,
+      "6309": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      90,
+      56,
+      100,
+      66
+    ],
+    "tags": [
+      "bur-clover root",
+      "creature:giant rat",
+      "creature:kobold",
+      "creature:rabid squirrel",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wingstem root",
+      "wingstem root"
+    ],
+    "uid": [
+      372034
+    ]
+  }
+}

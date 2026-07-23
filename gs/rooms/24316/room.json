@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 24316,
+    "title": [
+      "[Moonsedge Castle, Crypt]"
+    ],
+    "description": [
+      "Empty niches stand behind a podium of black stone hoisting a hide-bound tome aloft.  The pale, mottled binding of the book is secured by chains that dangle a variety of heavy veil iron padlocks.  Footprints mar the dust caking the floor leading up to the podium."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Moonsedge",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "24317": "northeast",
+      "24315": "southeast"
+    },
+    "timeto": {
+      "24317": 0.2,
+      "24315": 0.2
+    },
+    "image": "imt-Moonsedge_Crypt-1673678727.png",
+    "image_coords": [
+      99,
+      340,
+      145,
+      390
+    ],
+    "tags": [
+      "white hook mushroom",
+      "ironfern root",
+      "bolmara lichen",
+      "wingstem root",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11"
+    ],
+    "uid": [
+      4577228
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "room": {
+    "id": 4261,
+    "title": [
+      "[The Slope, Forest Trail]"
+    ],
+    "description": [
+      "Gnarled tree branches seem to grasp lower in a vain attempt to reach the trail.  The trees themselves seem to thicken, reaching ever higher in an effort to reach the sky.  The brush on the forest floor impedes any sight beyond the next turn in the trail.",
+      "Gnarled tree branches seem to grasp lower in a vain attempt to reach the trail.  The trees themselves seem to thicken, reaching ever higher in an effort to reach the sun.  The brush on the forest floor impedes any sight beyond the next turn in the trail."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Slope",
+    "wayto": {
+      "4260": "west",
+      "4262": "north"
+    },
+    "timeto": {
+      "4260": 0.2,
+      "4262": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1253,
+      190,
+      1263,
+      200
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "bunch of wild grapes",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:black bear",
+      "creature:great boar",
+      "creature:hill troll",
+      "creature:manticore",
+      "creature:war troll",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "fragrant white lily",
+      "genkew mushroom",
+      "ginger root",
+      "golden buttercup",
+      "handful of elderberries",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some haphip root",
+      "some murkweed",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of burdock",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "walnuts",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      395014
+    ]
+  }
+}

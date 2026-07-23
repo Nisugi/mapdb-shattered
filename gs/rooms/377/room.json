@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 377,
+    "title": [
+      "[Wehnimer's, Garden Close]"
+    ],
+    "description": [
+      "A winding path leads to a small house with a pleasant garden.  The sheltering curve of the town wall and the gently invigorating breeze off the river make this a restful spot to linger."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "328": "north",
+      "382": "go path"
+    },
+    "timeto": {
+      "328": 0.2,
+      "382": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1273,
+      792,
+      1309,
+      828
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7096
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23908,
+    "title": [
+      "[Moonsedge Castle, Entrance]"
+    ],
+    "description": [
+      "Vaulting grey stone doors mark the entrance of the castle.  Panels on each depict a briar sprig and rising moon, though the images are difficult to pick out on the dark surfaces.  Two colossal grotesques stand on plinths to either side of the entryway, their horned heads bent as if in reverence and their wings folded.  One's mouth is carved in an unsavory smirk."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23907": "go doors",
+      "23934": "southwest"
+    },
+    "timeto": {
+      "23907": 0.2,
+      "23934": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      1045,
+      767,
+      1070,
+      788
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577123
+    ]
+  }
+}

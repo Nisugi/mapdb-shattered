@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 23593,
+    "title": [
+      "[Endeltime Estates, Stone Drive]"
+    ],
+    "description": [
+      "A vine-choked stone villa stands beneath the imposing silhouettes of twin trees, the bower beneath littered with small skeletons semi-buried beneath the rising weeds.  A carved marble pedestal displayed before the home is filled with a thick black liquid, the ichor spilling down onto the cobbled ground."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west"
+    ],
+    "wayto": {
+      "23592": "west",
+      "23594": "east",
+      "23597": "southwest"
+    },
+    "timeto": {
+      "23592": 0.2,
+      "23594": 0.2,
+      "23597": 0.2
+    },
+    "uid": [
+      8086022
+    ]
+  }
+}

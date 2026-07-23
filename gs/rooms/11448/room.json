@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 11448,
+    "title": [
+      "[Tempest River, Bay Mouth]"
+    ],
+    "description": [
+      "The slow-moving swells of the bay disguise the swift currents that make it impossible to move to the west.  A tall, sheer cliff rises from the water, forming a steep wall to the east and northeast.  Clumps of scrub brush cling tenaciously to the sides of the cliff.  The water is deep, but clear enough that the sandy bottom is visible below."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, northwest"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11437": ";e if checkspell(112) then move 'east' else move 'swim east' end; waitrt?",
+      "11438": ";e if checkspell(112) then move 'north' else move 'swim north' end; waitrt?",
+      "11447": ";e if checkspell(112) then move 'northwest' else move 'swim northwest' end; waitrt?",
+      "11449": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?"
+    },
+    "timeto": {
+      "11437": 2.0,
+      "11438": 2.0,
+      "11447": 2.0,
+      "11449": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      729,
+      1314,
+      739,
+      1324
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304015
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 8536,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "Tufts of dead grass poke up through the deep mud and provide you with a convenient, though slow, means of crossing the black waters of the swamp.  Unseen bubbling and splashing can be heard off in the mist, but who or what is causing it is veiled in the oppressive grey of the thick air."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8535": ";e move 'south'; waitrt?",
+      "8537": ";e move 'west'; waitrt?"
+    },
+    "timeto": {
+      "8535": 5.0,
+      "8537": 5.0
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      928,
+      651,
+      938,
+      661
+    ],
+    "tags": [
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "pink passionflower",
+      "purple passionflower",
+      "red passionflower",
+      "some aloeas stem",
+      "some bur-clover root",
+      "some reeds",
+      "some talneo root",
+      "stalk of cattail",
+      "water chestnut",
+      "withered black mushroom"
+    ]
+  }
+}

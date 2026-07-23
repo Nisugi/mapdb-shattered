@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22887,
+    "title": [
+      "[Ember Ridge, Cider House]"
+    ],
+    "description": [
+      "Rough timber walls form the interior of this simple A-frame cabin.  Aromatic cedar competes with the sweet scents of simmering apples and spices in the enclosed space.  A plank counter holds baskets of apples in dozens of varieties.  Dry leaves crunch underfoot, mingling with a smattering of spilled spices across the otherwise smooth wooden floorboards and congregating around the base of a gnomish clockwork cider press."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22871": "out"
+    },
+    "timeto": {
+      "22871": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083209
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14848,
+    "title": [
+      "[A Peaceful Garden]"
+    ],
+    "description": [
+      "The grass in this garden is tall and full, occasionally trodden at the edges of the path.  Wildflowers grow in several places amidst the grass and you even see a single cherry tree growing next to the fence.  Moonlight adds silvery highlights to the water spraying from the intricately carved marble fountain.",
+      "The grass in this garden is tall and full, occasionally trodden at the edges of the path.  Wildflowers grow in several places amidst the grass and you even see a single cherry tree growing next to the fence.  Sunlight sparkles brilliantly upon the water spraying from the intricately carved marble fountain."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14847": "west",
+      "14849": "south"
+    },
+    "timeto": {
+      "14847": 0.2,
+      "14849": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      627,
+      521,
+      652,
+      544
+    ],
+    "uid": [
+      101014
+    ]
+  }
+}

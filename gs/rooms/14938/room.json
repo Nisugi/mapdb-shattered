@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14938,
+    "title": [
+      "[Peaceful Meadow, Creek]"
+    ],
+    "description": [
+      "Scampering quickly across the meadow, a sleek cinnamon-colored rabbit rushes towards a thicket.  Several small boulders, perfectly sized to sit on and relax on a sunny afternoon, are scattered about the meadow.  The soothing sound of creek water rushing over a bed of pebbles wafts through the air."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14937": "west",
+      "14939": "east"
+    },
+    "timeto": {
+      "14937": 0.2,
+      "14939": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      567,
+      136,
+      591,
+      161
+    ],
+    "uid": [
+      101167
+    ]
+  }
+}

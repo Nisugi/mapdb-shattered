@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 412,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "The jagged shoreline of the bay becomes more evident here along the path as the cool waters of the Bay rush up almost to your feet."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "411": "southwest",
+      "413": "east",
+      "20857": "go trail"
+    },
+    "timeto": {
+      "411": 0.2,
+      "413": 0.2,
+      "20857": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      710,
+      223,
+      720,
+      233
+    ],
+    "tags": [
+      "creature:kobold",
+      "creature:rolton",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some sovyn clove",
+      "strand of seaweed",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      9002
+    ]
+  }
+}

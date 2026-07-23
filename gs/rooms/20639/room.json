@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20639,
+    "title": [
+      "[Bundle Up, Entry]"
+    ],
+    "description": [
+      "Cozy rather than small, this space is spotlessly clean and tidy.  Alternating strips of wood and copper set in a framework of brass make up the walls, each one regimentally precise in their placement.  A brass-framed wooden door, its surface sanded smooth, leads into a back room."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20638": "out",
+      "21268": "go door"
+    },
+    "timeto": {
+      "20638": 0.2,
+      "21268": 0.2
+    },
+    "uid": [
+      8212642
+    ]
+  }
+}

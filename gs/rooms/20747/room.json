@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20747,
+    "title": [
+      "[Windfellow's Retreat, Ledge]"
+    ],
+    "description": [
+      "Looming before you is a massive black stone structure, its upper reaches partially obscured by the swirling mist.  The structure appears to be some sort of a keep or possibly a small castle.  The stones forming it are irregularly sized but uniformly black.  Arrow slits dot the walls, and the crenellations at their apex are littered with a variety of fearsome-looking gargoyles.  Squarely in front of the rope bridge are two massive wooden doors."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20746": "go bridge",
+      "20748": "go doors"
+    },
+    "timeto": {
+      "20746": 0.2,
+      "20748": 0.2
+    }
+  }
+}

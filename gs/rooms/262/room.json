@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 262,
+    "title": [
+      "[Wehnimer's, Valeria St.]"
+    ],
+    "description": [
+      "The footsteps of a few passing wayfarers and townspeople echo on the cobbled pavement between the rows of two-story wooden houses that flank the lane.  The street is quieter and darker here, blocks away from the busy square to the west.",
+      "The footsteps of passing wayfarers and townspeople echo on the cobbled pavement between the rows of two-story wooden houses that flank the lane.  The street seems a bit less congested here, blocks away from the busy square to the west."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "261": "south",
+      "263": "east",
+      "278": "west",
+      "3724": "go house"
+    },
+    "timeto": {
+      "261": 0.2,
+      "263": 0.2,
+      "278": 0.2,
+      "3724": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      586,
+      350,
+      621,
+      387
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7053
+    ]
+  }
+}

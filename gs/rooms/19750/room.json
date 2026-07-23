@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19750,
+    "title": [
+      "[Zephyr Hall, Gecko Room]"
+    ],
+    "description": [
+      "This spacious room is dominated by several oak-framed divans covered in quilted sepia suede.  Two overstuffed chairs flank a heavy, brass-studded side table under a panoramic curtained window.  The pale yellow walls are painted in a pattern of ochre-colored geckos climbing towards the ceiling, interrupted to the south by a wide oak door.  One delicate gold chandelier hangs from the intersection of two beams of oak underneath exposed rafters."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19748": "go door"
+    },
+    "timeto": {
+      "19748": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1355,
+      739,
+      1477,
+      794
+    ],
+    "uid": [
+      4002121
+    ]
+  }
+}

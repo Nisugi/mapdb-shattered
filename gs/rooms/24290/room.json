@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24290,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "Several strands of gossamer sway on the cool air currents near the edge of the rim, gleaming like spun glass.  Mineral deposits have formed waxy, spiraling columns that connect the overhanging ceiling with the uneven floor, framing glimpses of the monstrous crystal and bizarre plaza below as if they were images in a gallery.  Hot gusts of moisture-laden air churn up from the grotto below, laden with a sharp stink of vinegar."
+    ],
+    "paths": [
+      "Obvious exits: north, south, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24291": "southwest",
+      "24301": "south",
+      "24286": "north"
+    },
+    "timeto": {
+      "24291": 0.2,
+      "24301": 0.2,
+      "24286": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      936,
+      773,
+      968,
+      804
+    ],
+    "uid": [
+      13041211
+    ]
+  }
+}

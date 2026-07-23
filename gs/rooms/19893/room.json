@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 19893,
+    "title": [
+      "[Sorcerer's Isle, Shore]"
+    ],
+    "description": [
+      "Wavelets from the river lap incessantly against the pebbly beach created by an outwash of a small creek flowing in from the heart of the island.  A pair of large pine trees frame the beach, their ancient roots clinging to the eroding soil like gnarled fingers.  The creek-bed wends its way to the river through a dense thicket of reeds to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "19889": "southwest",
+      "23304": ";e fput 'go river'; move 'go river'"
+    },
+    "timeto": {
+      "19889": 0.2,
+      "23304": 30.0
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1239,
+      286,
+      1267,
+      311
+    ],
+    "tags": [
+      "aloeas stem",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "some aloeas stem",
+      "some orchil lichen",
+      "stalk of cattail",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wood violet"
+    ],
+    "uid": [
+      14202001
+    ]
+  }
+}

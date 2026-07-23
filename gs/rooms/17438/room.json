@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 17438,
+    "title": [
+      "[Jirkirl's Hilltop, Gathering]"
+    ],
+    "description": [
+      "Several rows of beribboned benches rest on an immaculately manicured lawn.  Running through the center of the gathering area, a small aisle leads up to a dais, which stands four steps high.  The stage is neatly tucked between towering beech trees that have colorful streamers tied to some of the lower branches.  Dark blue and thick, a swathe of fabric draped over the podium on the platform has a single star on its center embroidered in shimmering white thread.  In the distance, tiny pine trees dot the snow-capped mountains."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "17439": "west",
+      "17445": "south",
+      "17448": "east",
+      "17451": "north"
+    },
+    "timeto": {
+      "17439": 0.2,
+      "17445": 0.2,
+      "17448": 0.2,
+      "17451": 0.2
+    },
+    "image": "highman_games-1265497377.png",
+    "image_coords": [
+      414,
+      324,
+      462,
+      372
+    ]
+  }
+}

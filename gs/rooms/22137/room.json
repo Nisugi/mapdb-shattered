@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22137,
+    "title": [
+      "[Angargreft, Burrow]"
+    ],
+    "description": [
+      "Strings of slimy silk twine down pillars that are so pitted with corrosion that they struggle to support the weight of the stone blocks above.  Icy wind whistles through chinks in the walls, making the silken threads whip and dance.  There is a musky, alien odor in the air that the constant onslaught of gelid air cannot entirely dispel."
+    ],
+    "paths": [
+      "Obvious exits: north, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22136": "northwest",
+      "22138": "north"
+    },
+    "timeto": {
+      "22136": 0.2,
+      "22138": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      821,
+      347,
+      836,
+      362
+    ],
+    "uid": [
+      7503489
+    ]
+  }
+}

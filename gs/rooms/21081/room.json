@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21081,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "A short distance from the village square, the trees are thicker and the houses sparse.  A low and sturdy building constructed of rough-hewn oak logs sits on one side of the lane, facing a large warehouse on the other.  A line of carts, stacked high with petrified wood, stretches past an empty grain bin and silo."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21072": "northwest",
+      "21082": "go building",
+      "21084": "east"
+    },
+    "timeto": {
+      "21072": 0.2,
+      "21082": 0.2,
+      "21084": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      767,
+      901,
+      783,
+      916
+    ]
+  }
+}

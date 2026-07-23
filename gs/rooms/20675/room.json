@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20675,
+    "title": [
+      "[Duskruin Arena, Dungeon]"
+    ],
+    "description": [
+      "Shackles and chains hang from the walls, with soiled mounds of straw heaped into the corners.  The air hangs thick with the scent of mildew and rot, with only a few lanterns hanging from the walls providing very dim lighting amid the stalls.  Some of the areas are sectioned off creating individual cells, presumably for the more dangerous denizens kept here."
+    ],
+    "paths": [
+      "Obvious exits: north, up"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20673": "up",
+      "20709": "north"
+    },
+    "timeto": {
+      "20673": 0.2,
+      "20709": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1554,
+      479,
+      1563,
+      486
+    ],
+    "uid": [
+      8213018
+    ]
+  }
+}

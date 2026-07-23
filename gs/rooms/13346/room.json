@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 13346,
+    "title": [
+      "[Ta'Illistim, Sylvar Pointe]"
+    ],
+    "description": [
+      "The carefully tended garden is ensconced in a small hollow near the cliff's edge.  Through small crevices and in the low bowl of the hollow itself, a myriad of flowering plants tumble over one another in their haste to garner sunlight and water.  A small trail leads to the edge of the precipice.",
+      "The carefully tended garden is ensconced in a small hollow near the cliff's edge.  Through small crevices and in the low bowl of the hollow itself, a myriad of flowering plants tumble over one another in their haste to garner sunlight and water.  A small trail, barely visible in the moonlight, leads to the edge of the precipice."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13345": "northwest",
+      "13347": "go trail"
+    },
+    "timeto": {
+      "13345": 0.2,
+      "13347": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1413,
+      120,
+      1435,
+      142
+    ],
+    "tags": [
+      "handful of raspberries",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some haphip root",
+      "some sovyn clove",
+      "some thyme",
+      "sprig of foxglove"
+    ],
+    "uid": [
+      13100069
+    ]
+  }
+}

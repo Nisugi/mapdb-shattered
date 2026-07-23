@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24449,
+    "title": [
+      "[Giant's Ridge, Crown View]"
+    ],
+    "description": [
+      "Bestowed upon the area from the summit's mighty reign, a foreboding shadow looms over the entire area beyond the dimmed lighting caused by the snuffed-out moon.  A severe drop in temperature beneath the cover of darkness is uncomfortably noticeable, especially since miniscule ice crystals appear to form along the wall of the mountainside before being washed away by a strong rain-filled gust."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24448": "west",
+      "24450": "northeast"
+    },
+    "timeto": {
+      "24448": 0.2,
+      "24450": 0.2
+    },
+    "uid": [
+      13150215
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 7472,
+    "title": [
+      "[Dark Grotto, Cavern]"
+    ],
+    "description": [
+      "A broad ledge runs all the way around the edge of this cavern, circling a huge pit at the center.  The ledge is smooth and even, with plenty of room for you to walk around."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7471": ";e fput 'kneel' unless kneeling? or (Char.race =~ /Dwarf|Halfling|Gnome/); move 'southwest'",
+      "7473": "climb pit"
+    },
+    "timeto": {
+      "7471": 0.2,
+      "7473": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      943,
+      934,
+      953,
+      944
+    ],
+    "tags": [
+      "magru",
+      "some glowing green lichen"
+    ],
+    "uid": [
+      94015
+    ]
+  }
+}

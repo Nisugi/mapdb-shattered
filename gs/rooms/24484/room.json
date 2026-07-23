@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24484,
+    "title": [
+      "[Titan's Crown, Thunder Hall]"
+    ],
+    "description": [
+      "The exposed natural layers of the uneven cliff face make up the back wall and transition seamlessly into the constructed ones.  Centered in the room's sunken floor, a huge stone table runs nearly the entire length of the great hall."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24483": "out",
+      "24488": "west",
+      "24489": "east"
+    },
+    "timeto": {
+      "24483": 0.2,
+      "24488": 0.2,
+      "24489": 0.2
+    },
+    "uid": [
+      13150421
+    ]
+  }
+}

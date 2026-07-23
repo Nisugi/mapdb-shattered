@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19221,
+    "title": [
+      "[Feywrot Mire, Eastern Walkway]"
+    ],
+    "description": [
+      "Splintered planks of cedar allow precarious travel over the dark waters flowly sluggishly beneath the raised pilings.  Some vegetation threatens to claim its own foothold here, with prolific swamp ferns poking up from below.  Leading further out across the waters, the walkway continues to the east."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19220": "west",
+      "19251": "east"
+    },
+    "timeto": {
+      "19220": 0.2,
+      "19251": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1096,
+      384,
+      1139,
+      418
+    ]
+  }
+}

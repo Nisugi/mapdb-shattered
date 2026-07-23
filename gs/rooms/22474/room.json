@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22474,
+    "title": [
+      "[Locksmehr River, Encampment]"
+    ],
+    "description": [
+      "Clusters of grass and boulders dominate the edge of the river where a muddy track provides egress in and out of a small encampment.  Beyond the track, exposed sinew stitching decorates the hide-covered exteriors of a domed tent built against the tangled shrubs.  A wrought iron basket filled with oiled rags and logs rests a safe distance from the tent, shrubs, and trail."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22473": "west",
+      "22475": "southeast"
+    },
+    "timeto": {
+      "22473": 0.2,
+      "22475": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      240,
+      1042,
+      270,
+      1071
+    ],
+    "uid": [
+      8214733
+    ]
+  }
+}

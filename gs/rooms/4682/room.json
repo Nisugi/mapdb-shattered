@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 4682,
+    "title": [
+      "[Cysaegir, Cave]"
+    ],
+    "description": [
+      "A dozen or so torches line the walls of the cave, which probably aids in keeping these walls dry.  Small square marble tiles decorate the surface of an open wood-framed doorway.  Along the back of the cave, broken crates and barrels are piled almost to the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the village of Cysaegir",
+    "wayto": {
+      "4680": "climb tunnel",
+      "4683": "go doorway",
+      "9669": "go opening"
+    },
+    "timeto": {
+      "4680": 0.2,
+      "4683": 0.2,
+      "9669": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      289,
+      820,
+      313,
+      844
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14050021
+    ]
+  }
+}

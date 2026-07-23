@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 11412,
+    "title": [
+      "[Hidden Vale, Slopes]"
+    ],
+    "description": [
+      "The lower slope of the vale drops off into a small but unpassably deep ravine to the northwest.  A line of trees extends to the east, and the grassy mountain slopes rise steeply to the south."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, southwest"
+    ],
+    "location": "the Hidden Vale",
+    "wayto": {
+      "11409": "southeast",
+      "11411": "east",
+      "11413": "southwest"
+    },
+    "timeto": {
+      "11409": 0.2,
+      "11411": 0.2,
+      "11413": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      814,
+      1194,
+      824,
+      1204
+    ],
+    "tags": [
+      "blue passionflower",
+      "creature:cave troll",
+      "creature:hill troll",
+      "creature:mountain troll",
+      "some murkweed",
+      "white passionflower",
+      "yellow passionflower"
+    ],
+    "uid": [
+      36010
+    ]
+  }
+}

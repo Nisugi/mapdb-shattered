@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8127,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "The cavern slopes up steeply, though cracks and dips in the speckled granite make it fairly easy to climb.  A tiny stream of water runs down along the side, but the ground is mostly dry underfoot."
+    ],
+    "paths": [
+      "Obvious exits: southeast, up"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8125": "up",
+      "8128": "southeast"
+    },
+    "timeto": {
+      "8125": 0.2,
+      "8128": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1122,
+      669,
+      1132,
+      679
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003024
+    ]
+  }
+}

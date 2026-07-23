@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23575,
+    "title": [
+      "[Endeltime Estates, Rusted Ends]"
+    ],
+    "description": [
+      "A solitary tree stands before a row of houses left in shambles, the naked branch hanging a frayed rope swing stained in blackish ichor.  Piles of musty leaves litter the trunk of the tree, the remains of a broken toy solider peeking out beneath the decaying foliage."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23574": "west",
+      "23576": "east"
+    },
+    "timeto": {
+      "23574": 0.2,
+      "23576": 0.2
+    },
+    "uid": [
+      8086004
+    ]
+  }
+}

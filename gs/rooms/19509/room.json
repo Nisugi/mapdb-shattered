@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19509,
+    "title": [
+      "[Feymist Cemetery, Creek]"
+    ],
+    "description": [
+      "A small creek runs through the area, leaving banks of muck that have collected over the years. Various bits of debris and rubble fill the banks.  Two wooden gravemarkers have rotted completely, one of which has collapsed into the running water.  Under the surface of the channel rests a footstone."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19507": "southeast",
+      "19510": "northwest"
+    },
+    "timeto": {
+      "19507": 0.2,
+      "19510": 0.2
+    }
+  }
+}

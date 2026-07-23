@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 1211,
+    "title": [
+      "[Upper Trollfang, Winding Trees]"
+    ],
+    "description": [
+      "The icy peak of Glatoph looms in the skyline to the north bringing to mind visions of frozen peril.  Fortunately, the path skirts its way around the base of the mountain, keeping a clear and relatively safe distance from more dangerous terrain.  You notice a patch of some unidentifiable grey moss growing along the northern base of trees."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1210": "southwest",
+      "1212": "east"
+    },
+    "timeto": {
+      "1210": 0.2,
+      "1212": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      734,
+      950,
+      744,
+      960
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:tree spirit",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some ephlox moss",
+      "some tree bark",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      2123002
+    ]
+  }
+}

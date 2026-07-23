@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21797,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "The sheer absence of light makes traversing this enclosed tunnel tricky for even the most experienced hunters.  While feeling along the walls could aid in navigation, the coating of mucilaginous slime may dissuade the squeamish from relying upon that method.  Echoes from nearby chambers provide intermittant distractions from the darkness."
+    ],
+    "paths": [
+      "Obvious exits: northwest, up"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21795": "up",
+      "21805": "northwest"
+    },
+    "timeto": {
+      "21795": 0.2,
+      "21805": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      232,
+      184,
+      244,
+      198
+    ],
+    "uid": [
+      7131010
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 14045,
+    "title": [
+      "[Castle Varunar, Outer Ward]"
+    ],
+    "description": [
+      "Bundles and stacks of straw are scattered about the area making footing uncertain at best.  Most of the piles leaning against the wall are rotted with age, their shape held together more by habit than the frayed cord securing them.  Oddly, a few of the hay stacks seem almost fresh from the fields outside the castle gates."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14044": "east",
+      "14046": "west"
+    },
+    "timeto": {
+      "14044": 0.2,
+      "14046": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      570,
+      40,
+      580,
+      50
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:roa'ter",
+      "creature:rotting corpse",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750020
+    ]
+  }
+}

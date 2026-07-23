@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 9684,
+    "title": [
+      "[Morvaeyn's Armory]"
+    ],
+    "description": [
+      "Despite the banner reading, \"Morvaeyn's Armory\" on the far wall, there is no actual armor on display in this shop.  Instead, the chiseled stone-block walls feature a panoramic showcase of the wares, rendered in vivid paints.  Hanging above each painting, a large sign boasts the benefits and values of the individual armament."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Cysaegir",
+    "wayto": {
+      "4662": "out"
+    },
+    "timeto": {
+      "4662": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      701,
+      521,
+      726,
+      544
+    ],
+    "tags": [
+      "armorshop",
+      "no forageables"
+    ],
+    "uid": [
+      14051002
+    ]
+  }
+}

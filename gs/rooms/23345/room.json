@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23345,
+    "title": [
+      "[A Dusty Storeroom]"
+    ],
+    "description": [
+      "A jumbled collection of junk and treasure clutters the room.  Dusty, unframed paintings are propped against tables piled high with delicate vases, silver platters, golden candlesticks.  The corners are jammed with a collection of mismatched shields and weapons.  A life-sized stuffed rolton is posed as if about to charge."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "23344": "northwest"
+    },
+    "timeto": {
+      "23344": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      397,
+      785,
+      434,
+      821
+    ],
+    "uid": [
+      264038
+    ]
+  }
+}

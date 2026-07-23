@@ -1,0 +1,96 @@
+{
+  "room": {
+    "id": 11541,
+    "title": [
+      "[Maelstrom Bay, Headland]"
+    ],
+    "description": [
+      "A path follows the curve of the steep headland.  A narrow trail leads north into the thick grasses of the moor.  A ship, stark in the moonlit sky, lies careened on the dark, stony beach of the inlet below.  The sound of the waves is barely audible over the rush of the wind through the tall grasses.",
+      "A path follows the curve of the steep headland.  A narrow trail leads north into the thick grasses of the moor.  A ship lies careened on the dark, stony beach of the inlet below.  The sound of the waves is barely audible over the rush of the wind through the tall grasses."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest, northwest, down"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11540": "north",
+      "11542": "southwest",
+      "11554": "northwest",
+      "11555": "down"
+    },
+    "timeto": {
+      "11540": 0.2,
+      "11542": 0.2,
+      "11554": 0.2,
+      "11555": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      432,
+      708,
+      442,
+      718
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:moor eagle",
+      "creature:moor hound",
+      "creature:moor witch",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "fragrant white lily",
+      "fresh cilantro",
+      "fresh lemongrass",
+      "fuzzy peach",
+      "genkew mushroom",
+      "green pear",
+      "handful of huckleberries",
+      "huckleberries",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murkweed",
+      "oak twig",
+      "rose-marrow root",
+      "slender twig",
+      "small dandelion",
+      "soft white mushroom",
+      "some ambrominas leaf",
+      "some tree bark",
+      "some wiregrass",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of rosemary",
+      "sprig of thanot",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of celery",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      420003
+    ]
+  }
+}

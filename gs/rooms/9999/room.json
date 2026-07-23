@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 9999,
+    "title": [
+      "[Yegharren Valley, Ravine Ledge]"
+    ],
+    "description": [
+      "Loose clods of dirt and shards of bone litter the ledge beneath a huge nest, which adheres precariously to a niche just above on the ravine wall.  The ledge narrows to the east, curving under a sharp overhang in the wall, but appears to be wide enough to pass."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9998": "down",
+      "10000": "go nest",
+      "10001": "east"
+    },
+    "timeto": {
+      "9998": 0.2,
+      "10000": 0.2,
+      "10001": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1270,
+      745,
+      1280,
+      755
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "some wild sage",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13036116
+    ]
+  }
+}

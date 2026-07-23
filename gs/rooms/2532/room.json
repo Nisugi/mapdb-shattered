@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 2532,
+    "title": [
+      "[Snowy Plains, White Ice Lake]"
+    ],
+    "description": [
+      "There is nothing here but the blinding whiteness of the ice and snow--and the incessant wind.  Only careful concentration keeps your plodding feet on the almost nonexistent trail.  The prospect of straying out upon the frozen lake or into the barren wilderness strikes fear into many a soul!"
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2531": "east",
+      "2533": "west"
+    },
+    "timeto": {
+      "2531": 0.2,
+      "2533": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      905,
+      590,
+      915,
+      600
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "creature:ghost wolf",
+      "frostweed",
+      "ironfern root",
+      "murdroot",
+      "some arctic moss",
+      "some frostweed",
+      "some talneo root",
+      "talneo root",
+      "wavepetal blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4044105
+    ]
+  }
+}

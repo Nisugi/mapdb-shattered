@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20040,
+    "title": [
+      "[Circle of Trees, Platform Level]"
+    ],
+    "description": [
+      "Wide branches of a beech tree support this sturdy wooden platform.  The only passage away from this area is a woven ladder of natural fibers that hangs down toward the ground far below and a single rope bridge that stretches to a platform to the southwest.  No bridge connects to the nearest platform to the north, though the span seems small enough to jump.  A small gourd attached to the tree collects rain water, and a steady dripping cadence is generated from the water that overflows."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20036": "southwest",
+      "20041": "go ladder",
+      "20042": "go knothole",
+      "20043": "go aperture",
+      "20044": "go hole"
+    },
+    "timeto": {
+      "20036": 0.2,
+      "20041": 0.2,
+      "20042": 0.2,
+      "20043": 0.2,
+      "20044": 0.2
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23324,
+    "title": [
+      "[Sewage Drain]"
+    ],
+    "description": [
+      "Brackish water covers most of the floor, its surface dark and oily.  There is movement on either side of the channel, but in this darkness it is impossible to see anything more than vague shapes."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "18349": "south",
+      "23325": "north"
+    },
+    "timeto": {
+      "18349": 0.2,
+      "23325": 0.2
+    },
+    "image": "en-vaalor-rogue-guild.png",
+    "image_coords": [
+      1015,
+      1051,
+      1055,
+      1092
+    ],
+    "uid": [
+      267103
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 6493,
+    "title": [
+      "[Monastery, Chapel]"
+    ],
+    "description": [
+      "Colorful tiles form a mosaic on the floor of this small chapel.  There are no benches or pews, but there is a low kneeling rail at the west end of the room, separating the main chapel area from the altar to the west."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6489": "southeast",
+      "6494": "northeast",
+      "6497": "west"
+    },
+    "timeto": {
+      "6489": 0.2,
+      "6494": 0.2,
+      "6497": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      228,
+      979,
+      238,
+      989
+    ],
+    "tags": [
+      "creature:ki-lin",
+      "creature:monastic lich",
+      "creature:spectral monk"
+    ],
+    "uid": [
+      95162
+    ]
+  }
+}

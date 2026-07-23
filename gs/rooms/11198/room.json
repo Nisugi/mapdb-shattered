@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11198,
+    "title": [
+      "[Garrison, Hallway]"
+    ],
+    "description": [
+      "On the wall hangs the upper torso of a skeleton.  Below it, a dark stain cascades down the wall to form a dry rust-colored pool on the stone floor.  The walls, and even the ceiling, are deeply gouged and pitted."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "5416": "south",
+      "5441": "north",
+      "5687": "west",
+      "11197": "east"
+    },
+    "timeto": {
+      "5416": 0.2,
+      "5441": 0.2,
+      "5687": 0.2,
+      "11197": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      516,
+      56,
+      526,
+      66
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "no forageables"
+    ],
+    "uid": [
+      2100052
+    ]
+  }
+}

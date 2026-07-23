@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20947,
+    "title": [
+      "[Delirium Manor, Nursery]"
+    ],
+    "description": [
+      "Beneath the eastern windows rests a yellow lace-ruffled cradle lined with soft and colorful fabrics.  A cushioned rocking chair carved in maple and teak are placed beside it.  An oval yellow woolen rug provides a soft surface upon which infants and toddlers can comfortably play."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20938": "west",
+      "20949": "north"
+    },
+    "timeto": {
+      "20938": 0.2,
+      "20949": 0.2
+    }
+  }
+}

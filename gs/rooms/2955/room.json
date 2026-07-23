@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 2955,
+    "title": [
+      "[Abbey Gallery]"
+    ],
+    "description": [
+      "Silver light glints off the diamond-shaped panes in the windows running along the southern wall of the long gallery.  Fading paintings, which depict the surrounding lands in the days before the permafrost, cover the opposite wall.",
+      "Silver moonlight glints off the diamond-shaped panes in the windows running along the southern wall of the long gallery.  Fading paintings, which depict the surrounding lands in the days before the permafrost, cover the opposite wall."
+    ],
+    "paths": [
+      "Obvious exits: north, east, down"
+    ],
+    "wayto": {
+      "2954": "down",
+      "2956": "east",
+      "2961": "north"
+    },
+    "timeto": {
+      "2954": 0.2,
+      "2956": 0.2,
+      "2961": 0.2
+    }
+  }
+}

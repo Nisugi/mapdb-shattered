@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 2301,
+    "title": [
+      "[Icemule Trace, North Road]"
+    ],
+    "description": [
+      "Crowds of people bustle up this road, on their way to one place or another.  Several groups of warriors stride to the north, clad in warm furs and mufflers, while others in cassocks and robes walk more slowly, making signs of blessing at expectant women and small children."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2300": "south",
+      "2303": "east",
+      "2369": "west",
+      "3305": "north"
+    },
+    "timeto": {
+      "2300": 0.2,
+      "2303": 0.2,
+      "2369": 0.2,
+      "3305": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      582,
+      698,
+      618,
+      734
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042022
+    ]
+  }
+}

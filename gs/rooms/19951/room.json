@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19951,
+    "title": [
+      "[Walk of the Unliving, Friezes]"
+    ],
+    "description": [
+      "Looming friezes of men and women with heavily scaled faces stare down from the high walls.  They are accompanied by writhing creatures of grey countenance and bent posture, portrayed with horrible eyes of flashing gemstone.  The walls curve overhead to form an arched ceiling, luminous soulstones suspended from swinging chains at the zenith providing the only sickly light along the walkway."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19950": "go archway",
+      "19955": "north"
+    },
+    "timeto": {
+      "19950": 0.2,
+      "19955": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      165,
+      120,
+      177,
+      131
+    ]
+  }
+}

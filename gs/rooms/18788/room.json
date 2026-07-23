@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 18788,
+    "title": [
+      "[New Look, Eye Enhancements]"
+    ],
+    "description": [
+      "Lancets, needles, razors, and scalpels have been laid out in tidy arrays atop a narrow chest of drawers.  A solid oak chair fitted with many leather straps is pushed up against the flimsy wooden screen.  The sole nod to cleanliness appears to be a bowl of wine used to soak the instruments between uses."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "18787": "go screen",
+      "18789": "west",
+      "18792": "east"
+    },
+    "timeto": {
+      "18787": 0.2,
+      "18789": 0.2,
+      "18792": 0.2
+    },
+    "image_coords": [
+      548,
+      596,
+      564,
+      612
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      9006446
+    ]
+  }
+}

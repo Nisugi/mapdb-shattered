@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19982,
+    "title": [
+      "[Sea of Fire, Beneath the Hammer]"
+    ],
+    "description": [
+      "Sands laze shiftlessly beneath a great tower of rock, which is a shape of blacker darkness against the starlit sky.  Colored variegations sweep across the rock spire's face from its base to its wider peak, bruised suggestions of purple and red leavening the tenebrous beige of the stone.  The inverted taper of the spire lends it the appearance of a great hammer that might come swinging down at any vindictive moment.",
+      "Sands laze shiftlessly beneath the shadow of a great tower of rock, stark and stern against the daylit sky.  Colorful variegations sweep across the rock spire's face from its base to its wider peak, lurid purples and flashfire reds swirling through the duller beige of the stone.  The inverted taper of the spire lends it the appearance of a great hammer that might come swinging down at any vindictive moment."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19912": "east",
+      "19981": "north"
+    },
+    "timeto": {
+      "19912": 0.2,
+      "19981": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      561,
+      482,
+      575,
+      494
+    ]
+  }
+}

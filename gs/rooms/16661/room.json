@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16661,
+    "title": [
+      "[Musette's Outfitting]"
+    ],
+    "description": [
+      "Enclosed by thin seaweed-covered walls, the shop features a braided seagrass rug in the center of its sand floor.  A tattered pirate flag hangs under the silk ceiling.  Right near the front is a splintered cargo crate and a warped treasure chest."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "16561": "west"
+    },
+    "timeto": {
+      "16561": 0.2
+    }
+  }
+}

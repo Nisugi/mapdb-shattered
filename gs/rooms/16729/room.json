@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 16729,
+    "title": [
+      "[River Rapids]"
+    ],
+    "description": [
+      "Turbulence heaves the water into a nightmarish beast, smashing against the rough rock walls, before rolling over itself in a roaring fury.  It is extremely difficult to maintain balance and equilibrium in the maelstrom, and the strong current threatens to suck you away to a watery demise.  The only refuge lies on the floor of the ravine, either to the the north side or the south side of the river."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "wayto": {
+      "16726": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'swim north side'; waitrt?",
+      "16730": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'swim south side'; waitrt?"
+    },
+    "timeto": {
+      "16726": 10.2,
+      "16730": 10.0
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      377,
+      707,
+      399,
+      728
+    ]
+  }
+}

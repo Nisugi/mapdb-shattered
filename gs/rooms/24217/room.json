@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24217,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "Veins of calcite wind along the wall in shades of dark red, ochre, and mauve, lending a splash of color to the black granite.  Their surfaces are waxy and scored with scratches that suggest efforts to broaden the walls of the tunnelway.  Sinuous and winding, the underground path threads between stalagmites as tall as trees.  The tops of the rock formations are lost in the oppressive darkness."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24200": "southwest",
+      "24215": "north"
+    },
+    "timeto": {
+      "24200": 0.2,
+      "24215": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1699,
+      315,
+      1727,
+      342
+    ],
+    "uid": [
+      13041009
+    ]
+  }
+}

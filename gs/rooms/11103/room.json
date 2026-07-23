@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11103,
+    "title": [
+      "[Krol Ship, Officer's Cabins]"
+    ],
+    "description": [
+      "This cabin is shared by the second and third officers of the ship, and is slightly larger than that of their underlings.  Two beds and a desk are all the furniture that could fit in this cabin."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Sea Caves",
+    "wayto": {
+      "11101": "go door"
+    },
+    "timeto": {
+      "11101": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      4069,
+      1304,
+      4093,
+      1327
+    ],
+    "tags": [
+      "creature:krolvin warrior",
+      "creature:krolvin wayfarer",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      26020
+    ]
+  }
+}

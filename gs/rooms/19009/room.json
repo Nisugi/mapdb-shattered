@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19009,
+    "title": [
+      "[Cavernhold, Smithworks]"
+    ],
+    "description": [
+      "This smithhall is used for smelting and forging base metals and turning ore into items of beauty.  Four forges and two smelting kilns are in the room as well as eight large anvils."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17693": "northwest",
+      "19008": "southeast"
+    },
+    "timeto": {
+      "17693": 0.2,
+      "19008": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      677,
+      837,
+      689,
+      848
+    ]
+  }
+}

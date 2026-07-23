@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8129,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "The surrounding grey granite is veiled by darkness.  A large chunk of pyrite penetrates the veil near the ground, its multi-faceted shine buffed by passing beasts.  The polished golden metal would surely look fitting on anyone with a taste for the gaudy, if only one could find a way to easily remove it."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8128": "northwest",
+      "8130": "east"
+    },
+    "timeto": {
+      "8128": 0.2,
+      "8130": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1174,
+      721,
+      1184,
+      731
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003022
+    ]
+  }
+}

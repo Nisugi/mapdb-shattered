@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 7063,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Assorted rubble--dirt, bones, and other debris--has been dug up from the ground beneath the dungeon, revealing a network of tunnels.  Sections of the tunnel are wide, others narrow and in danger of imminent collapse."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7062": "northeast",
+      "7064": "southwest",
+      "7070": "climb rubble"
+    },
+    "timeto": {
+      "7062": 0.2,
+      "7064": 0.2,
+      "7070": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      242,
+      926,
+      252,
+      936
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42500
+    ]
+  }
+}

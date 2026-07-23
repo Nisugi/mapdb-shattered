@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24206,
+    "title": [
+      "[Czeroth Subterrane, Tunnels]"
+    ],
+    "description": [
+      "Near a bend in the tunnel, the rocky ground is spiderwebbed through with cracks as if it has buckled beneath great pressure or force.  The source of the impact appears to be a shallow burrow occupied by clusters of clear eggs, each roughly the size of a full-grown dwarf.  Within each egg, a large vermiform shape is ensconced, twitching and throbbing.  The unborn worms' movements are illuminated by the glow of clustered ochre crystals sprouting from the walls."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24207": "west",
+      "24205": "southeast"
+    },
+    "timeto": {
+      "24207": 0.2,
+      "24205": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1448,
+      65,
+      1471,
+      91
+    ],
+    "uid": [
+      13041020
+    ]
+  }
+}

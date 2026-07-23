@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22159,
+    "title": [
+      "[The Long Snow, River's Edge]"
+    ],
+    "description": [
+      "The expanse of ice ends.  A frigid flow of water laps sluggishly at the icy shore, having eaten away the permafrost to reveal black earth beneath.  Fog sweeps low over the flowing water, obscuring all but the vaguest details of what awaits on the far shore.  The skeletal silhouettes of trees occasionally claw through the grey blanket where the river is at its narrowest."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21932": "go river",
+      "22158": "south"
+    },
+    "timeto": {
+      "21932": 0.2,
+      "22158": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      701,
+      1338,
+      716,
+      1352
+    ],
+    "tags": [
+      "arctic moss",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503006
+    ]
+  }
+}

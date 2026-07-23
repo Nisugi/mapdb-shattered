@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 18843,
+    "title": [
+      "[Spitfire, Cargo Hold]"
+    ],
+    "description": [
+      "Water barrels, wine barrels, bales of cotton -- all sorts of cargo make up the walls of the aisle.  From supporting timbers spaced at regular intervals, lanterns sway gently in response to the calm waters of the harbor."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18841": "south",
+      "18844": "go hole",
+      "18845": "go wooden door",
+      "18846": "go oak door",
+      "18847": "go iron-banded door",
+      "18848": "northwest"
+    },
+    "timeto": {
+      "18841": 0.2,
+      "18844": 0.2,
+      "18845": 0.2,
+      "18846": 0.2,
+      "18847": 0.2,
+      "18848": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      1360,
+      232,
+      1397,
+      269
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22302,
+    "title": [
+      "[Robes of Resistance]"
+    ],
+    "description": [
+      "Bolts of various fabrics line makeshift shelves along the wagon's walls.  Coat racks displaying outerwear garments in different sizes and colors stand sentry beside a pine-framed papyrus beneath a brass lantern.  An embroidered curtain covering the wagon's entry wavers from an errant breeze."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": false,
+    "wayto": {
+      "22298": "go curtain"
+    },
+    "timeto": {
+      "22298": 0.2
+    },
+    "uid": [
+      8209271
+    ]
+  }
+}

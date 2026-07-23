@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23573,
+    "title": [
+      "[Endeltime Estates, Brass Lane]"
+    ],
+    "description": [
+      "A tall dented brass lantern casts warped images across the crumbling cottages scattered along the hillside, the green-black flame sputtering and hissing as wax bleeds down the pole to pool above the dirt.  Vibrant fireflies blink in and out of viewing as they dart through the broken window panes, exposing a large silhouette looming closer as the insects grow in number."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "23572": "north",
+      "23578": "south"
+    },
+    "timeto": {
+      "23572": 0.2,
+      "23578": 0.2
+    },
+    "uid": [
+      8086002
+    ]
+  }
+}

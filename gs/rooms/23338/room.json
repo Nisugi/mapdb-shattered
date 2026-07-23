@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23338,
+    "title": [
+      "[Narrow Tunnel]"
+    ],
+    "description": [
+      "The tunnel turns slightly here.  The light in this section of the tunnel is dim.  To the northwest is a flickering light.  To the south, a steady natural light."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23336": "northwest",
+      "23339": "south"
+    },
+    "timeto": {
+      "23336": 0.2,
+      "23339": 0.2
+    },
+    "image": "rr-rogue_guild-1305438533.png",
+    "image_coords": [
+      263,
+      575,
+      277,
+      591
+    ],
+    "uid": [
+      263055
+    ]
+  }
+}

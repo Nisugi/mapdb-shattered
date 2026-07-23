@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21372,
+    "title": [
+      "[Dark Cavern, Underground Lake]"
+    ],
+    "description": [
+      "The narrow passageway ends abruptly, the walls stretching out to create a yawning, expansive room.  A large lake spreads through the darkness of the cavern, the sounds of lapping water echoing from the distance belying the true size of the chamber.  A faint mist rises from the glassy surface of the lake, the fluctuating miasma holding the foul scent of rot as it trails along the ground."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "21371": "south",
+      "21373": "touch tile"
+    },
+    "timeto": {
+      "21371": 0.2,
+      "21373": 0.2
+    },
+    "uid": [
+      4900308
+    ]
+  }
+}

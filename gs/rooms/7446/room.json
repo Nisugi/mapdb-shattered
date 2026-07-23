@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 7446,
+    "title": [
+      "[The Broken Lands, Jagged Plain]"
+    ],
+    "description": [
+      "One particularly large boulder sticks straight up in the air like a long, pointed finger.  The cliff that stretches from northwest to southeast is high and sheer, with no apparent way of climbing it.  A dense fog obscures your vision."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7447": ";e move 'north'",
+      "7451": ";e move 'southeast'",
+      "7452": ";e move 'east'",
+      "17319": ";e move 'northeast'"
+    },
+    "timeto": {
+      "7447": 0.2,
+      "7451": 0.2,
+      "7452": 0.2,
+      "17319": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      623,
+      951,
+      633,
+      961
+    ],
+    "tags": [
+      "creature:giant fog beetle",
+      "creature:hooded figure",
+      "large black toadstool",
+      "some blackened moss"
+    ],
+    "uid": [
+      306022
+    ]
+  }
+}

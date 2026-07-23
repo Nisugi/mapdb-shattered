@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 22005,
+    "title": [
+      "[Hinterwilds, Boreal Forest]"
+    ],
+    "description": [
+      "Sprawled in a heap on the ground, empty eye sockets staring up into the unfeeling light of the aurora, is an immense humanoid corpse.  The stiff, icy body is of sufficient size to mostly block the walkway, and the snow around it is tinged a startling red.  Prints, both humanoid and lupine, encircle the corpse, but despite an arm that ends in a jagged stump, the body seems unmolested since death claimed it."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22004": "southeast",
+      "22006": "southwest"
+    },
+    "timeto": {
+      "22004": 0.2,
+      "22006": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      618,
+      840,
+      634,
+      855
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "handful of pinenuts",
+      "ironfern root",
+      "manroot stalk",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503136
+    ]
+  }
+}

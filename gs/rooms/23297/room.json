@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23297,
+    "title": [
+      "[Mistydeep, Ravelin]"
+    ],
+    "description": [
+      "Along this stretch, the roots of several trees lie exposed where soil has been eroded by the river.  In the midst of one such root cluster, a turtle floats serenely, only its head and upper shell exposed.  Further along, a large oak tilts precariously out over the water, clinging desperately to its worn away foundation.  Some enterprising individual has taken advantage of the tree's situation by attaching a rope swing to one of the stouter branches."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, west, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "13966": "swim west",
+      "23296": "swim northwest",
+      "23299": "swim south",
+      "23300": "swim southeast"
+    },
+    "timeto": {
+      "13966": 0.2,
+      "23296": 0.2,
+      "23299": 0.2,
+      "23300": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1163,
+      690,
+      1181,
+      711
+    ],
+    "uid": [
+      14117010
+    ]
+  }
+}

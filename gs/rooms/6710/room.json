@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6710,
+    "title": [
+      "[Ridge Line]"
+    ],
+    "description": [
+      "The ridge continues west and northeast here.  The sound of something skittering across bare rock can just be heard.  The ridge slopes downward to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6709": "west",
+      "6711": "northeast"
+    },
+    "timeto": {
+      "6709": 0.2,
+      "6711": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      252,
+      1239,
+      262,
+      1249
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "creature:mountain snowcat",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      2121012
+    ]
+  }
+}

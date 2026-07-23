@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 4156,
+    "title": [
+      "[Hall of the Dead, Common Crypt]"
+    ],
+    "description": [
+      "More of the unfortunate dead have been packed into the crudely carved wall slots.  Looking at some of the corpses you notice that they dangle from the often shallow openings."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "4152": "north",
+      "4155": "east",
+      "4157": "west"
+    },
+    "timeto": {
+      "4152": 0.2,
+      "4155": 0.2,
+      "4157": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      914,
+      787,
+      924,
+      797
+    ],
+    "tags": [
+      "creature:lesser mummy",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      2138022
+    ]
+  }
+}

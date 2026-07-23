@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11152,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The road opens up here to make room for a large, circular trough.  Though it has apparently been empty for quite some time, you can tell by the even wear on the stone that it once held water.  Off to the northwest, a large wooden barn stands tall but decrepit, its wooden sides rotten from age."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11151": "northwest",
+      "11153": "south"
+    },
+    "timeto": {
+      "11151": 0.2,
+      "11153": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1169,
+      660,
+      1181,
+      672
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton"
+    ],
+    "uid": [
+      2102017
+    ]
+  }
+}

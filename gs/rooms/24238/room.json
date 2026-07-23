@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24238,
+    "title": [
+      "[Kresh Warrens, Chute]"
+    ],
+    "description": [
+      "A sluggish stream of mingled dirty water and fetid, yellowish slime flows from the northeast incline and follows along the tunnel floor as it sinks downward toward a stone chute, inevitably sliding over its lip.  Thick, matted strands of ruddy silk splay across the ceiling above, clinging to the grooved stone, with more of the rubbery excretions drooping down into the chute's slick depths.  Streaks of chalky crust line the passage winding south, bracketing a thin trench lined with old, brown stains."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24239": "go chute",
+      "24236": "south",
+      "24240": "northeast"
+    },
+    "timeto": {
+      "24239": 0.2,
+      "24236": 0.2,
+      "24240": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1140,
+      165,
+      1171,
+      191
+    ],
+    "uid": [
+      13041131
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20147,
+    "title": [
+      "[Cloud Forest, Stairway Falls]"
+    ],
+    "description": [
+      "Lazily etching its way over the ground, a small stream moves over multiple rock ledges resembling a stairway.  Thick ground ferns line the waterway, their long fronds hanging over the bank to gently caress the surface.  Air, thick with moisture, coats the plants with a glossy sheen.  Small purple fruits lay scattered on the ground about the stands of white-barked trees that give ample shade to the area."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20137": "east",
+      "20148": "west",
+      "20160": "northeast"
+    },
+    "timeto": {
+      "20137": 0.2,
+      "20148": 0.2,
+      "20160": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      998,
+      1519,
+      1020,
+      1540
+    ]
+  }
+}

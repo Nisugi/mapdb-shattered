@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22182,
+    "title": [
+      "[Copper Potts' Pies and Sundries]"
+    ],
+    "description": [
+      "Ambient light filters through the large stained-glass windows that dominate the face of the shop, the filtered light chasing red, amber, and copper colors across the knotty pine walls.  Floor-to-ceiling brick and stone ovens line the eastern wall and fill the air with a heavy, warm heat.  Several wrought iron chairs flank small round tables and are pushed far enough back to allow customers ample space to purchase wares at a long and low copper-edged counter."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Widowmaker's Road",
+    "wayto": {
+      "22180": "out"
+    },
+    "timeto": {
+      "22180": 0.2
+    },
+    "uid": [
+      7119093
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19557,
+    "title": [
+      "[Albatross, Let It Ride - Gold]"
+    ],
+    "description": [
+      "Small windows along one wall permit a view of the deck and the sunlight-drenched waters far below.  Richly hued chestnut marble flooring sparkles as if dusted with gold, and rosewood paneling polished to a luminous glow encloses the room.  However, the focal point is a tile table sparkling with diamonds.  A dealer stands behind the table, and a sign is propped up on it."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19556": "east"
+    },
+    "timeto": {
+      "19556": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      141,
+      301,
+      161,
+      320
+    ]
+  }
+}

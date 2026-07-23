@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 814,
+    "title": [
+      "[Whistler's Pass, Montane Forest]"
+    ],
+    "description": [
+      "A dense stand of pine trees has been woven into an impenetrable snarl by the passage of a maelstrom through the area.  The trail leads directly into the thicket through a dark opening at its base."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "813": "go thicket",
+      "815": "west"
+    },
+    "timeto": {
+      "813": 0.2,
+      "815": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      1048,
+      579,
+      1058,
+      589
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "cluster of butterflyweed",
+      "ephlox moss",
+      "ironfern root",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13016059
+    ]
+  }
+}

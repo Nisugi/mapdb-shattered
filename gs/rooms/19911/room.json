@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19911,
+    "title": [
+      "[Sea of Fire, Kanchoco Oasis]"
+    ],
+    "description": [
+      "Sand gives way to richer earth near the moon-silvered verges of the water, which begins not far from the base of a long ramp of hard-packed sand.  The trees are stunted little things, whipped by the icy night wind, but their shadows stretch long and black across the water.",
+      "Sand gives way to richer earth near the shining verges of the water, which begins not far from the base of a long ramp of hard-packed sand.  The shoreline is dappled in blinding light and stark shadow, the former from the persistant pounding of the sun, and the latter, a blessing from leaning date palms that have sprung forth from the fertile soil.  The trees are stunted little things, whipped at all times by the sere desert wind, but their shadows are cool and deep and welcoming."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19902": "go ramp",
+      "19974": "northeast"
+    },
+    "timeto": {
+      "19902": 0.2,
+      "19974": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      793,
+      448,
+      806,
+      462
+    ]
+  }
+}

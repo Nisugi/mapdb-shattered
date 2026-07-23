@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 15626,
+    "title": [
+      "[Sylvarraend Herbals, Back Room]"
+    ],
+    "description": [
+      "Soft mats have been placed along the walls of this brightly lit room.  Sunlight floods the area from a series of glaesine windows lining the rear wall, providing a lovely view of the forest to those recuperating from their injuries.",
+      "Soft mats have been placed along the walls of this dimly lit room.  Pale moonlight floods the area from a series of glaesine windows lining the rear wall, providing a lovely view of the starry night sky to those recuperating from their injuries."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13137": "south"
+    },
+    "timeto": {
+      "13137": 0.2
+    },
+    "uid": [
+      13051015
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24383,
+    "title": [
+      "[Dragonspine, Snowy Trail]"
+    ],
+    "description": [
+      "Cramped clusters of spruce trees decorate the grey-white landscape and compete for space along the narrow trail, their limbs sagging tirelessly beneath the weight of fresh snow.  Chunks of ice rain down from higher ledges and threaten any who dawdle.  A formidable precipice intersects with the trail and severs the path to lower ground."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24382": "up",
+      "24422": "go cave"
+    },
+    "timeto": {
+      "24382": 0.2,
+      "24422": 0.2
+    },
+    "uid": [
+      13150003
+    ]
+  }
+}

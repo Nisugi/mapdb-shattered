@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3478,
+    "title": [
+      "[Deep Freeze, Cave of Ice]"
+    ],
+    "description": [
+      "On first glance, this chamber looks like the others -- until you notice a slick, icy pile of rocks against the far wall, and the frozen corpse slumped beside them.  Upon closer inspection, you discover that the ice-glazed body is frozen to the rocks themselves.  Nothing short of a thorough thaw will free the pitiful soul for a proper burial."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "3476": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'north'"
+    },
+    "timeto": {
+      "3476": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      852,
+      704,
+      862,
+      714
+    ],
+    "tags": [
+      "arctic moss",
+      "creature:arctic titan",
+      "creature:cold guardian",
+      "creature:frost giant",
+      "ironfern root"
+    ],
+    "uid": [
+      4044133
+    ]
+  }
+}

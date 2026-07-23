@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 19613,
+    "title": [
+      "[Sorcerer Guild, Relaxation Room]"
+    ],
+    "description": [
+      "Overstuffed chairs and sofas rest on plush silver carpeting in this elegant resting room.  Several large paintings illuminated softly by nearby lanterns hang on the walls.  A fire burns merrily in the spacious fireplace, its mottled grey granite a soft contrast to the surrounding dark brown walnut paneling.  A refreshment cart in the corner offers several tasty and refreshing selections."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19612": "southwest",
+      "19614": "climb ramp",
+      "19633": ";e Spell[704].cast('oil painting')"
+    },
+    "timeto": {
+      "19612": 0.2,
+      "19614": 0.2,
+      "19633": 5.0
+    },
+    "image": "ti-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      498,
+      373,
+      533,
+      409
+    ],
+    "tags": [
+      "sorcerer guild node"
+    ],
+    "uid": [
+      662005
+    ]
+  }
+}

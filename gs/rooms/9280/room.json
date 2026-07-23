@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 9280,
+    "title": [
+      "['Tain't Much Magic, Emporium]"
+    ],
+    "description": [
+      "A strong vanilla scent pervades the air, overwhelming the faint aroma of jerky.  A small, overturned flask lies on the ground, giving a hint as to the origin of some of the smells."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "between Wehnimer's Landing and Solhaven",
+    "wayto": {
+      "9279": "west"
+    },
+    "timeto": {
+      "9279": 0.2
+    },
+    "tags": [
+      "reagent shop"
+    ],
+    "uid": [
+      160017
+    ]
+  }
+}

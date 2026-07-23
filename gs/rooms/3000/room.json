@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 3000,
+    "title": [
+      "[Arctic Tundra, High Plain]"
+    ],
+    "description": [
+      "Passing winds have swirled the snow here into delicate designs, forming a winter tapestry covering the ground.  The snow is marked with glistening shards of ice and small piles of smooth pebbles."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the High Plains",
+    "wayto": {
+      "2999": "north",
+      "3001": "east",
+      "3004": "west"
+    },
+    "timeto": {
+      "2999": 0.2,
+      "3001": 0.2,
+      "3004": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      352,
+      980,
+      362,
+      990
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "bright red iceblossom",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "golden aster",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "pennyroyal stem",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snow lily",
+      "snow white iceblossom",
+      "snowberries",
+      "soft orange iceblossom",
+      "some arctic moss",
+      "some bolmara lichen",
+      "some tundra grass",
+      "sprig of edelweiss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wingstem root",
+      "winter rose",
+      "yellow iceblossom"
+    ],
+    "uid": [
+      4129009
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 14027,
+    "title": [
+      "[Silverwood Manor, Sorcerer Room]"
+    ],
+    "description": [
+      "Four torches, burning with eerie blue flames, are anchored to the floor in each corner by onyx intaglio demons.  A sleek black marble table raises bubbling alembics, odd crucibles, and spell books within easy reach.  Opposite the table is a small lounging area, featuring a low witchwood serving table centered on a fluffy white polar bear rug scattered with oversized black velvet cushions.  Highlighted by scarlet despanal mosaic tiles, a polished obsidian sign is affixed to the wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14023": "out"
+    },
+    "timeto": {
+      "14023": 0.2
+    },
+    "image": "silverwood_manor-1378538823.png",
+    "image_coords": [
+      1096,
+      528,
+      1165,
+      595
+    ]
+  }
+}

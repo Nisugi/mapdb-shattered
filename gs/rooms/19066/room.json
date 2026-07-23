@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19066,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "A tattered spider web hangs near the ceiling of this chamber, its arachnid architect appearing to have abandoned all hope of gathering a meaningful meal with the once sticky strands."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19053": "go door",
+      "19067": "west"
+    },
+    "timeto": {
+      "19053": 0.2,
+      "19067": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1108,
+      1069,
+      1119,
+      1080
+    ]
+  }
+}

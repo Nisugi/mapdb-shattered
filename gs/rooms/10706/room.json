@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 10706,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "A dead tree lies between the walls, its branches resting on the inner wall.  A few stones have been pushed from the inner wall, providing small glimpses by moonlight into the area beyond.",
+      "A dead tree lies between the walls, its branches resting on the inner wall.  A few stones have been pushed from the inner wall, providing small glimpses of the area beyond."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10705": "west",
+      "10707": "east"
+    },
+    "timeto": {
+      "10705": 0.2,
+      "10707": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      540,
+      30,
+      550,
+      41
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some angelica root",
+      "some bur-clover root",
+      "some mistweed",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011004
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22521,
+    "title": [
+      "[West Docks, Blue Geode Pier]"
+    ],
+    "description": [
+      "The glaes-strengthened oak pier is punctuated by teak posts set at regular intervals.  Neatly coiled piles of rope frame each docking slip, and thick cork bumpers protect the docking structure from errant ships.  A glaes-edged sign hangs between thick strands of hemp railing and reads, \"West Docks, Blue Geode Pier - Slips 1-5,\" and underneath someone has scrawled, \"Stormbrow is watching.\""
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "22516": "north",
+      "22522": "east",
+      "22526": "south"
+    },
+    "timeto": {
+      "22516": 0.2,
+      "22522": 0.2,
+      "22526": 0.2
+    },
+    "uid": [
+      7123006
+    ]
+  }
+}

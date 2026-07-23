@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24482,
+    "title": [
+      "[Titan's Crown, Tempest Shore]"
+    ],
+    "description": [
+      "The distance between the shore of the turbulent lake and the island at its center is shorter here where the land and water bend to the east.  The ever-present threat of lightning would give all but the bravest, or most foolish, pause before attempting the short swim."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24481": "southwest",
+      "24483": "northeast",
+      "24490": "swim lake"
+    },
+    "timeto": {
+      "24481": 0.2,
+      "24483": 0.2,
+      "24490": 0.2
+    },
+    "uid": [
+      13150407
+    ]
+  }
+}

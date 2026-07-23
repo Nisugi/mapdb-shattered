@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7957,
+    "title": [
+      "[Burrows, Barracks]"
+    ],
+    "description": [
+      "The first thing you notice is the strong scent of poorly distilled alcohol.  Crude clay jugs are tipped over about the room, the liquid spilled on the rough sleeping pallets.  In some places, the drink seems to have eaten through the cloth, but moths could be responsible for the holes as well.   Weapons lean in the corners, in varying states of disrepair."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "7956": "south"
+    },
+    "timeto": {
+      "7956": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      764,
+      457,
+      774,
+      467
+    ],
+    "tags": [
+      "cave moss",
+      "creature:greater burrow orc",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2148034
+    ]
+  }
+}

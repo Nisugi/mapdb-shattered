@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 21418,
+    "title": [
+      "[Tunnel, Coffinway]"
+    ],
+    "description": [
+      "Here and there, the hastily dug tunnel breaches into ancient burial plots.  The path is littered with silvery splinters of wood from old coffins.  Dessicated, bony body parts hang from the ruined caskets, along with trailing shreds of moth-eaten velvet that stir in any passing wind as if they are waving morbidly to passersby."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21417": "up",
+      "21419": "down"
+    },
+    "timeto": {
+      "21417": 0.2,
+      "21419": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      1504,
+      869,
+      1560,
+      922
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132120
+    ]
+  }
+}

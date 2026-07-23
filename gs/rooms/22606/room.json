@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22606,
+    "title": [
+      "[Maelstrom Dock, Wentletrap Pier]"
+    ],
+    "description": [
+      "Scuffed teak boards form the framework of the large docking structure, with five distinct piers providing ample room for portage.  Each docking slip is padded with canvas-wrapped cork bumpers, and several sturdy support posts are connected by thick hempen ropes.  A large driftwood sign reads, \"Maelstrom Dock, Wentletrap Pier - Slips 6-10\" and has a carving of an aardvark in the bottom left corner."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "22605": "west",
+      "22607": "east"
+    },
+    "timeto": {
+      "22605": 0.2,
+      "22607": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1743,
+      1265,
+      1766,
+      1288
+    ],
+    "uid": [
+      7125007
+    ]
+  }
+}

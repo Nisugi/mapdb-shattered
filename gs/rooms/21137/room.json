@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21137,
+    "title": [
+      "[Reim Settlement, Courtyard]"
+    ],
+    "description": [
+      "The cobblestone pavers underfoot are a shade of charcoal, blackened from fire that swept through the courtyard, scorching the earth and rocks.  Carved from a solid mass of stone, a dark passageway leads down into an underground dungeon.  Mounted on either side of the cavernous opening is a pair of glaes-paned lanterns.  An open wooden crate filled with supplies sits near the entrance."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21135": "north",
+      "21138": "go dungeon"
+    },
+    "timeto": {
+      "21135": 0.2,
+      "21138": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      207,
+      572,
+      222,
+      585
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21218,
+    "title": [
+      "[Temple of Tentacles]"
+    ],
+    "description": [
+      "Blood-soaked prayer mats are lined up evenly facing a section of the wall marred with claw marks.  Resting atop four tentacle-like appendages is a pink lace-accented display, its glass top shattered.  Sunken into the floor next to each prayer mat is an uninviting cot.  A tentacle-wrapped squat dilapidated bookshelf filled with stained books and other trinkets off to one side catches your eye."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "21215": "out",
+      "24182": "go passageway"
+    },
+    "timeto": {
+      "21215": 0.2,
+      "24182": 6.0
+    },
+    "uid": [
+      8212423
+    ]
+  }
+}

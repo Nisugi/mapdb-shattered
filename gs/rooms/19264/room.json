@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19264,
+    "title": [
+      "[Abandoned Stronghold, Rotunda]"
+    ],
+    "description": [
+      "The stone structure, perhaps once serving as a military garrison, has been claimed mostly by the Feywrot Mire.  Old stairwells leading below are completely filled with swamp water and muck, offering no chance to explore the depths of the fortification, but a pitted iron ladder hangs from the ceiling leading up.  A rusted iron armor stand rests in the center of the room, with weapon racks surrounding it upon each wall.  Seemingly out of place, a corroded iron footlocker is pushed up against some rubble near the exit."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19263": "out",
+      "19265": "climb ladder"
+    },
+    "timeto": {
+      "19263": 0.2,
+      "19265": 0.2
+    }
+  }
+}

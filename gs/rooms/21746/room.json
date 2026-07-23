@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21746,
+    "title": [
+      "[Rocky Shoals, Pier Four]"
+    ],
+    "description": [
+      "Halfway between the short pilings at the pier's entrance and the tall ones near the water's edge, this spacious area has overhead room to spare.  Brightly burning bamboo torches cast a warm illumination across the deep firepits dug into the sand.  Large, dark-grained rocks seem custom placed for seating and gathered piles of driftwood provide a ready source of fuel."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21729": "north",
+      "21747": "southwest"
+    },
+    "timeto": {
+      "21729": 0.2,
+      "21747": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      770,
+      754,
+      779,
+      762
+    ],
+    "uid": [
+      7127009
+    ]
+  }
+}

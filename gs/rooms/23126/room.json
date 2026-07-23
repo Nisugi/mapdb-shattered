@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23126,
+    "title": [
+      "[Candy Apple Shoppe, Backroom]"
+    ],
+    "description": [
+      "This exceptionally small room is stacked high with small, wooden slat-walled baskets, some stained and others pristine, obviously meant to be used for picking apples and other bounties found within the orchard.  A small sign hangs above a narrow opening on the wall between two stacks.",
+      "This exceptionally small room is stacked high with small, wooden slat-walled baskets, some stained and others pristine, obviously meant to be used for picking apples and other bounties found within the orchard.  A small sign hangs a narrow opening on the wall between two stacks."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23125": "out"
+    },
+    "timeto": {
+      "23125": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084602
+    ]
+  }
+}

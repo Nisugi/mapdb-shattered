@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23615,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "Untidy rows of gravestones stand before a group of empty wooden cottages, the markers shattered between the waves of asymmetric grass.  The sites lay open, the piles of dirt and bodies overturned, exposing worn down coffins pillaged of valuables."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23614": "west",
+      "23616": "east"
+    },
+    "timeto": {
+      "23614": 0.2,
+      "23616": 0.2
+    },
+    "uid": [
+      8086044
+    ]
+  }
+}

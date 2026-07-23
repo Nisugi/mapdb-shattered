@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12267,
+    "title": [
+      "[Anthurium Way]"
+    ],
+    "description": [
+      "A small hut looms closer as the sandy path continues to climb upward toward the top of the hill.  A large piece of driftwood, its surface smooth and laden with small wormholes, lies across the pathway, almost blocking further progress.  Small, immature palm trees dot the slope, attempting to get a stronghold on the sandy soil.",
+      "A small hut looms closer as the sandy path continues to climb upward toward the top of the hill.  A large piece of driftwood lies across the pathway, almost blocking further progress.  A large knothole in the driftwood serves as a holder for the torch brightening this section of the trail.  Small, immature palm trees dot the slope, attempting to get a stronghold on the sandy soil."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "wayto": {
+      "12262": "south",
+      "12268": "west",
+      "16386": "go shop",
+      "16535": "go store",
+      "16537": "go enclosure",
+      "16538": "go edifice",
+      "16539": "go cottage"
+    },
+    "timeto": {
+      "12262": 0.2,
+      "12268": 0.2,
+      "16386": 0.2,
+      "16535": 0.2,
+      "16537": 0.2,
+      "16538": 0.2,
+      "16539": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1220,
+      550,
+      1230,
+      560
+    ]
+  }
+}

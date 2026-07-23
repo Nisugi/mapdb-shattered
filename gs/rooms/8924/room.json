@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 8924,
+    "title": [
+      "[Wizard Guild, Library]"
+    ],
+    "description": [
+      "Well-stuffed blue velvet chairs scattered throughout the spacious library provide comfortable seating for lounging wizards.  Bookcases that rise well above the reach of even the tallest giantman line the walls in orderly ranks starkly contrasting with the clutter of scrolls and quills heaped on numerous tables.  A large fireplace dominates the east wall, illuminating the chamber and the portrait hanging above it."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8923": "west",
+      "8925": "east",
+      "8931": "go archway"
+    },
+    "timeto": {
+      "8923": 0.2,
+      "8925": 0.2,
+      "8931": 0.2
+    },
+    "tags": [
+      "wizard alchemy masters"
+    ]
+  }
+}

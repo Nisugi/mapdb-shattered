@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 18792,
+    "title": [
+      "[New Look, Nasal Sculpting]"
+    ],
+    "description": [
+      "This small corner has been festively decorated with sketches of noses, illustrating a wide variety of shapes and sizes.  The cheeriness is broken, however, by the display of instruments used to achieve these many effects.  A chest full of neatly-rolled bandages and a basket of brown eggs sit at the ready."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "18787": "southwest",
+      "18788": "west"
+    },
+    "timeto": {
+      "18787": 0.2,
+      "18788": 0.2
+    },
+    "image_coords": [
+      547,
+      595,
+      563,
+      611
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      9006451
+    ]
+  }
+}

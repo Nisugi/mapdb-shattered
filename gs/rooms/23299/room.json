@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 23299,
+    "title": [
+      "[Mistydeep, South of Ravelin]"
+    ],
+    "description": [
+      "Silent and inscrutable, the river stretches languorously in all directions.  A packet boat appears, its crew bustling efficiently across its decks, carrying goods and passengers along the watery causeway.  Overhead, an eagle soars with wings outstretched and eyes intent on the area below, perhaps in search of a future meal.  The current pulls gently to the southeast, but seems in no hurry to get there."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south, west, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "13966": "swim northwest",
+      "23297": "swim north",
+      "23298": "swim west",
+      "23300": "swim east",
+      "23301": "swim south",
+      "23302": "swim southeast",
+      "23315": "swim down"
+    },
+    "timeto": {
+      "13966": 0.2,
+      "23297": 0.2,
+      "23298": 0.2,
+      "23300": 0.2,
+      "23301": 0.2,
+      "23302": 0.2,
+      "23315": 0.5
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1162,
+      731,
+      1181,
+      750
+    ],
+    "uid": [
+      14117012
+    ]
+  }
+}

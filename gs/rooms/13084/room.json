@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 13084,
+    "title": [
+      "[Forest, Iceblossom Path]"
+    ],
+    "description": [
+      "The path winds through a thicket of firs, with small trails leading off to homes set deep among the trees.  Little snow has reached the ground here, but the branches around and above you are covered with glistening patterns of frost and ice.  A white ermine pokes his head up from behind the low stone wall, almost invisible against the patches of snow."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "13083": "northeast",
+      "13085": "southwest",
+      "13086": "northwest"
+    },
+    "timeto": {
+      "13083": 0.2,
+      "13085": 0.2,
+      "13086": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      163,
+      1154,
+      183,
+      1174
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "frostflower",
+      "handful of pinenuts",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "moonflower",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snowberries",
+      "sticks",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      704160
+    ]
+  }
+}

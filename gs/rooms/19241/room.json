@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19241,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Gaily decorated wagons tilt to one side or the other within the uneven ruts on the muddy pathway.  Banners proclaim the wonder of goods sold within, and several have floral arrangements and streamers of ribbons wound around their beckoning entrances.  Towering past the tops of all nearby tents and wagons looms a tall bell-topped pole marked incrementally in black paint.  A large wooden-hafted mallet rests against the pole, with a burly muscular huckster looking on."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19182": "west",
+      "19237": "northeast"
+    },
+    "timeto": {
+      "19182": 0.2,
+      "19237": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      702,
+      599,
+      739,
+      635
+    ]
+  }
+}

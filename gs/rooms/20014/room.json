@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20014,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Vines, bushes, and other small greenery form a tight thicket, making travel all but impossible.  Some of the branches above sway in a light breeze, allowing a few errant beams of misty light to penetrate the area."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20005": "west",
+      "20056": "east"
+    },
+    "timeto": {
+      "20005": 0.2,
+      "20056": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1301,
+      420,
+      1320,
+      438
+    ]
+  }
+}

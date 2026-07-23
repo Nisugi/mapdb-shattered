@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17101,
+    "title": [
+      "[Cavernhold, Corridor]"
+    ],
+    "description": [
+      "This passage twists slightly to the right as it moves up a steep incline.  Obviously a right handed individual would have a difficult time wielding a weapon if trying to advance through here."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17099": "southeast",
+      "17102": "northwest"
+    },
+    "timeto": {
+      "17099": 0.2,
+      "17102": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      545,
+      965,
+      559,
+      979
+    ]
+  }
+}

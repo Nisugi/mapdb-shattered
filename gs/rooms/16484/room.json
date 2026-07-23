@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16484,
+    "title": [
+      "[Daelyne's Outfitting]"
+    ],
+    "description": [
+      "Beneath a low skylight-set ceiling, a painted silk wall panel hangs on one of the glazed bamboo walls.  A vine-carved mahogany table and a bamboo rack sit in opposite corners while a twisted sandstone sculpture rests on a glazed bamboo floor."
+    ],
+    "paths": [
+      "Obvious exits: south, west, out"
+    ],
+    "wayto": {
+      "3870": "out",
+      "16628": "west",
+      "16629": "south"
+    },
+    "timeto": {
+      "3870": 0.2,
+      "16628": 0.2,
+      "16629": 0.2
+    }
+  }
+}

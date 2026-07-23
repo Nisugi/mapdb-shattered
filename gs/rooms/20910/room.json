@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20910,
+    "title": [
+      "[Delirium Manor, Side Lawn]"
+    ],
+    "description": [
+      "A red and white candy-striped giftshop sits in the shade of a large, spreading oak tree, and a white-pebbled walkway leads toward an open door.  Tucked discreetly behind it down a gentle slope is a pink-bordered privy.  Surrounding both are painted flower boxes, though few blooms remain on the drying stems within."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20908": "southeast",
+      "20911": "go privy",
+      "20912": "go giftshop",
+      "20915": "northeast"
+    },
+    "timeto": {
+      "20908": 0.2,
+      "20911": 0.2,
+      "20912": 0.2,
+      "20915": 0.2
+    }
+  }
+}

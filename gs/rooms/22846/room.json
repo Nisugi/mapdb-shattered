@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22846,
+    "title": [
+      "[Innocent's End, The Brave]"
+    ],
+    "description": [
+      "Tall fortifications flank the dirt-covered walkway, the stone-set castle walls covered in splatters of paint and lengths of hempen rope.  Horses crafted from metal and wood are dispersed across the battlefield, their ribbon-knotted reins draped across pillow-shaped saddles.  The faint thumping of drums echoes against the walls, the off-beat rhythm occasionally broken by loud neighing."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22844": "northeast",
+      "22848": "southwest"
+    },
+    "timeto": {
+      "22844": 0.2,
+      "22848": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1189,
+      841,
+      1209,
+      861
+    ],
+    "tags": [
+      "dark cyan mistbloom",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "pale peach mistbloom"
+    ],
+    "uid": [
+      8083118
+    ]
+  }
+}

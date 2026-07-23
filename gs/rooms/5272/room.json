@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 5272,
+    "title": [
+      "[Vornavian Coast, The Hills]"
+    ],
+    "description": [
+      "Several large boulders are scattered about near the path here, providing many cracks, crevices, nooks, and crannies where small animals and lizards can hide.  Gaps in the boulders to the east and west are wide enough to allow passage.  The path continues to the northeast and the southwest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest, west"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5270": "southwest",
+      "5273": "west",
+      "5274": "east",
+      "5275": "northeast"
+    },
+    "timeto": {
+      "5270": 0.2,
+      "5273": 0.2,
+      "5274": 0.2,
+      "5275": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      705,
+      475,
+      715,
+      485
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "handful of elderberries",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4214213
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 21350,
+    "title": [
+      "[Red Forest, Derelict Village]"
+    ],
+    "description": [
+      "At the furthest edge of the village, a small field spreads out in an almost spherical shape.  The field is primarily matted dirt with patches of brownish-yellow grass sprouting here and there.  Some crude wooden pens sit empty in a row behind a weathered old outhouse.  Beyond the stretch of the field, a great wall of trees rises up as ancient oak sentinels."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "21348": "south",
+      "21352": "go fog"
+    },
+    "timeto": {
+      "21348": 0.2,
+      "21352": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      269,
+      472,
+      283,
+      485
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some valerian root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480245
+    ]
+  }
+}

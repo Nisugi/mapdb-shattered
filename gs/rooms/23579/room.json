@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23579,
+    "title": [
+      "[Endeltime Estates, Rusted Ends]"
+    ],
+    "description": [
+      "The muddy road is stained in patches of black ichor, the trail of fluid following the walkway to a trio of crumbling dwellings.  All three doors barely hang from their rusted hinges, the brief view of their interiors exposing torn fabrics and broken pieces of furniture."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23578": "west",
+      "23580": "east"
+    },
+    "timeto": {
+      "23578": 0.2,
+      "23580": 0.2
+    },
+    "uid": [
+      8086008
+    ]
+  }
+}

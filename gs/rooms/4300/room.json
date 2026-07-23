@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 4300,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "There is a black doorway supported by wooden pillars in the face of the hill.  The grass grows tall around mounds of crushed rocks and various rusted tools are scattered about the ground."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4299": "east",
+      "4302": "go doorway"
+    },
+    "timeto": {
+      "4299": 0.2,
+      "4302": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      447,
+      890,
+      457,
+      900
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:manticore",
+      "creature:thrak",
+      "cuctucae berry",
+      "ironfern root",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24001
+    ]
+  }
+}

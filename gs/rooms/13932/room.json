@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 13932,
+    "title": [
+      "[Itarille Seregon, Front Room]"
+    ],
+    "description": [
+      "Silvery hoarbeam rafters support an intricate reed fan system over the center of the room, its wide blades turning slowly to circulate air.  Armor stands arranged throughout the small shop are set to face either each other, the counters, or the shelves, which display leather wares and fashions.  Glaesine windows framed in dark thanot stand open to the sunlight, which glints off of the vaalin latches and hinges set into the dark wood."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "the hamlet of Ravelin",
+    "wayto": {
+      "13931": "out",
+      "13952": "east"
+    },
+    "timeto": {
+      "13931": 0.2,
+      "13952": 0.2
+    },
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "meta:forage-sensed:night:2022-09",
+      "pepperthorn root"
+    ],
+    "uid": [
+      14201020
+    ]
+  }
+}

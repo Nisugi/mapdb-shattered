@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 23290,
+    "title": [
+      "[Mistydeep, Swimming Hole]"
+    ],
+    "description": [
+      "Jagged cliffs melt into old-growth forest to the west, where tumbled boulders line the shore and jut their smooth-worn heads above the surface of the water.  The bank drops off sharply towards the east, where the swimming hole is at its broadest and deepest.  Not to be contained, the Mistydeep River spills out of its rocky confines, gamboling over natural stone terraces to flow in a southerly direction.  From nearby, the thunder of a waterfall can be heard."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, south, southwest"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "13960": "go floating dock",
+      "23289": "swim northeast",
+      "23291": "swim east",
+      "23293": "swim southwest",
+      "23294": ";e fput 'swim south'; move 'swim south'"
+    },
+    "timeto": {
+      "13960": 0.2,
+      "23289": 0.2,
+      "23291": 0.2,
+      "23293": 0.2,
+      "23294": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1083,
+      571,
+      1100,
+      588
+    ],
+    "uid": [
+      14117002
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21493,
+    "title": [
+      "[Kraken's Fall, Mantle's Landing]"
+    ],
+    "description": [
+      "Marram grass clings to the edges of the curving road, small tufts pushing up between the irregular-shaped cobblestones.  Brightly burning lanterns, their stained glass windows housing bright blue and green flames, are evenly spaced on both sides of the road, with a pair flanking the entry of a whitewashed inn.  A colorful sign spreads across the second floor of the structure between shuttered windows."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21492": "east",
+      "21494": "go inn",
+      "21498": "southwest",
+      "21506": "south"
+    },
+    "timeto": {
+      "21492": 0.2,
+      "21494": 0.2,
+      "21498": 0.2,
+      "21506": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      141,
+      242,
+      155,
+      252
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118201
+    ]
+  }
+}

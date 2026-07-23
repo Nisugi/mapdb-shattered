@@ -1,0 +1,66 @@
+{
+  "room": {
+    "id": 3668,
+    "title": [
+      "[Gardenia Commons]"
+    ],
+    "description": [
+      "The soft, soothing sound of the carved marble fountain that dominates Gardenia Commons breaks the omnipresent silence of night.  Bright moonlight dapples the area in a silvery glow and reflects off the water pouring into the fountain, causing ripples of ethereal light to dance across the mist that clings to the cobblestone street.  A light, thin layer of dew glistens on the wrought iron benches that encircle the fountain.",
+      "The soft, soothing sound of the carved marble fountain that dominates Gardenia Commons breaks the silence of day.  Bright sunlight dapples the area in a warm glow and reflects off the water pouring into the fountain, causing rainbows of ethereal light to dance across the mist that clings to the cobblestone street.  A light, thin layer of dew glistens on the wrought iron benches that encircle the fountain."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "188": ";e UserVars.mapdb_fwi_return_room = nil;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end; pause 0.5;$go2_restart=true;",
+      "228": ";e UserVars.mapdb_fwi_return_room = nil;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end; pause 0.5;$go2_restart=true;",
+      "1005": ";e UserVars.mapdb_fwi_return_room = nil;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end; pause 0.5;$go2_restart=true;",
+      "1438": ";e UserVars.mapdb_fwi_return_room = nil;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end; pause 0.5;$go2_restart=true;",
+      "1932": ";e UserVars.mapdb_fwi_return_room = nil;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end; pause 0.5;$go2_restart=true;",
+      "2300": ";e UserVars.mapdb_fwi_return_room = nil;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end; pause 0.5;$go2_restart=true;",
+      "3519": ";e UserVars.mapdb_fwi_return_room = nil;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end; pause 0.5;$go2_restart=true;",
+      "3637": "north",
+      "3649": "west",
+      "3657": "south",
+      "3669": "east",
+      "10861": ";e UserVars.mapdb_fwi_return_room = nil;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end; pause 0.5;$go2_restart=true;"
+    },
+    "timeto": {
+      "188": ";e if UserVars.mapdb_fwi_return_room == 188; 20.0;else;nil;end;",
+      "228": ";e if UserVars.mapdb_fwi_return_room == 228; 20.0;else;nil;end;",
+      "1005": ";e if UserVars.mapdb_fwi_return_room == 1005; 20.0;else;nil;end;",
+      "1438": ";e if UserVars.mapdb_fwi_return_room == 1438; 20.0;else;nil;end;",
+      "1932": ";e if UserVars.mapdb_fwi_return_room == 1932; 20.0;else;nil;end;",
+      "2300": ";e if UserVars.mapdb_fwi_return_room == 2300; 20.0;else;nil;end;",
+      "3519": ";e if UserVars.mapdb_fwi_return_room == 3519; 20.0;else;nil;end;",
+      "3637": 0.2,
+      "3649": 0.2,
+      "3657": 0.2,
+      "3669": 0.2,
+      "10861": ";e if UserVars.mapdb_fwi_return_room == 10861; 20.0;else;nil;end;"
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2750,
+      1301,
+      2830,
+      1382
+    ],
+    "tags": [
+      "commons",
+      "meta:forage-sensed:day:2022-10",
+      "meta:mapcategory:Isle of the Four Winds",
+      "meta:mapcategory:Premium",
+      "meta:mapcategory:Towns",
+      "meta:mapname:Isle of the Four Winds - Mist Harbor",
+      "meta:mapshortname:Mist Harbor",
+      "no forageables",
+      "node",
+      "town"
+    ],
+    "uid": [
+      3201029
+    ]
+  }
+}

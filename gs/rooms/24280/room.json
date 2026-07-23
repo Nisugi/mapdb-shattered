@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24280,
+    "title": [
+      "[Seething Crescent, Bridge]"
+    ],
+    "description": [
+      "A narrow bridge of crumbling rock joins the southern half portion of the crescent with the north.  Battered by subterranean air currents, the unforgiving span look out over a plummet onto asperous crags along the perimeter of the alien monuments occupying the cavern's lowest reaches.  The pathway is bathed in ethereal light from crystals budding from the porous tufa of the rocky walls above."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24281": "southeast",
+      "24279": "north"
+    },
+    "timeto": {
+      "24281": 0.2,
+      "24279": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      885,
+      572,
+      920,
+      603
+    ],
+    "uid": [
+      13041219
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 21402,
+    "title": [
+      "[Abbey Chapel Garden]"
+    ],
+    "description": [
+      "A cream-colored marble fountain marks the end of the cloistered walk to the east.  Beds of wild rose have been planted in a circle around the base, perfuming the air with their sweetness.  The vividly red blossoms contrast starkly with the dusting of snow on the leaves, but despite the chill, the bushes thrive and the water of the fountain echoes merrily off of the stones of the nearby walk."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21401": "west",
+      "21403": "east"
+    },
+    "timeto": {
+      "21401": 0.2,
+      "21403": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      718,
+      530,
+      767,
+      584
+    ],
+    "tags": [
+      "angelica root",
+      "bright red cranberry",
+      "frostflower",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-10",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "winter rose",
+      "yew twig"
+    ],
+    "uid": [
+      4132049
+    ]
+  }
+}

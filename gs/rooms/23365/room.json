@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23365,
+    "title": [
+      "[Abbey Stables, Entrance]"
+    ],
+    "description": [
+      "Motes of dust and the occasional piece of drifting hay float gently in shafts of light streaming into the stable through small gaps in the thatched ceiling.  Near the entrance, fresh straw is piled high on the hard-packed floor.  The neighs and whinnies of horses is a constant chorus from the north, punctuated occasionally by the needful braying of a mule."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21390": "go entrance",
+      "23366": "north"
+    },
+    "timeto": {
+      "21390": 0.2,
+      "23366": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      380,
+      1076,
+      431,
+      1128
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:day:2022-10"
+    ],
+    "uid": [
+      4132016
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22680,
+    "title": [
+      "[The Broken Stein, Office]"
+    ],
+    "description": [
+      "Devoid of windows, the small office is sparsely furnished and has a single brass-sided lantern that provides scant illumination.  Stacks of papers rest upon the corner of an abused desk that is fashioned of dark-stained oak.  A small crate, turned on its side, appears to be the only seat available, while a wide open door leads into the small bar room to the east."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22679": "east",
+      "22681": "go panel"
+    },
+    "timeto": {
+      "22679": 0.2,
+      "22681": ";e Char.prof == 'Rogue' ? 0.2 : nil"
+    },
+    "uid": [
+      265302
+    ]
+  }
+}

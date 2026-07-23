@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7387,
+    "title": [
+      "[Shadow Plain]"
+    ],
+    "description": [
+      "This ravine ends abruptly at a makeshift wall of tree trunks, dirt, and rocks.  The wind blows into the ravine and swirls around viciously, kicking up rocks and dust."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7386": "northwest"
+    },
+    "timeto": {
+      "7386": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1226,
+      1101,
+      1234,
+      1109
+    ],
+    "tags": [
+      "creature:night mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2160035
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 7279,
+    "title": [
+      "[Slither Creek, South Bank]"
+    ],
+    "description": [
+      "Strange thin tracks mark the soil here, giving you an idea of how the creek got its name.  The banks slope down into the creek, making accessing the water easy, although the vague shapes you catch moving through the cattails make you wonder if you want to."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7278": "west",
+      "7280": "east",
+      "7294": "go creek"
+    },
+    "timeto": {
+      "7278": 0.2,
+      "7280": 0.2,
+      "7294": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      248,
+      251,
+      256,
+      259
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:cobra",
+      "creature:death dirge",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pearly green vine",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some ephlox moss",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2156007
+    ]
+  }
+}

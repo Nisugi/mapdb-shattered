@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 18900,
+    "title": [
+      "[Treasure Hunt, Mount Topp]"
+    ],
+    "description": [
+      "The mountain is little more than a bare rise of gravelly sand, giving the view of the rest of the island.  In the center, a rocky outcropping represents the peak and appears to be made of solid rock.  Miniature evergreens climb and dance throughout the snowline, which stands about head high on a human.  Interspersed amongst the conifers are a variety of woodland animals.",
+      "The mountain is little more than a bare rise of gravelly sand, giving the view of the rest of the island.  In the center, a rocky outcropping represents the peak and appears to be made of solid rock.  Miniature evergreens climb and dance throughout the snowline, which stands about head high on a human.  Interspersed amongst the conifers are a variety of woodland animals.  A small pit fire casts the only light here."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18867": "south",
+      "18897": "west",
+      "18898": "east",
+      "18899": "north"
+    },
+    "timeto": {
+      "18867": 0.2,
+      "18897": 0.2,
+      "18898": 0.2,
+      "18899": 0.2
+    }
+  }
+}

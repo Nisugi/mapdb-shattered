@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18965,
+    "title": [
+      "[Darkstone Bay]"
+    ],
+    "description": [
+      "The waters of Darkstone Bay are cold!  Splashing around here gives you a good look at the water line of the Spitfire, as the winds slowly push it toward the mouth of the bay.  Seagulls call and wheel overhead."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "250": "climb dock",
+      "18801": "southeast"
+    },
+    "timeto": {
+      "250": 0.2,
+      "18801": 0.2
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 505,
+    "title": [
+      "[Coastal Cliffs, Wet Ravine]"
+    ],
+    "description": [
+      "Cold, damp, rock forms the walls of this narrow ravine.  Prickly vines dangle from crevices in the rock, catching at your clothing and scraping your skin as you move."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "491": "northeast",
+      "506": "south"
+    },
+    "timeto": {
+      "491": 0.2,
+      "506": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      294,
+      853,
+      304,
+      863
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:carrion worm",
+      "creature:sea nymph",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      67041
+    ]
+  }
+}

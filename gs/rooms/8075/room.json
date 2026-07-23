@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8075,
+    "title": [
+      "[Luinne Bheinn, Outer Watch]"
+    ],
+    "description": [
+      "Many feet have walked this trail over the years, grinding a smooth, furrowed trail in the speckled granite.  Off to the side rushes a stream, gaining frothy speed as it hastens down the mountain."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8074": "south",
+      "8076": "northeast"
+    },
+    "timeto": {
+      "8074": 0.2,
+      "8076": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      834,
+      760,
+      844,
+      770
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251039
+    ]
+  }
+}

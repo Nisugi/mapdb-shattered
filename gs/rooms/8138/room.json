@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8138,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "The lava tunnel on the eastern end of the cavern flares open and merges into dark granite.  Faint cracks vein much of the area where the lava and granite meet, small amounts of water seeping through them."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8137": "northwest",
+      "8139": "east"
+    },
+    "timeto": {
+      "8137": 0.2,
+      "8139": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1384,
+      831,
+      1394,
+      841
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003013
+    ]
+  }
+}

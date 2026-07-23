@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19303,
+    "title": [
+      "[Feywrot Mire, Treehouse]"
+    ],
+    "description": [
+      "Painted panels of leftover planks of wood have been nailed together to form the floor of this cramped treehouse.  Draping canvas overhead provides some shelter from the elements."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19301": "down"
+    },
+    "timeto": {
+      "19301": 0.2
+    }
+  }
+}

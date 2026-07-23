@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 6179,
+    "title": [
+      "[Hidden Plateau, Ruins]"
+    ],
+    "description": [
+      "Fallen debris blocks the entry to the north, dust-covered and undisturbed.  Faded paintings hang tilted at angles from the walls, their frames bent and warped with time.  The marble bust of an elven male rests on its side on the floor, its base inscribed with archaic runes."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "The Hidden Plateau",
+    "wayto": {
+      "6178": "west",
+      "6180": "east"
+    },
+    "timeto": {
+      "6178": 0.2,
+      "6180": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      343,
+      392,
+      379,
+      428
+    ],
+    "tags": [
+      "creature:krag yeti",
+      "creature:lesser minotaur",
+      "no forageables"
+    ],
+    "uid": [
+      2167031
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 5802,
+    "title": [
+      "[Zaerthu Tunnels, Abandoned Mine]"
+    ],
+    "description": [
+      "A portion of the tunnel wall has collapsed, leaving the few beams supporting it bowed with the added pressure.  The sound of small stones crunching underfoot as you pass is startlingly loud in the silent mines."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Zaerthu Tunnels",
+    "wayto": {
+      "5801": "southeast",
+      "5803": "north"
+    },
+    "timeto": {
+      "5801": 0.2,
+      "5803": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      153,
+      901,
+      163,
+      911
+    ],
+    "uid": [
+      13009022
+    ]
+  }
+}

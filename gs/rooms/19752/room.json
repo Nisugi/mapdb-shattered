@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19752,
+    "title": [
+      "[Zephyr Hall, Library]"
+    ],
+    "description": [
+      "Leather-bound books neatly stacked on built-in shelves line the walls of this room.  Close to the window sits a scrivener's desk and tall chair, while a few small reading tables are fronted with leather chairs.  To one side, a dessert table holds a tray of drinks.  Two opposite walls of shelves are interrupted by a burled maple doorway and a set of double doors carved with fanciful figures from Elanthian history.  A dimly lit hallway leads deeper into the building."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19744": "go doorway",
+      "19753": "go hallway",
+      "19754": "go doors"
+    },
+    "timeto": {
+      "19744": 0.2,
+      "19753": 0.2,
+      "19754": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1692,
+      611,
+      1815,
+      665
+    ],
+    "uid": [
+      4002118
+    ]
+  }
+}

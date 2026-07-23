@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21633,
+    "title": [
+      "[Muddy Village, Entry]"
+    ],
+    "description": [
+      "Deep, muddy ruts mark the pathways of narrow hand-pulled carts that seem to have traversed this road many times.  Tangles of twisted vines encroach upon the roadway, making passage to and from the village beyond difficult for more substantial means of conveyance.  Guttural sounds of alarm can be heard to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21632": "go road",
+      "21634": "northeast"
+    },
+    "timeto": {
+      "21632": 0.2,
+      "21634": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      758,
+      252,
+      771,
+      264
+    ],
+    "uid": [
+      7128001
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 321,
+    "title": [
+      "[Wehnimer's, Taarna Rd.]"
+    ],
+    "description": [
+      "A small house is set back from the curve in the road, in the midst of a carefully tended garden of strange plants.  A twisting path leading to the door is lined with carved wooden pots in which grow many species of pungent herbs.  Two modwir saplings entwine over the door, forming a leafy arch."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "272": "west",
+      "322": "north",
+      "325": "go house"
+    },
+    "timeto": {
+      "272": 0.2,
+      "322": 0.2,
+      "325": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      812,
+      438,
+      848,
+      474
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7060
+    ]
+  }
+}

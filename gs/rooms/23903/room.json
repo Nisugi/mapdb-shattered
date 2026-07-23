@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23903,
+    "title": [
+      "[Moonsedge Castle, Grand Hall]"
+    ],
+    "description": [
+      "Galleries look down on the vastness of the grand hall.  Their gilded railings are brightly polished, glistening in the reflected light of dozens of candelabra on plinths near the room's edge.  Banners and silken flourishes spill lushly from beneath each balcony, softening the severity of the stone construction.  To the west, a black marble archway opens onto a hallway with dark crimson runners."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23898": "west",
+      "23904": "south",
+      "23905": "east"
+    },
+    "timeto": {
+      "23898": 0.2,
+      "23904": 0.2,
+      "23905": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      1049,
+      647,
+      1064,
+      667
+    ],
+    "uid": [
+      4577203
+    ]
+  }
+}

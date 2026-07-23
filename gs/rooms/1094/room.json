@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 1094,
+    "title": [
+      "[Dead Plateau, Plank Bridge]"
+    ],
+    "description": [
+      "A sturdy plank bridge spans the river chasm, offering a westward crossing and a respite from following the chasm deeper into the Dead Plateau's interior.  In the other direction, the trail follows the chasm's edge to the east and the plateau's edge again.  It is fortunate that the crevice narrows to approximately thirty feet at this point, allowing construction of the bridge, for farther up the crevice the sides diverge widely again as far as the eye can see."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1093": "east",
+      "1269": "go plank bridge"
+    },
+    "timeto": {
+      "1093": 0.2,
+      "1269": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1194,
+      946,
+      1204,
+      956
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ironfern root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001017
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21470,
+    "title": [
+      "[Abbey Gallery]"
+    ],
+    "description": [
+      "The gallery bends at an oak-framed maple door in the eastern wall, continuing to the southeast toward a wide marble-arched opening that leads into a chamber that smells of preservatives and old parchment.  Jewel-toned stained glass panes wink from the windows along the southern wall, letting in moonlight but mostly repelling the draft.",
+      "The gallery bends at an oak-framed maple door in the eastern wall, continuing to the southeast toward a wide marble-arched opening that leads into a chamber that smells of preservatives and old parchment.  Jewel-toned stained glass panes wink from the windows along the southern wall, letting in sunlight but mostly repelling the draft."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21468": "west",
+      "21471": "southeast"
+    },
+    "timeto": {
+      "21468": 0.2,
+      "21471": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      381,
+      419,
+      431,
+      472
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4132034
+    ]
+  }
+}

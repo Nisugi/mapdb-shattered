@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 7879,
+    "title": [
+      "[Ruined Potter's Field]"
+    ],
+    "description": [
+      "Rows upon rows of decrepit, wooden grave markers line the field.  Most of the markers have been surrounded by foliage which seems to have grown almost unnaturally thick throughout the area."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7877": "east",
+      "7885": "west"
+    },
+    "timeto": {
+      "7877": 0.2,
+      "7885": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      842,
+      1131,
+      852,
+      1141
+    ],
+    "tags": [
+      "creature:zombie"
+    ]
+  }
+}

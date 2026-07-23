@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 8466,
+    "title": [
+      "[Twisted Trail]"
+    ],
+    "description": [
+      "The mountain juts out here, forcing a detour to the southwest.  As you look up the mountainside, you notice a building nestled back on a cliff.  It seems to be intact, if dilapidated, and although the detail is lost at this distance, it seems to be some sort of abbey."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Temple of Love",
+    "wayto": {
+      "8465": "east",
+      "8467": "southwest"
+    },
+    "timeto": {
+      "8465": 0.2,
+      "8467": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      359,
+      958,
+      369,
+      968
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:wolfshade",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some bolmara lichen",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      2155007
+    ]
+  }
+}

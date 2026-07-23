@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 1196,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The trail grows even more rutted, if that's possible, as it curves from west to north.  Scrubby bushes press in close on both sides.  Dusty looking trees loom over the bushes, and the whole place looks like it could use a good rain."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "474": "go trail",
+      "1197": "north"
+    },
+    "timeto": {
+      "474": 0.2,
+      "1197": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      365,
+      1294,
+      375,
+      1304
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:great brown bear",
+      "creature:mountain ogre",
+      "creature:war troll",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      17101
+    ]
+  }
+}

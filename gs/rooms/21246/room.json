@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21246,
+    "title": [
+      "[What Goes Around]"
+    ],
+    "description": [
+      "The air in this shop is heavy with the scent of leather, and the floor is covered in a variety of odd-colored stains.  The walls are made of vertical wooden slats, each one seemingly more warped and pockmarked than the last, with various lit torches interspersed around the space.  A series of shabby racks stands against the far wall, and a wide barrel stands off to one side.  A greasy sign is nailed to the wall just inside the entrance."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20600": "out"
+    },
+    "timeto": {
+      "20600": 0.2
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 1416,
+    "title": [
+      "[Hangman's Bridge]"
+    ],
+    "description": [
+      "Named for the half-dozen gibbets that bear their hideous fruit just beyond its northern end, this bridge's heavy timbers stretch over the Cairnfang River as it flows west to the bay."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "1415": "north",
+      "1417": "south"
+    },
+    "timeto": {
+      "1415": 0.2,
+      "1417": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      1174,
+      507,
+      1184,
+      517
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      2130004
+    ]
+  }
+}

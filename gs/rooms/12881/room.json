@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12881,
+    "title": [
+      "[Apple Orchard, Pressing Shed]"
+    ],
+    "description": [
+      "A shed crafted from rotting boards sits alone in a small clearing under the shade of a large apple tree.  A trio of ravens caw noisily from their nest among the shed's exposed roof beams."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "12882": "north",
+      "12899": "south"
+    },
+    "timeto": {
+      "12882": 0.2,
+      "12899": 0.2
+    }
+  }
+}

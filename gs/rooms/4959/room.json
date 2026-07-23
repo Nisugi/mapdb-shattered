@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 4959,
+    "title": [
+      "[Seethe Naedal, Crags]"
+    ],
+    "description": [
+      "Finding footholds along this steep path is difficult, as it climbs nearly straight up into the DragonSpine Mountains.  You scramble to keep upright as loose rocks slip underneath your feet, and there is little to hold onto for balance.  The path seems to disappear into silvery mists above.  The downward direction looks somewhat safer, as you can see a rocky trail below that follows the mountain pass.",
+      "Finding your footing along this path is made difficult by the shadows moving across the area.  Loose rocks and earth further hinder efforts to climb further up the path.  Moonlight illuminates the silvery mist into which the path ascends.  Below, the rocky trail follows the mountain pass."
+    ],
+    "paths": [
+      "Obvious paths: north, down"
+    ],
+    "location": "Seethe Naedal",
+    "wayto": {
+      "4958": "down",
+      "4960": "climb face",
+      "4961": "north"
+    },
+    "timeto": {
+      "4958": 0.2,
+      "4960": 0.2,
+      "4961": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1312,
+      575,
+      1322,
+      585
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "some wingstem root",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13025014
+    ]
+  }
+}

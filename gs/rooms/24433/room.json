@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24433,
+    "title": [
+      "[Stormpeak Base, Shimmer Valley]"
+    ],
+    "description": [
+      "With the mountain face to the east and the open range to the west, the winds of the region are unforgiving, and there is little to no shelter.  Mist from a nearby waterfall keeps the rock wall in a perpetual clammy state, and an odd layer of mold has grown along many fallen branches and rotting logs.  Secured to the mountain side are two iron tracks, and a large wooden cage is attached to a series of metal poles and steel wires."
+    ],
+    "paths": [
+      "Obvious paths: west, up"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24381": "go cage",
+      "24432": "up",
+      "24439": "west"
+    },
+    "timeto": {
+      "24381": 0.2,
+      "24432": 0.2,
+      "24439": 0.2
+    },
+    "uid": [
+      13150014
+    ]
+  }
+}

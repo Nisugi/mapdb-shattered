@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 4827,
+    "title": [
+      "[Gyldemar Green, Forest]"
+    ],
+    "description": [
+      "Towering yews cling precariously to the hillside, shadows dancing and flickering over the branches.  From somewhere high in the branches a muted chattering fills the air.  A chilling breeze blows through the area, rustling dead leaves and pine needles."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4826": "southeast",
+      "4828": "west"
+    },
+    "timeto": {
+      "4826": 0.2,
+      "4828": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      144,
+      292,
+      152,
+      300
+    ]
+  }
+}

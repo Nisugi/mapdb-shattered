@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11856,
+    "title": [
+      "[Old Ta'Faendryl, East]"
+    ],
+    "description": [
+      "The path through the ruins turns and skirts along the edge of the city wall.  Tree branches reach through numerous breaks in the wall and cast their leaves across the path, like a creature marking territory on which it plans to lay claim."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11853": "southwest",
+      "11857": "west",
+      "11901": "northeast"
+    },
+    "timeto": {
+      "11853": 0.2,
+      "11857": 0.2,
+      "11901": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1202,
+      633,
+      1212,
+      643
+    ],
+    "tags": [
+      "some bur-clover root",
+      "some wingstem root"
+    ],
+    "uid": [
+      17004068
+    ]
+  }
+}

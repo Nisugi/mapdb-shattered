@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 353,
+    "title": [
+      "[East Row, Spinewood Way]"
+    ],
+    "description": [
+      "The ceramic planters lining the roadway are stark white, though the stylized spinewood trees within them are painted in a vivid chromatic rendition of the typical sort.  The southern portion of the intersection is cobbled with plain stones, contrasting greatly from the roadway to the east and west."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "349": "north",
+      "355": "west",
+      "356": "east",
+      "357": "south"
+    },
+    "timeto": {
+      "349": 0.2,
+      "355": 0.2,
+      "356": 0.2,
+      "357": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1423,
+      91,
+      1433,
+      101
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731029
+    ]
+  }
+}

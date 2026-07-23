@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 1213,
+    "title": [
+      "[Upper Trollfang, Winding Trees]"
+    ],
+    "description": [
+      "The path curves sharply as it snakes through the trees.  Some of the area's firs sport needles with black tips, providing a stark contrast to the usual greenery.  Resting between two of the trees you see a large boulder covered with mud as if it had been recently moved.  A particularly low copse of trees juts out across the path at your ankles.",
+      "The path curves sharply as it snakes through the trees.  Some of the area's firs sport deep green needles with black and silver tips, providing a stark contrast to the usual greenery.  Resting between two of the trees you see a large boulder covered with mud as if it had been recently moved.  A particularly low copse of trees juts out across the path at your ankles."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1212": "northwest",
+      "1214": "northeast",
+      "7873": "go copse"
+    },
+    "timeto": {
+      "1212": 0.2,
+      "1214": 0.2,
+      "7873": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      787,
+      978,
+      797,
+      988
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:tree spirit",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some ephlox moss",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      2123004
+    ]
+  }
+}

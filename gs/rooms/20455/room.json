@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20455,
+    "title": [
+      "[Caligos Isle, Black Sand Beach]"
+    ],
+    "description": [
+      "Halfway between the two cliff headlands that shelter the beach, this crescent midpoint is peacefully quiet except for the muffled thunks of shovel blades hitting the sand.  Small piles of the fine black granules are mounded alongside deep holes, some of which are empty and abandoned, while flickering torches reveal only the heads of their occupants in the other holes."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20454": "east",
+      "20456": "west"
+    },
+    "timeto": {
+      "20454": 0.2,
+      "20456": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      698,
+      566,
+      709,
+      578
+    ]
+  }
+}

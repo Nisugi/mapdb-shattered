@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 8538,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The nauseating smell of sulphur hangs heavy in the air here, stinging your eyes and making your every breath rasp and rattle in your lungs.  The thick mist that blankets this low lying wetland seems to set your mood to the same grey as the surrounding bleak landscape."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8537": ";e move 'southeast'; waitrt?",
+      "8539": ";e move 'northwest'; waitrt?"
+    },
+    "timeto": {
+      "8537": 5.0,
+      "8539": 5.0
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      873,
+      624,
+      883,
+      634
+    ],
+    "tags": [
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "daggerstalk mushroom",
+      "genkew mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some talneo root",
+      "stalk of cattail",
+      "water chestnut",
+      "withered black mushroom"
+    ]
+  }
+}

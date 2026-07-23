@@ -1,0 +1,84 @@
+{
+  "room": {
+    "id": 21337,
+    "title": [
+      "[Red Forest, Derelict Village]"
+    ],
+    "description": [
+      "A compact half-sphere of thick trees circles outward to eventually peel away and reveal the broken and scattered remnants of what appears to have once been a village.  Some wooden buildings remain intact with little overgrowth, while others have been left in useless piles of rubble, smashed or scorched.   Intermittent flecks of silver or golden light can be seen within the hazy mist that saturates the edge of the woods."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "21336": "go fog",
+      "21338": "southeast",
+      "21339": "northeast"
+    },
+    "timeto": {
+      "21336": 0.2,
+      "21338": 0.2,
+      "21339": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      104,
+      472,
+      118,
+      486
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some wolifrew lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480231
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 1096,
+    "title": [
+      "[Dead Plateau, River Chasm]"
+    ],
+    "description": [
+      "A crevice a hundred feet wide blocks passage along the plateau's edge to the east.  Several hundred feet below, a torrent of water gushes out of the crevice in a spectacular waterfall, crashing down to the hills below and winding away to the southeast.  The plateau is arid and inhospitable, indicating that rainfall is a rare occurrence, yet the sheer amount of water suggests a voluminous source.  The only travel options available are to follow the crevice to the north or the plateau's edge to the west."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1095": "north",
+      "1097": "west"
+    },
+    "timeto": {
+      "1095": 0.2,
+      "1097": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1212,
+      980,
+      1222,
+      990
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ironfern root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001014
+    ]
+  }
+}

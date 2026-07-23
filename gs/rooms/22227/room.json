@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22227,
+    "title": [
+      "[Ruins, Graveyard's View]"
+    ],
+    "description": [
+      "A carved stone hut with shuttered doors and windows takes up the majority of this platform.  Resting against the hut's side is a pile of humanoid armor, each half-melted.  In the distance, the ship graveyard surrounding the atoll is clearly visible."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22218": "west",
+      "22226": "south",
+      "22230": "east"
+    },
+    "timeto": {
+      "22218": 0.2,
+      "22226": 0.2,
+      "22230": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      718,
+      385,
+      748,
+      414
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138203
+    ]
+  }
+}

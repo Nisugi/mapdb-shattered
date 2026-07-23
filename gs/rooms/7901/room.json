@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 7901,
+    "title": [
+      "[Hidden Settlement]"
+    ],
+    "description": [
+      "Two small birds sit silently on a tree branch high above you, watching you with a disturbingly uncharacteristic curiosity.  The scent of fresh baked goods draws your attention to a small tent that sits along side of the path."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7895": "northeast",
+      "7897": "southeast"
+    },
+    "timeto": {
+      "7895": 0.2,
+      "7897": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      974,
+      1290,
+      984,
+      1300
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana leaf",
+      "ayana weed",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2123023
+    ]
+  }
+}

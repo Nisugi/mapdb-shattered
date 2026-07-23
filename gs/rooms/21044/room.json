@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21044,
+    "title": [
+      "[The F'Eyrie, Crater Ridge]"
+    ],
+    "description": [
+      "This plateau allows a view of the roiling magma lake in the blackened crater to the northwest.  A minor rock slide has fallen to the southeast that allows access to a rocky ledge looking out over Teras Isle.  The footing is relatively flat with ash covering the entire area."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, southwest"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21031": "southwest",
+      "21045": "southeast",
+      "21046": "east"
+    },
+    "timeto": {
+      "21031": 0.2,
+      "21045": 0.2,
+      "21046": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      431,
+      248,
+      459,
+      277
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023117
+    ]
+  }
+}

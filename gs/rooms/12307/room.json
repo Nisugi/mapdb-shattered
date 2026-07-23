@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 12307,
+    "title": [
+      "[Boreas Meadows, Levantera Road]"
+    ],
+    "description": [
+      "A cobblestone street leads off into the meadow, thin blades of grass poking up here and there between the stones.  Narrow paths of flattened grass wind their way through the tall grasses edging the street, leading up to various homes.",
+      "A cobblestone street leads off into the meadow, thin blades of grass poking up here and there between the stones.  Narrow paths of flattened grass wind their way through the tall grasses to various homes, illumination from their windows helping to guide the way."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "wayto": {
+      "3646": "go gate",
+      "12308": "west"
+    },
+    "timeto": {
+      "3646": 0.2,
+      "12308": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1165,
+      194,
+      1175,
+      204
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "pepperthorn root"
+    ]
+  }
+}

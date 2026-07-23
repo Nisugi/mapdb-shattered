@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 8923,
+    "title": [
+      "[Wizard Guild, Hallway]"
+    ],
+    "description": [
+      "A chill breeze blows steadily from the southwest, stirring the tapestries hung along the damp stone walls.  The wind is cold enough to rime the windowpanes with frost, although the stone beneath you seems unnaturally warm."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest, down"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8922": "southwest",
+      "8924": "east",
+      "8929": "down"
+    },
+    "timeto": {
+      "8922": 0.2,
+      "8924": 0.2,
+      "8929": 0.2
+    }
+  }
+}

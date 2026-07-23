@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 9986,
+    "title": [
+      "[Yegharren Valley, Narrow Cave]"
+    ],
+    "description": [
+      "Massive walls of dark granite meet overhead to form a small passage, shielded from the wind and weather.  The walls are patterned with greenish lichen, and clumps of white-capped mushrooms grow in the sparse patches of soil and debris that have collected in the cool darkness of the cave."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "5010": "out"
+    },
+    "timeto": {
+      "5010": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      970,
+      413,
+      980,
+      423
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13034120
+    ]
+  }
+}

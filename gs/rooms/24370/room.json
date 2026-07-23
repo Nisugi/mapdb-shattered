@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24370,
+    "title": [
+      "[A Twisting Tunnel]"
+    ],
+    "description": [
+      "Twisting sharply, this section of the tunnel turns so that it is impossible to see what is around the bend."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24371": "northwest",
+      "24369": "southwest"
+    },
+    "timeto": {
+      "24371": 0.2,
+      "24369": 0.2
+    },
+    "uid": [
+      13018030
+    ]
+  }
+}

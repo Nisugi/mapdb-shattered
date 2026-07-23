@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 10546,
+    "title": [
+      "[Lunule Weald, Knoll]"
+    ],
+    "description": [
+      "Several small saplings struggle for purchase in the sloping hillside, the thick grass threatening to overtake them.  The strange whistling sound from atop the hill blends with the light breeze, creating an eerie song."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10545": "northeast",
+      "10547": "southeast",
+      "10555": "southwest"
+    },
+    "timeto": {
+      "10545": 0.2,
+      "10547": 0.2,
+      "10555": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      580,
+      1586,
+      592,
+      1597
+    ],
+    "tags": [
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of blueberries",
+      "handful of currants",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      14016017
+    ]
+  }
+}

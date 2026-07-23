@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23891,
+    "title": [
+      "[Moonsedge Castle, Ward]"
+    ],
+    "description": [
+      "Birds have nested in the horns of one of the grotesques overlooking the flagstone walk.  His mouth, a spigot for rainwater runoff from the castle walls, is choked with brambles, the eager greenery having grown down the piping in an unending quest for sunlight and sustenance.  Altogether, the monstrosity looks absurd, and the glower on his face makes it look as if he knows it."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23889": "southwest",
+      "23892": "east"
+    },
+    "timeto": {
+      "23889": 0.2,
+      "23892": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      685,
+      588,
+      703,
+      606
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577111
+    ]
+  }
+}

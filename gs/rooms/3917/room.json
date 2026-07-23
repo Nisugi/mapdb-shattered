@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 3917,
+    "title": [
+      "[Stronghold, Stone Grove]"
+    ],
+    "description": [
+      "Weaving along in a haphazard pattern, the tunnel threads through a series of rock columns.  Each is carved in the image of a tree trunk, with finely rendered bark, branches and an impossibly complex pattern of leaves overhead.  The sculpted tree boles stand solemnly like an army of frozen sentries.  Above, the leaves intertwine in an abundance that staggers the imagination."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, southwest, west"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3912": "southeast",
+      "3918": "west",
+      "3919": "east",
+      "17748": "southwest"
+    },
+    "timeto": {
+      "3912": 0.2,
+      "3918": 0.2,
+      "3919": 0.2,
+      "17748": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      719,
+      515,
+      729,
+      525
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ],
+    "uid": [
+      4292054
+    ]
+  }
+}

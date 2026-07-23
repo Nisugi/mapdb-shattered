@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20991,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "To the north of the path a modest stage has been constructed, not far from the rose gardens that lie just to the east.  A gentle hill rises to the south of the path, affording natural tiered seating to those wishing to watch a performance being enacted on the stage.  Diminutive lights have been set into the base of the stage, allowing for nighttime performances."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20990": "east",
+      "20992": "west"
+    },
+    "timeto": {
+      "20990": 0.2,
+      "20992": 0.2
+    }
+  }
+}

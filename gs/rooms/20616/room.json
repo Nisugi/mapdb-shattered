@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20616,
+    "title": [
+      "[Bloodriven Village, Blot Alley]"
+    ],
+    "description": [
+      "Chipped cobblestones scattered along the alley conspire with the street's acclivity, challenging pedestrians to pass through with ankles untwisted.  A dusty pile of crumbled brick and mortar lies beneath a chipped-up section of the eastern brick wall."
+    ],
+    "paths": [
+      "Obvious paths: south, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "7989": "south",
+      "20615": "out"
+    },
+    "timeto": {
+      "7989": 0.2,
+      "20615": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      772,
+      472,
+      802,
+      501
+    ],
+    "uid": [
+      8214527
+    ]
+  }
+}

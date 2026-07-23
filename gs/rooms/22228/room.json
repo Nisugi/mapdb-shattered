@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22228,
+    "title": [
+      "[Ruins, Stone Structure]"
+    ],
+    "description": [
+      "Seaweed placed atop carefully spaced columns creates a roof over a small, three-walled, stone structure perched on one edge of the platform.  Within the structure, a series of beds stacks one on top of the other along the sides, leaving ample room for activities in the center."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22225": "west",
+      "22226": "north",
+      "22229": "east"
+    },
+    "timeto": {
+      "22225": 0.2,
+      "22226": 0.2,
+      "22229": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      720,
+      489,
+      748,
+      518
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138208
+    ]
+  }
+}

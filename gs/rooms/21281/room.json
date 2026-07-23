@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21281,
+    "title": [
+      "[Haunt of the Silent Investors]"
+    ],
+    "description": [
+      "Large cobblestone blocks, grey and slippery from years of water damage, form the walls of this circular section of sewer, their smooth faces interrupted by the placement of pipes and drains.  A long marble staircase follows the curve of the wall, providing egress for denizens, beneath which are pendant lanterns crafted of glowing witch-balls that are filled with bright white lights.  Two tunnels lead away from the area, each with a small black pennant that prominently displays an ivory raven skull with a bound beak."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": false,
+    "wayto": {
+      "20669": "go staircase",
+      "21293": "southwest",
+      "21302": "northeast"
+    },
+    "timeto": {
+      "20669": 0.2,
+      "21293": 0.2,
+      "21302": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      359,
+      522,
+      378,
+      538
+    ],
+    "uid": [
+      8215001
+    ]
+  }
+}

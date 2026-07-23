@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 3247,
+    "title": [
+      "[A Frozen Battlefield]"
+    ],
+    "description": [
+      "Shattered weapons of pitted steel and broken wooden shields lie scattered about this frigid wasteland.  Scavengers have long since looted anything usable from this carnage, but the debris remaining silently tells the tale of ancient battles and fierce rivalries."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, northwest"
+    ],
+    "location": "the Ice Plains",
+    "wayto": {
+      "3243": "east",
+      "3244": "north"
+    },
+    "timeto": {
+      "3243": 0.2,
+      "3244": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      70,
+      481,
+      80,
+      491
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      7502001
+    ]
+  }
+}

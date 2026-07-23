@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 11628,
+    "title": [
+      "[Miasmal Forest, Slough]"
+    ],
+    "description": [
+      "The pathway is slick from frequent trampling.  A thick clot of reeds, fouled black by rot, clog the slough.  The fetid odor of stagnant water hangs heavy in the air, having infused its stink into the bone-grey fog.  To the south, the path inclines slightly downward."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11627": "northwest",
+      "11629": "south"
+    },
+    "timeto": {
+      "11627": 0.2,
+      "11629": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      769,
+      667,
+      779,
+      677
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "some wingstem root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003018
+    ]
+  }
+}

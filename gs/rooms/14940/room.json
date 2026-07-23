@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14940,
+    "title": [
+      "[Peaceful Meadow, High Grass]"
+    ],
+    "description": [
+      "As a gust of wind moves through the area, it picks up fallen leaves and dozens of flower petals, creating an amazing rainbow of color that swirls about high up in the air.  The grass here is high, above the knees of the average giantman, and a luscious green in color."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14939": "northwest",
+      "14941": "east"
+    },
+    "timeto": {
+      "14939": 0.2,
+      "14941": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      640,
+      173,
+      663,
+      196
+    ],
+    "tags": [
+      "small rose"
+    ],
+    "uid": [
+      101169
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21783,
+    "title": [
+      "[The Sea Hag's Roost, Red Room]"
+    ],
+    "description": [
+      "Painted red trim lends a splash of color to this otherwise whitewashed room.  The soft feather bed itself continues the theme, with linens embroidered with a motif of red hibiscus blooms.  A quaint red-trimmed window looks out on the town below."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21497": "go door"
+    },
+    "timeto": {
+      "21497": 0.2
+    },
+    "uid": [
+      7118313
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19869,
+    "title": [
+      "[Sorcerer Guild, Corridor]"
+    ],
+    "description": [
+      "Smooth limestone walls connect the library and alchemy rooms, their expanses capped by driftwood rafters fitted together by blackened wrought iron bands.  Dangling above the smooth, polished floors is a series of coned globes filled with oil that serve to illuminate the austere passage."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19862": "northeast",
+      "19870": "south"
+    },
+    "timeto": {
+      "19862": 0.2,
+      "19870": 0.2
+    },
+    "image": "vo-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      180,
+      603,
+      218,
+      640
+    ],
+    "uid": [
+      664023
+    ]
+  }
+}

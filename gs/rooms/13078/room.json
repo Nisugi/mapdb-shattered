@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 13078,
+    "title": [
+      "[Forest, Snowflake Path]"
+    ],
+    "description": [
+      "A natural bower of snow-laced pine branches arches over a small stone bench surrounded by a clump of bright purple iceblossoms.  The brisk air is filled with the scents of pine and fresh snow, and a hint of incense wafting from a cabin nearby."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "13077": "southeast",
+      "13079": "northwest"
+    },
+    "timeto": {
+      "13077": 0.2,
+      "13079": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      308,
+      1155,
+      328,
+      1175
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "frostflower",
+      "handful of pinenuts",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "moonflower",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snowberries",
+      "sticks",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      704156
+    ]
+  }
+}

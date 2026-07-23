@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4062,
+    "title": [
+      "[Shanty Town, Muddy Lane]"
+    ],
+    "description": [
+      "The roadway becomes almost impassible as it circles a burned-out stump sitting directly in its path.  Ramshackle dwellings sit crowded around the old stump, as if they are mesmerized by the senseless meander the pitiful excuse for a road is executing.  The hovels lurch shoulder to shoulder, like a stack of dominoes ready to topple over in a cascading heap."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4055": "north",
+      "4063": "west"
+    },
+    "timeto": {
+      "4055": 0.2,
+      "4063": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      544,
+      536,
+      564,
+      556
+    ],
+    "uid": [
+      702314
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 9670,
+    "title": [
+      "[Cysaegir, West Niche]"
+    ],
+    "description": [
+      "A deep hole in the cave's floor divides the room in two.  Lining the wall on the other side of the hole are several small recesses.  Bundles of rolled parchment paper bound by a thin cord fill two of the nooks in the wall.  Clusters of deformed mushrooms crowd the corners, their mottled crowns drooping over as if weighted down with fluid."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the village of Cysaegir",
+    "wayto": {
+      "9669": "out"
+    },
+    "timeto": {
+      "9669": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      227,
+      1415,
+      263,
+      1451
+    ],
+    "uid": [
+      14050023
+    ]
+  }
+}

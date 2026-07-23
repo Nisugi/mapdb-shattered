@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19010,
+    "title": [
+      "[Cavernhold, Corridor]"
+    ],
+    "description": [
+      "This corridor is unremarkable in its features.  It runs from northeast to southwest."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17658": "southwest",
+      "19008": "northeast"
+    },
+    "timeto": {
+      "17658": 0.2,
+      "19008": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      644,
+      935,
+      655,
+      944
+    ]
+  }
+}

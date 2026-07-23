@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 480,
+    "title": [
+      "[Coastal Cliffs]"
+    ],
+    "description": [
+      "A sparse stand of trees partially blocks your view to the south and west.  Gnarled branches bend inland, yet seem to defy the coastal winds with their endurance."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "479": "east",
+      "481": "northwest",
+      "15980": "go trail"
+    },
+    "timeto": {
+      "479": 0.2,
+      "481": 0.2,
+      "15980": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      577,
+      839,
+      607,
+      869
+    ],
+    "tags": [
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:carrion worm",
+      "creature:sea nymph",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some valerian root",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      67002
+    ]
+  }
+}

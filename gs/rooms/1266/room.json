@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 1266,
+    "title": [
+      "[Kharag 'doth Dzulthu, Tunnels]"
+    ],
+    "description": [
+      "Several small torches are mounted upon the walls of this large cavern, casting a dim light across the faces of the occupants.  Half a dozen dwarves scurry about, directing passengers aboard a series of mining carts that barely stop long enough to allow entrance."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Kharag 'doth Dzulthu",
+    "wayto": {
+      "1013": "out",
+      "1261": ";e fput \"buy pass\"\nwaitfor \"You hastily exit the cart\"",
+      "1267": ";e dothistimeout 'buy ticket', 5, /^You already bought a ticket.$|^The dwarf .*You now have passage/; bug = true; 300.times { sleep 0.1; if clear.any? { |line| line =~ /^You hastily enter the mining cart./ }; bug = false; break; end }; unless bug; 3600.times { sleep 0.1; break if clear.any? { |line| line =~ /^You hastily exit the cart/ } }; end"
+    },
+    "timeto": {
+      "1013": 0.2,
+      "1261": ";e if Script.running? 'ego2';nil;else;180.0;end",
+      "1267": 180.0
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      277,
+      487,
+      287,
+      497
+    ],
+    "tags": [
+      "no forageables",
+      "silver-cost:1261:2000",
+      "silver-cost:1267:1000"
+    ],
+    "uid": [
+      13004002
+    ]
+  }
+}

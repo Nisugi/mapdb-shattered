@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19497,
+    "title": [
+      "[Black Banyan, Easterly Limb]"
+    ],
+    "description": [
+      "A single bell is suspended above, hanging from a smaller branch that mimics the path of the larger bough below.  One side of the limb's passage is protectively swathed in ropes, but the other is open to the air, the elements, and the long fall to the muddy ground."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19496": "west",
+      "19498": "northeast"
+    },
+    "timeto": {
+      "19496": 0.2,
+      "19498": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1315,
+      821,
+      1351,
+      857
+    ]
+  }
+}

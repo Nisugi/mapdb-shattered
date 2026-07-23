@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 4750,
+    "title": [
+      "[Gyldemar Forest, Outpost]"
+    ],
+    "description": [
+      "Greyed and cracked, an ancient oak rises from the thick undergrowth, a plethora of broken branches, fallen leaves and other debris scattered about its base.  The old oak has collapsed in upon itself.  Long cracks run the length of its trunk, and the knobby ends of fractured branches protrude at odd angles.  A massive branch has fallen from some height and lodged itself in an opening, providing a steep but stable climb to the upper area of the tree."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4751": "west",
+      "10802": "climb branch",
+      "10803": "southeast"
+    },
+    "timeto": {
+      "4751": 0.2,
+      "10802": 0.2,
+      "10803": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      994,
+      1248,
+      1004,
+      1258
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "luckbloom blossom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some valerian root",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13031071
+    ]
+  }
+}

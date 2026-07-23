@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 18138,
+    "title": [
+      "[Ta'Illistim Keep, Pewter Salon]"
+    ],
+    "description": [
+      "An elaborate labradorite-topped mistwood railing surrounds the well of a spiraling silver staircase, which descends from the center of the room into some lower, deeper chamber.  Set into the circular walls, spaced evenly, are four arches and a silver-plated door.  The ceiling is accented with lacy fan vaulting, the pieces overlapping above in a feathered pattern of argent stone."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "18137": "go door",
+      "18140": "go staircase",
+      "18146": "go cerulean-tiled arch",
+      "18147": "go azure-tiled arch",
+      "18148": "go lapis-tiled arch",
+      "18149": "go sapphire-tiled arch"
+    },
+    "timeto": {
+      "18137": 0.2,
+      "18140": 0.2,
+      "18146": 0.2,
+      "18147": 0.2,
+      "18148": 0.2,
+      "18149": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      484,
+      1002,
+      508,
+      1022
+    ],
+    "uid": [
+      13102005
+    ]
+  }
+}

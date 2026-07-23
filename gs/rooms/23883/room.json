@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23883,
+    "title": [
+      "[Moonsedge, Castle Approach]"
+    ],
+    "description": [
+      "Winding down from the castle's high hilltop, a pale stone bridge stretches, long and serpentine, over a treacherous ravine.  Spread-winged grotesques stand on parapets along the bridge, guarding its length.  The bridge is carved from exquisite white stone aglitter with countless flecks of prismatic mica."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23882": "go bridge",
+      "23884": "west",
+      "23885": "southeast"
+    },
+    "timeto": {
+      "23882": 0.2,
+      "23884": 0.2,
+      "23885": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      440,
+      708,
+      461,
+      727
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577104
+    ]
+  }
+}

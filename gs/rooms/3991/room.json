@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 3991,
+    "title": [
+      "[Griffin's Keen, Switchbacks]"
+    ],
+    "description": [
+      "Halfway up the mountainside, the trail dwindles away to nothing.  The last few feet are so slender as to prevent even a halfling's step.  Ten feet above, another level surface holds the promise of a continuation of the trail."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "3990": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'east'",
+      "3992": ";e empty_hands\nmove 'climb depressions'\nwaitrt?\nfill_hands"
+    },
+    "timeto": {
+      "3990": 4.2,
+      "3992": 0.6
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      798,
+      359,
+      808,
+      369
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302156
+    ]
+  }
+}

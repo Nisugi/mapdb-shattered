@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 21403,
+    "title": [
+      "[Abbey Cloistered Walk]"
+    ],
+    "description": [
+      "The cloister arcade bends northward toward the abbey chapel and east toward the cells of the dorter.  To the west is a cultivated garden, from which the music of falling water and the perfume of wild roses beckons."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "2966": "east",
+      "21402": "west",
+      "21405": "north"
+    },
+    "timeto": {
+      "2966": 0.2,
+      "21402": 0.2,
+      "21405": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      829,
+      529,
+      881,
+      583
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:day:2022-10"
+    ],
+    "uid": [
+      4132043
+    ]
+  }
+}

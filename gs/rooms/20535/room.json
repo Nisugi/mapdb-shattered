@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20535,
+    "title": [
+      "[Caligos Isle, Village Center]"
+    ],
+    "description": [
+      "Roughly cobbled stones form a concentric circle around the crumpled remains of an old well, which issues a wide variety of gurgling and splashing sounds.  Dark sands and crushed shells are scattered upon the ground, which is riddled with tufts of grass, dried seaweed, and partially rotted fish carcasses.  At the edges of the small village center, broken timber and ancient beams lay forgotten in the new growth."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20521": "south",
+      "20522": "west",
+      "20523": "east",
+      "20529": "north"
+    },
+    "timeto": {
+      "20521": 0.2,
+      "20522": 0.2,
+      "20523": 0.2,
+      "20529": 0.2
+    }
+  }
+}

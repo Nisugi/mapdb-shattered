@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20032,
+    "title": [
+      "[Floral Frippery]"
+    ],
+    "description": [
+      "Multiple panels of colorful linen have been tied to the higher extensions of the trees, creating a makeshift enclosure.  Stray tree branches have invaded the walls, causing small tears in the fabric.  Creaking sounds can be heard often as the circular platform sways in the breeze."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20031": "out"
+    },
+    "timeto": {
+      "20031": 0.2
+    }
+  }
+}

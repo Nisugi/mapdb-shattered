@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20041,
+    "title": [
+      "[Circle of Trees, Ground Level]"
+    ],
+    "description": [
+      "A beech tree with wide branches reaches toward the thick green canopy above, adding its leaves to the tapestry of green.  A carpet of moss and flowers softens footsteps, and the steady cadence of gentle dripping adds percussion to the sounds of jungle birds in the branches high above.  A woven ladder of natural fibers dangles near the mighty tree, nearly camouflaged with the pale bark of its trunk."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20021": "southwest",
+      "20040": "go ladder",
+      "20046": "north"
+    },
+    "timeto": {
+      "20021": 0.2,
+      "20040": 0.2,
+      "20046": 0.2
+    }
+  }
+}

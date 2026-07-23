@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21174,
+    "title": [
+      "[Reim Castle, East Wing]"
+    ],
+    "description": [
+      "The wing splits into two grandiose corridors lined with suits of burnished armor and a collection of stone statues.  At the intersection, a carved marble pedestal with a faceless bust resting atop its surface is illuminated by a pair of ostentatious, gilded sconces.  Positioned on either side of the pedestal are marble benches with carved indentations."
+    ],
+    "paths": [
+      "Obvious exits: north, south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21172": "west",
+      "21201": "south",
+      "21204": "north"
+    },
+    "timeto": {
+      "21172": 0.2,
+      "21201": 0.2,
+      "21204": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      342,
+      419,
+      356
+    ]
+  }
+}

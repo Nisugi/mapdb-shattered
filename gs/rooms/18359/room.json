@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 18359,
+    "title": [
+      "[Melgorehn's Crossing, Grassland]"
+    ],
+    "description": [
+      "To the southwest, the towering spire of Melgorehn's Reach looms above the plain.  Its peak is cloaked with clouds, hiding it -- and its secrets -- from view.  Pedestrians pause in their wanderings to gaze up at the famous landmark from which this village draws its name."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18354": "south",
+      "18360": "northeast"
+    },
+    "timeto": {
+      "18354": 0.2,
+      "18360": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      82,
+      660,
+      99,
+      677
+    ],
+    "tags": [
+      "some ambrominas leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      702208
+    ]
+  }
+}

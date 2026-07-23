@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20202,
+    "title": [
+      "[Alhan'naht River, Jungle Pass]"
+    ],
+    "description": [
+      "The narrow passage of the river's northern edges widens here, causing the rough waters to become sluggish as they tumble towards the south.  Muddy banks rise upon either side, and while the eastern banks are choked with thick vines and wild shrub, the western banks are free of brush.  White-flowered arrowhead plants are painted with burgundy hues, their long stems surrounded by broad leaves as they make their home at the river's edge."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20201": "push n",
+      "20203": "go dock",
+      "20207": "push s"
+    },
+    "timeto": {
+      "20201": 5,
+      "20203": 0.2,
+      "20207": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1661,
+      2401,
+      1679,
+      2418
+    ]
+  }
+}

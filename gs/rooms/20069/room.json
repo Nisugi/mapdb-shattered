@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20069,
+    "title": [
+      "[Monsoon Jungle, Sandbar]"
+    ],
+    "description": [
+      "At this point the mist is thinned sufficiently by ocean breezes to allow for a bit of a sea view to become visible, but even so the sight-diffusing vapors float just above the breakers not far from shore.  The eastern bank of the sandbar, as a raised promontory, offers access to the initial depths of the waters below without the separation of any sort of natural shallows."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20054": "west",
+      "20070": "northwest"
+    },
+    "timeto": {
+      "20054": 0.2,
+      "20070": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1700,
+      421,
+      1720,
+      440
+    ]
+  }
+}

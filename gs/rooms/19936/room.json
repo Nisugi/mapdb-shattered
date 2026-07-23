@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19936,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "Swathes of ebon silk, more akin to tattered ribbons than to banners of any sort, run the length of the sandstone walls like ragged fingers of shadow.  Loose grains of sand and broken pieces of turquoise lay in a scattered pile along the ground.  Whistling wind tears at the compound from outside, hissing shrilly in through a small crack in the glass dome above."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19931": "south",
+      "19937": "west",
+      "19940": "east"
+    },
+    "timeto": {
+      "19931": 0.2,
+      "19937": 0.2,
+      "19940": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      628,
+      119,
+      641,
+      133
+    ]
+  }
+}

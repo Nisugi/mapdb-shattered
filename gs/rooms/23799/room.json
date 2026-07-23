@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23799,
+    "title": [
+      "[Frostmain Docks, Shadowed Pier]"
+    ],
+    "description": [
+      "The pilings to either side of the pier rise high like defiant fingers pointing toward the uncaring sky.  They cast cruel shadows over the planks.  Below, the waters are angry and cold, black depths holding unknowable secrets."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23798": "south",
+      "23800": "north"
+    },
+    "timeto": {
+      "23798": 0.2,
+      "23800": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2015,
+      350,
+      2092,
+      425
+    ],
+    "uid": [
+      7133008
+    ]
+  }
+}

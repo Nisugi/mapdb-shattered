@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11225,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "You stand in front of the burnt out remains of one of the towers that used to guard the walls.  To judge from what you can see, it most likely stood several stories tall, although there is little left above the first floor now.  It would seem that most of the upper floors simply vanished or the stones were hauled away at some later time, as there is relatively little debris scattered around."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11224": "southeast"
+    },
+    "timeto": {
+      "11224": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      360,
+      552,
+      370,
+      562
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102036
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21101,
+    "title": [
+      "[Reim Settlement, Bandit Camp]"
+    ],
+    "description": [
+      "Empty kegs of dark ale lay broken on either side of the road, the fermented odor intermingling with the scent of charred flesh.  Tall enamel flagons, strewn amongst the splinters of wood, sit half-filled with ale and blood, the liquid coagulating along each gilded brim.  A small group of maggots squirm amongst the glasses, the insects in turn being greedily devoured by a murder of crows."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21100": "south",
+      "21102": "north"
+    },
+    "timeto": {
+      "21100": 0.2,
+      "21102": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      77,
+      904,
+      91,
+      917
+    ]
+  }
+}

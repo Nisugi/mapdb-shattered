@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22851,
+    "title": [
+      "[Innocent's End, The Carefree]"
+    ],
+    "description": [
+      "Bright candy-colored buildings dot the landscape of verdant green grass and flowers, each shop surrounded by topiaries of whimsical creatures clad in outlandish clothing and accessories, the animals posed in various forms of cartwheels.  The cobblestone road leading from the stained glass gate is covered in doodles scrawled in thick chalk, the rainbow of childish calligraphy stretching outwards towards other areas of the neighborhood."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22753": "go gate",
+      "22849": "northwest",
+      "22850": "northeast"
+    },
+    "timeto": {
+      "22753": 0.2,
+      "22849": 0.2,
+      "22850": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1073,
+      956,
+      1095,
+      977
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083123
+    ]
+  }
+}

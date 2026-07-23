@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16695,
+    "title": [
+      "[Mist Harbor, Courtroom]"
+    ],
+    "description": [
+      "Spartan in design, a prisoner's berth sits before the magistrate of Mist Harbor.  The magistrate himself is seated in a raised platform some ten feet overhead.  The courtroom looks downright foreboding due to the pair of nooses which hang on either side of the bench."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "3659": "west"
+    },
+    "timeto": {
+      "3659": 0.2
+    }
+  }
+}

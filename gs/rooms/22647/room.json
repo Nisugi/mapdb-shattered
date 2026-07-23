@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22647,
+    "title": [
+      "[Galleon, Main Deck]"
+    ],
+    "description": [
+      "Accessible via a sea blue ironwood gangplank, the main deck is outfitted with some cannons on either side.  Ratlines ascend upwards to the crows nest attached to a wooden mast, a pennant fluttering above a storm grey flyrsilk sail.  An opening in the wide-planked deck leads to the cargo hold below, the faint aroma of mildew and livestock mingling with the sea breeze near the hatch."
+    ],
+    "paths": [
+      "Obvious paths: east, west, up, down"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22648": "west",
+      "22649": "down",
+      "22651": "up",
+      "22653": "east"
+    },
+    "timeto": {
+      "22648": 0.2,
+      "22649": 0.2,
+      "22651": 0.2,
+      "22653": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      355,
+      787,
+      371,
+      802
+    ],
+    "uid": [
+      -7117040
+    ]
+  }
+}

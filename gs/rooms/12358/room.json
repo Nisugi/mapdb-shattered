@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12358,
+    "title": [
+      "[Glaesen Star, Master's Cabin]"
+    ],
+    "description": [
+      "Crowded with a bunk, a large seachest, a small seachest, and a small cherrywood desk and stool, this cabin leaves little room for movement.  It is a frightful mess, besides."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "12353": "go door"
+    },
+    "timeto": {
+      "12353": 0.2
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24185,
+    "title": [
+      "[The Herbal Huntsman]"
+    ],
+    "description": [
+      "Lashed to the beams on the slanted ceiling, fragrant herbs infuse the air with a medley of vegetal aromas, mingling with the earthy, woodsy scents of fur and leather from the varied hides draped over the sparse furniture.  An austere iron lantern casts foliated shadows over the bark-stripped rack fashioned from branches against the back wall.  Pulled halfway open, an undyed flax curtain splits the windowless space, a deer-carved oak chest sitting open beside the loosely gathered fabric."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20668": "out",
+      "24186": "go curtain"
+    },
+    "timeto": {
+      "20668": 0.2,
+      "24186": 0.2
+    },
+    "uid": [
+      8212812
+    ]
+  }
+}

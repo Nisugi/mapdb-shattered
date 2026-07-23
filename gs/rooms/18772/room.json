@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18772,
+    "title": [
+      "[Spitfire, Poopdeck Portside]"
+    ],
+    "description": [
+      "The tall mizzenmast's sails are furled, and a couple of halflings are busy in the rigging, checking for wear.  From the mast, a spanker boom traverses the poopdeck's promenade and juts out over the stern rail.  The spanker boom is secured over the beautiful ship's wheel, a masterpiece of polished wood.  Chatter can be heard from the saloon skylight, located just aft of the coach house."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18771": "go stairs",
+      "18810": "east",
+      "18815": "southeast"
+    },
+    "timeto": {
+      "18771": 0.2,
+      "18810": 0.2,
+      "18815": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      14,
+      529,
+      53,
+      566
+    ]
+  }
+}

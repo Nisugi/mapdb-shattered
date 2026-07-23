@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3404,
+    "title": [
+      "[Flashfeet's, Traveller's Togs]"
+    ],
+    "description": [
+      "A row of wooden pegs lines one oak-paneled wall, displaying thick, colorful caps and scarves.  The remaining three walls are covered in rich tapestries suspended from thick mithril rods that hang from the ceiling and embroidered with scenes of local wildlife.  The floor is covered with a lush, white rug made to resemble snow.  A long, glass case that holds a variety of mittens and gloves occupies one corner of the shop.  A young sylvan apprentice tidies the shawls on a nearby wooden rack."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3403": "east",
+      "3405": "west"
+    },
+    "timeto": {
+      "3403": 0.2,
+      "3405": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      759,
+      1320,
+      795,
+      1356
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4043856
+    ]
+  }
+}

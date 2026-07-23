@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19581,
+    "title": [
+      "[Cleric Guild, Alchemic Nexus]"
+    ],
+    "description": [
+      "This octagonal stone chamber is lit by eight flickering torches, one positioned at each corner.  The highly polished white tile floor extends to each of six open doorways.  A gap in the tile between each door allows the warmth of the shifting lava to heat the room."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, south, west, northwest, down, out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19580": "out",
+      "19593": "down",
+      "19594": "northwest",
+      "19595": "west",
+      "19596": "south",
+      "19597": "east",
+      "19598": "northeast",
+      "19599": "north"
+    },
+    "timeto": {
+      "19580": 0.2,
+      "19593": 0.2,
+      "19594": 0.2,
+      "19595": 0.2,
+      "19596": 0.2,
+      "19597": 0.2,
+      "19598": 0.2,
+      "19599": 0.2
+    }
+  }
+}

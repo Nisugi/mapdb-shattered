@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 9376,
+    "title": [
+      "[Cairnfang Forest, Riverbank]"
+    ],
+    "description": [
+      "Upriver, the sandstone walls of the Stepfalls Gorge frame the tumbling waters of the Cairnfang, but the river quiets as it leaves the gorge behind and broadens.  Only two of the ancient stone cairns can be seen from here: one is barely visible amidst the white water at the bottom of the gorge, while the other stands almost straight out in the middle of the river."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "1400": "go trees"
+    },
+    "timeto": {
+      "1400": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1187,
+      806,
+      1197,
+      816
+    ],
+    "tags": [
+      "creature:greater orc",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4745029
+    ]
+  }
+}

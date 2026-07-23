@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 8898,
+    "title": [
+      "[Wehnimer's, South Wharf]"
+    ],
+    "description": [
+      "Dockworkers curse you and each other as they carry their loads from the great trade ships to the warehouses of Wehnimer's Landing.  Intermixed with the dockworkers are the crews of ships from various exotic and faraway ports."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "246": "west",
+      "8899": "go office"
+    },
+    "timeto": {
+      "246": 0.2,
+      "8899": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1053,
+      525,
+      1091,
+      563
+    ],
+    "tags": [
+      "alchemy sea water",
+      "cinnamon bark",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      7113
+    ]
+  }
+}

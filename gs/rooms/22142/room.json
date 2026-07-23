@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22142,
+    "title": [
+      "[Angargreft, Spirit Walk]"
+    ],
+    "description": [
+      "The western wall is partly consumed by a curtain of stringy goop and much of the stone is pocked and porous.  Its source appears to be a crack in the ceiling.  The rocked edges look to have been devoured by some caustic substance.   Some of the translucent threads cling to the westward edge of vast stone steps climbing toward the edifice's terraced second story."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22141": "go steps",
+      "22143": "south"
+    },
+    "timeto": {
+      "22141": 0.2,
+      "22143": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      901,
+      470,
+      916,
+      484
+    ],
+    "uid": [
+      7503430
+    ]
+  }
+}

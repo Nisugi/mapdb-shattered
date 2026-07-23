@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3534,
+    "title": [
+      "[Ta'Vaalor, Caernaeas Var]"
+    ],
+    "description": [
+      "A small stand of trees crowds up against the high city wall, so thickly gathered that the wall itself is barely visible through the leafy boughs.  A small gate, closed and locked, blocks progress down the lone path that disappears into the deep green bower."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the city of Ta'Vaalor",
+    "wayto": {
+      "3533": "west",
+      "3535": "south"
+    },
+    "timeto": {
+      "3533": 0.2,
+      "3535": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      1372,
+      403,
+      1411,
+      441
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14100023
+    ]
+  }
+}

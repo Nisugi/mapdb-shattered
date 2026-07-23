@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 19612,
+    "title": [
+      "[Sorcerer Guild, Foyer]"
+    ],
+    "description": [
+      "This long hallway extends in a gentle arc to the northeast and northwest.  Silver chandeliers hang from the ceiling, the flames from their white candles reflecting brightly off the mirrored walls.  The walls duplicate the chandelier' appearances, giving the effect of a huge room full of chandeliers diminishing in all directions.  A mirrored postern blends virtually seamlessly into the wall, leaving double doors to the north and a massive door to the south as the only intrusions on the radiant effect."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "15931": "go massive door",
+      "19613": "east",
+      "19616": "west",
+      "19623": "go postern",
+      "19632": "go double door"
+    },
+    "timeto": {
+      "15931": 0.2,
+      "19613": 0.2,
+      "19616": 0.2,
+      "19623": 0.2,
+      "19632": 0.2
+    },
+    "image": "ti-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      355,
+      443,
+      395,
+      480
+    ],
+    "tags": [
+      "sorcerer alchemy administrator",
+      "sorcerer guild administrator"
+    ],
+    "uid": [
+      662003
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 11649,
+    "title": [
+      "[Ghastly Swamp]"
+    ],
+    "description": [
+      "The pathway undulates and wends its way through a vale of deep reeds and cattails.  The reeds bow and flutter, although no breeze can be felt.  The fog writhes slowly overhead.  To the southwest a mound of green turf rises up out of the swamp."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11648": "northeast",
+      "11650": "southwest",
+      "11658": "east"
+    },
+    "timeto": {
+      "11648": 0.2,
+      "11650": 0.2,
+      "11658": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      747,
+      339,
+      757,
+      349
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some calamia fruit",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      5004028
+    ]
+  }
+}

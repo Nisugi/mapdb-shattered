@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 708,
+    "title": [
+      "[Ta'Illistim, Glamesine Var]"
+    ],
+    "description": [
+      "A catwalk stretches between the two tall granite buildings that frame the narrowing var.  Thick green vines spill out of planters set into the catwalk to form a leafy veil.  In the cool night air, the vine's heart-shaped green leaves have opened to reveal large white flowers that fill the var with a delightful fragrance.",
+      "A catwalk stretches between the two tall granite buildings that frame the narrowing var.  Thick green vines spill out of planters set into the catwalk, forming a leafy veil that partially obscures the buildings to the north."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "707": "southwest",
+      "709": "north"
+    },
+    "timeto": {
+      "707": 0.2,
+      "709": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1203,
+      362,
+      1228,
+      386
+    ],
+    "uid": [
+      13100056
+    ]
+  }
+}

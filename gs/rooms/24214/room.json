@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24214,
+    "title": [
+      "[Czeroth Subterrane, Tunnels]"
+    ],
+    "description": [
+      "A vein of quartz streaks through the floor of the tunnel, its stark white clashing with the granite to either side.  The stripe continues up one wall in a glittering stratum, where it is riddled with arteries in a variety of colors from rose to pale turquoise.  Several broken shards of stone litter the ground, having evidently rolled down from a raised portion of tunnel to the northwest."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24207": "northwest",
+      "24211": "southwest",
+      "24205": "east"
+    },
+    "timeto": {
+      "24207": 0.2,
+      "24211": 0.2,
+      "24205": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1446,
+      113,
+      1474,
+      143
+    ],
+    "uid": [
+      13041019
+    ]
+  }
+}

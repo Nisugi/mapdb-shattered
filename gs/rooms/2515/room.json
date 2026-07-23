@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 2515,
+    "title": [
+      "[Icemule Trail, Tundra]"
+    ],
+    "description": [
+      "Small, dark holes pockmark the sloping sides of these hills and as you study the area, movement in one of the holes captures your attention.  Amid the multitude of tracks connecting the burrows, you spy signs that something heavy has been dragged through the snow."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2514": "northeast",
+      "2516": "south"
+    },
+    "timeto": {
+      "2514": 0.2,
+      "2516": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      1150,
+      448,
+      1160,
+      458
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "creature:ghost wolf",
+      "ironfern root",
+      "snow pansy"
+    ],
+    "uid": [
+      4044201
+    ]
+  }
+}

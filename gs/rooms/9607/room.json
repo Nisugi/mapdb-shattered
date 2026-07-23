@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 9607,
+    "title": [
+      "[Czeroth Caverns, Great Cavern]"
+    ],
+    "description": [
+      "The roof of the cavern dips here and shining crystals of gypsum are visible in hundreds of cracks and crevices.  A pile of limestone and gypsum on the floor blocks passage into an eastern crevice.",
+      "The roof of the cavern dips here and shining crystals of gypsum are visible in hundreds of cracks and crevices.  A pile of limestone and gypsum on the floor lays beside an eastern crevice."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "9604": "northwest",
+      "9606": "southwest",
+      "9609": "go pool",
+      "21809": "go crev"
+    },
+    "timeto": {
+      "9604": 0.2,
+      "9606": 0.2,
+      "9609": 0.2,
+      "21809": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      1294,
+      311,
+      1304,
+      321
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13007040
+    ]
+  }
+}

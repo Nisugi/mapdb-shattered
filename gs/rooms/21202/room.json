@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21202,
+    "title": [
+      "[Reim Castle, East Wing]"
+    ],
+    "description": [
+      "On either side of a wide corridor are a series of pale driftwood doors spaced evenly apart.  Embroidered on the carpet below is an intricate representation of a merchant vessel sailing across the sea of silken fabric.  At the end of the hallway, an arched double-wide door sits open, its carved hardwood adorned with golden, flora-filled scrollwork."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21201": "northwest",
+      "21203": "go door"
+    },
+    "timeto": {
+      "21201": 0.2,
+      "21203": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      438,
+      407,
+      452,
+      419
+    ]
+  }
+}

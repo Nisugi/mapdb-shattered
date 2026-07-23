@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23599,
+    "title": [
+      "[Endeltime Estates, Mawk Street]"
+    ],
+    "description": [
+      "An off-center carousel sits half-buried in the blackened mud, consumed alongside several wooden benches bordering the broken ride, separating it from the houses encircling the area.  The painted horses have been ripped off their poles, torn limb from limb, then discarded in a pile of ichor-stained detritus."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "wayto": {
+      "23596": "northwest",
+      "23602": "south"
+    },
+    "timeto": {
+      "23596": 0.2,
+      "23602": 0.2
+    },
+    "uid": [
+      8086028
+    ]
+  }
+}

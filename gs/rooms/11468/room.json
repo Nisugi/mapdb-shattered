@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11468,
+    "title": [
+      "[Maelstrom Bay, Bottom]"
+    ],
+    "description": [
+      "A rocky wall, strewn with dark green clumps of bladder rockweed, rises to the east.  A boulder the size of a hermit's hut is sunk into the sand of the bay floor.  Small, brightly- colored fish dart back and forth between the barnacle-covered boulder and the rockweed."
+    ],
+    "paths": [
+      "Obvious exits: north, south, southwest, west, northwest, up"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11459": ";e move 'swim south'; waitrt?",
+      "11467": ";e move 'swim west'; waitrt?",
+      "11470": ";e move 'swim north'; waitrt?",
+      "11471": ";e move 'swim northwest'; waitrt?",
+      "16060": ";e move 'swim up'; waitrt?"
+    },
+    "timeto": {
+      "11459": 2.0,
+      "11467": 2.0,
+      "11470": 2.0,
+      "11471": 2.0,
+      "16060": 3.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      976,
+      1234,
+      986,
+      1244
+    ],
+    "uid": [
+      304221
+    ]
+  }
+}

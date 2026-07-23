@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 7000,
+    "title": [
+      "[Castle Darkstone, Outer Ward]"
+    ],
+    "description": [
+      "This wide space lies between the inner and outer curtain walls and extends all the way around the castle.  You stand just inside the portcullis which leads out of the castle through the gatehouse.  Before you stands the massive inner curtain wall whose crumbling towers rise high above you.  To the south of here is the inner curtain gatehouse."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6998": ";e fput 'kneel'\nfput 'kiss portcullis'\nfput 'stand' unless standing?",
+      "7001": "north",
+      "7025": "south"
+    },
+    "timeto": {
+      "6998": 0.2,
+      "7001": 0.2,
+      "7025": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      488,
+      428,
+      498,
+      438
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:lesser stone gargoyle",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45106
+    ]
+  }
+}

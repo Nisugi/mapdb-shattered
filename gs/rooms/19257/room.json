@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19257,
+    "title": [
+      "[Feywrot Mire, Bald Cypress Arc]"
+    ],
+    "description": [
+      "Trapped underneath the fallen trunks of three bald cypress trees, rough stonework breaches the water far from shore, with no indication of what lies beneath the water's surface.  Skirting the edge of the black, muddy banks, small ripples of water swish back-and-forth in violent measure.  The rapid movement fills the air with a soft, repetitive noise akin to nails scratching on flesh."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19254": "southeast",
+      "19258": "go church",
+      "19260": "northwest"
+    },
+    "timeto": {
+      "19254": 0.2,
+      "19258": 0.2,
+      "19260": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      847,
+      96,
+      883,
+      131
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20677,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "Curving slightly, this narrow corridor of stone is lined with tattered banners behind battered suits of armor.  Thick animal hides of various sizes and species serve as throw rugs to adorn the otherwise grey stone."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20676": "southeast",
+      "20693": "north"
+    },
+    "timeto": {
+      "20676": 0.2,
+      "20693": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1203,
+      491,
+      1233,
+      520
+    ],
+    "uid": [
+      8213004
+    ]
+  }
+}

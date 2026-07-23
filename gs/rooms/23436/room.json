@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23436,
+    "title": [
+      "[Sorcerer Guild, Winding Passage]"
+    ],
+    "description": [
+      "The dry rivercourse narrows here, forced into a channel between two granite intrusions.  The old riverbed descends steeply as it rounds the corner, falling away to the southeast."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23435": "southwest",
+      "23437": "southeast",
+      "23440": "go passageway"
+    },
+    "timeto": {
+      "23435": 0.2,
+      "23437": 0.2,
+      "23440": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      625,
+      466,
+      663,
+      506
+    ],
+    "uid": [
+      667006
+    ]
+  }
+}

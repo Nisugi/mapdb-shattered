@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 6020,
+    "title": [
+      "[Yander's Farm, Barn]"
+    ],
+    "description": [
+      "Thick, tall weeds cover the ground on this side of the barn, making passage difficult.",
+      "Thick, tall weeds cover the ground on this side of the barn, making passage difficult.  The weeds spread out down an embankment to the east, and it is apparent that the soil is poor and useless for farming.  Wide rain gullies cut through the embankment, exposing rocks and stones.  The barn's east wall rises to a height of approximately twelve feet.  Its expanse is flat and unmarred except for a long wooden door set in the northern end."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Yander's Farm",
+    "wayto": {
+      "6013": "southwest",
+      "10489": "northwest"
+    },
+    "timeto": {
+      "6013": 0.2,
+      "10489": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      725,
+      428,
+      735,
+      438
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14005009
+    ]
+  }
+}

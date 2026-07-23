@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22737,
+    "title": [
+      "[Western Harbor, Sewers]"
+    ],
+    "description": [
+      "Twin circles of light, one originating in the east and the other in the northwest, meet in this corner of the passage and create odd shadows upon the cobblestoned walls and ceiling.  The faint sound of scratching and clawing punctuates the air, though the source is not readily available."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22738": "northwest"
+    },
+    "timeto": {
+      "22738": 0.2
+    },
+    "uid": [
+      265420
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 1478,
+    "title": [
+      "[Solhaven, Nerite Lane]"
+    ],
+    "description": [
+      "Achieving a trim, conservative air, the buildings in this area are all fronted with tiles in earthtones and pastels.",
+      "Achieving a trim, conservative air, the buildings in this area are all fronted with tiles in earthtones and pastels.  To the south, just beyond a high wall of white stone, a high-spired temple rises into the sky like a golden beacon."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1475": "east",
+      "1477": "west"
+    },
+    "timeto": {
+      "1475": 0.2,
+      "1477": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      819,
+      702,
+      843,
+      726
+    ],
+    "uid": [
+      4209047
+    ]
+  }
+}

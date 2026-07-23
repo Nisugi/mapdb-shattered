@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 2677,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "Whirling snow is tinted an incongruous rose color by the low arctic light.  Then, a lull in the wind offers a breathtaking vision!  Mantled by the storm's flurry, a monument perches on the mountain's top, immense in size and of extraordinary beauty.  Columns march across the facade, their tops almost lost in the clouds, framing a colossal door.  Beside the door, a shining gold crown is mounted in bas-relief, erratically throwing out brilliant reflections as light fights through the fog to caress it.",
+      "Whirling snow is tinted silvery grey by the low arctic moonlight.  Then, a lull in the wind offers a breathtaking vision!  Mantled by the storm's flurry, a monument perches on the mountain's top, immense in size and of extraordinary beauty.  Columns march across the facade, their tops almost lost in the clouds, framing a colossal door.  Beside the door, a gold crown is mounted in bas-relief, erratically throwing out muted reflections as moonlight fights through the fog to caress it."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "wayto": {
+      "2675": ";e push_result = dothistimeout 'push tine', 10, /^Slowly, the stone ring surrounding the crown rotates, finally stopping with the tine set with the|^You grasp the top tine and try to turn it, but it won't even budge.$/ until push_result =~ /^Slowly, the stone ring surrounding the crown rotates, finally stopping with the tine set with the (?:reflective glass stone aligned with the word 'Honor'|clear crystal stone aligned with the word 'Truth'|milky white stone aligned with the word 'Piety'|dull grey stone aligned with the word 'Humility'|flawless silver stone aligned with the word 'Faith'|veil iron stone aligned with the word 'Courage').$|^You grasp the top tine and try to turn it, but it won't even budge.$/; unless push_result.nil? or push_result == 'You grasp the top tine and try to turn it, but it won\\'t even budge.'; unless mana < 100; castables = [ 110, 120, 140, 210, 216, 230, 420, 425, 430, 520, 540, 620, 625, 650, 1040, 1110, 1115, 1601, 1602, 1603, 1604, 1607, 1613, 1614, 1615 ].sort.reverse; castables.collect! { |num| Spell[num] }; castables.delete_if { |spell| spell.nil? or !spell.known? }; mana_needed = 100; while (mana_needed > 0) and (  (spell = castables.find { |s| s.mana_cost <= mana_needed })  or  (spell = castables.reverse.find { |s| s.mana_cost >= mana_needed })  ); loop { cast_result = spell.cast('crown'); break unless cast_result =~ /^\\[Spell Hindrance for/ }; mana_needed -= spell.mana_cost; sleep 0.1; end; end; fput 'touch crown'; fput 'say Aenatumgana'; sleep 0.5; end; move 'go door'",
+      "2678": "northeast"
+    },
+    "timeto": {
+      "2675": 2.0,
+      "2678": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      748,
+      526,
+      758,
+      536
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20131,
+    "title": [
+      "[Alhan'aht River, Blossom Pool]"
+    ],
+    "description": [
+      "Ferns and flora burst out of the bottom of the cliff face, and mossy vines hang down from above, their curling ends tangling in birds of paradise, torch ginger, and golden goddess blossoms.  The exotic plants, however, merely provide a fragrant border dwarfed by a dark pool of water that a heavy stream of water splashes into with an oddly distinct delicacy.  In the darkness, chittering and scampering sounds are clearly audible, and a pair of yellowed eyes stare out from a branch just overhead."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "20130": "push se",
+      "20132": "go rocks",
+      "20192": "push n",
+      "20194": "push sw"
+    },
+    "timeto": {
+      "20130": 5,
+      "20132": 0.2,
+      "20192": 5,
+      "20194": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1060,
+      1240,
+      1079,
+      1259
+    ]
+  }
+}

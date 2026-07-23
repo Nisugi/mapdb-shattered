@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 233,
+    "title": [
+      "[Wehnimer's, Cheridin Ave.]"
+    ],
+    "description": [
+      "Several small shops crowd along the street, which is composed of the back walls of the high buildings bordering the central square.  Each storefront vies with the others for street space and the attention of the many travellers who pass through here.  A few traders, hoping to take advantage of some late business attracted by the nearby temple, have set up stands and pushcarts filled with clothing, trinkets and souvenirs.",
+      "Several small shops crowd along the street, which is composed of the back walls of the high buildings bordering the central square.  Each storefront vies with the others for street space and the attention of the many travellers who pass through here.  Other traders, hoping to take advantage of the traffic attracted by the nearby temple, have set up stands and pushcarts spilling over with clothing, trinkets and souvenirs gathered during their travels far and wide."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "232": "north",
+      "234": "east",
+      "1244": "go shop"
+    },
+    "timeto": {
+      "232": 0.2,
+      "234": 0.2,
+      "1244": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      509,
+      878,
+      545,
+      914
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7084
+    ]
+  }
+}

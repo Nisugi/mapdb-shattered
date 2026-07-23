@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6718,
+    "title": [
+      "[Upper Dragonsclaw, Clearing]"
+    ],
+    "description": [
+      "Thorny branches tangle and twist along the contorted path.  A decrepit stone tower looms darkly before you, nearly hidden behind the brush.  Stopping to peer closely at the tower, you spot a small entrance nearly hidden behind some toppled boulders."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6717": "southwest",
+      "6719": "go entrance"
+    },
+    "timeto": {
+      "6717": 0.2,
+      "6719": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      314,
+      925,
+      324,
+      935
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      4121002
+    ]
+  }
+}

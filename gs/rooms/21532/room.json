@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 21532,
+    "title": [
+      "[Wandering Eye Market]"
+    ],
+    "description": [
+      "Black, azure, and cerulean paint spreads across the cobblestones of the large market, the pigments converging upon an enormous sandstone fountain that has a towering bronze kraken statue rising out of it.  Firelight spills from lanterns clutched in four of the statue's arcing arms, each positioned over a different stone bench to create a small pool of light.  A thatched driftwood store, built just beyond the shadow of the nearby cliffs, has its doors thrown wide to the cool night air."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "20239": ";e move 'go rift'; UserVars.shattered_nexus_exit = '21532'",
+      "21486": "north",
+      "21488": "northwest",
+      "21517": "west",
+      "21521": "southwest",
+      "21530": "south",
+      "21533": "go store",
+      "21536": "southeast",
+      "21539": "east",
+      "21545": "northeast"
+    },
+    "timeto": {
+      "20239": 0.2,
+      "21486": 0.2,
+      "21488": 0.2,
+      "21517": 0.2,
+      "21521": 0.2,
+      "21530": 0.2,
+      "21533": 0.2,
+      "21536": 0.2,
+      "21539": 0.2,
+      "21545": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      406,
+      373,
+      419,
+      388
+    ],
+    "tags": [
+      "kraken",
+      "meta:mapcategory:Kraken's Fall",
+      "meta:mapcategory:Towns",
+      "meta:mapname:Kraken's Fall",
+      "pandanus twig",
+      "town"
+    ],
+    "uid": [
+      7118221
+    ]
+  }
+}

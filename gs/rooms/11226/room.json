@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11226,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The mist curls around you, taking almost familiar shapes.  Faces, figures and creatures seem to hang back at the edge of your vision.  As you near this small brick structure, you see that it still stands, mostly intact.  The only damage appears to be the result of time and neglect.  Too small to be a building, perhaps it was an oven or incinerator at one time."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, southwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11224": "east",
+      "11227": "southwest",
+      "11228": "southeast"
+    },
+    "timeto": {
+      "11224": 0.2,
+      "11227": 0.2,
+      "11228": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      333,
+      579,
+      343,
+      589
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102037
+    ]
+  }
+}

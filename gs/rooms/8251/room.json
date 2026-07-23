@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 8251,
+    "title": [
+      "[Wolves' Den, Bedchamber]"
+    ],
+    "description": [
+      "This room contains what was once a sizeable bed, now lying in a heap upon the floor.  A tarnished oil lamp stands upon a table."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Wolves' Den",
+    "wayto": {
+      "8235": "out"
+    },
+    "timeto": {
+      "8235": 0.2
+    },
+    "uid": [
+      390033
+    ]
+  }
+}

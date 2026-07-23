@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20483,
+    "title": [
+      "[Damsel of the Deep, Passageway]"
+    ],
+    "description": [
+      "Pale blue carpeting muffles extraneous noise between the staterooms lining the companionway, but sounds of dishes, glassware, and muted conversations drift in from a pair of heavy mahogany doors trimmed in brass which stand open at the aft end of the passage.  The swaying of brass lanterns suspended from the ceiling lends a rhythmic undulation of light back and forth across the teak panelled walls."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Damsel of the Deep",
+    "wayto": {
+      "20481": "north",
+      "20485": "go doors",
+      "20486": "go entrance",
+      "20487": "go black door"
+    },
+    "timeto": {
+      "20481": 0.2,
+      "20485": 0.2,
+      "20486": 0.2,
+      "20487": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      544,
+      687,
+      558,
+      701
+    ]
+  }
+}

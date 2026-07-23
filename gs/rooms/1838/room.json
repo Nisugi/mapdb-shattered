@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 1838,
+    "title": [
+      "[The Bank of Kharam-Dzu]"
+    ],
+    "description": [
+      "Surly dwarves grumble in line, clutching their coin-purses to their chests.  Opposite the doors is a high, black steel counter.  A spectacled dwarf is perched behind it, squinting at you from atop his tall chair.  All around him, bald heads and flailing hands bob up and down frantically.  The clinking of coins mixes with giggles of glee from the back."
+    ],
+    "paths": [
+      "Obvious exits: out",
+      "Obvious exits: south, out"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1837": "out",
+      "19634": "south"
+    },
+    "timeto": {
+      "1837": 0.2,
+      "19634": 0.2
+    },
+    "tags": [
+      "bank"
+    ],
+    "uid": [
+      3003042
+    ]
+  }
+}

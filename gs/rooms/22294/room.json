@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22294,
+    "title": [
+      "[Rumor Woods, Hammer Way]"
+    ],
+    "description": [
+      "The shouts of the roaring crowd from within the viewing stands to the south compete with the noise of the ringing anvils to the north.  Over all of the din, merchants pitch their sales to passersby, whose uttered curses in return bemoan ankle-deep mud and horse dung.  On either side of the way, freshly cut tree stumps are splashed with cobalt paint, some bearing detailed black and white unicorns."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22249": "northeast",
+      "22254": "north",
+      "22259": "west",
+      "22295": "go stall",
+      "22296": "go wool tent",
+      "22297": "go canvas tent",
+      "22298": "east"
+    },
+    "timeto": {
+      "22249": 0.2,
+      "22254": 0.2,
+      "22259": 0.2,
+      "22295": 0.2,
+      "22296": 0.2,
+      "22297": 0.2,
+      "22298": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      659,
+      453,
+      703,
+      497
+    ],
+    "uid": [
+      8208738
+    ]
+  }
+}

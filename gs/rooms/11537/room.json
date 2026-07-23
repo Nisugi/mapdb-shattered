@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 11537,
+    "title": [
+      "[Shattered Moors]"
+    ],
+    "description": [
+      "Tendrils of grey mist coil around the few low trees.  The mist is thick enough to obscure the lay of the terrain, but not so thick that it hides the pathway.  The topmost branches of the low trees are silhouetted by the cool bluish light of the moons.",
+      "Tendrils of grey mist coil around the few low trees.  The mist is thick enough to obscure the lay of the terrain, but not so thick that it hides the pathway.  The topmost branches of the low trees are illuminated by the warm yellow light of the sun."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11536": "southeast",
+      "11538": "northwest"
+    },
+    "timeto": {
+      "11536": 0.2,
+      "11538": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      513,
+      735,
+      523,
+      745
+    ],
+    "tags": [
+      "alligator lily",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:moor eagle",
+      "creature:moor hound",
+      "creature:moor witch",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "some wingstem root",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      420020
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18192,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "You come upon a silent oak tree, resilient and strong, patiently extending its reach towards the sun.  Scattered about the ground, a blanket of acorns and twigs adds an ungraceful crunch to your step."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "18191": "south",
+      "18193": "north"
+    },
+    "timeto": {
+      "18191": 0.2,
+      "18193": 0.2
+    },
+    "uid": [
+      312021
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22980,
+    "title": [
+      "[Gleyminn Anni River, Ford]"
+    ],
+    "description": [
+      "Well worn paths deep with ruts lead down to the river on either side of the bank.  Posts are sunk deep into the soft ground on either side, each wound with heavy ropes which lay in large coils nearby.  While the current is not fast-moving, its difficult to judge the depth of the water to ford safely."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "wayto": {
+      "22979": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?",
+      "22981": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22979": 0.2,
+      "22981": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1369,
+      878,
+      1391,
+      899
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083411
+    ]
+  }
+}

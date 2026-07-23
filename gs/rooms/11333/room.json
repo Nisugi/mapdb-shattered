@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 11333,
+    "title": [
+      "[Citadel, Gardens]"
+    ],
+    "description": [
+      "Lined with tile, a large pool rests in the center of the citadel's garden.  A statue carved in the likeness of Aeia, a local goddess of the earth, stands in the middle of the pool.  The water that feeds the pool seeps forth from the base of the statue."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11332": "northwest",
+      "11334": "southeast",
+      "11335": "southwest"
+    },
+    "timeto": {
+      "11332": 0.2,
+      "11334": 0.2,
+      "11335": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1034,
+      929,
+      1044,
+      939
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "bunch of wild grapes",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "flathead mushroom",
+      "fragrant white lily",
+      "genkew mushroom",
+      "golden buttercup",
+      "golden flaeshorn berry",
+      "handful of oats",
+      "handful of raspberries",
+      "heath aster",
+      "pink clover blossom",
+      "purple eggplant",
+      "red clover blossom",
+      "rose-marrow root",
+      "small dandelion",
+      "small flower",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some mistweed",
+      "some motherwort",
+      "some murkweed",
+      "some sovyn clove",
+      "some wiregrass",
+      "sprig of alyssum",
+      "sprig of Imaera's Lace",
+      "sprig of larkspur",
+      "sprig of thanot",
+      "trollfear mushroom",
+      "vermilion fire lily",
+      "white clover blossom",
+      "wild chokecherry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      2102054
+    ]
+  }
+}

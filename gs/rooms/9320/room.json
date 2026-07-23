@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 9320,
+    "title": [
+      "[Zortahg's Spine, Highroad]"
+    ],
+    "description": [
+      "Within the deep shadow of the southern battlement, unmelted snow forms a stark band along the granite roadway, dwindling into the distance.",
+      "White within the deep shadow of the southern battlement, unmelted snow forms a stark band along the granite roadway, dwindling into the distance."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Central Caravansary",
+    "wayto": {
+      "1344": "west",
+      "9321": "east"
+    },
+    "timeto": {
+      "1344": 0.2,
+      "9321": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      730,
+      740,
+      740,
+      750
+    ],
+    "tags": [
+      "creature:large ogre",
+      "meta:forage-sensed:day:2022-09",
+      "no-spirit-guide"
+    ],
+    "uid": [
+      4748003
+    ]
+  }
+}

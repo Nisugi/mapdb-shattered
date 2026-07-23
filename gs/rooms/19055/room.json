@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19055,
+    "title": [
+      "[Cavernhold, Lake Shore]"
+    ],
+    "description": [
+      "Bright green sand arcs gracefully around this shore of the large underground lake.  The dim light of the cavern prevents you from seeing the distant northern shore."
+    ],
+    "paths": [
+      "Obvious exits: east, south, southwest, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19056": "west",
+      "19061": "southwest",
+      "19062": "south",
+      "19063": "east"
+    },
+    "timeto": {
+      "19056": 0.2,
+      "19061": 0.2,
+      "19062": 0.2,
+      "19063": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      336,
+      657,
+      347,
+      670
+    ]
+  }
+}

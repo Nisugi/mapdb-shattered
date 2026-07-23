@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 1329,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "A single tree stands a lonely vigil on the plain.  Its outstretched limbs reach for the sky, straining to touch the clouds that pass overhead.  A bird, sitting in the tree, suddenly bursts into song, filling the air with music."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1328": "northeast",
+      "1330": "southwest"
+    },
+    "timeto": {
+      "1328": 0.2,
+      "1330": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      207,
+      819,
+      217,
+      829
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some pennyroyal stem",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024007
+    ]
+  }
+}

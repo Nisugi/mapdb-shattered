@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7741,
+    "title": [
+      "[Mossy Caverns, Tunnel]"
+    ],
+    "description": [
+      "A shrieking wind from the south carries clouds of fine debris through the passage, making vision difficult at best."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7740": "north",
+      "7754": "south"
+    },
+    "timeto": {
+      "7740": 0.2,
+      "7754": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      1056,
+      1236,
+      1066,
+      1246
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "cave moss",
+      "creature:dark vysan",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "some bur-clover root",
+      "some cave moss",
+      "some pothinir grass",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4381017
+    ]
+  }
+}

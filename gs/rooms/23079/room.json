@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 23079,
+    "title": [
+      "[Masqued Intentions, Entry]"
+    ],
+    "description": [
+      "Pallets made of wood are arranged in an orderly fashion against an opposite wall, illuminated by the dim light coming in through a window that has been fogged over.  Barren walls and broken furniture show signs of wear and neglect, with several pieces in multiple stages of disrepair.  Several porcelain masks are strung from some luxurious black silk ribbon affixed to an oak beam erected into the ceiling, while a small stone stairwell leads down to a basement below."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22854": "go door",
+      "23080": "west",
+      "23520": "go stone stairwell"
+    },
+    "timeto": {
+      "22854": 0.2,
+      "23080": 0.2,
+      "23520": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084283
+    ]
+  }
+}

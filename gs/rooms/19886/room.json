@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19886,
+    "title": [
+      "[Sorcerer's Isle, Forest]"
+    ],
+    "description": [
+      "Coppery beech trees bearing patches of lush moss, thriving parasitically on the rough grey bark, grow in small groups apart from the taller, bough-spreading white oaks.  Some of the dark green foliage bear spiny orange-red pods, hedgehog galls, temporary home for young wasps.  A crooked path winds around the trunks in a north-south direction, while a narrow ravine leads down to an old creekbed."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "19885": "go ravine",
+      "19888": "south"
+    },
+    "timeto": {
+      "19885": 0.2,
+      "19888": 0.2
+    }
+  }
+}

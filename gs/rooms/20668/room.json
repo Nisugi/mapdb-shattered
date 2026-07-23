@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20668,
+    "title": [
+      "[Bloodriven Village, Hushed Park]"
+    ],
+    "description": [
+      "Encircled by shadows and seedy brick buildings, the small park is more grey than green.  Thick tufts of crabgrass seem to battle the coarse monkeygrass for domination, while tangled knots of dark bushes separate the road from the attempted cultivation.  Rising in startling contrast to the surrounding area, a row of bright green hedges seems starkly out of place amid the unhappy expanse."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20593": "southwest",
+      "20669": "go hedges",
+      "24185": "go wooden lean-to"
+    },
+    "timeto": {
+      "20593": 0.2,
+      "20669": 0.2,
+      "24185": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      923,
+      651,
+      952,
+      680
+    ],
+    "uid": [
+      8214537
+    ]
+  }
+}

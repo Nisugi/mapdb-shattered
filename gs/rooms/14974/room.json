@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14974,
+    "title": [
+      "[Ravenswood, Forest]"
+    ],
+    "description": [
+      "The path winds through a small clearing.  The patch of moonlight between the trees is filled with a heavy growth of ferns that stands four feet high.  Bright fireflies flitter around trails leading through the ferns to several small cottages set back in the shadows of the woods.",
+      "The path winds through a small clearing.  The patch of sunlight between the trees is filled with a heavy growth of bright green ferns that stands four feet high.  Bright yellow butterflies flitter around trails leading through the ferns to several small cottages set back in the shadows of the woods."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14973": "northwest",
+      "14986": "east"
+    },
+    "timeto": {
+      "14973": 0.2,
+      "14986": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      877,
+      319,
+      896,
+      338
+    ],
+    "uid": [
+      701204
+    ]
+  }
+}

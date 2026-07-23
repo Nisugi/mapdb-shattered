@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20321,
+    "title": [
+      "[Caligos Isle, High Plateau]"
+    ],
+    "description": [
+      "Ragged outcroppings of shale and flagstone swallow a wrought iron railing that encircles the pathway, their ragged protrusions blocking the view of the distant ocean and scenery.  Twining bands of paddle weed spread their dark green leaves through the area, their hairy roots clutching at the cobblestones to soak up any spare moisture they can find.  The crumbled remains of a tower, its base buried in the stone, rises roofless into the distance and creates darker shadows upon the mountain slag.",
+      "Thick and viscous, the mist strangles the area with its dank tendrils and its blanketing dampness.  Water drips from several bands of paddle weed that are imbedded in the cobbles of the path, their green leaves glimpsed briefly as the gloom sporadically parts to emit the moonlight from above.   Dark shadows play upon the crumbled remains of a crumbled flagstone tower in the distance, while a ragged shale outcropping is surrounded by echoing winds and voluminous darkness."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20318": "north",
+      "20322": "go building",
+      "20323": "go door",
+      "20324": "south"
+    },
+    "timeto": {
+      "20318": 0.2,
+      "20322": 0.2,
+      "20323": 0.2,
+      "20324": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      181,
+      445,
+      194,
+      456
+    ]
+  }
+}

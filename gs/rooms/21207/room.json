@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21207,
+    "title": [
+      "[Reim Castle, Royal Chambers]"
+    ],
+    "description": [
+      "A trail of sooty footprints mars the otherwise perfect white marble leading up to a narrow window.  On either side of the window, lightless torches are hung evenly on whitewashed walls.  Carved into the wall surrounding the window is the depiction of a devolving man, one side of his body a soupy mess."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21208": "go window"
+    },
+    "timeto": {
+      "21208": 0.2
+    }
+  }
+}

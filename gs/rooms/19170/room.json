@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19170,
+    "title": [
+      "[The Bearded Dome]"
+    ],
+    "description": [
+      "Various exotic flora in pots and planters have been arranged to mimic the natural environment beneath an expansive domed canopy.  Lined with smooth river stones, a winding path spirals inward from a verdant vine-patterned flap to the tent's center."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19169": "go flap",
+      "19324": "southwest"
+    },
+    "timeto": {
+      "19169": 0.2,
+      "19324": 0.2
+    }
+  }
+}

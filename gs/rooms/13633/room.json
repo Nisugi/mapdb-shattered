@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 13633,
+    "title": [
+      "[Zuie's Outfitting]"
+    ],
+    "description": [
+      "Textured black silk walls rise from a glossy black ebonwood floor.  Just above a serene golden wyvern fountain hangs a tattered merchant permit, and a high arched ceiling completes the picture.  A iron-bound ebonwood chest and an intricately carved ebonwood stand stand side by side in the middle of the room."
+    ],
+    "paths": [
+      "Obvious exits: north, east, out"
+    ],
+    "wayto": {
+      "10448": "out",
+      "13655": "east",
+      "13656": "north"
+    },
+    "timeto": {
+      "10448": 0.2,
+      "13655": 0.2,
+      "13656": 0.2
+    }
+  }
+}

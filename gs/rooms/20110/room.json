@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20110,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Oversized fireflies flit about the grassy fields, their round bodies flickering off and on at random intervals.  In the distance, a mist-shrouded mountain towers over the center of the island, its peak barely visible in the moonlight."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20109": "east",
+      "20111": "west"
+    },
+    "timeto": {
+      "20109": 0.2,
+      "20111": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      640,
+      2320,
+      660,
+      2339
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "room": {
+    "id": 4119,
+    "title": [
+      "[Upper Trollfang, Glatoph]"
+    ],
+    "description": [
+      "Oaks and aspens mingle with the modwirs, and acorns crunch under your feet.  Poison oak tangles through the underbrush, keeping you carefully on the path.  Birds call over your head, leaves and twigs rustling to mark their passage in the branches.",
+      "Oaks and aspens mingle with the modwirs, and acorns crunch under your feet.  Poison oak tangles through the underbrush, keeping you carefully on the path.  Nocturnal animals, possibly mice, stir fallen leaves in their haste to remain unseen by any passing owl."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "4118": "east",
+      "4120": "northwest"
+    },
+    "timeto": {
+      "4118": 0.2,
+      "4120": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      519,
+      734,
+      529,
+      744
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:ice troll",
+      "creature:snow crone",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of pinenuts",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some pine needles",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      35007
+    ]
+  }
+}

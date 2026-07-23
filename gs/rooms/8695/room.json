@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 8695,
+    "title": [
+      "[Silverwood Manor, Courtyard]"
+    ],
+    "description": [
+      "Surrounded by a pristine white stone wall, the rear of the courtyard is shaded by the boughs of numerous trees.  A multi-colored stone path leads west, guiding students to the main courtyard of the manor.  Short boxwood hedges line the edge of the path."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "wayto": {
+      "3506": "out",
+      "13532": "go door"
+    },
+    "timeto": {
+      "3506": 0.2,
+      "13532": 0.2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21157,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "The parapets are topped with helmets of various races, each helm painted with a mock face.  Sloping down and away from the steep stairs behind, the cobblestone wall widens dramatically ahead.  A row of oak buckets lines the base of the wall, each containing a long wooden ladle and filled with scum-topped water."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21148": "west",
+      "21158": "east"
+    },
+    "timeto": {
+      "21148": 0.2,
+      "21158": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      439,
+      604,
+      453,
+      617
+    ]
+  }
+}

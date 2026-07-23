@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 2559,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "Further travel to the east is cut off by a large mountain.  The cliff provides some cover from the wind and snow, although not enough for you to feel secure from the cold.  Two ice totems stand facing the mountain, sentinels against some unknown threat.",
+      "Further travel to the east is cut off by a large mountain.  It provides some cover from the wind and snow, but not enough for you to feel secure from the cold.  Two ice totems stand facing the mountain, sentinels against some unknown threat."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2558": "southeast",
+      "2560": "west"
+    },
+    "timeto": {
+      "2558": 0.2,
+      "2560": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1055,
+      510,
+      1065,
+      520
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153017
+    ]
+  }
+}

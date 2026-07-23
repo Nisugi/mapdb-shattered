@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19523,
+    "title": [
+      "[Haunted Pass, Dense Trees]"
+    ],
+    "description": [
+      "The heavily wooded path begins to thin out some, allowing sunlight to pour in from the sky above.  To the northeast, an enormous weeping willow reaches to the sky, its long branches draping creeping foliage down to the ground.  To the northwest, the forest thickens, causing the area to be masked in vegetation."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19522": "northeast",
+      "19524": "northwest"
+    },
+    "timeto": {
+      "19522": 0.2,
+      "19524": 0.2
+    }
+  }
+}

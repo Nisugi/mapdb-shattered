@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24294,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "The crescent-shaped rim overlooks an alien plaza centered around a luminous white crystal, the cyclopean construction possessed of strange geometries not meant for humanoid occupation.  Immense in scope and towering in height, the crystal sparks with occasional flashes of power from within.  A fringe of flowstones dangles from the ceiling of the overlook like descending talons, obscuring the view in places."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24295": "west",
+      "24293": "northeast"
+    },
+    "timeto": {
+      "24295": 0.2,
+      "24293": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      729,
+      923,
+      766,
+      953
+    ],
+    "uid": [
+      13041204
+    ]
+  }
+}

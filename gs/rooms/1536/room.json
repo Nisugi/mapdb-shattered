@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 1536,
+    "title": [
+      "[Solhaven, Murre Bending]",
+      "[Solhaven, Murre Court]"
+    ],
+    "description": [
+      "Although of good construction and well-maintained, the half-timber townhomes lining both sides of the road are definitely a step down from the walled villas and manors to the east and north.  Huddled in a doorway, a trio of young boys chat quietly as they stoop to examine some object of vital interest.",
+      "The waves of the Sunderer's Glaive lap at the white sands surrounding Murre Court, where large piles of materials lie around the foundation of a nascent construction project.  Pastel paints stand out like ghostly lights over the dark walls that, but for a high archway, would seal the court completely off from the street.  Spades of emerald imflass protrude from tops of the walls, making the archway the only safe means of egress."
+    ],
+    "paths": [
+      "Obvious paths: east, south",
+      "Obvious paths: east"
+    ],
+    "wayto": {
+      "1496": "east"
+    },
+    "timeto": {
+      "1496": 0.2
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 5656,
+    "title": [
+      "[Warrens]"
+    ],
+    "description": [
+      "Thick ropelike roots protruding from the walls have been hacked away to allow further passage in both directions.  Most of the underground tendrils are brown and dried, but a few still ooze a sticky brownish sap.  Trapped within the syrupy fluid are numerous tiny insects, this meal evidently their last."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5654": "south",
+      "5657": "north"
+    },
+    "timeto": {
+      "5654": 0.2,
+      "5657": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      629,
+      660,
+      639,
+      670
+    ],
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4006012
+    ]
+  }
+}

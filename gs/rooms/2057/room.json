@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 2057,
+    "title": [
+      "[Teras Isle, Grasslands]"
+    ],
+    "description": [
+      "Thick reedy blades of grass grow higher than most of the dwarves whose booted tracks crisscross the ground.  Gentle hills rise and fall, blocking your view of all but the inland peaks and the sky."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2056": "north",
+      "2058": "go road"
+    },
+    "timeto": {
+      "2056": 0.2,
+      "2058": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      599,
+      405,
+      609,
+      415
+    ],
+    "tags": [
+      "small daisy",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wiregrass",
+      "wavepetal blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      3009004
+    ]
+  }
+}

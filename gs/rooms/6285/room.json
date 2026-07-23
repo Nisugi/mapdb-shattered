@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 6285,
+    "title": [
+      "[Dirt Mines, A Really Big Bucket]"
+    ],
+    "description": [
+      "A large bucket, half filled with dirt, sways precariously at the end of a set of heavy ropes.  Down below, the shaft stretches away into endless darkness, while light glimmers above. The bucket swings back and forth, striking first one side of the shaft and then the other, sending showers of dust into the shadowy depths.  There's a dark opening in one wall, and with good timing you might climb down the side of the bucket and into the opening.",
+      "A large bucket, half filled with dirt, sways precariously at the end of a set of heavy ropes.  Down below, the shaft stretches away into endless darkness, while moonlight glimmers above. The bucket swings back and forth, striking first one side of the shaft and then the other, sending showers of dust into the shadowy depths.  There's a dark opening in one wall, and with good timing you might climb down the side of the bucket and into the opening."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6284": ";e move 'climb rope'",
+      "6286": ";e move 'climb side'"
+    },
+    "timeto": {
+      "6284": 0.2,
+      "6286": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      309,
+      289,
+      319,
+      299
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cave moss",
+      "creature:giant rat",
+      "creature:kobold",
+      "creature:rabid squirrel",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "some cave moss",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      372003
+    ]
+  }
+}

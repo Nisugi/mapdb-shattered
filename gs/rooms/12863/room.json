@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12863,
+    "title": [
+      "[Forest Path]"
+    ],
+    "description": [
+      "A dirt road cuts through the small glade, running north and south from a large ebon gate at the edge of the forest to the outskirts of a small village.  The woods are thick with life, but silent."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "wayto": {
+      "12864": "north"
+    },
+    "timeto": {
+      "12864": 0.2
+    }
+  }
+}

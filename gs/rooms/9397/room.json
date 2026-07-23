@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 9397,
+    "title": [
+      "[Darbo Phoop's, Consignment]"
+    ],
+    "description": [
+      "The shop's granite floor continues to extend into this area, but has changed from blue to dark grey streaked with white swirls.  From the ceiling, a massive contraption hangs by tightly woven rope, its purpose unclear."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "9396": "east"
+    },
+    "timeto": {
+      "9396": 0.2
+    },
+    "tags": [
+      "consignment",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      160014
+    ]
+  }
+}

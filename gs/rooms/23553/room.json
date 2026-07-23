@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23553,
+    "title": [
+      "[Farain's Shack]"
+    ],
+    "description": [
+      "The walls are painted orange with splashes of black.  A series of knives are stuck into the shape of a heart on the wall, each with a heart-shaped pommel.  A large mauve rug is stretched out across the floor, its surface covered in red stains."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22803": "out",
+      "23554": "go beaded doorway",
+      "23555": "south"
+    },
+    "timeto": {
+      "22803": 0.2,
+      "23554": 0.2,
+      "23555": 0.2
+    },
+    "uid": [
+      8084741
+    ]
+  }
+}

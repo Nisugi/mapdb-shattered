@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19274,
+    "title": [
+      "[Feywrot Mire, Limestone Strand]"
+    ],
+    "description": [
+      "The peat in most of this spot has been trampled away, exposing the sand and limestone beneath.  In one direction, however, the reeds and grass grow taller, and a narrow passageway leads through their arching verdancy.  At the edge of the black water, a large, heavily charred stump is nearly obscured by the moss hanging from the black gum tree branches overhead.  In comparison, not a single strand of moss drapes over the black ash trees that dot both land and water."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19266": "east",
+      "19275": "west"
+    },
+    "timeto": {
+      "19266": 0.2,
+      "19275": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      558,
+      24,
+      594,
+      61
+    ]
+  }
+}

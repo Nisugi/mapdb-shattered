@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19942,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "Draping down from a quartet of cracked alabaster columns are several shredded ebony raw silk banners.  Their threadbare remains are like sinewy strips of decay-blackened intestine, curling and shifting with the currents of air wheezing through the hall.  The domed ceiling above lets a few streams of light through, the rest of its surface obscured by a constant blanket of sand scraping across it from the outside."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19934": "west",
+      "19944": "east",
+      "19945": "north"
+    },
+    "timeto": {
+      "19934": 0.2,
+      "19944": 0.2,
+      "19945": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      725,
+      153,
+      739,
+      166
+    ]
+  }
+}

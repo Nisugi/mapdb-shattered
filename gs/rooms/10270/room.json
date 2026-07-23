@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 10270,
+    "title": [
+      "[Fearling Pass, Cobbled Road]"
+    ],
+    "description": [
+      "Young maples flourish amid some more stately trees and much of the landscape gives way to brush, as the dirt trail merges with a limestone-cobbled road.  A well-kept sign, trimmed to a point that directs traffic southeast, stands along one side of this maintained pass."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Fearling Pass",
+    "wayto": {
+      "6101": "southeast",
+      "10170": "north",
+      "10271": "go footpath"
+    },
+    "timeto": {
+      "6101": 0.2,
+      "10170": 0.2,
+      "10271": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      852,
+      740,
+      862,
+      750
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "shallot",
+      "sky-blue delphinuris",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14002017
+    ]
+  }
+}

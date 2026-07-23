@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 309,
+    "title": [
+      "[Wehnimer's, South Ring Rd.]"
+    ],
+    "description": [
+      "South Ring Road leads to the outskirts of Shanty Town, the poorest section of Wehnimer's Landing.  The contrast between the colorful, well-kept buildings of the bazaar and main square and the dingy hovels to the east is striking.  Most passers-by move hurriedly to the west or north to the river crossing.  A ragged child cowers against the south wall, looking lost and forgotten."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "308": "west",
+      "310": "north",
+      "315": "east"
+    },
+    "timeto": {
+      "308": 0.2,
+      "310": 0.2,
+      "315": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1050,
+      1053,
+      1085,
+      1089
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7017
+    ]
+  }
+}

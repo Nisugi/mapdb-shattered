@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22281,
+    "title": [
+      "[The Gallant Groom]"
+    ],
+    "description": [
+      "Constructed to the same specifications as a roomy box stall, this space contains no horses, but instead displays the tools of a horse groomer's trade.  An open crate set upon the clean straw floor holds various currycombs, and a sturdy shelf upon one wall displays a selection of fine brushes.  Entry to the next box stall, perhaps with additional wares, is provided through a latticed archway draped with a red woolen horse blanket."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": false,
+    "wayto": {
+      "22280": "out",
+      "22282": "go archway"
+    },
+    "timeto": {
+      "22280": 0.2,
+      "22282": 0.2
+    },
+    "uid": [
+      8209111
+    ]
+  }
+}

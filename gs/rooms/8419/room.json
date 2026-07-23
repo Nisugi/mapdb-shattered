@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8419,
+    "title": [
+      "[Thanatoph Bowels, Cavern]"
+    ],
+    "description": [
+      "Dripping stalagmites make tinny *plinks* as droplets fall into a stagnant pool off to one side.  Occasional low rumbles can be heard, the vibration in the ground creating tiny ripples on the waters surface."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8418": "south",
+      "8420": "north",
+      "8429": "west",
+      "8430": "east"
+    },
+    "timeto": {
+      "8418": 0.2,
+      "8420": 0.2,
+      "8429": 0.2,
+      "8430": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1258,
+      700,
+      1268,
+      710
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293043
+    ]
+  }
+}

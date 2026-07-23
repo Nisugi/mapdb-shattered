@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23319,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "Shimmering light passing through the turbulent water overhead casts a dappled light and shadows over the sand.  The fat stems of a thicket of bulrushes stand like ranks of spears to the east, serving as home to countless small fish that dart about the safe haven."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, northwest, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23305": "swim up",
+      "23317": "swim northwest",
+      "23320": "swim east",
+      "23321": "swim southeast"
+    },
+    "timeto": {
+      "23305": 0.2,
+      "23317": 0.2,
+      "23320": 0.2,
+      "23321": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1204,
+      1091,
+      1221,
+      1109
+    ],
+    "uid": [
+      14117118
+    ]
+  }
+}

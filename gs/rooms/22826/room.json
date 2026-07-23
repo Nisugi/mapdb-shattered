@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22826,
+    "title": [
+      "[Vigil's End, Ruins]"
+    ],
+    "description": [
+      "Toppled, vine-choked columns, crumbling ogee arches, and shattered limestone tiles serve as the last vestiges of an expansive, derelict structure.  Stone steps, pulverized to resemble a ribbed ramp, descend off the northern edge to a shallowly flooded path.  The glassy surface reflects the image of bare-boned trees hazed green with emerging buds, their gnarled roots obstacles to the waterlogged door tucked into the cracked base of the ruins."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22817": "northwest",
+      "22828": "southeast",
+      "23055": "go waterlogged door"
+    },
+    "timeto": {
+      "22817": 0.2,
+      "22828": 0.2,
+      "23055": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1089,
+      373,
+      1112,
+      393
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083098
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22128,
+    "title": [
+      "[Angargreft, Berserker's End]"
+    ],
+    "description": [
+      "Pieces of the roof have collapsed into the chamber below, releasing the faint stink of lizard through the resulting gaps.  The unsteady wreckage is draped in slimy silk that fluoresces faintly in the light of the aurora.  Though the glimpses of the chamber below come through crevices too small to pass through, they offer tantalizing hints of glinting riches hoarded within."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22123": "north",
+      "22124": "west",
+      "22127": "south"
+    },
+    "timeto": {
+      "22123": 0.2,
+      "22124": 0.2,
+      "22127": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      690,
+      147,
+      706,
+      161
+    ],
+    "uid": [
+      7503492
+    ]
+  }
+}

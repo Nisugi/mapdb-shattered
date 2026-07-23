@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20222,
+    "title": [
+      "[New Look, Hair Coloration]"
+    ],
+    "description": [
+      "The canvas walls of this small pavilion are hung with carefully tied bundles of hair in a variety of colors.  A vat of lye sits next to the pinned-back tent flap, but even that extra ventilation isn't enough to keep the harsh vapors from stinging your eyes.  Casually stacked on a low counter are bowls of henna paste, vinegar, sodden ashes, and dark ink."
+    ],
+    "paths": [
+      "Obvious exits: north, east, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "211": "go flap",
+      "20226": "northwest",
+      "20227": "east",
+      "20228": "north"
+    },
+    "timeto": {
+      "211": 0.2,
+      "20226": 0.2,
+      "20227": 0.2,
+      "20228": 0.2
+    },
+    "uid": [
+      9006421
+    ]
+  }
+}

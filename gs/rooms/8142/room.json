@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 8142,
+    "title": [
+      "[Clearing]"
+    ],
+    "description": [
+      "Pines ringing the clearing provide a constant twilight, their boughs heavy with long, fragrant needles.  Although the trees stand back, seemingly respectful of the circle's perimeter, the invasive ferns have surrendered little ground.  They dance around the pine's feet, lacing among an embankment of boulders blanketing a rise that borders the clearing on one side.",
+      "Pines ringing the clearing deepen the night's shadows, their boughs heavy with long, fragrant needles.  Although the trees stand back, seemingly respectful of the circle's perimeter, the invasive ferns have surrendered little ground.  They dance around the pines' feet, lacing among an embankment of boulders blanketing a rise that borders the clearing on one side."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the distant forest",
+    "wayto": {
+      "4280": ";e fput 'search'\nmove 'climb path'",
+      "8143": "climb boulder"
+    },
+    "timeto": {
+      "4280": 0.2,
+      "8143": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1252,
+      84,
+      1262,
+      94
+    ],
+    "tags": [
+      "acantha leaf",
+      "blackberries",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "slender twig",
+      "soft white mushroom",
+      "stalk of bluebells",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "walnuts",
+      "white passionflower",
+      "wild chokecherry",
+      "wild orchid",
+      "willow twig",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      386064
+    ]
+  }
+}

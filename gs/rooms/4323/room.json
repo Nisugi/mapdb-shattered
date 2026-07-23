@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 4323,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "Rubble fills the majority of this section of the mine and it is difficult to move between the fallen timbers.  Rocks of all sizes lay piled in your path making your footing treacherous."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, south"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4322": "southeast",
+      "4324": "south",
+      "4333": "east"
+    },
+    "timeto": {
+      "4322": 0.2,
+      "4324": 0.2,
+      "4333": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      700,
+      497,
+      710,
+      507
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24023
+    ]
+  }
+}

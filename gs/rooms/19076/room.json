@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19076,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "The tunnel roof slopes down toward the south, hampering movement in that direction.  Just about eye level there is a horizontal crevice running for about three feet, and at its widest point is about six inches high.  A scrabbling sound can be heard from inside it, and sand and small stones are gently propelled out, falling to the floor. Looking down, you see the bones of a small creature of some sort."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19074": "southwest",
+      "19077": "north"
+    },
+    "timeto": {
+      "19074": 0.2,
+      "19077": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1109,
+      756,
+      1119,
+      768
+    ]
+  }
+}

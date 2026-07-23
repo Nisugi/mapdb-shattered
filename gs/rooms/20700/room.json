@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20700,
+    "title": [
+      "[Duskruin Arena, Stygian Annex]"
+    ],
+    "description": [
+      "Long rows of shelves covered in various wares, weapons and equipment, line the entirety of the back wall behind a long polished granite countertop.  A large chandelier hangs from a coiled chain at the center of the room, its tongs holding glass orbs that glow with a white arcane light."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20699": "out"
+    },
+    "timeto": {
+      "20699": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1282,
+      319,
+      1302,
+      338
+    ],
+    "uid": [
+      8213021
+    ]
+  }
+}

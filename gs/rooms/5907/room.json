@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 5907,
+    "title": [
+      "[Ta'Vaalor, Victory Gate]"
+    ],
+    "description": [
+      "The towering limestone facade of the Victory Gate is heavily carved with scenes of battle.  Hordes of elves fight faceless wraithen shapes, as flames rise from the ground and jagged, ripped clouds hang above.  Several city guardsmen stand near the gate, inspecting all who pass."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the city of Ta'Vaalor",
+    "wayto": {
+      "3516": ";e move 'go gate'",
+      "5948": "southwest"
+    },
+    "timeto": {
+      "3516": 10.0,
+      "5948": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      1126,
+      370,
+      1136,
+      380
+    ],
+    "tags": [
+      "advguard",
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14100052
+    ]
+  }
+}

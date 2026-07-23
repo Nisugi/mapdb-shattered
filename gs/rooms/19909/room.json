@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19909,
+    "title": [
+      "[Locus Lyceum, Trophy Gallery]"
+    ],
+    "description": [
+      "Dark green bamboo poles decorate the southern wall and are interrupted where a vine-etched golden linden archway has been placed, its wide frame allowing silvery moonlight to fill the gallery.  In contrast to the darker hues of its opposing wall, the northern wall is fashioned of blonde zebra wood and has several bands of azure-dyed iron that spread outward from a sturdy iron-reinforced door.  Portraits, plaques, and display cases rest against each wall."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19905": "south",
+      "19906": "west",
+      "19908": "east",
+      "19910": "go door"
+    },
+    "timeto": {
+      "19905": 0.2,
+      "19906": 0.2,
+      "19908": 0.2,
+      "19910": 0.2
+    }
+  }
+}

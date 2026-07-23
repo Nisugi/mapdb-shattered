@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 18919,
+    "title": [
+      "[Stashers and Slashers, Attire]"
+    ],
+    "description": [
+      "Bright sunlight streams through the three portal windows which dot one side of this long, narrow space, falling on the items hung from a series of upturned wood hooks running along the dark paneled wall opposite the windows.  A glass-fronted dark wood wardrobe takes up the entire back wall.",
+      "Silvery moonlight filters through the three portal windows which dot one side of this long, narrow space, falling on the items hung from a series of upturned wood hooks running along the dark paneled wall opposite the windows.  A dimly lit chandelier hangs overhead, casting flickering light and long shadows over the area.  A glass-fronted dark wood wardrobe takes up the entire back wall."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18830": "southwest"
+    },
+    "timeto": {
+      "18830": 0.2
+    }
+  }
+}

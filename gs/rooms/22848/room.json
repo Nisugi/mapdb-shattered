@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22848,
+    "title": [
+      "[Innocent's End, The Explorers]"
+    ],
+    "description": [
+      "Leafy vines of bright green crawl across the rocky ground, their lengths entwining with the tall wooden treehouses flanking the dense foliage-covered road.  Iridescent-winged avians flit across the walkway, landing safely in the branches shading the path from the elements, the occasional call echoing from above.  The sweet scent of tropical fruits permeates the air, the sap-covered trees dotting the horizon."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22846": "northeast",
+      "22850": "southwest",
+      "23568": "go byway"
+    },
+    "timeto": {
+      "22846": 0.2,
+      "22850": 0.2,
+      "23568": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1149,
+      878,
+      1173,
+      900
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083120
+    ]
+  }
+}

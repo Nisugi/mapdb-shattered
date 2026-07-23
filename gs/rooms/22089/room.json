@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 22089,
+    "title": [
+      "[Eldurhaart, Heart Tree]"
+    ],
+    "description": [
+      "A huge hoarbeam tree has far outgrown the boundaries of its species, stretching its enormous limbs toward the sky.  Spherical lanterns are suspended from braided iron links woven through the old giant's gnarled branches.  Within a hollow at the base of the still-living colossus is a grand hall open to the elements.  A series of steps formed from the tree's twisted roots rises up to the hall's cavernous entrance."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22088": "south",
+      "22090": "go steps",
+      "22091": "west",
+      "22095": "east",
+      "22096": "north"
+    },
+    "timeto": {
+      "22088": 0.2,
+      "22090": 0.2,
+      "22091": 0.2,
+      "22095": 0.2,
+      "22096": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1225,
+      640,
+      1241,
+      655
+    ],
+    "tags": [
+      "angelica root",
+      "bright red cranberry",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "luckbloom blossom",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "sassafras leaf",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark",
+      "yew twig"
+    ],
+    "uid": [
+      7503345
+    ]
+  }
+}

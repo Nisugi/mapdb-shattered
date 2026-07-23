@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21106,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "A brittle tree trunk partially obscures one side of the road, its limbs left shattered across the way.  Various carvings and crude pictures decorate the sand-smoothed surface, the detailing highlighted by handprints of bright red."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21099": "south",
+      "21107": "north"
+    },
+    "timeto": {
+      "21099": 0.2,
+      "21107": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      144,
+      869,
+      155,
+      881
+    ]
+  }
+}

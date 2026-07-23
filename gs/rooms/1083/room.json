@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 1083,
+    "title": [
+      "[Dead Plateau]"
+    ],
+    "description": [
+      "To the east, the thick blanket of fog traps the land under its white, unmoving canopy.  To the west, the Dead Plateau's interior stretches away in a maze of cracks and crevices across an unnaturally flat expanse.  Before you, the hard stone trail follows the plateau edge.  Behind you, the hard stone trail follows the plateau edge.  The sameness seems to stretch forever, and the cold, dry wind follows you, adding to the monotony with its constant rising and ebbing wail."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1082": "north",
+      "1084": "south"
+    },
+    "timeto": {
+      "1082": 0.2,
+      "1084": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1367,
+      877,
+      1377,
+      887
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ironfern root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001029
+    ]
+  }
+}

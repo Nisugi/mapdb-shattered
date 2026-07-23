@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14399,
+    "title": [
+      "[Noralgar Hollow, Tall Trees]"
+    ],
+    "description": [
+      "A tall stand of black oaks shelter the cabins built at their feet.  Red bud and dogwood trees grow around the feet of the taller woods, their leaves a graceful second canopy beneath the taller oaks.  Thick hedges of holly create a hedgerow to the north, bedecked with bright red berries."
+    ],
+    "paths": [
+      "Obvious paths: north, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14397": "northwest",
+      "14398": "north"
+    },
+    "timeto": {
+      "14397": 0.2,
+      "14398": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      264,
+      1411,
+      284,
+      1431
+    ],
+    "tags": [
+      "stick"
+    ],
+    "uid": [
+      702417
+    ]
+  }
+}

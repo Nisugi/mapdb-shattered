@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20511,
+    "title": [
+      "[Caligos Isle, Ivory Maw]"
+    ],
+    "description": [
+      "Bone white stalagmites thrust upwards from the fissured floor of the chamber, the tapered columns grasping towards the blackness of the ceiling above.  Set between a gap of the pale protrusions is a frayed rope bridge leading further down into the darkness of the cavern."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20510": "go bridge",
+      "20512": "up"
+    },
+    "timeto": {
+      "20510": 0.2,
+      "20512": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      516,
+      202,
+      528,
+      215
+    ]
+  }
+}

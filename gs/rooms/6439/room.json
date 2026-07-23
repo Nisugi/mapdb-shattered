@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 6439,
+    "title": [
+      "[Abandoned Mine]"
+    ],
+    "description": [
+      "This short straight tunnel runs from the north to the south and its walls have been worked so that they are nearly smooth.  There are no beams or timbers supporting the passage, but they are probably not needed as this tunnel has been carved from solid rock.  You can hear the steady drip of water from somewhere to the north."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6438": "south",
+      "6440": "north"
+    },
+    "timeto": {
+      "6438": 0.2,
+      "6440": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1152,
+      109,
+      1162,
+      119
+    ],
+    "tags": [
+      "cave moss",
+      "creature:krolvin mercenary",
+      "creature:krolvin warfarer",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      93076
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 9963,
+    "title": [
+      "[Orcswold, Village Camp]"
+    ],
+    "description": [
+      "Several primitive huts, built of rough-hewn wood and branches and thatched with bundles of long dried grass, are scattered around the dusty clearing.  A strong animal stench permeates the air, and the ground is rife with the trampled leavings of dogs."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9962": "north",
+      "9964": "east",
+      "9965": "southeast",
+      "9966": "south",
+      "9983": "go hut"
+    },
+    "timeto": {
+      "9962": 0.2,
+      "9964": 0.2,
+      "9965": 0.2,
+      "9966": 0.2,
+      "9983": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      891,
+      832,
+      901,
+      842
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue whortleberry",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13034306
+    ]
+  }
+}

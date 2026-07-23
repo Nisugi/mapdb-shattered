@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20689,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "A pair of oversized greatswords hang above a set of stone steps, leading up into the arena seating, the corridor lined with iron sconces that provide flickering light.  Other weapons of a wide variety are mounted to the back wall, serving as ominous decor."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20688": "go steps",
+      "20696": "east",
+      "20697": "west",
+      "21297": "go tunnel"
+    },
+    "timeto": {
+      "20688": 0.2,
+      "20696": 0.2,
+      "20697": 0.2,
+      "21297": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1424,
+      149,
+      1454,
+      179
+    ],
+    "uid": [
+      8213008
+    ]
+  }
+}

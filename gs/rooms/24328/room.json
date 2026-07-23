@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24328,
+    "title": [
+      "[Lair of the Hunter, Altar]"
+    ],
+    "description": [
+      "Steps hewn out of the natural rock underfoot rise toward a cylindrical chamber with a high ceiling shot through with veins of pyrite.  A heavily gilded triptych painted with laquer adorns the wall behind an ornate altar of tawny marble.  Lithe golden figures support the altar, wrought musculatures bunching as if beneath its weight."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Crawling Shore",
+    "wayto": {
+      "24327": "south"
+    },
+    "timeto": {
+      "24327": 0.2
+    },
+    "uid": [
+      4576064
+    ]
+  }
+}

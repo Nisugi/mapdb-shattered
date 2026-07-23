@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 9354,
+    "title": [
+      "[Ravine]"
+    ],
+    "description": [
+      "Deeper into the ravine, the stream becomes wider, and the bank narrower.  The water flows faster, its burbling a lovely accompaniment to the whistle of wind past the rocky sides of the ravine.  To the northwest, the ground becomes rockier, and a huge wall rises up out of the ground."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "9353": "southeast",
+      "9355": "northwest"
+    },
+    "timeto": {
+      "9353": 0.2,
+      "9355": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1035,
+      195,
+      1045,
+      205
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "calamia fruit",
+      "creature:mist wraith",
+      "creature:revanant",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      630013
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 12308,
+    "title": [
+      "[Boreas Meadows, Levantera Road]"
+    ],
+    "description": [
+      "A lone wildflower pokes its head up through the cobbles, surviving despite the traffic along the street, while the long grass lining the street sways gently in the breeze.  A dusty dirt road leads away from the cobblestone street off into another part of the meadow.",
+      "A lone wildflower pokes its head up through the cobbles, its normally bright color washed out by the moonlight.  The sound of crickets can be heard from the long grass lining the street.  A dusty dirt road leads away from the cobblestone street off into another part of the meadow."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "wayto": {
+      "12307": "east",
+      "12339": "north",
+      "12340": "west"
+    },
+    "timeto": {
+      "12307": 0.2,
+      "12339": 0.2,
+      "12340": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1145,
+      195,
+      1155,
+      205
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "pepperthorn root"
+    ]
+  }
+}

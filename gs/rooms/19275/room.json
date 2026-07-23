@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19275,
+    "title": [
+      "[Feywrot Mire, Primal Stand]"
+    ],
+    "description": [
+      "Several black gum trees and bald cypresses lean to one side or another, their branches caressing the swampy water and the limestone shoreline.  Several of the trees are clearly very old, their massive trunks covered in knots, their branches shot through with char, while others are little more than saplings growing up amid the tall brush."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19274": "east",
+      "19276": "go wagons",
+      "19277": "southwest"
+    },
+    "timeto": {
+      "19274": 0.2,
+      "19276": 0.2,
+      "19277": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      486,
+      22,
+      522,
+      59
+    ]
+  }
+}

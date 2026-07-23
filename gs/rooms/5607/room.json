@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 5607,
+    "title": [
+      "[Mercantylers' Hall, Hallway]"
+    ],
+    "description": [
+      "The oak paneled hallway ends at a polished monir doorway.  Upon the door is carved a gray pouch empty of any coin.  From inside can be heard the constant scratching of a quill on paper."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5606": "east",
+      "5609": "go doorway"
+    },
+    "timeto": {
+      "5606": 0.2,
+      "5609": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      2120083
+    ]
+  }
+}

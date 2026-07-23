@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 10008,
+    "title": [
+      "[High Plains, Old Barrow Road]"
+    ],
+    "description": [
+      "A brisk, steady wind blows over the plain, swirling odd bits of grass and leaves across the ancient road and bending the rough patches of brambles and heather that dot the surrounding plain in an eternal slant.  Parallel lines of crumbled stone that once were walls stretch to the north, marking the edges of the rutted road.",
+      "A brisk, chill night wind blows over the plain, bending the dark patches of brambles and heather that dot the surrounding plain in an eternal slant.  Parallel lines of crumbled stone stretch to the north, marking the edges of the rutted road."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "10006": "climb ravine",
+      "10009": "north",
+      "10014": "southeast",
+      "10015": "west"
+    },
+    "timeto": {
+      "10006": 0.2,
+      "10009": 0.2,
+      "10014": 0.2,
+      "10015": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1349,
+      541,
+      1359,
+      551
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "greater moor wight",
+      "ironfern root",
+      "small wild rose",
+      "some cothinar flower",
+      "some wingstem root",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13036216
+    ]
+  }
+}

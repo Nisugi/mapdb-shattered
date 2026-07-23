@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 6891,
+    "title": [
+      "[Smuggling Tunnels, Mess Hall]"
+    ],
+    "description": [
+      "Pots, pans, and other metal dishes scatter across the floor, all covered with a fine layer of dust.  Soup bones and other cooking ingredients rot in the dirt, adding a less than pleasant fragrance to the air.  How one of the plates got halfway imbedded into the ceiling is anyone's guess."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6889": "north",
+      "6890": "east",
+      "6892": "west",
+      "6896": "south"
+    },
+    "timeto": {
+      "6889": 0.2,
+      "6890": 0.2,
+      "6892": 0.2,
+      "6896": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1076,
+      1274,
+      1086,
+      1284
+    ],
+    "tags": [
+      "cave moss",
+      "creature:giant marmot",
+      "creature:wraith",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37024
+    ]
+  }
+}

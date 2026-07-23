@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24524,
+    "title": [
+      "[Atoll, Crimson Crevice]"
+    ],
+    "description": [
+      "Red light from the grotto to the south reflects off the crevice's walls, illuminating several primitively carved shapes.  One section depicts some sort of battle between stick figures, a large wave looming above the combatants."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22208": "south"
+    },
+    "timeto": {
+      "22208": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      425,
+      138,
+      461,
+      168
+    ],
+    "uid": [
+      7138121
+    ]
+  }
+}

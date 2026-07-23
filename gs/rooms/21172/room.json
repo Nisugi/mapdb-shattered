@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21172,
+    "title": [
+      "[Reim Castle, East Wing]"
+    ],
+    "description": [
+      "Ethereal light surrounds a steel door leading into the royal court.  The thick, gold-edged crimson carpet continues down the hall shadowed by structural wooden beams overhead.  Elegantly carved gold banisters rise and fall along the walls in a wave-like motion.  A pair of carved wooden mantles hold a collection of paintings on either side of the door."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21166": "west",
+      "21173": "go door",
+      "21174": "east"
+    },
+    "timeto": {
+      "21166": 0.2,
+      "21173": 0.2,
+      "21174": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      372,
+      340,
+      387,
+      354
+    ]
+  }
+}

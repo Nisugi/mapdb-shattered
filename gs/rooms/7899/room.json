@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 7899,
+    "title": [
+      "[Tree Statue]"
+    ],
+    "description": [
+      "You find yourself at the foot of a giant tree, which towers over your head rising about fifty feet into the air.  It is shaped in the form of an elf dressed in feathers with arms outstretched in front of it, holding something you cannot quite make out from here.  The forest surrounding the area is strangely silent except for the wind, which sings softly as it moves through the treetops above."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7898": "north",
+      "7900": "climb tree"
+    },
+    "timeto": {
+      "7898": 0.2,
+      "7900": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1001,
+      1369,
+      1011,
+      1379
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al leaf",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      2123029
+    ]
+  }
+}

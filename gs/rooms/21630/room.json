@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21630,
+    "title": [
+      "[Hornwort Cavern, Entrance]"
+    ],
+    "description": [
+      "Slivers of moonlight trickle through the wide entrance, illuminating the shadowy plants and grasses spreading beside the rocky walls.  Mosses and ferns thrive in the cool, moist environment provided by the cave entrance.  The constant temperature and high humidity provide a more stable environment for the plant life here, compared to their brethren out in the open."
+    ],
+    "paths": [
+      "Obvious exits: northwest, out"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21629": "out",
+      "21792": "northwest"
+    },
+    "timeto": {
+      "21629": 0.2,
+      "21792": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      196,
+      254,
+      209,
+      264
+    ],
+    "uid": [
+      7131002
+    ]
+  }
+}

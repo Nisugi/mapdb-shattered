@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8196,
+    "title": [
+      "[Sea Caverns]"
+    ],
+    "description": [
+      "This small cavern is bare, save for a few large boulders near the wall.  The air in here is still and musty."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8195": "go crack"
+    },
+    "timeto": {
+      "8195": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      491,
+      78,
+      501,
+      88
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some cave moss",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391003
+    ]
+  }
+}

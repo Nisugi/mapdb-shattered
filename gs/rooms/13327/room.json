@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 13327,
+    "title": [
+      "[Highpark Lane]"
+    ],
+    "description": [
+      "The cobbled walk travels through lush green lawns dotted with the stately forms of venerable oaks and sycamores.  Here and there, the rooftops of large residences are visible, their privacy guarded by extensive gardens, shrubs and rock walls.  Birds of all types are plentiful, as are squirrels that dash from tree to tree in bounding leaps.",
+      "The cobbled walk travels through lush moonlit lawns dotted with the shadowy forms of venerable oaks and sycamores.  Here and there, the bright windows of large residences are visible, their privacy guarded by extensive gardens, shrubs and rock walls.  The night songs of crickets and frogs provide a constant serenade."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13326": "west",
+      "13328": "east",
+      "13329": "northeast"
+    },
+    "timeto": {
+      "13326": 0.2,
+      "13328": 0.2,
+      "13329": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1314,
+      356,
+      1330,
+      373
+    ],
+    "tags": [
+      "flathead mushroom",
+      "iris blossom",
+      "light blue hydrangea",
+      "luckbloom blossom",
+      "red begonia",
+      "small daisy",
+      "some cactacae spine",
+      "some sovyn clove",
+      "some thyme",
+      "sprig of clematis",
+      "sprig of foxglove",
+      "sprig of Imaera's Lace",
+      "stalk of wormwood",
+      "stargazer lily"
+    ],
+    "uid": [
+      710103
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19961,
+    "title": [
+      "[Sanctum Tower, Second Floor]"
+    ],
+    "description": [
+      "Desultory gusts of biting desert winds have half-ripped down a metal-woven tapestry hanging limply from scaled hooks strung on a beveled iron rod.  An enormous amount of structural damage has occurred to part of an outward-facing wall, scattering sandstone debris and a fine chalky powder throughout the hallway."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19952": "northwest",
+      "19965": "south"
+    },
+    "timeto": {
+      "19952": 0.2,
+      "19965": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      230,
+      250,
+      244,
+      264
+    ]
+  }
+}

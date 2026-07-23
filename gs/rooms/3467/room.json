@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 3467,
+    "title": [
+      "[Snowy Plains, Deep Freeze]"
+    ],
+    "description": [
+      "The deep snow is almost up to the tops of your boots and is still coming down.  You seriously doubt that you will ever be warm again and worry again about your poor feet which you haven't been able to feel in such a long time."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "3466": "north",
+      "3468": "southeast"
+    },
+    "timeto": {
+      "3466": 0.2,
+      "3468": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      818,
+      769,
+      828,
+      779
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "broken twig",
+      "creature:arctic titan",
+      "creature:cold guardian",
+      "creature:frost giant",
+      "ironfern root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4044128
+    ]
+  }
+}

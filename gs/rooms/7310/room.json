@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7310,
+    "title": [
+      "[Graveyard, Burial Mound]"
+    ],
+    "description": [
+      "Here the concave dirt walls have partially collasped.  Under the rubble, you see a half-buried corpse, one bony hand still holding a chipped mein dagger in a vise-like deathgrip.  You ponder what prizes may lie beneath the debris along with the unfortunate soul but the fresh earth atop the rubble pile makes you wary of lingering here too long."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7309": "northeast",
+      "7311": "west"
+    },
+    "timeto": {
+      "7309": 0.2,
+      "7311": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      727,
+      392,
+      737,
+      402
+    ],
+    "tags": [
+      "cave moss",
+      "creature:tomb wight",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18033
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 7246,
+    "title": [
+      "[Graveyard, Barrow Tunnel]"
+    ],
+    "description": [
+      "The tunnel curves against a solid wall of rock to the east and south, marked by numerous gouges and scratches that indicate failed attempts to dig further.  The air is damp and chill, and water condenses on the dark stone to drip into foul-smelling puddles on the dirt floor."
+    ],
+    "paths": [
+      "Obvious exits: north, west, northwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7213": "northwest",
+      "7214": "north",
+      "7247": "west"
+    },
+    "timeto": {
+      "7213": 0.2,
+      "7214": 0.2,
+      "7247": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      530,
+      237,
+      540,
+      247
+    ],
+    "tags": [
+      "cave moss",
+      "creature:tomb wight",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2162110
+    ]
+  }
+}

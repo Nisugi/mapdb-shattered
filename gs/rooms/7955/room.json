@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7955,
+    "title": [
+      "[Burrows, Entryway]"
+    ],
+    "description": [
+      "Thick roots line the walls and ceiling of this chamber.  Bones left over from meals lay strewn about, covered with industrious insects, as well as broken pottery and ruined furniture.  The smell of the area leaves much to be desired, as the lack of ventilation and heavy air trap the stench of rotting flesh in the room."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "7953": "east",
+      "7956": "southwest"
+    },
+    "timeto": {
+      "7953": 0.2,
+      "7956": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      792,
+      458,
+      802,
+      468
+    ],
+    "tags": [
+      "cave moss",
+      "creature:greater burrow orc",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2148031
+    ]
+  }
+}

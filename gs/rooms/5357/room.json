@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 5357,
+    "title": [
+      "[Vornavian Coast, Forest Road]"
+    ],
+    "description": [
+      "A tattered piece of canvas hangs from several trees in this area just off the path to the south.  The canvas appears to have once been used as a crude shelter or tent, but is now dry rotted and twists in the wind.  The trees around the canvas still serve well as shelter."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5356": "east",
+      "5359": "west"
+    },
+    "timeto": {
+      "5356": 0.2,
+      "5359": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1268,
+      767,
+      1278,
+      777
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cactacae spine",
+      "elderberries",
+      "fire lily",
+      "golden buttercup",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4218319
+    ]
+  }
+}

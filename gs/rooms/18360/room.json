@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 18360,
+    "title": [
+      "[Melgorehn's Crossing, Grassland]"
+    ],
+    "description": [
+      "The plain rises and falls, gently rolling in a series of broad knolls that stretch off into the distance.  Visible beyond the outskirts of the village, large herds of roltons graze upon the grass."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18359": "southwest",
+      "18361": "east"
+    },
+    "timeto": {
+      "18359": 0.2,
+      "18361": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      119,
+      624,
+      136,
+      642
+    ],
+    "tags": [
+      "some ambrominas leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      702207
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19774,
+    "title": [
+      "[Alchemy Workshops, Foyer]"
+    ],
+    "description": [
+      "The small windows that line the white-washed walls allow luminous moonlight to bathe the small entry room.  Even in the dark, the tranquil views of the lush courtyard outside only add to the serene atmosphere within.  Several identical narrow passageways lead toward the interior of the cottage."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, west, northwest, out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19773": "out",
+      "19775": "go door",
+      "19777": "northwest",
+      "19778": "west",
+      "19779": "east",
+      "19780": "northeast",
+      "19781": "north"
+    },
+    "timeto": {
+      "19773": 0.2,
+      "19775": 0.2,
+      "19777": 0.2,
+      "19778": 0.2,
+      "19779": 0.2,
+      "19780": 0.2,
+      "19781": 0.2
+    }
+  }
+}

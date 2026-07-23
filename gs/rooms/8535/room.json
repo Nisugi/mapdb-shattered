@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 8535,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The small island upon which you stand looks like the hump of a great turtle, its green back providing you with a brief bit of rest from the unrelenting tug of the mud as you cross this swamp."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8534": "northeast",
+      "8536": "north"
+    },
+    "timeto": {
+      "8534": 0.2,
+      "8536": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      927,
+      678,
+      937,
+      688
+    ],
+    "tags": [
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc"
+    ]
+  }
+}

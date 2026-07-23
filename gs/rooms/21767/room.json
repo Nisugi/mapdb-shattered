@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21767,
+    "title": [
+      "[Kraken's Fall, Fourth Pier]"
+    ],
+    "description": [
+      "Dark and bright green algae clings to the floor boards of the pier along the northwestern edge where the shadows of the nearby rocky shoals prevent the sunlight from drying the accumulated dampness.  Two arrows that are painted side-by-side part ways at the heart of the pier's walking space, with a blue one continuing to the northeast and a red one dipping in a southerly direction.  An arching sign tacked to two pilings marks this section as the entry to \"Pier 4.\""
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21765": "southwest",
+      "21771": "southeast",
+      "21772": "northeast"
+    },
+    "timeto": {
+      "21765": 0.2,
+      "21771": 0.2,
+      "21772": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      471,
+      572,
+      484,
+      587
+    ],
+    "uid": [
+      7118240
+    ]
+  }
+}

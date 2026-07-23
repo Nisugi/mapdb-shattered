@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 5718,
+    "title": [
+      "[The Tentacled Tavern, Lounge]"
+    ],
+    "description": [
+      "Wall sconces made of candlelit conch shells cast a warm glow across this room.  Fishnets, strung with starfish and other seashells, decorate the modwir-paneled walls.  High half-walls surround each table, allowing the occupants conversational privacy."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "5717": "go archway",
+      "13973": "go table"
+    },
+    "timeto": {
+      "5717": 0.2,
+      "13973": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4740002
+    ]
+  }
+}

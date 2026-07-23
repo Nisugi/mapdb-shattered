@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 5367,
+    "title": [
+      "[Noman's Land, Creek]"
+    ],
+    "description": [
+      "The bank of the creek is a crumbling wall of mud.  Below you, the waters gargle and slosh along, covered with an ill-smelling layer of bubbling slime.  The few hardy weeds sprouting out of the mud have been trampled flat."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest"
+    ],
+    "location": "Noman's Land",
+    "wayto": {
+      "5365": "southwest",
+      "5366": "south"
+    },
+    "timeto": {
+      "5365": 0.2,
+      "5366": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      265,
+      466,
+      275,
+      476
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "bright red cranberry",
+      "bur-clover root",
+      "calamia fruit",
+      "motherwort",
+      "murdroot",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some calamia fruit",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4600009
+    ]
+  }
+}

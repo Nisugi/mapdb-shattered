@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8213,
+    "title": [
+      "[Sea Caverns, Storage Chamber]"
+    ],
+    "description": [
+      "Boxes and sacks are jumbled together in this small, round chamber.  A thick swarm of flies buzzes about, and various sorts of beetles work over the foodstuffs stored here.  Some rusted cookware hangs from hooks on the wall."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8212": "northeast",
+      "8221": "go trapdoor"
+    },
+    "timeto": {
+      "8212": 0.2,
+      "8221": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      381,
+      129,
+      391,
+      139
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391012
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24195,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "Stalagmites jut from the uneven floor of the cavern, their jagged tips pointing unerringly at a rolling ceiling of black granite that is mostly lost in the darkness.  A clear path through the forest of stone bends toward a rough ledge.  Phosphorescent fungi glow in profusion, but their light is wan and silvery, making it look as if the rock formations are bathed in a veil of faint starlight."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, up"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24194": "up",
+      "24198": "southeast",
+      "24203": "northeast"
+    },
+    "timeto": {
+      "24194": 0.2,
+      "24198": 0.2,
+      "24203": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1546,
+      212,
+      1574,
+      240
+    ],
+    "uid": [
+      13041015
+    ]
+  }
+}

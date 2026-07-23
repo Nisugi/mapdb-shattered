@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14849,
+    "title": [
+      "[A Peaceful Garden]"
+    ],
+    "description": [
+      "The ground here is spotted with dozens of bright violet stargazers and short bushes of dark crimson and pale pink roses.  A cool breeze continues to blow, its gentle touch caressing your skin.  A soft rustling sound comes from the foliage at the foot of the fence, perhaps caused by some small animal or other."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14848": "north",
+      "14850": "south"
+    },
+    "timeto": {
+      "14848": 0.2,
+      "14850": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      627,
+      567,
+      652,
+      593
+    ],
+    "tags": [
+      "small rose"
+    ],
+    "uid": [
+      101016
+    ]
+  }
+}

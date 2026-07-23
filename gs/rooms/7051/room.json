@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7051,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Stifling, musty air closes in around you.  You notice tiny burrows in the dirt walls and try not to think about the crawling creatures that call them home."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7050": "west",
+      "7052": "east"
+    },
+    "timeto": {
+      "7050": 0.2,
+      "7052": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      217,
+      818,
+      227,
+      828
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42510
+    ]
+  }
+}

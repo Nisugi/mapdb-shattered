@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3370,
+    "title": [
+      "[Icemule Trace, Bank]"
+    ],
+    "description": [
+      "A row of highly polished brass teller windows lines the back wall of the bank.  Staggered in height from short to tall, their ledges comfortably accommodate travellers of all sizes.  Suspended from the ceiling is a gilded silver sign."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2426": "out",
+      "3371": "go booth"
+    },
+    "timeto": {
+      "2426": 0.2,
+      "3371": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      671,
+      787,
+      707,
+      823
+    ],
+    "tags": [
+      "bank",
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4043301
+    ]
+  }
+}

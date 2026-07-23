@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 16,
+    "title": [
+      "[Ta'Illistim, Erissian Var]"
+    ],
+    "description": [
+      "The facade of the courtyard of the Library Aies towers above, clad in grey-blue granite.  Brightly burning torches on either side of the doors illuminate heavy bas-relief murals carved into the walls surrounding the doors, each depicting scenes of scholars in study and discussion.  Formal garden plantings march in neat rows along the path leading to the ironwork front gates, nodding in the slight breeze like tiny drunken soldiers.  The sound of water tumbling in the fountain echoes softly off the massive stone wall.",
+      "The facade of the courtyard of the Library Aies towers above, clad in grey-blue granite.  Heavy bas-relief murals are carved into the walls surrounding the doors, depicting scenes of scholars in study and discussion.  Formal garden plantings march in neat rows along the path leading to the ironwork front gates, nodding in the slight breeze like tiny drunken soldiers.  The sound of water tumbling in the fountain echoes softly off the massive stone wall."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "15": "west",
+      "17": "east",
+      "13231": "go library"
+    },
+    "timeto": {
+      "15": 0.2,
+      "17": 0.2,
+      "13231": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      732,
+      545,
+      754,
+      569
+    ],
+    "uid": [
+      13100090
+    ]
+  }
+}

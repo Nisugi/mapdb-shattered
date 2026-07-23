@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2885,
+    "title": [
+      "[Olbin Pass]"
+    ],
+    "description": [
+      "Soaring overhead, the eastern peak guards this edge of the pass.  Its base is formed by a sheer rock precipice which has been blasted smooth by the vicious winds.  Deep furrows of snow cover the ground, the remains of avalanches fallen from above."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "the Sleeping Lady Mountains",
+    "wayto": {
+      "2884": "north",
+      "2886": "west",
+      "2887": "northwest"
+    },
+    "timeto": {
+      "2884": 0.2,
+      "2886": 0.2,
+      "2887": 0.2
+    },
+    "tags": [
+      "calamintha blossom",
+      "golden aster",
+      "some tundra grass"
+    ],
+    "uid": [
+      4560045
+    ]
+  }
+}

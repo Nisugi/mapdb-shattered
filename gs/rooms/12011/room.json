@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 12011,
+    "title": [
+      "[Aqueduct]"
+    ],
+    "description": [
+      "The aqueduct makes a very short turn to the south and stops dead against a flat granite wall.  Several lines of numbers have been etched into the wall, and a crude arrow has been drawn that points to the upper right corner of the tunnel.  Small cracks crisscross the wall, and liquid weeps out of the cracks, sliding down the wall and leaving a trail of green minerals in its wake.  Aside from the deposits left by the liquid, the wall is very clean."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12010": "east"
+    },
+    "timeto": {
+      "12010": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      361,
+      321,
+      371,
+      331
+    ],
+    "tags": [
+      "some wingstem root"
+    ],
+    "uid": [
+      17003215
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 324,
+    "title": [
+      "[Wehnimer's, Cul-de-Sac]"
+    ],
+    "description": [
+      "Broken bottles, discarded rubbish, and uneasy feelings pervade this dank, ill-lit dead end.  Several unsavory-looking citizens seem to be lurking here and there in the shadows for want of anything better to do, and the scratching of rats can be heard from within the nearby walls.  A pile of old crates is stacked against the back wall of the alley."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "275": "north",
+      "3931": "go opening"
+    },
+    "timeto": {
+      "275": 0.2,
+      "3931": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      661,
+      700,
+      697,
+      736
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7081
+    ]
+  }
+}

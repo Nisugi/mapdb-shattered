@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24241,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Warm air bearing the scent of mineral-laden water billows from the northeastern end of the passage, where the tunnel broadens abruptly and gives way to a cavernous space.  The dark stone here is deeply scored, streaked by some pale, lichenous substance.  Tattered veils of sickly yellow-green webbing drape across the upper mouth of the cavern and trail rust-fringed filaments that drift with the movement of the air.  Rapidly dripping water echoes from within a ragged cleft set partway up the tunnel wall."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24240": "go cleft",
+      "24237": "south",
+      "24307": "northeast"
+    },
+    "timeto": {
+      "24240": 0.2,
+      "24237": 0.2,
+      "24307": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1241,
+      163,
+      1266,
+      189
+    ],
+    "uid": [
+      13041127
+    ]
+  }
+}

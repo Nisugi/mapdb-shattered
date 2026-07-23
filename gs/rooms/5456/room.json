@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 5456,
+    "title": [
+      "[Vornavis, Peasant Holdings]"
+    ],
+    "description": [
+      "A small clearing opens up deep inside the orchard.  In the center of the clearing sits a massive apple tree, its darkened branches covering several of the surrounding trees.  The twisting boughs and gnarled trunk of the tree look like they were formed by the hand of an evil giant, and a sense of brooding seeps from its shadowy depths."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "5451": "north",
+      "5455": "northwest",
+      "5457": "west",
+      "5458": "northeast",
+      "5459": "east",
+      "5460": "southeast",
+      "5461": "southwest",
+      "5463": "south"
+    },
+    "timeto": {
+      "5451": 0.2,
+      "5455": 0.2,
+      "5457": 0.2,
+      "5458": 0.2,
+      "5459": 0.2,
+      "5460": 0.2,
+      "5461": 0.2,
+      "5463": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      1307,
+      675,
+      1317,
+      685
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2130118
+    ]
+  }
+}

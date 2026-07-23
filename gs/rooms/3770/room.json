@@ -1,0 +1,87 @@
+{
+  "room": {
+    "id": 3770,
+    "title": [
+      "[Upper Dragonsclaw, Slopes]"
+    ],
+    "description": [
+      "The sharper slant of the terrain causes you to brace yourself against the rocky ground at an angle.  Small pebbles and clumps of dirt are dislodged by your progress.  The clatter of their descent echoes off the rising rock formations to the south as you utter a low, involuntary curse under your breath, chiding yourself for your clumsiness and lack of stealth."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "3769": "north",
+      "3771": "south"
+    },
+    "timeto": {
+      "3769": 0.2,
+      "3771": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      91,
+      820,
+      101,
+      830
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:hobgoblin",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden aster",
+      "honeysuckle vine",
+      "ironfern root",
+      "luckbloom blossom",
+      "motherwort",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "rose-marrow root",
+      "slender twig",
+      "soft white mushroom",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some tree bark",
+      "sprig of alyssum",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of mournbloom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "tkaro root",
+      "traesharm berry",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pansy blossom",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      8001
+    ]
+  }
+}

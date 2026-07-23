@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19938,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "Planters overflowing with Luukosian deathwort spill from the windowboxes overhead, the plants sallow and dry from poor care.  The hall's copper-paneled northern wall is dotted with flourishes made from tiny bronze scales, each one cut and pieced to form a part of a larger snaking spiral."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19933": "south",
+      "19937": "east",
+      "19939": "go door"
+    },
+    "timeto": {
+      "19933": 0.2,
+      "19937": 0.2,
+      "19939": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      561,
+      119,
+      574,
+      132
+    ]
+  }
+}

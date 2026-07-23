@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11265,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The path comes to a dead end here, leaving little to see aside from a blackened portion of the citadel wall.  For some strange reason the mist in the air pulls away from it, as if some unseen force prevents it from touching the wall."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11264": "north"
+    },
+    "timeto": {
+      "11264": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      360,
+      770,
+      370,
+      780
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102049
+    ]
+  }
+}

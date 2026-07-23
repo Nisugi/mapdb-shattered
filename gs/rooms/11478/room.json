@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11478,
+    "title": [
+      "[Maelstrom Bay, Bottom]"
+    ],
+    "description": [
+      "A rocky wall rising from the sandy bay floor curves gently from the southwest to the north.  Clumps of knotted rockweed grow among the dark stones of the rock wall.  A mass of pale organ pipe sponges gives the rocky wall an odd-mildewed appearance.  Strong currents prevent swimming to the north or west."
+    ],
+    "paths": [
+      "Obvious exits: southeast, south, up"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11474": ";e move 'swim south'; waitrt?",
+      "11477": ";e move 'swim southeast'; waitrt?",
+      "11479": ";e move 'swim up'; waitrt?"
+    },
+    "timeto": {
+      "11474": 2.0,
+      "11477": 2.0,
+      "11479": 3.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      922,
+      1153,
+      932,
+      1163
+    ],
+    "uid": [
+      304234
+    ]
+  }
+}

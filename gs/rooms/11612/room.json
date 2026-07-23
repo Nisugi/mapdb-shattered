@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 11612,
+    "title": [
+      "[Miasmal Forest, Old Road]"
+    ],
+    "description": [
+      "To the east, nightmarish trees loom over the fog-enshrouded road, their dead branches reaching out like great skeletal spiders trying to pull in their prey.  The thick, unnatural fog smells faintly of sulfur.  A weathered and faded sign hangs high over the road on a twisted piece of rusted wire."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11611": "southwest",
+      "11613": "southeast",
+      "11617": "east",
+      "16122": ";e fput 'search'; move 'go trail'"
+    },
+    "timeto": {
+      "11611": 0.2,
+      "11613": 0.2,
+      "11617": 0.2,
+      "16122": 0.4
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      536,
+      627,
+      546,
+      637
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some aloeas stem",
+      "some bolmara lichen",
+      "some mistweed",
+      "some talneo root",
+      "some wingstem root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003002
+    ]
+  }
+}

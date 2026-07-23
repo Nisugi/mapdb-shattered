@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22042,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "A primitive mural occupies most of the western wall as the corridor leans into a wide bend.  Opposite it is a small crater in the earth, as if something breached up through the ground.  Rivulets of meltwater have worn runnels into the stone on their quest for lower ground."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22041": "northeast",
+      "22043": "east"
+    },
+    "timeto": {
+      "22041": 0.2,
+      "22043": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      241,
+      558,
+      257,
+      573
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503440
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19359,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "A collection of shrub-like water ash lining the pathway lends a distinctive pungency to the area.  Small, wafer-like, winged samaras litter the ground where they have dropped from the branches, having failed in their mission to be carried on the wind to populate elsewhere."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19340": "south",
+      "19357": "northeast"
+    },
+    "timeto": {
+      "19340": 0.2,
+      "19357": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      343,
+      239,
+      378,
+      275
+    ]
+  }
+}

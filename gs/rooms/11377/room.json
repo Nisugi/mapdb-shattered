@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11377,
+    "title": [
+      "[Citadel, Hallway]"
+    ],
+    "description": [
+      "The hallway is adorned with oak paneling which would look beautiful if polished.  However, it doesn't appear as if anyone has been by in many decades to perform that function.  It's a wonder that the wood has survived at all, with the obvious lack of care."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11376": "east",
+      "11378": "west",
+      "11382": "south"
+    },
+    "timeto": {
+      "11376": 0.2,
+      "11378": 0.2,
+      "11382": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      324,
+      1289,
+      334,
+      1299
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377028
+    ]
+  }
+}

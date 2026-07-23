@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 18140,
+    "title": [
+      "[Ta'Illistim Keep, Vaults]"
+    ],
+    "description": [
+      "Long, narrow passageways lead away from the stone-walled cavity, each one passing beneath the graceful bend of a glaes-tiled arch.  Winding its way upwards in a tight spiral is a silver staircase, its steep path enclosed within a cage of equally argent metalwork."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "18138": "go staircase",
+      "18141": "north",
+      "18145": "east"
+    },
+    "timeto": {
+      "18138": 0.2,
+      "18141": 0.2,
+      "18145": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      412,
+      1067,
+      435,
+      1089
+    ],
+    "tags": [
+      "lockers",
+      "public lockers",
+      "public lockers ti"
+    ],
+    "uid": [
+      13102021
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22453,
+    "title": [
+      "[Ostwicke Hall, Stage]"
+    ],
+    "description": [
+      "Rich, burgundy velvet curtains hang on either side of the stage's arch.  The highly polished wooden floor extends onto the apron, in the center of which stands a darkly stained podium.  Six wide steps descend into the auditorium."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22450": "go steps",
+      "22454": "go curtain"
+    },
+    "timeto": {
+      "22450": 0.2,
+      "22454": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      673,
+      185,
+      723,
+      234
+    ],
+    "uid": [
+      8211317
+    ]
+  }
+}

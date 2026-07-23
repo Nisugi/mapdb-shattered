@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 5512,
+    "title": [
+      "[Ruined Village]"
+    ],
+    "description": [
+      "The musty, unpleasant odor of goat permeates this area, even after all this time.  The remnants of a fence and shed stand amongst tall grasses, but the feed troughs have been utterly torn apart and clawed through."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5511": "west",
+      "5513": "southwest",
+      "5514": "south"
+    },
+    "timeto": {
+      "5511": 0.2,
+      "5513": 0.2,
+      "5514": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      808,
+      442,
+      818,
+      452
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al leaf",
+      "ayana'al root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2152022
+    ]
+  }
+}

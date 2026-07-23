@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20886,
+    "title": [
+      "[The Firebird, Orlop Deck]"
+    ],
+    "description": [
+      "Most of the narrow passageway is blocked by a heavy red brass ladder that proceeds up toward the main deck.  Veniom wires are inlaid into the wooden planks of the hull, pulsing occasionally with waves of sky blue light.  The steady pulses illuminate coiled lines and crates of cargo slumbering in the shadows."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20885": "go ladder",
+      "20889": "south",
+      "20890": "north"
+    },
+    "timeto": {
+      "20885": 0.2,
+      "20889": 0.2,
+      "20890": 0.2
+    },
+    "uid": [
+      4903420
+    ]
+  }
+}

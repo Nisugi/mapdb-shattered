@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20077,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Thick stalks of bamboo rise up to pierce the canopy, creating a thick and near impenetrable wooden wall.  Long curare vines cling to the bamboo, climbing up to the jungle ceiling above.  The vines' furry green leaves weave the upper branches together tightly, dimming further any light that might penetrate through the dampening mist."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20075": "northwest",
+      "20076": "south"
+    },
+    "timeto": {
+      "20075": 0.2,
+      "20076": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1622,
+      580,
+      1640,
+      598
+    ]
+  }
+}

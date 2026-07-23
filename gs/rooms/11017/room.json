@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11017,
+    "title": [
+      "[Warrior Guild, Entryway]"
+    ],
+    "description": [
+      "A long wall of native grey stone extends across a clearing, interrupted only by a wrought iron gate.  Two tall modwir trees stand guard a few paces in front of the entrance.",
+      "A long wall of native grey stone extends across a clearing, interrupted only by a wrought iron gate.  Two tall modwir trees stand guard a few paces in front of the entrance, their wide branches providing plentiful shade.  A grassy courtyard can be glimpsed through the wide bars of the gate."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "11016": "west",
+      "17348": ";e move 'go gate'"
+    },
+    "timeto": {
+      "11016": 0.2,
+      "17348": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2398,
+      1865,
+      2420,
+      1887
+    ],
+    "tags": [
+      "warriorguild"
+    ],
+    "uid": [
+      253001
+    ]
+  }
+}

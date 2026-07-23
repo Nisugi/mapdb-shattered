@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 2704,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "The makeshift trail that leads back to the tundra comes to a halt at the bottom slope of a gigantic glacier, dwarfed only in size by the mountain itself.  Further up the glacier, the going gets even rougher, with piles of rock frozen in place to mark the way across the ice.  Deep rumbles shake the ground as the ice grinds its way down the steep grade."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2703": "climb slope",
+      "2705": "south"
+    },
+    "timeto": {
+      "2703": 0.2,
+      "2705": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      665,
+      554,
+      675,
+      564
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some angelica root",
+      "some arctic moss",
+      "some red lichen",
+      "some valerian root",
+      "some wyrmwood bark",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561106
+    ]
+  }
+}

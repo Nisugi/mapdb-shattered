@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23462,
+    "title": [
+      "[Sorcerer Guild, Tunnel]"
+    ],
+    "description": [
+      "Faint striations of crimson are visible within the stone walls, highlighted by the luminescence of giant toadstools.  Some large carved stone doors stand at the end of the tunnel, right beside a peculiar sphene chip mosaic."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23460": "north",
+      "23465": "go doors",
+      "23466": ";e loop { wait_until { Spell[704].affordable? }; result = cast(704, 'mosaic'); break unless result =~ /Spell Hindrance/ } "
+    },
+    "timeto": {
+      "23460": 0.2,
+      "23465": 0.2,
+      "23466": 5
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      762,
+      462,
+      800,
+      499
+    ],
+    "uid": [
+      668004
+    ]
+  }
+}

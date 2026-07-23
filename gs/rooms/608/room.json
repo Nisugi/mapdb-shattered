@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 608,
+    "title": [
+      "[Ta'Illistim, Caear Var]"
+    ],
+    "description": [
+      "Glimmering blue tiles clad the rooftops of the nearby cottages, each one as neatly kept as the last.  One of the homeowners, apparently eager to show off his artistic side, has trimmed his hedges into fanciful animal shapes.  The remaining homes, while a bit more mundane, sport lavish displays of flowering trees and beautifully planted flowerbeds."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "607": "go bridge",
+      "609": "northeast",
+      "743": "northwest"
+    },
+    "timeto": {
+      "607": 0.2,
+      "609": 0.2,
+      "743": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      899,
+      403,
+      920,
+      423
+    ],
+    "uid": [
+      13101058
+    ]
+  }
+}

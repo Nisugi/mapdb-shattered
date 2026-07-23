@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 17702,
+    "title": [
+      "[Citadel, Workshop]"
+    ],
+    "description": [
+      "Long and wide, the room is divided by many worktables and bookshelves.  Hot air stirs about the area, rustling papers and the canvas coverings over small and large cages.  Absent is dust with much of the room appearing as if it was only recently abandoned."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11385": "out",
+      "17703": "west"
+    },
+    "timeto": {
+      "11385": 0.2,
+      "17703": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      364,
+      1230,
+      374,
+      1240
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377324
+    ]
+  }
+}

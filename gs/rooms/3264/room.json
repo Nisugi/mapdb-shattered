@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3264,
+    "title": [
+      "[Ice Plains, Hill Base]"
+    ],
+    "description": [
+      "The path leads you closer to the south side of the hill where large cave openings can be seen scattered along the base.  The closest opening is one of three along this side and has heavy gouges around the lower edges.  To the left of the opening is a staircase that has been carved into the side of the hill leading upwards to a wide ledge."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Ice Plains",
+    "wayto": {
+      "3239": ";e empty_hands; move 'climb gate'; fill_hands",
+      "3265": "east",
+      "3274": "go open",
+      "3280": "climb stair"
+    },
+    "timeto": {
+      "3239": 0.2,
+      "3265": 0.2,
+      "3274": 0.2,
+      "3280": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      316,
+      410,
+      326,
+      420
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "frostflower",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some arctic moss",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4127005
+    ]
+  }
+}

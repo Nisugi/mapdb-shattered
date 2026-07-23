@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 16914,
+    "title": [
+      "[Jail, Passage]"
+    ],
+    "description": [
+      "Highly polished stone walls and floor reflect the dim torchlight here, making it seem more than it is.  Painted iron doors studded with gems indicate the entrances into two more prisoner cells.  A set of low steps leads up toward the exit of the prison, while some steep stairs lead lower into darkness."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "9447": "go steps",
+      "16915": "go stairs"
+    },
+    "timeto": {
+      "9447": 0.2,
+      "16915": 0.2
+    },
+    "uid": [
+      13013003
+    ]
+  }
+}

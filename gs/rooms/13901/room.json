@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 13901,
+    "title": [
+      "[Tiger Court, Garden]"
+    ],
+    "description": [
+      "The garden is covered in cats.  They come in all shapes, sizes and colors, making the small plot of land a sea of particolored fur.  They rub against each other or bathe in the dirt, busily lazy in the warm sun.  The plants have certainly seen better days, however, as each bears a mark of some feline's tender mercies.",
+      "The garden is covered in cats.  They come in all shapes, sizes and colors, making the small plot of land a sea of particolored fur.  They rub against each other or bathe in the dirt, busily chasing the flickering night shadows.  The plants have certainly seen better days, however, as each bears a mark of some feline's tender mercies."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8774": "southwest",
+      "8781": "northeast",
+      "14637": "east",
+      "14638": "north"
+    },
+    "timeto": {
+      "8774": 0.2,
+      "8781": 0.2,
+      "14637": 0.2,
+      "14638": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      199,
+      1172,
+      217,
+      1190
+    ],
+    "tags": [
+      "ayana berry",
+      "ayana leaf",
+      "small daisy",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some haphip root",
+      "wild pansy blossom"
+    ],
+    "uid": [
+      700271
+    ]
+  }
+}

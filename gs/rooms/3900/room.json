@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 3900,
+    "title": [
+      "[Marshtown Road, Ravine]"
+    ],
+    "description": [
+      "The walls of the ravine rise high on either side, wrapping the trail in constant shadow except for high noon.  Close to sea level, the dampness and odor of the tidal marsh are carried into the ravine by the onshore breeze, while cattails fill the ditches to either side of the trail."
+    ],
+    "paths": [
+      "Obvious paths: southwest, up"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "3899": "up",
+      "3901": "southwest",
+      "11754": "go trail"
+    },
+    "timeto": {
+      "3899": 0.2,
+      "3901": 0.2,
+      "11754": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      972,
+      621,
+      982,
+      631
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2130013
+    ]
+  }
+}

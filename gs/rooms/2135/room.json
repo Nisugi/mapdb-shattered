@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2135,
+    "title": [
+      "[Lava Flows, Dark Gash]"
+    ],
+    "description": [
+      "Just south of here the main lava channel, several man-heights deep, cuts the valley from east to west.  No longer alive with the heat and glow of molten lava, it forms a dark gash down the center of the valley."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2133": "west",
+      "2136": "northeast"
+    },
+    "timeto": {
+      "2133": 0.2,
+      "2136": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1128,
+      542,
+      1138,
+      552
+    ],
+    "tags": [
+      "blue poppy",
+      "pepperthorn root",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050019
+    ]
+  }
+}

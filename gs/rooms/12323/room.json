@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12323,
+    "title": [
+      "[Firefly Villa, East Balcony]"
+    ],
+    "description": [
+      "Polished rails of golden linden ring the balcony and follow the length of the catwalk as it traverses the open air towards a large tree.  Bright morning glories trail from vines that decorate the walls of the inn and create delicate wreaths over the ebonwood and cherrywood doors."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "wayto": {
+      "12324": "go ebonwood doors",
+      "12325": "west"
+    },
+    "timeto": {
+      "12324": 0.2,
+      "12325": 0.2
+    }
+  }
+}

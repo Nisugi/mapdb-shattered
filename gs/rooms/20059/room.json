@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20059,
+    "title": [
+      "[Monsoon Jungle, Foothills]"
+    ],
+    "description": [
+      "Continuing from the west, an eroding line of boulders outlines the end of the deep jungle.  Moisture gathers at the top of the rock formation and trickles down a timeworn path.  The small fall of water ends in a pool-like basin.  The fine mist from above falls gently, covering the area with constant precipitation."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20058": "north",
+      "20060": "northwest",
+      "20065": "northeast"
+    },
+    "timeto": {
+      "20058": 0.2,
+      "20060": 0.2,
+      "20065": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1380,
+      740,
+      1400,
+      760
+    ]
+  }
+}

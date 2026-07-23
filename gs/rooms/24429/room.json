@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24429,
+    "title": [
+      "[Giant's Ridge, Lower Trail]"
+    ],
+    "description": [
+      "Nearing the top of the ridge, an overview of the outlying area makes a brief appearance through a sheer veil of clouds.  Winding around the edge of the mountain is a clear-cut trail that carves its way through thick growth and a somewhat rocky terrain.  Low-lying clouds impede visibility, but the superiority of the marked trail makes the journey more tolerant."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24428": "down",
+      "24430": "up"
+    },
+    "timeto": {
+      "24428": 0.2,
+      "24430": 0.2
+    },
+    "uid": [
+      13150203
+    ]
+  }
+}

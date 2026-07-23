@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 11616,
+    "title": [
+      "[Miasmal Forest, Slough]"
+    ],
+    "description": [
+      "The dead and dying trees that line the pathway are obscured by the sulphurous fog.  A rusting spike protrudes from one strangely asymmetric monir.  Water drips down a thin strand of rotting twine tied to the spike, plinking monotonously into a small puddle at the base of the tree."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11614": "west",
+      "11618": "northeast"
+    },
+    "timeto": {
+      "11614": 0.2,
+      "11618": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      590,
+      654,
+      600,
+      664
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some mistweed",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003013
+    ]
+  }
+}

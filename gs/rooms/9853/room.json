@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 9853,
+    "title": [
+      "[Gorget Trails, Foothills]"
+    ],
+    "description": [
+      "Deep claw marks scar the trunks of several trees in this area.  The trail heading down the slope to the south is broad and layered with many criss-crossed tracks.  Bright patches of scarlet creeper enliven the dusty green scrub which carpets the hills."
+    ],
+    "paths": [
+      "Obvious paths: east, west, down"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "9847": "down",
+      "9852": "west",
+      "9854": "east"
+    },
+    "timeto": {
+      "9847": 0.2,
+      "9852": 0.2,
+      "9854": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      718,
+      951,
+      728,
+      961
+    ],
+    "tags": [
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "cactus flower",
+      "elderberries",
+      "moonlight cactus-bloom",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "some wild sage",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of sky-blue delphinuris",
+      "stalk of chicory",
+      "sticks",
+      "tree bark",
+      "white lily",
+      "wild pink geranium",
+      "wild sage",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13301231
+    ]
+  }
+}

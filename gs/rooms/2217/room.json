@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 2217,
+    "title": [
+      "[Depths of V'Tull, Lower Eye]"
+    ],
+    "description": [
+      "Accreted globules of lava have hardened on the browned andesite walls.  Thin veins of pure iron run from floor to ceiling.  Fine particles of pulverized rock dust the floor underfoot."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2215": "northeast",
+      "2218": "west"
+    },
+    "timeto": {
+      "2215": 0.2,
+      "2218": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      472,
+      919,
+      482,
+      929
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom"
+    ],
+    "uid": [
+      3061027
+    ]
+  }
+}

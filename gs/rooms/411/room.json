@@ -1,0 +1,80 @@
+{
+  "room": {
+    "id": 411,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "You can hear the noisy bustle around the land gates to the west.  Over the din, you can just barely hear the sound of the surf from the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "221": "west",
+      "412": "northeast",
+      "3862": "go gate"
+    },
+    "timeto": {
+      "221": 0.2,
+      "412": 0.2,
+      "3862": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      678,
+      243,
+      698,
+      263
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:kobold",
+      "creature:rolton",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      9003
+    ]
+  }
+}

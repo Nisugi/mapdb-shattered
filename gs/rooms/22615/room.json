@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22615,
+    "title": [
+      "[Maelstrom Dock, Sandsilver Pier]"
+    ],
+    "description": [
+      "Scuffed teak boards form the framework of the large docking structure, with five distinct piers providing ample room for portage.  Each docking slip is padded with canvas-wrapped cork bumpers, and several sturdy support posts are connected by thick hempen ropes.  A large driftwood sign reads, \"Maelstrom Dock, Sandsilver Pier - Slips 1-5\" and is inlaid with dozens of nails."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "22610": "north",
+      "22616": "east",
+      "22620": "south"
+    },
+    "timeto": {
+      "22610": 0.2,
+      "22616": 0.2,
+      "22620": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1696,
+      1364,
+      1718,
+      1388
+    ],
+    "uid": [
+      7125016
+    ]
+  }
+}

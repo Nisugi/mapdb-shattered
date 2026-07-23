@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 1308,
+    "title": [
+      "[Zeltoph Switchbacks]"
+    ],
+    "description": [
+      "The trail makes a tight curve up the side of the mountain, no doubt creating problems for the larger caravans.  Some scrubby bushes cover the west side of the trail."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1307": "northeast",
+      "1309": "east",
+      "9313": "go opening"
+    },
+    "timeto": {
+      "1307": 0.2,
+      "1309": 0.2,
+      "9313": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      277,
+      399,
+      287,
+      409
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:greater orc",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      2131007
+    ]
+  }
+}

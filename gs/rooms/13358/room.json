@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 13358,
+    "title": [
+      "[Noble Affront]"
+    ],
+    "description": [
+      "A tall fel pole stands in the center of the pavilion, supporting the silken canopy high overheard, while a plush crimson rug covers the ground below.  A polished linden display runs the length of on side of the pavilion, while a carved mahogany rack stands along the opposite side.  The back portion of the pavillion is partitioned off by an amber-beaded curtain."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "248": "out",
+      "15949": "go curtain"
+    },
+    "timeto": {
+      "248": 0.2,
+      "15949": 0.2
+    },
+    "uid": [
+      4021793
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19267,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "Neither trees nor brush add greenery to this large mud-flat at the apex of multiple pathways.  Deep rivulets and gouges mark the path of rainfall where it journeys from the higher ground inland, down towards the open water.  Fastidiously moored in the intransigent mud, a dilapidated boat with a twisted rope drooping down from its interior provides both respite, and an invitation for yet more revelry."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19266": "climb slope",
+      "19268": "climb rope",
+      "19306": "south",
+      "19345": "west",
+      "19360": "east"
+    },
+    "timeto": {
+      "19266": 0.2,
+      "19268": 0.2,
+      "19306": 0.2,
+      "19345": 0.2,
+      "19360": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      631,
+      95,
+      667,
+      132
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 4310,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "The north-south passage continues but a wide opening in the wall on the east side of the tunnel shows a wide opening to a natural cavern.  There are small rocks strewn about the floor but none of any size."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4309": "south",
+      "4311": "north",
+      "4318": "east"
+    },
+    "timeto": {
+      "4309": 0.2,
+      "4311": 0.2,
+      "4318": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      755,
+      444,
+      765,
+      454
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24041
+    ]
+  }
+}

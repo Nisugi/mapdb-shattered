@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 9245,
+    "title": [
+      "[Northern Caravansary, Pens]"
+    ],
+    "description": [
+      "Split rails form a yierka pen, a rolton pen, and a mule pen to hold the beasts of burden used by the caravans.  A low log building takes up the corner of the stockade to the north, and a black and white tent has been pitched just south of the pens."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9244": "north",
+      "9246": "south",
+      "9253": "go campsite",
+      "9256": "go green"
+    },
+    "timeto": {
+      "9244": 0.2,
+      "9246": 0.2,
+      "9253": 0.2,
+      "9256": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      36,
+      355,
+      46,
+      365
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al leaf",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746014
+    ]
+  }
+}

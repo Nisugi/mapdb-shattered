@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19519,
+    "title": [
+      "[Sunken Mausoleum, Dead End]"
+    ],
+    "description": [
+      "Along the walls, a group of ebonwood coffins has been plundered, leaving only some skeletal remains.  The circular room is a dead end, and the only exit is the flight of steps leading back toward the front.  A rusted iron plaque, its surface barely legible, is hammered into the granite wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19518": "climb steps"
+    },
+    "timeto": {
+      "19518": 0.2
+    }
+  }
+}

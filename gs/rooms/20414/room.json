@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20414,
+    "title": [
+      "[Caligos Isle, High Promontory]"
+    ],
+    "description": [
+      "In those rare moments when the fog lifts from the area, the view of the western sea is nothing short of spectacular from this promontory outcropping of basalt.  Peering down, however, is ill-advised for the faint of heart, as the drop-off is steep and the surface of the churning water is a long way down.  A long length of knotted hemp rope dissappears over the side of the cliff, and a plank and chain ladder vanishes upwards, all but lost in the thick, grey mist rolling down from the higher peaks."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20410": "east",
+      "20415": "go tent",
+      "20416": "south",
+      "20525": "go ladder"
+    },
+    "timeto": {
+      "20410": 0.2,
+      "20415": 0.2,
+      "20416": 0.2,
+      "20525": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      121,
+      292,
+      133,
+      303
+    ]
+  }
+}

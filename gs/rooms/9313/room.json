@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 9313,
+    "title": [
+      "[Zeltoph Mountain, Cave]"
+    ],
+    "description": [
+      "The interior of this cave is larger than it appears to be from the outside.  Someone has built a firepit on one side and from the smell, it seems firewood is not what is normally used as fuel.  A trickle near the back has been dammed up to form a small pool, just big enough to water an animal or provide a quick bath."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1308": "out"
+    },
+    "timeto": {
+      "1308": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      276,
+      325,
+      286,
+      335
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:greater orc",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2131012
+    ]
+  }
+}

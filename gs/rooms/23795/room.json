@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23795,
+    "title": [
+      "[Frostmain Docks, Albatross Pier]"
+    ],
+    "description": [
+      "A spread-winged albatross of carved wood stands guard from one of the nearby pilings.  They flaying of the wind has stripped all but the last hints of painted color from its wings.  Heaped at the bottom of the pilings is a coil of hempen line that is stained and useless, too frayed for any purpose."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23787": "south",
+      "23796": "north"
+    },
+    "timeto": {
+      "23787": 0.2,
+      "23796": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2013,
+      857,
+      2088,
+      940
+    ],
+    "uid": [
+      7133004
+    ]
+  }
+}

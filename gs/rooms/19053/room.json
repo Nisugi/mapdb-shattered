@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19053,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "A maze of stalagmites prevents travel in any direction except to the southeast.  Looming above you is the steep, and quite unclimbable, wall of this narrow underground canyon.  Spanning the breach far above you is a narrow suspension bridge."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19052": "southeast"
+    },
+    "timeto": {
+      "19052": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1108,
+      1199,
+      1119,
+      1210
+    ]
+  }
+}

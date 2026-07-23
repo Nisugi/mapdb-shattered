@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 21636,
+    "title": [
+      "[Muddy Village, Commons]"
+    ],
+    "description": [
+      "A sturdily constructed hut, the largest by far in the village, sits directly in the center hub of the surrounding pathways.  Its stacked-stone walls are mortared with mud and clay, and its roof is a conical configuration of white canvas.  An opening at the apex of the roof has clearly been configured to permit the escape of smoke from any fires built within.  A small vegetable garden beside the hut bears a few rows of corn, a smattering of cabbages, and a robust collection of weeds."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, northwest, up"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21634": "south",
+      "21635": "east",
+      "21637": "go hut",
+      "21638": "up",
+      "21639": "northwest",
+      "21642": "southwest",
+      "21644": "southeast",
+      "21646": "northeast",
+      "21648": "north"
+    },
+    "timeto": {
+      "21634": 0.2,
+      "21635": 0.2,
+      "21637": 0.2,
+      "21638": 0.2,
+      "21639": 0.2,
+      "21642": 0.2,
+      "21644": 0.2,
+      "21646": 0.2,
+      "21648": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      791,
+      186,
+      802,
+      198
+    ],
+    "uid": [
+      7128009
+    ]
+  }
+}

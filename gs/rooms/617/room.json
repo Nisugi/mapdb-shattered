@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 617,
+    "title": [
+      "[Ta'Illistim, Moonglae Var]"
+    ],
+    "description": [
+      "The var is nearly deserted as it passes beneath the shelter of the high city wall to the north.  A gentle breeze coursing over the top of the wall sets some windchimes to ringing in the doorway of a darkened cottage.  A tiny kitten, roused from its nap on a bench in the yard, mews in protest at the disturbance.",
+      "Several elves in traveling cloaks burdened with satchels and portmanteaux lumber in the direction of the airship docks visible to the east.  An elderly couple relaxing on a bench in their front yard looks on the travelers with an expression of mild pity as they nestle against each other in comfortable contentment.  A light wind courses over the top of the city wall to the north, setting the windchime hanging in the cottage doorway to ringing.",
+      "The high city wall overlooks the var, restricting any viewshed to down the road in one direction or the other.  Near this stone barricade, several small houses are clustered together, making a modest neighborhood.  Tucked down a path on the opposite side from the dwellings is a small alabaster stone building."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "616": "southeast",
+      "618": "west",
+      "20248": "go building"
+    },
+    "timeto": {
+      "616": 0.2,
+      "618": 0.2,
+      "20248": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      911,
+      84,
+      932,
+      105
+    ],
+    "uid": [
+      13101044
+    ]
+  }
+}

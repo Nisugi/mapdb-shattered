@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21192,
+    "title": [
+      "[Reim Settlement, Dungeon]"
+    ],
+    "description": [
+      "The wall curves inward to create a shallow cubbyhole, and a trail of wilted roses leads into a cell door.  A small bookshelf sits outside the door, filled with tattered and burnt books."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21187": "west",
+      "21193": "go door",
+      "21194": "east"
+    },
+    "timeto": {
+      "21187": 0.2,
+      "21193": 0.2,
+      "21194": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      241,
+      670,
+      254,
+      684
+    ]
+  }
+}

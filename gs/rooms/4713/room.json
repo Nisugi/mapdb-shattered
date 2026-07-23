@@ -1,0 +1,81 @@
+{
+  "room": {
+    "id": 4713,
+    "title": [
+      "[Gyldemar Road]"
+    ],
+    "description": [
+      "The taller members of the coniferous forest back away from the road slightly, allowing younger specimens to take root near the cobblestones.  The treetops sway in a soft breeze that gently filters down to brush the lower tree branches and bring a welcome coolness to the area.  A well-trodden path winds through the ferns, disappearing in the undergrowth to the northwest.  It appears to be somewhat more than simply a game trail."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Gyldemar Road",
+    "wayto": {
+      "4712": "south",
+      "4714": "go path",
+      "4715": "northeast"
+    },
+    "timeto": {
+      "4712": 0.2,
+      "4714": 0.2,
+      "4715": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      196,
+      921,
+      206,
+      931
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some brostheras grass",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      13032008
+    ]
+  }
+}

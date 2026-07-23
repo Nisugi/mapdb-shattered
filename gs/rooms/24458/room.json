@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24458,
+    "title": [
+      "[Thunder Plateau, Rocky Path]"
+    ],
+    "description": [
+      "Stretching both north and south, a long rocky path separates the soggy plateau from a steep pinnacle that is as wide as the path is long.  There are no visible steps or paths leading to the top of the mesa, but the incline's rocky surface appears somewhat navigable with a bit of effort.  Broken limbs and debris swell over the peak's edge and bear resemblance to the blended materials found in a bird's nest."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24459": "climb incline",
+      "24501": "north"
+    },
+    "timeto": {
+      "24459": 0.2,
+      "24501": 0.2
+    },
+    "uid": [
+      13150304
+    ]
+  }
+}

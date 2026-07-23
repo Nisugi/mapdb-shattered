@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 1792,
+    "title": [
+      "[Wraithenmist, Winding Trail]"
+    ],
+    "description": [
+      "A fallen maoral obscures the trail.  Various forms of fungi and moss have attached themselves to the rotting wood, competing for purchase on the sodden pulpy mass."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1786": "go maoral",
+      "1791": "southeast"
+    },
+    "timeto": {
+      "1786": 0.2,
+      "1791": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      517,
+      153,
+      527,
+      163
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13027058
+    ]
+  }
+}

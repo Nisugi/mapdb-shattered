@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24289,
+    "title": [
+      "[Seething Crescent, Cocoons]"
+    ],
+    "description": [
+      "Spun cocoons the color of rust and mustard hang pendulously from the walls, supported by ropy, mucilaginous webbing in the same ugly hues.  They throb and twitch spasmodically, bulging grotesquely in places.  Several spent casings lie discarded nearby, shriveled but unable to dry entirely in the moist environment.  Intensely warm and heavy, the air is heavy-laden with a sour vinegar stink that clashes revoltingly with the earthier odor of mildew."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24288": "east"
+    },
+    "timeto": {
+      "24288": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      993,
+      672,
+      1017,
+      699
+    ],
+    "uid": [
+      13041218
+    ]
+  }
+}

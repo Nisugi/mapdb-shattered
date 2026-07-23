@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14939,
+    "title": [
+      "[Peaceful Meadow, Boulder]"
+    ],
+    "description": [
+      "Moving slowly across the meadow is a busy trail of shiny black ants.  They wind around blades of grass, pebbles, and twigs towards a small anthill built adjacent to a boulder where people often rest."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14938": "west",
+      "14940": "southeast"
+    },
+    "timeto": {
+      "14938": 0.2,
+      "14940": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      604,
+      136,
+      628,
+      161
+    ],
+    "uid": [
+      101168
+    ]
+  }
+}

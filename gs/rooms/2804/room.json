@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 2804,
+    "title": [
+      "[Courtyard]"
+    ],
+    "description": [
+      "The courtyard is swept with fine drifts of snow that reach over the polished granite tiles like elongated, playful fingers.  From the shelter of an ancient and stately pine growing in the center of the enclosure, birdsong is a constant background, as if the serenading chorus is intent upon making up for melody lost along the silent trails leading to the plaza.  An edifice rises from the granite courtyard like a temple of ice, its white stone glistening with a mantle of snow crystals."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Pinefar Trading Post",
+    "wayto": {
+      "2635": ";e fput 'unhide' if invisible?; 5.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:A Frozen Garden|Birthing Sands, Cavern of Ages|Nightmare Gorge|Abbey Cellar)/; if result == '[Birthing Sands, Cavern of Ages]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "2803": "northwest",
+      "2805": "northeast",
+      "2808": ";e fput 'unhide' if invisible?; 5.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:A Frozen Garden|Birthing Sands, Cavern of Ages|Nightmare Gorge|Abbey Cellar)/; if result == '[Nightmare Gorge]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "2972": ";e fput 'unhide' if invisible?; 5.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:A Frozen Garden|Birthing Sands, Cavern of Ages|Nightmare Gorge|Abbey Cellar)/; if result == '[Abbey Cellar]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "3140": ";e fput 'unhide' if invisible?; 5.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:A Frozen Garden|Birthing Sands, Cavern of Ages|Nightmare Gorge|Abbey Cellar)/; if result == '[A Frozen Garden]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }"
+    },
+    "timeto": {
+      "2635": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "2803": 0.2,
+      "2805": 0.2,
+      "2808": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "2972": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "3140": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end"
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      155,
+      1006,
+      165,
+      1016
+    ],
+    "tags": [
+      "angelica root",
+      "arctic brambles",
+      "ayana leaf",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bright red cranberry",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "luckbloom blossom",
+      "manroot stalk",
+      "moonflower",
+      "pennyroyal stem",
+      "red lichen",
+      "sassafras leaf",
+      "soft white mushroom",
+      "some red lichen",
+      "some valerian root",
+      "some wyrmwood bark",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "witchwood twig",
+      "withered black mushroom",
+      "wyrmwood bark",
+      "yew twig"
+    ],
+    "uid": [
+      10000110
+    ]
+  }
+}

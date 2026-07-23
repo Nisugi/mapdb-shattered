@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 10867,
+    "title": [
+      "[Bramble Thicket, Clearing]"
+    ],
+    "description": [
+      "Cordoned off from the town by an impenetrable hedge is a quaint little spot, its immaculate lawn dotted with myrtle.  A row of date palms frames a path of crushed shell that leads from the edge of the thicket straight to an impressive building at the center of the lawn.  An arched doorway leads into the building, and a weathered lattice keeps the local fauna from entering the open windows to either side."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Adventurer's Guild",
+    "wayto": {
+      "10866": "go hedge",
+      "10991": "go building"
+    },
+    "timeto": {
+      "10866": 0.2,
+      "10991": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2786,
+      768,
+      2823,
+      806
+    ],
+    "tags": [
+      "alligator lily",
+      "angelica root",
+      "blue trafel mushroom",
+      "cactacae spine",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "flaming violet",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "heath aster",
+      "Imaera's Lace",
+      "layer of onion skin",
+      "luckbloom blossom",
+      "motherwort",
+      "pink petunia",
+      "purple eggplant",
+      "purple petunia",
+      "raspberries",
+      "rose-marrow root",
+      "round white eggplant",
+      "small banana",
+      "small daisy",
+      "small flower",
+      "small peapod",
+      "small primrose",
+      "small rose",
+      "small violet",
+      "soft white mushroom",
+      "some cactacae spine",
+      "sovyn clove",
+      "sprig of rosemary",
+      "sprig of thanot",
+      "stalk of wormwood",
+      "sunburst blossom",
+      "tiger lily",
+      "wavepetal blossom",
+      "white alligator lily",
+      "white lily",
+      "white petunia",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      15003001
+    ]
+  }
+}

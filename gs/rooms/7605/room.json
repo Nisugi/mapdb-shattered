@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7605,
+    "title": [
+      "[Beach Area, Rocky Shore]"
+    ],
+    "description": [
+      "Wandering along here, the rough crunch of gravel in your ears and the smell of salt and sea air in your nostrils, you observe a large number of crabs of various sizes scuttling among the rocks and debris near the water.  The soft sounds of sleeping seabirds drift down from the cracks and ledges high up along the cliffs.",
+      "Wandering along here, the rough crunch of gravel in your ears and the smell of salt and sea air in your nostrils, you observe a large number of crabs of various sizes scuttling among the rocks and debris near the water.  From time to time, seabirds swoop and dive to snatch one of the smaller specimens up to be devoured in relative safety among the cracks and ledges high up along the cliffs."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7603": "east",
+      "7606": "west"
+    },
+    "timeto": {
+      "7603": 0.2,
+      "7606": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      493,
+      528,
+      501,
+      536
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      84102
+    ]
+  }
+}

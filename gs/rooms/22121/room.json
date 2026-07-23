@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22121,
+    "title": [
+      "[Angargreft, Hanging Gardens]"
+    ],
+    "description": [
+      "Framed by a pair of majestic runestones heavily inlaid with still-bright copper, some cracked red stone stairs ascend unevenly toward the zenith of the mausoleum.  The steps are each as tall as a man and are spiderwebbed with cracks, as if the center of the stairway was impacted with great force.  Save where they have been washed away with corrosion or erosion, the composite stones are heavily decorated with strange writing."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22120": "southeast",
+      "22122": "go stairs"
+    },
+    "timeto": {
+      "22120": 0.2,
+      "22122": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      902,
+      67,
+      916,
+      81
+    ],
+    "uid": [
+      7503476
+    ]
+  }
+}

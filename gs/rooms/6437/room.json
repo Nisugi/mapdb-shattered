@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 6437,
+    "title": [
+      "[Abandoned Mine]"
+    ],
+    "description": [
+      "The large timbers shoring up the entrance of the mine have mostly rotted away so that the entire area looks unsafe.  There is a set of badly rusted rails running down the center of the tunnel into the old abandoned mine."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6428": "go entrance",
+      "6438": "east"
+    },
+    "timeto": {
+      "6428": 0.2,
+      "6438": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1124,
+      135,
+      1134,
+      145
+    ],
+    "tags": [
+      "cave moss",
+      "creature:krolvin mercenary",
+      "creature:krolvin warfarer",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      93071
+    ]
+  }
+}

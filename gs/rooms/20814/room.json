@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20814,
+    "title": [
+      "[The Petrous Parlor]"
+    ],
+    "description": [
+      "Finespun brocaded tapestries conceal the walls of the tower, splitting before a recessed archway at the rear of the room.  The ceiling is swirled with darkly iridescent jewel-toned pebbles, the moonlight streaming in from a small bay window enhancing their colors and splashing over a paneled faewood wardrobe and a velvet-lined mossbark case.  Book-filled nooks flank the back of the space, drawing the eye to a bas-relief antique copper curio standing at the center."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20813": "out",
+      "20815": "go archway"
+    },
+    "timeto": {
+      "20813": 0.2,
+      "20815": 0.2
+    }
+  }
+}

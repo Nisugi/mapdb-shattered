@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22100,
+    "title": [
+      "[Eldurhaart, Warg Pens]"
+    ],
+    "description": [
+      "Overpowering despite the scouring gale, the stench of canines and their leavings reeks from a set of pens along the side of the roadway.  The earth around the pens is a muddy slurry of damp earth and ordure.  Bones, picked clean of even the slightest scrap of meat, are heaped into a pile near the edge of the bordering woods."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22095": "southwest",
+      "22101": "northeast"
+    },
+    "timeto": {
+      "22095": 0.2,
+      "22101": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1306,
+      600,
+      1322,
+      615
+    ],
+    "tags": [
+      "bolmara lichen",
+      "crowberry",
+      "lingonberry",
+      "rockberry",
+      "sunburst blossom",
+      "talneo root",
+      "wingstem root"
+    ],
+    "uid": [
+      7503352
+    ]
+  }
+}

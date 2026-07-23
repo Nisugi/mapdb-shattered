@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 1769,
+    "title": [
+      "[Old Ta'Faendryl, East Woods]"
+    ],
+    "description": [
+      "The ground rises in a gentle slope to the north, slowly flattening out as it works its way back to the south.  A large and ancient oak, having lost the strength of the roots that bound it to the earth, has toppled across the lower end of the path, creating a detour that leads a bit to the west."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "6409": "southwest",
+      "11908": "north",
+      "11935": "east"
+    },
+    "timeto": {
+      "6409": 0.2,
+      "11908": 0.2,
+      "11935": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1345,
+      567,
+      1355,
+      577
+    ],
+    "uid": [
+      17002221
+    ]
+  }
+}

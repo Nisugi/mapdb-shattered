@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 6018,
+    "title": [
+      "[Yander's Farm, Barn]"
+    ],
+    "description": [
+      "The floor's chaff is damp toward the barn's northwest corner, and the walls display lines of dark discoloration.",
+      "The floor's chaff is damp toward the barn's northwest corner, and the walls display lines of dark discoloration.  The smell of mildew rises from the area, though it is faint and not overpowering at all.  Mice race about, searching for morsels of wheat that the threshers may have left behind."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "Yander's Farm",
+    "wayto": {
+      "6016": "south",
+      "6019": "east"
+    },
+    "timeto": {
+      "6016": 0.2,
+      "6019": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      752,
+      400,
+      762,
+      410
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14005005
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19015,
+    "title": [
+      "[Cavernhold, Curtain Room]"
+    ],
+    "description": [
+      "The slow movement of water and the gradual deposition of minerals has formed a curtain of pure calcite which splits this room into three passages."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19013": "northwest",
+      "19016": "southwest",
+      "19022": "northeast"
+    },
+    "timeto": {
+      "19013": 0.2,
+      "19016": 0.2,
+      "19022": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      903,
+      739,
+      916,
+      752
+    ]
+  }
+}

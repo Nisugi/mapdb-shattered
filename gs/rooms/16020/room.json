@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 16020,
+    "title": [
+      "[River's Rest Hall, Foyer]"
+    ],
+    "description": [
+      "A wooden staircase rises to the second floor, its railing painted a pristine white.  Ivy vines have been trained to follow the balustrade, providing a verdant contrast to the paleness of the banister.  To the north, a hallway leads further into the building."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "16010": "climb staircase",
+      "16019": "go door",
+      "16227": "north"
+    },
+    "timeto": {
+      "16010": 0.2,
+      "16019": 0.2,
+      "16227": 0.2
+    },
+    "uid": [
+      854002
+    ]
+  }
+}

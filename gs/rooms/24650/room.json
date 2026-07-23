@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24650,
+    "title": [
+      "[Alley of Fun and Danger]"
+    ],
+    "description": [
+      "Darkness permeates a damp alley that reeks of unwashed feet, leaving travelers on edge.  Danger coexists with an odd sense of play, as rats with unmistakable signs of plague scuttle by a lawn dart board.  Secured by a chain to a mid-level fire escape along the castle's wall, an uzi swivels in erratic arcs, spewing gunfire without warning.  Atop a rickety chair, an armored mind goblin assaults its breastplate with a roaring angle grinder, sparks scattering into the gloom.  At the far end of the alley is a chain-linked gate leading to a dugout."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "24649": "south",
+      "24651": "go dumpster",
+      "24652": "go gate"
+    },
+    "timeto": {
+      "24649": 0.2,
+      "24651": 0.2,
+      "24652": 0.2
+    },
+    "uid": [
+      13040103
+    ]
+  }
+}

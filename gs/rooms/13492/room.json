@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 13492,
+    "title": [
+      "[Solhaven Inn, Emerald Room]"
+    ],
+    "description": [
+      "Sheer emerald green curtains drape along the sides of the four poster bed covered with a matching spread and plump pillows.  Vultite shaded oil-lit lamps shed their light upon a dark monir table and chairs by a window.  A marble fireplace carved with fanciful sprites fills one wall and adds warmth to the room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "13243": "go door"
+    },
+    "timeto": {
+      "13243": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4740026
+    ]
+  }
+}

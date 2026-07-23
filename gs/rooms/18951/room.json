@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18951,
+    "title": [
+      "[Shifting Sands]"
+    ],
+    "description": [
+      "Faint lamp light pours through the black curtain marking the only exit from this side of the tent.  Russet colored blankets are piled in the corner beside a cluster of oddly arranged pillows.  A rack on the wall holds an odd assortment of wares above a small bone-inlaid chest.  Tools of the craft are kept in an orderly fashion upon a low plank that is raised from the floor by two halfling-sized rocks."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18950": "go curtain"
+    },
+    "timeto": {
+      "18950": 0.2
+    }
+  }
+}

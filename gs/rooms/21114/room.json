@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21114,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "Charred tiles hang precariously from the top of a guard tower, the scale-like adornments flapping slightly with changes in the wind.  The remainder of the structure has been blackened from roof to ground, the darkened stones stained sanguine and caked with chunks of mud."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21111": "west",
+      "21113": "go tower",
+      "21115": "south"
+    },
+    "timeto": {
+      "21111": 0.2,
+      "21113": 0.2,
+      "21115": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      274,
+      835,
+      288,
+      848
+    ]
+  }
+}

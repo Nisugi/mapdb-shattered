@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 3129,
+    "title": [
+      "[Abandoned Farm, Field]"
+    ],
+    "description": [
+      "An old sinkhole has collapsed the field, causing a huge bowl-like depression to form.  The center of the pit is a mass of loose branches, dried leaves, and many other unrecognizable things that the wind has managed to pick up and place here."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3128": "west",
+      "3130": "east",
+      "3135": "south"
+    },
+    "timeto": {
+      "3128": 0.2,
+      "3130": 0.2,
+      "3135": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      973,
+      731,
+      983,
+      741
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124117
+    ]
+  }
+}

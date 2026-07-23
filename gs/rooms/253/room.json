@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 253,
+    "title": [
+      "[Wehnimer's, Riverwind St.]"
+    ],
+    "description": [
+      "Here Riverwind Street leads to the West Crossing, where traffic over the bridge moves off in all directions.  Carts, wagons, pedestrians, and wayfarers of every stripe pass by the busy intersection, no matter how late the night.  A flagstone path leads away from the road, passing out of view through a lattice arch covered with dark ivy.",
+      "Here Riverwind Street leads to the West Crossing, and bridge traffic in all directions chokes the road.  Carts, wagons, pedestrians, flocks of poultry and herds of livestock, and wayfarers of every stripe compete for territory.  A flagstone path leads away from the congestion, passing out of view through a lattice arch covered with dark ivy."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "241": "west",
+      "252": "east",
+      "8793": "go path"
+    },
+    "timeto": {
+      "241": 0.2,
+      "252": 0.2,
+      "8793": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      972,
+      704,
+      1008,
+      740
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7079
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12898,
+    "title": [
+      "[Apple Orchard, Petals]"
+    ],
+    "description": [
+      "Among the fruiting trees in this section of the orchard, some are still in flower, causing a snowy cascade of petals to rain down on the heads of passersby with each gust of wind."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "12887": "north"
+    },
+    "timeto": {
+      "12887": 0.2
+    }
+  }
+}

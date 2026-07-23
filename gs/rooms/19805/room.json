@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19805,
+    "title": [
+      "[Empath Guild, Corridor]"
+    ],
+    "description": [
+      "Slender spaced knotty pine planks bear signs of recent white washing and run from cobblestone floor to open rafter ceiling.  Candelabra fashioned of wrought iron are positioned at even intervals down the length of the corridor and frame wooden archways covered with dark green curtains for privacy."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, south, west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19798": "north",
+      "19804": "west",
+      "19806": "south",
+      "19807": "southeast",
+      "19808": "east"
+    },
+    "timeto": {
+      "19798": 0.2,
+      "19804": 0.2,
+      "19806": 0.2,
+      "19807": 0.2,
+      "19808": 0.2
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22482,
+    "title": [
+      "[Locksmehr River, Encampment]"
+    ],
+    "description": [
+      "Situated at the very edge of the partially frozen river, the small clearing is a combination of gravel and tufts of broken grass blades.  A snow-lined gravel trail leads down to the water's edge where river reeds grow amid round stones worn smooth by the flowing water.  Set back from the walking space, a domed sinew and hide tent and a birch bark-sided hut have been built among the sassafras and hickory."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22475": "southwest",
+      "22483": "go hut",
+      "22484": "go tent",
+      "22485": "go trail"
+    },
+    "timeto": {
+      "22475": 0.2,
+      "22483": 0.2,
+      "22484": 0.2,
+      "22485": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      360,
+      1042,
+      390,
+      1071
+    ],
+    "uid": [
+      8214735
+    ]
+  }
+}

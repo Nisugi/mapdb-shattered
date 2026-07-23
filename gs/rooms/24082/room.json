@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24082,
+    "title": [
+      "[Garden of Order, Tree]"
+    ],
+    "description": [
+      "Towering over the surrounding lawns of manicured grass, an enormous mimosa tree has grown along the edges of the garden.  Spindled limbs, laden with feathery sprigs, bend away from the travertine walls as they stretch towards the star-spangled.  Large table-like boulder dimple the area, their surfaces covered with tablecloths, food, and fitfully burning candles."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24081": "north",
+      "24083": "west",
+      "24085": "northwest"
+    },
+    "timeto": {
+      "24081": 0.2,
+      "24083": 0.2,
+      "24085": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1159,
+      979,
+      1185,
+      1009
+    ],
+    "uid": [
+      7110230
+    ]
+  }
+}

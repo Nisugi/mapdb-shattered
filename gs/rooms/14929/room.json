@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14929,
+    "title": [
+      "[Contemplation Canyon, Trail]"
+    ],
+    "description": [
+      "A small riverstone cairn sits alongside the trail here, but, rather than serve as a burial mound, the rocks provide a bier for the recently succumbed and mourned.  Trees and brush have been cleared away, creating a small amphitheater for the grieving in attendance."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14928": "southeast",
+      "14930": "west"
+    },
+    "timeto": {
+      "14928": 0.2,
+      "14930": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1036,
+      665,
+      1060,
+      688
+    ],
+    "uid": [
+      101123
+    ]
+  }
+}

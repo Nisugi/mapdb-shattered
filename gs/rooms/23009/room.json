@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23009,
+    "title": [
+      "[Wrencrest Rookery, Entry]"
+    ],
+    "description": [
+      "Gilded leaf and vine motifs engulf vivid emerald-colored walls, highlighting the tome-filled cases of lacquered lasimor framing the curved archway from floor to ceiling.  A myriad of framed portraits cover the remaining spaces, briefly illuminated by the blackened iron sconces flickering foxfire green flames before a set of elegant glass doors, the sparks scattering into the air.  An ebony velvet runner leads upward from the jet marble floor toward a set of wide stairs, the railing of metal arabesques flanked by a duo of onyx wrens."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22750": "out",
+      "23010": "go archway",
+      "23012": "go elegant doors",
+      "23032": "go wide stairs",
+      "23035": "north"
+    },
+    "timeto": {
+      "22750": 0.2,
+      "23010": 0.2,
+      "23012": 0.2,
+      "23032": 0.2,
+      "23035": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084021
+    ]
+  }
+}

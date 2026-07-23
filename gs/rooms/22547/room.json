@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22547,
+    "title": [
+      "[North Dock, Drenched Thrak Pier]"
+    ],
+    "description": [
+      "Five distinct piers made of water-roughened oak and teak come together to create a large docking structure with ample room for portage.  Cork and canvas bumpers pad each docking slip, and the soft sound of waves slapping against wooden support posts fills the air.  A carved driftwood sign reads, \"Drenched Thrak Pier - Slips 16-20.\""
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "22546": "west",
+      "22548": "east"
+    },
+    "timeto": {
+      "22546": 0.2,
+      "22548": 0.2
+    },
+    "image": "wl-docks and tavern-1642366998.jpg",
+    "image_coords": [
+      485,
+      351,
+      516,
+      380
+    ],
+    "uid": [
+      7122004
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 4701,
+    "title": [
+      "[The Cobbler's Cobby, Hallway]"
+    ],
+    "description": [
+      "Soft tapping sounds reverberate off the walls of the hallway from an unknown location.  Discarded pieces of tanned hides are piled neatly beside one of the closed doors.  ",
+      "Soft tapping sounds reverberate off the walls of the hallway from an unknown location.  Discarded pieces of tanned hides are piled neatly beside one of the closed doors."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Cysaegir",
+    "wayto": {
+      "4700": "east"
+    },
+    "timeto": {
+      "4700": 0.2
+    },
+    "uid": [
+      4054008
+    ]
+  }
+}

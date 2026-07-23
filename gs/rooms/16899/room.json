@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 16899,
+    "title": [
+      "[Multicolor Mushroom, Tunnel]"
+    ],
+    "description": [
+      "A messy splash of orange and yellow adorns the low ceiling, while splotches of dark green and burgundy cover the walls.  Scratches and scrapes mar the colored stone, the result of efforts to remove the dye.  The faint odor of ale hangs pleasantly in the air."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west, northwest"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "16895": "west",
+      "16898": "southwest",
+      "16900": "northwest"
+    },
+    "timeto": {
+      "16895": 0.2,
+      "16898": 0.2,
+      "16900": 0.2
+    },
+    "image": "en-zul_dyers_tent-1512187947.png",
+    "image_coords": [
+      1824,
+      517,
+      1970,
+      592
+    ],
+    "uid": [
+      34123
+    ]
+  }
+}

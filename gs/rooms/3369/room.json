@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 3369,
+    "title": [
+      "[Ice Garden, Altar]"
+    ],
+    "description": [
+      "Benches of carved ice with seats of wood surround the central altar, bowered with beardtongue shrubs.  The glitter of the fallen snow reflects light in a myriad of rainbows, creating a hypnotic effect ideal for settling into a meditative state.  Carved into the base of the glacier is a dark crevice leading into the mountain of ice."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3365": "south",
+      "3561": "go cre"
+    },
+    "timeto": {
+      "3365": 0.2,
+      "3561": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      759,
+      610,
+      795,
+      646
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "snow pansy",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4043801
+    ]
+  }
+}

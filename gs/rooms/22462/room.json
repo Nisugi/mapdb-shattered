@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22462,
+    "title": [
+      "[Thurgine Hall, Foyer]"
+    ],
+    "description": [
+      "Redwood floors, polished to a brilliant gleam, stretch away from the entry into the eastern and western wings, while a roped-off stairway leads to a carpeted second floor.  Damp outer garments are hung from hooks to either side of the entry."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22440": "out",
+      "22463": "west",
+      "22464": "east"
+    },
+    "timeto": {
+      "22440": 0.2,
+      "22463": 0.2,
+      "22464": 0.2
+    },
+    "uid": [
+      8211342
+    ]
+  }
+}

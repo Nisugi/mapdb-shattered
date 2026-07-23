@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19011,
+    "title": [
+      "[Cavernhold, Well Trod Passage]"
+    ],
+    "description": [
+      "The dirt floor of this passage has been packed to a hard and smooth finish by the passing of countless feet."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19005": "southwest",
+      "19012": "northeast"
+    },
+    "timeto": {
+      "19005": 0.2,
+      "19012": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      805,
+      739,
+      819,
+      751
+    ]
+  }
+}

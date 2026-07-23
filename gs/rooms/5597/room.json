@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 5597,
+    "title": [
+      "[Green Caravaners' Tent]"
+    ],
+    "description": [
+      "Half-a-dozen pairs of stacked bunks line the walls of this tall tent.  The tent seems unusually roomy as a result, but if you're stuck with a top bunk and don't have faith in the lower bunk's construction, then it is a poor tradeoff."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5594": "go flap"
+    },
+    "timeto": {
+      "5594": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      2120068
+    ]
+  }
+}

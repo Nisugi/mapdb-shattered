@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 21530,
+    "title": [
+      "[Wandering Eye Market, South]"
+    ],
+    "description": [
+      "Brightly glowing, frosted globes dangle from the gutters of a scrollworked purple wooden wagon that is parked upon the painted cobblestones of the sprawling market.  Scrawling gold, silver, and purple lettering adorns the decorative waist board, while roller-scotches rest beneath the wheels to prevent it from rolling either forward or back.  Other shops in this section of the market give the structure a wide berth."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21521": "west",
+      "21527": "south",
+      "21531": "go wagon",
+      "21532": "north",
+      "21536": "east"
+    },
+    "timeto": {
+      "21521": 0.2,
+      "21527": 0.2,
+      "21531": 0.2,
+      "21532": 0.2,
+      "21536": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      407,
+      440,
+      419,
+      453
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118231
+    ]
+  }
+}

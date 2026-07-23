@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22688,
+    "title": [
+      "[Rogue Guild, Sewers]"
+    ],
+    "description": [
+      "Illuminated by the flicking flames trapped within bronze lanterns, the sewer passage is largely free of debris.  Steel, iron, and copper pipes descend from the ceiling in knotted tangles only to disappear into the western wall.  Rising four handspans high, a small water barrier made of burlap sacks filled with sand encircles a large hole in the floor with a blackened iron ladder poking out of it."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22684": "northeast",
+      "22689": "go ladder",
+      "22690": "west"
+    },
+    "timeto": {
+      "22684": 0.2,
+      "22689": 0.2,
+      "22690": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      603,
+      340,
+      617,
+      353
+    ],
+    "uid": [
+      265005
+    ]
+  }
+}

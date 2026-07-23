@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24018,
+    "title": [
+      "[The Drowned Moose, Hold]"
+    ],
+    "description": [
+      "The hold would be spacious, if not for the piles of rotting sail, frayed hemp ropes, and leaking casks heaped toward the warped plank ceiling.  A large puddle of murky water spans the short distance between a red door and a blue door.  Toward the rear of the hold, an old ship's wheel dangles horizontally from a thick, iron chain and supports a few stubs of tallow candles."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "24013": "up",
+      "24019": "go red door",
+      "24020": "go blue door"
+    },
+    "timeto": {
+      "24013": 0.2,
+      "24019": 0.2,
+      "24020": 0.2
+    },
+    "uid": [
+      7134177
+    ]
+  }
+}

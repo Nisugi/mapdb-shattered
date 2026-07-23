@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12726,
+    "title": [
+      "[Teras Isle, Underwater]"
+    ],
+    "description": [
+      "Strong currents twist and spin rapidly, stirring up sand in a shifting curtain.  Weak shafts of lights splice through the surface of the water, flickering as debris swirls wildly about them."
+    ],
+    "wayto": {
+      "12662": ";e Room[12677].wayto['12662'].call",
+      "12677": ";e Room[12662].wayto['12677'].call",
+      "22465": ";e Room[12662].wayto['22465'].call"
+    },
+    "timeto": {
+      "12662": 0.2,
+      "12677": 0.2,
+      "22465": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      995,
+      817,
+      1015,
+      837
+    ],
+    "uid": [
+      3031004
+    ]
+  }
+}

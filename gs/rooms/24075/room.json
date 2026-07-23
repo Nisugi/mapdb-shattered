@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24075,
+    "title": [
+      "[Garden of Chaos, Shadow]"
+    ],
+    "description": [
+      "Dry heat radiates outward from the drakar rods that are erected within the dark sands of the surrounding gardens, the air rippling with their intensity.  Fulgurite spires, tall and brittle, cast long shadows across the terracotta pathway, while squat barrel cacti form a pale screen of brown and crimson foliage against the travertine walls.  Zorchar disks, strung from thick rafters beneath the enormous domed ceiling, randomly flare with electrical sparks."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24074": "south",
+      "24076": "north",
+      "24079": "east"
+    },
+    "timeto": {
+      "24074": 0.2,
+      "24076": 0.2,
+      "24079": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      997,
+      579,
+      1023,
+      604
+    ],
+    "uid": [
+      7110223
+    ]
+  }
+}

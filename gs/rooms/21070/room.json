@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21070,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Multicolored cobblestones spiral out from an impressive stone fountain in the center of the plaza, the effect a dizzying array of colors from expert craftsmanship.  Snow-capped mountain peaks to the north create a picturesque backdrop for the lifelike statues surrounding the font's basin.  In each corner, tables and chairs are grouped together beneath green-striped white canopy umbrellas."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21069": "south",
+      "21071": "west",
+      "21073": "north",
+      "21080": "east"
+    },
+    "timeto": {
+      "21069": 0.2,
+      "21071": 0.2,
+      "21073": 0.2,
+      "21080": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      704,
+      835,
+      717,
+      849
+    ]
+  }
+}

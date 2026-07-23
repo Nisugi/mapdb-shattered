@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 8842,
+    "title": [
+      "[Orc's Nest Road, Intersection]"
+    ],
+    "description": [
+      "The lane curves along the back of a row of old warehouses, forming an intersection with a smaller dirt road that leads north.  Clotheslines have been hung between the cottages and the warehouse walls, and a variety of colorful but simple garb flaps in the intermittent breeze.  A circle of stones in the intersection surrounds a poorly tended flowerbed that sports more weeds than roses."
+    ],
+    "paths": [
+      "Obvious paths: north, east, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8841": "east",
+      "8843": "north",
+      "8848": "northwest"
+    },
+    "timeto": {
+      "8841": 0.2,
+      "8843": 0.2,
+      "8848": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      110,
+      794,
+      128,
+      812
+    ],
+    "uid": [
+      701355
+    ]
+  }
+}

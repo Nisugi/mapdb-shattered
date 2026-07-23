@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8066,
+    "title": [
+      "[Liath Bheinn, Ledge]"
+    ],
+    "description": [
+      "The ledge widens just enough to make it possible for a small group of adventurers to sit down and rest a bit.  The southern portion of the ledge is almost choked off by a couple of large rocks, but it is possible for the slim of waist to squeeze by them."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Liath Bheinn and Aillidh Brae",
+    "wayto": {
+      "8064": "climb incline",
+      "8065": "south"
+    },
+    "timeto": {
+      "8064": 0.2,
+      "8065": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1240,
+      900,
+      1250,
+      910
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:humpbacked puma",
+      "creature:mountain ogre",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4250070
+    ]
+  }
+}

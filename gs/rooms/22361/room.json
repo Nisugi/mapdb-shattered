@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22361,
+    "title": [
+      "[Cysaelotar, Giggling Stones]"
+    ],
+    "description": [
+      "Falling in a gentle arc, the granite face of the cliff transitions from lofty heights to craggy slag as it descends to the south.  Drakar spikes, anchored into the stone by an industrious individual, causing the snow above to melt in the manufactured heat and creating a gentle waterfall that babbles like the smallest of brooks before pooling within a cluster of flat stones.  Slipping away from the area, a grass-edged narrow dirt track ascends to the top of the nearby mound."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22341": "go track"
+    },
+    "timeto": {
+      "22341": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1312,
+      525,
+      1357,
+      568
+    ],
+    "uid": [
+      8208747
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21129,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "The bare branches of willow trees stretch outward along the road, the appendage-like arms hanging lengths of rope and sinew.  Dozens of pairs of eyes have been carved into their dry trunks, rubbed with vibrant pigments resembling the color of freshly spilled blood."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21128": "west",
+      "21130": "north"
+    },
+    "timeto": {
+      "21128": 0.2,
+      "21130": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      868,
+      418,
+      881
+    ]
+  }
+}

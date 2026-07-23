@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6697,
+    "title": [
+      "[Gnoll Lair, Living Area]"
+    ],
+    "description": [
+      "This seems to be the home of the cave gnolls.  A few piles of lichen and mushrooms lie stacked along the western wall.  Stacked along the southern wall are several casks of some sort of gnollish wine.  A rack of dried fish leans against the eastern wall.  The central part of this chamber has a few fur pelts and a couple piles of bare white bones.  To the north the cave opens to a wider area, and to the southeast lies a very dark cavern."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6696": "north",
+      "6698": "southeast"
+    },
+    "timeto": {
+      "6696": 0.2,
+      "6698": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      73,
+      1338,
+      83,
+      1348
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave gnoll",
+      "creature:cave gnome",
+      "creature:troglodyte",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "some cave moss",
+      "white hook mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2121019
+    ]
+  }
+}

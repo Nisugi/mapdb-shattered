@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 921,
+    "title": [
+      "[Whistler's Pass, Tunnel]"
+    ],
+    "description": [
+      "The twisting tunnel opens up into a huge cavern, its ultimate height lost in the darkness above.  An awe-inspiring waterfall, the roar of its passage emitting a thunderous wave of sound through the tunnels, cascades into a shadowy pit at the bottom of the cavern.  Thick clouds of water vapor reach upward from the pit, their curling, snake-like forms dissipating into the cold air."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "920": "go cavern",
+      "922": "south"
+    },
+    "timeto": {
+      "920": 0.2,
+      "922": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      363,
+      522,
+      373,
+      532
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13015052
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 20965,
+    "title": [
+      "[Fat Jahck's]"
+    ],
+    "description": [
+      "The dark of the alley outside gives way to soft light coming from the lamps hanging overhead.  Neatly stacked crates line the side walls, leaving clear the central area of the room.  A long oak counter runs the length of the rear wall behind which the proprietor stands minding the establishment."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "5728": "out"
+    },
+    "timeto": {
+      "5728": 0.2
+    },
+    "tags": [
+      "meta:trashcan:battered steel-bound barrel"
+    ]
+  }
+}

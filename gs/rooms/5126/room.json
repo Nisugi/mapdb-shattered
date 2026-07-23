@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5126,
+    "title": [
+      "[Vornavian Coast, Beach]"
+    ],
+    "description": [
+      "Large dunes serve as a windbreak here, making the crashing waves seem louder and the cries of seagulls much more clear. The absence of constant wind makes this stretch of beach quite warm and enjoyable, a fine place for a rest."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest, down"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5125": "northwest",
+      "5204": "southeast",
+      "5205": "down"
+    },
+    "timeto": {
+      "5125": 0.2,
+      "5204": 0.2,
+      "5205": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      149,
+      475,
+      159,
+      485
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      4202109
+    ]
+  }
+}

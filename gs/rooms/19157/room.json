@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19157,
+    "title": [
+      "[A Spring In Your Step]"
+    ],
+    "description": [
+      "The floor of the tent has been covered with patches of dark green moss, while a copious amount of vines drapes down from the tent's wooden support beams.  An old tree stump has been positioned in the center of the area, its surface covered with colorful bracers."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19153": "out",
+      "19158": "go partition"
+    },
+    "timeto": {
+      "19153": 0.2,
+      "19158": 0.2
+    }
+  }
+}

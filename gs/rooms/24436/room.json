@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24436,
+    "title": [
+      "[Stormpeak Base, Shimmer Valley]"
+    ],
+    "description": [
+      "One of the higher perches at the western end of this region, this small hilltop gives a sufficient overview of the surrounding area.  A steep incline to the east ends at a magnificent waterfall, while the northwest pathway leads to a stunning blue-green lake.  Occasional flashes of sapphire shimmer against the mountain backdrop and periodically compete for attention with the lightning strikes that seem to plague the upper plateau."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24437": "east",
+      "24435": "northeast"
+    },
+    "timeto": {
+      "24437": 0.2,
+      "24435": 0.2
+    },
+    "uid": [
+      13150010
+    ]
+  }
+}

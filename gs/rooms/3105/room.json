@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 3105,
+    "title": [
+      "[Abandoned Barn, Stall]"
+    ],
+    "description": [
+      "The lower half of the stall is made of crumbling stone.  Rust marks are all that is left of the iron gate that shut one stall from the next.  Molding hay lines the manger and fills the air with the scent of decay."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3104": ";e move 'south'; move 'south' if checkpaths('south')",
+      "3106": ";e move 'north'; move 'north' if checkpaths('north')"
+    },
+    "timeto": {
+      "3104": 0.4,
+      "3106": 0.4
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      673,
+      514,
+      683,
+      525
+    ],
+    "uid": [
+      4124009
+    ]
+  }
+}

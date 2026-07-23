@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 21521,
+    "title": [
+      "[Wandering Eye Market, Southwest]"
+    ],
+    "description": [
+      "Resembling silent sentinels, bright lanterns perch upon wrought iron posts along the edges of an open-air market filled with multi-colored tents and wagons, while painted cobblestones of black, azure, and cerulean form a clear border between the grey streets that stretch west and south.  A bright blue awning supported by sturdy oak posts stands open and inviting near the northeastern edges.  A small A-framed sign rests just off of its entry proclaiming its services."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21515": "west",
+      "21517": "north",
+      "21522": "go awning",
+      "21525": "south",
+      "21530": "east",
+      "21532": "northeast"
+    },
+    "timeto": {
+      "21515": 0.2,
+      "21517": 0.2,
+      "21522": 0.2,
+      "21525": 0.2,
+      "21530": 0.2,
+      "21532": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      338,
+      441,
+      354,
+      451
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118230
+    ]
+  }
+}

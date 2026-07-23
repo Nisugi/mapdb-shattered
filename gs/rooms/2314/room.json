@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 2314,
+    "title": [
+      "[Icemule, Fear Alley]"
+    ],
+    "description": [
+      "A few low buildings mix with the odd tall kiosk in this quiet yet bustling back alley.  Along the wall, some local wag has scratched the image of a giant rat chasing a young halfling adventurer out of the well into the ice covering the wall.",
+      "A few low buildings mix with the odd tall kiosk in this funereal back alley.  Along the wall, some local wag has scratched the image of a giant rat chasing a young halfling adventurer out of the well into the ice covering the wall."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2313": "east",
+      "2315": "west"
+    },
+    "timeto": {
+      "2313": 0.2,
+      "2315": 0.2
+    },
+    "uid": [
+      735008
+    ]
+  }
+}

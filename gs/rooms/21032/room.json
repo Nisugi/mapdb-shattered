@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21032,
+    "title": [
+      "[Artificer Tower]"
+    ],
+    "description": [
+      "Steps mark the middle of the chamber, spiraling both upwards to a higher floor and downwards into darkness.  The round room itself is walled in stone, its floors covered in layered sapphire carpets and its entirety lit by glass globes suspended from filamentous silver chains.  An arched door leads outwards."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "616": "go door",
+      "21033": "go staircase"
+    },
+    "timeto": {
+      "616": 0.2,
+      "21033": 0.2
+    },
+    "uid": [
+      13204010
+    ]
+  }
+}

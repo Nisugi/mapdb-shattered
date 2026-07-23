@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21650,
+    "title": [
+      "[Muddy Village, Workspace]"
+    ],
+    "description": [
+      "Wooden planks provide drier walkways above the muddy ground.  Workstations are spaced about the area, some with wooden tanning racks drying pelts of foxes and hares, others with makeshift benches topped with rusty hammers, saws, and collections of nails.  Patches of moonlight stream randomly from above in this otherwise shadowed area beneath the trees."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21644": "southwest",
+      "21651": "north"
+    },
+    "timeto": {
+      "21644": 0.2,
+      "21651": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      857,
+      182,
+      869,
+      199
+    ],
+    "uid": [
+      7128014
+    ]
+  }
+}

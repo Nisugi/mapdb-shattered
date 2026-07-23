@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 6141,
+    "title": [
+      "[Upper Krag Slopes]"
+    ],
+    "description": [
+      "A steep landslide has tumbled masses of rocks and boulders down the western slope, preventing further passage in that direction.  The tip of a boot-clad foot protrudes from beneath the rubble."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6140": "east",
+      "6145": "northeast",
+      "6152": ";e empty_hands; move 'climb landslide'; waitrt?; fill_hands"
+    },
+    "timeto": {
+      "6140": 0.2,
+      "6145": 0.2,
+      "6152": 1.0
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      627,
+      893,
+      661,
+      927
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:krag dweller",
+      "creature:krag yeti",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495102
+    ]
+  }
+}

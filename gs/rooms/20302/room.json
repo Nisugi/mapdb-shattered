@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20302,
+    "title": [
+      "[Caligos Isle, Ravine's Heart]"
+    ],
+    "description": [
+      "Enormous wrought iron stakes are pounded into the smooth shale wall along the eastern edge of the ravine anchoring a rickety staircase of teak and steel that ascends into mist.  In contrast, the western wall is smooth and slick with water from an unseen force, its unyielding face blotting out the sunlight.  Along this section of the ravine, the sound of rushing, swirling water collides with the howl of an unseen and unfelt wind.",
+      "Enormous wrought iron stakes are pounded into the smooth shale wall along the eastern edge of the ravine anchoring a rickety staircase of teak and steel that ascends into mist.  In contrast, the western wall is smooth and slick with water from an unseen force, its unyielding face blotting out the moonlight.  Along this section of the ravine, the sound of rushing, swirling water collides with the howl of an unseen and unfelt wind."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20299": "north",
+      "20303": "go staircase",
+      "20304": "go tunnel",
+      "20305": "south"
+    },
+    "timeto": {
+      "20299": 0.2,
+      "20303": 0.2,
+      "20304": 0.2,
+      "20305": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      212,
+      446,
+      225,
+      458
+    ]
+  }
+}

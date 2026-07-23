@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 12248,
+    "title": [
+      "[The Rift]"
+    ],
+    "description": [
+      "The camp slumbers.  All the soldiers rest soundly in their tents, and even the night sentries have dozed off, chins resting against their chests.  As the seven guardsmen sleep, a man clad in a cloak bearing the symbol of the slumbering army creeps outside the camp, bearing the seven swords of the watchmen.  He gives a nod towards a copse of trees, and out rides a raiding party, thundering into the unprotected camp."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest, northwest",
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "location": "the Rift",
+    "wayto": {
+      "12138": "northwest",
+      "12139": "southwest",
+      "12152": "east",
+      "12207": ";e start_room = [ 12095, 12096, 12156, 12097, 12098, nil, 12151, 12133, 12152, 12248, 12139, 12106, nil, nil, 12138, 12146, 12153, 12122, 12157, 12145, 12125, 12141, 12140, 12119, 12252, 12103 ]; dirs = [ 'southwest', 'southwest', 'west', 'northwest', 'southeast', 'southwest', 'northwest', 'northeast', 'west', 'southwest', 'southeast', 'northwest', 'northeast', 'northwest', 'northeast', 'northwest', 'northeast', 'southeast', 'southwest', 'southeast', 'southwest', 'southeast', 'southeast', 'southeast', 'southwest', 'southeast', 'southwest', 'southeast', 'southeast', 'east', 'northeast', 'northeast' ]; if index = start_room.index(Room.current.id); until checkloot.include?('thread'); move dirs[index]; index += 1; index = 0 if index >= dirs.length; end; move 'climb thread'; waitrt?; fput 'stand'; else; echo 'error: mini-script expected a different room'; end; $go2_restart = true",
+      "12235": ";e start_room = [ 12095, 12096, 12156, 12097, 12098, nil, 12151, 12133, 12152, 12248, 12139, 12106, nil, nil, 12138, 12146, 12153, 12122, 12157, 12145, 12125, 12141, 12140, 12119, 12252, 12103 ]; dirs = [ 'southwest', 'southwest', 'west', 'northwest', 'southeast', 'southwest', 'northwest', 'northeast', 'west', 'southwest', 'southeast', 'northwest', 'northeast', 'northwest', 'northeast', 'northwest', 'northeast', 'southeast', 'southwest', 'southeast', 'southwest', 'southeast', 'southeast', 'southeast', 'southwest', 'southeast', 'southwest', 'southeast', 'southeast', 'east', 'northeast', 'northeast' ]; if index = start_room.index(Room.current.id); until checkloot.include?('fissure'); move dirs[index]; index += 1; index = 0 if index >= dirs.length; end; 5.times { waitrt?; fput 'stand' unless standing?; waitrt?; result = dothistimeout 'push fissure', 3, /^Grasping the distorted edges|^A wide fissure cannot be opened any farther\\.|^As you move to touch a sealed fissure|^What were you referring to\\?/; waitrt?; fput 'stand' unless standing?; waitrt?; break if result =~ /^A wide fissure cannot be opened any farther\\./ }; move 'go fissure'; else; echo 'error: mini-script expected a different room'; end; $go2_restart = true"
+    },
+    "timeto": {
+      "12138": 0.2,
+      "12139": 0.2,
+      "12152": 0.2,
+      "12207": 11.4,
+      "12235": 11.4
+    },
+    "image": "imt-rift-1554575848.png",
+    "image_coords": [
+      541,
+      1208,
+      551,
+      1218
+    ],
+    "tags": [
+      "slime-covered grave blossom"
+    ],
+    "uid": [
+      4569010
+    ]
+  }
+}

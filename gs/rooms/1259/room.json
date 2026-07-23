@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 1259,
+    "title": [
+      "[Raging Thrak Inn, Trophy Room]"
+    ],
+    "description": [
+      "The charred form of a fireplace occasionally billows small clouds of dust from a spot away from the crowd in the tavern.  Charred animal skins lie before the hearth, flanked on either side by clawed and raggedly ripped couches.  Broken and blackened trophies of forgotten hunts line the burnt and stained walls."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east"
+    ],
+    "wayto": {
+      "1195": "east"
+    },
+    "timeto": {
+      "1195": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      201,
+      354,
+      231,
+      384
+    ]
+  }
+}

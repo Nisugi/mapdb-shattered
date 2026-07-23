@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23975,
+    "title": [
+      "[Flotilla, Knivers' Pier]"
+    ],
+    "description": [
+      "Protected and isolated, the Knivers' Pier has both a dilapidated old sloop and an iron-reinforced modwir brigantine lashed to its outer edges, each able to cut away at a moment's notice.  A rotating deployment of guards wanders the decks, each member bristling with weaponry, and where no ship is docked, no railings exist to stop someone's fall into the depths below.  Sunlight sparkles across the unobstructed view of the ocean's expanse."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23976": "northwest",
+      "23994": "go brigantine",
+      "23995": "go sloop"
+    },
+    "timeto": {
+      "23976": 0.2,
+      "23994": 0.2,
+      "23995": 0.2
+    },
+    "uid": [
+      7134051
+    ]
+  }
+}

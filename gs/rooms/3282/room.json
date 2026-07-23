@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 3282,
+    "title": [
+      "[Ice Plains, Hill Side]"
+    ],
+    "description": [
+      "The ledge tapers off and once again becomes part of the hill leaving no way for you to continue around the east side of the hill.  A smooth ramp continues upward to another ledge that looks to head back in the direction you came from.  The ramp has two iron railings along each side and is completely covered with ice, making it difficult to climb.  Just underneath the ramp is the entrance to a tunnel heading north."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Ice Plains",
+    "wayto": {
+      "3281": "west",
+      "3283": "go tunnel",
+      "3294": "go ramp"
+    },
+    "timeto": {
+      "3281": 0.2,
+      "3283": 0.2,
+      "3294": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      496,
+      410,
+      506,
+      420
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "calamintha blossom",
+      "frostflower",
+      "handful of snowberries",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snowberries",
+      "some angelica root",
+      "some arctic moss",
+      "some pennyroyal stem",
+      "sticks",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4127030
+    ]
+  }
+}

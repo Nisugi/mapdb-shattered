@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23544,
+    "title": [
+      "[Quinton Manse, Hedged Garden]"
+    ],
+    "description": [
+      "Raspberry, carmine, and scarlet grow in profusion from the purple beech hedges the small garden, the red hues mingling with the nearly black purple leaves and dominating their hunter green cousins.  Tiled pavers arranged in odd angles create an elegant patio of alternating angles and dark hues.  Open for the moment, a glass-paned golden linden door offers access to the manse."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23150": "go door"
+    },
+    "timeto": {
+      "23150": 0.2
+    },
+    "tags": [
+      "enhancive swap",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables",
+      "sylinar"
+    ],
+    "uid": [
+      8084687
+    ]
+  }
+}

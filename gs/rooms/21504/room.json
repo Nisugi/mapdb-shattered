@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21504,
+    "title": [
+      "[The Peaceful Porpoise, Hallway]"
+    ],
+    "description": [
+      "The gentle scent of smoke wafts through the air as wisps dance above smoldering coals within wrought iron braziers.  A pathway, faintly painted spots of blue interspersed with white porcelain tiles, serves as a guide toward a small alcove.  From within channels carved into the floor along the edge of the hallway, the sound of water can be heard as thin streams trickle in through a driftwood arch."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21503": "go arch",
+      "21790": "go alcove"
+    },
+    "timeto": {
+      "21503": 0.2,
+      "21790": 0.2
+    },
+    "uid": [
+      7118387
+    ]
+  }
+}

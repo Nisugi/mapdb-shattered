@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21394,
+    "title": [
+      "[Abbey, Buttery]"
+    ],
+    "description": [
+      "Wide shelves climb the walls, holding mead tankards crafted from steel, stone, and bone.  The wide windows of the great hall are brightly visible through the traceries of the buttery screen, which sits beneath a small gallery that partially comprises the ceiling of the buttery.",
+      "Wide shelves climb the walls, holding mead tankards crafted from steel, stone, and bone.  The wide windows of the great hall are barely visible through the traceries of the buttery screen, which sits beneath a small gallery that partially comprises the ceiling of the buttery."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "2989": "up",
+      "21393": "go screen"
+    },
+    "timeto": {
+      "2989": 0.2,
+      "21393": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      492,
+      81,
+      545,
+      133
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4132026
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19760,
+    "title": [
+      "[Empath Guild, Training Annex]"
+    ],
+    "description": [
+      "Twin sconces are set opposite one another on the north and south walls here, their dim flames casting long shadows down the hallway in both directions.  The floor is composed of carefully chiseled granite blocks, each one set against the next at a slight angle, and the walls are polished marble blocks from floor to ceiling."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19758": "east",
+      "19761": "go annex"
+    },
+    "timeto": {
+      "19758": 0.2,
+      "19761": 0.2
+    }
+  }
+}

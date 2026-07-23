@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19500,
+    "title": [
+      "[Black Banyan, Southerly Limb]"
+    ],
+    "description": [
+      "The branch is scorched and devoid of all foliage, save for a tenacious handful of crunched and crumpled black leaves.  A black cast scars the wood all the way down its length, stopping just before the heavy join of the limb and its tree.  Even the bark of the arch that leads into the interior of the trunk is blackened and cracked with fire damage."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19185": "go arch",
+      "19501": "south"
+    },
+    "timeto": {
+      "19185": 0.2,
+      "19501": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1098,
+      822,
+      1135,
+      857
+    ]
+  }
+}

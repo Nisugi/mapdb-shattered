@@ -1,0 +1,82 @@
+{
+  "room": {
+    "id": 4804,
+    "title": [
+      "[Gyldemar Green, Forest]"
+    ],
+    "description": [
+      "Pine cones of various sizes litter the ground, dropping their seeds.  Pine needles, sharp enough to skewer a finger, make for slow passage through this area.  Sticking out in all directions, the needles easily puncture exposed skin, drawing blood."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, west"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4802": "west",
+      "4805": "northeast",
+      "4864": "north"
+    },
+    "timeto": {
+      "4802": 0.2,
+      "4805": 0.2,
+      "4864": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      249,
+      695,
+      259,
+      705
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "dark pink rain lily",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some haphip root",
+      "some pine needles",
+      "some torban leaf",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      13028012
+    ]
+  }
+}

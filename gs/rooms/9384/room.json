@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 9384,
+    "title": [
+      "[Trading Post, Upstairs Hallway]"
+    ],
+    "description": [
+      "Several of the oil lamps here have either burnt out or have been extinguished.  The hallway is quite dark, and a small table sits against the wall."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "9381": "south",
+      "9385": "go tanik door",
+      "9386": "go maoral door",
+      "9387": "north"
+    },
+    "timeto": {
+      "9381": 0.2,
+      "9385": 0.2,
+      "9386": 0.2,
+      "9387": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      2120107
+    ]
+  }
+}

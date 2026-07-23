@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22041,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "At the corridor bend, a breach in the stone ceiling far above permits a glimpse of the aurora high in the sky.  Its tangle of radiance bathes the section of catacomb in wavering ghost-light and illuminates the features of a ponderous granite statue guarding the walkway.  Snow-clad trees sway in the howling breeze, but the climb to them is an impossible stretch of stone worn smooth by centuries of snowmelt."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22040": "east",
+      "22042": "southwest"
+    },
+    "timeto": {
+      "22040": 0.2,
+      "22042": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      281,
+      518,
+      296,
+      532
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503439
+    ]
+  }
+}

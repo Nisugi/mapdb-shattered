@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 4609,
+    "title": [
+      "[Griffin's Keen, Inner Trail]"
+    ],
+    "description": [
+      "The trail is almost vertical here, and travel would be impossible if not for the metal rings that some long ago hand has hammered into the rock to serve as handholds.  They seem to have held steady for years as they themselves are covered with layers of the black ice that is everywhere."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "wayto": {
+      "4006": "down",
+      "4607": "up"
+    },
+    "timeto": {
+      "4006": 0.2,
+      "4607": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      744,
+      209,
+      754,
+      219
+    ]
+  }
+}

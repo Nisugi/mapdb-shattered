@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21824,
+    "title": [
+      "[Czeroth Labyrinth, Crossways]"
+    ],
+    "description": [
+      "Multiple tunnels cross into and out of this scarred granite junction.  Odd impressions appear in the granite along the ceiling.  The beginnings of a blue-grey vein can be seen in the rocky floor to the west that angles downward to another section of caves below."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, down"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21822": "southwest",
+      "21825": "down",
+      "21826": "southeast",
+      "21828": "northeast"
+    },
+    "timeto": {
+      "21822": 0.2,
+      "21825": 0.2,
+      "21826": 0.2,
+      "21828": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      618,
+      208,
+      639,
+      232
+    ],
+    "uid": [
+      13007218
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 7990,
+    "title": [
+      "[House of Paupers, Lounge]",
+      "[Paupers, Lounge]"
+    ],
+    "description": [
+      "You hear the sound of muted conversation and laughter coming from the Common room, though the thick carpets which cover the floor seem to absorb some of the sound.  The walls are paneled in polished mahogany and are decorated with several silver candle sconces which shed their warm light onto the tables scattered about the room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "7986": "go mahogany door",
+      "8747": "go curtain"
+    },
+    "timeto": {
+      "7986": 0.2,
+      "8747": 0.2
+    }
+  }
+}

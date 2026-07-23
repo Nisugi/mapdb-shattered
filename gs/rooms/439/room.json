@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 439,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "Through a crack in the wooden palisade to the north, you can see the bustling traffic of Wehnimer.  It is a stark contrast to the open path that you walk."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "438": "west",
+      "440": "east"
+    },
+    "timeto": {
+      "438": 0.2,
+      "440": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      684,
+      438,
+      694,
+      448
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:kobold",
+      "creature:rolton",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some murkweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      9015
+    ]
+  }
+}

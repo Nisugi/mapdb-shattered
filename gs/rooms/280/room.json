@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 280,
+    "title": [
+      "[Wehnimer's, North Ring Rd.]"
+    ],
+    "description": [
+      "North Ring Road intersects here with a cobbled street of modest dimensions that opens up to the south, where traffic becomes more dense along the lamplit routes to the main square.  Towards the east, the guardtowers at the river gates can be seen in the distance, rising dark against the night sky.",
+      "North Ring Road intersects here with a cobbled street of modest dimensions that opens up to the south, where traffic becomes markedly more dense along the routes to the main square.  Towards the east, the guardtowers at the river gates can be seen in the distance."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "279": "south",
+      "281": "east",
+      "287": "west",
+      "8614": "go path"
+    },
+    "timeto": {
+      "279": 0.2,
+      "281": 0.2,
+      "287": 0.2,
+      "8614": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      509,
+      175,
+      546,
+      211
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7038
+    ]
+  }
+}

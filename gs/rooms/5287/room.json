@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 5287,
+    "title": [
+      "[Vornavian Coast, Foggy Valley]"
+    ],
+    "description": [
+      "The descent into the fog to the southeast is accompanied by a decrease in temperature that seems unnatural for this area.  The fog swirls in delight at the approach of travelers, as if feeding on the heat they bring to the area.  A breeze high above does not touch the fog, but occasionally whines like a wailing child."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5268": ";e empty_hands\nmove 'climb tree'\nwaitrt?\nfill_hands",
+      "5288": "southeast"
+    },
+    "timeto": {
+      "5268": 2.0,
+      "5288": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      743,
+      528,
+      753,
+      538
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of pinenuts",
+      "haphip root",
+      "pine cone",
+      "pine needles",
+      "pothinir grass",
+      "red vornalite mushroom",
+      "slender twig",
+      "soft white mushroom",
+      "some brostheras grass",
+      "some haphip root",
+      "some pine needles",
+      "some pothinir grass",
+      "some tree bark",
+      "stalk of bluebells",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "woth flower",
+      "yew twig"
+    ],
+    "uid": [
+      4214303
+    ]
+  }
+}

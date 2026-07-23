@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19407,
+    "title": [
+      "[A Feast For Bows, Blue Range]"
+    ],
+    "description": [
+      "Large bales of hay line both sides of the archery range.  An oak pole towers above the rounded blue target, flying a deep cerulean pennant.  Even from this distance, rings can be seen circling the bull's eye in the center."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19406": "west",
+      "19408": "east"
+    },
+    "timeto": {
+      "19406": 0.2,
+      "19408": 0.2
+    }
+  }
+}

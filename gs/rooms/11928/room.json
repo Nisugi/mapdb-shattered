@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11928,
+    "title": [
+      "[Old Ta'Faendryl, East Woods]"
+    ],
+    "description": [
+      "Bramble bushes compete with delicate ferns for light and space between the trees.  The trail splits around a particularly thick stand of bushes to the south and continues up a small incline to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11927": "southeast",
+      "11929": "northeast"
+    },
+    "timeto": {
+      "11927": 0.2,
+      "11929": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1240,
+      711,
+      1250,
+      721
+    ],
+    "uid": [
+      17002211
+    ]
+  }
+}

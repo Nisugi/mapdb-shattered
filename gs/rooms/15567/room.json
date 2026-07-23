@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 15567,
+    "title": [
+      "[Wehnimer's Museum, Rooftop]"
+    ],
+    "description": [
+      "You are atop the roof of the Wehnimer's Museum.  High, razor-sharp metal bars surround the ledges to discourage prowlers.  Although the rooftops of the adjoining buildings are just a short leap away, the fence prevents any attempts at travelling."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14650": "climb rope",
+      "15568": "climb ladder"
+    },
+    "timeto": {
+      "14650": 0.2,
+      "15568": 0.2
+    },
+    "uid": [
+      28009
+    ]
+  }
+}

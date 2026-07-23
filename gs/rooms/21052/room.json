@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21052,
+    "title": [
+      "[The F'Eyrie, Crater Overhang]"
+    ],
+    "description": [
+      "The vantage point here gives a full view of a glowing orange magma lake in a crater to the east.  The atmosphere is barely tolerable, with heavy gasses and sulfurous fumes impairing vision and breathing.  One misstep is a potentially hazardous plummet into the fiery heart of the crater below."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21042": "southwest",
+      "21053": "northwest"
+    },
+    "timeto": {
+      "21042": 0.2,
+      "21053": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      156,
+      139,
+      186,
+      169
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023110
+    ]
+  }
+}

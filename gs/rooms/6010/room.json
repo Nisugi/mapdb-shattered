@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 6010,
+    "title": [
+      "[Rambling Meadows, Path]"
+    ],
+    "description": [
+      "This narrow, dusty path wends its way along the scraggly, untended trees.  Wild sprigs of Imaera's Lace poke their pale heads up above the blades of grass that grow along the border of the walkway, the white flowers highlighted in silver by the moonlight.  The sickly sweet scent of over-ripened grapes is born on a slight breeze.",
+      "This narrow, dusty path wends its way along the scraggly, untended trees.  Wild sprigs of Imaera's Lace poke their pale heads up above the yellow-green blades of grass that grow along the border of the walkway.  The sickly sweet scent of over-ripened grapes is born on a slight breeze."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Rambling Meadows",
+    "wayto": {
+      "5994": "south",
+      "6011": "north"
+    },
+    "timeto": {
+      "5994": 0.2,
+      "6011": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      1185,
+      876,
+      1195,
+      886
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14006061
+    ]
+  }
+}

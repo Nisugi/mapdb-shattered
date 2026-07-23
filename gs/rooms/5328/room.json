@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 5328,
+    "title": [
+      "[Vornavian Coast, The Lake]"
+    ],
+    "description": [
+      "The remains of a wooden crate lie off the path here.  The crate appears to have been bashed open by repeated blows.  The crate has lettering on one side, barely visible now, faded by the sun and weathered by the elements."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5327": "west",
+      "5329": "east"
+    },
+    "timeto": {
+      "5327": 0.2,
+      "5329": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1150,
+      714,
+      1160,
+      724
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "creature:centaur",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4218118
+    ]
+  }
+}

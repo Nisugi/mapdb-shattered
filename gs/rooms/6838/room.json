@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 6838,
+    "title": [
+      "[Badlands, Ravine]"
+    ],
+    "description": [
+      "Stagnant flood water pools between the rocks of a shallow bend, the roots of a lone oak sipping the moisture jealously.  What little sunlight finds its way down the steep hillside walls is shaded out by the oak, leaving the wide, flat rocks cold as gravestones.",
+      "Stagnant flood water pools between the rocks of a shallow bend, the roots of a lone oak sipping the moisture jealously.  What little moonlight finds its way down the steep hillside walls is blotted out by the oak, leaving the wide, flat rocks in almost impenetrable darkness."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "6837": "southwest",
+      "6839": "northwest"
+    },
+    "timeto": {
+      "6837": 0.2,
+      "6839": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1072,
+      530,
+      1080,
+      538
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "creature:hill troll",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root"
+    ],
+    "uid": [
+      374003
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 9319,
+    "title": [
+      "[Mountains, Hut]"
+    ],
+    "description": [
+      "The walls of this shabby hut are barely standing.  The holes are almost bigger than the planks that are supposed to be covering them.  Debris is scattered around the hut, obscuring most of the dirt floor."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1335": "out"
+    },
+    "timeto": {
+      "1335": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      185,
+      975,
+      195,
+      985
+    ],
+    "tags": [
+      "creature:spotted lynx",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024015
+    ]
+  }
+}

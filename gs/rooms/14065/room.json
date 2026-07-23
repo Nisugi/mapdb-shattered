@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 14065,
+    "title": [
+      "[Castle Varunar, Stables]"
+    ],
+    "description": [
+      "Bales of rotting straw litter the ground around you.  Tattered pieces of saddles and riding gear hang from iron pegs set into the stained wooden walls.  To the north, a darkened passage leads into the stables proper.  Above the passage, strange mystic symbols have been etched into the wood."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14064": "out",
+      "14073": "north"
+    },
+    "timeto": {
+      "14064": 0.2,
+      "14073": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      735,
+      156,
+      743,
+      164
+    ],
+    "tags": [
+      "bur-clover root",
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4750035
+    ]
+  }
+}

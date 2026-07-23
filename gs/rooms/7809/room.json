@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7809,
+    "title": [
+      "[Cave, Pantry]"
+    ],
+    "description": [
+      "Several baskets of fruit (most of it rotted to the point of being inedible) are heaped in the nooks and crannies of this large room.  A low ledge runs along the west wall of the chamber and seems to serve as a crude larder."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7808": "northeast",
+      "7810": "south"
+    },
+    "timeto": {
+      "7808": 0.2,
+      "7810": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      169,
+      651,
+      179,
+      661
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14039
+    ]
+  }
+}

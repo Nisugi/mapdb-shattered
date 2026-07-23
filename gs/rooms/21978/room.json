@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21978,
+    "title": [
+      "[Ojandhaart, Longhouses]"
+    ],
+    "description": [
+      "Imposing longhouses of unfinished timber tower over the roadside, thatched with dry yellow polar grasses.  The homes are far too large for most humanoids, easily thrice the height of a tall giantman.  There seems little reason or order to their spacing, and the crushed stone road that travels between them meanders and bends accordingly."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21975": "southwest",
+      "21989": "northeast"
+    },
+    "timeto": {
+      "21975": 0.2,
+      "21989": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1181,
+      1066,
+      1196,
+      1081
+    ],
+    "uid": [
+      7503302
+    ]
+  }
+}

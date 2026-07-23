@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22567,
+    "title": [
+      "[North Dock, Foggy Larton Pier]"
+    ],
+    "description": [
+      "Several large posts are situated at regular intervals along the teak pier, each carved with a striped warcat.  Cork and canvas bumpers pad each docking slip, and the soft sound of waves slapping against wooden support posts fills the air.  A carved driftwood sign reads, \"Foggy Larton Pier - Slips 16-20.\""
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "22566": "west",
+      "22568": "east"
+    },
+    "timeto": {
+      "22566": 0.2,
+      "22568": 0.2
+    },
+    "image": "wl-docks and tavern-1642366998.jpg",
+    "image_coords": [
+      485,
+      993,
+      515,
+      1020
+    ],
+    "uid": [
+      7122024
+    ]
+  }
+}

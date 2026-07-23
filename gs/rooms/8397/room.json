@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8397,
+    "title": [
+      "[Thanatoph Bowels, South Lobe]"
+    ],
+    "description": [
+      "A narrow slit window fitted with ruby crystals floods a blood-like bath over the room.  Soot climbs the walls, evidence of a great fire.  The black stains obscure the glyphs carved deeply in the stone."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8396": "northeast",
+      "8398": "northwest",
+      "8417": "north"
+    },
+    "timeto": {
+      "8396": 0.2,
+      "8398": 0.2,
+      "8417": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1257,
+      801,
+      1267,
+      811
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293036
+    ]
+  }
+}

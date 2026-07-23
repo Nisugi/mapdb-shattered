@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12952,
+    "title": [
+      "[Duskruin Arena, The Cheap Seats]"
+    ],
+    "description": [
+      "Dimly illuminated, the cold stone benches are cheaply made and house none of the warmth found in the polished seats of the upper levels.  Dangerously close to the combatants, as evidenced by the gouges in the stone and the stained blood, this section houses warped barrels and a dusty board covered in food items.  The din of combat from the nearby stands fills the air."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20686": "northeast",
+      "20690": "northwest"
+    },
+    "timeto": {
+      "20686": 0.2,
+      "20690": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1428,
+      31,
+      1450,
+      52
+    ],
+    "uid": [
+      8213213
+    ]
+  }
+}

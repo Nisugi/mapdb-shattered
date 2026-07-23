@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 186,
+    "title": [
+      "[Ta'Illistim, Shimmarglin Court]"
+    ],
+    "description": [
+      "The city's general store provides the backdrop for this bustling area of the court.  Residents and travellers alike stream in and out of the stone building's front entrance, conversing jovially amongst themselves as they shop.  Two city guardsmen stand watch outside the store.",
+      "The city's general store provides the backdrop for this bustling area of the court.  A few patrons wander in and out of the stone building's front entrance, conversing jovially amongst themselves as they shop.  Two city guardsmen stand watch outside the store."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "185": "southwest",
+      "187": "northeast",
+      "4009": "go store"
+    },
+    "timeto": {
+      "185": 0.2,
+      "187": 0.2,
+      "4009": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1126,
+      509,
+      1147,
+      532
+    ],
+    "uid": [
+      13100045
+    ]
+  }
+}

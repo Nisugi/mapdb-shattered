@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24667,
+    "title": [
+      "[Library Aies, Hall of Being]"
+    ],
+    "description": [
+      "The Hall of Being stretches endlessly onward with no end in sight, impossibly long for a building of the library's size.  The endless maoral panelled walls are unembellished save amber glaesine wall sconces, which are evenly spaced down the corridor, providing dim illumination."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24668": "go door",
+      "24669": "west",
+      "24665": "east"
+    },
+    "timeto": {
+      "24668": 0.2,
+      "24669": 0.2,
+      "24665": 0.2
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      527,
+      1058,
+      584,
+      1114
+    ],
+    "uid": [
+      13106012
+    ]
+  }
+}

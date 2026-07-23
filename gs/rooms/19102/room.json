@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19102,
+    "title": [
+      "[Brandusa's Raft, Indigo Awning]"
+    ],
+    "description": [
+      "Drawn taut against lacquered bamboo poles, the small enclosure is fashioned of weatherproofed silk.  Copper lanterns dangle from the low ceiling to provide ample illumination throughout, while the teak floorboards are covered with layered rugs.  A pile of sleeping furs are arranged in twin bundles that provide a path to and from the fringe-wreathed opening, where moonlight spills through."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19099": "go opening"
+    },
+    "timeto": {
+      "19099": 0.2
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 7960,
+    "title": [
+      "[Burrows, Tool Room]"
+    ],
+    "description": [
+      "Rough digging tools clutter the room.  Poorly shaped shovels and mattocks lean against the walls, and a few picks, likely stolen, lie on the floor, rusting quietly.  The passage leading down seems relatively new, and the air blowing up from it smells of the outdoors."
+    ],
+    "paths": [
+      "Obvious exits: east, down"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "7956": "east",
+      "7962": "down"
+    },
+    "timeto": {
+      "7956": 0.2,
+      "7962": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      736,
+      486,
+      746,
+      496
+    ],
+    "tags": [
+      "cave moss",
+      "creature:greater burrow orc",
+      "ironfern root",
+      "murdroot",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2148037
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23581,
+    "title": [
+      "[Endeltime Estates, Rusted Ends]"
+    ],
+    "description": [
+      "Faded paint covers the demolished walls framing a larger dwelling, the trellis-covered walkway veiled in ghostly white cobwebs dangling silk-wrapped exoskeletons.  The double doors of the chateau peek through the thick layers of webbing, the skeins caked in hair and bits of flesh."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23580": "west",
+      "23582": "east"
+    },
+    "timeto": {
+      "23580": 0.2,
+      "23582": 0.2
+    },
+    "uid": [
+      8086010
+    ]
+  }
+}

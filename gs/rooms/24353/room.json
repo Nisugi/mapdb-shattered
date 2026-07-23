@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24353,
+    "title": [
+      "[A Dark Tunnel, Crossroads]"
+    ],
+    "description": [
+      "The tunnel opens up considerably in this small room.  Three torches burn steadily, one in-between each archway leading a different direction.  A few uncut gems, stuck in the walls of the space, gleam dimly in the dancing light."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24354": "west",
+      "24352": "south",
+      "24361": "east"
+    },
+    "timeto": {
+      "24354": 0.2,
+      "24352": 0.2,
+      "24361": 0.2
+    },
+    "uid": [
+      13018013
+    ]
+  }
+}

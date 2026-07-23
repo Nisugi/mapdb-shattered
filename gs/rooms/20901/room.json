@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20901,
+    "title": [
+      "[The Firebird, Starboard Gangway]"
+    ],
+    "description": [
+      "The thin stretch of planking overlooks the lowered main deck on one side, and the Firebird's port propellers on the other.  All that stands between a clumsy passenger and a fatal topple over the side of the ship is fireleaf railing that is heavily gilded and bright with red brass ornamentation."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20896": "southeast",
+      "20898": "northeast"
+    },
+    "timeto": {
+      "20896": 0.2,
+      "20898": 0.2
+    },
+    "uid": [
+      4903404
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 20673,
+    "title": [
+      "[Duskruin Arena, Descent]"
+    ],
+    "description": [
+      "Forking in several directions, this tunnel appears to have been carved directly into the mountainside, the walls still baring the scars from the picks and tools used.  Flickering iron sconces provide an uneven light, causing shadows to dance lazily across the slate floor."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest, up, down"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20671": "up",
+      "20674": "go passageway",
+      "20675": "down",
+      "20699": "northwest",
+      "20701": "northeast",
+      "20703": "north"
+    },
+    "timeto": {
+      "20671": 0.2,
+      "20674": 0.2,
+      "20675": 0.2,
+      "20699": 0.2,
+      "20701": 0.2,
+      "20703": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1426,
+      379,
+      1443,
+      400
+    ],
+    "uid": [
+      8213014
+    ]
+  }
+}

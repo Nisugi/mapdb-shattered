@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 11826,
+    "title": [
+      "[Old Ta'Faendryl, West]"
+    ],
+    "description": [
+      "The sound of running water can be heard to the north.  A narrow road also leads to the east, past the time-blasted remains of roofless stone buildings."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11825": "southeast",
+      "11827": "north",
+      "11832": "east"
+    },
+    "timeto": {
+      "11825": 0.2,
+      "11827": 0.2,
+      "11832": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      543,
+      839,
+      553,
+      849
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      17004014
+    ]
+  }
+}

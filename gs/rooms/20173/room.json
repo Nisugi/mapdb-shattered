@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20173,
+    "title": [
+      "[Cor'rah, Butterfly Glen]"
+    ],
+    "description": [
+      "Amid the fluttering of several stray hummingbirds, patterns of light and dark fleck the ground where the moonlight is able to penetrate the profusion of heavily branched trees.  Thin blades of blue line almost every inch of the trees and ground where thousands of butterflies rest beneath the humid air.  Delicate blossoms have twisted closed, waiting for the warmth and light of day to awaken them as others bloom vibrantly in the slightly cooler night air."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20172": "east",
+      "20174": "northwest",
+      "20175": "southwest"
+    },
+    "timeto": {
+      "20172": 0.2,
+      "20174": 0.2,
+      "20175": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1918,
+      960,
+      1939,
+      979
+    ]
+  }
+}

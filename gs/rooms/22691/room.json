@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22691,
+    "title": [
+      "[Rogue Guild, Sewers]"
+    ],
+    "description": [
+      "Rounded cobblestones are stacked with precision to create the smooth walls, which gently curve upward to create a domed ceiling.  Piles of debris are clustered along the southern wall, the faint scent of decay and mildew rising from them, though the northern wall appears to be largely clear where a sewer-capped ladder disappears into the ceiling.  Oddly deep, several claw marks mar the lower area of the rounded walls."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21856": "go ladder",
+      "22690": "east",
+      "22692": "southeast"
+    },
+    "timeto": {
+      "21856": 4,
+      "22690": 0.2,
+      "22692": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      404,
+      340,
+      420,
+      354
+    ],
+    "uid": [
+      265007
+    ]
+  }
+}

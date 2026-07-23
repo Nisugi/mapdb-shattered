@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2428,
+    "title": [
+      "[Commerce Burrow, Sylvan Hollow]"
+    ],
+    "description": [
+      "A cobblestone circle marks the entrance to an ornate white marble structure.  Sparkling clean windows mark either side of the entrance, over which the words \"Clovertooth Hall\" are deeply engraved.  The circle bustles with the townspeople of Icemule Trace.",
+      "A cobblestone circle marks the entrance to an ornate white marble structure.  Sparkling clean windows mark either side of the entrance, over which the words \"Clovertooth Hall\" are deeply engraved.  The circle is empty but for a few bleary-eyed clerks and visitors doing after-hours business with the government of Icemule Trace.",
+      "A wide cul-de-sac lined with cobblestones spreads before a two-story stone structure.  Scaffolding climbs the facade, laden with the leavings of day workers: cleaning cloths, buckets, and acrid-smelling scouring solution.  Much of the building's facade is blackened by scorch marks, and it looks as if an extensive effort at remodeling and recovery is underway.  Smoke-darkened windows mark either side of the building's arched entrance, over which the words \"Clovertooth Hall\" are inlaid in bronze."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2427": "north",
+      "2429": "go hall"
+    },
+    "timeto": {
+      "2427": 0.2,
+      "2429": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      759,
+      875,
+      795,
+      911
+    ],
+    "uid": [
+      4042307
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22359,
+    "title": [
+      "[The Spirits Within, Worry]"
+    ],
+    "description": [
+      "The thick woven wools suspended from the ironwood frame fray slightly across the fur-lined rugs covering the dirt beneath the shop, whipping wildly as the wind stirs the room.  Steel-forged lanterns cast sharp, disjointed patterns across the body of a red-streaked marble statue, the scent of soil and sweat intermingling with the remnants of smoldering incense that litter the statue's feet.  Sketches of unknown adventurers are affixed across the surface of the recess, intermingled with stubs of long burned out candles."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22344": "northwest",
+      "22360": "southwest"
+    },
+    "timeto": {
+      "22344": 0.2,
+      "22360": 0.2
+    },
+    "uid": [
+      8209256
+    ]
+  }
+}

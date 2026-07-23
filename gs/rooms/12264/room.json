@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12264,
+    "title": [
+      "[Heleconia Way]"
+    ],
+    "description": [
+      "Colorful corals have been used to build a short but stout wall on each side of the pathway here.  Upon the wall, a number of flowerpots planted with daisies, petunias, and chrysanthemums sit in a menagerie of color.  Oblivious to passersby, small bees fly among the pots, jumping from flower to flower in an exotic pollination ritual.",
+      "Pieces of coral have been used to build a short but stout wall on each side of the pathway here.  Light from the torches cast a dance of shadows across it, making a ghost-like scene.  Upon the wall, a number of flowerpots planted with daisies, petunias, and chrysanthemums sit in a menagerie of color."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "wayto": {
+      "12263": "north",
+      "12265": "west",
+      "16510": "go outpost",
+      "16511": "go bungalow",
+      "16512": "go cottage",
+      "16513": "go storefront",
+      "17542": "go dispensary"
+    },
+    "timeto": {
+      "12263": 0.2,
+      "12265": 0.2,
+      "16510": 0.2,
+      "16511": 0.2,
+      "16512": 0.2,
+      "16513": 0.2,
+      "17542": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1220,
+      610,
+      1230,
+      620
+    ]
+  }
+}

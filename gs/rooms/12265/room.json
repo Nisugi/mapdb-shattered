@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12265,
+    "title": [
+      "[Heleconia Way]"
+    ],
+    "description": [
+      "Bright red, orange, and white orchids grow wild along the street here, adding color to the mostly green flora.  The remains of an old bamboo hut, its walls crumpled in by time, can be seen off in the distance.  The scent of the sea wafts through here giving the area a fresh, clean aroma.",
+      "Some orchids grow wild along the street here, adding a bit of color to the mostly green flora.  The remains of something can be seen off in the distance but it's hard to see what in the dim light that the torches give off.  The scent of the sea wafts through here giving the area a fresh, clean aroma."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "3869": "west",
+      "12264": "east",
+      "16390": "go tower",
+      "16391": "go simple shop",
+      "16493": "go bungalow",
+      "16494": "go marble shop",
+      "16495": "go emporium"
+    },
+    "timeto": {
+      "3869": 0.2,
+      "12264": 0.2,
+      "16390": 0.2,
+      "16391": 0.2,
+      "16493": 0.2,
+      "16494": 0.2,
+      "16495": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1189,
+      609,
+      1199,
+      619
+    ]
+  }
+}

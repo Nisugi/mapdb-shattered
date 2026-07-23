@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 7313,
+    "title": [
+      "[Narrow Tunnel]"
+    ],
+    "description": [
+      "The tunnel continues, seemingly without end, in both directions.  Shadows play off the rough rock walls, causing your eyes to dart about looking for enemies that may or may not be there."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7312": ";e move 'southwest'; move 'southwest' if checkpaths('southwest')",
+      "7314": ";e move 'northeast'; move 'northeast' if checkpaths('northeast')"
+    },
+    "timeto": {
+      "7312": 0.4,
+      "7314": 0.4
+    },
+    "image": "wl-graveyard-1319817361.png",
+    "image_coords": [
+      888,
+      533,
+      898,
+      543
+    ],
+    "tags": [
+      "creature:night hound",
+      "no-auto-map",
+      "some wingstem root"
+    ],
+    "uid": [
+      2150011
+    ]
+  }
+}

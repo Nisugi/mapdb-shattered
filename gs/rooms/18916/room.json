@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18916,
+    "title": [
+      "[Trolling the Depths, Things]"
+    ],
+    "description": [
+      "A vile conglomeration of dank water and dilute tar coats the wall of the unassuming chamber in the ship's ballast.  Though the floor is marginally dry, the pervasive dampness has soaked into and rotted heaps of old cloth and what appears to have been a collection of old cabbage.  Dim blue light wells up from the ground beneath the mouldering scraps."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18876": "south"
+    },
+    "timeto": {
+      "18876": 0.2
+    }
+  }
+}

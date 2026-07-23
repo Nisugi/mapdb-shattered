@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 1256,
+    "title": [
+      "[Lower Dragonsclaw, Hollow Tree]"
+    ],
+    "description": [
+      "The buzzing of ceaseless activity shows this fallen trunk is far from dead, rather it is teeming with life.  The flurry of activity centers around a beehive clinging to the tree's inner wall.  The warm, sweet smell of clover honey and gathered pollen, and the gentle, purposeful humming of the bees, lull you into a sense of security."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "434": "out",
+      "1257": "north"
+    },
+    "timeto": {
+      "434": 0.2,
+      "1257": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      577,
+      681,
+      587,
+      691
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "brostheras grass",
+      "creature:coyote",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "slender twig",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some wolifrew lichen",
+      "white hook mushroom",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      9059
+    ]
+  }
+}

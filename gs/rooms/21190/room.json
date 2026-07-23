@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21190,
+    "title": [
+      "[Reim Settlement, Dungeon]"
+    ],
+    "description": [
+      "The moss-covered cobblestone construction of the dungeon is painted a strange shade of blackened crimson, a stark contrast to the vibrant green moss lining the walls.  Sitting against one wall is a tall iron maiden with two trails of dried, blackened fluid just beneath the eyelets of the headpiece.  A wide iron-braced door is ajar outside a stone cell at the end of the hallway."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21188": "east",
+      "21191": "go cell"
+    },
+    "timeto": {
+      "21188": 0.2,
+      "21191": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      142,
+      670,
+      157,
+      684
+    ]
+  }
+}

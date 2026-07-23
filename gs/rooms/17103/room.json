@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17103,
+    "title": [
+      "[Cavernhold, Twisting Passage]"
+    ],
+    "description": [
+      "This passage twists violently as it runs in a general west to northeast direction.  You are struck with the sudden fear that nearly anything could be waiting around the next turn."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17099": "west",
+      "19019": "northeast"
+    },
+    "timeto": {
+      "17099": 0.2,
+      "19019": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      676,
+      999,
+      689,
+      1010
+    ]
+  }
+}

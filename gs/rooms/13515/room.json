@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 13515,
+    "title": [
+      "[Solhaven, Guardhouse]"
+    ],
+    "description": [
+      "The solemn decorations lend an air of austerity and functionality to the main guardroom.  The room is busy with traffic of towns guardsmen loitering about in between their shifts.  A rack of polished weapons stands beside a large podium that dominates the center of the room.  Upon his high perch, the Sergeant-at-Arms pores over the everyday duties of law enforcement.  A darkened stairwell proceeds ominously down from beyond a steel gate."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1468": "out"
+    },
+    "timeto": {
+      "1468": 0.2
+    },
+    "tags": [
+      "jail",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4740136
+    ]
+  }
+}

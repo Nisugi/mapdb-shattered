@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 5595,
+    "title": [
+      "[Empath's Shack]"
+    ],
+    "description": [
+      "The mixed odors of medicinal herbs and fresh blood are almost overpowering in here, where a large, bloodstained table stands in the center of the shack.  Fresh straw mercifully covers the floorboards beneath the table, and also partially fills a bucket that rests against one of the table's legs."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5593": "out"
+    },
+    "timeto": {
+      "5593": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      2120072
+    ]
+  }
+}

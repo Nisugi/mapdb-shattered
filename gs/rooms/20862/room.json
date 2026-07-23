@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20862,
+    "title": [
+      "[North Shore, Beach]"
+    ],
+    "description": [
+      "Undulating swells pound the ragged shoreline.  Bright colored seashells dot the sand.  Long trails of algae and broken pieces of driftwood bob slowly in the water, floating in and out to sea with the changing tides."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20861": "west",
+      "20863": "northeast"
+    },
+    "timeto": {
+      "20861": 0.2,
+      "20863": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      557,
+      697,
+      574,
+      714
+    ],
+    "uid": [
+      700306
+    ]
+  }
+}

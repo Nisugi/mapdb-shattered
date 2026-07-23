@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20359,
+    "title": [
+      "[Whip and Wight Inn, Great Room]"
+    ],
+    "description": [
+      "Dark iron spikes and lengths of chain secure mismatched lanterns to the high ceiling, each shaded flame shedding a corona of amber in an otherwise black headway.  The entirety of the back wall is dominated by multi-tiered shelving set behind a stained driftwood bar attended by a row of high-backed stools."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20358": "northeast",
+      "20360": "southwest",
+      "20364": "southeast"
+    },
+    "timeto": {
+      "20358": 0.2,
+      "20360": 0.2,
+      "20364": 0.2
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24273,
+    "title": [
+      "[Crystalline Depths, Astral Tear]"
+    ],
+    "description": [
+      "Atop a porous stone ramp, a lonely parapet approaches the base of the colossal crystal, its multifarious facets reflecting the rampart like a thousand mirrors.  Though free of occlusions, the jewel is of such scope that the surging, pulsating light of the grotto cannot penetrate far into its depths before being overwhelmed by the gem's own illumination, a series of forking bursts of color that stretch from its wide base to sharp tip.  Much of the crystal lies buried in the bedrock of the cavern floor."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24272": "go ramp"
+    },
+    "timeto": {
+      "24272": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      250,
+      579,
+      277,
+      605
+    ],
+    "uid": [
+      13041330
+    ]
+  }
+}

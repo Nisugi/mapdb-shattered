@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 2845,
+    "title": [
+      "[Mountains, Quiet Forest]"
+    ],
+    "description": [
+      "An immense boulder covered with snow and ice sits in the middle of a clearing. Smaller rocks lie in various positions around the boulder, casting irregular shadows on the fresh snow. The wind is almost non-existent, and the scent of fresh pine needles is overpowering."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Sleeping Lady Mountains",
+    "wayto": {
+      "2844": "east",
+      "2846": "climb bou",
+      "2847": "west"
+    },
+    "timeto": {
+      "2844": 0.2,
+      "2846": 0.2,
+      "2847": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      301,
+      1084,
+      311,
+      1094
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "azure iceblossom",
+      "bolmara lichen",
+      "bright green iceblossom",
+      "bright red iceblossom",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "golden aster",
+      "handful of snowberries",
+      "iceblossoms",
+      "ironfern root",
+      "lavender iceblossom",
+      "lingonberry",
+      "orange rowanberry",
+      "pale green iceblossom",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "pennyroyal stem",
+      "pink iceblossom",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snow lily",
+      "snow white iceblossom",
+      "snowberries",
+      "soft orange iceblossom",
+      "some valerian root",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "winter rose",
+      "yellow iceblossom"
+    ],
+    "uid": [
+      4565013
+    ]
+  }
+}

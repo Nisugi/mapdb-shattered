@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8195,
+    "title": [
+      "[Sea Caverns]"
+    ],
+    "description": [
+      "Luminescent fungi grow on the walls of the cavern, casting a faint greenish-blue glow.  Stalactites hang from ceiling to floor.  A crack along the eastern wall leads into darkness."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8194": "west",
+      "8196": "go crack",
+      "8197": "south"
+    },
+    "timeto": {
+      "8194": 0.2,
+      "8196": 0.2,
+      "8197": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      435,
+      78,
+      445,
+      88
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391002
+    ]
+  }
+}

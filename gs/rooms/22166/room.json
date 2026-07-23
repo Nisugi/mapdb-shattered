@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 22166,
+    "title": [
+      "[Rapids]"
+    ],
+    "description": [
+      "The rapids wrap sinuously down the embankments that contain them.  Small whirlpools churn alongside the sporadic rocks that line the shore, and an imposing tree looms over the rapids, its branches devoid of life."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22168": ";e wait_until{Map.current.id != 22166}"
+    },
+    "timeto": {
+      "22168": 3.5
+    },
+    "tags": [
+      "aloeas stem",
+      "alpine violet",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "stalk of cattail",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "wild gooseberry"
+    ],
+    "uid": [
+      7138301
+    ]
+  }
+}

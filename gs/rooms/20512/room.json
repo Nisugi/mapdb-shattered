@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20512,
+    "title": [
+      "[Caligos Isle, Chamber of Echos]"
+    ],
+    "description": [
+      "The cavern opens up into a larger area, the humidity ever present despite its size.  A striated drapery formation dominates the fissure-covered floor, the dark-colored rock reaching with finger-like protrusions to the ground below."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20548": "go opening"
+    },
+    "timeto": {
+      "20548": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      514,
+      173,
+      528,
+      183
+    ]
+  }
+}

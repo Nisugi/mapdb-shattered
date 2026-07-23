@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 3949,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "The tunnel slopes gently downward, and much of the floor is shattered and broken.  You could easily do without the slight movement of the air, as it only brings ever more appalling scents to your attention."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "3937": ";e move 'south' while checkpaths('south') and (checkpaths.length <= 2); move 'north' while checkpaths('north') and (checkpaths.length != 8)"
+    },
+    "timeto": {
+      "3937": 1.6
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      585,
+      383,
+      595,
+      394
+    ],
+    "tags": [
+      "red trafel mushroom",
+      "set desc on; peer north =~ /^A faint light trickles in/"
+    ]
+  }
+}

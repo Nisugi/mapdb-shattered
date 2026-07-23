@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19094,
+    "title": [
+      "[Eaten Be Merry]"
+    ],
+    "description": [
+      "Stained canvas serves as the slanted roof of this makeshift room.  Stripped saplings act as support for the patchwork cloth walls that flutter precariously in every breeze.  Several small wooden crates rest haphazardly around the floor beneath the shelter, their contents kept safe from the elements more by their high sides than by any contribution from the paltry shelter of the walls and roof.  A thin cloth curtain divides the room in two, throwing the other half into silhouette."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19091": "out",
+      "19095": "go curtain"
+    },
+    "timeto": {
+      "19091": 0.2,
+      "19095": 0.2
+    }
+  }
+}

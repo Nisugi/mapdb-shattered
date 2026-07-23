@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21891,
+    "title": [
+      "[Cobbling Warehouse, Corner]"
+    ],
+    "description": [
+      "Terminating in a window, the long corridor is fitted with polished teak floors that reflect the golden light spilling forth from the illuminated frosted globes that are suspended from the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21890": "southeast"
+    },
+    "timeto": {
+      "21890": 0.2
+    },
+    "uid": [
+      4058007
+    ]
+  }
+}

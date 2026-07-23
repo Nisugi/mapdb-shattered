@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 2832,
+    "title": [
+      "[Northern Slopes, Rock Ledge]"
+    ],
+    "description": [
+      "The trees crowd the edge of the precipice, as if eager for a change to gaze out over the expansive horizon.  Majestic mountains rise up from deep green forests dotted with snow and caressed here and there with drifting fog and low-lying clouds.  The conifers are so thick, further passage through them is impossible."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2830": ";e empty_hands; move 'climb slope'; fill_hands",
+      "2833": "go entrance"
+    },
+    "timeto": {
+      "2830": 1.0,
+      "2833": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      563,
+      1232,
+      575,
+      1244
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "golden aster",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4563008
+    ]
+  }
+}

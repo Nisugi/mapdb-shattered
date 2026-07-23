@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 11037,
+    "title": [
+      "[A Silent Path, Mouth of Cave]"
+    ],
+    "description": [
+      "Moonlight filters in from the cave opening southeast, dust motes and insects swirling in the pale rays.  Tendrils of vines drape down from the top edge of the entrance, almost hiding it from outside view.  A box containing unlit wooden torches and strips of torn cloth sits next to a southwesterly passage leading deeper into the delve.",
+      "Light filters in from the cave opening southeast, dust motes and insects swirling in the pale rays.  Tendrils of vines drape down from the top edge of the entrance, almost hiding it from outside view.  A box containing unlit wooden torches and strips of torn cloth sits next to a southwesterly passage leading deeper into the delve."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "11036": "southwest",
+      "11038": "southeast"
+    },
+    "timeto": {
+      "11036": 0.2,
+      "11038": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2856,
+      1418,
+      2878,
+      1440
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some calamia fruit",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      5000102
+    ]
+  }
+}

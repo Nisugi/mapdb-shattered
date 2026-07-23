@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 11953,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "The bark of several trees along the path has split and cracked, revealing the smoother wood inside.  Burnt to the color of charcoal, the splits have healed to long black scars, evidence of a long ago fire that once raced through this portion of the woods."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11952": "southeast",
+      "11954": "northwest"
+    },
+    "timeto": {
+      "11952": 0.2,
+      "11954": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      197,
+      599,
+      207,
+      609
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some angelica root",
+      "some basal moss",
+      "some bolmara lichen",
+      "sprig of mistletoe",
+      "wild chokecherry",
+      "wood violet"
+    ],
+    "uid": [
+      17002314
+    ]
+  }
+}

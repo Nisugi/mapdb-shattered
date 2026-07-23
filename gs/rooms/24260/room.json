@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24260,
+    "title": [
+      "[Crystalline Depths, Bridge]"
+    ],
+    "description": [
+      "A clutch of honeycombed chambers rises out of the muck beneath the vaulting span of sponge-like stone.  Most are capped with waxy resin, but several have been breached, revealing pale, wriggling larvae in their jellied depths.  Coarse strands of ruddy silk sag from the edges of the bridge.  They sway in the humid breath of the cavern like ragged banners."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24258": "northwest",
+      "24261": "southeast"
+    },
+    "timeto": {
+      "24258": 0.2,
+      "24261": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      452,
+      374,
+      483,
+      409
+    ],
+    "uid": [
+      13041307
+    ]
+  }
+}

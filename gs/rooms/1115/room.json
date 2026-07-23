@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 1115,
+    "title": [
+      "[Overland Trail]"
+    ],
+    "description": [
+      "Just to the east a copse of trees stands with the sounds of a stream trickling through it.  The grove is an inviting sight in comparison to the dry, dusty scrub area around.  To the northwest, the stream disappears down a deep ravine with sides that defy climbing.  If one is to travel in that direction, one will have to ascend into the hills to the southwest.  The breeze blows warmly through the area, picking up all the moisture it can find."
+    ],
+    "paths": [
+      "Obvious paths: east, up"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1114": "east",
+      "1116": "up"
+    },
+    "timeto": {
+      "1114": 0.2,
+      "1116": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      986,
+      893,
+      996,
+      903
+    ],
+    "tags": [
+      "blueberries",
+      "broken twig",
+      "cactacae spine",
+      "cactus flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "elderberries",
+      "handful of currants",
+      "Imaera's Lace",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "wild grapes",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13000080
+    ]
+  }
+}

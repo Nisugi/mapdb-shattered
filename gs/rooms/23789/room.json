@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23789,
+    "title": [
+      "[Frostmain Docks, Cracked Pier]"
+    ],
+    "description": [
+      "As they have aged, the planks of the pier have curved away from one another to form a wide fissure.  The waters of the Frostmain surge up and through in crashes of white froth and icy water, leaving behind cakes of salt to decorate the wood.  Between surges, the waters are deep and black and foreboding."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23788": "south",
+      "23790": "north"
+    },
+    "timeto": {
+      "23788": 0.2,
+      "23790": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      1885,
+      861,
+      1961,
+      939
+    ],
+    "uid": [
+      7133013
+    ]
+  }
+}

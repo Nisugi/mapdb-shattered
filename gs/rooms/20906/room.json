@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20906,
+    "title": [
+      "[Delirium Manor, Front Gates]"
+    ],
+    "description": [
+      "Nestled between two white stone pillars painted with red striping is a grand wrought iron gate, masterfully designed with decorative metalwork throughout.  Iron letters arc above the framework and spell out, \"DELIRIUM MANOR.\""
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20907": "go gate"
+    },
+    "timeto": {
+      "20907": 0.2
+    }
+  }
+}

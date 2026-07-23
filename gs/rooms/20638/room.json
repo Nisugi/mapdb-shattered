@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 20638,
+    "title": [
+      "[Bloodriven Village, Copper Road]"
+    ],
+    "description": [
+      "Clumps of excavated grass lie in browning piles upon the side of the narrow road, their white roots startlingly bright against the ground of packed dirt and grey pebbles.  Overcrowded buildings swallow up the open air to the south and west, their slanted roofs nearly blotting out the sky.  From somewhere nearby, the scent of freshly cut wood is at odds with that of stale ale."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20582": "east",
+      "20635": "west",
+      "20639": "go building",
+      "21266": "go pavilion",
+      "21269": "go airship"
+    },
+    "timeto": {
+      "20582": 0.2,
+      "20635": 0.2,
+      "20639": 0.2,
+      "21266": 0.2,
+      "21269": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      622,
+      622,
+      649,
+      651
+    ],
+    "uid": [
+      8214534
+    ]
+  }
+}

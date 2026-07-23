@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19570,
+    "title": [
+      "[Albatross, Upper Hallway]"
+    ],
+    "description": [
+      "Narrow lengths of purple carpeting cover the dark chestnut marble flooring of the hallway.  On the north wall is a heavy rosewood door and on the opposite wall facing it is a silver-traced door.  The remainder of the hallway branches off into other rooms, likely the quarters for the staff on the riverboat."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19565": "east",
+      "19571": "go silver-traced door",
+      "19572": "go rosewood door"
+    },
+    "timeto": {
+      "19565": 0.2,
+      "19571": 0.2,
+      "19572": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      491,
+      441,
+      511,
+      461
+    ]
+  }
+}

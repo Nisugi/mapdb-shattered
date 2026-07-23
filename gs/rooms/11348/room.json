@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11348,
+    "title": [
+      "[Citadel, Walkway]"
+    ],
+    "description": [
+      "The pathway twists, blocking your vision both forward and back, making it seem as if you are entirely isolated from the rest of the world.  The shrubbery here is so thick that no sound or light reaches you, except for the buzzing and glowing of the many fireflies in the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11347": "northeast",
+      "11349": "southeast"
+    },
+    "timeto": {
+      "11347": 0.2,
+      "11349": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      601,
+      1417,
+      611,
+      1427
+    ],
+    "tags": [
+      "creature:firephantom",
+      "orange heliconia",
+      "pink heliconia",
+      "red heliconia"
+    ],
+    "uid": [
+      2102063
+    ]
+  }
+}

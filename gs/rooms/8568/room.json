@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 8568,
+    "title": [
+      "[Mountain Path]"
+    ],
+    "description": [
+      "This narrow ledge seems to cling to the rock face of the cliff like a tiny thread.  Perched precariously on the narrow path, you have a good view of the surrounding mountain landscape.  The path appears to lead up to a level meadow and down to an ominously inaccessable valley."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "8567": "up",
+      "8569": "down"
+    },
+    "timeto": {
+      "8567": 0.2,
+      "8569": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1239,
+      869,
+      1249,
+      879
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      10110
+    ]
+  }
+}

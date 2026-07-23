@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 1040,
+    "title": [
+      "[Glo'antern Moor]"
+    ],
+    "description": [
+      "Something has died very near the trail.  The sickly sweet aroma of rotting flesh hangs as thickly in the air as the surrounding mists, and the intermittent scraping movements of small animals somewhere out in the grass indicate that others are either searching for or have found the carcass.  Occasionally a small snarl or a high-pitched shriek cuts the air, but for the most part the area is as silent as whatever is slowly decomposing out in the fog."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1039": "southeast",
+      "1041": "northwest"
+    },
+    "timeto": {
+      "1039": 0.2,
+      "1041": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1208,
+      477,
+      1218,
+      487
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:centaur",
+      "cuctucae berry",
+      "fairy primrose",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13001072
+    ]
+  }
+}

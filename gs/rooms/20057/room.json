@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20057,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Thick green vegetation provides very little visibility over any distance, making it hard to navigate.  Beech and rosewood trees rise high up into the sky.  A thick mist swirls about the arching branches, adding to the hazy darkness of the forest.  The sound of bubbling water comes from the east."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20056": "north",
+      "20058": "south",
+      "20066": "northeast"
+    },
+    "timeto": {
+      "20056": 0.2,
+      "20058": 0.2,
+      "20066": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1380,
+      580,
+      1400,
+      600
+    ]
+  }
+}

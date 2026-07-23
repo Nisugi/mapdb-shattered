@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 16346,
+    "title": [
+      "[Melorna's Boutique]"
+    ],
+    "description": [
+      "Large windows stand to either side of the shop's entry, each displaying different mannequins dressed in the latest fashions.  The glass-front display cases stand in the center of the room, their mirror-finished shelves displaying various wares.  Tiers of candles line the back wall around an ivy-painted arch, while two corridors lead into different sections of the shop."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, out"
+    ],
+    "wayto": {
+      "3636": "out",
+      "12280": "northwest",
+      "16347": "go arch",
+      "16469": "northeast"
+    },
+    "timeto": {
+      "3636": 0.2,
+      "12280": 0.2,
+      "16347": 0.2,
+      "16469": 0.2
+    }
+  }
+}

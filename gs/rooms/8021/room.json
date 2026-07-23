@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 8021,
+    "title": [
+      "[Kobold Mines, Deep Pit]"
+    ],
+    "description": [
+      "Standing on a narrow ledge before a yawning black pit, you peer down only to see that the walls soon drop out of sight.  The ground is dry and your footing seems secure, but a feeling of uneasiness hangs in the musty air."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "8020": "out"
+    },
+    "timeto": {
+      "8020": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      261,
+      970,
+      271,
+      980
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:kobold",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      401209
+    ]
+  }
+}

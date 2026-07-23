@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 5120,
+    "title": [
+      "[Vornavis, Sandy Path]"
+    ],
+    "description": [
+      "The path remains straight as an arrow, running toward the beach to the southwest, and into the distance to the northeast.  To the sides of the path, small holes dot the sandy hills, indicating the presence of unseen wildlife making their homes in the dunes."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5119": "northeast",
+      "5121": "southwest"
+    },
+    "timeto": {
+      "5119": 0.2,
+      "5121": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      303,
+      970,
+      313,
+      980
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "cactacae spine",
+      "murdroot",
+      "some cactacae spine",
+      "tiger lily",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      4213134
+    ]
+  }
+}

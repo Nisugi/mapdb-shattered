@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3045,
+    "title": [
+      "[Icemule Trace, Exterior]"
+    ],
+    "description": [
+      "A light coating of sand crunches with each step, adding some traction to the icy, slick pathway.  The loping tracks of a creature trail along for a bit before heading towards the forest.  A young pine tree pushes its way up through the drift, the wiry branches tipped with a slight dusting of snow.",
+      "Cresting the hill provides an overview of Icemule Trace near this part of the wall.  Several dark streets are visible, dotted with circles of flickering gold from lampposts that line the way.  The trees have pulled back from this small rise just enough to make it an ideal location for stargazing, distant from most ambient light."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3044": "south",
+      "3046": "north"
+    },
+    "timeto": {
+      "3044": 0.2,
+      "3046": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      171,
+      946,
+      180,
+      957
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4050311
+    ]
+  }
+}

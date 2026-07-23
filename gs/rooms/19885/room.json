@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19885,
+    "title": [
+      "[Sorcerer's Isle, Swale]"
+    ],
+    "description": [
+      "Spongy and slightly squishy, the grass-blanketed depression that was once an old creek bed still holds a bit more moisture than surrounding land.  Purple loosestrife and blue-violet pickerel rush have sprung up in spots, amid flowering cattails and bullrush.  Crickets seem to favor the location with their cacaphony."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "19886": "go ravine",
+      "19887": "up"
+    },
+    "timeto": {
+      "19886": 0.2,
+      "19887": 0.2
+    }
+  }
+}

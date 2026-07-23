@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23072,
+    "title": [
+      "[Moorlyn Cottage, Entryway]"
+    ],
+    "description": [
+      "The narrow hallway is paneled in dark wood, and the ceiling and upper walls are painted a rich, dark green, so dark as to be almost black.  Long thick carpets, red and blue and cream co-mingled, run along the wooden floors.  From above, a single stained glass shade casts a warm and colorful light.  A staircase leads up to a higher floor, and a doorway and an archway branch off of the entryway, leading deeper into the cottage."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "22788": "out",
+      "23073": "go doorway",
+      "23074": "go archway"
+    },
+    "timeto": {
+      "22788": 0.2,
+      "23073": 0.2,
+      "23074": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084241
+    ]
+  }
+}

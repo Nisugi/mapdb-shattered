@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 268,
+    "title": [
+      "[Wehnimer's, North Ring Rd.]"
+    ],
+    "description": [
+      "The west river guardtower looms overhead, marking the end of the road just to the east.  Most of the people passing by here are in uniforms of the various divisions of the town's guards or militia, and even the businesses on the south side of the street seem to cater almost exclusively to military types."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "249": "east",
+      "267": "west",
+      "1775": "go building"
+    },
+    "timeto": {
+      "249": 0.2,
+      "267": 0.2,
+      "1775": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      892,
+      174,
+      928,
+      211
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7033
+    ]
+  }
+}

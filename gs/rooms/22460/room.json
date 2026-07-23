@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22460,
+    "title": [
+      "[Sebastian House, Corridor]"
+    ],
+    "description": [
+      "The hallway is warm but austere in design.  Simple iron sconces on the wall provide enough light to distinguish between a white door with a griffin knocker and a black door with a polar bear knocker.  A set of carpeted stairs leads down to the sitting room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22442": "go stairs",
+      "22461": "go white door"
+    },
+    "timeto": {
+      "22442": 0.2,
+      "22461": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      318,
+      186,
+      368,
+      238
+    ],
+    "uid": [
+      8211307
+    ]
+  }
+}

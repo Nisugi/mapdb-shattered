@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7571,
+    "title": [
+      "[Dark Cavern, Tunnels]"
+    ],
+    "description": [
+      "The skeleton of an unfortunate gnome lies half-imbedded in the dirt, its bones glowing eerily with lichen that has migrated from the walls.  The air is heavy and stale, and something skitters across the dirt floor but is gone before you can see what it was."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "the dark caverns",
+    "wayto": {
+      "7570": "east",
+      "7572": "northwest"
+    },
+    "timeto": {
+      "7570": 0.2,
+      "7572": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      144,
+      1315,
+      154,
+      1325
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant ant",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      47005
+    ]
+  }
+}

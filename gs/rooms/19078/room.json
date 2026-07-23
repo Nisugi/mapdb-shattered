@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19078,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "A cool wisp of air blows down the back of your neck as you pass through an area that seems to have a fairly high-ceiling.  There is a faint sound of dripping water above and to one side, and the stones on that side are slightly damp and slick.  To the south, the passageway narrows somewhat."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19077": "southeast",
+      "19079": "north"
+    },
+    "timeto": {
+      "19077": 0.2,
+      "19079": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1076,
+      691,
+      1088,
+      703
+    ]
+  }
+}

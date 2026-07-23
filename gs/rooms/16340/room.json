@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 16340,
+    "title": [
+      "[Alerr's General Store]",
+      "[Leonidis' Outfitting]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A wide knotted oak counter sits in one corner while a worn rug rests on the wooden floor.",
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: north, south, out",
+      "Obvious exits: north, east, out"
+    ],
+    "wayto": {
+      "12268": "out",
+      "16341": "south",
+      "16344": "north",
+      "17529": "east"
+    },
+    "timeto": {
+      "12268": 0.2,
+      "16341": 0.2,
+      "16344": 0.2,
+      "17529": 0.2
+    }
+  }
+}

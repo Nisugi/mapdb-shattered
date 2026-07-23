@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 3070,
+    "title": [
+      "[Icemule Trace, Snowfield]"
+    ],
+    "description": [
+      "A row of pines nearly conceals a wooden archway to the east.  The wind blows through the upper branches of the trees, alternately hiding or revealing some sort of building in that direction."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3036": "south",
+      "3071": "north",
+      "3091": "go archway"
+    },
+    "timeto": {
+      "3036": 0.2,
+      "3071": 0.2,
+      "3091": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      602,
+      673,
+      612,
+      683
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bright green iceblossom",
+      "bright red iceblossom",
+      "bright red teaberry",
+      "edelweiss",
+      "frostflower",
+      "golden aster",
+      "iceblossoms",
+      "ironfern root",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "snow lily",
+      "some angelica root",
+      "some arctic moss",
+      "some pennyroyal stem",
+      "some tundra grass",
+      "some valerian root",
+      "sprig of edelweiss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4128043
+    ]
+  }
+}

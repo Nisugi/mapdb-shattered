@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20880,
+    "title": [
+      "[The Firebird, Main Deck]"
+    ],
+    "description": [
+      "An ornamental red brass grate in the ceiling lets in the occasional vivid glimpse of sky.  Sunlight streaming through its apertures awakens in the grey wood of the deck sparks of color that bring a fire's heart to mind.  Along the walls, a brass-marked claret door stands opposite a wing-marked carmine hatch.  Showcased on a wooden pedestal in the hallway separating them is an ancient astrolabe made of kelyn.",
+      "An ornamental red brass grate lets in the occasional glimpse of starry sky.  Celestial light streaming through its apertures awakens in the grey wood of the deck sparks of color that bring a glacier's heart to mind.  Along the walls, a brass-marked claret door stands opposite a wing-marked carmine hatch.  Showcased on a wooden pedestal in the hallway separating them is an ancient astrolabe made of kelyn."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20878": "north",
+      "20881": "south"
+    },
+    "timeto": {
+      "20878": 0.2,
+      "20881": 0.2
+    },
+    "uid": [
+      4903411
+    ]
+  }
+}

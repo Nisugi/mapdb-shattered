@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 12446,
+    "title": [
+      "[Wharfer's Walls]"
+    ],
+    "description": [
+      "Walls stand everywhere, great hulking stone partitions next to finely executed brattices that appear to be lighter than parchment.  Walls stand next to walls behind other walls.  As Menshal Wharfer's advertisement admonishes, if you need a wall, this is the place!"
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "12442": "northwest"
+    },
+    "timeto": {
+      "12442": 0.2
+    },
+    "uid": [
+      3003561
+    ]
+  }
+}

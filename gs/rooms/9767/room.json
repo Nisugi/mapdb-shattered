@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 9767,
+    "title": [
+      "[Maaghara Tower, Dead End]"
+    ],
+    "description": [
+      "The passageway comes to an abrupt end in a small, dark niche.  Ridges run underfoot through the floor and up into the walls, making the footing somewhat treacherous and uneven.  The walls have a rough, wavy texture with the exception of the far one, which is smooth and made of wood.  Occasionally, the entire room shudders in a rhythmic, pulsing motion and contracts in upon itself before returning to its normal size."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "9746": "west",
+      "9804": ";e 12.times { result = dothistimeout 'touch green leaf', 10, /^You touch|^You shouldn't mess with that while .*? is working on it./; if result =~ /^You touch/; fput 'touch gold leaf'; fput 'touch red leaf'; fput 'touch blighted leaf'; fput 'touch hand'; fput 'recite Listen to the wind in the forest,;That which whispers the words of the lady of the tower.;She of old who is called Maaghara.'; 300.times { sleep 0.1; break unless XMLData.room_title == '[Maaghara Tower, Dead End]' }; break; elsif result =~ /^You shouldn't mess with that while (.*?) is working on it./; jerk = $1; 100.times { sleep 0.1; break unless checkpcs(jerk) }; else; sleep 10; end }"
+    },
+    "timeto": {
+      "9746": 0.2,
+      "9804": 10.0
+    },
+    "image": "en-tower-1264234799.png",
+    "image_coords": [
+      861,
+      464,
+      871,
+      474
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13021022
+    ]
+  }
+}

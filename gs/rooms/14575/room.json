@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14575,
+    "title": [
+      "[Temple of Tonis, Stable Stall]"
+    ],
+    "description": [
+      "A pair of mourning doves nestle up in the rafters, their soft cooing sounds soothing the animals living here in the stable.  An assortment of brushes and a bucket of soapy water sits near the siderail that separates this stall from the next."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the town of Solhaven",
+    "wayto": {
+      "14502": "go door"
+    },
+    "timeto": {
+      "14502": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4749316
+    ]
+  }
+}

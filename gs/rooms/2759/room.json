@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 2759,
+    "title": [
+      "[Arctic Tundra]"
+    ],
+    "description": [
+      "A wandering trail leads up into the mountain pass to the south.  A path leads into a frozen wasteland to the north and northeast, the end of which cannot be seen."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2757": "north",
+      "2758": "northeast",
+      "2760": "south"
+    },
+    "timeto": {
+      "2757": 0.2,
+      "2758": 0.2,
+      "2760": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      689,
+      983,
+      699,
+      993
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4563047
+    ]
+  }
+}

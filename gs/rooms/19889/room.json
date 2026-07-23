@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 19889,
+    "title": [
+      "[Sorcerer's Isle, Verge]"
+    ],
+    "description": [
+      "Swarms of tiny moths flit about in the moonlight, attracting the occasional bat to swoop in from the higher ground to the west.  The dense reeds and bog grasses make travel difficult, but the river seems not too far to the northeast.",
+      "Swarms of tiny, biting insects buzz about without ceasing, searching for any exposed bit of flesh to provide them with their next meal.  The dense reeds and bog grasses make travel difficult, but the river seems not too far to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southwest"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "19890": "southwest",
+      "19893": "northeast",
+      "23288": "north"
+    },
+    "timeto": {
+      "19890": 0.2,
+      "19893": 0.2,
+      "23288": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1198,
+      325,
+      1228,
+      353
+    ],
+    "tags": [
+      "black peppercorn",
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "haphip root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pepperthorn root",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some haphip root",
+      "some mistweed",
+      "some star anise",
+      "stalk of cattail",
+      "star anise",
+      "trollfear mushroom",
+      "vanilla bean",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      14202002
+    ]
+  }
+}

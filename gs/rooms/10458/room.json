@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 10458,
+    "title": [
+      "[Guardian Keep, Postern Gate]"
+    ],
+    "description": [
+      "The great inner wall of the keep is featureless, except for a reinforced vaalorn gate, which is guarded by quite a number of Ta'Vaalorian militia stationed on either side of the gate.  Occasionally the militia guards inspect the papers of special couriers entering the inner keep and keep a stern eye on everyone going in or out.",
+      "The great inner wall of the keep is featureless, except for a reinforced vaalorn gate, which is guarded by quite a number of Ta'Vaalorian militia stationed on either side of the torch lit gate.  Occasionally the militia guards inspect the papers of special couriers entering the inner keep and keep a stern eye on everyone going in and out."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "wayto": {
+      "10455": "east",
+      "10457": "south",
+      "10461": "west"
+    },
+    "timeto": {
+      "10455": 0.2,
+      "10457": 0.2,
+      "10461": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "rose-marrow root",
+      "small daisy",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some mistweed",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom",
+      "yellow clover blossom"
+    ]
+  }
+}

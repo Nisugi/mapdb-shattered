@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20833,
+    "title": [
+      "[Precious Stones, Antechamber]"
+    ],
+    "description": [
+      "Windowless and stuffy, this tomb-like room is clearly being used as a workroom.  A slab of granite serves as a worktable, and two wooden crates have been carefully stacked against an interior wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20816": "go archway",
+      "20834": "go crates"
+    },
+    "timeto": {
+      "20816": 0.2,
+      "20834": 0.2
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22990,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "The slow-moving waters of the river pick up a hint of speed as they splash down over an inconsequential rock formation, before smoothing out once more into a steady, purposeful current.  A gloomy and boundless forest spreads away to the south, its densely wooded thickets closing in the river on either side.  An extremely narrow road runs along the bank for some distance before disappearing into the dark underbrush."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "wayto": {
+      "22989": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?",
+      "22991": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22989": 0.2,
+      "22991": 2.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1562,
+      684,
+      1585,
+      706
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083421
+    ]
+  }
+}

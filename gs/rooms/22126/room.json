@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22126,
+    "title": [
+      "[Angargreft, Berserker's End]"
+    ],
+    "description": [
+      "The burnt remnants of a tremendous balefire sprawl across the wind-raked stonework.  Heaped bones, most reduced to brittle nubs from the heat of the blaze, appear to have been the predominant fuel for the pyre.  Crude symbols drawn in ash ring the burn site, largely nonsensical but obscene in shape.  Ashes fleck the nearby snow drifts, dusting their whiteness with spots of black and more diffuse grey."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22124": "north",
+      "22127": "east"
+    },
+    "timeto": {
+      "22124": 0.2,
+      "22127": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      651,
+      188,
+      665,
+      202
+    ],
+    "uid": [
+      7503495
+    ]
+  }
+}

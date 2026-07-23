@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20073,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Bright green pitcher plants are interspersed between the trunks of cedar trees that rise along the banks of the river.  The plants' vibrant purple and white flowers hang down, their wide petals collecting moisture from the misty air.  Small foot and tail tracks are evident in the sandy earth lining the water's edge."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, southwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20071": "southwest",
+      "20072": "south",
+      "20076": "east",
+      "20078": "southeast"
+    },
+    "timeto": {
+      "20071": 0.2,
+      "20072": 0.2,
+      "20076": 0.2,
+      "20078": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1540,
+      740,
+      1560,
+      760
+    ]
+  }
+}

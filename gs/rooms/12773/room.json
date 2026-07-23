@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 12773,
+    "title": [
+      "[Eye of V'Tull, Inner Circle]"
+    ],
+    "description": [
+      "A lava flow blocks the passage to the southwest, yet you can see the cavern continues further on the other side.  The pouring stream of fresh lava builds a wall of heat that would turn back all but those of great resolve.  The ash shifts beneath your feet the closer you edge towards the lava flow."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "12771": "north",
+      "12772": "northeast"
+    },
+    "timeto": {
+      "12771": 0.2,
+      "12772": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      688,
+      735,
+      696,
+      743
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3061008
+    ]
+  }
+}

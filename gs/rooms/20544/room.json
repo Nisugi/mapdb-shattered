@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 20544,
+    "title": [
+      "[Caligos Isle, Fish Pits]"
+    ],
+    "description": [
+      "Illuminated by torches that are set at even intervals, this section of cavern has an uneven floor that is pockmarked with rust-hued calcite deposits.  Perched upon a crate, a scrawny half-krolvin lad dangles one foot over the edge of a white stone-encircled pit that is filled with ocean water.  Behind him, an iron-bound warped oak chest sits with a large padlock on it, while just to his right is a knotted hemp rope that leads out of the cavern."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west, down"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20543": "go rope",
+      "20557": "down",
+      "20558": "west",
+      "20559": "south",
+      "20560": "east"
+    },
+    "timeto": {
+      "20543": 0.2,
+      "20557": 0.2,
+      "20558": 0.2,
+      "20559": 0.2,
+      "20560": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      424,
+      200,
+      436,
+      214
+    ]
+  }
+}

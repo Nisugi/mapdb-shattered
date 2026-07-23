@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22991,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "Monstrous, deformed trees grow out of the grey-green river, their twisted limbs acting as route markers pointing in the directions of the diverging currents.  A fallen bough floats on the surface of the deep water beneath the vine-draped branches.  To the southeast, a small waterfall carries a handful of skeletal leaves on a sluggish current towards a heavily wooded terrain."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22780": "go stones",
+      "22987": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "22990": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?",
+      "22992": ";e dothistimeout 'push north',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22780": 0.2,
+      "22987": 0.2,
+      "22990": 0.2,
+      "22992": 4.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1523,
+      645,
+      1545,
+      667
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083422
+    ]
+  }
+}

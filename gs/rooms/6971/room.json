@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 6971,
+    "title": [
+      "[Darkstone, Derelict Road]"
+    ],
+    "description": [
+      "Broken cobblestones and scattered gravel show that this once was a fine paved road, but lately has fallen into disrepair.  At its height, this road could have carried heavy traffic of carts and horses, but now it is little better than the forest path on the north side of the gorge.  The road runs precisely north-south here."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6970": "north",
+      "6972": "south"
+    },
+    "timeto": {
+      "6970": 0.2,
+      "6972": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      158,
+      487,
+      168,
+      497
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "creature:centaur",
+      "creature:roater",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      43053
+    ]
+  }
+}

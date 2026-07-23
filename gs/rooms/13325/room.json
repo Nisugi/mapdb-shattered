@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 13325,
+    "title": [
+      "[Ta'Illistim, Sylvar Pointe]"
+    ],
+    "description": [
+      "Surrounding the wrought iron gate, a tall arbor covered with twining lavender roses cascading in shimmering falls of color frames a pea-gravel covered trail.  An intricately carved stone bench rests beneath a nearby tree.",
+      "Surrounding the wrought iron gate, a tall arbor covered with twining lavender roses cascading in shimmering falls of color frames a pea-gravel covered trail.  An intricately carved stone bench rests beneath a nearby tree.  A glaesine lantern hanging from a nearby post provides dim illumination."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "704": "go gate",
+      "13343": "north"
+    },
+    "timeto": {
+      "704": 0.2,
+      "13343": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1307,
+      155,
+      1328,
+      177
+    ],
+    "tags": [
+      "red begonia",
+      "small anemone",
+      "small flower",
+      "small rose",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sprig of foxglove"
+    ],
+    "uid": [
+      13100065
+    ]
+  }
+}

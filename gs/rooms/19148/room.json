@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19148,
+    "title": [
+      "[Forest Path]"
+    ],
+    "description": [
+      "Heading north from an ebon gate, a dirt path leads toward the Feywrot Mire.  A thick fog rolls through the area with will-o'-wisps scattered throughout and flickering like small lanterns beyond the treeline.  In the distance, the sound of fanfare can be heard."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "282": "go gate",
+      "19149": "north"
+    },
+    "timeto": {
+      "282": 0.2,
+      "19149": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      632,
+      984,
+      668,
+      1020
+    ]
+  }
+}

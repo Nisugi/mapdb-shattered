@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20719,
+    "title": [
+      "[Island Boutique, Female Attire]"
+    ],
+    "description": [
+      "Painted silk screens are set before a wide driftwood window, blocking the view of the shop from anyone that might peep in from outside.  The walls are the pale blue of the sky, and several colorful plaques set into the painted wood are shaped like indigenous birds.  In the center of the room, tall faenor racks display various female clothing, while a long counter at the back of the room displays those garments not suited for hanging."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20716": "southwest",
+      "20718": "west"
+    },
+    "timeto": {
+      "20716": 0.2,
+      "20718": 0.2
+    }
+  }
+}

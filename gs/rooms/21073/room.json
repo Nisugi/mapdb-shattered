@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21073,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "From a towering gate in the north, rows of houses crowd both sides of a dirt road leading up to the village square.  The cobblestones at this end of the square are a faded yellow, though tiny flecks of gold suggest that it once was a dazzling, golden thoroughfare.  A small garden, filled with a few scraggly bushes and a timeworn stone slab, marks the entrance to the village plaza."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21070": "go plaza",
+      "21079": "west",
+      "21086": "east",
+      "21090": "north"
+    },
+    "timeto": {
+      "21070": 0.2,
+      "21079": 0.2,
+      "21086": 0.2,
+      "21090": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      702,
+      802,
+      715,
+      816
+    ]
+  }
+}

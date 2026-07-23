@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19164,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "Creating a narrow maze through this stretch of swamp, a dense stand of pond cypress trees dominates both the land and water areas.  Low-lying grasses cling to the available shore, their growth stunted by the overhead moss-hung branches that create a living ceiling.  Taking cover in the lack of light, dark shadows flit to-and-fro, noiseless and ephemeral in their flight."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19163": "southeast",
+      "19165": "go boat",
+      "19290": "north"
+    },
+    "timeto": {
+      "19163": 0.2,
+      "19165": 0.2,
+      "19290": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      272,
+      528,
+      307,
+      563
+    ]
+  }
+}

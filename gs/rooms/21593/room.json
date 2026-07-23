@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21593,
+    "title": [
+      "[Brewmaster's Tap, Pub Room]"
+    ],
+    "description": [
+      "The air in this grubby run-down pub is thick with the scent of old ale, and the floor is sticky with it too.  The tables are little more than old beer kegs, and the seats merely smaller casks dropped next to them, but it matters little to the rough and hearty crowd.  A surly matron mans the many taps behind a rickety old bar, while a young boy excitedly dashes between her and the tables to take and fill patrons' orders."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21592": "out",
+      "21594": "go door",
+      "21595": "go staircase"
+    },
+    "timeto": {
+      "21592": 0.2,
+      "21594": 0.2,
+      "21595": 0.2
+    },
+    "uid": [
+      7118345
+    ]
+  }
+}

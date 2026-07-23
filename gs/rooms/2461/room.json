@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2461,
+    "title": [
+      "[Commerce Burrow, Dwarven Circle]"
+    ],
+    "description": [
+      "A brisk wind blows along the path here, carrying with it the sounds of heated shouts and cheers from the northwest.  A young halfling warrior toils at the side of the road, pulling on a heavy sack of skins."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2460": "north",
+      "2462": "west",
+      "3381": "go building"
+    },
+    "timeto": {
+      "2460": 0.2,
+      "2462": 0.2,
+      "3381": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      1026,
+      1142,
+      1062,
+      1178
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      4042320
+    ]
+  }
+}

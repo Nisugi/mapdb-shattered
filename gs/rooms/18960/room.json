@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18960,
+    "title": [
+      "[Corsair's Finest, Right Side]"
+    ],
+    "description": [
+      "A section of the ebonwood counter is rotted out, exposing several empty glass jugs inside the stall.  A hinged panel offers a way inside the stall to the interior of the booth, which is currently closed.  A series of iron hooks hang over a tattered vellum map of Mist Harbor."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18946": "southwest",
+      "18959": "west"
+    },
+    "timeto": {
+      "18946": 0.2,
+      "18959": 0.2
+    }
+  }
+}

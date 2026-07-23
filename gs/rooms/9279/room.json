@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 9279,
+    "title": [
+      "['Tain't Much Magic, Consignment]"
+    ],
+    "description": [
+      "A spiced rolton jerky odor mixed with a mild vanilla scent overwhelms the area.  Along the tent's dusky edges, dim lanterns light the way."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "between Wehnimer's Landing and Solhaven",
+    "wayto": {
+      "9278": "west",
+      "9280": "east"
+    },
+    "timeto": {
+      "9278": 0.2,
+      "9280": 0.2
+    },
+    "tags": [
+      "consignment"
+    ],
+    "uid": [
+      160016
+    ]
+  }
+}

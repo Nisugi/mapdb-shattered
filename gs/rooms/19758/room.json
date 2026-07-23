@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19758,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "A neatly tended courtyard is visible beyond the square glass panes of a pair of whitewashed doors set into the eastern wall.  Along the opposite wall, a tapestry depicts the healing hands of Imaera cradling the world of Elanthia."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19757": "southeast",
+      "19759": "go doors",
+      "19760": "west",
+      "19770": "northeast"
+    },
+    "timeto": {
+      "19757": 0.2,
+      "19759": 0.2,
+      "19760": 0.2,
+      "19770": 0.2
+    }
+  }
+}

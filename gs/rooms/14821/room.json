@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 14821,
+    "title": [
+      "[Halcyon Hills, Lakefront]"
+    ],
+    "description": [
+      "Several hand-carved golden oak benches lie just before the shoreline, their wood badly weathered from time and long use.  The two benches are positioned perfectly to provide a view of the no doubt breathtaking sunsets and sunrises visible over the tranquil lake."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southwest, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14817": "west",
+      "14820": "southwest",
+      "14822": "northwest",
+      "14823": "north",
+      "14839": "northeast"
+    },
+    "timeto": {
+      "14817": 0.2,
+      "14820": 0.2,
+      "14822": 0.2,
+      "14823": 0.2,
+      "14839": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      265,
+      688,
+      340,
+      735
+    ],
+    "uid": [
+      101010
+    ]
+  }
+}

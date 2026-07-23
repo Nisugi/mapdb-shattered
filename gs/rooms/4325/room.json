@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4325,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "Rubble fills most of this cavernous space you occupy and it is difficult to see past the fallen pillars or to move between them without disturbing them and bringing down the rest of the rocky roof.",
+      "Rubble fills most of this cavernous space you occupy and it is difficult to see past the pillars or to move between them without disturbing them and bringing down the rest of the rocky roof."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4324": "southeast",
+      "4326": "north"
+    },
+    "timeto": {
+      "4324": 0.2,
+      "4326": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      676,
+      499,
+      686,
+      509
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24025
+    ]
+  }
+}

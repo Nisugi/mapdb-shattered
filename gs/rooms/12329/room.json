@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 12329,
+    "title": [
+      "[Firefly Villa, North Catwalk]"
+    ],
+    "description": [
+      "Floorboards of polished linden glitter with a golden glow as the sunlight reflects off of them, while colorful dragonflies flit amongst the bright pink dog rose vines that twine about the carved railings.  Slate blue sails slant across the space to create a bit of shelter from the island's harsher elements, their ends anchored to both the distant wall of the inn and the tree beyond.",
+      "Floorboards of polished linden glitter with a silvery glow as the moonlight reflects off of them, while delicate larks trill from their hidden perches amongst the bright pink dog rose vines that twine about the carved railings.  Slate blue sails slant across the space to create a bit of shelter from the island's harsher elements, their ends anchored to both the distant wall of the inn and the tree beyond."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "16416": "south",
+      "16448": "north"
+    },
+    "timeto": {
+      "16416": 0.2,
+      "16448": 0.2
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20301,
+    "title": [
+      "[Petti Little Knitpicker]"
+    ],
+    "description": [
+      "The six ramie silk walls of this tent span outward at a wide angle, opening up a large space that is divided only by strips of decorative, multicolored linen that hang down and disappear into a lurking, swirling, clinging grey mist.  Trios of large candles on curved stands, flames aglow but grazed and occasionally extinguished by the mist's finger-like tendrils, have been placed near ample clothing for sale herein.  The path through the tent continues to the north."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20299": "out",
+      "20331": "north"
+    },
+    "timeto": {
+      "20299": 0.2,
+      "20331": 0.2
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22148,
+    "title": [
+      "[Angargreft, Sanguine Grove]"
+    ],
+    "description": [
+      "Shining prismatically in the aurora's reflected light, a chunk of solid ice near the fane's wall is but the first of several gathered in a rough arrangement across the area.  Crystalline clusters spray out from a point nearby in an arc as if swept into being by a great gust of wind."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22147": "southwest",
+      "22149": "northwest"
+    },
+    "timeto": {
+      "22147": 0.2,
+      "22149": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      700,
+      470,
+      714,
+      484
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503412
+    ]
+  }
+}

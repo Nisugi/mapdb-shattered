@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22800,
+    "title": [
+      "[Winterbriar Grove]"
+    ],
+    "description": [
+      "Unnaturally dark fruit trees reach crooked branches to the sky, forming the outer rim of a dense grove of spiky, ice-covered trees that crowds the rough cobblestone pathway cutting through it.  Several riverstone structures fight for space between the grasping, twisting trees, and moonlight casts sinister shadows across the stone walls.  A light dusting of snow covers the southernmost trees.",
+      "Unnaturally dark fruit trees reach crooked branches to the sky, forming the outer rim of a dense grove of spiky, ice-covered trees that crowds the rough cobblestone pathway cutting through it.  Several riverstone structures fight for space between the grasping, twisting trees, and a few rays of sunlight push their way through to cast sickly shadows that writhe on the ground.  A light dusting of snow covers the southernmost trees."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22798": "northwest",
+      "22805": "southeast"
+    },
+    "timeto": {
+      "22798": 0.2,
+      "22805": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1245,
+      127,
+      1266,
+      147
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083072
+    ]
+  }
+}

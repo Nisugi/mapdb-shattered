@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8454,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "A huge monolith soars to the sky, its peak pointed like a tooth.  As tall as it is, it's dwarfed by the summit of Sentoph, yet a few hundred yards over your head.  It's large enough, however, to force you to climb a ways upslope to get around it."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8453": "southwest",
+      "8455": "north",
+      "8456": "northwest"
+    },
+    "timeto": {
+      "8453": 0.2,
+      "8455": 0.2,
+      "8456": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      561,
+      663,
+      571,
+      673
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:skeletal giant",
+      "creature:storm giant",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      16067
+    ]
+  }
+}

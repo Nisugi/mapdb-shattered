@@ -1,0 +1,81 @@
+{
+  "room": {
+    "id": 5704,
+    "title": [
+      "[Deep Woods, Overgrowth]"
+    ],
+    "description": [
+      "Something with sharp claws has wounded one of the trees, ripping the protective bark from the tree's grainy flesh.  From the gashes pours thick amber sap, running down the trunk as if the tree bled.  Several insects have been trapped in the substance, sacrificing themselves as fascinating pieces of amber in the making."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the deep woods",
+    "wayto": {
+      "5703": "west",
+      "5705": "north"
+    },
+    "timeto": {
+      "5703": 0.2,
+      "5705": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1287,
+      396,
+      1295,
+      404
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al leaf",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:vesperti",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "no magic",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "soft white mushroom",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      4007031
+    ]
+  }
+}

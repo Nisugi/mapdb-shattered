@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11690,
+    "title": [
+      "[Millah's Fen, Lookout Hill]"
+    ],
+    "description": [
+      "An island above the swirling fog, the top of the hill offers an endless view of the surrounding geography.  Far to the west, a blue strip represents the Great Western Sea, while to the east, an omnious stone keep emerges from the fog.  Farther to the south is a blue-roofed tower and beyond it, the minarets and towers of River's Rest.  Weathered and moss-covered, a stone chair is set facing the west in the center of the hilltop.",
+      "Stars fill the night sky, their light reflected faintly by a sea of fog surrounding the hilltop.  A soft glow far to the south marks the location of River's Rest and silhouettes a lone tower.  Intermittent bursts of light illuminate an omnious keep to the east, while the silence of the night air carries the sound of a distant sea to the west.  Weathered and moss covered, a stone chair is set facing the west in the center of the hilltop."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11689": "down"
+    },
+    "timeto": {
+      "11689": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      278,
+      735,
+      288,
+      745
+    ],
+    "tags": [
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera"
+    ]
+  }
+}

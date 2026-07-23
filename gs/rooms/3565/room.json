@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 3565,
+    "title": [
+      "[Thanatoph, Stone Valley]"
+    ],
+    "description": [
+      "The ground slopes gently down towards the twin peaks of Thanatoph.  A wispy tendril of smoke rises from a structure built into the mountain halfway up between the peaks.  You see a strange collection of fallen trees and underbrush in a pile to your southeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3564": "northeast",
+      "3566": ";e group_members = nil; clear.reverse.each { |line| if line =~ /^Obvious (paths|exits)/; break; elsif line =~ /^([A-Za-z ,]+) followed\\.$/; group_members = $1.split(/, | and /); group_members.delete_if { |m| m =~ /^[Yy]our / }; group_members = nil if group_members.empty?; break; end }; move 'go pile'; if group_members; echo \"Waiting for your group... \"; begin; if get =~ /^(You reach out and hold )?([A-z][a-z]+)('s hand| joins your group)\\.$/; group_members.delete $2; end; end while group_members.length > 0; end; waitrt?"
+    },
+    "timeto": {
+      "3564": 0.2,
+      "3566": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      138,
+      752,
+      148,
+      762
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "creature:mountain lion",
+      "creature:red bear",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some murkweed",
+      "some pothinir grass",
+      "some tree bark",
+      "some woth flower",
+      "sprig of wild lilac",
+      "striped heart mushroom",
+      "trollfear mushroom",
+      "wild chokecherry",
+      "yellow passionflower"
+    ]
+  }
+}

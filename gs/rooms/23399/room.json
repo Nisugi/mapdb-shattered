@@ -1,0 +1,84 @@
+{
+  "room": {
+    "id": 23399,
+    "title": [
+      "[Derelict Vineyard, Row]"
+    ],
+    "description": [
+      "A large boulder dominates this space, and a cursory examination of the area reveals the path it took to arrive at this spot.  The large earthen wall to the west is badly marred by a large gouge that traverses in a straight line through a missing section of trellis and terminating at the boulder itself.  The large chunk of rock is covered in moss and lies partially buried in the soft ground below."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Forgotten Vineyard",
+    "wayto": {
+      "23398": "southeast",
+      "23400": "north"
+    },
+    "timeto": {
+      "23398": 0.2,
+      "23400": 0.2
+    },
+    "image": "vo-forgotten_vineyard-1653511567.png",
+    "image_coords": [
+      202,
+      701,
+      251,
+      752
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4225032
+    ]
+  }
+}

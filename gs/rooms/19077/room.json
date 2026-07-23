@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19077,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "There is a large stone outcropping partially blocking the passageway here.  The surfaces of the stones to either side are worn smooth by the friction of many bodies squeezing through here over time.  There is evidence of a half-hearted attempt to widen the passage here, indicated by scars to one side on the face of the outcropping, but the endeavor was obviously abandoned."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19076": "south",
+      "19078": "northwest"
+    },
+    "timeto": {
+      "19076": 0.2,
+      "19078": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1108,
+      723,
+      1120,
+      735
+    ]
+  }
+}

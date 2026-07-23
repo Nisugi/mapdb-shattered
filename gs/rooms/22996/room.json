@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22996,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "The silent woodland beyond the channel is covered with a thick carpet of blackish green moss covering nearly every visible inch of ground.  Magnificent trees, their branches uniting to form a dense canopy of foliage, shut out the sky above.  As the slate-colored river winds through the timbered landscape, a mist settles over the water obscuring the course ahead."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "wayto": {
+      "22995": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "22997": ";e dothistimeout 'push east',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22995": 4.2,
+      "22997": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1639,
+      451,
+      1661,
+      474
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083427
+    ]
+  }
+}

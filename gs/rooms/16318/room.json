@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 16318,
+    "title": [
+      "[Atrium, Hallway]"
+    ],
+    "description": [
+      "A freesia-embroidered curtain hangs on one wall, providing access to a small alcove.  More curtains can be seen farther down the hallway."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "16314": "west",
+      "16315": "east"
+    },
+    "timeto": {
+      "16314": 0.2,
+      "16315": 0.2
+    },
+    "tags": [
+      "publiclockers"
+    ]
+  }
+}

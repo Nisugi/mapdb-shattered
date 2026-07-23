@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 2398,
+    "title": [
+      "[Tavern Burrow, Porter Street]"
+    ],
+    "description": [
+      "Porter Street angles sharply towards the northeast here, in the direction of the Silvermule Gaming Hall.  A group of dwarves pushes past you on their way to the Silvermule, obviously intent upon furthering their riches.  Down the short lane heading south, you can just barely see the stone wall forming the border of the Trace."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2396": "south",
+      "2397": "west",
+      "3436": "northeast",
+      "3456": "go shop"
+    },
+    "timeto": {
+      "2396": 0.2,
+      "2397": 0.2,
+      "3436": 0.2,
+      "3456": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      404,
+      1143,
+      440,
+      1179
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042207
+    ]
+  }
+}

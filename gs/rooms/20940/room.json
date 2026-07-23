@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20940,
+    "title": [
+      "[Delirium Manor, Master Bedroom]"
+    ],
+    "description": [
+      "This spacious master retreat is an eclectic mix of child-centric and adult-centric possessions.  A small herd of tiny wooden horses graze beside empty whiskey bottles on a green-quilted, four-poster bed.  Bold drawings in chalk and colored wax are scrawled across the walls.  A floppy, red-haired ragdoll dangles lifelessly on a noose hung from a trapdoor in the ceiling.  Upon the nightstand, toy soldiers stand guard beside crystal bowls filled with stale ashes and the macerated stubs of old cigars."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20939": "out",
+      "20941": "go trapdoor"
+    },
+    "timeto": {
+      "20939": 0.2,
+      "20941": 0.2
+    }
+  }
+}

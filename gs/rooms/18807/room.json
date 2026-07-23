@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18807,
+    "title": [
+      "[Spitfire, Forecastle Deck]"
+    ],
+    "description": [
+      "The forecastle deck overlooks the jib-boom, which juts out of the bow with its figurehead mounted beneath it.  Catheads protrude through the railing to starboard and port, and a small pawl bitt boasts a shining brass ship's bell.  A couple of burly halflings, their trousers rolled up to the knees, wield large brooms, scrubbing the spotless deck with sand sloshed in buckets of salt water."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18781": "southwest",
+      "18804": "southeast",
+      "18808": "climb jib-boom"
+    },
+    "timeto": {
+      "18781": 0.2,
+      "18804": 0.2,
+      "18808": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      89,
+      96,
+      124,
+      134
+    ]
+  }
+}

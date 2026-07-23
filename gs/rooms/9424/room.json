@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 9424,
+    "title": [
+      "[Zul Logoth, Opal Tunnel]"
+    ],
+    "description": [
+      "Fanciful storefronts with white-shuttered windows have been painted in amazing detail onto the smoothened walls, though only their doors are real.  One particularly creative shopkeeper has incorporated the tunnel's glimmering opal veins into rising spires for their facade."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "wayto": {
+      "9423": "southwest",
+      "9425": "east",
+      "16866": "go door"
+    },
+    "timeto": {
+      "9423": 0.2,
+      "9425": 0.2,
+      "16866": 0.2
+    },
+    "tags": [
+      "pepperthorn root"
+    ]
+  }
+}

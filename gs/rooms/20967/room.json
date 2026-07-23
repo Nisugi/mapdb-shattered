@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20967,
+    "title": [
+      "[Under the Rampart]"
+    ],
+    "description": [
+      "Dark and dank enough that the moisture seeps from the stone walls and cobblestone floor, this spot looks eminently defensible.  Portcullises, situated at the outer and inner ends of the walkway, are raised now, but are ready to be lowered at a moment's notice.  Trapdoors open from the ceiling, making the area even less hospitable to unwelcome visitors."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "10125": "go bridge",
+      "20968": "go inner portcullis"
+    },
+    "timeto": {
+      "10125": 0.2,
+      "20968": 0.2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 14817,
+    "title": [
+      "[Halcyon Hills, Forest Glade]"
+    ],
+    "description": [
+      "Bathed in bright sunlight, this glade is full of tall grass and brightly colored wildflowers.  Ancient trees are visible to the north and the sound of flowing water can be heard from the south.  A crisp, cool breeze ripples the grass in front of you and carries upon it a strong scent of baked goods.",
+      "Bathed in pale moonlight, this glade is full of tall grass and brightly colored wildflowers.  Ancient trees are visible to the north and the sound of flowing water can be heard from the south.  A crisp, cool breeze ripples the grass in front of you.",
+      "Bathed in bright sunlight, this glade is full of tall grass and brightly colored wildflowers.  Ancient trees are visible to the north and the sound of flowing water can be heard from the south.  A crisp, cool breeze ripples the grass in front of you and carries upon it a strong scent of pine."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13038": "west",
+      "14820": "south",
+      "14821": "east",
+      "14822": "north",
+      "14823": "northeast"
+    },
+    "timeto": {
+      "13038": 0.2,
+      "14820": 0.2,
+      "14821": 0.2,
+      "14822": 0.2,
+      "14823": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      172,
+      688,
+      243,
+      735
+    ],
+    "tags": [
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Halcyon Hills",
+      "meta:mapshortname:Halcyon Hills"
+    ],
+    "uid": [
+      101009
+    ]
+  }
+}

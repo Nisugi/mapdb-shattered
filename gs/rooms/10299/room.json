@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 10299,
+    "title": [
+      "[Hopai's Magic Shoppe]",
+      "[Hopai's Outfitting]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "wayto": {
+      "15539": "south"
+    },
+    "timeto": {
+      "15539": 0.2
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 350,
+    "title": [
+      "[East Row, Tanik Road]"
+    ],
+    "description": [
+      "Dwarfed in comparison to their adult form, the new growth of tanik trees sport long, droopy branches.  Covered in needles, the tanik branches arc upward just barely missing the rooftops of the nearby shops."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "343": "west",
+      "351": "east"
+    },
+    "timeto": {
+      "343": 0.2,
+      "351": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1371,
+      64,
+      1381,
+      74
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some calamia fruit",
+      "wild carrot"
+    ],
+    "uid": [
+      731032
+    ]
+  }
+}

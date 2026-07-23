@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 9281,
+    "title": [
+      "[Green Striped Tent]"
+    ],
+    "description": [
+      "A pair of wooden-framed canvas cots stand along either side of the tent.  Neither has a blanket or pillow, but they do look stable and sturdy."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9257": "out"
+    },
+    "timeto": {
+      "9257": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4746131
+    ]
+  }
+}

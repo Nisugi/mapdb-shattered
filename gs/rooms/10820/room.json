@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 10820,
+    "title": [
+      "[Gyldemar Road]"
+    ],
+    "description": [
+      "A thick, clammy haze oozes out of the surrounding weeds to choke the road and reduce vision to merely a few feet.  The moon is a wide orb with blurry edges hanging somewhere far above the mist, adding no heat to help assuage the dank chill.  If not for the few cobblestones still visible above the mud, the correct direction of travel would be anyone's guess.",
+      "A thick, steamy haze oozes out of the surrounding weeds to choke the road and reduce vision to merely a few feet.  The sun is a wide orb with blurry edges hanging somewhere far above the mist, adding more heat to the trapped humidity.  If not for the few cobblestones still visible above the mud, the correct direction of travel would be anyone's guess."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Gyldemar Road",
+    "wayto": {
+      "10819": "northwest",
+      "10832": "southeast"
+    },
+    "timeto": {
+      "10819": 0.2,
+      "10832": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      938,
+      660,
+      948,
+      670
+    ],
+    "uid": [
+      13032046
+    ]
+  }
+}

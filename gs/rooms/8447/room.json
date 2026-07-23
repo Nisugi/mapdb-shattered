@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 8447,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "A few greyish-brown shrubs cling to the cracks and crevices that pit the slope.  They must suck moisture from the fog that blankets this side of the mountain, since no spring or stream is in evidence.  A narrow ridge of stone winds its way up toward the mountaintop, losing itself in the grey mist within a few dozen yards."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8446": "southeast",
+      "8448": "west",
+      "8450": "climb ridge"
+    },
+    "timeto": {
+      "8446": 0.2,
+      "8448": 0.2,
+      "8450": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      545,
+      748,
+      555,
+      758
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:dark shambler",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      16064
+    ]
+  }
+}

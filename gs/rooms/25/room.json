@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 25,
+    "title": [
+      "[Ta'Illistim, Glaendier Wey]"
+    ],
+    "description": [
+      "The few pedestrians about begin to disperse to the east and west, hurrying towards their destinations.  A lone wagon sits abandoned for the night.",
+      "The crowds begin to disperse to the east and west, pedestrians hurrying towards their destinations.  As merchants drive their wagons along, they call their wares loudly above the din."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24": "west",
+      "26": "east",
+      "177": "south"
+    },
+    "timeto": {
+      "24": 0.2,
+      "26": 0.2,
+      "177": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1067,
+      771,
+      1089,
+      793
+    ],
+    "uid": [
+      13100028
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 21039,
+    "title": [
+      "[The F'Eyrie, Crater Rim]"
+    ],
+    "description": [
+      "The trail flattens out into a platform that runs east-to-west along the crater's rim.  To the southeast is a steep path that leads down to another east-to-west section of the trail.  Far to the south, the shimmering ocean reflects the sunlight shining from above, while to the north, orange clouds rise from the inhospitable cauldron of magma at the center of the crater.",
+      "The trail flattens out into a platform that runs east-to-west along the crater's rim.  Southeast is a steep path that leads down to another east-to-west section of the trail.  Far to the south, the onyx surface of the ocean spreads out below the star filled skies, while to the north, orange clouds rise from the inhospitable cauldron of magma at the center of the crater."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21038": "southeast",
+      "21041": "west"
+    },
+    "timeto": {
+      "21038": 0.2,
+      "21041": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      215,
+      252,
+      240,
+      279
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023113
+    ]
+  }
+}

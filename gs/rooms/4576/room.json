@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4576,
+    "title": [
+      "[Griffin's Keen, Valley View]"
+    ],
+    "description": [
+      "Snow and sleet pelts you mercilessly, thudding against your clothing and stinging your skin wherever it touches.  The trail wraps around the side of the peak, steeply canted and slick with ice."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4575": "down",
+      "4577": "up"
+    },
+    "timeto": {
+      "4575": 0.2,
+      "4577": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      584,
+      209,
+      594,
+      219
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302117
+    ]
+  }
+}

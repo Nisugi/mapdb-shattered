@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24237,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Cobweb-fine threads of rusty silk dangle from the ceiling.  Their anchors cluster more densely to the north, wherefrom a damp draft blows.  Along the pitted floor of the passage, mottled discolorations paint an abstract pattern of unknown provenance.  Tiny crystals protrude from the stone walls, their facets jagged and chipped, their colors muted in the darkness beneath the mountains."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24235": "southwest",
+      "24241": "north"
+    },
+    "timeto": {
+      "24235": 0.2,
+      "24241": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1244,
+      213,
+      1272,
+      241
+    ],
+    "uid": [
+      13041126
+    ]
+  }
+}

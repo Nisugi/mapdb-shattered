@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 3012,
+    "title": [
+      "[Arctic Tundra, High Plain]"
+    ],
+    "description": [
+      "Broken icicles litter the ground, fallen from the high fort walls towering above you.  To the southeast, a sturdy snow arch has formed over a deep ravine.  Footprints trampled in the snow to the southeast imply safe passage."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the High Plains",
+    "wayto": {
+      "3011": "west",
+      "3013": "southeast"
+    },
+    "timeto": {
+      "3011": 0.2,
+      "3013": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      594,
+      692,
+      604,
+      702
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "calamintha blossom",
+      "ironfern root",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snowberries",
+      "some angelica root",
+      "some pennyroyal stem",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4129020
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24456,
+    "title": [
+      "[Thunder Plateau]"
+    ],
+    "description": [
+      "Sheets of rain wash violently across the waterlogged terrain that shifts and gradually transforms with each wind gust, creating an abstract landscape of mud lumps.  Sizable footprints remain imbedded into the ground despite frequent soakings, but a crippled view of the area due to cloud cover interferes with effective investigation."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24455": "west",
+      "24457": "east"
+    },
+    "timeto": {
+      "24455": 0.2,
+      "24457": 0.2
+    },
+    "uid": [
+      13150302
+    ]
+  }
+}

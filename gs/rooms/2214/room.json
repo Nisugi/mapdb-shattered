@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 2214,
+    "title": [
+      "[Depths of V'Tull, Lower Eye]"
+    ],
+    "description": [
+      "Rivulets of lava flow down a jagged crack in the wall, burning channels into the heated earthen floor.  Tiny bits of superheated dirt are spit up into the air as the lava burns through whatever it touches.  The lava burbles southward."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2213": "northwest",
+      "2215": "south",
+      "12788": ";e fput 'search'\nmove 'go crack'"
+    },
+    "timeto": {
+      "2213": 0.2,
+      "2215": 0.2,
+      "12788": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      499,
+      706,
+      509,
+      716
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom",
+      "some cave moss"
+    ],
+    "uid": [
+      3061023
+    ]
+  }
+}

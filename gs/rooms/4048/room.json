@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 4048,
+    "title": [
+      "[Elaraeyn's Boutique]"
+    ],
+    "description": [
+      "Handsomely-textured tartans draped and gathered with braided gold silk cords hang from clear glaes rods, symbols from various clans and houses mounted as decoration."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4047": "southeast",
+      "4049": "west"
+    },
+    "timeto": {
+      "4047": 0.2,
+      "4049": 0.2
+    },
+    "uid": [
+      4321015
+    ]
+  }
+}

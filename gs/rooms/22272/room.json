@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22272,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Flat and wide stone steps follow a winding trail up the side of the mountain, the sinuous path dotted with lanterns that dispel local shadows created by surrounding rocky outcroppings and the thick canopy of leaves.  White-flowered kelleria dot the edges of the smooth slabs, while rust-hued lichen darkens the surfaces.  A thin brook trickles down from above, disappearing in the nearby ground cover as it heads deeper into the aspen grove to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east"
+    ],
+    "location": false,
+    "wayto": {
+      "22270": "northeast",
+      "22273": "go steps",
+      "22274": "east"
+    },
+    "timeto": {
+      "22270": 0.2,
+      "22273": 0.2,
+      "22274": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      150,
+      598,
+      193,
+      641
+    ],
+    "uid": [
+      8208716
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16889,
+    "title": [
+      "[Dergan's Weaponry]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A massive granite chest sits in one corner while a worn rug rests on the stone floor."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "16883": "west"
+    },
+    "timeto": {
+      "16883": 0.2
+    }
+  }
+}

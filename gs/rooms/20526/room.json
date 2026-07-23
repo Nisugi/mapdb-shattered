@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20526,
+    "title": [
+      "[Caligos Isle, Junder's Midway]"
+    ],
+    "description": [
+      "Brisk winds coil around the basalt outcropping like a serpent around its prey, threatening to deplete the available air in an instant.  Thick fog sodden with sea spray veils the view, though the sound of immense waves crashing against the rocks below is good indication to hang on tightly to the ladder rungs.  Peeking through occasional breaks in the mist-laden cloud is a sloped ledge, though what lies beyond is not visible."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20525": "go rungs",
+      "20527": "go ledge"
+    },
+    "timeto": {
+      "20525": 0.2,
+      "20527": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      119,
+      232,
+      132,
+      245
+    ]
+  }
+}

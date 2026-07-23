@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 13053,
+    "title": [
+      "[Ta'Illistim Alchemy Emporium]"
+    ],
+    "description": [
+      "Enclosed within the back recesses of the shop, a silk-covered table stands against a wall.  A brightly burning torch positioned above the table clearly displays its goods."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13052": "west"
+    },
+    "timeto": {
+      "13052": 0.2
+    },
+    "tags": [
+      "reagent shop"
+    ],
+    "uid": [
+      160025
+    ]
+  }
+}

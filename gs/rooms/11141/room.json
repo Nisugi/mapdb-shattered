@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 11141,
+    "title": [
+      "[River Tunnels, Barrier]"
+    ],
+    "description": [
+      "The humming, glowing barriers that make up the north and south walls immediately grab your attention when you enter this chamber.  The amount of mana involved in constructing and maintaining two such barriers throughout the ages staggers you as you think about it.  You can even feel the ambient mana in the room bathing you in its flows."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11140": "northeast",
+      "11142": "northwest",
+      "11143": "go blue barrier"
+    },
+    "timeto": {
+      "11140": 0.2,
+      "11142": 0.2,
+      "11143": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      3721,
+      1008,
+      3758,
+      1042
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant rat",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2103010
+    ]
+  }
+}

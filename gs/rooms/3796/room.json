@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3796,
+    "title": [
+      "[Thanatoph, Eastern Peak]"
+    ],
+    "description": [
+      "A shadow passes over you, wrapping you in the cold comfort of Thanatoph.  For a moment, you feel the weight of the mountain on your shoulders, but the feeling passes as quickly as it came.  The dark peak under your feet reinforces the somber tone of the mountain."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3795": "southwest",
+      "3797": "north"
+    },
+    "timeto": {
+      "3795": 0.2,
+      "3797": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      679,
+      694,
+      691,
+      706
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:stone giant",
+      "creature:stone troll",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291057
+    ]
+  }
+}

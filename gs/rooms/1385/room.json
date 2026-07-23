@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 1385,
+    "title": [
+      "[Cairnfang Falls, Switchback]"
+    ],
+    "description": [
+      "The trail is as narrow and as steep as caravan traffic will allow, seeking to reach the land above.  The bottommost leg of the switchbacks ends below."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "1384": "up",
+      "1386": "down"
+    },
+    "timeto": {
+      "1384": 0.2,
+      "1386": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1415,
+      361,
+      1425,
+      371
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:greater orc",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4745035
+    ]
+  }
+}

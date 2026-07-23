@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 16303,
+    "title": [
+      "[Hale Hall, Corridor]"
+    ],
+    "description": [
+      "Several doors covered with various varieties of vividly painted plants and berries adorn the otherwise stark hallway.  At the end of hall mounted on the wall is a statue of unknown origins."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "3652": "west",
+      "16696": "go door"
+    },
+    "timeto": {
+      "3652": 0.2,
+      "16696": 0.2
+    }
+  }
+}

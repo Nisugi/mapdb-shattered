@@ -1,0 +1,87 @@
+{
+  "room": {
+    "id": 7255,
+    "title": [
+      "[Wormwood Slough, Boggy Trail]"
+    ],
+    "description": [
+      "Black water seeps from the spongy ground to the south where the path dips.  Blighted trees provide little shade and no color, their limbs greyed by a layer of the same mud that covers everything in sight.  A bedraggled trio of carrion birds squabble over a rancid and unrecognizable meal.",
+      "Black water seeps from the spongy ground to the south where the path dips.  Blighted trees provide no color, their limbs greyed by a layer of the same mud that covers everything in sight.  A bedraggled trio of carrion birds squabble over a rancid and unrecognizable meal."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7254": "southeast",
+      "7256": "west",
+      "7265": "south"
+    },
+    "timeto": {
+      "7254": 0.2,
+      "7256": 0.2,
+      "7265": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      107,
+      558,
+      117,
+      568
+    ],
+    "tags": [
+      "acantha leaf",
+      "blackberries",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "creature:greater spider",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some tree bark",
+      "some woth flower",
+      "stalk of bluebells",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "walnuts",
+      "white passionflower",
+      "wild chokecherry",
+      "wild orchid",
+      "willow twig",
+      "witchwood twig",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      2162010
+    ]
+  }
+}

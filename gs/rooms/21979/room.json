@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 21979,
+    "title": [
+      "[Ojandhaart, Great Hall]"
+    ],
+    "description": [
+      "Built atop a craggy mount of granite, a huge hoarbeam longhouse looks out over the village.  Ornate carvings adorn the huge timbers that comprise its walls, while its roof is crafted from riverstone shingles and not the thatchwork of the surrounding huts.  Great steps, cut from the stone of the tor, proceed up to the wide arched entrance.  They are flanked to either side by a pair of colossal stone statues depicting warriors, one male and one female, each armed with twin scimitars."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21976": "northwest",
+      "21980": "go longhouse",
+      "21981": "southwest",
+      "21982": "southeast",
+      "21984": "northeast"
+    },
+    "timeto": {
+      "21976": 0.2,
+      "21980": 0.2,
+      "21981": 0.2,
+      "21982": 0.2,
+      "21984": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1223,
+      1185,
+      1239,
+      1201
+    ],
+    "uid": [
+      7503307
+    ]
+  }
+}

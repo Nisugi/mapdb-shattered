@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16795,
+    "title": [
+      "[Hall of the Dead, Debtors Vault]"
+    ],
+    "description": [
+      "Again the bodies have been cut up to fit the holes.  Nothing of value has been left to the dead.  Some skulls show signs that the teeth have been chipped out and are now missing.  They must have been made of gold and taken for their value.  Bile forms in your mouth as you think about the evil that could have done this.  These poor tortured souls will never be able to rest in a crypt like this."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "16794": "north",
+      "16796": "east"
+    },
+    "timeto": {
+      "16794": 0.2,
+      "16796": 0.2
+    },
+    "image": "wl-graveyard-1319817361.png",
+    "image_coords": [
+      887,
+      889,
+      895,
+      897
+    ],
+    "tags": [
+      "creature:lesser mummy"
+    ]
+  }
+}

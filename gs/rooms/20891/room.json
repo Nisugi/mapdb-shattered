@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 20891,
+    "title": [
+      "[The Firebird, Main Deck]"
+    ],
+    "description": [
+      "The northernmost stretch of the main deck dead-ends into a red-dyed sephwir hatch bordered to either side with spread-winged firebirds of gold leaf.  A set of initials are carved into the port bulkhead, the smooth and glistening wood around them testament to their resistance at attempted removal."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20887": "south"
+    },
+    "timeto": {
+      "20887": 0.2
+    },
+    "uid": [
+      4903418
+    ]
+  }
+}

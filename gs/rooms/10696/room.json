@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 10696,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "Piles of bleached bones, glowing palely in the moonlight, lie near both walls.  The piles are an eclectic mix of bones from a bestiary of creatures.  Thick cobwebs cover the upper portions of each pile.",
+      "Piles of bleached bones, now home to rodents, lie near both walls.  The piles are an eclectic mix of bones from a bestiary of creatures.  Thick cobwebs cover the upper portions of each pile."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10695": "east",
+      "10697": "west"
+    },
+    "timeto": {
+      "10695": 0.2,
+      "10697": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      416,
+      328,
+      427,
+      337
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011016
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 5515,
+    "title": [
+      "[Ruined Village]"
+    ],
+    "description": [
+      "The houses in this area were of a higher quality than the others, as they are more intact.  Despite the better construction, they are still far too unstable to attempt going into."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5514": "north",
+      "5517": "east",
+      "5540": "west",
+      "5542": "south"
+    },
+    "timeto": {
+      "5514": 0.2,
+      "5517": 0.2,
+      "5540": 0.2,
+      "5542": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      807,
+      495,
+      817,
+      505
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al leaf",
+      "ayana'al root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2152024
+    ]
+  }
+}

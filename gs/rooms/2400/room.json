@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 2400,
+    "title": [
+      "[Tavern Burrow, Ale Street]"
+    ],
+    "description": [
+      "Stucco seems the preferred building material of the Tavern Burrow residents.  The street has been newly cobbled, and the rough edges cause several people to nearly trip as they hurry along.  A stucco well attracts a group of children, who drop stones into it, then hoot with glee at the muffled splash."
+    ],
+    "paths": [
+      "Obvious paths: north, south, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2399": "south",
+      "2401": "northwest",
+      "2407": "north"
+    },
+    "timeto": {
+      "2399": 0.2,
+      "2401": 0.2,
+      "2407": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      403,
+      964,
+      439,
+      1000
+    ],
+    "tags": [
+      "calmintha flower",
+      "locksmith pool",
+      "meta:boxpool:table:drakar-braced beech trestle table",
+      "meta:forage-sensed:night:2022-09",
+      "meta:trashcan:old beer barrel",
+      "node",
+      "meta:boxpool:npc:wry halfling trickster"
+    ],
+    "uid": [
+      4042214
+    ]
+  }
+}

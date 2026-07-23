@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19788,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "A pair of recessed golden doors interrupts this bend of the upper hall.  A single crescent moon has been painted above the doorway, and its immediate surroundings are completely devoid of decoration."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19768": "northwest",
+      "19786": "southwest",
+      "19789": "go doors"
+    },
+    "timeto": {
+      "19768": 0.2,
+      "19786": 0.2,
+      "19789": 0.2
+    }
+  }
+}

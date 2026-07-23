@@ -1,0 +1,82 @@
+{
+  "room": {
+    "id": 4197,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The packed dirt road is almost swallowed by the grassy hills that surround you.  There are tree stumps all around and some young trees grow as evidence that the fringes of the forest here were once mined for timber."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "4196": "southwest",
+      "4198": "northeast",
+      "4264": "northwest",
+      "7996": "go trail"
+    },
+    "timeto": {
+      "4196": 0.2,
+      "4198": 0.2,
+      "4264": 0.2,
+      "7996": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      316,
+      944,
+      326,
+      954
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:goblin",
+      "creature:kobold",
+      "creature:lesser orc",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "some murkweed",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      20001
+    ]
+  }
+}

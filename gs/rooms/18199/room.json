@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18199,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "Lining the path, rows of yellow flowers shine brightly in the light as a flurry of bees dart about amongst them.  As you watch the flurry of activity, your eyes are drawn to a rose covered trellis.  Resting against it, you see a long wing tipped staff."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "18198": "east",
+      "18200": "west"
+    },
+    "timeto": {
+      "18198": 0.2,
+      "18200": 0.2
+    },
+    "uid": [
+      312014
+    ]
+  }
+}

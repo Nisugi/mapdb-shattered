@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 5930,
+    "title": [
+      "[Catacombs, Burial Chamber]"
+    ],
+    "description": [
+      "This corner of the cavern is bigger and oddly cleaner than the rest of the catacombs.",
+      "This corner of the cavern is bigger and oddly cleaner than the rest of the catacombs.  Four stone caskets are centered in the room, intricately carved on the covers.  Long wooden torches are mounted on the walls, long burnt out.  A shattered vase lies on the floor in the center of the room on top of a painted family crest."
+    ],
+    "paths": [
+      "Obvious exits: west, northwest"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "5929": "west",
+      "5931": "northwest"
+    },
+    "timeto": {
+      "5929": 0.2,
+      "5931": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      429,
+      904,
+      437,
+      912
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14009035
+    ]
+  }
+}

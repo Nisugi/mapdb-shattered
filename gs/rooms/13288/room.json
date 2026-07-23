@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 13288,
+    "title": [
+      "[Storage Room]"
+    ],
+    "description": [
+      "Metal shelving filled from edge to edge dominates this otherwise stark, dimly lit room.  The gleam from candles in tall brass candlesticks set in the corners reveals bell jars, desiccation jars, and other secure storage containers neatly labeled on the shelves."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13287": "east"
+    },
+    "timeto": {
+      "13287": 0.2
+    },
+    "image": "en-ta_illistim-dyers_tent-1512162815.png",
+    "image_coords": [
+      1355,
+      842,
+      1497,
+      909
+    ],
+    "uid": [
+      34185
+    ]
+  }
+}

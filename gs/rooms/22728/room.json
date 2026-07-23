@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22728,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Russet and yellow lichen clings to the cobblestones of the walls, their feathery ends swaying back and forth under the inconsistent attention of the dank air that flows through the passage.  The constant sound of dripping water bounces off of the smooth stones and echoes through the area."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22727": "east",
+      "22729": "west"
+    },
+    "timeto": {
+      "22727": 0.2,
+      "22729": 0.2
+    },
+    "uid": [
+      265416
+    ]
+  }
+}

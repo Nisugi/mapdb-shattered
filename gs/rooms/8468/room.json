@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 8468,
+    "title": [
+      "[Twisted Trail]"
+    ],
+    "description": [
+      "You stand at the base of the mountain.  The trail continues up the slope, treacherous but seemingly passable, and back around to the southeast away from the mountain.  A few fat raindrops fall on your head, and a gust of wind hits you full in the face, making you shiver and blink."
+    ],
+    "paths": [
+      "Obvious paths: southeast, up"
+    ],
+    "location": "the Temple of Love",
+    "wayto": {
+      "8467": "southeast",
+      "8469": "up"
+    },
+    "timeto": {
+      "8467": 0.2,
+      "8469": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      304,
+      959,
+      314,
+      969
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:wolfshade",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some pennyroyal stem",
+      "some tree bark",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      2155009
+    ]
+  }
+}

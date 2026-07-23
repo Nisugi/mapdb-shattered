@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19031,
+    "title": [
+      "[Cluttered Intersection]"
+    ],
+    "description": [
+      "This room has been set aside for the storage of the many tools used by the Gnolls during their mining operations.  Picks, wheelbarrows, shovels and hammers are just some of the various types of hardware that are scattered about in this area."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19030": "southeast",
+      "19032": "northwest",
+      "19033": "north"
+    },
+    "timeto": {
+      "19030": 0.2,
+      "19032": 0.2,
+      "19033": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      968,
+      611,
+      979,
+      621
+    ]
+  }
+}

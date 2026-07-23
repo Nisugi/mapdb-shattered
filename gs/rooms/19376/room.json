@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19376,
+    "title": [
+      "[Hang'em High]"
+    ],
+    "description": [
+      "Hanging lanterns cast a gloomy light on the area, the dim illuminating highlight bits of metallic confetti littering the foliage of some shrubs growing to the east.  A few scraggly trees have had their spindly branches tied with streamers in an attempt to add an air of festiveness."
+    ],
+    "paths": [
+      "Obvious paths: north, south, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19243": "northwest",
+      "19377": "north",
+      "19379": "south"
+    },
+    "timeto": {
+      "19243": 0.2,
+      "19377": 0.2,
+      "19379": 0.2
+    }
+  }
+}

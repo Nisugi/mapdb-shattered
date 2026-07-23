@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8700,
+    "title": [
+      "[Cothinar Gardens, Clover Lane]"
+    ],
+    "description": [
+      "Several wood and brick cottages stand around a gaily flowering dogwood tree, their neat lawns joining to form a parklike space filled with lush grass and the blossoms of wildflowers and clover.  A low brick wall bounds the lane to the west."
+    ],
+    "paths": [
+      "Obvious paths: south, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8699": "northwest",
+      "8701": "south",
+      "8712": "west"
+    },
+    "timeto": {
+      "8699": 0.2,
+      "8701": 0.2,
+      "8712": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      1005,
+      383,
+      1023,
+      401
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "luckbloom blossom",
+      "rose-marrow root",
+      "small daisy",
+      "small primrose",
+      "soft white mushroom",
+      "some cactacae spine",
+      "some haphip root",
+      "some sovyn clove",
+      "sprig of bleeding-heart",
+      "sprig of holly",
+      "stem of freesia flowers",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      701106
+    ]
+  }
+}

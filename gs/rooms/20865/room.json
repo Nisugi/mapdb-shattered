@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20865,
+    "title": [
+      "[North Shore, Woods]"
+    ],
+    "description": [
+      "The trees begin to thin out here.  Underfoot the earth seems sandier and less able to support the towering evergreens indigenous to the area.  Off in the distance, you can see where the tree line ends and dunes of sand begin."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20864": "northeast",
+      "20866": "west",
+      "20868": "east"
+    },
+    "timeto": {
+      "20864": 0.2,
+      "20866": 0.2,
+      "20868": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      557,
+      734,
+      571,
+      751
+    ],
+    "uid": [
+      700317
+    ]
+  }
+}

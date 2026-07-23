@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24204,
+    "title": [
+      "[Czeroth Subterrane, Labyrinth]"
+    ],
+    "description": [
+      "Breaches in the cragged ceiling reveal a winding bridge of stone passing over the tunnel as it delves deeper into the earth.  Both are illuminated by cascades of glowing fungus that drape the walls, thriving off of the moisture and mineral-rich stone.  Despite the profusion of shimmering fungi, the pathway is dim and made treacherous by a skim of water that slicks the rocky floor."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24205": "northwest",
+      "24203": "east"
+    },
+    "timeto": {
+      "24205": 0.2,
+      "24203": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1549,
+      165,
+      1573,
+      189
+    ],
+    "uid": [
+      13041017
+    ]
+  }
+}

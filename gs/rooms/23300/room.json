@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 23300,
+    "title": [
+      "[Mistydeep, South of Ravelin]"
+    ],
+    "description": [
+      "To the northwest, a sprinkling of homes can be spotted among the assorted hardwoods, but here, the river glides past patches of pristine wilderness.  The howl of a wolf resounds somewhere in the distance, yet two egrets wading on stilt-like legs at the shore seem unperturbed.  To the south, a large shape looms in the midst of the river."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23297": "swim northwest",
+      "23299": "swim west",
+      "23301": "swim southwest",
+      "23302": "swim south",
+      "23316": "swim down"
+    },
+    "timeto": {
+      "23297": 0.2,
+      "23299": 0.2,
+      "23301": 0.2,
+      "23302": 0.2,
+      "23316": 0.5
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1204,
+      730,
+      1222,
+      750
+    ],
+    "uid": [
+      14117013
+    ]
+  }
+}

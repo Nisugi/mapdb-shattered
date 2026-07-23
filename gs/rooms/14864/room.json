@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14864,
+    "title": [
+      "[Halcyon Hills, Aspen Thicket]"
+    ],
+    "description": [
+      "The trail widens into a circle beneath a thick, shadowy cover of aspen boughs.  There stands an immense arch, its pillars densely carved with sigils.  The surface is pitted with time.  Its incongruous location, beneath the graceful aspen canopy, implies the unpredictability of life's paths and the finality of the last gateway.",
+      "The trail widens into a circle beneath a thick cover of aspen boughs.  There stands an immense arch, its pillars densely carved with sigils.  The surface is pitted with time.  Its incongruous location, beneath the graceful aspen canopy, implies the unpredictability of life's paths and the finality of the last gateway."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14863": "northeast",
+      "14865": "southwest"
+    },
+    "timeto": {
+      "14863": 0.2,
+      "14865": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      123,
+      268,
+      147,
+      291
+    ],
+    "uid": [
+      101036
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21454,
+    "title": [
+      "[Den of Rot, Temple Approach]"
+    ],
+    "description": [
+      "The plank walkway gives way to solid stone several paces before a pair of inlaid bronze doors.  Easily thrice the height of a man, the doors are paneled with solid jade that has been etched with bas-reliefs.  The torches closest to the entrance burn a vile shade of yellow-green and trail oily smoke, lending an unhealthy cast to the surroundings."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21450": "southwest",
+      "21455": "go doors"
+    },
+    "timeto": {
+      "21450": 0.2,
+      "21455": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      580,
+      656,
+      625,
+      700
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132237
+    ]
+  }
+}

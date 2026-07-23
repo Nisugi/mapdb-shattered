@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19133,
+    "title": [
+      "[Albatross, Boutique]"
+    ],
+    "description": [
+      "Gold and alabaster wind in sinuous loops across a dark chestnut marble floor, and gilted carvings of elegant men and women gambling and gamboling cover the rosewood walls of this boutique.  A small marble-topped table sits near the arch leading out, and a mahogany cabinet is against one wall, a heady aroma wafting from its crystal doors.  Set out in the center of the boutique is an elegant display case, the panes of glass each etched with an image of an albatross in flight."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19127": "north"
+    },
+    "timeto": {
+      "19127": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      366,
+      247,
+      400,
+      283
+    ]
+  }
+}

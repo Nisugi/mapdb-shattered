@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 526,
+    "title": [
+      "[Moonshine Manor, Courtyard]"
+    ],
+    "description": [
+      "Towering above the courtyard is a massive conifer, its branches spread wide to cast shadows over a pair of small stained oak tables surrounded by matching chairs.  Carved stone steps meld fluidly with the slate walkway as they wind their way through the courtyard to the polished ebony double doors set into the face of a simple, yet elegant manor.  Moonbeams dance off of the twisted mithril bars that form the high fence which extends around the courtyard.",
+      "Towering above the courtyard is a massive conifer, its branches spread wide to cast shadows over a pair of small, stained oak tables surrounded by matching chairs.  Carved stone steps blend fluidly with the slate walkway as they wind their way through the courtyard to the polished ebony double doors set into the face of a simple, yet elegant manor.  Sunlight dances off of the twisted mithril bars that form the high fence that extends around the courtyard."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Moonshine Manor",
+    "wayto": {
+      "478": "go gate",
+      "14622": "go doors"
+    },
+    "timeto": {
+      "478": 0.2,
+      "14622": 0.2
+    },
+    "uid": [
+      18006001
+    ]
+  }
+}

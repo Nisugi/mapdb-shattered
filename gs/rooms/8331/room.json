@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 8331,
+    "title": [
+      "[Spider Temple, Leg of Volnar]"
+    ],
+    "description": [
+      "This small area contains little more than a bed, covered in fine velvet, with an ice goose down pillow at its head."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the Spider Temple",
+    "wayto": {
+      "8330": "northwest"
+    },
+    "timeto": {
+      "8330": 0.2
+    },
+    "image": "wl-spider_temple-1264234799.png",
+    "image_coords": [
+      735,
+      929,
+      745,
+      939
+    ],
+    "tags": [
+      "creature:arachne acoloyte",
+      "creature:arachne priest",
+      "creature:arachne priestess",
+      "creature:mammoth arachnid",
+      "no forageables"
+    ],
+    "uid": [
+      13004
+    ]
+  }
+}

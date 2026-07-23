@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19242,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "Slender water oaks are abundant along the pathway, with a few leveled stumps indicating where some were harvested for fuel or timber.  Broken acorns crunch beneath the feet of those passing by and litter the browned grasses beneath every tree.  Wild turkey droppings and deer tracks among the fallen acorns indicate they are a favored food source for the wildlife here."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19216": "south",
+      "19243": "go path",
+      "19372": "north"
+    },
+    "timeto": {
+      "19216": 0.2,
+      "19243": 0.2,
+      "19372": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      919,
+      312,
+      956,
+      347
+    ]
+  }
+}

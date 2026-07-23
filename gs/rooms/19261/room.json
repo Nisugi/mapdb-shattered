@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19261,
+    "title": [
+      "[Abandoned Tavern, Taproom]"
+    ],
+    "description": [
+      "Cobwebs hang from the water-damaged ceiling of the tavern, which has partially collapsed.  Puddles of filthy water and mud are scattered across the floorboards, each brimming with life that floats upon their surface.  The bartop is covered in several layers of dust, with the abandoned bottles of alcohol barely visible underneath it."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19260": "out",
+      "19262": "go door"
+    },
+    "timeto": {
+      "19260": 0.2,
+      "19262": 0.2
+    }
+  }
+}

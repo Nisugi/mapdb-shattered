@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19508,
+    "title": [
+      "[Feymist Cemetery, Abandoned Hut]"
+    ],
+    "description": [
+      "The interior of the hut isn't very spacious, and the shelter looks to have been abandoned quite some time ago, leaving cobwebs and spiderwebs scattered everywhere.  Along the western wall, countless numbers of shovels lean up against the boarded-up window.  A dusty ironwood rack rests on the eastern wall, and in the center of the hut a decayed wyrmwood coffer is filled with various wares."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19506": "out"
+    },
+    "timeto": {
+      "19506": 0.2
+    }
+  }
+}

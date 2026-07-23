@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 22004,
+    "title": [
+      "[Hinterwilds, Boreal Forest]"
+    ],
+    "description": [
+      "Glistening crystals of frost cling to the branches of a lone spruce, weighing the branches down with their sheer numbers.  The tree is a splash of blue-green color in a domain of the woods gone brown and skeletal from the unrelenting cold.  The old stalwart seems little disturbed by the decay around it, glinting brightly in its icy garb."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22003": "east",
+      "22005": "northwest"
+    },
+    "timeto": {
+      "22003": 0.2,
+      "22005": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      659,
+      880,
+      673,
+      895
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "ironfern root",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503135
+    ]
+  }
+}

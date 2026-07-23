@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18966,
+    "title": [
+      "[Library]"
+    ],
+    "description": [
+      "The tall hedges hem in this long, narrow area.  Thick poles deeply implanted just in front of the hedges support a roof of rough-hewn timbers.  A thick layer of grey gravel winds among tall bookshelves situated to form quiet nooks with lamp-lit desks for study.  Interestingly, the majority of the shelves appear to contain information on honing one's will, meditation, martial arts, and weaponry rather than healing arts.  Openings allow exit to the north, east, and west."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18230": "north",
+      "18962": "west",
+      "18968": "east"
+    },
+    "timeto": {
+      "18230": 0.2,
+      "18962": 0.2,
+      "18968": 0.2
+    },
+    "image": "wl-empath_guild-1305919234.png",
+    "image_coords": [
+      568,
+      518,
+      607,
+      553
+    ]
+  }
+}

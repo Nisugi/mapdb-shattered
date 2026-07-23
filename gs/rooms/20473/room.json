@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20473,
+    "title": [
+      "[Damsel of the Deep, Forecastle]"
+    ],
+    "description": [
+      "Perched high above the main decking, the view offered from the polished brass railings of the forecastle stretches off many leagues toward the horizon.  A tall, cypress foremast dominates the space, while a long cylindrical bowsprit extends out over the choppy waters below.  To each side of the spacious decking, a set of coral-dusted stairs descends further into the vessel's depths."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Damsel of the Deep",
+    "wayto": {
+      "20472": "down",
+      "20474": "go stairs"
+    },
+    "timeto": {
+      "20472": 0.2,
+      "20474": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      484,
+      627,
+      497,
+      637
+    ]
+  }
+}

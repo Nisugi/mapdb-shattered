@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22127,
+    "title": [
+      "[Angargreft, Berserker's End]"
+    ],
+    "description": [
+      "A slumped gigas corpse lies propped against one of the lofty runestones crowning the fane, her eyes still open in death.  No sign of her assailants remain in the area, but there are a half-dozen trails of dried blood and corresponding furrows in the snow heading to the west.  Chunks have been blown out of the stonework, leaving shards scattered everywhere and suggesting that the preceding battle was one of spells as well as arms."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22126": "west",
+      "22128": "north",
+      "22129": "southwest"
+    },
+    "timeto": {
+      "22126": 0.2,
+      "22128": 0.2,
+      "22129": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      691,
+      187,
+      705,
+      202
+    ],
+    "uid": [
+      7503493
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 16545,
+    "title": [
+      "[Rogue Guild, Courtyard]"
+    ],
+    "description": [
+      "Under the shadows of the overhanging branches of the tree and the high stone wall of the building to the north, a few cracked flagstones give way to a packed dirt surface that continues east.  Wooden boards and stacks of crates are lined up against the wall in a haphazard pattern."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16504": "south",
+      "16509": "west",
+      "16540": "east"
+    },
+    "timeto": {
+      "16504": 0.2,
+      "16509": 0.2,
+      "16540": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      736,
+      499,
+      774,
+      540
+    ],
+    "tags": [
+      "rogue guild plant"
+    ],
+    "uid": [
+      261016
+    ]
+  }
+}

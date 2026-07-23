@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 19890,
+    "title": [
+      "[Sorcerer's Isle, Scree]"
+    ],
+    "description": [
+      "Large rocks jumble together to form a small breakfront along the river's edge, washing up on the shore for eons.  Gnats and mosquitoes swarm in thick clouds above each pool of stagnant water cradled within the haphazard barrier.",
+      "Large rocks jumble together to form a small breakfront along the river's edge, washing up on the shore for eons.  Dragonflies and other winged insects flit from the pools of stagnant water cradled within the haphazard barrier to the sun-warmed stone surfaces."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "19889": "northeast",
+      "19891": "south"
+    },
+    "timeto": {
+      "19889": 0.2,
+      "19891": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1158,
+      363,
+      1188,
+      393
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "flathead mushroom",
+      "genkew mushroom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "nightbloom blossom",
+      "oak twig",
+      "pothinir grass",
+      "slender twig",
+      "soft white mushroom",
+      "some ambrominas leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some motherwort",
+      "some pothinir grass",
+      "some tree bark",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      14202003
+    ]
+  }
+}

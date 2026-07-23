@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 1030,
+    "title": [
+      "[Western DragonSpine, Slope]"
+    ],
+    "description": [
+      "This short, narrow ledge runs along the side of the massive mountain.  Deep fissures along the face of the mountain are jagged and sharp, untouched by any form of erosion.  A jagged cliff leads upward, bearing natural handholds created by the cracks and crevices in the rock.  The damp air hangs heavily throughout the area, creating a cool, raw atmosphere."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "between Wehnimer's Landing and Zul Logoth",
+    "wayto": {
+      "1029": "climb cliff",
+      "1031": "northwest"
+    },
+    "timeto": {
+      "1029": 0.2,
+      "1031": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1365,
+      426,
+      1375,
+      436
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:centaur",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13002002
+    ]
+  }
+}

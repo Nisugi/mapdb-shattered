@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 19859,
+    "title": [
+      "[Sorcerer Guild, Foyer]"
+    ],
+    "description": [
+      "Intriguing driftwood wall carvings stand out against the cool white limestone of this open foyer.  A soft warm wind drifts through the openings between the thatch roof and wall tops.  The bare limestone floor reflects the sunlight that shines through the front windows to illuminate the entire room.  Hallways lead northwest and southwest, and double doors open to the east.  Several torches await the coming of night."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19858": "go doors",
+      "19860": "go arch",
+      "19861": "northwest",
+      "19862": "southwest"
+    },
+    "timeto": {
+      "19858": 0.2,
+      "19860": 0.2,
+      "19861": 0.2,
+      "19862": 0.2
+    },
+    "image": "vo-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      600,
+      183,
+      639,
+      222
+    ],
+    "tags": [
+      "sorcerer alchemy administrator",
+      "sorcerer guild administrator"
+    ],
+    "uid": [
+      664003
+    ]
+  }
+}

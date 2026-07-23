@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 2366,
+    "title": [
+      "[Magical Burrow, Banshee Lane]"
+    ],
+    "description": [
+      "Small magical shops offering cure-all potions line the street.  Peddlers walk by trying to sell their wares and to convince travellers that they are effective."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2365": "northwest",
+      "2367": "southeast",
+      "2380": "southwest",
+      "3353": "east",
+      "3356": "northeast"
+    },
+    "timeto": {
+      "2365": 0.2,
+      "2367": 0.2,
+      "2380": 0.2,
+      "3353": 0.2,
+      "3356": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      227,
+      607,
+      263,
+      643
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042107
+    ]
+  }
+}

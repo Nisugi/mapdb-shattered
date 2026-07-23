@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21540,
+    "title": [
+      "[Kraken's Fall Bank]"
+    ],
+    "description": [
+      "A small series of wide steps just inside the oak door lead down into a wide corridor.  Alcoves can be seen to either side, though they aren't well lit, and it's hard to make out their contents.  Several muscular guards patrol this area, their suspicious eyes constantly on the move.  The entire space is lit by some large braziers suspended from the stone ceiling, and the scent of hot wax is omnipresent."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21539": "out",
+      "21541": "go door",
+      "21542": "go booth"
+    },
+    "timeto": {
+      "21539": 0.2,
+      "21541": 0.2,
+      "21542": 0.2
+    },
+    "uid": [
+      7118400
+    ]
+  }
+}

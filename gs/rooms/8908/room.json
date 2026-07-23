@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 8908,
+    "title": [
+      "[Wine Shop, Cellar]"
+    ],
+    "description": [
+      "Floor-to-ceiling iron racks house row after row of wine bottles, the shelving covering nearly every inch of wall space.  Dim flickering light coming from a single dusty sconce dances off the glassy surfaces of the bottles, the kaleidoscope of reflections all warped in similar fashion."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8907": "climb ladder"
+    },
+    "timeto": {
+      "8907": 0.2
+    },
+    "uid": [
+      5030
+    ]
+  }
+}

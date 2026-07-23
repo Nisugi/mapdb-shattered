@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24301,
+    "title": [
+      "[Seething Crescent, Stores]"
+    ],
+    "description": [
+      "Colder than the surrounding chambers and corridors, the oblong hollow stinks of death.  Bodies, more than a few of them humanoid, lie in grisly heaps, crammed carelessly into alcoves along the walls.  There is a mindlessness to the storage that suggests a singular lack of concern for the dead."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24300": "southwest",
+      "24290": "north"
+    },
+    "timeto": {
+      "24300": 0.2,
+      "24290": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      937,
+      824,
+      968,
+      850
+    ],
+    "uid": [
+      13041210
+    ]
+  }
+}

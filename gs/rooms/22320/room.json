@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22320,
+    "title": [
+      "[Barn With It, Entry]"
+    ],
+    "description": [
+      "Hanging from a low beam, an iron lantern provides very little illumination to the room.  Oiled leather, straw, and grains scent the air.  Particles from the dried goods float throughout the area, creating a fine layer of dust upon all the surfaces.  The walls of this room are lined with wall-mounted saddle racks, each bearing the weight of its namesake, while just beneath are barrels full of numerous equine treats."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22319": "out",
+      "22412": "northwest",
+      "22413": "south"
+    },
+    "timeto": {
+      "22319": 0.2,
+      "22412": 0.2,
+      "22413": 0.2
+    },
+    "uid": [
+      8209360
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 1550,
+    "title": [
+      "[Sorcerer Guild, Entrance]"
+    ],
+    "description": [
+      "A limestone wall topped with driftwood carvings supports a silver gate.  A thick layer of crunchy yellow and white brick chips covers the area between the street and the gate.  Torches affixed to the wall on either side of the gate blaze brilliantly to light the surrounding area.",
+      "Mere feet from the dark waters that tug at every shore of the small island, a silver gate gleams from the surface of a limestone wall topped with driftwood carvings.  A thick layer of blue and black stone chips forms a path that extends from the gate to a short span of carved stone to the east that links the island to the mainland.  Torches affixed to the walls to either side of the gate blaze brilliantly, throwing the shadows back to the meeting of sand and sea.",
+      "Mere feet from the lapping waves that tug at every shore of the small island, a silver gate gleams from the surface of a limestone wall topped with driftwood carvings.  A thick layer of blue and black stone chips forms a path that extends from the gate to a short span of carved stone to the east that links the island to the mainland.  Unlit torches affixed to the walls to either side of the gate await the onset of night."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "1546": "east",
+      "19858": "go gate"
+    },
+    "timeto": {
+      "1546": 0.2,
+      "19858": ";e Char.prof == 'Sorcerer' ? 0.2 : nil"
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      515,
+      1207,
+      537,
+      1229
+    ],
+    "tags": [
+      "sorcererguild"
+    ],
+    "uid": [
+      664001
+    ]
+  }
+}

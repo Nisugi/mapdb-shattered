@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 14042,
+    "title": [
+      "[Castle Varunar, Outer Ward]"
+    ],
+    "description": [
+      "A small pool of water lies at the base of the granite inner walls.  A steady drip of water coming from a crevice in the rock face feeds the pool and might indicate an underground spring.  Next to the pool, a weathered watering trough sits overturned and useless."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14041": "east",
+      "14043": "west"
+    },
+    "timeto": {
+      "14041": 0.2,
+      "14043": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      701,
+      39,
+      711,
+      49
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:roa'ter",
+      "creature:rotting corpse",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some motherwort",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750017
+    ]
+  }
+}

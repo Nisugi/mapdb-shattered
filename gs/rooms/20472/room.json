@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20472,
+    "title": [
+      "[Damsel of the Deep, Fore Deck]"
+    ],
+    "description": [
+      "A line of blanket-draped, polished mahogany deck chairs await guests along the railing, some turned inward to facilitate conversation with fellow passengers, others turned outward, providing a view of the vast expanse of open seas.  Waves lapping against the hull of the large vessel provide a rhythmic accompaniment to the whistle of nightime winds through the sails and the muted chatter of ship-bound guests."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Damsel of the Deep",
+    "wayto": {
+      "20473": "go forecastle",
+      "20540": "south"
+    },
+    "timeto": {
+      "20473": 0.2,
+      "20540": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      485,
+      656,
+      497,
+      668
+    ]
+  }
+}

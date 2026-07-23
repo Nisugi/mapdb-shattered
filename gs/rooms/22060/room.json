@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22060,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "On the far end of a blood-filled sinkhole, the rough-hewn wall is spattered with mad sprays of dried blood that form monstrous sigils and sinuous tangles.  The uneven earth is a wash of carnage that has gone crusty and black at the edges.  Radiating cracks streaking from the depression's edge suggest that the sinkhole is still growing, albeit slowly."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22057": "southwest",
+      "22059": "east"
+    },
+    "timeto": {
+      "22057": 0.2,
+      "22059": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      483,
+      317,
+      498,
+      333
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503465
+    ]
+  }
+}

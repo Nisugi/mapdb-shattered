@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11855,
+    "title": [
+      "[Old Ta'Faendryl, Southeast]"
+    ],
+    "description": [
+      "A toppled pillar, twisted by erosion and stained by water and time, leans like a weary old man against the trunk of a young oak.  Rounded stones from collapsing garden walls mark out a sporadic path through the ruins of the city."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11837": "west",
+      "11854": "northeast"
+    },
+    "timeto": {
+      "11837": 0.2,
+      "11854": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      916,
+      921,
+      926,
+      931
+    ],
+    "uid": [
+      17004079
+    ]
+  }
+}

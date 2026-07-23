@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 6261,
+    "title": [
+      "[Lower Dragonsclaw, Briar Patch]"
+    ],
+    "description": [
+      "Underbrush and stunted oaks twist together in a death grip as the ground begins to slope downward.  Some of the nearby briars have stems so thick that, if not for their hateful thorns, you could almost mistake them for saplings.  The oaks, in turn, are bent double by masses of clinging vines.  The whole effect is of a nasty little miniature Dragonsclaw."
+    ],
+    "paths": [
+      "Obvious paths: northeast, down"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6260": "northeast",
+      "6262": "down"
+    },
+    "timeto": {
+      "6260": 0.2,
+      "6262": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      324,
+      311,
+      334,
+      321
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ephlox moss",
+      "some wolifrew lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      373003
+    ]
+  }
+}

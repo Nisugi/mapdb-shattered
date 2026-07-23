@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 23151,
+    "title": [
+      "[Antiquarian Manor, Entry]"
+    ],
+    "description": [
+      "Stretching both to the east and west, the wide entry has a museum-like feel to it.  Cold marble glimmers in the light of dozens of candles housed in polished scones along the walls, while grey marble pillars veined with ebon and gold hold the distant ceiling aloft.  Several display cases line the walls, each offering a view of a different treasure.  Opposite the entry, and across the broad expanse of glisten tiles, a set of glass-paned double doors leads to a garden."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22752": "out",
+      "23152": "go doors",
+      "23153": "east",
+      "23155": "west"
+    },
+    "timeto": {
+      "22752": 0.2,
+      "23152": 0.2,
+      "23153": 0.2,
+      "23155": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084691
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 7522,
+    "title": [
+      "[Temple Crypt, Black Stair]"
+    ],
+    "description": [
+      "A narrow landing here is lit by dim rays which filter through a crack in the stonework.  The crack is barely wide enough to allow a supple person to slip through."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7521": "down",
+      "7523": "go crack"
+    },
+    "timeto": {
+      "7521": 0.2,
+      "7523": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      567,
+      1154,
+      577,
+      1164
+    ],
+    "tags": [
+      "creature:lesser shade",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      46048
+    ]
+  }
+}

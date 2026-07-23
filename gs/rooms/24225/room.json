@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24225,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "A tumble of boulders obstructs nearly half of the broad tunnel, turning it wasp-waisted at an already sharp bend.  The slope of the floor is scattered with rocky debris.  Water hisses forth in a fine mist through crevices along a stretch of wall and dribbles darkly down the stone to puddle murkily below.  From the northeast, a sloshing rumble can be heard echoing through the passage."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24226": "southeast",
+      "24224": "northeast"
+    },
+    "timeto": {
+      "24226": 0.2,
+      "24224": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      989,
+      461,
+      1018,
+      495
+    ],
+    "uid": [
+      13041120
+    ]
+  }
+}

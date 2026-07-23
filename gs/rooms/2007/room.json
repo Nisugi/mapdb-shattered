@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 2007,
+    "title": [
+      "[Greymist Wood]"
+    ],
+    "description": [
+      "The ground slopes downward toward the sound of waves breaking gently in the distance.  The air is tangy with salt even in the preternatural stillness of the mysterious and ancient wood.  Somewhere far above, a shrill cry echoes into the endless sky.  Closer by, muffled grunts and a crash of breaking wood mark the passing of large beasts.",
+      "The ground slopes downward toward the sound of waves breaking gently in the distance.  The air is tangy with salt even in the preternatural stillness of the mysterious and ancient wood.  Somewhere far above, a seabird cries out into the endless sky.  Closer by, muffled grunts and a crash of breaking wood mark the passing of large beasts."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Greymist Woods",
+    "wayto": {
+      "2006": "south",
+      "2008": "east"
+    },
+    "timeto": {
+      "2006": 0.2,
+      "2008": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      257,
+      261,
+      267,
+      271
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "red heliconia",
+      "some brostheras grass",
+      "some woth flower",
+      "stick",
+      "yellow heliconia"
+    ],
+    "uid": [
+      3021009
+    ]
+  }
+}

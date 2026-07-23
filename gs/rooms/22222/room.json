@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22222,
+    "title": [
+      "[Ruins, Terrace of Shells]"
+    ],
+    "description": [
+      "Empty planter boxes are scattered about the platform, stone and driftwood tools resting in piles by each one.  Innumerable shells, not all native to the atoll, line the terrace's edges, arranged by color into a variety of symbols.  Affixed to a sturdy wooden pole, a pristine conch stands ready for use, pointing roughly northeast toward the majority of the ruins."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22221": "northwest",
+      "22224": "east"
+    },
+    "timeto": {
+      "22221": 0.2,
+      "22224": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      559,
+      489,
+      590,
+      517
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138211
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 361,
+    "title": [
+      "[East Row, Monir Road]"
+    ],
+    "description": [
+      "Some new monir trees create a semicircular courtyard out of the area, while some holly trees to the north and a massive modwir to the south make completing the round difficult.  The cobblestones here are neatly swept, their placement and positioning systematic and maintained."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "357": "north",
+      "363": "west",
+      "364": "east",
+      "365": "south"
+    },
+    "timeto": {
+      "357": 0.2,
+      "363": 0.2,
+      "364": 0.2,
+      "365": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1424,
+      144,
+      1434,
+      154
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731019
+    ]
+  }
+}

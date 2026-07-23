@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3719,
+    "title": [
+      "[Darkstone, Winding Tunnel]"
+    ],
+    "description": [
+      "A cold damp breeze blows across your face, carrying the scent of decay.  You notice the walls are riddled with notches serving as ducts for the foul aroma."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3718": "northwest",
+      "3720": "southwest"
+    },
+    "timeto": {
+      "3718": 0.2,
+      "3720": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      675,
+      1240,
+      687,
+      1252
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:massive troll king",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      388010
+    ]
+  }
+}

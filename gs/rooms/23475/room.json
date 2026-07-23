@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 23475,
+    "title": [
+      "[Sorcerer Guild, West Rise]"
+    ],
+    "description": [
+      "Reflective flecks of quartz and mica glimmer along the small tiles lining the web of walkways along the western rise of the cavern.  Lacy, glowing bluish-grey moss clings to the edges of the several large holes, highlighting the openings that lead to the guild's alchemical workshops.  A faint odor of sulfur and salt lingers in the air."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, southwest, west, northwest"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23472": "east",
+      "23477": "go tunnel",
+      "23479": "south",
+      "23480": "southwest",
+      "23481": "west",
+      "23482": "northwest",
+      "23483": "north"
+    },
+    "timeto": {
+      "23472": 0.2,
+      "23477": 0.2,
+      "23479": 0.2,
+      "23480": 0.2,
+      "23481": 0.2,
+      "23482": 0.2,
+      "23483": 0.2
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      201,
+      741,
+      241,
+      779
+    ],
+    "uid": [
+      668017
+    ]
+  }
+}

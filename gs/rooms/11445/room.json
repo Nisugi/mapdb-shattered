@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 11445,
+    "title": [
+      "[Maelstrom Bay, Surface]"
+    ],
+    "description": [
+      "The green waters of Maelstrom Bay stretch out in all directions.  The line of a cliff is visible on the horizon to the east.  To the west, a low coral reef rises above the wide, rolling swells.  The spray from the swells slapping against the reef is ghostly pale in the moonlight.",
+      "The green waters of Maelstrom Bay stretch out in all directions.  The line of a cliff is visible on the horizon to the east.  To the west, a low coral reef rises above the wide, rolling swells.  The spray from the swells slapping against the reef is white in the sunlight."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11440": ";e if checkspell(112) then move 'northeast' else move 'swim northeast' end; waitrt?",
+      "11444": ";e if checkspell(112) then move 'north' else move 'swim north' end; waitrt?",
+      "11446": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?",
+      "11481": "climb reef",
+      "16041": ";e if checkspell(112) then move 'east' else move 'swim east' end; waitrt?"
+    },
+    "timeto": {
+      "11440": 2.0,
+      "11444": 2.0,
+      "11446": 2.0,
+      "11481": 0.2,
+      "16041": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      648,
+      1234,
+      658,
+      1244
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304024
+    ]
+  }
+}

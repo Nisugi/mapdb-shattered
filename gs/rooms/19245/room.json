@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19245,
+    "title": [
+      "[Feywrot Mire, Bald Cypress Arc]"
+    ],
+    "description": [
+      "In the midst of the bald cypress trees littering the shore and the shallow, murky water, a single, massive buttonwood rises up, its cracked trunk thick, its many bare branches reaching in every direction.  Faint and distant, the sound of slowly dripping water drifts through the swamp.  A young boy sits on a rhimar chest on the bank, his gaze locked on a murky dark pool."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19244": "north",
+      "19246": "southwest"
+    },
+    "timeto": {
+      "19244": 0.2,
+      "19246": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      989,
+      528,
+      1027,
+      565
+    ]
+  }
+}

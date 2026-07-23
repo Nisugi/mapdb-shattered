@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 6734,
+    "title": [
+      "[Upper Dragonsclaw, Ledge]"
+    ],
+    "description": [
+      "At the base of a rocky ravine, this narrow ledge is eroded from the side of the mountain.  The wind blows fiercely down from above, threatening to sweep you along with it."
+    ],
+    "paths": [
+      "Obvious paths: east, up"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6733": "up",
+      "6735": "climb rocks",
+      "6736": "east"
+    },
+    "timeto": {
+      "6733": 0.2,
+      "6735": 0.2,
+      "6736": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      336,
+      959,
+      346,
+      969
+    ],
+    "tags": [
+      "creature:hobgoblin",
+      "no forageables"
+    ],
+    "uid": [
+      4121018
+    ]
+  }
+}

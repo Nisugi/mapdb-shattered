@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21299,
+    "title": [
+      "[Hypogeal Cavern, Entrance]"
+    ],
+    "description": [
+      "Torchlight, faint but warm and inviting, spills into the dusty chamber from the ruinous remains of a stone barricade.  Splintered stones, sediment, and dried-out dirt are scattered about the uneven ground that gently slopes upward as it spreads to the southeast.  Chalk, charcoal, and paint lend their pigments to the smooth walls at opposite ends of a ravaged aperture."
+    ],
+    "paths": [
+      "Obvious exits: southeast, out"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "21298": "out",
+      "21300": "southeast"
+    },
+    "timeto": {
+      "21298": 0.2,
+      "21300": 0.2
+    },
+    "uid": [
+      8213621
+    ]
+  }
+}

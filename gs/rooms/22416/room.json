@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22416,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Brisk with chill, an alpine breeze sets the saffron and gold leaves in the upper boughs of the nearby aspen trees to swaying.  Moonbeams win their way free of the foliage and dispel shadows that threaten a simple shale and glass windchime that hangs from a nearby white-barked limb.  Thin game trails, illuminated by several firefly-filled glass jars, disappear into the grove, meandering away from a canvas-woven domed enclosure."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22265": "south",
+      "22266": "southwest",
+      "22417": "go enclosure",
+      "22419": "west",
+      "22425": "north"
+    },
+    "timeto": {
+      "22265": 0.2,
+      "22266": 0.2,
+      "22417": 0.2,
+      "22419": 0.2,
+      "22425": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      441,
+      454,
+      483,
+      496
+    ],
+    "uid": [
+      8208705
+    ]
+  }
+}

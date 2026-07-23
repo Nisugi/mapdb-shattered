@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 513,
+    "title": [
+      "[Coastal Cliffs, Wrecked Village]"
+    ],
+    "description": [
+      "A tangle of vines devours the remains of a few tiny stone cottages.  Only the crumbling walls still stand--thatched roofs have long since turned to dust."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "512": "west",
+      "514": "southeast",
+      "525": "go gap"
+    },
+    "timeto": {
+      "512": 0.2,
+      "514": 0.2,
+      "525": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      484,
+      906,
+      494,
+      916
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:leaper",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some aloeas stem",
+      "some wingstem root",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      67023
+    ]
+  }
+}

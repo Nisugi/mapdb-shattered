@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 7379,
+    "title": [
+      "[Shadow Plain]"
+    ],
+    "description": [
+      "The dried out and barren remains of this once beautiful plain are peppered by small mounds of black sand.  Dark clouds overhead cast haunting shadows that ooze over the barren ground.  Stretched out to the southeast lie long stretches of shattered and dead land."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7378": "northwest",
+      "7380": "southwest"
+    },
+    "timeto": {
+      "7378": 0.2,
+      "7380": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1279,
+      996,
+      1289,
+      1006
+    ],
+    "tags": [
+      "creature:night mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2160021
+    ]
+  }
+}

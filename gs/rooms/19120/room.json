@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19120,
+    "title": [
+      "[Silvers Aweigh Spirits]"
+    ],
+    "description": [
+      "Moonlight filters through the heavy, leaded crystal windows that span floor to ceiling on the port and starboard sides.  A gold-accented, circular mahogany bar sits in the center of the dark green marble floor, and a silver and gold buffet table is pushed against one wall.  A heavy tapestry partially blocks the hallway toward the prow, and a door leads to the aft.",
+      "Sunlight filters through the heavy, leaded crystal windows that span floor to ceiling on the port and starboard sides.  A gold-accented, circular mahogany bar sits in the center of the dark green marble floor, and a silver and gold buffet table is pushed against one wall.  A heavy tapestry partially blocks the hallway toward the prow, and a door leads to the aft."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19119": "climb iron staircase",
+      "19121": "go door",
+      "19127": "climb mahogany staircase",
+      "19129": "west"
+    },
+    "timeto": {
+      "19119": 0.2,
+      "19121": 0.2,
+      "19127": 0.2,
+      "19129": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      234,
+      314,
+      267,
+      347
+    ]
+  }
+}

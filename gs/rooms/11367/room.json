@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11367,
+    "title": [
+      "[Guard Post]"
+    ],
+    "description": [
+      "You are greeted by the scenes of a battle fought long ago as you enter the small guard post.  An overturned table lies in the middle of the room and the shattered pieces of several chairs lie strewn about.  Several dried, dark brown stains cover the floor.  Could they be the dried blood of the former guardians?"
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11366": "north"
+    },
+    "timeto": {
+      "11366": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      176,
+      1251,
+      186,
+      1261
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377006
+    ]
+  }
+}

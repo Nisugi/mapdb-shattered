@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20146,
+    "title": [
+      "[Cor'rah, Breezeway]"
+    ],
+    "description": [
+      "A large fallen log rests underneath the towering forms of several of its companion trees, its roughened jagged-edged body illuminated with pale moonlight that filters in through the breaks in the trees.  Crickets chirp incessantly amongst patches of moonflowers, their loud calls mingling with the occasional rustle of a nocturnal creature moving about the foliage.  The presence of an occasional breeze, wafting in from the nearby river, accentuates the cooler temperature of the jungle during the night hours."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20135": "south",
+      "20176": "northeast"
+    },
+    "timeto": {
+      "20135": 0.2,
+      "20176": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1481,
+      1099,
+      1499,
+      1120
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24293,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "Flanked by a pair of alcoves, the left one sealed by hardened resin, a tunnel branches off toward an expansive chamber to the southeast.  Ruddy yellow light seethes from within in pulses, accompanied by a pungent, too-sweet aroma.  The smell mingles in a stomach-churning melange with the fetor of old rot emanating from the southern alcove, where a humanoid figure is twined in thick lengths of shimmering gossamer."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24294": "southwest",
+      "24299": "southeast",
+      "24292": "northeast"
+    },
+    "timeto": {
+      "24294": 0.2,
+      "24299": 0.2,
+      "24292": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      787,
+      875,
+      814,
+      903
+    ],
+    "uid": [
+      13041205
+    ]
+  }
+}

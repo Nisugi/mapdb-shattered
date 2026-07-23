@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 23444,
+    "title": [
+      "[Sorcerer Guild, Nexus]"
+    ],
+    "description": [
+      "The ceiling of this large, circular chamber carved in the ochre-hued sandstone narrows as it rises to a narrow aperture directly overhead.  A complex cluster of lenses and prisms at the apex collects the starlight from above and sends it down in soft beams to the seven workshops along the periphery of the room, each set apart from the others by makeshift partitions of heavy silk rugs slung over wood frames.  The symmetry of the room is broken only by a roughly triangular opening in the eastern wall.",
+      "The ceiling of this large, circular chamber carved in the ochre-hued sandstone narrows as it rises to a narrow aperture directly overhead.  A complex cluster of lenses and prisms at the apex collects the sunlight from above and sends it down in brilliant beams to the seven workshops along the periphery of the room, each set apart from the others by makeshift partitions of heavy silk rugs slung over wood frames.  The symmetry of the room is broken only by a roughly triangular opening in the eastern wall."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23435": "go opening",
+      "23445": "southeast",
+      "23446": "south",
+      "23447": "southwest",
+      "23448": "west",
+      "23449": "northwest",
+      "23450": "north",
+      "23451": "northeast",
+      "23457": "east"
+    },
+    "timeto": {
+      "23435": 0.2,
+      "23445": 0.2,
+      "23446": 0.2,
+      "23447": 0.2,
+      "23448": 0.2,
+      "23449": 0.2,
+      "23450": 0.2,
+      "23451": 0.2,
+      "23457": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      207,
+      468,
+      242,
+      505
+    ],
+    "uid": [
+      667020
+    ]
+  }
+}

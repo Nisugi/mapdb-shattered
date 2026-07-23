@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 5752,
+    "title": [
+      "[Mraent Cavern, Entrance Tunnel]"
+    ],
+    "description": [
+      "A low, dark shaft leads down into the heart of the mountains.  A number of large stone blocks have been placed to discourage progress down the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Mraent Caverns",
+    "wayto": {
+      "5751": "out",
+      "5753": "go blocks"
+    },
+    "timeto": {
+      "5751": 0.2,
+      "5753": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      233,
+      407,
+      243,
+      417
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "giant glowing toadstool",
+      "glowing toadstool",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some wingstem root",
+      "white hook mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13008001
+    ]
+  }
+}

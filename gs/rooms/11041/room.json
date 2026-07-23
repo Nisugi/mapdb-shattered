@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 11041,
+    "title": [
+      "[A Silent Path, Meadowlands]"
+    ],
+    "description": [
+      "The oft-trodden dirt path snakes around grassy knolls in this wide-open meadow.  Views from the small rises reveal a building off in the distance southeast of here.  A wide, meandering creek keeps travellers company as they make their way to their destination, while benches made of tanik and stone provide a scenic resting place by the water's edge for the weary.  A southwest turn in the path heads further into the meadow."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "11040": "southwest",
+      "11042": "southeast"
+    },
+    "timeto": {
+      "11040": 0.2,
+      "11042": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      3045,
+      1414,
+      3066,
+      1435
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some calamia fruit",
+      "some tree bark",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      5000106
+    ]
+  }
+}

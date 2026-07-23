@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20261,
+    "title": [
+      "[Caligos Isle, Dockside Stairway]"
+    ],
+    "description": [
+      "Climbing the perpetually slick stairway demands attention and care, as the fall from this height would surely end badly on the jagged, black rocks below.  A dusting of ground black coral, lacquer-sealed across each board, gives at least some purchase underfoot.   Swirling mists and thick grey fog make ascertaining safe footing difficult, even with the help of the mid-day sun.",
+      "Climbing the perpetually slick stairway demands attention and care, as the fall from this height would surely end badly on the jagged, black rocks below.  A dusting of ground black coral, lacquer-sealed across each board, gives at least some purchase underfoot.  Swirling mists and thick, grey fog make ascertaining safe footing difficult, even with bright and colorful lanterns swinging wildly overhead in the fierce winds coming off the nighttime sea."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Damsel of the Deep",
+    "wayto": {
+      "20259": "go steps",
+      "20262": "up"
+    },
+    "timeto": {
+      "20259": 0.2,
+      "20262": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      272,
+      627,
+      285,
+      638
+    ]
+  }
+}

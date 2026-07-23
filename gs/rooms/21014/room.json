@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21014,
+    "title": [
+      "[Third Floor, Main Hall]"
+    ],
+    "description": [
+      "A fel balustrade keeps the unwary from falling over the edge of this balcony overlooking the grand entrance hall below.  A thick crimson carpet with gold fringe covers the hardwood floors.  Sitting opposite the balustrade is a small rosewood table flanked by a pair of cushioned chairs."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21008": "go steps",
+      "21017": "west",
+      "21020": "east"
+    },
+    "timeto": {
+      "21008": 0.2,
+      "21017": 0.2,
+      "21020": 0.2
+    }
+  }
+}

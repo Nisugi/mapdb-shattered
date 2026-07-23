@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 7965,
+    "title": [
+      "[Base of Chasm]"
+    ],
+    "description": [
+      "You're at the muddy base of a narrow gully formed by a brisk stream.  A wall of the gully rises high on either side of you.  Directly above, a tree has been felled across the chasm as a makeshift bridge."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "wayto": {
+      "7964": ";e waitrt?; fput 'search'; move 'go fissure'"
+    },
+    "timeto": {
+      "7964": 0.4
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      545,
+      506,
+      555,
+      516
+    ]
+  }
+}

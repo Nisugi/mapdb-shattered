@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21209,
+    "title": [
+      "[Reim Castle, Royal Chambers]"
+    ],
+    "description": [
+      "The ceiling rapidly ascends into a point overhead, while the walls bow inward, distorting any sense of stability.  The walls are covered with blackened soot, a contrast to the otherwise pristine condition of the castle.  Ethereal light flickers errantly across the flooring, ceiling, and darkened walls."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21178": "south",
+      "21181": "east",
+      "21210": "west"
+    },
+    "timeto": {
+      "21178": 0.2,
+      "21181": 0.2,
+      "21210": 0.2
+    }
+  }
+}

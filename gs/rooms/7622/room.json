@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7622,
+    "title": [
+      "[The Black Sands]"
+    ],
+    "description": [
+      "Waves roll up onto the dull black beach, the seafoam tracing lacy patterns against the dark background.  Flies buzz among the rotting seaweed, rising up in swarms as you pass.  To the northwest, a pillar of rock rises out of the water."
+    ],
+    "paths": [
+      "Obvious paths: east, west, northwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7621": "east",
+      "7623": "west",
+      "7624": "northwest"
+    },
+    "timeto": {
+      "7621": 0.2,
+      "7623": 0.2,
+      "7624": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      196,
+      529,
+      206,
+      539
+    ],
+    "tags": [
+      "creature:greater kappa",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      85004
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23034,
+    "title": [
+      "[Second Floor, West Hallway]"
+    ],
+    "description": [
+      "A duo of portraits flank the sides of a feather-carved door, the paintings choked by a tangle of ivy vines creeping from tall pewter urns set beneath each rectangular frame.  An ebonwood cabinet stands flush against the emerald-colored wall, filled with a variety of curiosities contained beneath the thick panes of cloudy glass, their surfaces covered in vein-like fractures.  Perched upon the container is a tiny stuffed wren, its lifeless eyes angled down at the torn pashmina rug."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23015": "go door",
+      "23031": "east"
+    },
+    "timeto": {
+      "23015": 0.2,
+      "23031": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084046
+    ]
+  }
+}

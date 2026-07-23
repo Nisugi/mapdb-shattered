@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20284,
+    "title": [
+      "[Some Wear Over The Rainbow]"
+    ],
+    "description": [
+      "The area is decorated with deep reds, vivid oranges, and bright yellows.  Standing on either side of the exit are some varied wooden mannequins of varying shape and sizes, while a gold coin-carved table sits in the far corner.  Leading further into the wagon's compartments is a green paint-chipped archway."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20282": "out",
+      "20285": "go archway"
+    },
+    "timeto": {
+      "20282": 0.2,
+      "20285": 0.2
+    }
+  }
+}

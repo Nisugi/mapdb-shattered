@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 8309,
+    "title": [
+      "[Lower Trollfang, Hut]"
+    ],
+    "description": [
+      "The interior of this hut is sparsely furnished, aside from the usual tools and items required for day-to-day survival.  A dented bronze cauldron sits in an ash-filled depression in the middle of the floor, with a rough hole in the thatched roof directly above it.  The walls are decorated with charcoal renderings of a primitive yet awe-inspiring nature."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8308": "out"
+    },
+    "timeto": {
+      "8308": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      12011
+    ]
+  }
+}

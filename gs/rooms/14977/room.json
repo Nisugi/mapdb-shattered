@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 14977,
+    "title": [
+      "[Ravenswood, Winding Path]"
+    ],
+    "description": [
+      "Several ancient grey stones rest beneath the trees, half-buried by the shifting ground over the centuries.  On closer examination, they appear to be grave-markers, though any inscriptions have long since been worn away.  The path continues along the iron fence to the northeast, and a narrow trail leads into a dark glade to the east.  A small clearing lies to the south."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14976": "northwest",
+      "14978": "east",
+      "14979": "northeast"
+    },
+    "timeto": {
+      "14976": 0.2,
+      "14978": 0.2,
+      "14979": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      949,
+      247,
+      967,
+      266
+    ],
+    "tags": [
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      701209
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22995,
+    "title": [
+      "[Gleyminn Anni River, Pillars]"
+    ],
+    "description": [
+      "A smattering of bright purple loosestrife blooms beneath a magnificent canopy of darkened verdure.  Visible beyond the eastern shore, a ring of stone pillars, some leaning, others fallen, submit to the ravages of time.  A network of platforms and ladders have been built around the trunks of soaring trees, spiraling up and away out of sight."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "wayto": {
+      "22994": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "22996": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22994": 3.2,
+      "22996": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1601,
+      491,
+      1623,
+      512
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083426
+    ]
+  }
+}

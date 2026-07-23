@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4554,
+    "title": [
+      "[Dark Shaft]"
+    ],
+    "description": [
+      "This section of the mine is carefully braced, leading you to believe this area was either used for storage or heavier traffic.  Several large enclosures along the shaft confirm your suspicions."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "4547": "east",
+      "4555": "south",
+      "4556": "west"
+    },
+    "timeto": {
+      "4547": 0.2,
+      "4555": 0.2,
+      "4556": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1064,
+      540,
+      1074,
+      550
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389006
+    ]
+  }
+}

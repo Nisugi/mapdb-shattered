@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21700,
+    "title": [
+      "[Molskroen Hall, Star Alcove]"
+    ],
+    "description": [
+      "Built at the junction where two hallways meet, the alcove is devoid of windows and swathed in midnight blue drapes that originate in a central ring anchored from the ceiling.  Frosted globes bind the silky fabric in place at the seam where the ceiling and wall meet, the combination of their soft glow and dark material creating a quiet, cozy space.  Small and large oversized floor cushions encircle a low table whose lacquered surface glistens in the ambient light."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21699": "west",
+      "21701": "south"
+    },
+    "timeto": {
+      "21699": 0.2,
+      "21701": 0.2
+    },
+    "uid": [
+      7118503
+    ]
+  }
+}

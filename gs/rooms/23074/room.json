@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23074,
+    "title": [
+      "[Moorlyn Cottage, Dining Room]"
+    ],
+    "description": [
+      "The bright white light of a low-hanging chandelier is muted some by its etched and frosted globes, the whole assemblage hanging low over a squared oak dining table.  While the glass-fronted cupboards that line the room display a collection of fine silver and porcelain, the table itself is unset, and is covered with a pile of papers and ledgers.  A swinging door leads elsewhere, a pair of glass double doors lead outside into a courtyard, and a narrow archway leads into the entryway of the cottage."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "23072": "go archway",
+      "23511": "go swinging door",
+      "23512": "go glass doors"
+    },
+    "timeto": {
+      "23072": 0.2,
+      "23511": 0.2,
+      "23512": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084243
+    ]
+  }
+}

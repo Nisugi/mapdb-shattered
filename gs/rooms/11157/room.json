@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 11157,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The cool, damp air makes you shiver, as the ruined walkway bends northwest, away from the castle.  The overgrown hedges have gone completely wild, nearly blocking the path and choking a few stunted trees.  To the northwest, through the shreds of mist, you get a glimpse of an old stone building that appears to be in fair shape, all things considered.",
+      "The cool, damp air makes you shiver, as the ruined walkway bends northwest, away from the castle.  The overgrown hedges have gone completely wild, nearly blocking the path.  To the northwest, through the shreds of mist, you get a glimpse of an old stone building that appears to be in fair shape, all things considered."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11156": "east",
+      "11158": "northwest"
+    },
+    "timeto": {
+      "11156": 0.2,
+      "11158": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      968,
+      770,
+      978,
+      780
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton"
+    ],
+    "uid": [
+      2102020
+    ]
+  }
+}

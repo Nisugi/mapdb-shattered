@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19770,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "Rows of closed nondescript doors line the corridor, with the notable exception of a prominent mithglin-inlaid door adorned with a wreath of acantha.  Ivory-toned walls wonderfully compliment the vivid runners on the smooth marble floor, accentuating the beauty of the floral motif."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19758": "southwest",
+      "19767": "east",
+      "19771": "go door"
+    },
+    "timeto": {
+      "19758": 0.2,
+      "19767": 0.2,
+      "19771": 0.2
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22870,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "The ruts of a wagon track lead eastward, and rows of shadeless candles burn with bright amber-red flames to either side, lighting the way forward.  Dancing fitfully with the passing of even the slightest breeze, the candle flames offer something of a darker countenance to this part of the orchard, with the shadows beneath the fruit-laden tree limbs deeper and more animated as the ambient light flickers."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22869": "west",
+      "22871": "east"
+    },
+    "timeto": {
+      "22869": 0.2,
+      "22871": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      447,
+      150,
+      467,
+      171
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083163
+    ]
+  }
+}

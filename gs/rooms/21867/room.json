@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21867,
+    "title": [
+      "[Eastern Harbor, Pelican Lane]"
+    ],
+    "description": [
+      "Flowing between two cottages, the entrance to a small alley is framed by tall lampposts dangling glass and brass lanterns.  Soft music and cheery laughter trickles into the street, which is lined with cobbled stones of brilliant white.  Standing opposite the alley, a small white-columned store has an elegant sign positioned above its entry that is painted with a bright blue pelican."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21848": "east",
+      "21858": "west",
+      "21868": "go store",
+      "21869": "go alley"
+    },
+    "timeto": {
+      "21848": 0.2,
+      "21858": 0.2,
+      "21868": 0.2,
+      "21869": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3891,
+      1745,
+      3923,
+      1772
+    ],
+    "uid": [
+      3223009
+    ]
+  }
+}

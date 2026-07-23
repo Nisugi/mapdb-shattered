@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 330,
+    "title": [
+      "[Wehnimer's, River Ramble]"
+    ],
+    "description": [
+      "Several wooden planks form shaky makeshift bridges over gaps in the path where it has collapsed into the swirling river currents.  A sturdy length of timber shores up the rear wall of the building to the east, staving off its imminent slide down the riverbank along with the remaining sections of the crumbling walkway."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "329": "south",
+      "331": "north",
+      "8906": "go cottage"
+    },
+    "timeto": {
+      "329": 0.2,
+      "331": 0.2,
+      "8906": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1272,
+      526,
+      1308,
+      562
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana leaf",
+      "ayana root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7101
+    ]
+  }
+}

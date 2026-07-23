@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20029,
+    "title": [
+      "[Sew Lovely]"
+    ],
+    "description": [
+      "Tiny pinpoints of pale blue light twinkle throughout the thatched roof, casting sparkling illumination across the interior.  Moving shadows created from hanging paper lanterns flit here and there, dancing and swaying subtly from the breeze coming through the archway entrance.  A trio of mannequins are nestled to one side of a beaded curtain and a small display case occupies the opposite wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20004": "go archway",
+      "20030": "go curtain"
+    },
+    "timeto": {
+      "20004": 0.2,
+      "20030": 0.2
+    }
+  }
+}

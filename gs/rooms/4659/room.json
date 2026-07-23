@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 4659,
+    "title": [
+      "[Cysaegir, Gorge Switchback]"
+    ],
+    "description": [
+      "A slight mist fills the air here and is accompanied by the rushing sound of the nearby waterfall.  The rough bark on the tree log cross-section steps provides sturdy footing for any that try to navigate the narrow, switchbacking mountain trail.  Trees, grass, and other lush flora glisten and thrive in the gentle dampness here, nearly obscuring an overgrown path that leads down to the bottom of the gorge."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the village of Cysaegir",
+    "wayto": {
+      "4657": "go path",
+      "4684": "climb steps"
+    },
+    "timeto": {
+      "4657": 0.2,
+      "4684": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      145,
+      593,
+      169,
+      616
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "wild pink geranium",
+      "wild sage",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      14050029
+    ]
+  }
+}

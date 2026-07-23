@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21188,
+    "title": [
+      "[Reim Settlement, Dungeon]"
+    ],
+    "description": [
+      "The dungeon slopes down and the path splits in two directions, one leading to a cell door, while the other leads further into darkness.  A streak of blackened fluid can be seen along both paths, and an eerie, incessant, tapping noise fills the hallway.  A narrow skylight is carved into the roof casting a spotlight on the intersection of the two paths."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21187": "east",
+      "21189": "go door",
+      "21190": "west"
+    },
+    "timeto": {
+      "21187": 0.2,
+      "21189": 0.2,
+      "21190": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      175,
+      669,
+      187,
+      684
+    ],
+    "tags": [
+      "rogue guild administrator"
+    ]
+  }
+}

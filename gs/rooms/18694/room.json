@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 18694,
+    "title": [
+      "[Cavern Home, Eating Area]"
+    ],
+    "description": [
+      "A single, wide wave of shiny metallic sheeting protrudes from each of the four walls.  Nowhere on any of the sheeting is there a flat surface, and even the edges are carefully rounded and fluted so as not to create any right angles.  Similar metallic tabletops, generally circular in design but quite warped, sit atop individual twisted poles.  Small metallic instruments, quite unlike anything seen in any Elanthian eating establishment, are strewn across the sheeting and tabletops."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, northwest"
+    ],
+    "wayto": {
+      "12977": ";e move 'southwest'; move 'southwest'; move 'southwest'",
+      "18693": "northeast"
+    },
+    "timeto": {
+      "12977": 0.6,
+      "18693": 0.2
+    },
+    "image": "otf-test.png",
+    "image_coords": [
+      101,
+      133,
+      111,
+      143
+    ]
+  }
+}

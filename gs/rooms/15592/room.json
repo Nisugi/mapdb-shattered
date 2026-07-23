@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 15592,
+    "title": [
+      "[East Woods, Tunnel]"
+    ],
+    "description": [
+      "A twisted tangle of roots has blocked any further excavation to the north, though fresh claw marks in the dirt between the roots indicate that burrowing efforts in that direction still continue.  The only exit is back to the southwest."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "wayto": {
+      "15579": "southwest"
+    },
+    "timeto": {
+      "15579": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1453,
+      674,
+      1463,
+      684
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 18230,
+    "title": [
+      "[Empath Guild, Hub]"
+    ],
+    "description": [
+      "Huge green hedges ring this large open area.  The hedges rise nearly fifteen feet and intertwine tightly, preventing passage through them.  At all eight points of the compass, however, openings wide enough to walk through appear in the hedges.  A torchlit marble fountain in the center of the area sprays a steady stream of water upward, falling back to cascade down several tiers to the large pool at the bottom.  Near the northeast corner, a glowing silver portal stands."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18224": "go portal",
+      "18239": "northwest",
+      "18254": "west",
+      "18962": "southwest",
+      "18966": "south",
+      "18968": "southeast",
+      "18970": "east",
+      "18972": "northeast",
+      "18979": "north"
+    },
+    "timeto": {
+      "18224": 0.2,
+      "18239": 0.2,
+      "18254": 0.2,
+      "18962": 0.2,
+      "18966": 0.2,
+      "18968": 0.2,
+      "18970": 0.2,
+      "18972": 0.2,
+      "18979": 0.2
+    },
+    "image": "wl-empath_guild-1305919234.png",
+    "image_coords": [
+      569,
+      443,
+      607,
+      481
+    ]
+  }
+}

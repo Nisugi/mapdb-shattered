@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 11619,
+    "title": [
+      "[Miasmal Forest, Old Road]"
+    ],
+    "description": [
+      "The road ends at a miasmal creek.  Below, visible through the fog, are the beams and crossties of an ancient, collapsed bridge.  A tree trunk, denuded of bark and branches, has been laid across the stream as a makeshift crossing.  Grass grows between the rutted tracks of the road leading east."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11618": "go trunk",
+      "11620": "northeast"
+    },
+    "timeto": {
+      "11618": 0.2,
+      "11620": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      662,
+      640,
+      672,
+      650
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003005
+    ]
+  }
+}

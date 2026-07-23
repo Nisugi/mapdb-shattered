@@ -1,0 +1,83 @@
+{
+  "room": {
+    "id": 5319,
+    "title": [
+      "[Deep Woods, Hillock]"
+    ],
+    "description": [
+      "The trees thin slightly to the west and southwest, giving glimpses of the valley opening beneath the small hill.  Mist swirls around you, crawling over the ground like a stalking cat following a mouse into the dell."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest"
+    ],
+    "location": "the deep woods",
+    "wayto": {
+      "5317": "east",
+      "5320": "southwest",
+      "5321": "north"
+    },
+    "timeto": {
+      "5317": 0.2,
+      "5320": 0.2,
+      "5321": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1035,
+      395,
+      1045,
+      405
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:vesperti",
+      "daggerstalk mushroom",
+      "dark pink rain lily",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "soft white mushroom",
+      "some brostheras grass",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      4007005
+    ]
+  }
+}

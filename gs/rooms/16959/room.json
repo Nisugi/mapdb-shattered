@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 16959,
+    "title": [
+      "[Wizard Guild, Library]"
+    ],
+    "description": [
+      "This long stretch of hall bears little more than three rows of towering bookshelves.  A number of staggered breaks in the expanse of book-laden shelves allows one the opportunity to move between rows, and occasionally a half-height bookshelf provides a potential place to rest some tomes.  Small globes of pale golden light hang from the ceiling at regular intervals, casting a soft but even glow throughout the hall."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "16934": ";e move 'east'; move 'south' while checkpaths('south')",
+      "16953": ";e move 'west'; move 'north' while checkpaths('north')",
+      "16955": ";e move 'west'; move 'south' while checkpaths('south')",
+      "16960": ";e move 'east'; move 'north' while checkpaths('north')"
+    },
+    "timeto": {
+      "16934": 0.6,
+      "16953": 0.6,
+      "16955": 0.6,
+      "16960": 0.6
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21177,
+    "title": [
+      "[Reim Castle, Royal Chambers]"
+    ],
+    "description": [
+      "Crescent-shaped walls bow outward into a small seating area.  Placed next to an arched window, some wooden chairs with silk-cushioned seats are arranged around a wooden table, its top a showpiece of marquetry craftsmanship.  A pair of ethereal lanterns strung high overhead fill the area with an eerie, bluish white light."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21175": "southwest",
+      "21179": "north"
+    },
+    "timeto": {
+      "21175": 0.2,
+      "21179": 0.2
+    }
+  }
+}

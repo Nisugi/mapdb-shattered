@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 14155,
+    "title": [
+      "[Fasthr's Lance, Crown]"
+    ],
+    "description": [
+      "Raised high above the green hillock that Fasthr's Lance occupies, the crenellated tower rooftop facilitates a panoramic view of Solhaven and Cairnfang Bay.  Incised shield patterns mark the top of each crenellation.  Striking yet higher, a dark ora lance hoisting a black ensign stitched with a snow-white shield proclaims the tower's allegiance."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the town of Solhaven",
+    "wayto": {
+      "5313": ";e fput 'unhide' if invisible?; 5.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Ruined Courtyard|Deep Woods, Overgrowth|Vornavis, Wooded Plains|Abandoned Village)/; if result == '[Deep Woods, Overgrowth]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "5403": ";e fput 'unhide' if invisible?; 5.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Ruined Courtyard|Deep Woods, Overgrowth|Vornavis, Wooded Plains|Abandoned Village)/; if result == '[Ruined Courtyard]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "9033": ";e fput 'unhide' if invisible?; 5.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Ruined Courtyard|Deep Woods, Overgrowth|Vornavis, Wooded Plains|Abandoned Village)/; if result == '[Vornavis, Wooded Plains]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "9347": ";e fput 'unhide' if invisible?; 5.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Ruined Courtyard|Deep Woods, Overgrowth|Vornavis, Wooded Plains|Abandoned Village)/; if result == '[Abandoned Village]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "13196": "climb stairwell"
+    },
+    "timeto": {
+      "5313": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "5403": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "9033": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "9347": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "13196": 0.2
+    },
+    "uid": [
+      4749706
+    ]
+  }
+}

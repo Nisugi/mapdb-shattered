@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21407,
+    "title": [
+      "[Abbey Choir Loft]"
+    ],
+    "description": [
+      "At the top of the stair, the thick beam balustrade, seamless as if hewn from a single tree, is supported by thick wooden columns carved with rose vines and snowflakes.  Three shallow risers stand beneath the traceried lancet window that runs the length of the loft."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21406": "go stair"
+    },
+    "timeto": {
+      "21406": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      829,
+      194,
+      885,
+      247
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4132045
+    ]
+  }
+}

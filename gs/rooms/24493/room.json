@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24493,
+    "title": [
+      "[Titan's Crown, Tempest Isle]"
+    ],
+    "description": [
+      "Some wild grasses have taken root here, but the ground is too sodden for any to thrive.  They droop under the weight of heavy rain and wilt without the nourishment of the absent sun.  Not far in front the large ring of obsidian spires at the center of the island, a hemisphere of dark blue zorchar on the ground is aligned with one of the columns."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24491": "go ring",
+      "24494": "east",
+      "24492": "north"
+    },
+    "timeto": {
+      "24491": 0.2,
+      "24494": 0.2,
+      "24492": 0.2
+    },
+    "uid": [
+      13150418
+    ]
+  }
+}

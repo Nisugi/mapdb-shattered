@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 9043,
+    "title": [
+      "[Vornavis, Wooded Plains]"
+    ],
+    "description": [
+      "Owls in unseen perches high in the trees hoot at travelers on the path who fumble along in the darkness.  Piles of fallen branches have been pushed to the sides of the path, indicating regular upkeep of the path.  The air here is still and hot, as if it had not been stirred by breeze in years."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "9042": "east",
+      "9044": "west"
+    },
+    "timeto": {
+      "9042": 0.2,
+      "9044": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      509,
+      88,
+      517,
+      96
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "bloodwood twig",
+      "broken twig",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "nightbloom blossom",
+      "slender twig",
+      "small wild rose",
+      "some tree bark",
+      "stick",
+      "sticks",
+      "tree bark",
+      "twisted twig"
+    ],
+    "uid": [
+      4212211
+    ]
+  }
+}

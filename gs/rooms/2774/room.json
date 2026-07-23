@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 2774,
+    "title": [
+      "[Pinefar Trading Post, Trail]"
+    ],
+    "description": [
+      "The lodge casts reflections across the drifts from candles in its many windows, lit against the gloom of the blowing wind and snow.  Boulders mark a path which turns and twists, following the foundation of the lodge then leading away into the forest of pines to the northwest.  A curious building stands against the north wall of the inn, its walls and ceiling fashioned of glass."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Pinefar Trading Post",
+    "wayto": {
+      "2773": "south",
+      "2776": "go door",
+      "15937": "go trail",
+      "15938": "go tent"
+    },
+    "timeto": {
+      "2773": 0.2,
+      "2776": 0.2,
+      "15937": 0.2,
+      "15938": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      323,
+      813,
+      343,
+      833
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "some arctic moss",
+      "some daggit root",
+      "some red lichen",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wingstem root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4564401
+    ]
+  }
+}

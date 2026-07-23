@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20653,
+    "title": [
+      "[The Best Tressed, Salon]"
+    ],
+    "description": [
+      "Lacquered floors of deep red mahogany and ruic parquetry fan outward from the entry banisters, the rich colors highlighted by simpler woodland tapestries hanging on the walls.  Positioned for browsing, a line of rounded glass displays and an elongated carved monir shelf boast a variegated plethora of ornately styled wigs and canisters."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20645": "north",
+      "20654": "go archway"
+    },
+    "timeto": {
+      "20645": 0.2,
+      "20654": 0.2
+    }
+  }
+}

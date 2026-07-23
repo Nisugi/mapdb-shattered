@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8850,
+    "title": [
+      "[Gnoll Street]"
+    ],
+    "description": [
+      "A larger-than-life carved wooden statue of a gnoll stands beside the dirt road, its colorful paint faded by the smoke and weather.  Long ruts made by countless passing wagon-wheels stripe the road, a few stray tufts of grass sprouting between them."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8831": "south",
+      "8849": "east"
+    },
+    "timeto": {
+      "8831": 0.2,
+      "8849": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      218,
+      758,
+      236,
+      776
+    ],
+    "uid": [
+      701365
+    ]
+  }
+}

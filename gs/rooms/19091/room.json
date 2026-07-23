@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19091,
+    "title": [
+      "[River Rovers Barge, Prow]"
+    ],
+    "description": [
+      "Barrels, casks, and crates are piled high on the modwir plank deck of this capacious barge.  The distinct scent of fresh fruit wafts in from the north, and the only conclusive path leading there is through the formidable maze of supplies.  The barge constantly sways in the river's ebb, gently bouncing against several of the rafts tethered to a series of linden beams along the bow."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19090": "go bridge",
+      "19094": "go tent",
+      "19096": "north"
+    },
+    "timeto": {
+      "19090": 0.2,
+      "19094": 0.2,
+      "19096": 0.2
+    }
+  }
+}

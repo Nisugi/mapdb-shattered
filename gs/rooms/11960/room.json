@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 11960,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "The trail is thin and weak, barely holding its own against the encroaching vegetation around it.  Inch by inch, the trail has slowly relinquished the small portions of the woods that it had managed to claim for its own."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11959": "south",
+      "11961": "northwest"
+    },
+    "timeto": {
+      "11959": 0.2,
+      "11961": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      143,
+      439,
+      153,
+      449
+    ],
+    "tags": [
+      "bloodwood twig",
+      "lady slipper blossom",
+      "some acantha leaf",
+      "some angelica root",
+      "some basal moss",
+      "some bolmara lichen",
+      "some calamia fruit",
+      "some haphip root",
+      "some torban leaf",
+      "sprig of mistletoe",
+      "tkaro root",
+      "wild chokecherry",
+      "wood violet"
+    ],
+    "uid": [
+      17002321
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5791,
+    "title": [
+      "[Zaerthu Tunnels, Cavern]"
+    ],
+    "description": [
+      "Luminous insects rise in clouds from a pit to your west, the living motes of light drifting in the air as if in an unseen tide.  Their feeble light glints off of the clusters of crystal formations along the cavern's walls, an eerily beautiful effect quite at odds with the charnel reek of the nearby pit.  A low stone wall surrounds the fissure."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Zaerthu Tunnels",
+    "wayto": {
+      "5790": "southeast",
+      "5792": "north"
+    },
+    "timeto": {
+      "5790": 0.2,
+      "5792": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      268,
+      811,
+      278,
+      821
+    ],
+    "tags": [
+      "murdroot",
+      "pothinir grass",
+      "some bur-clover root",
+      "some pothinir grass",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13009032
+    ]
+  }
+}

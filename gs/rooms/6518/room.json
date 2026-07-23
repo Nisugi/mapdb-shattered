@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 6518,
+    "title": [
+      "[Old Noralgar Road]"
+    ],
+    "description": [
+      "The prairie grass grows almost as tall as a halfling, and as the wind sends it swaying like waves, it produces a soft susurrus.  To the west, the double ruts of the road proceed toward the distant castle, glimpsed through gaps in the strange lake-fog that mantles the old fortress like a cloak."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6517": "west",
+      "6519": "southeast"
+    },
+    "timeto": {
+      "6517": 0.2,
+      "6519": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1135,
+      1052,
+      1145,
+      1062
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4286013
+    ]
+  }
+}

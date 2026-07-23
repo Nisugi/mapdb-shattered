@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20231,
+    "title": [
+      "[New Look, Eye Enhancements]"
+    ],
+    "description": [
+      "Lancets, needles, razors, and scalpels have been laid out in tidy arrays atop a narrow chest of drawers.  A solid oak chair fitted with many leather straps is pushed up against the flimsy wooden screen.  The sole nod to cleanliness appears to be a bowl of wine used to soak the instruments between uses."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20230": "go screen",
+      "20232": "west",
+      "20235": "east"
+    },
+    "timeto": {
+      "20230": 0.2,
+      "20232": 0.2,
+      "20235": 0.2
+    },
+    "uid": [
+      9006426
+    ]
+  }
+}

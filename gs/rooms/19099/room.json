@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19099,
+    "title": [
+      "[Brandusa's Raft, Deck]"
+    ],
+    "description": [
+      "High railings face each other across the broad expanse of the raft's teak floor, their spindled dividers riddled with braided yarn, odd trinkets, and scarves.  Bins, baskets, and saddlebags are arranged in ascending order by size along the edges of the space and are kept at a safe distance from the shielded wrought iron stove that is arranged at the heart of the raft.  A fringed off-white silk awning leads into a small shelter that is festooned with charms, while opposite rest the boarding planks that provide egress."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19096": "go planks",
+      "19102": "go awning"
+    },
+    "timeto": {
+      "19096": 0.2,
+      "19102": 0.2
+    }
+  }
+}

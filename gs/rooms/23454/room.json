@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23454,
+    "title": [
+      "[Sorcerer Guild, Cauldrons]"
+    ],
+    "description": [
+      "The low ceiling of this cavern is supported by a minor maze of sandstone columns, creating numerous alcoves where students of alchemy hunch over steaming cauldrons.  The irregular but insistent drip of water on stone from a far corner echoes with unusual clarity against the hard stone."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23441": "southeast",
+      "23455": "go cauldrons"
+    },
+    "timeto": {
+      "23441": 0.2,
+      "23455": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      486,
+      47,
+      524,
+      86
+    ],
+    "uid": [
+      667040
+    ]
+  }
+}

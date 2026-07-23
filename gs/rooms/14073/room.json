@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 14073,
+    "title": [
+      "[Castle Varunar, Stables]"
+    ],
+    "description": [
+      "Deep hoof prints left in the soft dirt give clues to the size of the animals once housed here.  A massive wooden training post sits anchored in the center of the room.  A worn circular path around the training post shows it had been in use for many years."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14065": "south",
+      "14074": "northwest",
+      "14075": "northeast"
+    },
+    "timeto": {
+      "14065": 0.2,
+      "14074": 0.2,
+      "14075": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      733,
+      128,
+      743,
+      138
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some angelica root",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750071
+    ]
+  }
+}

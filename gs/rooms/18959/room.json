@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18959,
+    "title": [
+      "[Corsair's Finest, Left Side]"
+    ],
+    "description": [
+      "Resting upon the ebonwood counter is an engraved oak crate, which has some writing on it.  A small shelf behind the counter exhibits a ship in a bottle.  A tall driftwood board props up a sailcloth awning, protecting the wares from the elements."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18946": "southeast",
+      "18960": "east"
+    },
+    "timeto": {
+      "18946": 0.2,
+      "18960": 0.2
+    }
+  }
+}

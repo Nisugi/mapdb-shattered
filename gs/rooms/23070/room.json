@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23070,
+    "title": [
+      "[Don't Bug Me!, Showroom]"
+    ],
+    "description": [
+      "Beyond the irregularly edged fissure that marks the entrance to this torch-lit space, the striated rock walls open up to reveal a modestly sized cave lined with iron shelving.  Moisture glistens off the walls and floor, dancing with scintillating sparkles as the reflected torchlight moves sinuously with the fluctuating passage of incoming air."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22834": "out",
+      "23510": "go crevice"
+    },
+    "timeto": {
+      "22834": 0.2,
+      "23510": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084201
+    ]
+  }
+}

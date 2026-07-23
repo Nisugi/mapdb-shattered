@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 22954,
+    "title": [
+      "[Graveyard Temporalis, Outer Rim]"
+    ],
+    "description": [
+      "The stone retaining wall is mounted atop with iron fencing, each post topped with an arrow-shaped tip.  Red-veined vines entangle the bars and creep down the wall to crawl along its edge, never straying too far into the grass."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22953": "west",
+      "22955": "east"
+    },
+    "timeto": {
+      "22953": 0.2,
+      "22955": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      658,
+      953,
+      677,
+      975
+    ],
+    "tags": [
+      "auroral starflowers",
+      "cerulean starflowers",
+      "gold-cored ruby starflowers",
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "red-black amaranth",
+      "saffron alpestris",
+      "sapphire blue rose",
+      "velvet martagon lily",
+      "velvety onyx rose",
+      "violet-tipped starflowers",
+      "wraith's hand dianthus"
+    ],
+    "uid": [
+      8083359
+    ]
+  }
+}

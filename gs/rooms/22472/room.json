@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22472,
+    "title": [
+      "[Locksmehr River, Muddy Track]"
+    ],
+    "description": [
+      "Tamped down from the steady passage of multiple feet, the nearby grass fronds that line the riverbank are splattered with mud and yet maintain their vibrant green hue.  Dormant torches are lashed to tall poles that jut out of the ground along a track that follows the river.  A gentle incline leads up the banks towards a sturdy dock."
+    ],
+    "paths": [
+      "Obvious paths: northeast, up"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22469": "up",
+      "22473": "northeast"
+    },
+    "timeto": {
+      "22469": 0.2,
+      "22473": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      120,
+      1103,
+      149,
+      1133
+    ],
+    "uid": [
+      8214731
+    ]
+  }
+}

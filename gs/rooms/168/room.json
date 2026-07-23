@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 168,
+    "title": [
+      "[Ta'Illistim, Kaerinar Wey]"
+    ],
+    "description": [
+      "The rear wall surrounding a nearby cottage lines the wey, the stonework tightly fitted and smoothed by the wear of the elements.  A small niche is recessed deeply in the wall."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "167": "south",
+      "169": "north"
+    },
+    "timeto": {
+      "167": 0.2,
+      "169": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      373,
+      725,
+      396,
+      746
+    ],
+    "uid": [
+      13100099
+    ]
+  }
+}

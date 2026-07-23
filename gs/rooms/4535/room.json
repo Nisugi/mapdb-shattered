@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 4535,
+    "title": [
+      "[A Dark Shaft]"
+    ],
+    "description": [
+      "Piles of dirt and debris fill this end of the shaft.  An odd sound echoes in from somewhere above and as you look up to find its source, you see a mottled clay ramp, covered with thousands of tiny wood chips."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "4536": "west",
+      "7325": "go ramp"
+    },
+    "timeto": {
+      "4536": 0.2,
+      "7325": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1329,
+      539,
+      1339,
+      549
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389027
+    ]
+  }
+}

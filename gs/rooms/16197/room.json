@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 16197,
+    "title": [
+      "[Beacon Hall, Office]"
+    ],
+    "description": [
+      "Crowded bookshelves line three of the walls.  From massive tomes to small pamphlets, each text competes for space in which to display its recognizable or not-so-recognizable title.  In one corner a carved teak chair sits behind a matching desk."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "16196": "go door"
+    },
+    "timeto": {
+      "16196": 0.2
+    }
+  }
+}

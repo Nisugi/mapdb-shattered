@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 1084,
+    "title": [
+      "[Dead Plateau]"
+    ],
+    "description": [
+      "Someone has etched something into the basalt rock.  A large, very distinct arrow points northward, and underneath a single word has been written.  A second arrow, somewhat less distinct and much smaller than the first, points toward the interior.  Whatever was written below it has been obliterated, although all around the arrow dance crudely drawn images of strange figures, six-armed animals and a single, huge gem."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1083": "north",
+      "1085": "south"
+    },
+    "timeto": {
+      "1083": 0.2,
+      "1085": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1368,
+      894,
+      1378,
+      904
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ironfern root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001028
+    ]
+  }
+}

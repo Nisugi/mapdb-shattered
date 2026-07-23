@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11208,
+    "title": [
+      "[Armory, Latrine]"
+    ],
+    "description": [
+      "This room holds a large tub and a row of four seats, all of which connect to the large sewage cavern below.  The roof here has been pulled completely down, which has done nothing to relieve the stench."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11207": "north"
+    },
+    "timeto": {
+      "11207": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      278,
+      233,
+      288,
+      243
+    ],
+    "tags": [
+      "creature:greater orc",
+      "creature:large ogre"
+    ],
+    "uid": [
+      2100116
+    ]
+  }
+}

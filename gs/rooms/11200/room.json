@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11200,
+    "title": [
+      "[Garrison, Hallway]"
+    ],
+    "description": [
+      "This part of the hallway is fairly clear of debris.  Apparently, much of the fighting went on elsewhere in the garrison.  Only one skeleton remains, though it is so mangled it is hard to tell if it is human."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "4277": "north",
+      "4664": "south",
+      "5036": "west",
+      "11196": "east"
+    },
+    "timeto": {
+      "4277": 0.2,
+      "4664": 0.2,
+      "5036": 0.2,
+      "11196": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      544,
+      111,
+      554,
+      121
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "no forageables"
+    ],
+    "uid": [
+      2100045
+    ]
+  }
+}

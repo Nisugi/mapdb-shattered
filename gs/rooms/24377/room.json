@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24377,
+    "title": [
+      "[Dragonspine, Mountainside]"
+    ],
+    "description": [
+      "A wide precipice on the side of a towering mountain is buffetted by howling gusts of wind and clouds of snow.  Hidden partially behind a large boulder are the top rungs of a sturdy iron ladder."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24376": "go ladder",
+      "24378": "east"
+    },
+    "timeto": {
+      "24376": 0.2,
+      "24378": 0.2
+    },
+    "uid": [
+      13018037
+    ]
+  }
+}

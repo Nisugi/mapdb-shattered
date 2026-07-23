@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 7158,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This part of the trail is steep and strewn with loose rocks and rubble.  As you stumble along, an occasional stone works loose and bounces down the path."
+    ],
+    "paths": [
+      "Obvious paths: southeast, down"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1281": "southeast",
+      "7159": "down"
+    },
+    "timeto": {
+      "1281": 0.2,
+      "7159": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      714,
+      429,
+      724,
+      439
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:cockatrice",
+      "creature:lesser orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some alder bark",
+      "some bolmara lichen",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16045
+    ]
+  }
+}

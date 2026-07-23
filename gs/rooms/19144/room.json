@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 19144,
+    "title": [
+      "[Lost In The Woods]"
+    ],
+    "description": [
+      "A grey squirrel rustles up in a tree, dropping acorns on to the forest floor.  Velvet-textured moss covers the base of the oak trees' trunks and across the bare spots of the ground.  Spots of sunlight wander across the fallen leaves as the gentle breeze above blows through the massive branches."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8431": ";e move checkpaths[rand(checkpaths.length)] until checkpaths('out')"
+    },
+    "timeto": {
+      "8431": 1.0
+    },
+    "tags": [
+      "no-auto-map"
+    ]
+  }
+}

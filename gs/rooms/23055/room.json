@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23055,
+    "title": [
+      "[Kreapy's Krawliez]"
+    ],
+    "description": [
+      "Pumpkin orange and sickly green light bathes the musty space in a lurid glow.  Stuffed with grotesque specimens, illumed preservative jars line the mildewed shelves spanning the back wall.  Water stagnates in the deep lines of a summoning circle gouged into the limestone floor before a swollen mangrove altar.  Fractured under the weight of the low, faulty ceiling, an ogee arch frames a dark opening, wispy cobwebs clinging to the corners."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22826": "out",
+      "23499": "go ogee arch"
+    },
+    "timeto": {
+      "22826": 0.2,
+      "23499": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084121
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 2571,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "This side of the mountain is covered with ice.  The ice field is almost big enough to be called a glacier, except that the conditions are all wrong for a glacier.  You suspect some sort of magic at work, and wonder at the wizard powerful enough to freeze half a mountain."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2570": "go glacier",
+      "2572": "southwest"
+    },
+    "timeto": {
+      "2570": 0.2,
+      "2572": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      667,
+      682,
+      677,
+      692
+    ],
+    "tags": [
+      "angelica root",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      35028
+    ]
+  }
+}

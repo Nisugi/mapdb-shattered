@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 638,
+    "title": [
+      "[Ta'Illistim, BriarStone Court]"
+    ],
+    "description": [
+      "The court is relatively quiet save for the patrons entering and exiting the shop on the corner.  Blue slate tiles cladding the low stone building's roof glimmer dully, seeming to nearly absorb the daylight.  A silver sign is posted on the shop's door."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "208": "east",
+      "637": "southwest",
+      "639": "go shop"
+    },
+    "timeto": {
+      "208": 0.2,
+      "637": 0.2,
+      "639": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      350,
+      404,
+      372,
+      426
+    ],
+    "tags": [
+      "node"
+    ],
+    "uid": [
+      13101025
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11186,
+    "title": [
+      "[Garrison, Latrine]"
+    ],
+    "description": [
+      "Unusually free of blood, the tiled walls are merely mildewed with time.  A small and rusty spring water tap and a few lidless commodes are reminders that this place once housed living beings.  Given the destruction just outside, this room is in surprisingly good shape."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Citadel",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "11185": "east"
+    },
+    "timeto": {
+      "11185": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      544,
+      302,
+      553,
+      310
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      2100029
+    ]
+  }
+}

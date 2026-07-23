@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16608,
+    "title": [
+      "[Arroke's General Store]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "16550": "west"
+    },
+    "timeto": {
+      "16550": 0.2
+    }
+  }
+}

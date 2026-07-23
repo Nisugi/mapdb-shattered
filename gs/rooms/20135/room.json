@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20135,
+    "title": [
+      "[Cor'rah, Breezeway]"
+    ],
+    "description": [
+      "The ever-present murmur of the river echoes here within the edge of the jungle walls, creating a slight relief from the stifling humidity as a cool night breeze penetrates the outer trees.  The dense canopy provided by the jungle rustles with activity as nocturnal creatures move about within the branches high overhead.  An occasional shaft of moonlight illuminates the surroundings, giving a glimpse of the inhabitants of the otherwise pitch-black environment."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, west"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20133": "west",
+      "20138": "southeast",
+      "20145": "east",
+      "20146": "north"
+    },
+    "timeto": {
+      "20133": 0.2,
+      "20138": 0.2,
+      "20145": 0.2,
+      "20146": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1480,
+      1240,
+      1500,
+      1259
+    ]
+  }
+}

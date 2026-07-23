@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19038,
+    "title": [
+      "[Cavernhold, Corridor]"
+    ],
+    "description": [
+      "This passage is short and narrow.  It is also lacking the growths of the strange fungus that you've noticed elsewhere making the tunnel quite dark.  Down the passage to the southwest, however, can be seen the dim light of another chamber."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19036": "northeast",
+      "19039": "southwest"
+    },
+    "timeto": {
+      "19036": 0.2,
+      "19039": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      482,
+      1154,
+      494,
+      1166
+    ]
+  }
+}

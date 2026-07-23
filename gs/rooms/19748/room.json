@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 19748,
+    "title": [
+      "[Zephyr Hall, Landing]"
+    ],
+    "description": [
+      "Dark red satinwood paneling covers the bottom half of the walls, while the top half is painted a pale cream hue.  Sconces of polished brass hang on the wall, and a hammered tin ceiling displays an elaborate scene of hunters cornering their quarry.  A long runner of animal hides pieced into a repeated compass rose pattern ends at each of the three doors opening off of the area, while the staircase is left bare for its craftsmanship to shine."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19744": "go staircase",
+      "19749": "go glass-paned door",
+      "19750": "go oak door",
+      "19751": "go brass-inset door"
+    },
+    "timeto": {
+      "19744": 0.2,
+      "19749": 0.2,
+      "19750": 0.2,
+      "19751": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1355,
+      900,
+      1477,
+      953
+    ],
+    "uid": [
+      4002119
+    ]
+  }
+}

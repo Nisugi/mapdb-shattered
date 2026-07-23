@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20706,
+    "title": [
+      "[Underground Temple, Darkness]"
+    ],
+    "description": [
+      "Crumbling statues and a lack of sufficient lighting make travel through the temple challenging.  Overhead, an enormous enormous sphere of polished grey moonstone, indicative of the moon of Lornon, hangs precariously on a single linked steel chain and spins erratically as currents of chilled air gust through this area of the temple."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, southeast"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20705": "northeast",
+      "20707": "southeast",
+      "20708": "east"
+    },
+    "timeto": {
+      "20705": 0.2,
+      "20707": 0.2,
+      "20708": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1313,
+      434,
+      1323,
+      444
+    ]
+  }
+}

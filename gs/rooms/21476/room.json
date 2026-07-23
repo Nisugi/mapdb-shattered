@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21476,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "The walls are close together, leaving only a narrow passage between their forbidding faces.  Rough stalagmites on the uneven ground make it even trickier to find your way.  The fungal glow adds an unearthly touch to the landscape."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "21473": "southeast",
+      "21477": "northwest"
+    },
+    "timeto": {
+      "21473": 0.2,
+      "21477": 0.2
+    }
+  }
+}

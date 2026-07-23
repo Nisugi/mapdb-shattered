@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 17747,
+    "title": [
+      "[Stronghold, Armory]"
+    ],
+    "description": [
+      "The armory is strewn with debris, huge pieces of stone littering the floor as if an explosion had occurred.  Dust covers everything in a thick mantle, only giving way to a thin path.  It winds between the heaps of rock like a meandering creek.  Across the walls stretches a panorama, faded with time and almost obscured in the gloom, but breathtaking, nonetheless."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3582": ";e unless (move 'go door'); echo 'Waiting for the door to open... '; waitfor 'You hear a soft click from the door and it suddenly flies open.'; move 'go door'; end"
+    },
+    "timeto": {
+      "3582": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      508,
+      383,
+      518,
+      393
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ]
+  }
+}

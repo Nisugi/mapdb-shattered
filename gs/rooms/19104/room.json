@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19104,
+    "title": [
+      "[River Rovers, Barrel Raft]"
+    ],
+    "description": [
+      "Wide planks of various lengths are lashed together, creating a mismatched platform supported by a group of empty barrels secured under each corner.  Braided sailcloth is tied to posts at each corner, enclosing sides of the raft.  Unstable, the craft sways back and forth, pulling at the ropes that tether it to a larger barge.  A long piece of netting stretches across the water connecting this craft to another vessel in the small flotilla."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19103": "go netting",
+      "19110": "go lean-to",
+      "19112": "go plank",
+      "19113": "go tent"
+    },
+    "timeto": {
+      "19103": 0.2,
+      "19110": 0.2,
+      "19112": 0.2,
+      "19113": 0.2
+    }
+  }
+}

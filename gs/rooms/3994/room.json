@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 3994,
+    "title": [
+      "[Griffin's Keen, Switchbacks]"
+    ],
+    "description": [
+      "Chunks of rock and ice have fallen away from the wall, leaving a gap in the trail.  Iced over pegs and broken scraps of rope show where someone had once constructed a bridge here--or had tried."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "wayto": {
+      "3989": "southwest",
+      "3995": "northwest"
+    },
+    "timeto": {
+      "3989": 0.2,
+      "3995": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      826,
+      276,
+      836,
+      286
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 646,
+    "title": [
+      "[Sylvarraend Road]"
+    ],
+    "description": [
+      "The road widens slightly, as trees begin to press closer to the edges of the cobblestones.  Twin grooves have been worn in the stones, evidence that wagons travel frequently on the road."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Sylvarraend Road",
+    "wayto": {
+      "645": "northwest",
+      "647": "south"
+    },
+    "timeto": {
+      "645": 0.2,
+      "647": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      222,
+      454,
+      232,
+      464
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13049002
+    ]
+  }
+}

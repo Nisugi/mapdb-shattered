@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8406,
+    "title": [
+      "[Thanatoph Bowels, North Lobe]"
+    ],
+    "description": [
+      "Dark shadows and cobwebs deepen the length of this corridor, with an odd displacement of cool air in spots, as though updrafts seep through the solid rock walls and flooring.  Dark glyphs blend in the dim lighting, making them difficult to discern.  A northeast branch leads gradually uphill towards a slightly brighter area."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8405": "southwest",
+      "8407": "northeast"
+    },
+    "timeto": {
+      "8405": 0.2,
+      "8407": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1230,
+      510,
+      1240,
+      520
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293017
+    ]
+  }
+}

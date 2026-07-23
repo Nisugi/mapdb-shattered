@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 2120,
+    "title": [
+      "[Teras Isle, Rocky Trail]"
+    ],
+    "description": [
+      "From here the trail leads down to the dwarven high road, or weaves through the stunted trees and rock outcroppings as it climbs the ridge to the north."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2114": "go trail",
+      "2121": "up"
+    },
+    "timeto": {
+      "2114": 0.2,
+      "2121": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1129,
+      703,
+      1139,
+      713
+    ],
+    "tags": [
+      "blue poppy",
+      "broken twig",
+      "golden poppy",
+      "heath aster",
+      "meta:mapcategory:Teras Isle",
+      "meta:mapname:Teras Isle - Eye of V'Tull",
+      "meta:mapshortname:Eye of V'Tull",
+      "moonlight cactus-bloom",
+      "pepperthorn root",
+      "pink poppy",
+      "purple poppy",
+      "red poppy",
+      "small wild rose",
+      "stalk of chicory",
+      "stalk of drakefern",
+      "white poppy",
+      "yellow poppy",
+      "yellow primrose"
+    ],
+    "uid": [
+      3050001
+    ]
+  }
+}

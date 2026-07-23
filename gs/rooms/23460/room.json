@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 23460,
+    "title": [
+      "[Sorcerer Guild, Tunnel Nexus]"
+    ],
+    "description": [
+      "Slivers of azurite crystal have been inlaid into a dizzying spiral pattern upon the cold stone floor.  The slightly arched ceiling has been carved with a swirling design that faintly resembles flowing runes.  Against the western wall, a set of onyx-inlaid doors are flanked by two recessed alcoves that house stairways leading to the lower level."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23459": "east",
+      "23461": "north",
+      "23462": "south",
+      "23463": "go doors",
+      "23470": "climb stairway"
+    },
+    "timeto": {
+      "23459": 0.2,
+      "23461": 0.2,
+      "23462": 0.2,
+      "23463": 0.2,
+      "23470": 0.2
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      762,
+      322,
+      801,
+      361
+    ],
+    "uid": [
+      668002
+    ]
+  }
+}

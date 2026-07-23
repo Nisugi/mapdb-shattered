@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20695,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "Mounted along the wall are the heads of various beasts, ogres, trolls and undead, each carefully preserved as a trophy with a bronze plaque below.  In the low light, each cast long shadows down the rough stone wall, their false glass eyes glinting."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20685": "south",
+      "20696": "northwest"
+    },
+    "timeto": {
+      "20685": 0.2,
+      "20696": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1645,
+      251,
+      1668,
+      277
+    ],
+    "uid": [
+      8213010
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23334,
+    "title": [
+      "[Timor's Storage, Secret Closet]"
+    ],
+    "description": [
+      "This tiny room is completely devoid of adornment.  In the floor is a square opening, through which a series of handholds can be seen.  A narrow passage leads out."
+    ],
+    "paths": [
+      "Obvious exits: down, out"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10954": "out",
+      "23333": "down"
+    },
+    "timeto": {
+      "10954": 0.2,
+      "23333": 0.2
+    },
+    "image": "rr-rogue_guild-1305438533.png",
+    "image_coords": [
+      22,
+      206,
+      45,
+      227
+    ],
+    "uid": [
+      263050
+    ]
+  }
+}

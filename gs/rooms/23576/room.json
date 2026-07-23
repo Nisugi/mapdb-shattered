@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23576,
+    "title": [
+      "[Endeltime Estates, Rusted Ends]"
+    ],
+    "description": [
+      "A single thatch-roofed cottage stands amongst the rubble of its neighbors, the other homes left in piles of stone and mortar.  The shattered windows house ceiling-high weeds, their rotting tops spilling down into the mud-covered ground."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23575": "west",
+      "23577": "east"
+    },
+    "timeto": {
+      "23575": 0.2,
+      "23577": 0.2
+    },
+    "uid": [
+      8086005
+    ]
+  }
+}

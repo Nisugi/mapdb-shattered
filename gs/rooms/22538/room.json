@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22538,
+    "title": [
+      "[West Docks, Sunstone Pier]"
+    ],
+    "description": [
+      "Dark glaes strengths the water-roughened dock structure and its five piers.  Tall support posts of saltstained teak rise from the waters below and are wrapped with thick coils of rope.  Each docking slip is equipped with several buoys and a thick cork bumper.  A glaes-edged sign strung between thick strands of hemp railing reads, \"West Docks, Sunstone Pier - Slips 11-15,\" and has been inlaid with a brightly colored volcano mosaic."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "22537": "west",
+      "22539": "east"
+    },
+    "timeto": {
+      "22537": 0.2,
+      "22539": 0.2
+    },
+    "uid": [
+      7123023
+    ]
+  }
+}

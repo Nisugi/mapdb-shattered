@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 6273,
+    "title": [
+      "[Kobold Village, King's Pantry]"
+    ],
+    "description": [
+      "The fishermen's bunks hang empty from the ceiling, their undersides now serving as shelves for the royal larder.  Piles of rotting fruits and meats line the jury-rigged storage areas and spill over onto the floor.  The menu boasts mainly garbage scraps and the place smells more like a compost heap than anything else."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6272": "out"
+    },
+    "timeto": {
+      "6272": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      101,
+      311,
+      111,
+      321
+    ],
+    "tags": [
+      "cave moss",
+      "creature:big ugly kobold",
+      "creature:kobold",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      373015
+    ]
+  }
+}

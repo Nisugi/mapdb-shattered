@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 18136,
+    "title": [
+      "[Ta'Illistim Keep, Cobalt Salon]"
+    ],
+    "description": [
+      "High above, the vaulted ceiling is a domed expanse of brilliant blue, a mosaic of millions upon millions of pieces of tiny glaes squares.  The tilework continues down the walls, stopping halfway to meet smoothed silvered stonework.  An immense ogee arch is flanked by two smaller doors.  Starlight streams through the well of a stone ramp.",
+      "High above, the vaulted ceiling is a domed expanse of brilliant blue, a mosaic of millions upon millions of pieces of tiny glaes squares.  The tilework continues down the walls, stopping halfway to meet smoothed silvered stonework.  An immense ogee arch is flanked by two smaller doors.  Daylight streams through the well of a stone ramp."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "623": "climb westerly staircase",
+      "742": "climb easterly staircase",
+      "18137": "go arch"
+    },
+    "timeto": {
+      "623": 0.2,
+      "742": 0.2,
+      "18137": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      544,
+      1050,
+      565,
+      1073
+    ],
+    "uid": [
+      13102001
+    ]
+  }
+}

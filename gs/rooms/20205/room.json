@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20205,
+    "title": [
+      "[Jungle Clearing]"
+    ],
+    "description": [
+      "Growing from the soft, moss-covered ground is an organized row of palm tree saplings, their broad palms woven tightly together to create a miniature shelter within the clearing.  Bright white stones marking the jungle's border branch off to the north and south, while a small path through the moss leads eastward towards the dock."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20203": "east",
+      "20204": "north",
+      "20206": "south"
+    },
+    "timeto": {
+      "20203": 0.2,
+      "20204": 0.2,
+      "20206": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1437,
+      2403,
+      1455,
+      2423
+    ]
+  }
+}

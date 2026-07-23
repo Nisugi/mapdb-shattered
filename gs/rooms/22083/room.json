@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22083,
+    "title": [
+      "[Eldurhaart, Approach]"
+    ],
+    "description": [
+      "A crushed stone path leads toward a wide clearing in the wood, where a village with high walls of raw timber sits along the shore of a vast frozen lake.  The way is lined with tall, spindly humanoid shapes woven from bark, feathers, and bits of clacking bone.  The ominous constructs stare down with empty eyes of jewel and stone from either side of the path."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22018": "southwest",
+      "22084": "east"
+    },
+    "timeto": {
+      "22018": 0.2,
+      "22084": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1184,
+      840,
+      1200,
+      855
+    ],
+    "uid": [
+      7503128
+    ]
+  }
+}

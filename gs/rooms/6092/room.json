@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 6092,
+    "title": [
+      "[Barefoot Hill, Abandoned Field]"
+    ],
+    "description": [
+      "A large patch of wheat grows throughout the area.  Some of the wheat appears to be matted.  The flattened vegetation seems to follow some sort trail leading toward a towering dirt mound."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "wayto": {
+      "6093": "southeast"
+    },
+    "timeto": {
+      "6093": 0.2
+    },
+    "image": "en-fearling-1264234799.png",
+    "image_coords": [
+      697,
+      977,
+      707,
+      987
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove"
+    ]
+  }
+}

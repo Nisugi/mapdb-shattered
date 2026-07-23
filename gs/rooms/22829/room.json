@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22829,
+    "title": [
+      "[Vigil's End, Armistice Avenue]"
+    ],
+    "description": [
+      "Towering over the broad pathway, an umbrageous oak sunders the cobblestones with eruptions of knotted roots.  A slatted ramp winds around the tree, its handrails ensnared in curling, wayward tendrils of spined vines strangling the enormous trunk.  Trimmed to boxy shapes, blossomed azalea bushes edge the residences lining the road.  Vibrantly painted wood shields trim the wraparound porch of a turreted brick house overlooking the blushed, floriated canopy to the south."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22828": "west",
+      "22830": "east",
+      "23138": "go ramp"
+    },
+    "timeto": {
+      "22828": 0.2,
+      "22830": 0.2,
+      "23138": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1167,
+      411,
+      1187,
+      431
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083101
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 698,
+    "title": [
+      "[Ta'Illistim, Sylvar Wey]"
+    ],
+    "description": [
+      "A stately mansion stands far back from the intersecting streets, its yard immaculately landscaped and surrounded by a low-stacked stone fence.  Sweetly fragrant honeysuckle vines grow along the fence at regular intervals, their tiny yellow blooms nodding in the night's breeze.",
+      "A stately mansion stands far back from the intersecting streets, its yard immaculately landscaped and surrounded by a low-stacked stone fence.  Sweetly fragrant honeysuckle vines grow along the fence at regular intervals, their tiny yellow blooms nodding in the day's breeze."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "697": "west",
+      "699": "north",
+      "705": "south"
+    },
+    "timeto": {
+      "697": 0.2,
+      "699": 0.2,
+      "705": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1115,
+      334,
+      1137,
+      354
+    ],
+    "uid": [
+      13100058
+    ]
+  }
+}

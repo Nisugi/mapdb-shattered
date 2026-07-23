@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11933,
+    "title": [
+      "[Old Ta'Faendryl, East Woods]"
+    ],
+    "description": [
+      "The trees line both sides of the path, arching together to form a leafy green canopy overhead.  Moss and ferns, sheltered from the full strength of the sun, carpet the area beneath the trees."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11930": "west",
+      "11934": "east"
+    },
+    "timeto": {
+      "11930": 0.2,
+      "11934": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1296,
+      657,
+      1306,
+      667
+    ],
+    "uid": [
+      17002214
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 1807,
+    "title": [
+      "[Wraithenmist, Misty Trail]"
+    ],
+    "description": [
+      "The trail threads its way through the thickening forest, barely visible in the eerie light filtering through the mist.  Droplets of condensation fall to the ground with a soft *plop*, their incessant noise the only sound to be heard."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1806": "northeast",
+      "1808": "southwest"
+    },
+    "timeto": {
+      "1806": 0.2,
+      "1808": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      491,
+      264,
+      499,
+      272
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some brostheras grass",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13027037
+    ]
+  }
+}

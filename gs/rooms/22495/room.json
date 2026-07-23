@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22495,
+    "title": [
+      "[Caligae of the Colossus, Bow]"
+    ],
+    "description": [
+      "Sprawling across the icy oak decking, a gold and crimson-striped tent occupies the bow and utilizes two wrought iron hooks in place of stakes, the metal covered in a frosty sheen.  The consistent sound of hammering filters from between the canvas sheets, muffled by the snow.  Just beyond the peak of the tent, a stony arm rises into the air and is holding aloft a copper lantern."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22491": "northwest",
+      "22497": "go tent",
+      "22501": "northeast"
+    },
+    "timeto": {
+      "22491": 0.2,
+      "22497": 0.2,
+      "22501": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      300,
+      941,
+      329,
+      972
+    ],
+    "uid": [
+      8214710
+    ]
+  }
+}

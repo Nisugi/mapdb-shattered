@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19112,
+    "title": [
+      "[A Well-Maintained Raft]"
+    ],
+    "description": [
+      "Precisely spaced floating barrels form a neat square around the raft and are tethered to the base by lengths of gnarled hemp rope.  The planks of the raft are a collection of different types of wood in many different colors that gleam from the effort of constant maintenance and attention.  At each corner, a severed chicken foot dangles just above the level of the water."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19104": "go plank",
+      "19114": "go netting"
+    },
+    "timeto": {
+      "19104": 0.2,
+      "19114": 0.2
+    }
+  }
+}

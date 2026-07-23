@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 10083,
+    "title": [
+      "[Sylvarraend Road]"
+    ],
+    "description": [
+      "Sparse trees dot the hillside, like tall sentinels gathered about the encroaching underbrush.  The area here is teeming with wildlife, yet they remain unseen in your direct vision.  Just when you think you've spotted one, looking directly at it reveals nothing but moving brush."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Sylvarraend Road",
+    "wayto": {
+      "672": "northwest",
+      "10084": "southeast"
+    },
+    "timeto": {
+      "672": 0.2,
+      "10084": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      663,
+      824,
+      673,
+      834
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13049029
+    ]
+  }
+}

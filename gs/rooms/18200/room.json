@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18200,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "A stiff breeze surges about you, swirling from every direction.  You can feel the undeniable presence of essence flowing along with the wind intertwined in a dance of commanding power.  Standing like a presiding presence over the powerful gusts, a statue of Koar dominates."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "18199": "east",
+      "18201": "west"
+    },
+    "timeto": {
+      "18199": 0.2,
+      "18201": 0.2
+    },
+    "uid": [
+      312013
+    ]
+  }
+}

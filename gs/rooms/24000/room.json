@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24000,
+    "title": [
+      "[The Flying Squirrel, Bow]"
+    ],
+    "description": [
+      "Wide planks of pitch-covered larch stretch from a companionway to the ornately carved figurehead gracing the bowsprit.  A large coil of tarred hemp rope lies at the base of a thick mast that rises twenty feet in the air.  A crow's nest is perched at the very top of the mast and has a commanding view of the sun glinting off the waves.  An ironwood gangway is positioned between a gap in the low railing."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23980": "go gangway",
+      "24001": "go companionway",
+      "24003": "down"
+    },
+    "timeto": {
+      "23980": 0.2,
+      "24001": 0.2,
+      "24003": 0.2
+    },
+    "uid": [
+      7134151
+    ]
+  }
+}

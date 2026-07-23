@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22860,
+    "title": [
+      "[Fate's Holding, Wooded Arch]"
+    ],
+    "description": [
+      "Half in shadow and half in twilight, the packed dirt pathway transitions from dense forestry to a rolling grassland of mixed tufts of wood melick and ryegrass.  Towering spruces, one upon either side of the pathway, arc towards the sky, their upper reaches crossing at some point to create a natural archway.  A series of carved warding stones with faces stare into the wood, their amber eyes sporadically flashing."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22859": "east",
+      "22861": "west"
+    },
+    "timeto": {
+      "22859": 0.2,
+      "22861": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      435,
+      872,
+      457,
+      893
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083132
+    ]
+  }
+}

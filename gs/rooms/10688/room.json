@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 10688,
+    "title": [
+      "[Catacomb, Ossuary]"
+    ],
+    "description": [
+      "Bones.  Stacks and stacks of bones.  Each stack appears to contain the bones of entire skeletons of similar size and race.  Other than two flickering wall sconces, all that can be found here is an uncountable number of bones."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "10687": "east"
+    },
+    "timeto": {
+      "10687": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      723,
+      522,
+      734,
+      533
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14008081
+    ]
+  }
+}

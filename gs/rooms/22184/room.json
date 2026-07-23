@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22184,
+    "title": [
+      "[Widow's Beach, Palm's Inlet]"
+    ],
+    "description": [
+      "Small inlets of crystal blue water run inland along carved troughs, vanishing into the tropical foliage, and pieces of driftwood pepper the white sands closest to the shore.  A lush green coconut palm arches over the beach until it is almost touching the water, anchored solidly by its thick, shaggy trunk."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22172": "south",
+      "22185": "west"
+    },
+    "timeto": {
+      "22172": 0.2,
+      "22185": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      240,
+      680,
+      272,
+      709
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138003
+    ]
+  }
+}

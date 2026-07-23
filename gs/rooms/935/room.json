@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 935,
+    "title": [
+      "[Whistler's Pass, Tunnel]"
+    ],
+    "description": [
+      "A dull thunder emanates from the walls of the dark tunnel, its source originating from beneath the dirt-strewn floor.  The low, muffled sound of rushing water, perhaps from an underground river, vibrates through the stone, engulfing the passage in an audible hum."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "934": "northeast",
+      "936": "south"
+    },
+    "timeto": {
+      "934": 0.2,
+      "936": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      345,
+      771,
+      355,
+      781
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "white hook mushroom",
+      "wingstem root"
+    ],
+    "uid": [
+      13015038
+    ]
+  }
+}

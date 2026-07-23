@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 6123,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "The trees and foliage are becoming sparser, their roots finding it difficult to gain purchase in the mountainside as the soil gives way to rockier terrain.  The dark adit of a cave can be seen just up the side of the slope."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6122": "northeast",
+      "6124": "southwest",
+      "8601": "go adit"
+    },
+    "timeto": {
+      "6122": 0.2,
+      "6124": 0.2,
+      "8601": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1510,
+      226,
+      1546,
+      262
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495005
+    ]
+  }
+}

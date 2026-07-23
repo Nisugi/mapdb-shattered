@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20978,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Bordered to the southwest by a small watercourse, this manicured lawn contains a small area with wooden poles and bars for stretching muscles.  An octagonal structure stands at the end of a small walkway, the rampart wall rising behind it.  The names of heroes continue in columns behind the structure on the polished basalt."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20977": "southwest",
+      "20979": "go walkway",
+      "20980": "north"
+    },
+    "timeto": {
+      "20977": 0.2,
+      "20979": 0.2,
+      "20980": 0.2
+    }
+  }
+}

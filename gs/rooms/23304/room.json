@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 23304,
+    "title": [
+      "[Mistydeep, Sorcerer's Isle]"
+    ],
+    "description": [
+      "An unruly flock of birds circles the center of this island where a soaring keep protrudes from the tree line.  Seemingly chiseled from a columnar rock formation, the solitary tower is actually formed of precisely-cut stone blocks set by masterful hands.  Half a dozen windowed turrets and several open landings emerge from the tower's smooth walls below an onion-domed peak.  Heedless of the obelisk, the river continues its inexorable journey south and east, swirling lazily round the island's graveled shore."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "19893": "climb shore",
+      "23302": "swim northwest",
+      "23305": "swim southwest",
+      "23306": "swim south",
+      "23307": "swim southeast",
+      "23318": "swim down"
+    },
+    "timeto": {
+      "19893": 0.2,
+      "23302": 0.2,
+      "23305": 0.2,
+      "23306": 0.2,
+      "23307": 0.2,
+      "23318": 0.5
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1240,
+      806,
+      1266,
+      833
+    ],
+    "tags": [
+      "some aloeas stem",
+      "some orchil lichen"
+    ],
+    "uid": [
+      14117017
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18224,
+    "title": [
+      "[Courtyard]"
+    ],
+    "description": [
+      "A tall, yellow brick wall totally encloses this grassy area.  The expanse of wall is only interrupted by a pair of open gates.  A neatly cropped, dark green privet hedge rises about five feet, following the wall around its entirety, above which evenly spaced torches burn to brightly illuminate the area.  Centered in the lawn is a glowing silver portal."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "382": "go gates",
+      "18230": "go portal",
+      "18235": "go chairs"
+    },
+    "timeto": {
+      "382": 0.2,
+      "18230": 0.2,
+      "18235": 0.2
+    },
+    "image": "wl-empath_guild-1305919234.png",
+    "image_coords": [
+      972,
+      340,
+      1027,
+      394
+    ]
+  }
+}

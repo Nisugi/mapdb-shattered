@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 7189,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "The trail wraps around the flat western edge of the mound.  To the northwest, a cluster of monumental stone ruins draws your attention.  Deep ruts in the paths from heavy objects being dragged or scraped along the ground seem to lead towards the dolmens."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7186": "east",
+      "7190": "northwest"
+    },
+    "timeto": {
+      "7186": 0.2,
+      "7190": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      342,
+      481,
+      352,
+      491
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:hobgoblin",
+      "creature:lesser mummy",
+      "creature:phantom",
+      "creature:revanent",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18021
+    ]
+  }
+}

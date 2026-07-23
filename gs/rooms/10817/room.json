@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10817,
+    "title": [
+      "[Gyldemar Road]"
+    ],
+    "description": [
+      "Although the forest is visible on the horizon to the south, there is no way of getting there across the treacherous swamp in between.  Slowly the swamp seems to be reclaiming the cobblestone road, leaving less than half the cobblestones even visible in this area.  To the west the black water has completely covered the roadway, and to the east the roadway dips and jogs, fighting to stay above the sinking terrain."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Gyldemar Road",
+    "wayto": {
+      "10818": "east",
+      "10821": ";e resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; if (haste = Spell[535]) and haste.known? and haste.affordable? and not haste.active?; haste.cast; end; empty_hands; move 'go water'; waitrt?"
+    },
+    "timeto": {
+      "10818": 0.2,
+      "10821": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      861,
+      658,
+      871,
+      668
+    ],
+    "tags": [
+      "daggerstalk mushroom",
+      "some bur-clover root",
+      "some wingstem root"
+    ],
+    "uid": [
+      13032043
+    ]
+  }
+}

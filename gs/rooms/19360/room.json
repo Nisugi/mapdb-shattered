@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19360,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "A dense ground cover of saw palmetto makes for difficult navigation of the faint pathway leading east to west.  Sharp spines protrude from elongated petioles that support the silvery green, fan-shaped leaves.  A brave soul has attempted to make the site more welcoming by staking brightly colored posts, each topped with a grinning gargoyle finial, among the shrubs."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19267": "west",
+      "19361": "go ornate wagon",
+      "19362": "go austere wagon",
+      "19363": "go tent",
+      "19366": "east"
+    },
+    "timeto": {
+      "19267": 0.2,
+      "19361": 0.2,
+      "19362": 0.2,
+      "19363": 0.2,
+      "19366": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      703,
+      96,
+      739,
+      131
+    ]
+  }
+}

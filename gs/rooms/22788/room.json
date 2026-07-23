@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 22788,
+    "title": [
+      "[Moorlyn]"
+    ],
+    "description": [
+      "Winding as aimlessly as the river once did, paths overgrown with tall verdant marshgrass split off from the main artery toward multiple residences, each decorated with iron lanterns that creak noisily in the warm, light breeze.  Large patches of soggy ground begin to cluster together, some forming shallow pools along the wandering trail."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22786": "northwest",
+      "22797": "southeast",
+      "23072": "go small cottage",
+      "23549": "go wooden cabin"
+    },
+    "timeto": {
+      "22786": 0.2,
+      "22797": 0.2,
+      "23072": 0.2,
+      "23549": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1188,
+      671,
+      1209,
+      693
+    ],
+    "tags": [
+      "amber-hued mushroom",
+      "auroral starflowers",
+      "cerulean starflowers",
+      "dark cyan mistbloom",
+      "deep plum direbloom",
+      "fairy's skirt mushroom",
+      "gold-cored ruby starflowers",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "misty pink dreamphlox",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "pearly green vine",
+      "pink and violet mushroom",
+      "rainbow-striped mushroom",
+      "red pincushion moss",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "spectral violet dreamphlox",
+      "tangerine mushroom",
+      "teal pincushion moss",
+      "turquoise vine",
+      "violet-tipped starflowers",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083060
+    ]
+  }
+}

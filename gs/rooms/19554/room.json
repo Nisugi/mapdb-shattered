@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19554,
+    "title": [
+      "[Albatross, Paddlewheel]"
+    ],
+    "description": [
+      "Sunlight glistens upon the water that drips off the giant propelling mechanism.  A small housing encircles the paddlewheel -- the area filled with the timber that the riverboat uses for fuel.  Adorned on each paddle are golden sheets of metal in the shape of feathers.  Iron rings are bolted to the water-damaged decking, with one particular ring that is slightly misshapen."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19553": "out"
+    },
+    "timeto": {
+      "19553": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      351,
+      161,
+      370,
+      181
+    ]
+  }
+}

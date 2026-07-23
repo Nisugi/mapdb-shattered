@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23580,
+    "title": [
+      "[Endeltime Estates, Rusted Ends]"
+    ],
+    "description": [
+      "The last vestiges of a dwindling fire sits between a pair of tall crumbling buildings, the dying coals giving off the occasional spark that is instantly drowned out by the encroaching darkness.  The faint cries of an unknown mammal echo off the stone walls, drowned out by the hissing of the subsiding fire."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23579": "west",
+      "23581": "east"
+    },
+    "timeto": {
+      "23579": 0.2,
+      "23581": 0.2
+    },
+    "uid": [
+      8086009
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 225,
+    "title": [
+      "[Wehnimer's, North Ring Rd.]"
+    ],
+    "description": [
+      "The road turns gradually at this point as it forms the northwest corner of the city.  The main path curves along the north and west walls, and another leads south between the buildings.  The massive oak and modwir logs of the city palisade tower overhead."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "224": "east",
+      "226": "south",
+      "294": "southwest",
+      "8613": "go wagon"
+    },
+    "timeto": {
+      "224": 0.2,
+      "226": 0.2,
+      "294": 0.2,
+      "8613": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      197,
+      175,
+      233,
+      211
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7002
+    ]
+  }
+}

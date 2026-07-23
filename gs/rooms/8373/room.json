@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8373,
+    "title": [
+      "[Stronghold, Walk of the Shaman]"
+    ],
+    "description": [
+      "The coiled passageway culminates in a vast chamber, its farthest corners hidden in darkness and clouds of dust.  Flickers of static electricity light the clouds from within, sending arcane reflections arcing across the towering walls.  Overhead, a monstrous ring of stone hangs in the center of the chamber, its source of support invisible.  It hovers over a matching ring carved into the rock floor."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "8372": "down",
+      "8374": ";e wedge_list = { 'northern' => 'a large thick torus surrounded by nine tiny circles', 'eastern' => 'two crossed upside-down hammers circumscribed by a rounded arc', 'western' => 'a jagged triangular arch bisected by a vertical line', 'southern' => 'three pairs of obliquely intersecting parallel lines' }; wedge_list.each_pair { |direction,position|; loop {; wedge_look = dothis \"look #{direction} wedge\", /^The stone ring's #{direction} wedge is currently pointed at a sigil of (three pairs of obliquely intersecting parallel lines|two crossed upside-down hammers circumscribed by a rounded arc|a jagged triangular arch bisected by a vertical line|a large thick torus surrounded by nine tiny circles)\\./; if wedge_look =~ /#{position}/; break; else; dothis 'turn ring', /^With .*? effort, you manage to turn the stone ring\\.$/; end; }; dothis \"push #{direction} wedge\", /^You clamber up a conveniently placed natural pillar of rock, bringing the wedge just barely within grasp\\.  Reaching up, you push firmly on #{direction} wedge and it noisily grinds into its \"down\" position on the stone ring\\.$|^You can't push that any further\\.$/; }"
+    },
+    "timeto": {
+      "8372": 0.2,
+      "8374": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      740,
+      250,
+      750,
+      260
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ],
+    "uid": [
+      4292042
+    ]
+  }
+}

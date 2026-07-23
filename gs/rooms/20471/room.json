@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20471,
+    "title": [
+      "[Caligos Isle, Upper Berm]"
+    ],
+    "description": [
+      "Cresting the slope of the berm, and at the farthest point from the waterline, hardy tufts of beach grass poke up through the dark sand, preventing storms and high winds from eroding the narrow shelf.  Close by, a bumbling aelotoi tourist mills about on a raised log platform loosely bound together by strands of torn, dirty cloth."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20470": "down"
+    },
+    "timeto": {
+      "20470": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      545,
+      353,
+      556,
+      366
+    ]
+  }
+}

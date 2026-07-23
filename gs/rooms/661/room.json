@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 661,
+    "title": [
+      "[Sylvarraend Road]"
+    ],
+    "description": [
+      "A small wash crosses the road here, currently dry.  The years of seasonal change, with the evident rains and infrequent flooding, have made the stones of the road extremely smooth and nearly white from abrasion.  The road dips slightly at the wash, only to slope steadily upward on either side."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Sylvarraend Road",
+    "wayto": {
+      "660": "west",
+      "662": "east"
+    },
+    "timeto": {
+      "660": 0.2,
+      "662": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      486,
+      647,
+      496,
+      657
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13049017
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7360,
+    "title": [
+      "[Shadow Plain, Black Hills]"
+    ],
+    "description": [
+      "Hoofprints are the only mark on this particular hill.  The wind blows across the summit of the hill, kicking the dust over the edge and then up into the sky in the shape of a flowing horsetail."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7352": "northwest",
+      "7355": "east",
+      "7361": "southeast"
+    },
+    "timeto": {
+      "7352": 0.2,
+      "7355": 0.2,
+      "7361": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1279,
+      942,
+      1289,
+      952
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "bloodthorn stem",
+      "creature:night mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2160009
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21108,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "A massive mechanical golem sits half-buried beneath a sinkhole of crimson-stained sand, its joints bleeding a thick oily substance that pools around its patinaed body.  Clenched firmly between its riveted hands are a pair of avian skeletons, each one caged within the golem's heavy metal fingers."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21107": "west",
+      "21109": "east"
+    },
+    "timeto": {
+      "21107": 0.2,
+      "21109": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      175,
+      836,
+      187,
+      848
+    ]
+  }
+}

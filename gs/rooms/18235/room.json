@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18235,
+    "title": [
+      "[Guild Master Laurel's Area]"
+    ],
+    "description": [
+      "The grass in this area is heavily trod and has a few patches missing.  A round wooden table seems to be the focus point of several wooden chairs, and a canvas covering has been stretched between four poles to both shade the area from the sun and protect it from rain.  A single freestanding torch placed a bit out from the overhang provides ample light."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18224": "out"
+    },
+    "timeto": {
+      "18224": 0.2
+    },
+    "image": "wl-empath_guild-1305919234.png",
+    "image_coords": [
+      971,
+      226,
+      1028,
+      284
+    ],
+    "tags": [
+      "empath alchemy guildmaster"
+    ]
+  }
+}

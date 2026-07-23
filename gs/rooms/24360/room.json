@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24360,
+    "title": [
+      "[A Dark Tunnel]"
+    ],
+    "description": [
+      "A crumbling torch, affixed to the wall with iron clamps and burning with a strange white flame, illuminates the initial steps of a very steep staircase, unevenly cut from the rough stone of the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24364": "go staircase",
+      "24359": "south"
+    },
+    "timeto": {
+      "24364": 0.2,
+      "24359": 0.2
+    },
+    "uid": [
+      13018023
+    ]
+  }
+}

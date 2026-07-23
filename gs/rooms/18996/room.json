@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18996,
+    "title": [
+      "[Cavernhold, Damp Passage]"
+    ],
+    "description": [
+      "This narrow passage is damp and smells of fungus."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18995": "northwest",
+      "19047": "southeast"
+    },
+    "timeto": {
+      "18995": 0.2,
+      "19047": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      358,
+      939,
+      369,
+      950
+    ]
+  }
+}

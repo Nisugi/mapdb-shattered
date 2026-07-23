@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3442,
+    "title": [
+      "[Icemule, Bootlegger's Alley]"
+    ],
+    "description": [
+      "Snow accumulates against the South Wall, which leans over the alley and casts a long shadow over its stores.  An empty cask abandoned at the side of the alley, its staves kicked in by some tremendous force, spreads a faint odor of hops over the cobblestones.",
+      "Snow accumulates against the South Wall, casting a gloomy dark shadow over the alley and its stores.  At the side of the alley lies an empty cask, its staves kicked in by some tremendous force.  A faint odor of hops rises from the cobblestones beneath your feet."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3441": "east",
+      "3443": "west"
+    },
+    "timeto": {
+      "3441": 0.2,
+      "3443": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      174,
+      1399,
+      192,
+      1417
+    ],
+    "uid": [
+      735026
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 11433,
+    "title": [
+      "[Tempest River, North Fork]"
+    ],
+    "description": [
+      "A floating dock on the south bank creates a peaceful eddy between the river current pushing from the west and the current from the waves of Maelstrom Bay to the west.  Despite the sunlight winking on the small whitecaps, the sandy bottom of the river is visible.  High cliffs line the far bank.  The river widens to the west as it moves into the mouth of Maelstrom Bay.  To the east the current is too powerful and swift to swim against.  The dock leads to the veranda of the Stone Eye Inn.",
+      "A floating dock on the south bank creates a peaceful eddy between the river current pushing from the west and the current from the waves of Maelstrom Bay to the west.  The silky moonlight penetrates clear to the sandy bottom of the river.  High cliffs line the far bank.  The river widens to the west as it moves into the mouth of Maelstrom Bay.  To the east the current is too powerful and swift to swim against.  The dock leads to the veranda of the Stone Eye Inn."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11432": ";e move 'climb dock'\nfill_hands",
+      "11435": ";e if checkspell(112) then move 'west' else move 'swim west' end; waitrt?"
+    },
+    "timeto": {
+      "11432": 0.2,
+      "11435": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      837,
+      1341,
+      847,
+      1351
+    ],
+    "tags": [
+      "meta:mapcategory:River's Rest",
+      "meta:mapname:River's Rest - Maelstrom Bay",
+      "meta:mapshortname:Maelstrom Bay",
+      "no forageables"
+    ],
+    "uid": [
+      304010
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 9291,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "There is a small bit of sludgy water pouring out of one of the many small pipes.  It has collected into a dark slimy looking pool here, with a small trickle of filth oozing on down the tunnel.  There is just enough room to pick your way around it as you continue on deeper into the earth."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "wayto": {
+      "3958": "northeast",
+      "3961": "southwest"
+    },
+    "timeto": {
+      "3958": 0.2,
+      "3961": 0.2
+    }
+  }
+}

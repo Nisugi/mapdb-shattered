@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20287,
+    "title": [
+      "[Caligos Isle, Eastern Slope]"
+    ],
+    "description": [
+      "Aqueous rivulets of dark indigo sand seep down through tiny fractures in the rocky face of the high cliffs, as though the mountain is crying thick, purple-tinted tears.  Each oozing ribbon of silt joins with the others where the slippery path levels out, forming a wet mire of boot-sucking sludge.",
+      "Aqueous rivulets of dark indigo sand seep down through tiny fractures in the rocky face of the high cliffs, as though the mountain is crying thick, purple-tinted tears.  Each oozing ribbon of silt joins with the others where the slippery path levels out, forming a wet mire of boot-sucking sludge.  Choosing a safe foothold in the enveloping darkness becomes a trecherous task not suited to the faint-hearted."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20282": "south",
+      "20288": "go fissure",
+      "20289": "go wagon",
+      "20292": "north"
+    },
+    "timeto": {
+      "20282": 0.2,
+      "20288": 0.2,
+      "20289": 0.2,
+      "20292": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      424,
+      535,
+      436,
+      547
+    ]
+  }
+}

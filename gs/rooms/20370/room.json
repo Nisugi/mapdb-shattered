@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20370,
+    "title": [
+      "[Caligos Peak, Ravaged Entry]"
+    ],
+    "description": [
+      "Curving sharply away from the edge, the path suddenly opens up to a small landing that is blasted smooth by some elemental force.  Deeply stained marks trace their forgotten history along the granite, while pebbles clatter along the even floor before being hurled through the air by the raging winds.  Indigo and silver mist dominates the area and seems to emanate from within a ravaged stone entry."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20369": "down"
+    },
+    "timeto": {
+      "20369": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      333,
+      445,
+      346,
+      457
+    ]
+  }
+}

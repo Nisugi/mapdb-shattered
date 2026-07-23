@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16747,
+    "title": [
+      "[Aradhul Road, Rocky Trail]"
+    ],
+    "description": [
+      "A sheer cliff effectively terminates the trail to the south, with the top branches of an oak below protruding above the drop off.  Twisted bits of rusted metal lie discarded at the edge, a support frame for a lift system, if the decaying strands of rope and chunks of pulleys are any indication.  Far off, a dark ribbon of water cuts across the landscape, where the fortress of Ta'Vaalor can be seen.  The trail leads northerly, away from the cliff's edge and toward a rocky rise far in the distance."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16746": "northeast",
+      "16748": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'climb oak'; waitrt?"
+    },
+    "timeto": {
+      "16746": 0.2,
+      "16748": 10.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      651,
+      807,
+      677,
+      832
+    ],
+    "tags": [
+      "pepperthorn root"
+    ]
+  }
+}

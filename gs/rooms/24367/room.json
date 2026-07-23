@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24367,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "The staircase ends abruptly in a large, round room that is freezing cold.  Torches clamped to the walls burn with odd blue flames, highlighting rusty shackles that are attached to the rough walls.  One set of shackles still holds a pitiful skeleton covered in scraps of tattered cloth.  A pointed archway in the wall leads out."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Talon Isle",
+    "wayto": {
+      "24368": "go archway",
+      "24366": "down"
+    },
+    "timeto": {
+      "24368": 0.2,
+      "24366": 0.2
+    },
+    "uid": [
+      13018027
+    ]
+  }
+}

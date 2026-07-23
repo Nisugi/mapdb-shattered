@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21191,
+    "title": [
+      "[Reim Settlement, Prison Cell]"
+    ],
+    "description": [
+      "A large iron door is swung open into the hallway outside the cell, while the cramped quarters beyond offer little comfort.  A light trickle of water fills the sunken floor of the cell, and a quiet sucking noise can be heard where the water exits on the far side.  A pair of skeletons lay face down in the shallow waters on the floor, their hands clasped even in death."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21190": "out"
+    },
+    "timeto": {
+      "21190": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      142,
+      703,
+      155,
+      717
+    ]
+  }
+}

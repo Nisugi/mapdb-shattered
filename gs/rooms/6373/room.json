@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 6373,
+    "title": [
+      "[Lysierian Hills, Rocky Trail]"
+    ],
+    "description": [
+      "The trail follows the contours of the low peaks of the foothills.  You are forced to take great care selecting your footing because of loose rocks and uneven ground.  One bad step could send you tumbling down a slope strewn with sharp, jagged rocks."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "5407": "east",
+      "6372": "southwest"
+    },
+    "timeto": {
+      "5407": 0.2,
+      "6372": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      277,
+      272,
+      287,
+      282
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      92020
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21856,
+    "title": [
+      "[Eastern Harbor, Sea Turtle Lane]"
+    ],
+    "description": [
+      "Surrounded by flowering trees, the teak and cedar villa sprawls across a petal-strewn lawn along the northern edge of the street.  Glassless windows provide a view of the cobalt blue walls of the interior, while the exterior is marked by an elegant painted sign and an arched entry that exudes a welcoming atmosphere.  Golden sunlight illuminates the tangled clusters of the surrounding foliage that partially obscures a vast marble castle, which provides a pleasant contrast to the bright white of the cobblestoned street."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21853": "east",
+      "21857": "go villa",
+      "21858": "southeast"
+    },
+    "timeto": {
+      "21853": 0.2,
+      "21857": 0.2,
+      "21858": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3616,
+      1607,
+      3643,
+      1630
+    ],
+    "uid": [
+      3223007
+    ]
+  }
+}

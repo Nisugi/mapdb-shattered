@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 1620,
+    "title": [
+      "[Gorget Trails, Overhang]"
+    ],
+    "description": [
+      "The cliff face leans out over the path, as though peering down at the forest far below.  Where the trail meets the rock wall, there are several small holes, probably home to some sort of burrowing mouse."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "1619": "north",
+      "1621": "southeast"
+    },
+    "timeto": {
+      "1619": 0.2,
+      "1621": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      583,
+      871,
+      593,
+      881
+    ],
+    "tags": [
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "cactus flower",
+      "elderberries",
+      "moonlight cactus-bloom",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sticks",
+      "tree bark",
+      "white lily",
+      "wild pink geranium",
+      "wild sage",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13301218
+    ]
+  }
+}

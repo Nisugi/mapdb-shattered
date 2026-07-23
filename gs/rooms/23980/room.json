@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 23980,
+    "title": [
+      "[Flotilla, Sea Kobold's Folly]"
+    ],
+    "description": [
+      "A kobold and squirrel statue rests next to an ironwood gangway leading to the bow of the Flying Squirrel, and several crates marked \"Grog\" are stacked on the other side.  Sunlight glints off the waves below.  Numerous ships crowd some of the docking berths while others are repurposed as defense bays, lined with cannons and large barrels stained with pitch.  The bow of a river boat is securely affixed to the flotilla."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23981": "northeast",
+      "24000": "go gangway"
+    },
+    "timeto": {
+      "23981": 0.2,
+      "24000": 0.2
+    },
+    "uid": [
+      7134056
+    ]
+  }
+}

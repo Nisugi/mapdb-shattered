@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 2789,
+    "title": [
+      "[Pinefar, Second Floor Hallway]"
+    ],
+    "description": [
+      "The hall is quiet, allowing a distant susurrus of wind in the pines outside to intrude, sighing like the sound of a restless ocean.  Doorways stand to the right and to the left, on either side of the passageway, framed in fine oak and decorated with carving in the pine needle pattern exhibited by the hall's rug.  Finely worked iron candlestick holders hang on the walls, providing a golden light that glistens in reflection on the hall's polished wood."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Pinefar Trading Post",
+    "wayto": {
+      "2788": "south",
+      "2790": "north"
+    },
+    "timeto": {
+      "2788": 0.2,
+      "2790": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      212,
+      845,
+      222,
+      855
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4564202
+    ]
+  }
+}

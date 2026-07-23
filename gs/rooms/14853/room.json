@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14853,
+    "title": [
+      "[Halcyon Hills, Meadow's Edge]"
+    ],
+    "description": [
+      "An imposing double row of poplars line a moonlit lane that materializes out of grassy meadows like the beginning of a sweeping line of charcoal in an artist's sketch.  Just at the lane's birth stands a statue.  Depicting a doe, the sculpture lifts its head as though just surprised at something carried on the breeze, the animal's elegant form limed in the soft moonlight.",
+      "An imposing double row of poplars line a subtle lane that materializes out of grassy meadows like the beginning of a sweeping line of charcoal in an artist's sketch.  Just at the lane's birth stands a statue.  Depicting a doe, the sculpture lifts its head as though just surprised at something carried on the breeze, the animal's eyes large and imminently expressive."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14852": "west",
+      "14854": "go steps",
+      "14855": "southeast"
+    },
+    "timeto": {
+      "14852": 0.2,
+      "14854": 0.2,
+      "14855": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      316,
+      341,
+      387,
+      387
+    ],
+    "uid": [
+      101025
+    ]
+  }
+}

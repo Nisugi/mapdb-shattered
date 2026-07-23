@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24120,
+    "title": [
+      "[Skin Deep, Cheeks and Lips]"
+    ],
+    "description": [
+      "Separated by a silk screen offering a modicum of privacy, a pair of rosewood vanity tables sit along the northern wall.  Plush, velvet-cushioned benches are arranged in front of each table facing a row of beveled glass mirrors, their reflection capturing a series of display cases on the opposite wall.  A shop attendant mills about, offering facecloths and color advice to patrons."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24098": "out",
+      "24121": "west"
+    },
+    "timeto": {
+      "24098": 0.2,
+      "24121": 0.2
+    },
+    "uid": [
+      7110395
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22120,
+    "title": [
+      "[Angargreft, Hanging Gardens]"
+    ],
+    "description": [
+      "Entire spans of the terrace have collapsed into the floors below, leaving only a fragile pathway to cling to the side of the great monument.  Cold, hard earth awaits at the end of a deadly drop to the ground below.  The treacherous thread bends toward the northwest, where immense stairs ascend to the zenith."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22116": "south",
+      "22121": "northwest"
+    },
+    "timeto": {
+      "22116": 0.2,
+      "22121": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      942,
+      108,
+      956,
+      122
+    ],
+    "uid": [
+      7503475
+    ]
+  }
+}

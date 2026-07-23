@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23100,
+    "title": [
+      "[Filigree and Whorls]"
+    ],
+    "description": [
+      "Paint splatters the walls, ceiling, and floors of the small shop, though surprisingly leaves the furnishings untouched.  Picture frames decorate the splattered walls, each supporting blank canvases that are almost too bright for the space.  Lanterns hang over a long wooden counter where wrought iron hooks keep various masks on display."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22766": "out"
+    },
+    "timeto": {
+      "22766": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084433
+    ]
+  }
+}

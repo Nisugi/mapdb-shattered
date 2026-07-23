@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 9381,
+    "title": [
+      "[Trading Post, Upstairs Hallway]"
+    ],
+    "description": [
+      "A faded, fraying carpet pads the center of the floor in this hall.  Oil lamps hang at odd intervals on the walls, providing patchy, flickering light."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "9378": "climb staircase",
+      "9382": "go ash door",
+      "9383": "go modwir door",
+      "9384": "north"
+    },
+    "timeto": {
+      "9378": 0.2,
+      "9382": 0.2,
+      "9383": 0.2,
+      "9384": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      2120106
+    ]
+  }
+}

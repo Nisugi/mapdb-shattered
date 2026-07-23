@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 10488,
+    "title": [
+      "[Yander's Farm, Barn]"
+    ],
+    "description": [
+      "Wheat fields, their golden tassels waving gently in the soft wind, spread out to the northwest.  To the southwest, rows of turnip plants extend their green shoots toward the sunlight, and near the turnip patch two fenced pens sit with open gates.  Directly eastward, the wide, sturdy side of a well-built barn rises into the air.  Weeds cluster against the barn's side and spread out toward the fields, though foot traffic has cleared the weeds from paths in four directions."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "location": "Yander's Farm",
+    "wayto": {
+      "6013": "southeast",
+      "6024": "northwest",
+      "6026": "southwest",
+      "10489": "northeast"
+    },
+    "timeto": {
+      "6013": 0.2,
+      "6024": 0.2,
+      "6026": 0.2,
+      "10489": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      671,
+      427,
+      681,
+      437
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14005011
+    ]
+  }
+}

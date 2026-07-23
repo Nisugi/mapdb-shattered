@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 7547,
+    "title": [
+      "[Catacombs, Dark Cavern]"
+    ],
+    "description": [
+      "The thick limestone columns are spaced widely apart here forming a clearing in the forest of stone.  Rivulets of water run down the walls of the cavern to gather in large puddles where the walls meet the floor.  A dark passage opens to the north and continues out of sight."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest, west"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7545": "southwest",
+      "7546": "west",
+      "7548": "north"
+    },
+    "timeto": {
+      "7545": 0.2,
+      "7546": 0.2,
+      "7548": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      394,
+      1070,
+      404,
+      1080
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:relnak",
+      "creature:thyril",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      490003
+    ]
+  }
+}

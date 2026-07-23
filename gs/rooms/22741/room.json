@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22741,
+    "title": [
+      "[Sewers, Portal to Freedom]"
+    ],
+    "description": [
+      "Terminating to the northwest in a round grate, the sewer is fashioned of cobblestones and wrought iron.  Bright sunlight illuminates the passage and the scent of sea salt fills the air."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22740": "southeast"
+    },
+    "timeto": {
+      "22740": 0.2
+    },
+    "uid": [
+      265425
+    ]
+  }
+}

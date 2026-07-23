@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 10539,
+    "title": [
+      "[The Toadwort, Blackened Morass]"
+    ],
+    "description": [
+      "Disfigured lasimor trees have coiled and twisted themselves together and a thick tangle of dark grey roots protrude from the ground, which is covered with dark roiling mud from the overflowing bourn.  Small hillocks provide just a touch of solid ground and offer some relief from treading through the thick mud.  Littering the ground are small rocks and stones that, combined with fallen branches and mud, make this a hazardous area for walking."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Toadwort",
+    "wayto": {
+      "10533": "south",
+      "10536": "northeast",
+      "10540": "go trail"
+    },
+    "timeto": {
+      "10533": 0.2,
+      "10536": 0.2,
+      "10540": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      329,
+      1458,
+      340,
+      1468
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "lady slipper blossom",
+      "mistweed",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "some calamia fruit",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom",
+      "wood violet"
+    ],
+    "uid": [
+      14007036
+    ]
+  }
+}

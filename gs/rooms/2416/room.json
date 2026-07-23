@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2416,
+    "title": [
+      "[Commerce Burrow, Elven Alley]"
+    ],
+    "description": [
+      "Twisting and turning between weathered buildings of stone and wood, the alley slopes steeply downward.  Shadows dance along the high walls and across the packed earth road."
+    ],
+    "paths": [
+      "Obvious paths: north, down"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2415": "north",
+      "2417": "go shop",
+      "2418": "down"
+    },
+    "timeto": {
+      "2415": 0.2,
+      "2417": 0.2,
+      "2418": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      759,
+      1232,
+      795,
+      1268
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042322
+    ]
+  }
+}

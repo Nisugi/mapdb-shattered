@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 13350,
+    "title": [
+      "[Arboretum]"
+    ],
+    "description": [
+      "A well dressed but well armed guard stands before a pair of elegant wooden doors, one trimmed in gold and the other colorfully painted.  He bears a friendly expression on his face, but his eyes remain vigilant and alert.  A gleaming silver sign hangs between the doors.",
+      "A well dressed but well armed guard stands before a pair of elegant wooden doors, one trimmed in gold and the other colorfully painted.  She appears to be relatively amiable, but her eyes remain vigilant and alert.  A gleaming silver sign hangs between the doors."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "709": "out",
+      "17837": "go gold door"
+    },
+    "timeto": {
+      "709": 0.2,
+      "17837": ";e Char.prof == 'Rogue' ? 0.2 : nil"
+    },
+    "image": "en-Illistim_rogue_guild-1267238976.jpg",
+    "image_coords": [
+      349,
+      382,
+      387,
+      420
+    ],
+    "tags": [
+      "restricted:17837:prof:Rogue",
+      "rogue guild",
+      "silver-cost:30934:250"
+    ],
+    "uid": [
+      266001
+    ]
+  }
+}

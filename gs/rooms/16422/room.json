@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16422,
+    "title": [
+      "[Firefly Villa, Garden]"
+    ],
+    "description": [
+      "Thick foliage blankets the area and nearly eclipses the enormous earthen planters that are attached to the thick brick wall by sturdy wrought iron hangers and anchors.  Dog roses, varying in color from bright pink to soft white, perfume the air as they bloom within the verdant cluster."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "wayto": {
+      "12322": "east",
+      "12335": "west",
+      "16415": "south"
+    },
+    "timeto": {
+      "12322": 0.2,
+      "12335": 0.2,
+      "16415": 0.2
+    }
+  }
+}

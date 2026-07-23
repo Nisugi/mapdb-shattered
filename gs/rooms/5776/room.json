@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 5776,
+    "title": [
+      "[Mraent Cavern, Granite Tunnel]"
+    ],
+    "description": [
+      "A light mist fills the air here, where the tunnel begins to approach the second quarry.  The rushing sound of falling water makes it difficult to hear anything else."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "the Mraent Caverns",
+    "wayto": {
+      "5774": "east",
+      "5777": "north",
+      "5778": "west"
+    },
+    "timeto": {
+      "5774": 0.2,
+      "5777": 0.2,
+      "5778": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      331,
+      177,
+      341,
+      187
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "glowing toadstool",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13008025
+    ]
+  }
+}

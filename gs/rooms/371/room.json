@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 371,
+    "title": [
+      "[East Row, Fel Road]"
+    ],
+    "description": [
+      "Squat fel trees are disbursed evenly throughout the area, planted deliberately to the sides of the white stone-lined roadway.  Far to the east, the growth of trees becomes more densely packed."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west",
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "369": "east",
+      "370": "west"
+    },
+    "timeto": {
+      "369": 0.2,
+      "370": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1396,
+      198,
+      1406,
+      208
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731008
+    ]
+  }
+}

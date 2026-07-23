@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 17090,
+    "title": [
+      "[Winking Owl Table]"
+    ],
+    "description": [
+      "The table is lit by a pair of candles, placed in cylinders of hammered tin.  Each cylinder has the outline of an owl punched into the tin with an awl.  As the candle flickers, the patterns twinkle and wink at you."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3424": "out"
+    },
+    "timeto": {
+      "3424": 0.2
+    }
+  }
+}

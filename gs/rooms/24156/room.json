@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24156,
+    "title": [
+      "[Liabo, Vallis Cognitum]"
+    ],
+    "description": [
+      "Whorls of purple and fuchsia invade the light of the red dome above, the glow bright enough to eclipse the area in its pulsating light.  High above, the source of the alien lights are twin nebulas that rise upon the northern horizon of Liabo and are encircled by seven brightly gleaming stars.  Nearer at hand, the terrain is smoothed by bright golden tiles that lead to a sunken crater ring encircled by red glass."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the surface of Liabo",
+    "wayto": {
+      "24155": "south",
+      "24157": "west"
+    },
+    "timeto": {
+      "24155": 0.2,
+      "24157": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1649,
+      1101,
+      1662,
+      1114
+    ],
+    "uid": [
+      7111003
+    ]
+  }
+}

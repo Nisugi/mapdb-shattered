@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23112,
+    "title": [
+      "[Cloaked Eclipse, Kaleidoscope]"
+    ],
+    "description": [
+      "Cheerfully painted forest and meadow scenes cover the walls, each image lush with florals and greenery and tiny fawns cavorting with butterflies.  Numerous kaleidoscopes of lyshaelyn butterflies on sunshine yellow ribbons twine about a series of copper hooks, and an ebon marble mannequin sits in a jadewood-carved corner bower.  Glittering in the ambient light, a prismatic velvet curtain leads deeper within the shop."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23111": "east"
+    },
+    "timeto": {
+      "23111": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084510
+    ]
+  }
+}

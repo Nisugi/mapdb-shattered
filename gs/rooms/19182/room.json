@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19182,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Wagons of many colors and descriptions have dropped their traces here in the wheel-rutted mud beside the main pathway.  Some boast fine wood paneling and massive iron banded wheels, while others have simple canvas stretched over their arched frame structures.  The aroma of roasting meats and vegetables over the open firepits mingle with the sounds of baying dogs and men and women hawking their wares."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19159": "south",
+      "19183": "go wagon",
+      "19184": "go banyan",
+      "19192": "west",
+      "19241": "east"
+    },
+    "timeto": {
+      "19159": 0.2,
+      "19183": 0.2,
+      "19184": 0.2,
+      "19192": 0.2,
+      "19241": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      631,
+      599,
+      666,
+      635
+    ]
+  }
+}

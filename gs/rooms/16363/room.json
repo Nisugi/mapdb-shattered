@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 16363,
+    "title": [
+      "[Marble House, Arcane Sales]"
+    ],
+    "description": [
+      "The shop opens up into a vast space.  Numerous trinkets and potions can be seen scattered throughout the many holding containers lining the silk-draped walls."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "12303": "out",
+      "16470": "east"
+    },
+    "timeto": {
+      "12303": 0.2,
+      "16470": 0.2
+    },
+    "tags": [
+      "alchemist"
+    ],
+    "uid": [
+      160009
+    ]
+  }
+}

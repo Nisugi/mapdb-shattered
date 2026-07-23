@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19083,
+    "title": [
+      "[Cavernhold, Outside Pavilion]"
+    ],
+    "description": [
+      "This is the highest point on the tiny island.  From here you can see a large expanse of water, but none of the surrounding shore that you trust is still out there somewhere."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19082": "go pavilion",
+      "19084": "go trail"
+    },
+    "timeto": {
+      "19082": 0.2,
+      "19084": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1005,
+      452,
+      1017,
+      464
+    ]
+  }
+}

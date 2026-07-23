@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24286,
+    "title": [
+      "[Seething Crescent, Bend]"
+    ],
+    "description": [
+      "Luminous crystals grow along a bend in the cavern wall, dizzying clouds of radiant color drifting through one cluster only to blossom in the next, as if all are working in concert.  The overhanging ceiling juts out over the abominable plaza below, dripping with blobby slime mold that has found purchase in the moisture and heat.  A thin fringe of tufa, not grown tall enough to form true stalagmites, is all that stands between the uneven walkway and a plummet into the depths."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24284": "northwest",
+      "24290": "south"
+    },
+    "timeto": {
+      "24284": 0.2,
+      "24290": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      939,
+      725,
+      970,
+      754
+    ],
+    "uid": [
+      13041212
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20685,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "Leading up into the arena stands, a set of stone steps have shattered with long cracks splintering off into the walls and nearby floor with sand poured into the cracks, leaving the steps uneven.  A crimson banner hangs overhead emblazoned with a gold fringe and bold lettering."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20684": "go steps",
+      "20694": "south",
+      "20695": "north"
+    },
+    "timeto": {
+      "20684": 0.2,
+      "20694": 0.2,
+      "20695": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1644,
+      370,
+      1674,
+      400
+    ],
+    "uid": [
+      8213011
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11978,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "The canopy over this parcel of wood is thick enough to block out all light, trapping the ground beneath the trees in dark, murky shadows.  A grayish break in the blackness can be seen through openings in the thickets to the north and the southeast.",
+      "The canopy over this parcel of wood is thick enough to block out all light, trapping the ground beneath the trees in deep, cool shadows.  Faint light streams in through openings in the thickets to the north and the southeast."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11977": "southeast",
+      "11979": "north"
+    },
+    "timeto": {
+      "11977": 0.2,
+      "11979": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      251,
+      519,
+      261,
+      529
+    ],
+    "tags": [
+      "some angelica root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root"
+    ],
+    "uid": [
+      17002304
+    ]
+  }
+}

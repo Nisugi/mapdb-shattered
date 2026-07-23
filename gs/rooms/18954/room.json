@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18954,
+    "title": [
+      "[Little Wars, Passage]"
+    ],
+    "description": [
+      "No decor is visible in this narrow, stuffy space, which clearly only exists to provide passage between a tent flap and a narrow opening."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "250": "go opening"
+    },
+    "timeto": {
+      "250": 0.2
+    }
+  }
+}

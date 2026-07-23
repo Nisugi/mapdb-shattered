@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23298,
+    "title": [
+      "[Mistydeep, Ravelin]"
+    ],
+    "description": [
+      "Swelling in breadth and depth, the Mistydeep appears impassive and majestic.  A family of ducks floats single file along one shore while geese peck at morsels between the pebbles nearby.  Deer tracks lead from the forest to the river's edge in a confused mishmash, indicating common use.  Houses commingle with the woods at the western bank while, to the east, the opposite shore is less easily discerned."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "13966": "swim north",
+      "23299": "swim east",
+      "23301": "swim southeast"
+    },
+    "timeto": {
+      "13966": 0.2,
+      "23299": 0.2,
+      "23301": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1124,
+      733,
+      1138,
+      750
+    ],
+    "uid": [
+      14117011
+    ]
+  }
+}

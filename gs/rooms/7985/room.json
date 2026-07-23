@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 7985,
+    "title": [
+      "[House of Paupers, Entry Hall]",
+      "[Paupers, Entry Hall]"
+    ],
+    "description": [
+      "Deep fur floor covering cushions your feet as you walk past opulent portraits of distinguished explorers and huntsmen dressed in stiff, formal attire.  The far end of the room is dominated by a plush comfortable sofa and several overstuffed chairs near tables on which lie scrolls of Wehnimer Edition.  You approach a large oaken desk, behind which sits a poised, elven receptionist who looks up just as you glance through the ora door to her right."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "7984": "go doors",
+      "7986": "go ora door"
+    },
+    "timeto": {
+      "7984": 0.2,
+      "7986": 0.2
+    }
+  }
+}

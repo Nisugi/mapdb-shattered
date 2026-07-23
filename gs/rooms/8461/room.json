@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 8461,
+    "title": [
+      "[Twisted Trail]"
+    ],
+    "description": [
+      "The trail is little more than a game path winding through the rugged mountains, although no animal tracks are visible in the hard-packed dirt.  The silence is oppressive, weighing down upon you and making you strain your ears in hopes of catching any sound, even one you might not want to hear.  A small trail meets this one from the mountain to the west, cutting a precarious way across the slope."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Temple of Love",
+    "wayto": {
+      "8460": "go trail",
+      "8462": "west"
+    },
+    "timeto": {
+      "8460": 0.2,
+      "8462": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      492,
+      1012,
+      502,
+      1022
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:wolfshade",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some cactacae spine",
+      "some pennyroyal stem",
+      "some tree bark",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      2155002
+    ]
+  }
+}

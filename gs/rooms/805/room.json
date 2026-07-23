@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 805,
+    "title": [
+      "[Whistler's Pass, Subalpine]"
+    ],
+    "description": [
+      "The trail moves down the side of a ridge and across a rounded meadow covered in deep green grasses.  The sky stretches out in an enormous sea of black framed by the ghostly forms of the moonlit, snow-capped peaks.",
+      "The trail moves down the side of a ridge and across a rounded meadow covered in deep green grasses.  The sky stretches out in an enormous sea of blue framed by the craggy peaks that surround the pass."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "804": "north",
+      "806": "southeast"
+    },
+    "timeto": {
+      "804": 0.2,
+      "806": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      780,
+      467,
+      790,
+      477
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13016068
+    ]
+  }
+}

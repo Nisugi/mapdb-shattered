@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 203,
+    "title": [
+      "[Ta'Illistim, Moonglae Var]"
+    ],
+    "description": [
+      "Several merchants with heavily laden satchels move swiftly down the var in the direction of the sturdy granite building to the south.  Keeping their heads down to avoid attracting attention to themselves, they somehow manage to sneak a glimpse at everyone and everything they pass."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "8": "southwest",
+      "204": "north"
+    },
+    "timeto": {
+      "8": 0.2,
+      "204": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      625,
+      356,
+      648,
+      379
+    ],
+    "uid": [
+      13101020
+    ]
+  }
+}

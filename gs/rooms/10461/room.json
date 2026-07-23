@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 10461,
+    "title": [
+      "[Guardian Keep, Inner Wall]"
+    ],
+    "description": [
+      "The imposing inner wall of the keep stretches off to the east and west, providing relief from the sun to many of the tents that line up near its base.  Merchants hawk their wares to the passing patrons and soldiers as they walk along well trampled pathways in the grassy courtyard.",
+      "The imposing inner wall of the keep stretches off to the east and west, the night's darkness disguises the shapes of the many tents that line up near its base.  Merchants hawk their wares to the passing patrons and soldiers as they walk along well trampled pathways in the grassy courtyard."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "wayto": {
+      "10458": "east",
+      "10460": "south",
+      "10464": "west",
+      "13599": "go silk tent",
+      "13602": "go brocade tent",
+      "13603": "go pavilion",
+      "13604": "go shop"
+    },
+    "timeto": {
+      "10458": 0.2,
+      "10460": 0.2,
+      "10464": 0.2,
+      "13599": 0.2,
+      "13602": 0.2,
+      "13603": 0.2,
+      "13604": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "rose-marrow root",
+      "small daisy",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sprig of larkspur",
+      "sunburst blossom"
+    ]
+  }
+}

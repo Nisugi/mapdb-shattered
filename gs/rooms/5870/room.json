@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 5870,
+    "title": [
+      "[Glaise Cnoc, Cemetery]"
+    ],
+    "description": [
+      "The path is covered with a carpet of oak leaves from a small stand of trees to the north.  A cool breeze sweeping down from the north picks up the leaves and swirls them about, before letting them settle gracefully to the ground again."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "5869": "southeast",
+      "5871": "northwest"
+    },
+    "timeto": {
+      "5869": 0.2,
+      "5871": 0.2
+    }
+  }
+}

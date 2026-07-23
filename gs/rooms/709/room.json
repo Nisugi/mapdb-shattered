@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 709,
+    "title": [
+      "[Ta'Illistim, Glamesine Var]"
+    ],
+    "description": [
+      "The var comes to an end in a pleasant little cul-de-sac, framed on three sides by blue-grey marble buildings.  Several elves are taking advantage of the polished marble benches resting in the shelter of two dwarf maoral trees.  In an open window high above the var, a pale golden light illuminates some blue and silver curtains that flutter in the gentle night breeze.",
+      "The var comes to an end in a pleasant little cul-de-sac, framed on three sides by blue-grey marble buildings.  Several elves are taking advantage of the polished marble benches resting in the shadow of two dwarf maoral trees.  In an open window high above the var, some blue and silver curtains flutter in the gentle breeze."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "708": "south",
+      "13350": "go arboretum"
+    },
+    "timeto": {
+      "708": 0.2,
+      "13350": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1204,
+      321,
+      1226,
+      344
+    ],
+    "uid": [
+      13100057
+    ]
+  }
+}

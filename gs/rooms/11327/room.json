@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11327,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "Nothing seems to live close to the Citadel.  The dead space seems to provide a convenient pathway circumnavigating the wall."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11326": "northeast",
+      "11328": "northwest",
+      "11338": "southwest"
+    },
+    "timeto": {
+      "11326": 0.2,
+      "11328": 0.2,
+      "11338": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1116,
+      1020,
+      1126,
+      1030
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton"
+    ],
+    "uid": [
+      2102007
+    ]
+  }
+}

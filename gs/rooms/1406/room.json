@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 1406,
+    "title": [
+      "[Cairnfang Forest]"
+    ],
+    "description": [
+      "Having reached the top of a small rise, the trail levels off for a bit before heading downhill again."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "1405": "northeast",
+      "1407": "southwest"
+    },
+    "timeto": {
+      "1405": 0.2,
+      "1407": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1075,
+      963,
+      1085,
+      973
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:greater orc",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4745026
+    ]
+  }
+}

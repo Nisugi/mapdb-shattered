@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22367,
+    "title": [
+      "[Common Weaves, Sundry]"
+    ],
+    "description": [
+      "A woven runner bisects this area of the tent, with a set of sturdy wooden pegs mounted over to one side, while a many-armed rack of wooden head displays is arranged on the other.  The scent of spiced smoke is heavier here, with incense burning in one corner in addition to the lamps hanging overhead."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22364": "west",
+      "22368": "east"
+    },
+    "timeto": {
+      "22364": 0.2,
+      "22368": 0.2
+    },
+    "uid": [
+      8209325
+    ]
+  }
+}

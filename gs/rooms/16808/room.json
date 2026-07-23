@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16808,
+    "title": [
+      "[Cavernhold, Musterhall]"
+    ],
+    "description": [
+      "This is the south end of a large chamber.  Further to the north, you can see a raised platform of rock which apparently is used as a dais.  Little else can be seen here."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "15992": "east",
+      "18987": "north"
+    },
+    "timeto": {
+      "15992": 0.2,
+      "18987": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      580,
+      772,
+      591,
+      783
+    ]
+  }
+}

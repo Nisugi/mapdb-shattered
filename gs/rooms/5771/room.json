@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 5771,
+    "title": [
+      "[Mraent Cavern, Garnet Lode]"
+    ],
+    "description": [
+      "These grey granite walls are studded with deep red garnets.  A small fortune in gems remains in its original setting, offering mute testimony of the stonecutters' preference for natural beauty over monetary gain."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Mraent Caverns",
+    "wayto": {
+      "5770": "south"
+    },
+    "timeto": {
+      "5770": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      411,
+      150,
+      421,
+      160
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "giant glowing toadstool",
+      "glowing toadstool",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13008020
+    ]
+  }
+}

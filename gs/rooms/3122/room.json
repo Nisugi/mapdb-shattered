@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 3122,
+    "title": [
+      "[Abandoned Farm, Orchard]"
+    ],
+    "description": [
+      "The end of the apple orchard is marked by a mound of petrified fruit dusted with snow.  Shriveled and frozen, the dried apples look more like tiny skulls than fruit."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3121": "west",
+      "3123": "southeast"
+    },
+    "timeto": {
+      "3121": 0.2,
+      "3123": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      770,
+      758,
+      780,
+      768
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124003
+    ]
+  }
+}

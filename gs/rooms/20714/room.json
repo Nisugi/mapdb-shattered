@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20714,
+    "title": [
+      "[Bloodriven Village, Sewer Grate]"
+    ],
+    "description": [
+      "Dim light filters down from above a crooked ladder, reflecting off the wet slime that coats the stone walls of this dank, fetid passage.  An old tunnel sweeper stands in front of a rusty sewer grate."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20578": "climb ladder"
+    },
+    "timeto": {
+      "20578": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      958,
+      916,
+      978,
+      937
+    ],
+    "tags": [
+      "sewer"
+    ],
+    "uid": [
+      8214001
+    ]
+  }
+}

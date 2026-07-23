@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 24407,
+    "title": [
+      "[Crabapple Grove]"
+    ],
+    "description": [
+      "The trail suddenly disappears into a maze of crabapple trees.  The sharp, sour scent of the tiny fruit fills the air, and the swaying braches make it hard to see very far ahead."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest, west, northwest"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24408": "northwest",
+      "24405": "west",
+      "24404": "southwest",
+      "24406": "south",
+      "24413": "north"
+    },
+    "timeto": {
+      "24408": 0.2,
+      "24405": 0.2,
+      "24404": 0.2,
+      "24406": 0.2,
+      "24413": 0.2
+    },
+    "uid": [
+      13018055
+    ]
+  }
+}

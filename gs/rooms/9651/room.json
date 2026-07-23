@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 9651,
+    "title": [
+      "[Plateau's Edge, Steep Path]"
+    ],
+    "description": [
+      "Slick and frozen terrain prevents passage back up the cliff.  The path continues sharply down the edge of the plateau, ending abruptly several feet above the ground of the frozen slopes below."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "wayto": {
+      "6135": ";e move 'jump ledge'; waitrt?; wait_while { stunned? }; fput 'stand' unless standing?; waitrt?"
+    },
+    "timeto": {
+      "6135": 30.0
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      844,
+      26,
+      878,
+      60
+    ]
+  }
+}

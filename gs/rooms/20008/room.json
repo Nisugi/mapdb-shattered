@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20008,
+    "title": [
+      "[Monsoon Jungle, Banyan]"
+    ],
+    "description": [
+      "The winding, lattice-work pattern of the bark makes for easy climbing, providing several nooks comfortable for sitting.  Twisted tree-roots hang down from the branches above, creating a skeletal canopy.  A light mist swirls down from the thick, leafy roof."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20006": "down",
+      "20009": "go lattice-work"
+    },
+    "timeto": {
+      "20006": 0.2,
+      "20009": 0.2
+    }
+  }
+}

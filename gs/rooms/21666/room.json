@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 21666,
+    "title": [
+      "[Cliffwalk, Ragged Outcropping]"
+    ],
+    "description": [
+      "Nothing except open air and a precipitous drop lays to the east where the rocky outcropping ends abruptly.  A few scattered scales and bits of bone bear the signs of a battle lost in the form of old, dried, darkened bloodstains.  Frequent gusts of wind whistle eerily as they force their way through large crevices in the rocky landscape."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21664": "west"
+    },
+    "timeto": {
+      "21664": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      494,
+      444,
+      506,
+      458
+    ],
+    "uid": [
+      7129011
+    ]
+  }
+}

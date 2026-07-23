@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21727,
+    "title": [
+      "[Rocky Shoals, Pier Three]"
+    ],
+    "description": [
+      "The rocks here are jagged and sharp, unlike the rounded pebbles further up the beach.  Colored in shades of white, grey, brown, yellow, and tan, each rasp-edged stone seems to have been placed to inflict the most pain on the soles of one's feet, making heavy boots a must here.  Long tubules of bull kelp have wrapped themselves around the pilings, along with a few spiny-topped sea stars."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21721": "northeast",
+      "21728": "south"
+    },
+    "timeto": {
+      "21721": 0.2,
+      "21728": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      721,
+      725,
+      729,
+      733
+    ],
+    "uid": [
+      7127011
+    ]
+  }
+}

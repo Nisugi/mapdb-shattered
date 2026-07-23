@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 10480,
+    "title": [
+      "[Rambling Meadows, Outbuilding]"
+    ],
+    "description": [
+      "Thin beams of moonlight pierce the interior of the small building, illuminating a single room with a short wooden shelf built against a badly warped wall.  A circular hole about the size of a human skull has been cut into the top of the shelf, and the area around the opening seems to have been polished by frequent use.  A sour odor emanates from the hole, which seems to lead down into a hollow area beneath the structure.",
+      "Thin beams of sunlight pierce the interior of the small building, illuminating a single room with a short wooden shelf built against a badly warped wall.  A circular hole about the size of a human skull has been cut into the top of the shelf, and the area around the opening seems to have been polished by frequent use.  A sour odor emanates from the hole, which seems to lead down into a hollow area beneath the structure."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Rambling Meadows",
+    "wayto": {
+      "6004": "out"
+    },
+    "timeto": {
+      "6004": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      989,
+      982,
+      999,
+      992
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:centaur",
+      "crested balilsk",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14006047
+    ]
+  }
+}

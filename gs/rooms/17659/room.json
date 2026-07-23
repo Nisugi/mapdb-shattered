@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 17659,
+    "title": [
+      "[Cavernhold, Living Quarters]"
+    ],
+    "description": [
+      "This room is filled with tables, chairs, beds and small bags of personal belongings.  Since the Gnolls prefer to live communally, it doesn't surprise you to see so much crammed into such a small chamber."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17097": "southwest"
+    },
+    "timeto": {
+      "17097": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      612,
+      901,
+      624,
+      913
+    ]
+  }
+}

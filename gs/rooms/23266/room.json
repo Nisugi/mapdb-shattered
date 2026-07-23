@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23266,
+    "title": [
+      "[Mayor's Office, Conference Room]"
+    ],
+    "description": [
+      "A stately stained glass standing oil lamp sets a warm, welcoming glow in the simple cedar-framed room, which holds a long pale spruce table at its center.  Some black leather wingback chairs are placed evenly around the table's length, resting on a polished stone floor.  The rear wall is a wide panel of frosted glass that has been etched with an elaborate mural."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23264": "east"
+    },
+    "timeto": {
+      "23264": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      394,
+      604,
+      484,
+      696
+    ],
+    "uid": [
+      4043051
+    ]
+  }
+}

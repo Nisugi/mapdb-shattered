@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19896,
+    "title": [
+      "[Mistydeep, South of Ravelin]"
+    ],
+    "description": [
+      "From this vantage point, the island appears silent and brooding, its lofty central stone spire looking down on an eclectic collection of dense trees and plant life.  The surface of the edifice reveals the handiwork of ancient masons as windows and platforms emerge from the tower's face, skillfully hewn from granite.  Details are obscure, but the imposing structure exudes an aura of desolation.  At the island's rim, a mottled brown lizard suns itself on a shelf of bedrock."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest, west, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "19897": "swim down",
+      "19898": "swim northwest"
+    },
+    "timeto": {
+      "19897": 0.2,
+      "19898": 0.2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20001,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Beneath the cover of huge tree roots, sandy colonies of ants dot the vegetation.  Carved channels in the fallen leaves and jungle floor debris lead from one pyramidal nest to another.  The brown piles are damp from the heavy mist that overlays the entire island."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20000": "northwest",
+      "20005": "south"
+    },
+    "timeto": {
+      "20000": 0.2,
+      "20005": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1220,
+      339,
+      1239,
+      360
+    ]
+  }
+}

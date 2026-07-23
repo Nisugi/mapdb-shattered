@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24664,
+    "title": [
+      "[Library Aies, Hall of Flora]"
+    ],
+    "description": [
+      "Deep green veined marble tiles spread across the expansive floor.  Thanot wall panelling is heavily carved with plants and flowers of all types.  Various semi-precious jewels, forming shimmering petals and leaves, have been inset into the floral carvings to great effect.  A low shelf lines the walls beneath the panelling, containing carefully preserved volumes."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24663": "out"
+    },
+    "timeto": {
+      "24663": 0.2
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      768,
+      1218,
+      825,
+      1275
+    ],
+    "uid": [
+      13106009
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11443,
+    "title": [
+      "[Maelstrom Bay, Surface]"
+    ],
+    "description": [
+      "The green, foam-flecked waters of Maelstrom Bay stretch out in all directions.  A powerful, swirling current prevents any movement north and west.  To the southwest, a low coral reef rises above the wide, rolling swells.  The white spray from the swells slapping against the reef appears ghostly in the moonlight.",
+      "The green, foam-flecked waters of Maelstrom Bay stretch out in all directions.  A powerful, swirling current prevents any movement north and west.  To the southwest, a low coral reef rises above the wide, rolling swells.  The white spray from the swells slapping against the reef sparkles in the sunlight."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11440": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?",
+      "11442": ";e if checkspell(112) then move 'northeast' else move 'swim northeast' end; waitrt?",
+      "11444": ";e if checkspell(112) then move 'south' else move 'swim south' end; waitrt?"
+    },
+    "timeto": {
+      "11440": 2.0,
+      "11442": 2.0,
+      "11444": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      648,
+      1180,
+      658,
+      1190
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304033
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19187,
+    "title": [
+      "[Black Banyan, Westerly Limb]"
+    ],
+    "description": [
+      "The oversized limb separates from the smaller branches around it, extending outwards and on its own past the bulk of the banyan's canopy.  Without other offshoots to anchor to, the walls of rope netting end, replaced by rough-hewn railings of moldering wood.  A detritus of fallen leaves coats the flat walking surface in a slick of vegetal decay."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19186": "east",
+      "19188": "go shack",
+      "19190": "southwest"
+    },
+    "timeto": {
+      "19186": 0.2,
+      "19188": 0.2,
+      "19190": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1027,
+      677,
+      1063,
+      713
+    ]
+  }
+}

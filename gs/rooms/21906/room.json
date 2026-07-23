@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21906,
+    "title": [
+      "[The Crystal Lotus, Showroom]"
+    ],
+    "description": [
+      "Framed on three sides by windows, the shop is brightly illuminated by the golden sunlight that trickles in through the glassless panes.  An oak and glass-front counter stands in the center of the polished linden floor, its top covered with a variety of glass jars and vials."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21854": "southwest"
+    },
+    "timeto": {
+      "21854": 0.2
+    },
+    "uid": [
+      3223110
+    ]
+  }
+}

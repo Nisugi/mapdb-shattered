@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18186,
+    "title": [
+      "[Melgorehn's Reach, Hot Spring]"
+    ],
+    "description": [
+      "You are in a natural cave of the mountain.  The walls are coated with a glowing fungus providing significant lighting.  Bubbling in one corner is a small pool fed by a hot spring.  The water quickly wanders across the chamber floor in a shallow stream and then vanishes into an opening on the west wall."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Melgorehn's Reach",
+    "climate": "hot, damp",
+    "terrain": "hard, flat",
+    "wayto": {
+      "451": ";e ;\nstart_time = Time.now.to_i;\nrefill_hands=false;(refill_hands = true;empty_hands;) if GameObj.right_hand.id or GameObj.left_hand.id;\nfput 'go opening';\nfput 'lay';\n_respond \"#{monsterbold_start}Waiting for 'one on the left and one on the right'.#{monsterbold_end}\";\nwaitfor \"one on the left and one on the right\";\nfput \"lean left\";\n_respond \"#{monsterbold_start}Waiting for 'branches off to the left just ahead'.#{monsterbold_end}\";\nwaitfor \"branches off to the left just ahead\";\nfput \"lean left\";\n_respond \"#{monsterbold_start}Waiting for 'Another tunnel branches off to the left just ahead'.#{monsterbold_end}\";\nwaitfor \"Another tunnel branches off to the left just ahead\";\n_respond \"#{monsterbold_start}Waiting for 'Suddenly the tunnel turns into a nearly vertical drop'.#{monsterbold_end}\";\nwaitfor \"Suddenly the tunnel turns into a nearly vertical drop\";\nfput \"lean left\";\n_respond \"#{monsterbold_start}Waiting to exit the tunnels.#{monsterbold_end}\";\nwaitfor \"Obvious paths: southwest\";\n_respond \"#{monsterbold_start}water tunnel time: #{Time.now.to_i - start_time} seconds.#{monsterbold_end}\";\nfill_hands if refill_hands;\n",
+      "18185": "go shaft",
+      "18187": ";e empty_hands if GameObj.right_hand.id or GameObj.left_hand.id;move('go opening')"
+    },
+    "timeto": {
+      "451": 0.2,
+      "18185": 0.2,
+      "18187": 0.4
+    },
+    "uid": [
+      52018
+    ]
+  }
+}

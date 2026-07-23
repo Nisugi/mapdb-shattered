@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23577,
+    "title": [
+      "[Endeltime Estates, Rusted Ends]"
+    ],
+    "description": [
+      "A dense patch of brambles separates a row of abandoned cottages from the dusty road, the gnarled shrubs entangled through the broken window panes.  The occasional glint of red and yellow eyes peek from the shadowed corners of the structures, quickly disappearing behind the rotted plank doors."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23576": "west",
+      "23578": "east"
+    },
+    "timeto": {
+      "23576": 0.2,
+      "23578": 0.2
+    },
+    "uid": [
+      8086006
+    ]
+  }
+}

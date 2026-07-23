@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8365,
+    "title": [
+      "[Stronghold, Descent]"
+    ],
+    "description": [
+      "The air hangs heavily in the gloom, thick with dust and antiquity.  A steep downward angle canting to the north makes walking a hazardous procedure.  Only the pronounced ridges circling the chamber give any purchase against a headlong plunge into darkness."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "8364": "south",
+      "8366": "north"
+    },
+    "timeto": {
+      "8364": 0.2,
+      "8366": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      667,
+      316,
+      677,
+      326
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ],
+    "uid": [
+      4292031
+    ]
+  }
+}

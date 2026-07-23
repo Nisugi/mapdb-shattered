@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21793,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "Rivulets of icy-cold water dribble down the angled rocks walls to form shallow, standing pools along the sides of the tunnel.  An abundance of hornwort carpets the damp space, its elongated, horn-like sporophytes reaching upwards as though trying to escape.  Wafts of fresh air deliver the occasional fragrance of the nearby woodlands and the faint scent of sea air."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest, northwest"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21792": "southwest",
+      "21794": "northwest",
+      "21795": "northeast"
+    },
+    "timeto": {
+      "21792": 0.2,
+      "21794": 0.2,
+      "21795": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      198,
+      186,
+      209,
+      198
+    ],
+    "uid": [
+      7131004
+    ]
+  }
+}

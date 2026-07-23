@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 6121,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "The mountain trail wanders up the side of the slope becoming readily steeper.  Just off the side of the path, a darkened recess in the face of the slope draws your attention."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6120": "northeast",
+      "6122": "southwest",
+      "8599": "go cave"
+    },
+    "timeto": {
+      "6120": 0.2,
+      "6122": 0.2,
+      "8599": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1643,
+      93,
+      1679,
+      129
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495003
+    ]
+  }
+}

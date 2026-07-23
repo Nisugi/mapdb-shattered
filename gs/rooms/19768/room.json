@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19768,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "Evenly spaced windows line the inner wall, offering a bird's eye view of the hall's darkened courtyard.  Pale olive green and ivory tiles form a simple checkered pattern along the floor, curving southward in both directions."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19767": "go stairway",
+      "19785": "southwest",
+      "19788": "southeast"
+    },
+    "timeto": {
+      "19767": 0.2,
+      "19785": 0.2,
+      "19788": 0.2
+    }
+  }
+}

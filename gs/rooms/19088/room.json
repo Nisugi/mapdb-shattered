@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19088,
+    "title": [
+      "[Merilwen's Marked Up]"
+    ],
+    "description": [
+      "Swathes of fabrics in a riot of patterns and hues are draped beneath the awning, framing two mismatched rickety tables.  Set atop a folding stool, a tarnished brass oil lamp casts an illuminating light across the wares and banishes encroaching shadows.  Near the rear of the awning, a small portion of the shop is sectioned off by strands of beads made of wood, shells, and stone that form a makeshift curtain."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19087": "out",
+      "19089": "go curtain"
+    },
+    "timeto": {
+      "19087": 0.2,
+      "19089": 0.2
+    }
+  }
+}

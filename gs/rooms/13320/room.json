@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 13320,
+    "title": [
+      "[Lough Ne'halin, Bluff Face]"
+    ],
+    "description": [
+      "A ring of cottonwood trees shelters quaint houses nestled beneath their boughs.  Here and there, beams of light break through the mist, shining down in stark rays which coax drops of dew to glisten.  A bluff rises from the sandy loam, its face incised with a course of steps cut into the granite in a lazy curve that offsets the steep cant.  Above, a rooftop or two can be glimpsed through the thick mantle of trees."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13317": "southeast",
+      "13501": "climb bank",
+      "13517": "east"
+    },
+    "timeto": {
+      "13317": 0.2,
+      "13501": 0.2,
+      "13517": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      565,
+      1108,
+      583,
+      1126
+    ],
+    "uid": [
+      702454
+    ]
+  }
+}

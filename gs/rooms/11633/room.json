@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 11633,
+    "title": [
+      "[Miasmal Forest]"
+    ],
+    "description": [
+      "A few of the smaller trees have been denuded of their branches and stripped of their bark.  Those long-dead, ash-colored trees stand amid the dark, gnarled live ones like tall, contorted needles.  The fog coils along the pathways, partly concealing the spiky undergrowth that lines them."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11630": "south",
+      "11632": "northeast",
+      "11634": "southwest",
+      "11638": "north"
+    },
+    "timeto": {
+      "11630": 0.2,
+      "11632": 0.2,
+      "11634": 0.2,
+      "11638": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      526,
+      442,
+      536,
+      452
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some mistweed",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003042
+    ]
+  }
+}

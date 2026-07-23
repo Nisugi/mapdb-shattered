@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 13081,
+    "title": [
+      "[Forest, Iceblossom Path]"
+    ],
+    "description": [
+      "The path circles a centerpiece, carved of ice and never-melting in the frigid climes.  A huge tree is carved from the floe, each branch and twig perfect in detail.  It stretches glistening boughs over the roofs of cabins built around the glacial roots at its base, their thatched roofs shadowed with the delicate trace of its branches."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "13076": "southeast",
+      "13080": "northwest"
+    },
+    "timeto": {
+      "13076": 0.2,
+      "13080": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      271,
+      1191,
+      291,
+      1211
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "meta:forage-sensed:night:2022-09",
+      "moonflowers",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      704172
+    ]
+  }
+}

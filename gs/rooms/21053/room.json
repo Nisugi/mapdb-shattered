@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 21053,
+    "title": [
+      "[The F'Eyrie, Crater Ridge]"
+    ],
+    "description": [
+      "Between a small peak to the south and a northern pinnacle, the footing here is flat and covered in ash.  Nests of blackened twigs and feathers dot the slopes down the side of the volcano to the west, and noxious gasses waft in from the crater to the east.",
+      "Between a small peak to the south and a northern pinnacle, the footing here is flat and covered in ash.  Nests of blackened twigs and feathers dot the slopes down the side of the volcano to the west, and noxious gasses lit with an orange glow waft in from the crater to the east."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21043": "southwest",
+      "21052": "southeast",
+      "21054": "north"
+    },
+    "timeto": {
+      "21043": 0.2,
+      "21052": 0.2,
+      "21054": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      100,
+      86,
+      129,
+      113
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023108
+    ]
+  }
+}

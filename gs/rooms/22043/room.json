@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22043,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Cracks spiderweb across the uneven stone of the ceiling.  From a gash in the rock flows a sluggish fluid, so dark a garnet in color as to be almost black.  The fluid drips slowly down one wall and has eaten away at the pigments of the mural there, filling the air with a tang of bitter copper."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22042": "west",
+      "22151": "south"
+    },
+    "timeto": {
+      "22042": 0.2,
+      "22151": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      281,
+      558,
+      296,
+      573
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503441
+    ]
+  }
+}

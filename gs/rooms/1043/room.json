@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 1043,
+    "title": [
+      "[Glo'antern Moor]"
+    ],
+    "description": [
+      "The moist cold slips inside clothing at every opportunity, uncomfortably wetting skin and miserably soaking anything not immune to its liquid touch.  Bright lights flicker on somewhere out in the mists to both sides of you, accompanied by a raucous fit of high-pitched laughter.  The lights move along with you as if held by something paralleling your course, not approaching nor receding.  Then, one by one the lights disappear in the matter of a few seconds leaving only the quiet, wet grassland and mist."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1042": "east",
+      "1044": "northwest"
+    },
+    "timeto": {
+      "1042": 0.2,
+      "1044": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1155,
+      476,
+      1165,
+      486
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:centaur",
+      "cuctucae berry",
+      "fairy primrose",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13001069
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 5149,
+    "title": [
+      "[Vornavian Coast, Coastal Cliffs]"
+    ],
+    "description": [
+      "The moon shines brightly down and the sea breeze blows strongly from the beach over the cliffs.  Far below, crashing waves pound the surf.  To the east, rolling fields of grass fill the landscape.",
+      "The sun shines brightly down and the sea breeze blows strongly from the beach over the cliffs.  Far below, crashing waves pound the surf.  To the east, rolling fields of grass fill the landscape."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5148": "south",
+      "5150": "northwest"
+    },
+    "timeto": {
+      "5148": 0.2,
+      "5150": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      1233,
+      633,
+      1243,
+      643
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "bur-clover root",
+      "cactus flower",
+      "calamia fruit",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some pothinir grass",
+      "stalk of chicory",
+      "wild chokecherry",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4202182
+    ]
+  }
+}

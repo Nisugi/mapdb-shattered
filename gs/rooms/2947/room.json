@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2947,
+    "title": [
+      "[Abbey Evergreen Garden]"
+    ],
+    "description": [
+      "Hedges of evergreens fill the air with their spicy, piney scent.  One side of this garden is bordered by the walls of the abbey, while the other is framed by the edge of the cliff upon which the abbey stands."
+    ],
+    "paths": [
+      "Obvious paths: north, up"
+    ],
+    "wayto": {
+      "2946": "up",
+      "2948": "north"
+    },
+    "timeto": {
+      "2946": 0.2,
+      "2948": 0.2
+    },
+    "tags": [
+      "bright red cranberry",
+      "frostflower",
+      "luckbloom blossom",
+      "moonflower",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sweetfern stalk",
+      "white hook mushroom",
+      "winter rose"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20770,
+    "title": [
+      "[Now is the Write Time, Storage]"
+    ],
+    "description": [
+      "Partially concealed behind a parchment screen, the polished hardwood floor is littered with crumpled paper beneath a spindly-legged escritoire piled high with vellum and near-empty ink wells.  Sleek feathers and ostentatious plumes hang from the ceiling by nearly invisible silk threads over a small mistwood worktable in one corner."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20750": "south",
+      "20771": "go screen"
+    },
+    "timeto": {
+      "20750": 0.2,
+      "20771": 0.2
+    }
+  }
+}

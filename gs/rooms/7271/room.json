@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 7271,
+    "title": [
+      "[Wormwood Slough, Mound]"
+    ],
+    "description": [
+      "The ground rises from the surrounding swampland in a mound here near the overgrown creek bank.  An ancient monument rises above the driest point of land, any names or inscriptions it once bore long since obliterated by time and fetid air."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7264": "northeast",
+      "7269": "north",
+      "7270": "northwest"
+    },
+    "timeto": {
+      "7264": 0.2,
+      "7269": 0.2,
+      "7270": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      81,
+      640,
+      91,
+      650
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "creature:greater spider",
+      "golden hook mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murkweed",
+      "pink clover blossom",
+      "pothinir grass",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some pothinir grass",
+      "some wingstem root",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "wild chokecherry",
+      "wingstem root",
+      "wintergreen leaf",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      2162003
+    ]
+  }
+}

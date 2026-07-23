@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 2950,
+    "title": [
+      "[Abbey Cloistered Walk]"
+    ],
+    "description": [
+      "The cloister arcade ends in an overgrown garden to the west.  The entrances to the abbey and to the chapel are in excellent condition, probably due to the protective covering of the high, vaulted covering."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "2949": "west",
+      "2951": "south",
+      "2966": "east",
+      "2967": "north"
+    },
+    "timeto": {
+      "2949": 0.2,
+      "2951": 0.2,
+      "2966": 0.2,
+      "2967": 0.2
+    },
+    "tags": [
+      "calmintha flower"
+    ]
+  }
+}

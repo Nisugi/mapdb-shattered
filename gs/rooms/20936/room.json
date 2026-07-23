@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20936,
+    "title": [
+      "[Delirium Manor, South Hallway]"
+    ],
+    "description": [
+      "This small hallway is a bit quieter than the one to the north, with guestrooms for adult visitors tucked behind heavy teakwood doors.  Each door is slightly ajar, and each room appears abandoned."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, southwest, west"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20935": "east",
+      "20937": "north"
+    },
+    "timeto": {
+      "20935": 0.2,
+      "20937": 0.2
+    }
+  }
+}

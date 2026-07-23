@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19254,
+    "title": [
+      "[Feywrot Mire, Bald Cypress Arc]"
+    ],
+    "description": [
+      "A gnarled tangle of creepers suffocates the little dry land in the area.  Breaking through the barrier of vines that float over the top of the water, bald cypresses rise up toward the heavens, their limber branches laden with thick, draping moss, their trunks surrounded by knobby knee growths that look like stunted stalagmites rising from the depths of the swamp."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19253": "southeast",
+      "19255": "go shack",
+      "19257": "northwest"
+    },
+    "timeto": {
+      "19253": 0.2,
+      "19255": 0.2,
+      "19257": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      916,
+      169,
+      958,
+      205
+    ]
+  }
+}

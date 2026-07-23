@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19974,
+    "title": [
+      "[Sea of Fire, Kanchoco Oasis]"
+    ],
+    "description": [
+      "Moonlight blanches the ruddy sand several paces away from the oasis's fertile shore, marking a stark and shining line between living soil and dead sand.  Just past the demarcation, a steep hillside rises in craggy majesty, overseeing the shadowed greenery with a pitted and impassive face.  A near-hidden cleft splits its base, delving down into impenetrable blackness.",
+      "Sun reflects in undulating shimmers off of the ruddy sand several paces away from the oasis's fertile shore, making a stark and blazing line between living soil and dead sand.  Just past the demarcation, a steep hillside rises in craggy majesty, overseeing the greenery with a pitted and impassive face.  A cleft splits its base, delving down into cool shadows."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19911": "southwest",
+      "19973": "go cleft"
+    },
+    "timeto": {
+      "19911": 0.2,
+      "19973": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      824,
+      414,
+      838,
+      428
+    ]
+  }
+}

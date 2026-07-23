@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20255,
+    "title": [
+      "[The New Look, Hair Coloration]"
+    ],
+    "description": [
+      "The canvas walls of this small pavilion are hung with carefully tied bundles of hair in a variety of colors.  A vat of lye sits next to the pinned-back tent flap, but even that extra ventilation isn't enough to keep the harsh vapors from stinging your eyes.  Casually stacked on a low counter are bowls of henna paste, vinegar, sodden ashes, and dark ink."
+    ],
+    "paths": [
+      "Obvious exits: north, east, northwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "12395": "go flap",
+      "20491": "northwest",
+      "20492": "east",
+      "20494": "north"
+    },
+    "timeto": {
+      "12395": 0.2,
+      "20491": 0.2,
+      "20492": 0.2,
+      "20494": 0.2
+    },
+    "uid": [
+      9006321
+    ]
+  }
+}

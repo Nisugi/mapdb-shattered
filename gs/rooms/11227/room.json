@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11227,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "You jump, startled as the silence is broken by the howl of a not so distant wolf.  It's possible that this walkway once led to a sally port or gateway in the castle walls.  But if so, it is lost under the tons of rubble left when those walls were destroyed.  Now, the walkway disappears under a long mossy mound of huge stones."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11226": "northeast"
+    },
+    "timeto": {
+      "11226": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      305,
+      606,
+      315,
+      616
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102038
+    ]
+  }
+}

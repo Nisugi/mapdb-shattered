@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16911,
+    "title": [
+      "[Gabarm's Walls]"
+    ],
+    "description": [
+      "Unadorned, save for a potted luminescent toadstool and a brass-accented table, the room appears surprisingly spacious.  A massive book lies open on the table, displaying available materials and finishes for walls."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "16910": "east"
+    },
+    "timeto": {
+      "16910": 0.2
+    },
+    "uid": [
+      13010190
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20016,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Blooming flowers in a multitude of colors adorn a thicket of deep green brush.  The ground beneath the plants is damp from mist and percolating groundwater.  Small animal tracks are frozen in the soft ground, creating a fanciful pattern.  Nearby are small piles of animal droppings."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20002": "northwest",
+      "20052": "east"
+    },
+    "timeto": {
+      "20002": 0.2,
+      "20052": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1379,
+      340,
+      1400,
+      358
+    ]
+  }
+}

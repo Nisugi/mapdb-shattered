@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 2501,
+    "title": [
+      "[Icemule Trail, Snowy Forest]"
+    ],
+    "description": [
+      "A drooping pine tree stands to one side of the trail, its long branches sweeping downward to brush against the ice-crusted ground.  High overhead, the snow-tipped spires of the towering trees dance in the wind."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "2500": "north",
+      "2502": "south",
+      "3463": "go tree"
+    },
+    "timeto": {
+      "2500": 0.2,
+      "2502": 0.2,
+      "3463": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      1189,
+      291,
+      1199,
+      301
+    ],
+    "tags": [
+      "azure iceblossom",
+      "bright blue iceblossom",
+      "bright green iceblossom",
+      "bright red iceblossom",
+      "fiery red iceblossom",
+      "frostflower",
+      "handful of snowberries",
+      "ice blue iceblossom",
+      "light red iceblossom",
+      "orange rowanberry",
+      "pale violet iceblossom",
+      "peach iceblossom",
+      "pink iceblossom",
+      "silver iceblossom",
+      "small loganberry",
+      "snow white iceblossom",
+      "soft orange iceblossom",
+      "soft yellow iceblossom",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "stick",
+      "tkaro root",
+      "winter rose",
+      "yellow iceblossom"
+    ]
+  }
+}

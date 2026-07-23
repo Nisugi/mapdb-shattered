@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 1955,
+    "title": [
+      "[Glaes Street]"
+    ],
+    "description": [
+      "The street enters the wall of the canyon, into an arch perhaps fifty feet high.  Just outside the tunnel is a sturdy, three-story stone tower.  This is the headquarters for the local militia.  Uniformed dwarves bearing axes and hammers swagger in and out of its steel double doors."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1951": "east",
+      "1956": "west",
+      "1958": "go headquarters",
+      "12511": "go building",
+      "24032": ";e move('go doorframe');UserVars.mapdb_talondown_origin = 1955;"
+    },
+    "timeto": {
+      "1951": 0.2,
+      "1956": 0.2,
+      "1958": 0.2,
+      "12511": 0.2,
+      "24032": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      1163,
+      254,
+      1193,
+      284
+    ],
+    "uid": [
+      3001043
+    ]
+  }
+}

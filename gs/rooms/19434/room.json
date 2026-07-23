@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19434,
+    "title": [
+      "[Feywrot Mire, Overgrown Path]"
+    ],
+    "description": [
+      "The overgrown path ends abruptly at the edge of a stone basin containing a large shimmering pool of clear, dimly luminescent water.  Beyond the edge of the pool, the mire stretches out into the far distance, thick with rolling fog and creeping sounds."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19278": "south",
+      "19435": "go pool"
+    },
+    "timeto": {
+      "19278": 0.2,
+      "19435": 0.2
+    }
+  }
+}

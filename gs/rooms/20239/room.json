@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 20239,
+    "title": [
+      "[Shattered Nexus]"
+    ],
+    "description": [
+      "The vastness of space stretches in all directions, with no hope to find any escape other than the rift that lies outward.  The frigid rough terrain on this patch of land is the only stable ground that can be settled on."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "27": ";e move 'out'; UserVars.shattered_nexus_exit = nil",
+      "318": ";e move 'out'; if !UserVars.shattered_nexus_exit;$go2_restart=true;else;UserVars.shattered_nexus_exit = nil;end",
+      "1453": ";e move 'out'; UserVars.shattered_nexus_exit = nil",
+      "1933": ";e move 'out'; UserVars.shattered_nexus_exit = nil",
+      "2302": ";e move 'out'; UserVars.shattered_nexus_exit = nil",
+      "3542": ";e move 'out'; UserVars.shattered_nexus_exit = nil",
+      "9403": ";e move 'out'; UserVars.shattered_nexus_exit = nil",
+      "10852": ";e move 'out'; UserVars.shattered_nexus_exit = nil",
+      "20254": "go wagon",
+      "20726": "go lodge",
+      "21532": ";e move 'out'; UserVars.shattered_nexus_exit = nil",
+      "21951": ";e move 'out'; UserVars.shattered_nexus_exit = nil"
+    },
+    "timeto": {
+      "27": ";e UserVars.shattered_nexus_exit == '27' ? 0.2 : nil",
+      "318": ";e if UserVars.shattered_nexus_exit == '318';0.2;elsif !UserVars.shattered_nexus_exit;6660;else;nil;end;",
+      "1453": ";e UserVars.shattered_nexus_exit == '1453' ? 0.2 : nil",
+      "1933": ";e UserVars.shattered_nexus_exit == '1933' ? 0.2 : nil",
+      "2302": ";e UserVars.shattered_nexus_exit == '2302' ? 0.2 : nil",
+      "3542": ";e UserVars.shattered_nexus_exit == '3542' ? 0.2 : nil",
+      "9403": ";e UserVars.shattered_nexus_exit == '9403' ? 0.2 : nil",
+      "10852": ";e UserVars.shattered_nexus_exit == '10852' ? 0.2 : nil",
+      "20254": 0.2,
+      "20726": 0.2,
+      "21532": ";e UserVars.shattered_nexus_exit == '21532' ? 0.2 : nil",
+      "21951": ";e UserVars.shattered_nexus_exit == '21951' ? 0.2 : nil"
+    },
+    "image": "GSF-Shattered-Nexus-1609037072.png",
+    "image_coords": [
+      350,
+      285,
+      386,
+      322
+    ],
+    "tags": [
+      "nexus"
+    ],
+    "uid": [
+      7199
+    ]
+  }
+}

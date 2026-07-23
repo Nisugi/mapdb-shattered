@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 7209,
+    "title": [
+      "[Graveyard, Burial Mound]"
+    ],
+    "description": [
+      "The ground slopes away into a deep, dark hole at the corner of the mound, a rough ledge dug into the soil providing access into the darkness below.  Bones and grinning, fleshless skulls from ages past protrude from the ancient layers of dirt, their peace disrupted by the digging."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, down"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7208": "east",
+      "7210": "down",
+      "7248": "northeast",
+      "7250": "north"
+    },
+    "timeto": {
+      "7208": 0.2,
+      "7210": 0.2,
+      "7248": 0.2,
+      "7250": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      425,
+      160,
+      435,
+      170
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:tomb wight",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2162105
+    ]
+  }
+}

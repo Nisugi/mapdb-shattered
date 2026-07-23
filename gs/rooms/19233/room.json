@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19233,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Domed canvas tents, brightly striped in yellows, reds, and blues have displaced much of the natural vegetation here.  Wire cages of chickens and turkeys resting between the tents seem to be responsible for both the noise and the odors permeating the area.  A pig wrangler stands with arms crossed watching some greased pigs corralled behind a chain-link fence."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19224": "north",
+      "19234": "southwest"
+    },
+    "timeto": {
+      "19224": 0.2,
+      "19234": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      847,
+      454,
+      883,
+      491
+    ]
+  }
+}

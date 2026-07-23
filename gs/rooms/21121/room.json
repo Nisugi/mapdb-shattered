@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21121,
+    "title": [
+      "[Reim Settlement, Gypsy Camp]"
+    ],
+    "description": [
+      "Occupants of the camp have hung woven lattices of thick bloodied rope that drape from wagons and tree branches, the webwork strung with a variety of hand-carved fetishes.  Feathers, claws, and painted skins dangle along the lengths of hemp, the wards left unscathed despite the blackened ground beneath them.  Wisps of smoke rise high from the south, dancing away on the errant breeze."
+    ],
+    "paths": [
+      "Obvious paths: south, out"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21120": "out",
+      "21123": "south"
+    },
+    "timeto": {
+      "21120": 0.2,
+      "21123": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      373,
+      966,
+      388,
+      981
+    ]
+  }
+}

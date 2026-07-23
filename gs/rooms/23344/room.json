@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23344,
+    "title": [
+      "[A Dank Tunnel]"
+    ],
+    "description": [
+      "A light draft blows through the tunnel, bringing a smell of mildew.  The walls and floor sweat with moisture."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "23343": "northeast",
+      "23345": "southeast",
+      "23346": "southwest"
+    },
+    "timeto": {
+      "23343": 0.2,
+      "23345": 0.2,
+      "23346": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      293,
+      681,
+      333,
+      719
+    ],
+    "uid": [
+      264036
+    ]
+  }
+}

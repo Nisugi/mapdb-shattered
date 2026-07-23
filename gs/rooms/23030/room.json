@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23030,
+    "title": [
+      "[Third Floor, West]"
+    ],
+    "description": [
+      "Rope-strung mirrors lay in graduated lengths on either side of the curving archway, casting distorted images by the faint glow of an avian-shaped iron lantern, its flame-lit eyes flickering in the ambient breeze.  A silk-woven partition partially conceals a narrow wooden door and ladder, the screen hung with a variety of household tools left in disarray.  Small wire-formed cages encircle the spiraled wrought iron staircase, the enclosures piled with dusty feathers that spill across the rug-covered floor."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23019": "go archway",
+      "23021": "go door",
+      "23026": "go staircase",
+      "23027": "go ladder",
+      "23029": "east"
+    },
+    "timeto": {
+      "23019": 0.2,
+      "23021": 0.2,
+      "23026": 0.2,
+      "23027": 0.2,
+      "23029": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084042
+    ]
+  }
+}

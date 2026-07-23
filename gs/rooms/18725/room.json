@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 18725,
+    "title": [
+      "[Dark Shrine, Chapel]"
+    ],
+    "description": [
+      "In long ages past, some dark, evil priest once sat upon the large stone chair that occupies this part of the chamber like a throne.  Or perhaps one of the Dark Lords themselves, or one of their dark servants, presided over the evil that was performed here."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "18719": "southwest",
+      "18724": "southeast"
+    },
+    "timeto": {
+      "18719": 0.2,
+      "18724": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      1000,
+      222,
+      1009,
+      231
+    ],
+    "tags": [
+      "lesser vruul"
+    ],
+    "uid": [
+      94040
+    ]
+  }
+}

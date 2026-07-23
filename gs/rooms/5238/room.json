@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 5238,
+    "title": [
+      "[Vornavian Coast, Beached Hulk]"
+    ],
+    "description": [
+      "Rusted weapons and shattered weapons racks reach above the water level here, indicating that this compartment was once the armory.  The store of weapons must have once been fine, but the weapons remaining are ruined.  Spear shafts have warped and splintered, and the blades of glaives and broadswords are pitted and rusted badly.  An open arch leads to the hold to the southeast."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5237": "southeast"
+    },
+    "timeto": {
+      "5237": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      122,
+      615,
+      132,
+      625
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4202148
+    ]
+  }
+}

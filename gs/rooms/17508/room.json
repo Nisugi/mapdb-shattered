@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 17508,
+    "title": [
+      "[Vendaic's Tent, Common Room]"
+    ],
+    "description": [
+      "Birch trees bend into a gentle arc at the tent's wide ceiling, the thin lengths wrapped with suede and rawhide to create a weather-tight seal.  The central pole supports the center of the tent, where a wide opening is positioned over a deep fire pit and allows streams of sunlight to slant across the room.  At the back, a slender tent flap leads further into the tent, while several leather saddlebags and a series of woven sea grass baskets lay in ordered chaos throughout the room."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "17507": "go flap"
+    },
+    "timeto": {
+      "17507": 0.2
+    }
+  }
+}

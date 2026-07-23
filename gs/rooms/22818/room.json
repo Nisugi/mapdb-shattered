@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 22818,
+    "title": [
+      "[Vigil's End, Legion Lane]"
+    ],
+    "description": [
+      "Behind a verdant veil of untamed cattails, a slender, gently babbling streamlet wends alongside the path.  Tawny silt runoff bleeds into the gaps between stepping stones and dapples the pitted rock with clay-infused puddles.  The wild grasses have been hacked away, clearing a sopping track to a circular bark-shingled hut with a thatched river reed dome.  Twin torches burn on either side of the gashed sailcloth curtain covering the doorway."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22817": "west",
+      "22819": "east"
+    },
+    "timeto": {
+      "22817": 0.2,
+      "22819": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1090,
+      334,
+      1112,
+      354
+    ],
+    "tags": [
+      "deep plum direbloom",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "vert drake claw root",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083090
+    ]
+  }
+}

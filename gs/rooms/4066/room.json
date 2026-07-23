@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4066,
+    "title": [
+      "[Shanty Town, South Wall]"
+    ],
+    "description": [
+      "Run-down shacks and makeshift cottages stand crowded in the shade of the south wall of town.  Guardsmen patrolling above seem to not pay much attention to this corner of town, except to occasionally lean over to spit."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4065": "west",
+      "4067": "east"
+    },
+    "timeto": {
+      "4065": 0.2,
+      "4067": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      579,
+      572,
+      599,
+      592
+    ],
+    "uid": [
+      702310
+    ]
+  }
+}

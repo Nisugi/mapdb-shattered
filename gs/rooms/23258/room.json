@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23258,
+    "title": [
+      "[Clovertooth Hall, Upper Gallery]"
+    ],
+    "description": [
+      "Atop a white stone staircase, a circular gallery echoes the round shape of a frosted red and ice blue glass dome far overhead.  Suspended from the center is a rustic silver chandelier that fills the area with the amplified glow of refracted candlelight.  A small halfling child statue leans against a decorative railing at the top of the stairs, gazing downward with childlike wonder on her finely crafted face."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2429": "go staircase",
+      "23259": "northeast",
+      "23261": "northwest"
+    },
+    "timeto": {
+      "2429": 0.2,
+      "23259": 0.2,
+      "23261": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      588,
+      1182,
+      672,
+      1270
+    ],
+    "uid": [
+      4043043
+    ]
+  }
+}

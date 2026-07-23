@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20336,
+    "title": [
+      "[Caligos Isle, High Plateau]"
+    ],
+    "description": [
+      "Dim light invades the mist-shrouded landscape, its source, several shuttered windows high up the dark face of the black shale cliff.  Sharp angles and severe lines lend depth to the imposing shadows that surround a carved stone tavern that is carved into the very mountainside.  The uneven pathway is slick with plant life that is partially hidden in the murk of the night."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20332": "north",
+      "20337": "go tavern",
+      "20338": "go building",
+      "20339": "south"
+    },
+    "timeto": {
+      "20332": 0.2,
+      "20337": 0.2,
+      "20338": 0.2,
+      "20339": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      243,
+      414,
+      255,
+      425
+    ]
+  }
+}

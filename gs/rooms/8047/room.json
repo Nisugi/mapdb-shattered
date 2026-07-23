@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8047,
+    "title": [
+      "[Liath Bheinn, Mountain]"
+    ],
+    "description": [
+      "A large, wind-scarred rock blocks off the northern horizon, leaving this part of the path in shadows.  A huge crow hops around on top of the rock, cawing gleefully."
+    ],
+    "paths": [
+      "Obvious paths: east, west, northwest"
+    ],
+    "location": "Liath Bheinn and Aillidh Brae",
+    "wayto": {
+      "8046": "northwest",
+      "8048": "east",
+      "8056": "west"
+    },
+    "timeto": {
+      "8046": 0.2,
+      "8048": 0.2,
+      "8056": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1114,
+      1084,
+      1124,
+      1094
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:humpbacked puma",
+      "creature:mountain ogre",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4250052
+    ]
+  }
+}

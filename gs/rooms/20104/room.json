@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20104,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Dozens of brightly colored passionflowers paint the green foothills with a reddish hue.  Interspersed among the passionflowers are large patches of thick lavender-petaled flowers.  Though the hills are aromatic, the vast assortment of different flowers makes it difficult to isolate one particular scent."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20103": "southeast",
+      "20105": "northwest"
+    },
+    "timeto": {
+      "20103": 0.2,
+      "20105": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1120,
+      2558,
+      1140,
+      2579
+    ]
+  }
+}

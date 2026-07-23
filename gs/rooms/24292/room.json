@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24292,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "Open to the air of the immense cavern on its northwestern side, the corridor has a low ceiling that is supported by pillars roughly hewn out of the surrounding stone.  Spindly crystals in strange colors sprout from the pillars in geometric configurations.  Though unevenly spaced and crudely worked, the gems pulse in time with fretful bursts of yellowish light, the pattern too regular to be the work of mere nature."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24293": "southwest",
+      "24291": "east"
+    },
+    "timeto": {
+      "24293": 0.2,
+      "24291": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      840,
+      824,
+      870,
+      853
+    ],
+    "uid": [
+      13041206
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11358,
+    "title": [
+      "[Outside Citadel]"
+    ],
+    "description": [
+      "To the south in the ravine, you see a odd contraption that looks like half of a bridge, there are levers and weights and gears and pulleys.  You also stand next to the mighty doors to the Citadel."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11359": "go doors"
+    },
+    "timeto": {
+      "11359": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      219,
+      1271,
+      229,
+      1281
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ]
+  }
+}

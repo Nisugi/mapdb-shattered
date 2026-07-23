@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 17599,
+    "title": [
+      "[Western Harbor, Trident Way]"
+    ],
+    "description": [
+      "Surrounded on either side by dunes covered in sea grass, the cobblestone street culminates in a ramshackle tavern covered with tar-splattered shingles.  Dangling from the lintel on either side of the entry is a pair of copper lanterns, their glass sides reflecting the sunlight in rainbow pools upon the ground.  Beyond the building, gulls dip and swoop, their raucous calls loud and shrill.",
+      "Surrounded on either side by dunes covered in sea grass, the cobblestone street culminates in a ramshackle tavern covered with tar-splattered shingles.  Dangling from the lintel on either side of the entry is a pair of copper lanterns, their warm glow illuminating most of the street and a dilapidated wooden shack."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "wayto": {
+      "17587": "northeast",
+      "17600": "go tavern",
+      "18256": "go shack"
+    },
+    "timeto": {
+      "17587": 0.2,
+      "17600": 0.2,
+      "18256": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      1373,
+      1318,
+      1406,
+      1355
+    ]
+  }
+}

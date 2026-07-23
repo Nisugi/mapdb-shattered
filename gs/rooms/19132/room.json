@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19132,
+    "title": [
+      "[Albatross, Staff Deck]"
+    ],
+    "description": [
+      "Tall railings are festooned along the outside with ribbons and banners, but the deck itself is sparse and large.  Colorful silk tenting rises above the deck, so any above would only see its elegant expanse.  The tent and railings effectively block all view of the deck and any activities held here, but do little to block the elements.  Plain stone floors are slightly angled toward a brass drain at the center, and a heavy stone door leads back into the cabin area."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19121": "go door"
+    },
+    "timeto": {
+      "19121": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      148,
+      113,
+      183,
+      148
+    ]
+  }
+}

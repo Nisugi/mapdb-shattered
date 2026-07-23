@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22630,
+    "title": [
+      "[Brigantine, Main Deck]"
+    ],
+    "description": [
+      "A rectangular sail hanging from a wooden mast casts a large shadow across a misty grey spruce gangplank, while rigging creates a dark, web-like pattern across the planks of the main deck. Along both sides of the ship, some cannons stand at the ready.  A lone gull circles overhead, its sonorous call a greeting to those on board."
+    ],
+    "paths": [
+      "Obvious paths: east, west, up, down"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22631": "west",
+      "22632": "down",
+      "22634": "up",
+      "22636": "east"
+    },
+    "timeto": {
+      "22631": 0.2,
+      "22632": 0.2,
+      "22634": 0.2,
+      "22636": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      356,
+      417,
+      370,
+      431
+    ],
+    "uid": [
+      -7117020
+    ]
+  }
+}

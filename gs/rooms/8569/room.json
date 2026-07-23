@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 8569,
+    "title": [
+      "[Secluded Valley]"
+    ],
+    "description": [
+      "You stand at the base of a jagged path that stretches up the side of a sheer cliff.  To the southeast of here extends a narrow valley, quite hidden and superbly isolated from the rest of the Upper Trollfang region.  Glancing about your surroundings, you also notice that you have made your way far to the east and are now directly south of Zeltoph Mountain."
+    ],
+    "paths": [
+      "Obvious paths: east, up"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "8568": "up",
+      "8570": "east"
+    },
+    "timeto": {
+      "8568": 0.2,
+      "8570": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1239,
+      896,
+      1249,
+      906
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      10111
+    ]
+  }
+}

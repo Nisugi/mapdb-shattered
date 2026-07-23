@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18825,
+    "title": [
+      "[Head Over Heels, Cordwainers]"
+    ],
+    "description": [
+      "The room has been set up to serve as a showcase of the goods available within.  Glass topped cases and gilded racks have been filled with pairs of boots and slippers, all of different design.  Satin-trimmed banners over the arches at the back of the room depict a boldly outlined slipper and a stylized boot.  One wall is hung with a framed sign."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18823": "go mahogany arch",
+      "18923": "go portal"
+    },
+    "timeto": {
+      "18823": 0.2,
+      "18923": 0.2
+    }
+  }
+}

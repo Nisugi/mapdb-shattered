@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23257,
+    "title": [
+      "[Clovertooth, Property Clerk]"
+    ],
+    "description": [
+      "Narrow as a closet and almost as dark, save for a lone oil lamp that emits a sooty wisp of smoke, the tiny office is as neat as possible thanks to several shelves stacked with piles of paper.  A small, battered desk has been pushed up against one wall and rests beneath a sign that simply says \"Deeds.\""
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23255": "north"
+    },
+    "timeto": {
+      "23255": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      198,
+      1564,
+      292,
+      1654
+    ],
+    "uid": [
+      4043041
+    ]
+  }
+}

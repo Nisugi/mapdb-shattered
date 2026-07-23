@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21958,
+    "title": [
+      "[Cold River, Watch Post]"
+    ],
+    "description": [
+      "At the top of a rough-hewn spruce ladder, the nest of the watch post looks out over a sea of white-capped trees.  The timbers of the foundation creak and groan, and the makeshift building sways in the breeze."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21957": "go ladder"
+    },
+    "timeto": {
+      "21957": 0.2
+    },
+    "uid": [
+      7503254
+    ]
+  }
+}

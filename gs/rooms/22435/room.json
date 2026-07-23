@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22435,
+    "title": [
+      "[Groundskeeper's Yard]"
+    ],
+    "description": [
+      "Seated atop a wooded knoll is a modest stone and daub cottage.  To the north, the moon reflects off icy Lake Sasalis, its luminous glow shining between the trees.  A winding path leads back toward the openness of the commons."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22434": "north",
+      "22436": "go path",
+      "22437": "go cottage"
+    },
+    "timeto": {
+      "22434": 0.2,
+      "22436": 0.2,
+      "22437": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      673,
+      544,
+      723,
+      596
+    ],
+    "uid": [
+      8211329
+    ]
+  }
+}

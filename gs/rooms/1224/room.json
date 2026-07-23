@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 1224,
+    "title": [
+      "[Vipershroud, Sheer Cliff]"
+    ],
+    "description": [
+      "The trail, coming from the northwest, confronts a sheer cliff.  Peering up into the darkness reveals little about the upper cliff edge, except for perhaps a glimpse of a shadowy tree root or two.  A huge boulder shores up part of the cliff, and the prickly brambles and sharp rocks restrict movement along the cliff face to a few feet in either direction.",
+      "The trail, coming from the northwest, confronts a sheer cliff.  Peering up into the shadowy tree cover reveals little about the upper cliff edge, except for perhaps a glimpse of a tree root or two.  A huge boulder shores up part of the cliff, and the prickly brambles and sharp rocks restrict movement along the cliff face to a few feet in either direction."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Vipershroud",
+    "wayto": {
+      "1223": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nempty_hands\nfput 'stance offensive'\nmove 'climb boulder'\nwaitrt?\nfput 'stance defensive'\nfill_hands",
+      "1225": "northwest"
+    },
+    "timeto": {
+      "1223": 10.0,
+      "1225": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      102,
+      859,
+      112,
+      869
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "creature:dark panther",
+      "creature:tree viper",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "haphip root",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "pothinir grass",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some murkweed",
+      "some pothinir grass",
+      "some woth flower",
+      "sprig of wild lilac",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower"
+    ],
+    "uid": [
+      2190006
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6732,
+    "title": [
+      "[Upper Dragonsclaw, Twisted Path]"
+    ],
+    "description": [
+      "A small hilltop looms to the southeast, marking the end of this quiet path.  Clouds roll in from the valley below, and you try to catch your breath as you realize you've climbed quite high into the mountainside.  The chilling wind whistles down from above, stirring dust along the path."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6731": "west",
+      "6733": "southeast"
+    },
+    "timeto": {
+      "6731": 0.2,
+      "6733": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      311,
+      874,
+      321,
+      884
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      4121016
+    ]
+  }
+}

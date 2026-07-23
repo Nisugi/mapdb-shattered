@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20516,
+    "title": [
+      "[Caligos Isle, Cavern Split]"
+    ],
+    "description": [
+      "Various sounds amplify within the expansive chamber, the flap of unseen wings drowned out by the screech of grinding rock against rock.  Thin steam vents create a curtain of vapor that obscures the offshoots along the grey-cast cavern, each vent exploding into a crescendo of hissing."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20514": "up",
+      "20517": "go rope",
+      "20543": "northwest",
+      "20545": "northeast"
+    },
+    "timeto": {
+      "20514": 0.2,
+      "20517": 0.2,
+      "20543": 0.2,
+      "20545": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      607,
+      353,
+      618,
+      366
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23053,
+    "title": [
+      "[A Burning Desire, Storefront]"
+    ],
+    "description": [
+      "A variety of scents waft throughout the room, a mixture of jasmine, lavender, and vanilla incense burning in brass sconces scattered throughout the space.  A polished cabinet made of maoral stands adjacent to a three-legged granite table that has several lamps atop it.  Flickering in the lantern light, small wisps of ecru smoke tease the dried herbs that hang from the rafters."
+    ],
+    "paths": [
+      "Obvious paths: east, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22815": "out",
+      "23054": "east"
+    },
+    "timeto": {
+      "22815": 0.2,
+      "23054": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084104
+    ]
+  }
+}

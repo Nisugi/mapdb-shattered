@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16668,
+    "title": [
+      "[Underground Tunnel]"
+    ],
+    "description": [
+      "The passage ends abruptly here in a ramshackle wall of old boards and planks.  The odor of mildew is almost overpowering, assaulting your nostrils like a wild animal.  A thin layer of slime covers most of the walls and floor, providing an ideal breeding space for all variety of worms and slugs."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "437": "go hole",
+      "16667": "north"
+    },
+    "timeto": {
+      "437": 0.2,
+      "16667": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      297,
+      968,
+      332,
+      1001
+    ],
+    "uid": [
+      261057
+    ]
+  }
+}

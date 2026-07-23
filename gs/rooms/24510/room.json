@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24510,
+    "title": [
+      "[Raining Caves, Tunnel]"
+    ],
+    "description": [
+      "Streaming in from the east, a rancid miasma resembling a cross between rotten eggs and animal excrement makes breathing an arduous task.  Sizeable water drops rain down upon anything beneath the persistant seepage.  Previous attempts to illuminate these tunnels have proven undoubtedly futile, validated by rusty iron sconces with unused candles whose wicks weep with moisture."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24505": "west",
+      "24511": "east"
+    },
+    "timeto": {
+      "24505": 0.2,
+      "24511": 0.2
+    },
+    "uid": [
+      13150113
+    ]
+  }
+}

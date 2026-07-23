@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24335,
+    "title": [
+      "[Solhaven, Dungeon]"
+    ],
+    "description": [
+      "Throughout the length of the corridor, mold and mildew encrust the granite stone walls of each cell.  Dim torchlight offers little visibility to the area.  The air is cold and damp providing little comfort to the denizens of these cells nor any other in this forsaken place."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "24336": "go steps",
+      "24337": "go door",
+      "24334": "south"
+    },
+    "timeto": {
+      "24336": 0.2,
+      "24337": 0.2,
+      "24334": 0.2
+    },
+    "uid": [
+      4740139
+    ]
+  }
+}

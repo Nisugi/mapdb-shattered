@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 8443,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "Dust devils whirl about in the shrieking wind, whipping across the stones and through your clothing.  A treacherous path winds its way around the mountain and a steep trail heads up the mountainside, neither way looking particularly easy."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8440": "climb trail",
+      "8444": "southeast",
+      "8449": "northwest"
+    },
+    "timeto": {
+      "8440": 0.2,
+      "8444": 0.2,
+      "8449": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      518,
+      803,
+      528,
+      813
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:dark shambler",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      16061
+    ]
+  }
+}

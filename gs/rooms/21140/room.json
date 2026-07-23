@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21140,
+    "title": [
+      "[Reim Settlement, Courtyard]"
+    ],
+    "description": [
+      "Near the apex of the path's curvature, an ethereal lamp hung from a long iron post flickers heatlessly.  To the east, hollowed shouts can be heard, followed by a strange echo.  Empty suits of armor are stacked in a neat pile with a single blackened lance pinning them into the rough cobblestone pavers."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21133": "southwest",
+      "21141": "northwest",
+      "21142": "east"
+    },
+    "timeto": {
+      "21133": 0.2,
+      "21141": 0.2,
+      "21142": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      340,
+      538,
+      354,
+      551
+    ]
+  }
+}

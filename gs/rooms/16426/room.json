@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16426,
+    "title": [
+      "[Firefly Villa, Landing]"
+    ],
+    "description": [
+      "Rich plum carpeting converges upon the landing from the western and southern hallway sections, though they terminate just before reaching the landing.  A spiraling staircase is flanked by mahogany-inlaid newel posts crafted of white birch, while opposite stands an enormous polished copper mirror."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "wayto": {
+      "12337": "west",
+      "16425": "climb staircase",
+      "16446": "south"
+    },
+    "timeto": {
+      "12337": 0.2,
+      "16425": 0.2,
+      "16446": 0.2
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 2453,
+    "title": [
+      "[A Cozy Cottage]"
+    ],
+    "description": [
+      "Rich, knotted wood paneling lines the walls, hung with tapestries in autumn colors of russet and deep green.  Small windows bedecked with red and yellow leaf-patterned curtains look out on the icy lane, and several polished brass oil-lamps warmly illuminate the room."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "2452": "go door",
+      "2454": "west"
+    },
+    "timeto": {
+      "2452": 0.2,
+      "2454": 0.2
+    }
+  }
+}

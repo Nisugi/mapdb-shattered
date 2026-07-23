@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23111,
+    "title": [
+      "[The Cloaked Eclipse]"
+    ],
+    "description": [
+      "Heavily curtained glaesineth doors lead out to a rimed veranda, and swathes of silver-shot ebon velvet are draped across the walls and ceiling.  Myriad moths of arathiel and aragless hang from moonlight-hued ribbons of lotus silk, framing a series of copper cloak pegs.  Dangling from a veniom wire, a moth-embossed parchment floats above a star-carved amethyst case."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22802": "out",
+      "23112": "west"
+    },
+    "timeto": {
+      "22802": 0.2,
+      "23112": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084509
+    ]
+  }
+}

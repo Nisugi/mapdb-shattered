@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 5413,
+    "title": [
+      "[Bonespear Tower, Antechamber]"
+    ],
+    "description": [
+      "Two grand arches reach up towards the ceiling, and both have been completely covered with chipped and yellowed bone fragments.  The floor is covered with dust, and the antechamber itself is empty save for some scattered unidentifiable bits of debris."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Bonespear Tower",
+    "wayto": {
+      "5411": ";e move 'go iron door'",
+      "5417": "north"
+    },
+    "timeto": {
+      "5411": 0.2,
+      "5417": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      906,
+      1070,
+      916,
+      1080
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      319101
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22811,
+    "title": [
+      "[Darkbriar Woods, Haunted Bridge]"
+    ],
+    "description": [
+      "Dark cedars, rowan, and ash crowd together and join branches over the main path, casting eerie shadows across the area, and trails lead through the snow and underbrush to a variety of buildings.  A stream meanders to and fro with a twisting bridge arching from steep mossy bank to steep mossy bank."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22810": "west",
+      "22812": "east",
+      "23093": "go stone tower"
+    },
+    "timeto": {
+      "22810": 0.2,
+      "22812": 0.2,
+      "23093": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1167,
+      243,
+      1188,
+      265
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083083
+    ]
+  }
+}

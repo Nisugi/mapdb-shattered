@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 11858,
+    "title": [
+      "[Old Ta'Faendryl, The Palestra]"
+    ],
+    "description": [
+      "A large rectangular space formed by a series of walls built between broken towers, opens out to the north.  The remains of several barrack-like buildings, low and roofless, occupy the opposite end of the field.  Positioned in this corner of the field is the statue of a woman perched on the edge of a wall that circles around a deep well."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11857": "south",
+      "11859": "north",
+      "11862": "west",
+      "11863": "northwest",
+      "11866": "go well"
+    },
+    "timeto": {
+      "11857": 0.2,
+      "11859": 0.2,
+      "11862": 0.2,
+      "11863": 0.2,
+      "11866": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1172,
+      609,
+      1182,
+      619
+    ],
+    "tags": [
+      "large sunflower",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "sprig of columbine"
+    ],
+    "uid": [
+      17004180
+    ]
+  }
+}

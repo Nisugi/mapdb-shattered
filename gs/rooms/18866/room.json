@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 18866,
+    "title": [
+      "[Glass Works, Front Room]"
+    ],
+    "description": [
+      "A splintered oak table and a heavy thanot counter rest along the far wall to either side of a painted black arch.  Tiny fragments of light reflect off the goods on the tables, appearing as stars on the black velvet that hangs off the ends of the glass panes above and covers the walls.  A wooden hatch leads back to the cargo hold."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18860": "go hatch",
+      "18901": "go arch",
+      "18902": "west",
+      "18903": "east"
+    },
+    "timeto": {
+      "18860": 0.2,
+      "18901": 0.2,
+      "18902": 0.2,
+      "18903": 0.2
+    }
+  }
+}

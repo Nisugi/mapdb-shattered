@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21803,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "The pale grey walls give the impression of closing in as this portion of the tunnel narrows to form a tightly confined space.  Passage is made more difficult by the presence of fallen rocks, obliterating what once may have been an accessible path.  A tremendous heat generating from the floor and walls makes them almost too hot to touch.  A reddish glow emanates from the edges of a nearby fissure."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21802": "north",
+      "21804": "out"
+    },
+    "timeto": {
+      "21802": 0.2,
+      "21804": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      231,
+      117,
+      246,
+      132
+    ],
+    "uid": [
+      7131014
+    ]
+  }
+}

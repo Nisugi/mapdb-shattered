@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23256,
+    "title": [
+      "[Clovertooth, Cartage]"
+    ],
+    "description": [
+      "Dirt and wood shavings litter the ground of the cramped office, which is crammed with neatly stacked crates, barrels, and multifarious other pieces of luggage.  A dour master porter oversees the proceedings, a grim look on his face.  Beneath an azure banner that loudly declares, \"You buy it, we move it\" is a prominent spruce sign listing a variety of stipulations and clauses."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23255": "south"
+    },
+    "timeto": {
+      "23255": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      202,
+      1180,
+      290,
+      1270
+    ],
+    "uid": [
+      4043040
+    ]
+  }
+}

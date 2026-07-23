@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8050,
+    "title": [
+      "[Liath Bheinn, Mountain]"
+    ],
+    "description": [
+      "A few scrawny grouse peck nervously at the ground, searching for anything edible that may have escaped the notice of the ever-harsh wind."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Liath Bheinn and Aillidh Brae",
+    "wayto": {
+      "8049": "west",
+      "8051": "east"
+    },
+    "timeto": {
+      "8049": 0.2,
+      "8051": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1194,
+      1084,
+      1204,
+      1094
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:humpbacked puma",
+      "creature:mountain ogre",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4250055
+    ]
+  }
+}

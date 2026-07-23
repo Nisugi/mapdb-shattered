@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 1989,
+    "title": [
+      "[Sorcerer Guild, Entrance]"
+    ],
+    "description": [
+      "Seamlessly fitted white marble cobblestones lead up to a silver gate.  Tall, white marble walls shot with silver veins enclose the compound."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1859": "south",
+      "15931": "go gate"
+    },
+    "timeto": {
+      "1859": 0.2,
+      "15931": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      116,
+      126,
+      152,
+      162
+    ],
+    "tags": [
+      "restricted:19005:prof:Sorcerer",
+      "sorcerer guild",
+      "sorcererguild"
+    ],
+    "uid": [
+      662001
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2129,
+    "title": [
+      "[Lava Flows, Cinder Cone]"
+    ],
+    "description": [
+      "Steam rises from a dormant cinder cone that protrudes from the base of the volcano here.  Much smaller than its parent, the cinder cone still stands a good six or seven man-heights above the surrounding slope."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, northwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2128": "east",
+      "2130": "southeast",
+      "2131": "northwest"
+    },
+    "timeto": {
+      "2128": 0.2,
+      "2130": 0.2,
+      "2131": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1047,
+      598,
+      1057,
+      608
+    ],
+    "tags": [
+      "blue poppy",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050013
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 17069,
+    "title": [
+      "[Wizard Guild, Store Room]"
+    ],
+    "description": [
+      "Thick wood timbers support the walls of the round circular chamber and are each decorated with a brightly burning torch in a sconce.  Multiple shelves line the walls, bowing underneath the weight of dozens of jars and containers.  A polished slate table sits in the center of the room laden with several stone mortars."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "17063": "west"
+    },
+    "timeto": {
+      "17063": 0.2
+    },
+    "tags": [
+      "River's Rest wizard alchemy shop",
+      "wizard alchemy shop"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 2002,
+    "title": [
+      "[Greymist Wood]"
+    ],
+    "description": [
+      "The massive trees of Greymist begin to give way to willows, as solid ground yields to a muddy black silt that threatens to snatch boots off with every step.  Through the dangling branches of the willows, one can barely see a spit extending out into the moonlit sea to the west.  To the south, the inviting water of a large lagoon is visible.",
+      "The massive trees of Greymist begin to give way to willows, as solid ground yields to a muddy black silt that threatens to snatch boots off with every step.  Through the dangling branches of the willows, one can see a spit extending out into the sea to the west.  To the south, the inviting water of a large lagoon is visible."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "Greymist Woods",
+    "wayto": {
+      "2001": "northeast",
+      "2003": "north"
+    },
+    "timeto": {
+      "2001": 0.2,
+      "2003": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      257,
+      395,
+      267,
+      405
+    ],
+    "tags": [
+      "blue passionflower",
+      "luckbloom blossom",
+      "pink heliconia",
+      "red heliconia",
+      "slender twig",
+      "some calamia fruit",
+      "some haphip root",
+      "some pothinir grass",
+      "some talneo root",
+      "some tree bark",
+      "some woth flower",
+      "stick",
+      "white passionflower",
+      "wild gooseberry",
+      "yellow heliconia",
+      "yellow passionflower"
+    ],
+    "uid": [
+      3021006
+    ]
+  }
+}

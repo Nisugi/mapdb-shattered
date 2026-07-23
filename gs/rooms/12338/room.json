@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 12338,
+    "title": [
+      "[Cobblestone Path]"
+    ],
+    "description": [
+      "The cobblestone path narrows slightly as the sidewalk becomes wider, creating better access for the pedestrian.  Houses and cottages dot the areas, many of them nondescript and rather ordinary.  One particular cottage stands out from the rest because of the driftwood gate that has a flower painted into its face.  Just over a rise to the west, a large stone wall covered with climbing ivy is fitted with a white picket gate set before a pathway leading to the west, while the path to the east leads to town center.",
+      "The cobblestone path narrows slightly as the sidewalk becomes wider, creating better access for the pedestrian.  Houses and cottages dot the areas, many of them nondescript and rather ordinary.  One particular cottage stands out from the rest because of the driftwood gate that has a flower painted into its face.  A large stone wall covered with climbing ivy is fitted with a white picket gate set before a pathway that leads to the west, the moonlight causing the ivy to pale to a greyish-green."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "12299": "east",
+      "17519": "go picket gate",
+      "18234": "go gate",
+      "20966": "go wooden gate"
+    },
+    "timeto": {
+      "12299": 0.2,
+      "17519": 0.2,
+      "18234": 0.2,
+      "20966": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2071,
+      1319,
+      2107,
+      1358
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      3201049
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 14044,
+    "title": [
+      "[Castle Varunar, Outer Ward]"
+    ],
+    "description": [
+      "A stack of wagon wheels leans against the outer wall, the wood seemingly infested with termites.  Several rotting wooden shacks and storage bins form a circle around the wheels, giving one the impression this was once a storage depot of some kind."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14043": "east",
+      "14045": "west"
+    },
+    "timeto": {
+      "14043": 0.2,
+      "14045": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      613,
+      40,
+      623,
+      50
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:roa'ter",
+      "creature:rotting corpse",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some motherwort",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750019
+    ]
+  }
+}

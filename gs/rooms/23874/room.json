@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 23874,
+    "title": [
+      "[Moonsedge, Gem Shop]"
+    ],
+    "description": [
+      "Paintings of fanciful trinkets and ostentatious adornments line the walls of the store, likely a mirror to the jewelry that once lined beds of black velvet near to the windows.  Not a trace of gold glistens within the looted shop.  Even the inlay on the counter has been pried free."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23873": "out"
+    },
+    "timeto": {
+      "23873": 0.2
+    },
+    "uid": [
+      4577057
+    ]
+  }
+}

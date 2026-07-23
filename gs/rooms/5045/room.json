@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 5045,
+    "title": [
+      "[Marshtown, Jag Hill]"
+    ],
+    "description": [
+      "The walkway widens considerably for a stretch into an oval bulge.  No buildings can be found this far along, and the boardwalk opens to the surrounding marsh.  Railings border the walkway, and benches and tables line the edges of the planks, providing a place to rest and perhaps have a meal.  To the northeast, a muddy path rises out of the marsh and climbs a tall hill."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the lowlands of Marshtown",
+    "wayto": {
+      "5044": "southeast",
+      "5046": "climb path",
+      "11757": "go gate"
+    },
+    "timeto": {
+      "5044": 0.2,
+      "5046": 0.2,
+      "11757": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      737,
+      622,
+      767,
+      652
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4744021
+    ]
+  }
+}

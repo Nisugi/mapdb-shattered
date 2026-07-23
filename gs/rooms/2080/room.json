@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 2080,
+    "title": [
+      "[Teras Isle, Fhorian Village]"
+    ],
+    "description": [
+      "The road comes to a complete stop here as the vines have blocked any chance of you going further north, their heavy thorns barring your way.  Only a small opening allows you to move in any other direction without tearing the flesh from your bones."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2079": "south",
+      "2081": "east"
+    },
+    "timeto": {
+      "2079": 0.2,
+      "2081": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      271,
+      767,
+      279,
+      775
+    ],
+    "tags": [
+      "some pothinir grass"
+    ],
+    "uid": [
+      3030204
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3789,
+    "title": [
+      "[Thanatoph, Narrow Ledge]"
+    ],
+    "description": [
+      "The ledge widens slightly only to constrict again in an undulating pattern forcing you to crawl along at a snail's pace.  The stench of rotting flesh carried on the wind from Potter's Field below wraps itself around you, tugging at you."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3765": "down",
+      "3790": "up"
+    },
+    "timeto": {
+      "3765": 0.2,
+      "3790": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      734,
+      805,
+      744,
+      815
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:stone giant",
+      "creature:stone troll",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291033
+    ]
+  }
+}

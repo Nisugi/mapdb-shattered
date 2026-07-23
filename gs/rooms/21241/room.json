@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21241,
+    "title": [
+      "[The Sable Quietus, Passage]"
+    ],
+    "description": [
+      "Dimly lit by tallows placed in wrought iron sconces, the small passage has rough wooden walls and a packed dirt floor.  Rickety wooden stairs ascend to the floor above along the western edge, while white-washed oak planks form a descending staircase that disappears below.  A faded curtain outlined in light is the only other means of exiting the space."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20601": "go curtain",
+      "21277": "go staircase",
+      "21278": "go stairs"
+    },
+    "timeto": {
+      "20601": 0.2,
+      "21277": 0.2,
+      "21278": 0.2
+    }
+  }
+}

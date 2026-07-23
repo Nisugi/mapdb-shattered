@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 17049,
+    "title": [
+      "[Temple of Ronan, Courtyard]"
+    ],
+    "description": [
+      "The courtyard lawns are well kept and beautifully landscaped.  Many varieties of night-blooming flowers are planted in beds bordering the temple walls, and tall cast iron lamposts are placed evenly along the onyx flagstone path to provide light at night.  A high stone wall separates temple grounds from the rest of the town."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the town of Solhaven",
+    "wayto": {
+      "17054": "south"
+    },
+    "timeto": {
+      "17054": 0.2
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 184,
+    "title": [
+      "[Ta'Illistim, Shimmarglin Court]"
+    ],
+    "description": [
+      "Crenellated like a miniature fortress, the facade of the city's armory towers above.  Though the building's grey stone walls are weathered with time they still show the chisel marks used to form the massive blocks.  Twin bronzed breastplates flank the wide door leading into the establishment.  Several city guardsmen stand nonchalantly nearby watching for signs of troublemakers."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "27": "southeast",
+      "185": "northwest",
+      "4012": "go armory"
+    },
+    "timeto": {
+      "27": 0.2,
+      "185": 0.2,
+      "4012": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1127,
+      654,
+      1150,
+      674
+    ],
+    "uid": [
+      13100043
+    ]
+  }
+}

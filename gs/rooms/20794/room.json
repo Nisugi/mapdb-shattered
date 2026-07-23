@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20794,
+    "title": [
+      "[Windfellow's Retreat, Dungeon]"
+    ],
+    "description": [
+      "A low-hanging, rough, stone archway leads into a larger flooded chamber.  The meager amount of light provided by the fungi only highlights the unrelenting blackness of the water that covers the floor here.  Broken down torture equipment litters the room, appearing as little more than looming shadows."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20753": "north",
+      "20795": "go slab",
+      "20797": "go gate",
+      "20798": "south"
+    },
+    "timeto": {
+      "20753": 0.2,
+      "20795": 0.2,
+      "20797": 0.2,
+      "20798": 0.2
+    }
+  }
+}

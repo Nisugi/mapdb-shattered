@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18947,
+    "title": [
+      "[The Palace of the Sun]"
+    ],
+    "description": [
+      "Heavy, musky incense rises from a lion-shaped bronze brazier to swirl hypnotically through the silk-walled tent.  A grey goat wool-draped shelf stands above an engraved black strongbox, allowing just enough space beneath the shelf for access.  Against the tent's rear wall is a battered leather trunk beside a burnished copper platter etched with a wavy-rayed sun set on spindly copper legs, offering exotic provisions to visitors.  The air is quite warm inside, causing the cooler air that drifts in whenever someone pushes past the tent flap to come rather as a shock."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "251": "go flap",
+      "18961": "east"
+    },
+    "timeto": {
+      "251": 0.2,
+      "18961": 0.2
+    }
+  }
+}

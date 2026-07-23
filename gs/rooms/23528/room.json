@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23528,
+    "title": [
+      "[Shadowplay, Niche]"
+    ],
+    "description": [
+      "The stony alcove is mostly barren, save for a broad shelf that is set into the entire lower length of the surrounding walls.  Serving as the only other adornment, a vaalin-barred glass lantern looms above the space, its flickering interior casting a pale, silvered glow over the whole room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "23117": "go passage"
+    },
+    "timeto": {
+      "23117": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084523
+    ]
+  }
+}

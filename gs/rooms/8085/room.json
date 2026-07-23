@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 8085,
+    "title": [
+      "[Luinne Bheinn, Settlement]"
+    ],
+    "description": [
+      "A lone house occupies this area.  Dark shaded shutters and door lend a sad feel to the house and its environs.  A leafless dwarf birch grows next to the house, completing the grey bleakness of the place."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8084": "northeast",
+      "8088": "west",
+      "8089": "southeast"
+    },
+    "timeto": {
+      "8084": 0.2,
+      "8088": 0.2,
+      "8089": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1001,
+      733,
+      1011,
+      743
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251043
+    ]
+  }
+}

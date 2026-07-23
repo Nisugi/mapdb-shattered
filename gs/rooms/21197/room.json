@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21197,
+    "title": [
+      "[Reim Castle, West Wing]"
+    ],
+    "description": [
+      "Lining the walls are several doorless chambers filled with cartons and crates of all shapes and sizes.  A row of wheeled serving carts lined up along one wall are immaculately clean.  Starting from the floor, a thin oak banister rises up and ascends the wall heading deeper into the wing.  The plush crimson carpet stops abruptly here, knotted and burled wooden planks continue onward."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21168": "south",
+      "21198": "northwest"
+    },
+    "timeto": {
+      "21168": 0.2,
+      "21198": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      242,
+      307,
+      254,
+      322
+    ]
+  }
+}

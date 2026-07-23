@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11183,
+    "title": [
+      "[Garrison, Hallway]"
+    ],
+    "description": [
+      "Several parts of skeletons lie about the floor, a few of them looking as though they were literally ripped in two by some unknown force.  The floor is stained a dark brown, probably from all the blood that flowed here."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "3866": "east",
+      "11182": "south",
+      "11185": "north",
+      "11187": "west"
+    },
+    "timeto": {
+      "3866": 0.2,
+      "11182": 0.2,
+      "11185": 0.2,
+      "11187": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      571,
+      329,
+      581,
+      339
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "no forageables"
+    ],
+    "uid": [
+      2100022
+    ]
+  }
+}

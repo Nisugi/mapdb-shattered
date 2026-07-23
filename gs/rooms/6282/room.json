@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 6282,
+    "title": [
+      "[Kobold Village]"
+    ],
+    "description": [
+      "This part of the village is not only shabby, it's boring.  Absolutely nothing distinguishes the meritless huts, one from another.  The kobolds who live here must shuffle off sadly into the forest each day with little hope of anything interesting in their pathetic lives... unless they are fortunate enough to find an end to their miserable existences at the swordpoint of some Wehnimerian whelp."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6269": "northwest",
+      "6275": "east",
+      "6283": "go hovel"
+    },
+    "timeto": {
+      "6269": 0.2,
+      "6275": 0.2,
+      "6283": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      176,
+      454,
+      186,
+      464
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:big ugly kobold",
+      "creature:kobold",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      373009
+    ]
+  }
+}

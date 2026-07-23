@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11494,
+    "title": [
+      "[Ruined Tower, Courtyard]"
+    ],
+    "description": [
+      "Only small sections of the walls surrounding the courtyard retain the images painted on them in years gone by.  Although badly faded by long exposure to the sun and salt air, the remaining designs are sufficiently intact to reveal an aquatic motif."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "location": "the Ruined Tower",
+    "wayto": {
+      "11493": "south",
+      "11496": "southwest",
+      "11497": "west"
+    },
+    "timeto": {
+      "11493": 0.2,
+      "11496": 0.2,
+      "11497": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      873,
+      928,
+      883,
+      938
+    ],
+    "tags": [
+      "creature:hisskra chieftain",
+      "creature:hisskra warrior",
+      "creature:water wyrd",
+      "no forageables"
+    ],
+    "uid": [
+      305022
+    ]
+  }
+}

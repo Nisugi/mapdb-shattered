@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 6304,
+    "title": [
+      "[Dirt Mines, Mud Pits]"
+    ],
+    "description": [
+      "The drip-drop of water and the squish-squash of mud echo through these low tunnels and subterranean pockets.  Bubbles of foul smelling air struggle free from the muck nearby, splattering everything.  Not that you'd notice."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6303": ";e move 'climb roots'",
+      "6305": "northwest"
+    },
+    "timeto": {
+      "6303": 0.2,
+      "6305": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      145,
+      137,
+      155,
+      147
+    ],
+    "tags": [
+      "creature:giant rat",
+      "creature:kobold",
+      "creature:rabid squirrel",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot"
+    ],
+    "uid": [
+      372030
+    ]
+  }
+}

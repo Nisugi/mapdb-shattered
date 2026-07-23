@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1320,
+    "title": [
+      "[Plateau, Flynth River]"
+    ],
+    "description": [
+      "Game trails crisscross the area, most heading towards a copse of trees to the east.  A grouse, flushed from the tall grass, squawks loudly as it flies up and away."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1319": "north",
+      "1321": "southwest"
+    },
+    "timeto": {
+      "1319": 0.2,
+      "1321": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      106,
+      661,
+      116,
+      671
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:urgh",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2131020
+    ]
+  }
+}

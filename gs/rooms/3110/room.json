@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3110,
+    "title": [
+      "[Abandoned Farm, Yard]"
+    ],
+    "description": [
+      "A ravine is visible beneath the bramble hedge.  The dark, rocky sides and black brambles are accentuated by the patches of white snow."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3109": "south",
+      "3111": "northwest",
+      "3112": "climb rav"
+    },
+    "timeto": {
+      "3109": 0.2,
+      "3111": 0.2,
+      "3112": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      784,
+      434,
+      794,
+      444
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4124030
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19494,
+    "title": [
+      "[Black Banyan, Northerly Limb]"
+    ],
+    "description": [
+      "The leaves of the banyan grow thickly in clusters, creating a tunnel effect atop the oversized bough.  Just beyond the barrier created by a patch of rope netting, the branch narrows considerably.  A single lantern hangs overhead, casting a dim illumination and throwing the edges of the limb into sharp shadow."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19493": "south",
+      "19495": "northwest",
+      "19503": "go pavilion"
+    },
+    "timeto": {
+      "19493": 0.2,
+      "19495": 0.2,
+      "19503": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1243,
+      528,
+      1279,
+      564
+    ]
+  }
+}

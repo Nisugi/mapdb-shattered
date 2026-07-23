@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7425,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "Dust, dirt, and mud... the tunnel grows more and more monotonous with every step.  The only saving grace of this unremarkable tunnel is that it continues both north and south."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7424": "north",
+      "7426": "south"
+    },
+    "timeto": {
+      "7424": 0.2,
+      "7426": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1178,
+      136,
+      1186,
+      144
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158021
+    ]
+  }
+}

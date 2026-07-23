@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7576,
+    "title": [
+      "[Dark Cavern, Tunnels]"
+    ],
+    "description": [
+      "You make your way around dozens of glistening stalagmites formed by the muddy water that drips from the ceiling.  Glowing lichen covers everything, each falling droplet of water shining in its greenish light.  A small passage leads off to the northwest."
+    ],
+    "paths": [
+      "Obvious exits: north, south, northwest"
+    ],
+    "location": "the dark caverns",
+    "wayto": {
+      "7575": "south",
+      "7577": "north",
+      "7580": "northwest"
+    },
+    "timeto": {
+      "7575": 0.2,
+      "7577": 0.2,
+      "7580": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      198,
+      1128,
+      208,
+      1138
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant ant",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      47012
+    ]
+  }
+}

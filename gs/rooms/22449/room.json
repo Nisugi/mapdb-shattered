@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22449,
+    "title": [
+      "[Summit Academy, Ellipse]"
+    ],
+    "description": [
+      "A ring of towering conifers grows out of the snow-covered, frozen ground.  In the center, a broad stone-ringed firepit is surrounded by several carved stone benches.  The starlit sky possesses a clarity only realized in thin, frigid mountain air.  The peddler Zakabie stands near a small cart with an oiled canvas canopy."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22436": "east",
+      "22441": "north",
+      "22443": "west",
+      "22446": "south"
+    },
+    "timeto": {
+      "22436": 0.2,
+      "22441": 0.2,
+      "22443": 0.2,
+      "22446": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      409,
+      357,
+      461,
+      408
+    ],
+    "uid": [
+      8211301
+    ]
+  }
+}

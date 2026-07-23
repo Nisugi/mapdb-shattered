@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 10726,
+    "title": [
+      "[Plains of Bone, Boneyard]"
+    ],
+    "description": [
+      "Bones float in the shallow pond like pale fish while the reflections of stars above twinkle in the water ripples.  In fact, a few fish skeletons can be seen along the low bank.  The bones have been picked clean, no flesh or scales remain.",
+      "Bones float in the shallow pond like pale fish.  In fact, a few fish skeletons can be seen along the low bank.  The bones have been picked clean, no flesh or scales remain."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10725": "northeast",
+      "10727": "north"
+    },
+    "timeto": {
+      "10725": 0.2,
+      "10727": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      668,
+      282,
+      679,
+      292
+    ],
+    "tags": [
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "lady slipper blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some haphip root",
+      "some mistweed",
+      "some talneo root",
+      "some wingstem root",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom",
+      "wood violet"
+    ],
+    "uid": [
+      14011048
+    ]
+  }
+}

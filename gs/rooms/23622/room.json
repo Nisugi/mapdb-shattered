@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23622,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "A gnarled ebonwood tree lays slanted against a stone-forged cottage, its bark emitting an orange-red glow from within the trunk, the branches warping with the heat of the fire.  The occasional sound of crumbling rock echoes from within the home, followed by the crackle of consuming flame."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23621": "west",
+      "23623": "east"
+    },
+    "timeto": {
+      "23621": 0.2,
+      "23623": 0.2
+    },
+    "uid": [
+      8086051
+    ]
+  }
+}

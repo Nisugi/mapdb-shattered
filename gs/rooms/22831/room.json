@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22831,
+    "title": [
+      "[Vigil's End, Armistice Avenue]"
+    ],
+    "description": [
+      "Multihued banners embellished with various crests are proudly displayed beneath the eaves on the architectural hodgepodge of houses.  Adding to the pops of color that enliven the grey-cast street, planter boxes teem with muted blue vinca, sweet alyssum, and sanguine-stained coleus.  Wooden crates, washed blue and stamped with a silver oak, sit stacked beside the smeared, many-paned window of a squat shop set between prickly, leafless hawthorn trees."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22830": "west",
+      "22832": "east",
+      "23143": "go shop"
+    },
+    "timeto": {
+      "22830": 0.2,
+      "22832": 0.2,
+      "23143": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1244,
+      411,
+      1266,
+      433
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083103
+    ]
+  }
+}

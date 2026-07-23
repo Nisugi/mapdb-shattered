@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 10542,
+    "title": [
+      "[Lunule Weald, Slade]"
+    ],
+    "description": [
+      "A large, dead branch is stuck into the ground and circled by black and silver painted rocks.  No grass grows near the branch, though the dirt surrounding it appears fertile.  There is no breeze, and the air is deathly silent."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west, northwest"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10541": "northwest",
+      "10543": "southeast",
+      "10557": "west",
+      "10558": "southwest"
+    },
+    "timeto": {
+      "10541": 0.2,
+      "10543": 0.2,
+      "10557": 0.2,
+      "10558": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      580,
+      1493,
+      591,
+      1504
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "Imaera's Lace",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nightbloom blossom",
+      "pink clover blossom",
+      "pothinir grass",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some brostheras grass",
+      "some motherwort",
+      "some pothinir grass",
+      "sprig of Imaera's Lace",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "tobacco leaves",
+      "trollfear mushroom",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild orchid",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      14016007
+    ]
+  }
+}

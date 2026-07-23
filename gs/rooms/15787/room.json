@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 15787,
+    "title": [
+      "[Registrar's Office, Booth]"
+    ],
+    "description": [
+      "You've entered a space which is wedged between two rows of filing cabinets and sectioned off by a threadbare wool curtain.  Inside is a scratched modwir desk with a halfling clerk sitting behind it, peering over the mounds of paper that surround her.  She giggles to herself once, waves at you, then returns to work."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23249": "go curtain"
+    },
+    "timeto": {
+      "23249": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      1158,
+      1176,
+      1254,
+      1276
+    ],
+    "uid": [
+      4043056
+    ]
+  }
+}

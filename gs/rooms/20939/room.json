@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20939,
+    "title": [
+      "[Delirium Manor, North Hallway]"
+    ],
+    "description": [
+      "Diminutive doors painted with whimsical gnomes, fairies, and one oversized two-headed troll, head off in all directions.  A more austere dark mahogany door with a tarnished brass knob sits ajar at the far end of the hallway."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20937": "south",
+      "20940": "go door",
+      "20942": "northwest",
+      "20943": "west",
+      "20944": "southwest",
+      "20950": "southeast",
+      "20951": "east",
+      "20952": "northeast"
+    },
+    "timeto": {
+      "20937": 0.2,
+      "20940": 0.2,
+      "20942": 0.2,
+      "20943": 0.2,
+      "20944": 0.2,
+      "20950": 0.2,
+      "20951": 0.2,
+      "20952": 0.2
+    }
+  }
+}

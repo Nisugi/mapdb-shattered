@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8220,
+    "title": [
+      "[Sea Caverns, Dark Tunnel]"
+    ],
+    "description": [
+      "A damp draft blows toward the east down this narrow tunnel.  Discarded husks, the skin of some worm or snake, litter the floor."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8221": "west"
+    },
+    "timeto": {
+      "8221": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      409,
+      231,
+      419,
+      241
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      392004
+    ]
+  }
+}

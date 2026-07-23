@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 18782,
+    "title": [
+      "[Spitfire, Main Deck Starboard]"
+    ],
+    "description": [
+      "A couple of halfling sailors are kneeling on the deck, discussing the condition of the \"trunnels\" in their colorful burr.  This section of the main deck offers entrances into the deckhouse.  A delicious scent wafts out, indicating the presence of the galley inside.  Smoke curls from a black smokepipe extending out of the roof of the deckhouse galley."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18778": "west",
+      "18793": "go galley door",
+      "18794": "go deckhouse door",
+      "18795": "climb shrouds",
+      "18796": "south",
+      "18802": "north",
+      "18809": "climb ladder"
+    },
+    "timeto": {
+      "18778": 0.2,
+      "18793": 0.2,
+      "18794": 0.2,
+      "18795": 0.2,
+      "18796": 0.2,
+      "18802": 0.2,
+      "18809": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      162,
+      312,
+      197,
+      349
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23783,
+    "title": [
+      "[Moonsedge, Old Road]"
+    ],
+    "description": [
+      "A forest of elm and birch and pine closes in upon the road as it climbs away from the strath below toward a walled city in the hills.  Carved wooden poles etched with fanciful briar motifs hoist lanterns aloft, but the lights are dark and cold despite the late hour.  Weeds and moss cling to the cobblestones of the roadway as if it has seen too few visitors to keep the encroaching vegetation at bay."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23782": "go road",
+      "23844": "southwest"
+    },
+    "timeto": {
+      "23782": 0.2,
+      "23844": 0.2
+    },
+    "image": "imt-Road_to_Moonsedge-1668377644.png",
+    "image_coords": [
+      911,
+      1200,
+      959,
+      1245
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11"
+    ],
+    "uid": [
+      4577001
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20066,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "A freshwater river flowing through the area provides a natural habitat for many types of marine life, which co-exist in a chain of predator and prey.  Drooping trees lean over the water's edge, their roots snaking out into the course."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20057": "southwest",
+      "20065": "south",
+      "20075": "east"
+    },
+    "timeto": {
+      "20057": 0.2,
+      "20065": 0.2,
+      "20075": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1460,
+      500,
+      1481,
+      519
+    ]
+  }
+}

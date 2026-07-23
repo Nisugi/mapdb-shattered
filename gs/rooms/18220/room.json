@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 18220,
+    "title": [
+      "[Cobblestone Courtyard]"
+    ],
+    "description": [
+      "Set back from the well-lit streets of the marketplace, the courtyard is very dark.  The only source of light is coming from an intricate metalwork door set in the whitewashed wall of a small cottage.  The light coming through the door illuminates the start of a cobblestone path that leads towards the back of the cottage."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "wayto": {
+      "18221": "go path"
+    },
+    "timeto": {
+      "18221": 0.2
+    }
+  }
+}

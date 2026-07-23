@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11421,
+    "title": [
+      "[Troll Lair, Stores]"
+    ],
+    "description": [
+      "The tiny chamber is piled with the worldly possessions of a troll family.  Dead game animals, stone tools and rough, bloody skins litter the floor."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Hidden Vale",
+    "wayto": {
+      "11420": "west"
+    },
+    "timeto": {
+      "11420": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      960,
+      1412,
+      970,
+      1422
+    ],
+    "tags": [
+      "creature:cave bear",
+      "creature:mountain troll",
+      "creature:troll chieftain"
+    ],
+    "uid": [
+      40010
+    ]
+  }
+}

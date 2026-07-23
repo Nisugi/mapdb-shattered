@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24083,
+    "title": [
+      "[Garden of Order]"
+    ],
+    "description": [
+      "Twisting its way in an ambling fashion through the gardens, the crushed seashell pathway glitters in the light of the moon and slips between rows of carefully cultivated roses.  Two different scents mingle in this area, the semi-sweet fragrance of the bright pink dog roses nestled in bushes and the heavy, heady scent of the black dragon roses that stand tall on their long stems."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24082": "east",
+      "24084": "north",
+      "24085": "northeast"
+    },
+    "timeto": {
+      "24082": 0.2,
+      "24084": 0.2,
+      "24085": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      998,
+      979,
+      1024,
+      1006
+    ],
+    "uid": [
+      7110231
+    ]
+  }
+}

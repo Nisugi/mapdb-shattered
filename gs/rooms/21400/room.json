@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21400,
+    "title": [
+      "[Czeroth Labyrinth, Tunnel]"
+    ],
+    "description": [
+      "Twisting from the southeast to the southwest, this tunnel has awkward angled walls and a rocky floor.  Crevices in the surrounding strata have been picked clean of any valuable material.  No discernable light can be seen in any direction."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21809": "southwest",
+      "21810": "southeast"
+    },
+    "timeto": {
+      "21809": 0.2,
+      "21810": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      73,
+      174,
+      95,
+      197
+    ],
+    "uid": [
+      13007202
+    ]
+  }
+}

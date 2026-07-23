@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 11635,
+    "title": [
+      "[Miasmal Forest]"
+    ],
+    "description": [
+      "A stubby hillock of dormant, brown grass rises among the stunted trees.  Atop the hillock is low platform created out of dried mud and dead weeds.  Skulls and parts of skulls are stacked on the platform in a jumble.  The heavy fog, although thick amongst the trees, shuns the hillock."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11634": "south",
+      "11636": "north",
+      "11638": "northeast"
+    },
+    "timeto": {
+      "11634": 0.2,
+      "11636": 0.2,
+      "11638": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      500,
+      420,
+      510,
+      430
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003044
+    ]
+  }
+}

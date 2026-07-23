@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20053,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Several types of mangroves share space in this small area.  Moisture on many of the leaves gathers in small pools, dripping down to the ground when the liquid becomes overly burdensome.  The trees' intricate roots cluster together to make footing hazardous, yet at one point a small break in the natural support systems grants relatively easy access to a sandbar to the east."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20052": "northwest",
+      "20054": "go sandbar",
+      "20055": "north",
+      "20056": "west"
+    },
+    "timeto": {
+      "20052": 0.2,
+      "20054": 0.2,
+      "20055": 0.2,
+      "20056": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1541,
+      421,
+      1560,
+      439
+    ]
+  }
+}

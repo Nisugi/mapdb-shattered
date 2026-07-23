@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3956,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "A faint light trickles in through the cracks in the ceiling, as the tunnel continues to drop.  In the distance, you can hear the faint scratching sounds of vermin going about their business.",
+      "A faint light trickles in through the cracks in the ceiling, as the tunnel continues to drop.  In the distance, you can hear the faint scratching sounds of vermin being about their business."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "3937": "northeast",
+      "7512": "southwest"
+    },
+    "timeto": {
+      "3937": 0.2,
+      "7512": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      580,
+      485,
+      600,
+      505
+    ],
+    "uid": [
+      2134200
+    ]
+  }
+}

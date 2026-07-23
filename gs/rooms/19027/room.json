@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19027,
+    "title": [
+      "[Cavernhold, Bustling Chamber]"
+    ],
+    "description": [
+      "This chamber is bustling with activity.  A large area dedicated to the making of clothing can be seen to the northwest while the preparation of hides can be seen occuring to the southeast."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19021": "west",
+      "19026": "northeast",
+      "19028": "northwest",
+      "19029": "southeast"
+    },
+    "timeto": {
+      "19021": 0.2,
+      "19026": 0.2,
+      "19028": 0.2,
+      "19029": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      936,
+      836,
+      947,
+      848
+    ]
+  }
+}

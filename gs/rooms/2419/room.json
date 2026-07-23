@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2419,
+    "title": [
+      "[Tartifacts Bakery]"
+    ],
+    "description": [
+      "Light pierces the windows and strikes dozens of cut glass display cases, sending rainbows of color dancing around the walls of this decadent shrine to the tart.  Young halflings run around, tripping over each other to polish the sparkling silver tables normally filled with chatting patrons.",
+      "Moonlight pierces the windows and strikes dozens of cut glass display cases, sending rainbows of color dancing around the walls of this decadent shrine to the tart.  Young halflings run around, tripping over each other to polish the sparkling silver tables normally filled with chatting patrons."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2413": "out",
+      "2420": "east",
+      "3408": "climb staircase"
+    },
+    "timeto": {
+      "2413": 0.2,
+      "2420": 0.2,
+      "3408": 0.2
+    },
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4043305
+    ]
+  }
+}

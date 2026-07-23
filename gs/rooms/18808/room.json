@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 18808,
+    "title": [
+      "[Spitfire, Jib-boom]"
+    ],
+    "description": [
+      "Perched here on the jib-boom just behind the bowsprit cap, one has a close-hand view of the beautifully crafted figurehead.  Gentle eddies of sea water caress the ship's bow, but beyond the harbor mouth, whitecaps stretch away to the horizon.  Where open sea begins, flying fish cavort, leaping from the crests of the waves."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18807": "climb jib-boom"
+    },
+    "timeto": {
+      "18807": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      88,
+      22,
+      126,
+      61
+    ]
+  }
+}

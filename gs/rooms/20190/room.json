@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20190,
+    "title": [
+      "[Shimmering Mists, Orchid Trail]"
+    ],
+    "description": [
+      "Soft grass grows underfoot as the trail between the trees widens and the misty haze lightens here making this part of the jungle brighter.  Shrub-sized clumps of amber and yellow orchids grow near the path intermingled with ferns and other vegetation.  Blue and white bumblebee orchids have rooted themselves in the decaying remains of a large fallen tree trunk, while flowering vines of purple and white drape from the branches overhead, splashing the area with vivid color."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20188": "west",
+      "20191": "south"
+    },
+    "timeto": {
+      "20188": 0.2,
+      "20191": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2160,
+      1901,
+      2179,
+      1919
+    ]
+  }
+}

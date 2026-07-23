@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6731,
+    "title": [
+      "[Upper Dragonsclaw, Twisted Path]"
+    ],
+    "description": [
+      "Wandering past the ancient rocks, you can barely make out the path between the twisted pine trees.  Crunching pine cones under your feet, you make out the sounds of small animals scurrying off at your approach."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6730": "northwest",
+      "6732": "east"
+    },
+    "timeto": {
+      "6730": 0.2,
+      "6732": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      283,
+      874,
+      293,
+      884
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      4121015
+    ]
+  }
+}

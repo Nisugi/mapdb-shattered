@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18987,
+    "title": [
+      "[Cavernhold, Musterhall]"
+    ],
+    "description": [
+      "You are at the north end of a big cavern.  A natural platform of rock stands a full ten feet above the floor of the chamber.  The shape of the chamber is such that anyone standing on this platform can speak in a normal tone of voice and be heard quite clearly throughout the room."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "16808": "south",
+      "18988": "southwest",
+      "18999": "east",
+      "19000": "north"
+    },
+    "timeto": {
+      "16808": 0.2,
+      "18988": 0.2,
+      "18999": 0.2,
+      "19000": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      580,
+      674,
+      592,
+      687
+    ]
+  }
+}

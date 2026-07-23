@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 13339,
+    "title": [
+      "[Highpark, Fairview Circle]"
+    ],
+    "description": [
+      "A long row of terracotta pots line the circular lane as it traverses the large residences on its perimeter.  Small ornamental maple trees are planted in many of the pots, their lacy red foliage a nice contrast to the flowering plants occupying the other containers."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13337": "southeast",
+      "13340": "east"
+    },
+    "timeto": {
+      "13337": 0.2,
+      "13340": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1356,
+      208,
+      1373,
+      224
+    ],
+    "tags": [
+      "some sovyn clove",
+      "stargazer lily"
+    ],
+    "uid": [
+      710115
+    ]
+  }
+}

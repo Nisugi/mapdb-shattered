@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20834,
+    "title": [
+      "[Precious Stones, Nook]"
+    ],
+    "description": [
+      "The wooden crates creak underneath your weight, but you're rewarded by a bird's eye view of the workroom below.  In the dim lighting you can make out some small holes in the wall closest to you."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20833": "go crates"
+    },
+    "timeto": {
+      "20833": 0.2
+    }
+  }
+}

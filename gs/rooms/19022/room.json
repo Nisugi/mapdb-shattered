@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19022,
+    "title": [
+      "[Cavernhold, Rutted Passage]"
+    ],
+    "description": [
+      "The floor of this passage becomes deeply rutted as it moves from the southwest to the east.  Apparently something of considerable weight has made several trips through here."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19015": "southwest",
+      "19023": "east"
+    },
+    "timeto": {
+      "19015": 0.2,
+      "19023": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      935,
+      707,
+      947,
+      719
+    ]
+  }
+}

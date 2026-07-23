@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24270,
+    "title": [
+      "[Crystalline Depths, Terrace]"
+    ],
+    "description": [
+      "Hints of otherworldly color suffuse the porous stone of the plaza, mirroring the too-vivid blues, greens, and oranges of the nearby springs.  Several obelisks, no two alike in configuration, stand along the edges of the construction.  No seams exist to mark where they end and the plaza's stone begins, making it appear as if they sprouted where they stand.  They cast wobbling shadows in the capricious light of nearby gem clusters."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24269": "east",
+      "24275": "north"
+    },
+    "timeto": {
+      "24269": 0.2,
+      "24275": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      101,
+      579,
+      127,
+      604
+    ],
+    "uid": [
+      13041319
+    ]
+  }
+}

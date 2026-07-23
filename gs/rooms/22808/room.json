@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22808,
+    "title": [
+      "[Darkbriar Woods, Umbral Willow]"
+    ],
+    "description": [
+      "The winding path through the woods ends at a giant gnarled black willow, its unnaturally dark boughs dangling wide over the clearing.  Dense briar thickets leave little room for egress except the path winding back to the east.  Rowan and birch fighting for life under the umbral willow's boughs create a few gaps in the thicket, but most look unviable as a means of escape.  Ice covers most the woods here, and deep drifts of snow pile along the path, except around a circle of bright toadstools."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22809": "east",
+      "23087": "go opening",
+      "23123": "go roots"
+    },
+    "timeto": {
+      "22809": 0.2,
+      "23087": 0.2,
+      "23123": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1051,
+      243,
+      1073,
+      265
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083080
+    ]
+  }
+}

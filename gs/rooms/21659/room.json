@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21659,
+    "title": [
+      "[Cliffwalk, Crumpled Steps]"
+    ],
+    "description": [
+      "A series of cuts gouged into the rockface of the cliff offer a way to climb higher in the rocky terrain.  Piles of loose and crumbling boulders and stones bridge a steep descent towards a lower, and perhaps safer, part of the trail.  Beside the path, only a smattering of vegetation has managed to hold fast to the inhospitable ground."
+    ],
+    "paths": [
+      "Obvious paths: east, up, down"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21658": "east",
+      "21660": "down",
+      "21661": "up"
+    },
+    "timeto": {
+      "21658": 0.2,
+      "21660": 0.2,
+      "21661": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      369,
+      479,
+      381,
+      491
+    ],
+    "uid": [
+      7129014
+    ]
+  }
+}

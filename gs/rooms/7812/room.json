@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7812,
+    "title": [
+      "[Cave, Vaulted Chamber]"
+    ],
+    "description": [
+      "A narrow ledge is perched high on the north wall of this vaulted chamber.  Several large rocks have been moved from other parts of the room and now rest in a jumble directly beneath the ledge."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7811": "climb rocks",
+      "7813": "southeast"
+    },
+    "timeto": {
+      "7811": 0.2,
+      "7813": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      240,
+      754,
+      250,
+      764
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14042
+    ]
+  }
+}

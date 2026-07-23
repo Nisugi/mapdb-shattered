@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19004,
+    "title": [
+      "[Cavernhold, Long Passage]"
+    ],
+    "description": [
+      "You occasionally reach out and touch one of the walls of this long passage to reassure yourself that you are still moving along a tunnel.  The inky blackness that shrouds both ends of the tunnel greedily swallows what little light the glowing fungus casts."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19002": "north",
+      "19005": "southeast"
+    },
+    "timeto": {
+      "19002": 0.2,
+      "19005": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      740,
+      739,
+      753,
+      752
+    ]
+  }
+}

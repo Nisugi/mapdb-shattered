@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 14253,
+    "title": [
+      "[Prelate's Quarters, Library]"
+    ],
+    "description": [
+      "Shelves packed with books line the walls of the octagonal chamber, alternating with racks full of scroll tubes.  Sitting before one of the bookshelves is a bronze-bound aged ivory chest."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "wayto": {
+      "14130": "northeast"
+    },
+    "timeto": {
+      "14130": 0.2
+    }
+  }
+}

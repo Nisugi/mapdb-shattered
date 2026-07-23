@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23916,
+    "title": [
+      "[Moonsedge Castle, Gallery]"
+    ],
+    "description": [
+      "Near the mouth of the gallery, a portrait in a brilliantly gilded frame looks down at the walkway with a bemused smile on her face.  The painting depicts a surpassingly beautiful woman framed against a quay tossed by storms.  Drapes have been drawn over the broad picture windows along the hallway, and the light of the torches on the opposite wall makes the eyes of the figure seem to dance with secret amusement."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23911": "southwest",
+      "23925": "east"
+    },
+    "timeto": {
+      "23911": 0.2,
+      "23925": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      1171,
+      466,
+      1186,
+      485
+    ],
+    "uid": [
+      4577238
+    ]
+  }
+}

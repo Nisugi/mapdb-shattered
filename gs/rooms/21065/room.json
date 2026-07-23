@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21065,
+    "title": [
+      "[Reim Settlement, Wind Tunnel]"
+    ],
+    "description": [
+      "Dry leaves swirl amidst a windy vortex filled with dust and bits of straw.  The roar of the wind is deafening, all sound sucked into the whirling cyclone.  Flashes of ethereal blue light pulsate out from the center in an easternly direction, lighting a path through the wind tunnel."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21060": "go vortex",
+      "21064": "go mist"
+    },
+    "timeto": {
+      "21060": 0.2,
+      "21064": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      604,
+      966,
+      617,
+      979
+    ]
+  }
+}

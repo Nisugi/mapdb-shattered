@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 1959,
+    "title": [
+      "[Deputy Commander's Office]"
+    ],
+    "description": [
+      "The weapons rack contains a collection of highly polished axes and knives.  Papers are scattered over the top of the large desk.  A lantern gives off an oily smoke, but lights the room surprisingly well."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1958": "down",
+      "1960": "up"
+    },
+    "timeto": {
+      "1958": 0.2,
+      "1960": 0.2
+    },
+    "tags": [
+      "jail"
+    ],
+    "uid": [
+      3003052
+    ]
+  }
+}

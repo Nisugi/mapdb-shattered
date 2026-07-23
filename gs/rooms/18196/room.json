@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18196,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "More of the elegant topiary extends along the path in the form of three small nymphs.  The trio are poised over a mirror-like pond and you can tell by their expressions that they are viewing something quite humorous."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "wayto": {
+      "18195": "southeast",
+      "18197": "northwest"
+    },
+    "timeto": {
+      "18195": 0.2,
+      "18197": 0.2
+    },
+    "uid": [
+      312017
+    ]
+  }
+}

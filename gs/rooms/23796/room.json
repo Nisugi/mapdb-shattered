@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23796,
+    "title": [
+      "[Frostmain Docks, Barrow Pier]"
+    ],
+    "description": [
+      "An ancient wheelbarrow sits crookedly on one leg, left to be devoured by the salty gale.  It has been scoured down to rust and ruin, much like the pier on which it stands.  The planks and black with rot or silver from exposure where snow has not obscured them."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23795": "south",
+      "23797": "north"
+    },
+    "timeto": {
+      "23795": 0.2,
+      "23797": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2009,
+      732,
+      2093,
+      809
+    ],
+    "uid": [
+      7133005
+    ]
+  }
+}

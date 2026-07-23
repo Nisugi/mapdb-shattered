@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18211,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "A large chunk of iron shaped into an anvil is set carefully in the midst of some white sand.  Beyond that is a slight incline decorated with pebbles and rocks of varying colors and sizes.  After a moment, it dawns on you that the rocks are arranged to form a picture of Eonak."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "wayto": {
+      "18210": "northwest",
+      "18212": "southeast"
+    },
+    "timeto": {
+      "18210": 0.2,
+      "18212": 0.2
+    },
+    "uid": [
+      312002
+    ]
+  }
+}

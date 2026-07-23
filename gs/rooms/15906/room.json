@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 15906,
+    "title": [
+      "[Wizard Guild, Cauldron]"
+    ],
+    "description": [
+      "An enormous cast iron cauldron with thick, hinged ring handles dominates the training room.  Sturdy metal hanging arms attached to a trammel are positioned above the fire pit, ready to adjust the height of the cauldron.  Rough wooden stirring paddles, spyders, pokers, and hooks are neatly arranged along the wall, within easy reach."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8929": "out"
+    },
+    "timeto": {
+      "8929": 0.2
+    },
+    "tags": [
+      "wizard alchemy training cauldron"
+    ]
+  }
+}

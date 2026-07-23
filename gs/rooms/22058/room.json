@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 22058,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Staring out of small niches on the curving walls, hundreds of black stone ravens are perched to oversee the small alcove.  Candles of rendered tallow rest amidst the lifeless flock, wasted down to slumped piles of spent wax coated in a heavy layer of silvery dust."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22056": "northwest"
+    },
+    "timeto": {
+      "22056": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      524,
+      397,
+      539,
+      412
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503463
+    ]
+  }
+}

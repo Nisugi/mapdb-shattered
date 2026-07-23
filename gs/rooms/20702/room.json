@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20702,
+    "title": [
+      "[Duskruin Arena, Niveous Chamber]"
+    ],
+    "description": [
+      "Below an arched stone ceiling dangles a twisted chandelier dangling from a coiled iron chain.  Rough stone walls have been carved out and whitewashed, with the chamber clean and well kept.  Long shelves have been carved along the walls and are stocked with bandages, potions and other apparent remedies.  A long row of small beds line the opposite wall, each covered in white sheets."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20701": "out"
+    },
+    "timeto": {
+      "20701": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1565,
+      319,
+      1584,
+      338
+    ],
+    "uid": [
+      8213020
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22532,
+    "title": [
+      "[West Docks, Dragonfire Pier]"
+    ],
+    "description": [
+      "Five piers of saltstained oak edged with darkened glaes form a large docking structure with ample portage.  Covered with myriad, tiny barnacles in a variety of colors, teak support posts frame each docking slip.  Thick cork bumpers are each painted with a chubby white goose, and a glaes-inlaid sign reads, \"West Docks, Dragonfire Pier - Slips 6-10.\""
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "22531": "west",
+      "22533": "east"
+    },
+    "timeto": {
+      "22531": 0.2,
+      "22533": 0.2
+    },
+    "uid": [
+      7123017
+    ]
+  }
+}

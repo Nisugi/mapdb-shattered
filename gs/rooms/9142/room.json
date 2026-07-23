@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 9142,
+    "title": [
+      "[Thurfel's Island]"
+    ],
+    "description": [
+      "A tiny toy boat bobs placidly near the dock, far too small to carry any passengers.  It is not attached with any rope, yet for some odd reason, it does not float off with the tide."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Thurfel's Island",
+    "wayto": {
+      "9141": "east"
+    },
+    "timeto": {
+      "9141": 0.2
+    },
+    "image": "imt-underground-1264234799.png",
+    "image_coords": [
+      282,
+      936,
+      292,
+      946
+    ],
+    "tags": [
+      "bur-clover root",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "some bur-clover root"
+    ],
+    "uid": [
+      7530023
+    ]
+  }
+}

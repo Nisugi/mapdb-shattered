@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 1371,
+    "title": [
+      "[Stoneharrow Swale]"
+    ],
+    "description": [
+      "The land drops to the north, forming a large mist-filled swale.  Pale, weatherworn boulders and black water can be glimpsed as vagrant breezes worry brief gaps in the blanket of vapors."
+    ],
+    "paths": [
+      "Obvious paths: south, down"
+    ],
+    "location": "the Central Caravansary",
+    "wayto": {
+      "1370": "down",
+      "1372": "south"
+    },
+    "timeto": {
+      "1370": 0.2,
+      "1372": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      905,
+      352,
+      915,
+      362
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "realm-boundary",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some valerian root",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4748200
+    ]
+  }
+}

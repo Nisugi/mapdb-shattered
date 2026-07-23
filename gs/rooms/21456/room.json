@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 21456,
+    "title": [
+      "[Temple of Rot, Narthex]"
+    ],
+    "description": [
+      "Suspended from the illuminated ceiling, a chandelier takes the form of interlocking bodies, its bronze construction salaciously emulating supple, preternaturally beautiful forms.  All of its candles burn a blanched yellow-green, casting their dancing light upon a sculpted stone arch that leads further into the temple.  The narthex continues to the east."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21455": "west",
+      "21457": "go arch",
+      "21458": "east"
+    },
+    "timeto": {
+      "21455": 0.2,
+      "21457": 0.2,
+      "21458": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      582,
+      422,
+      623,
+      462
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132239
+    ]
+  }
+}

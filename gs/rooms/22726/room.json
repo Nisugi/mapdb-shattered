@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22726,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Faint illumination allows the stone passage enough light to see by, while also creating large and small shadows upon the walls and floors.  Debris lines the edges of the tunnel without clogging up the main areas and a heaviness in the air lends the tunnel an oppressively dank feeling."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22725": "east",
+      "22727": "west"
+    },
+    "timeto": {
+      "22725": 0.2,
+      "22727": 0.2
+    },
+    "uid": [
+      265414
+    ]
+  }
+}

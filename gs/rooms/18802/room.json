@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 18802,
+    "title": [
+      "[Spitfire, Main Deck Starboard]"
+    ],
+    "description": [
+      "The main deck narrows just aft of the tall foremast, where the deckhouse begins.  Barrels are stacked and secured against the rise of the forecastle deck.  A slatted door leads into the deckhouse, and from the squeaks, squeals and halfling giggles coming from inside, it's a good bet the door leads into crews' quarters."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18779": "west",
+      "18782": "south",
+      "18803": "go door",
+      "18804": "climb stairs",
+      "18805": "east"
+    },
+    "timeto": {
+      "18779": 0.2,
+      "18782": 0.2,
+      "18803": 0.2,
+      "18804": 0.2,
+      "18805": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      160,
+      239,
+      199,
+      276
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 10204,
+    "title": [
+      "[Grassland]"
+    ],
+    "description": [
+      "A depression to the east has created a large muddy area where grass has been replaced by moss and bulrush.  In the more immediate area, stalks of grass grow in isolated clumps, and the prints of small rodents run tracks through the muddy soil between them."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "10201": "west",
+      "10205": "south",
+      "10206": "east"
+    },
+    "timeto": {
+      "10201": 0.2,
+      "10205": 0.2,
+      "10206": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      200,
+      462,
+      210,
+      472
+    ],
+    "tags": [
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "lady slipper blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some calamia fruit",
+      "some haphip root",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom",
+      "wood violet"
+    ],
+    "uid": [
+      14012106
+    ]
+  }
+}

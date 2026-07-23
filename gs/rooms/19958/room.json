@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19958,
+    "title": [
+      "[Sanctum Tower, Second Floor]"
+    ],
+    "description": [
+      "Branching away from the primary hall, a small opulent alcove is recessed from the main walkway.  Glittering emerald plates are arranged in a forked tessellation along the trio of walls, their moonlit facets casting a deep viridian glow over the space.  A bronze helicoid reliquary is preserved in the back, just below a series of narrow clerestory windows.",
+      "Branching away from the primary hall, a small opulent alcove is recessed from the main walkway.  Glittering emerald plates are arranged in a forked tessellation along the trio of walls, their sunlit facets casting a deep viridian glow over the space.  A bronze helicoid reliquary is preserved in the back, just below a series of narrow clerestory windows."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19957": "north",
+      "19959": "southeast"
+    },
+    "timeto": {
+      "19957": 0.2,
+      "19959": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      100,
+      316,
+      112,
+      329
+    ]
+  }
+}

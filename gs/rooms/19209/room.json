@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19209,
+    "title": [
+      "[Trolling the Swamp, Smoke Room]"
+    ],
+    "description": [
+      "Candlelight and censer smoke come together in a heady rush at the center of the longhouse, crawling in gold-washed clouds over a raised, circular platform of raw planks bordered on all sides by seething muck.  Trailing ends of broken vines and strips of hanging bark dangle from the edges of a gaping hole in the ceiling, through which the moonlight skies beckon.  The uncertain luminescence does little to throw back the gathered shadows."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19207": "north",
+      "19210": "go bridge",
+      "19211": "southwest",
+      "19212": "southeast"
+    },
+    "timeto": {
+      "19207": 0.2,
+      "19210": 0.2,
+      "19211": 0.2,
+      "19212": 0.2
+    }
+  }
+}

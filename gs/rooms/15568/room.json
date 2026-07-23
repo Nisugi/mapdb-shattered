@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 15568,
+    "title": [
+      "[Wehnimer's Museum, Rooftop]"
+    ],
+    "description": [
+      "You are atop a flat, plain roof of one of the many nondescript, single-story buildings in the Landing.  A drainpipe along the edge of the structure leading down looks just about sturdy enough to bear your weight."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "237": "climb drainpipe"
+    },
+    "timeto": {
+      "237": 0.2
+    },
+    "uid": [
+      28010
+    ]
+  }
+}

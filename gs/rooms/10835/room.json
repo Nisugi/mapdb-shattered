@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 10835,
+    "title": [
+      "[Gyldemar Road, Sentinels]"
+    ],
+    "description": [
+      "The roadway rises slightly above the swamp.  From the appearances, someone has purposely built a small hillock here atop which two massive granite sentinels stand, silent and unmoving.  No method of circumventing the sentinels presents itself.  If one wishes to continue along the road in an easterly direction, one must pass between the sentinels.  Westward the road slides into the swamp and fights to stay above the sucking mud."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Gyldemar Road",
+    "wayto": {
+      "10834": "west",
+      "11804": "go barrier"
+    },
+    "timeto": {
+      "10834": 0.2,
+      "11804": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      317,
+      1077,
+      327,
+      1087
+    ],
+    "tags": [
+      "some bur-clover root",
+      "some calamia fruit",
+      "some haphip root",
+      "some wingstem root"
+    ],
+    "uid": [
+      13032050
+    ]
+  }
+}

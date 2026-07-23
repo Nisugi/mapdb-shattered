@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23855,
+    "title": [
+      "[Moonsedge, Wildrose and Scarlet]"
+    ],
+    "description": [
+      "A toymaker's shop along the streetside is boarded up, doors and windows secured by sturdy lengths of hoarbeam and nails thicker than a finger.  The broad display window is cracked at the center, the damage radiating outward from the point of impact in a spiderweb pattern.  Though obstructive, the damage and boards do not entirely obscure the phalanx of painted, smiling toys standing attentively on the other side of the window, their lifeless eyes watching the street."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23854": "north",
+      "23856": "east"
+    },
+    "timeto": {
+      "23854": 0.2,
+      "23856": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      257,
+      284,
+      279,
+      303
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577015
+    ]
+  }
+}

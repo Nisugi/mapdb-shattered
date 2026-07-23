@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 7192,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "The path girds the northern perimeter of the mound far enough away from it to grant a full view of the slopes.  The closecropped surface vegetation might offer handholds for scaling to the top to the adventurer who travels light.  To the north, the plateau continues off beyond the horizon, a trackless, windswept mesa of tall grass and thick sod that presents a hostile and formidable obstacle."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7191": "southwest",
+      "7193": "east"
+    },
+    "timeto": {
+      "7191": 0.2,
+      "7193": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      342,
+      375,
+      352,
+      385
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:hobgoblin",
+      "creature:lesser mummy",
+      "creature:phantom",
+      "creature:revanent",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "small wild rose",
+      "some wingstem root",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      18024
+    ]
+  }
+}

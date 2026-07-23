@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 2957,
+    "title": [
+      "[Abbey Library]"
+    ],
+    "description": [
+      "Dark shelves line the walls, filled with crumbling leather-bound volumes and scrolls.  A small fireplace stands at the far end of the room, its tall, plaster hood tapering gracefully into a spear-shaped point near the ceiling.  Tall mullioned windows reflect light into the room from the snow-covered landscape outside.",
+      "Dark shelves line the walls, filled with crumbling leather-bound volumes and scrolls.  A small fireplace stands at the far end of the room, its tall, plaster hood tapering gracefully into a spear-shaped point near the ceiling.  Tall mullioned windows reflect moonlight into the room from the snow-covered landscape outside."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "wayto": {
+      "2956": "northwest"
+    },
+    "timeto": {
+      "2956": 0.2
+    }
+  }
+}

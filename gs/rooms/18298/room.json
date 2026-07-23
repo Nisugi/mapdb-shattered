@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18298,
+    "title": [
+      "[Saewehna Jungle, Coast]"
+    ],
+    "description": [
+      "Fluffing their feathers against the cool night air, large seabirds huddle together on the large boulders shoring up the sturdy ground leading to the jungle.  Activity is minimal; the only noticeable movement is the unceasing ocean as it laps at the rocky shore.  Turned obsidian black by the night sky, the sea spreads out like a murky blanket into the horizon.  Looming to the north, a thick wall of darkness marks the shadowed jungle flora."
+    ],
+    "paths": [
+      "Obvious paths: north, east, northwest"
+    ],
+    "wayto": {
+      "18296": "north",
+      "18299": "northwest",
+      "18300": "east"
+    },
+    "timeto": {
+      "18296": 0.2,
+      "18299": 0.2,
+      "18300": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      248,
+      505,
+      272,
+      529
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24357,
+    "title": [
+      "[A Dark Tunnel]"
+    ],
+    "description": [
+      "The ground levels out a bit as the temperature continues to drop.  Ice crunches underfoot."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24356": "south",
+      "24358": "north"
+    },
+    "timeto": {
+      "24356": 0.2,
+      "24358": 0.2
+    },
+    "uid": [
+      13018020
+    ]
+  }
+}

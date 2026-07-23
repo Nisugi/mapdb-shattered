@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12277,
+    "title": [
+      "[Hamehela's General Store]",
+      "[Hamehela's Outfitting]",
+      "[Hamehela's Magic Shoppe]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A wide knotted oak counter sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "12276": "west"
+    },
+    "timeto": {
+      "12276": 0.2
+    }
+  }
+}

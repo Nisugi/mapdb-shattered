@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19314,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Long tendrils of grey-green moss drape gracefully from the overhead branches of an ancient cedar.  An artistic touch has been rendered with the twisting of red silk ribbons into the tendrils, like a grey-haired matriarch with beribboned braids.  Beneath the living curtain, chiseled-stone statues stand sentinel at the corners of a raised wooden platform."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19312": "northeast",
+      "19315": "go moss",
+      "19316": "go wagon",
+      "19317": "southwest"
+    },
+    "timeto": {
+      "19312": 0.2,
+      "19315": 0.2,
+      "19316": 0.2,
+      "19317": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      463,
+      263,
+      499,
+      299
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 11637,
+    "title": [
+      "[Miasmal Forest]"
+    ],
+    "description": [
+      "A foggy, malodorous mire, dotted with the grey stumps of dead trees, impedes any passage to the north.  The far end of the mire is lost in the fog.  A soft breeze carries the stink of rot and decay from the mire.  The pathway is boggy underfoot.  Only the faintest hint of sunlight filters through the thick fog.",
+      "A foggy, malodorous mire, dotted with the grey stumps of dead trees, impedes any passage to the north.  The far end of the mire is lost in the fog.  A soft breeze carries the stink of rot and decay from the mire.  The pathway is boggy underfoot.  Only the faintest hint of moonlight filters through the thick fog."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11636": "west",
+      "11638": "south",
+      "11640": "east"
+    },
+    "timeto": {
+      "11636": 0.2,
+      "11638": 0.2,
+      "11640": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      527,
+      348,
+      537,
+      358
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003048
+    ]
+  }
+}

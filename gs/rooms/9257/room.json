@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 9257,
+    "title": [
+      "[Northern Caravansary, SE corner]"
+    ],
+    "description": [
+      "Surrounded by a scattering of haymaker's mushrooms, a green-striped tent sags forlornly in the perpetual shadow of the stockade's southeast corner."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9251": "west",
+      "9258": "north",
+      "9281": "go tent"
+    },
+    "timeto": {
+      "9251": 0.2,
+      "9258": 0.2,
+      "9281": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      246,
+      460,
+      256,
+      470
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746028
+    ]
+  }
+}

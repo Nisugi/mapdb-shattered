@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 3152,
+    "title": [
+      "[Abandoned Farm, Orchard]"
+    ],
+    "description": [
+      "A brutally slick slope leads north, nothing more than a sheer ramp of ice leading downward.  Several trees ring the area, no longer bearing fruit, but still sprouting frozen, sparse leaves from their gnarled branches."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3126": "north",
+      "3134": "northeast",
+      "3151": "southeast"
+    },
+    "timeto": {
+      "3126": 0.2,
+      "3134": 0.2,
+      "3151": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      918,
+      812,
+      928,
+      822
+    ],
+    "tags": [
+      "angelica root",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "snow pansy",
+      "some angelica root",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4124106
+    ]
+  }
+}

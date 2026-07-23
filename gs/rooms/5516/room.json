@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 5516,
+    "title": [
+      "[Ruined Village]"
+    ],
+    "description": [
+      "A sign embellished with a faded foaming mug hangs tenuously from the ruined building here.  A scratched wooden bench has found its way into the street, as has a dented pewter mug.  The back wall of the building has collapsed inward, crushing anything that might have remained."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5514": "west",
+      "5517": "south",
+      "5518": "east"
+    },
+    "timeto": {
+      "5514": 0.2,
+      "5517": 0.2,
+      "5518": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      834,
+      469,
+      844,
+      479
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al leaf",
+      "ayana'al root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2152025
+    ]
+  }
+}

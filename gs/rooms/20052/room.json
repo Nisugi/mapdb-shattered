@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20052,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Dozens of orchids hang from a cluster of beech trees, the dangling blooms cascading downward in a sweeping curtain of color.  Bees and butterflies by the score visit the blossoms, gathering pollen to continue the cycle of life.  The beeches that offer the flowers a home themselves stand sturdy and strong, their massive trunks buttressed firmly against the earth as if to mark their own sure position in the natural order of the rainforest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20016": "west",
+      "20053": "southeast",
+      "20055": "northeast"
+    },
+    "timeto": {
+      "20016": 0.2,
+      "20053": 0.2,
+      "20055": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1460,
+      340,
+      1481,
+      361
+    ]
+  }
+}

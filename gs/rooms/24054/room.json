@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24054,
+    "title": [
+      "[Balcony of Chaotic Knowledge]"
+    ],
+    "description": [
+      "Rising several handspans from the smooth floor, an onyx-tiled and travertine railing encircles the balcony that is exposed to the open air.  Stretching upon the horizon is a sprawling city, while nearer at hand and far below is the black glass dome of the Garden of Chaos.  An illuminated teleportation disk recessed into the ground flashes with a steady pulse and fills the air with a gentle humming sound."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24050": "southwest",
+      "24169": "go teleportation disk"
+    },
+    "timeto": {
+      "24050": 0.2,
+      "24169": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1524,
+      173,
+      1553,
+      202
+    ],
+    "uid": [
+      7110111
+    ]
+  }
+}

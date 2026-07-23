@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 23626,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "Oddly bent poles of blackened iron hang limp silk pennants, the frayed fabric wrapped around the metal supports by thin stands of webbing.  The crooked display stands before a long stone villa, the pristine exterior a stark contrast to the scorched interior viewable from the outside."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "wayto": {
+      "23625": "west",
+      "23627": "northeast",
+      "23628": "southeast"
+    },
+    "timeto": {
+      "23625": 0.2,
+      "23627": 0.2,
+      "23628": 0.2
+    },
+    "uid": [
+      8086055
+    ]
+  }
+}

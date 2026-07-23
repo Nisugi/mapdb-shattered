@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22694,
+    "title": [
+      "[Rogue Guild, Sewers]"
+    ],
+    "description": [
+      "Damp, musty air fills the tunnel and creates pools of steam along the seams of the wall where water has managed to collect.  Soot stains rise in long streaks up the wall, their dark fingers licking at the ceiling, while below it are the burned remains of a wooden shelf.  Someone has drawn a smiley face in the soot, which has resisted against all attempts to be cleaned."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22692": "west",
+      "22699": "south",
+      "22702": "east"
+    },
+    "timeto": {
+      "22692": 0.2,
+      "22699": 0.2,
+      "22702": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      602,
+      470,
+      618,
+      486
+    ],
+    "tags": [
+      "rogue guild dirt"
+    ],
+    "uid": [
+      265009
+    ]
+  }
+}

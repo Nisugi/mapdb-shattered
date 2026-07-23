@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20547,
+    "title": [
+      "[Caligos Isle, Cavern's Maw]"
+    ],
+    "description": [
+      "More vein-like fissures splay along the limestone walls, the ceiling pierced by disfigured stalactites like sharpened fangs threatening to rip apart a web-covered decline across the dusty floor below.  A dislodged stalactite lays shattered above a yellowed skull of dubious origin, a furry spider weaving an intricate web within its hollow eyesockets."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20542": "southeast",
+      "20548": "go decline"
+    },
+    "timeto": {
+      "20542": 0.2,
+      "20548": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      543,
+      141,
+      558,
+      154
+    ]
+  }
+}

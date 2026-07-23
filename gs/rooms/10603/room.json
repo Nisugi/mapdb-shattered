@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 10603,
+    "title": [
+      "[Lunule Weald, Zealot Village]"
+    ],
+    "description": [
+      "Rocks of all shapes and sizes surround a small square of soil that appears to have once been a household garden.  The garden rows are full of rotting leaves and decaying vegetation, a myriad of mushrooms are the only things growing here.  A large dead tree stands guard over the simple plot of decay and fungi."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10601": "north",
+      "10602": "northeast",
+      "10620": "south"
+    },
+    "timeto": {
+      "10601": 0.2,
+      "10602": 0.2,
+      "10620": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      947,
+      1590,
+      959,
+      1601
+    ],
+    "tags": [
+      "bay leaf",
+      "black peppercorn",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "Imaera's Lace",
+      "layer of onion skin",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "nightbloom blossom",
+      "nutmeg",
+      "onion skin",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "pothinir grass",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "star anise",
+      "tobacco leaves",
+      "trollfear mushroom",
+      "vanilla bean",
+      "wavepetal blossom",
+      "white passionflower",
+      "withered black mushroom",
+      "yellow heliconia",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      14016073
+    ]
+  }
+}

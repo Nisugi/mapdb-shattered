@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 6693,
+    "title": [
+      "[Fire Pit]"
+    ],
+    "description": [
+      "The trail comes to a halt here.  The steep walls around this natural enclosure provide shelter from the winds blowing across the face of the mountain.  The remnants of an old fire pit lie in the center of this sheltered area."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6692": "northeast",
+      "6694": "go opening"
+    },
+    "timeto": {
+      "6692": 0.2,
+      "6694": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      47,
+      1163,
+      57,
+      1173
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:cave gnoll",
+      "creature:cave gnome",
+      "creature:troglodyte",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      2121005
+    ]
+  }
+}

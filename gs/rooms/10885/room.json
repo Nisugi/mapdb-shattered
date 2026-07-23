@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 10885,
+    "title": [
+      "[River's Rest, Narrow Point]"
+    ],
+    "description": [
+      "Surrounded by water, this narrow strip of beach offers a clear view of Maelstrom Bay and a larger body of water to the south.  Small shells litter the beach and an occasional crab scuttles quickly to the safety of the water, leaving a tell-tale track in the soft sands which is soon erased by the gentle breezes.  To the east, the mainland seems far away from this quiet and peaceful corner of the island."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10884": "out"
+    },
+    "timeto": {
+      "10884": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1798,
+      609,
+      1836,
+      648
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some bur-clover root",
+      "some wingstem root",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      2101105
+    ]
+  }
+}

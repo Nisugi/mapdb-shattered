@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21180,
+    "title": [
+      "[Reim Castle, Royal Chambers]"
+    ],
+    "description": [
+      "Along one wall, a collection of brass trumpets hang from elegantly carved wooden racks, and piled neatly underneath, an assortment of metal bracers engraved with musical notes is displayed in a glass case.  In one corner, a small table is laid out with cleaning supplies and various accessories necessary for the upkeep of musical instruments."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21179": "south",
+      "21181": "west",
+      "21207": "east"
+    },
+    "timeto": {
+      "21179": 0.2,
+      "21181": 0.2,
+      "21207": 0.2
+    }
+  }
+}

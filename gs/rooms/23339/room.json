@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23339,
+    "title": [
+      "[Narrow Tunnel]"
+    ],
+    "description": [
+      "Sunlight filters in through a thick, frosted window set high on the wall.  To the north is a carefully engineered tunnel.  A knotted rope leads up through a hole in the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23338": "north",
+      "23340": "climb rope"
+    },
+    "timeto": {
+      "23338": 0.2,
+      "23340": 0.2
+    },
+    "image": "rr-rogue_guild-1305438533.png",
+    "image_coords": [
+      247,
+      619,
+      277,
+      641
+    ],
+    "uid": [
+      263056
+    ]
+  }
+}

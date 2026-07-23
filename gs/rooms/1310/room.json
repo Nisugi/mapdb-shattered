@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 1310,
+    "title": [
+      "[Zeltoph Switchbacks]"
+    ],
+    "description": [
+      "Just below the peak of Zeltoph Mountain, the trail has been washed out by a recent avalanche.  The loose scree makes crossing difficult and potentially hazardous."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1309": "northwest",
+      "1311": "southeast"
+    },
+    "timeto": {
+      "1309": 0.2,
+      "1311": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      337,
+      426,
+      347,
+      436
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "creature:greater orc",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      2131009
+    ]
+  }
+}

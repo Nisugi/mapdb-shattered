@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18107,
+    "title": [
+      "[Wizard Guild, Pantry]"
+    ],
+    "description": [
+      "One white half-circle wall encloses this room and its rough-hewn pine floor.  A sturdy wooden shelf hangs by itself on the wall.  A marble-topped table serves as a centerpiece, while a store room clerk monitors the room's goings-on."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "18100": "west"
+    },
+    "timeto": {
+      "18100": 0.2
+    },
+    "image": "ti-wizard_guild.png",
+    "image_coords": [
+      801,
+      268,
+      865,
+      331
+    ],
+    "tags": [
+      "Teras wizard alchemy shop",
+      "wizard alchemy shop"
+    ]
+  }
+}

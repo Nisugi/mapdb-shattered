@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 369,
+    "title": [
+      "[East Row, Fel Road]"
+    ],
+    "description": [
+      "The southern portion of the intersection is lined with ebonwood trees, while the northern half is dotted with modwir.  To the east and west, hulking fel trees create a hefty canopy overhead."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "365": "north",
+      "371": "west",
+      "372": "east",
+      "373": "south"
+    },
+    "timeto": {
+      "365": 0.2,
+      "371": 0.2,
+      "372": 0.2,
+      "373": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1423,
+      196,
+      1433,
+      206
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731009
+    ]
+  }
+}

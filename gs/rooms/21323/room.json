@@ -1,0 +1,80 @@
+{
+  "room": {
+    "id": 21323,
+    "title": [
+      "[Red Forest, Inner Weald]"
+    ],
+    "description": [
+      "Lush greenery curves to the south through the forest, bordered by a thick haze which blocks the view in all directions.  Heavy foliage blankets the ground, nearly entombing a fallen old grey tree."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "21322": "north",
+      "21324": "southeast"
+    },
+    "timeto": {
+      "21322": 0.2,
+      "21324": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      467,
+      176,
+      481,
+      188
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some wolifrew lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480217
+    ]
+  }
+}

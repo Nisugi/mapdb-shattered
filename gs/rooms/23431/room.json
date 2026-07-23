@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23431,
+    "title": [
+      "[Sorcerer Guild, Upper Landing]"
+    ],
+    "description": [
+      "The scents of freshly dug earth and ozone mingle unpleasantly in this cramped room.  The low ceiling is supported by roughly hewn planks supported by adze-cut posts, which also serve to brace the earthen walls.  The solid granite floors appear to be the natural bedrock, pierced by a staircase winding downward.  In stark contrast to the rough surroundings, a gleaming eahnor archway is set in one wall, flanked by a pair of stone panels."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23432": "go staircase",
+      "23456": "go archway"
+    },
+    "timeto": {
+      "23432": 0.2,
+      "23456": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      484,
+      887,
+      524,
+      926
+    ],
+    "uid": [
+      667001
+    ]
+  }
+}

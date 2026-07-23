@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 2942,
+    "title": [
+      "[Abbey Stables]"
+    ],
+    "description": [
+      "Motes of dust float gently in shafts of light streaming into the stable through great holes torn from the thatched ceiling.  The hard-packed floor is littered with molding straw, from which puffs of dust arise with one's every movement.",
+      "Motes of dust float gently in shafts of moonlight streaming into the stable through great holes torn from the thatched ceiling.  The hard-packed floor is littered with molding straw, from which puffs of dust arise with one's every movement."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "2941": "south"
+    },
+    "timeto": {
+      "2941": 0.2
+    }
+  }
+}

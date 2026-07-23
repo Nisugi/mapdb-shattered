@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21095,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "A large pile of rubble intersects the area, splitting the dusty road into southern and western paths.  Scattered pieces of the blockade cover both paths, boulders and branches of wood mixed in with rusted weaponry and yellowed bones of various sizes, the pieces all covered in a dusting of clay and dirt."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21094": "south",
+      "21096": "west"
+    },
+    "timeto": {
+      "21094": 0.2,
+      "21096": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      208,
+      935,
+      221,
+      948
+    ]
+  }
+}

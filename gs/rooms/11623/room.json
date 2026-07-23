@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 11623,
+    "title": [
+      "[Miasmal Forest, Old Road]"
+    ],
+    "description": [
+      "Small pearls of dew are gathered on the tall blades of grass growing in the middle of the old road.  Dead and dying trees line the road like ancient, stoic sentries.  A faint odor of putrefaction hovers in the fog.",
+      "The moisture gathered on the tall blades of grass growing in the middle of the old road glow like dull pearls in the weak sunlight.  Dead and dying trees line the road like ancient, stoic sentries.  A faint odor of putrefaction hovers in the fog."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, west"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11622": "west",
+      "11624": "northeast",
+      "11629": "southwest",
+      "16124": ";e fput 'search'; move 'go trail'"
+    },
+    "timeto": {
+      "11622": 0.2,
+      "11624": 0.2,
+      "11629": 0.2,
+      "16124": 0.4
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      851,
+      613,
+      861,
+      623
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003009
+    ]
+  }
+}

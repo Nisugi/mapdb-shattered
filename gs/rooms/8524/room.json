@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 8524,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "Even the tallest of the Giantmen feels dwarfed by the huge trees that grow here.  Reaching heights of 500 feet and with diameters of up to 30 feet, these tremendous trees are possibly as old as the land itself.  A crew of woodcutters work at felling some of the smaller trees."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8523": "west",
+      "8528": "northeast"
+    },
+    "timeto": {
+      "8523": 0.2,
+      "8528": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1008,
+      758,
+      1018,
+      768
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16030
+    ]
+  }
+}

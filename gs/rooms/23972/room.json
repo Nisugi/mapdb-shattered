@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23972,
+    "title": [
+      "[Twisted Tentacle Overlook]"
+    ],
+    "description": [
+      "Serving as a bridge between the flotilla proper and the docking system, this large overlook is made of reclaimed ships' woods and thick ropes of rolled hemp.  Nestled against the side of the flotilla are two small shops, a rickety shack and a small battered tent, and a large sign covered in warnings is prominently displayed next to a broken anchor."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23947": "down",
+      "23973": "go shack",
+      "23974": "go tent",
+      "23978": "go flotilla"
+    },
+    "timeto": {
+      "23947": 0.2,
+      "23973": 0.2,
+      "23974": 0.2,
+      "23978": 0.2
+    },
+    "tags": [
+      "handler"
+    ],
+    "uid": [
+      7134031
+    ]
+  }
+}

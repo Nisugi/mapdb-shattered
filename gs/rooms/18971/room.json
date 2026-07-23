@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 18971,
+    "title": [
+      "[Lost In The Woods]"
+    ],
+    "description": [
+      "The air near the ground is still despite the gentle breeze rattling the leaves on the highest of branches above.  The few clouds visible through the small openings in the leafy canopy are slowly reshaped by the wind's endless touch.  The call of a crow in the distance breaks the silence of the forest."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8431": ";e move checkpaths[rand(checkpaths.length)] until checkpaths('out')"
+    },
+    "timeto": {
+      "8431": 1.0
+    },
+    "tags": [
+      "no-auto-map"
+    ]
+  }
+}

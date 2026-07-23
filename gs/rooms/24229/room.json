@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24229,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Sprawling veins of pink granite flecked with mica wind through the rutted stone.  Above, tiny eggs threaten to overflow a long, mossy cavity set high in the broad tunnel wall, the ruddy spheres glistening and clinging fast to both their fellows and the stone lip of their cradle.  A chalky white crust of dried secretions extends down from the egg shelf, striping the wall."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24228": "southwest",
+      "24230": "northeast"
+    },
+    "timeto": {
+      "24228": 0.2,
+      "24230": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1344,
+      465,
+      1375,
+      493
+    ],
+    "uid": [
+      13041107
+    ]
+  }
+}

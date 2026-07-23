@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21980,
+    "title": [
+      "[Feasting Hall, Grand Chamber]"
+    ],
+    "description": [
+      "Rafters of raw pine stretch far overhead, lending the capacious hall a steepled roof.  Tall tables cluttered with earthenware plates and huge bone drinking horns crowd the plank floor, and beneath, the leavings of past meals exude a sour stink.  Both walls are adorned with hammered runes forged from bright copper, which glint and dance in the light of a monumental flame blazing from a dais to the east."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21979": "out",
+      "21986": "east"
+    },
+    "timeto": {
+      "21979": 0.2,
+      "21986": 0.2
+    },
+    "uid": [
+      7503362
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 6955,
+    "title": [
+      "[Gorge, Intersection]"
+    ],
+    "description": [
+      "A large stream, or perhaps a small river, has carved a deep, narrow gorge into the native sedimentary stone here.  The walls of the gorge are almost vertical and provide no purchase.  In places, the limestone walls turn to glassy marbleized outcrops, as though some intense heat or force had crystallized or fused the rock together.  Such patches make it impossible to climb your way out."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6954": "north",
+      "6973": ";e empty_hands; dothistimeout 'get my short sword', 5, /^You remove|^Get what?/; unless checkright == 'sword'; if $go2_get_silvers; this_room = Room.current; if Script.running.find_all { |s| s.name == 'go2' }.length > 1; echo 'oh crap'; for s in Script.running; s.kill if s.name == 'go2' and s != Script.self; end; exit; end; force_start_script 'go2', [ 'bank', '_disable_confirm_' ]; wait_while { Script.running.find_all { |s| s.name == 'go2' }.length > 1 }; fput 'unhide' if hidden? or invisible?; fput 'withdraw 200'; force_start_script 'go2', [ 'weaponshop', '_disable_confirm_' ]; wait_while { Script.running.find_all { |s| s.name == 'go2' }.length > 1 }; fput 'unhide' if hidden? or invisible?; fput 'order 3'; result = dothistimeout 'buy', 5, /^Tykel Rone takes the [0-9]+ silvers you offer in payment./; extra_silvers = 200 - result.slice(/[0-9]+/).to_i; force_start_script 'go2', [ 'bank', '_disable_confirm_' ]; wait_while { Script.running.find_all { |s| s.name == 'go2' }.length > 1 }; fput 'unhide' if hidden? or invisible?; fput 'deposit ' + extra_silvers.to_s; force_start_script 'go2', [ this_room.id.to_s ]; wait_while { Script.running.find_all { |s| s.name == 'go2' }.length > 1 }; else; echo 'You have no short sword!  Use   ;go2 getsilvers=on   if you want this script to buy one for you.'; fill_hands; exit; end; end; move 'go pool'; fput 'swim down'; fput 'kneel'; fput 'pry gap'; sleep 2; waitrt?; if Room.current == Room[6985]; fput 'stand' until standing?; waitrt?; fput 'stow sword' while checkright == 'sword' or checkleft == 'sword'; fill_hands; move 'southwest'; move 'go path'; move 'down'; move 'south'; move 'go ledge'; move 'south'; move 'up'; move 'go hole'; move 'go path'; elsif Room.current == Room[6962]; fput 'stand' until standing?; waitrt?; fput 'stow sword' while checkright == 'sword' or checkleft == 'sword'; fill_hands; move 'northeast'; move 'northeast'; move 'east'; move 'go log'; move 'west'; move 'southwest'; move 'southwest'; move 'southwest'; move 'south'; move 'south'; move 'south'; else; fput 'swim up'; move 'go shore'; fput 'stow sword' while checkright == 'sword' or checkleft == 'sword'; fill_hands; echo 'waiting 10 seconds...'; sleep 10; Room.current.wayto['6973'].call; end",
+      "20840": "go pool"
+    },
+    "timeto": {
+      "6954": 0.2,
+      "6973": 4.0,
+      "20840": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      158,
+      206,
+      168,
+      216
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      43062
+    ]
+  }
+}

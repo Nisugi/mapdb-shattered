@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 3601,
+    "title": [
+      "[A Silent Path]"
+    ],
+    "description": [
+      "A chilling wind pursues the trail here causing several small plants to sway to and fro, caught in its unyielding grasp.  To the east a flourishing garden unfolds from the edges of the rich forest.  A stream of clear water flows out from the garden paralleling the path for some distance.  Sunbeams dance and refract off of the windows and sides of a monastery, lending the appearance of a rainbow like aura enshrouding it.  Hushed sounds, like garbled voices, whisper upon the wind.",
+      "A chilling wind pursues the trail here causing several small plants to sway to and fro, caught in its unyielding grasp.  To the east a flourishing garden unfolds from the edges of the rich forest.  A stream of clear water flows out from the garden paralleling the path for some distance.  Moonbeams dance and refract off of the windows and sides of a monastery, lending the solid edifice an air of ethereal mystery.  Hushed sounds, like garbled voices, whisper upon the wind."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "3600": "east",
+      "3602": "west"
+    },
+    "timeto": {
+      "3600": 0.2,
+      "3602": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1135,
+      66,
+      1145,
+      76
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:coyote",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some basal moss",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some tree bark",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      312034
+    ]
+  }
+}

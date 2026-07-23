@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1326,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "Without any trees to block the wind, a breeze blows the entire length of the grasslands.  The grass ripples in green and brown waves as far as the eye can see."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1325": "north",
+      "1327": "southeast"
+    },
+    "timeto": {
+      "1325": 0.2,
+      "1327": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      180,
+      741,
+      190,
+      751
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024003
+    ]
+  }
+}

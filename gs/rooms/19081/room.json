@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19081,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "The path divides into two levels here, the lower level dwindling to a crevice toward the south causing travellers from the north to clamber down into a shallow and stone filled trough."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19080": "go trough",
+      "19082": "climb staircase"
+    },
+    "timeto": {
+      "19080": 0.2,
+      "19082": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1108,
+      540,
+      1120,
+      550
+    ]
+  }
+}

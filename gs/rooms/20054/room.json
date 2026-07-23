@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 20054,
+    "title": [
+      "[Monsoon Jungle, Sandbar]"
+    ],
+    "description": [
+      "Unusually dark sand, almost black in color, spreads out in all directions.  Whatever minerals spawned the night-hued grains, their properties combined to produce a unique landmark.  A high eastern promontory blended with a low northern shoreline make the sandbar's terrain equally unique.  Everywhere the island mist moves in waves as tidal as the ocean's currents.  The collected cloud of vapors hides most of the sea view, and oftentimes its shifting density obscures the jungle clearing to the west."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20053": "go clearing",
+      "20067": "go shack",
+      "20068": "southeast",
+      "20069": "east",
+      "20070": "north"
+    },
+    "timeto": {
+      "20053": 0.2,
+      "20067": 0.2,
+      "20068": 0.2,
+      "20069": 0.2,
+      "20070": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1621,
+      419,
+      1641,
+      439
+    ]
+  }
+}

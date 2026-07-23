@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21802,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "Slick with seepage, the walls and floor provide the perfect environs for the proliferation of blue-green hornwort.  Their flattened bases cling to the rocky substrate, while their horn-like protrusions branch upwards, waving as one with any stirring of the oppressively warm air.  Overturned shells of deceased crustaceans collect enough water to support thriving colonies of striped, brown snails."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21798": "southwest",
+      "21803": "south"
+    },
+    "timeto": {
+      "21798": 0.2,
+      "21803": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      231,
+      83,
+      246,
+      99
+    ],
+    "uid": [
+      7131013
+    ]
+  }
+}

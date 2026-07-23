@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 14068,
+    "title": [
+      "[Castle Varunar, Inner Ward]"
+    ],
+    "description": [
+      "A large rectangle of charcoal in the dirt lies just to the south.  In the center of the rectangle you see the charred remains of barrel staves and small iron tools.  A cooper's bench stands to one side with a small brazier next to it."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14066": "east",
+      "14069": "west"
+    },
+    "timeto": {
+      "14066": 0.2,
+      "14069": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      678,
+      223,
+      688,
+      233
+    ],
+    "tags": [
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4750038
+    ]
+  }
+}

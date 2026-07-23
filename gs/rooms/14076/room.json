@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 14076,
+    "title": [
+      "[Castle Varunar, Stables]"
+    ],
+    "description": [
+      "Massive pieces of rusted iron barding lay strewn about the area.  Giant helms, pauldrons, and greaves lay stacked in corners seemingly ready for use.  A lone torch sputters in its sconce giving the room an eerie light."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14074": "south",
+      "14077": "northeast"
+    },
+    "timeto": {
+      "14074": 0.2,
+      "14077": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      708,
+      76,
+      718,
+      86
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750075
+    ]
+  }
+}

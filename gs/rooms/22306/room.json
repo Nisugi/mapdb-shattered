@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22306,
+    "title": [
+      "[Rumor Woods, Equid Track]"
+    ],
+    "description": [
+      "The bustle of the crowds gathered along the market path is interrupted by the occasional whinny of an armor-clad horse making its way from the stables located in the southern area of the woods.  Brightly colored plum pennants wave to and fro from slender wooden poles, creating temporary shade from the elements above.  The sounds of the cheering crowd burst through the chatter, coming from the jousting arena to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22303": "northeast",
+      "22307": "go pewter tent",
+      "22308": "go raw tent",
+      "22310": "go canvas tent",
+      "22311": "west",
+      "22329": "southwest"
+    },
+    "timeto": {
+      "22303": 0.2,
+      "22307": 0.2,
+      "22308": 0.2,
+      "22310": 0.2,
+      "22311": 0.2,
+      "22329": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      803,
+      744,
+      846,
+      786
+    ],
+    "uid": [
+      8208727
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24276,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "Fungus drapes the mouth of a tunnel that branches off from the north, its wan phosphorescence a pale candle against the brighter, prismatic glow throbbing from within.  Several huge chunks of crystal are heaped next to the opening, their hues ranging from striking purple to pale white.  The latter match the color, if not the size, of the immense spar of crystal sprouting from the base of the grotto below."
+    ],
+    "paths": [
+      "Obvious exits: north, east, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24246": "northwest",
+      "24277": "east",
+      "24278": "north"
+    },
+    "timeto": {
+      "24246": 0.2,
+      "24277": 0.2,
+      "24278": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      787,
+      473,
+      813,
+      504
+    ],
+    "uid": [
+      13041225
+    ]
+  }
+}

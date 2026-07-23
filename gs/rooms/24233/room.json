@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24233,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "A natural column of smoky quartz juts partway into the tunnel where it bends.  The dark granite around the rough crystal formation appears haphazardly scraped away.  Shattered remnants of clouded crystal and jagged stone are mounded beneath it, trailing away along the tunnel in either direction."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24221": "southwest",
+      "24232": "east"
+    },
+    "timeto": {
+      "24221": 0.2,
+      "24232": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1242,
+      360,
+      1270,
+      393
+    ],
+    "uid": [
+      13041103
+    ]
+  }
+}

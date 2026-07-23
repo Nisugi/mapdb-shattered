@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24215,
+    "title": [
+      "[Czeroth Subterrane, Lake]"
+    ],
+    "description": [
+      "The waters of an underground lake lap at the edges of the path.  Cold and brackish, the waters are clear, but the absence of light in the cavern transfigures the lake into a fathomless pool of darkness.  A single jag of dark stone thrusts out of the waters like an accusatory finger."
+    ],
+    "paths": [
+      "Obvious exits: south, west, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24216": "northwest",
+      "24201": "west",
+      "24217": "south"
+    },
+    "timeto": {
+      "24216": 0.2,
+      "24201": 0.2,
+      "24217": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1697,
+      266,
+      1723,
+      291
+    ],
+    "uid": [
+      13041010
+    ]
+  }
+}

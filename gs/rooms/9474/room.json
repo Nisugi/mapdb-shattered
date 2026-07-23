@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 9474,
+    "title": [
+      "[Gust's Armory]"
+    ],
+    "description": [
+      "Adding to the cacophony and overall state of disarray in this cluttered little cave is the noise of the nearby forge.  Several tallow candles placed on mismatched sconces along the walls do little to penetrate the soot and smoke lingering heavily inside the shop.  Shields and armor of all sizes and shapes hang from hooks carved from the rough stone walls."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "9412": "go door"
+    },
+    "timeto": {
+      "9412": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      605,
+      585,
+      615,
+      595
+    ],
+    "tags": [
+      "armorshop",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13010178
+    ]
+  }
+}

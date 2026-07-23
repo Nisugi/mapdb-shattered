@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 8996,
+    "title": [
+      "[Windmill Burrow, Wheatbeer Lane]"
+    ],
+    "description": [
+      "Snow-forts have been constructed to either side of this narrow cobblestone lane.  Each is garrisoned with a hearty band of young warriors, well-armored in wool hats, fur boots and warm mittens.  The hostilities have not yet commenced, as both sides are still hoarding and stacking snowballs."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8989": "north",
+      "8997": "south"
+    },
+    "timeto": {
+      "8989": 0.2,
+      "8997": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      649,
+      496,
+      669,
+      516
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      705107
+    ]
+  }
+}

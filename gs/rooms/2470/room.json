@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 2470,
+    "title": [
+      "[Commerce Burrow, Bazaar]"
+    ],
+    "description": [
+      "The sights and sounds of this bustling bazaar almost overwhelm you.  Stands are set up all through this area selling various wares.  A group of halflings wander past, heading straight for the nearest food stand."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2469": "west",
+      "2471": "east"
+    },
+    "timeto": {
+      "2469": 0.2,
+      "2471": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      847,
+      1052,
+      883,
+      1088
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      4042313
+    ]
+  }
+}

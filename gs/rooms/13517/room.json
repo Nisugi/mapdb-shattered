@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 13517,
+    "title": [
+      "[Lough Ne'halin, Dunes]"
+    ],
+    "description": [
+      "Dunes crowd the northern perimeter of a clearing, with cottages perched in their eddies and upon their crests.  Candles in the windows are lit against the perennial dusk rendered by the drifting fog.  Thick scrub grass grows around the bases of the stilted buildings, flourishing like a dense carpet.  A line of trees border the villa to the west.  The smell of the lake is damp and loamy, and rich with the sound of frogs and crickets."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13317": "south",
+      "13320": "west",
+      "13798": "northwest",
+      "13801": "north"
+    },
+    "timeto": {
+      "13317": 0.2,
+      "13320": 0.2,
+      "13798": 0.2,
+      "13801": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      599,
+      1107,
+      617,
+      1125
+    ],
+    "uid": [
+      702453
+    ]
+  }
+}

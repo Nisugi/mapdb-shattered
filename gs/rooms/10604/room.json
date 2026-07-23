@@ -1,0 +1,88 @@
+{
+  "room": {
+    "id": 10604,
+    "title": [
+      "[Lunule Weald, Zealot Village]"
+    ],
+    "description": [
+      "Three wooden steps leading nowhere rise out of the rotting leaves.  There is no debris of a building here and there appears to be no reason for the steps to be in this particular spot.  Imbedded in the top step is the rusting blade of an axe, dark brown splatters have stained the wood surrounding it."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south, southwest, northwest"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10598": "south",
+      "10600": "north",
+      "10602": "southwest",
+      "10605": "northeast",
+      "10617": "northwest"
+    },
+    "timeto": {
+      "10598": 0.2,
+      "10600": 0.2,
+      "10602": 0.2,
+      "10605": 0.2,
+      "10617": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      1040,
+      1498,
+      1052,
+      1510
+    ],
+    "tags": [
+      "acantha leaf",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "pothinir grass",
+      "raw almonds",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild orchid",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      14016065
+    ]
+  }
+}

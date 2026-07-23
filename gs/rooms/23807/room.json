@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23807,
+    "title": [
+      "[Frostmain Docks, Shivering Pier]"
+    ],
+    "description": [
+      "Shivering timbers quake and quaver with each assault of the waves as if the entire ragged structure of old nails and older wood might collapse with the next blow.  The pilings are crooked, either from poor craftsmanship or because the tide has shifted them in whatever moors them down below.  The answer to that question is a futile one, as the waters are as lightless as they are deep."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23806": "south",
+      "23808": "north"
+    },
+    "timeto": {
+      "23806": 0.2,
+      "23808": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2138,
+      344,
+      2225,
+      427
+    ],
+    "uid": [
+      7133025
+    ]
+  }
+}

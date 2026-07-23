@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23166,
+    "title": [
+      "[East Docks, Rampant Wyvern Pier]"
+    ],
+    "description": [
+      "Bits of seaweed and debris float about the study pylons that support the strong tigerwood pier.  A series of ebon chains swing a large cedar sign from their lengths.  Boards lined with cork and canvas rise and fall as the water ripples about them, each sectioning off a spacious slip."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Elven Nations Port",
+    "wayto": {
+      "23165": "west",
+      "23167": "east"
+    },
+    "timeto": {
+      "23165": 0.2,
+      "23167": 0.2
+    },
+    "image": "en-ta_vaalor_port-1662946910.png",
+    "image_coords": [
+      928,
+      171,
+      945,
+      189
+    ],
+    "uid": [
+      7136010
+    ]
+  }
+}

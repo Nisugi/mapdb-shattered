@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20048,
+    "title": [
+      "[Circle of Trees, Platform Level]"
+    ],
+    "description": [
+      "The branches of the large teak tree here extend upward, heading into the canopy above.  Several clusters of vines dangle down to ground level from some of them, their thick stems woven together like a natural rope.  An expansive platform of mistwood perches here as well, a pile of rocks sits to one side to use for defense.  Twin rope bridges extend to other platforms in trees nearby to the southeast and the west."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20047": "go vines"
+    },
+    "timeto": {
+      "20047": 0.2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19020,
+    "title": [
+      "[Cavernhold, Sloping Passage]"
+    ],
+    "description": [
+      "The floor of this passage is pitched at a significantly steep grade.  Large amounts of dirt have been hauled in to this area in an effort to lessen the slope, but it still requires significant effort to move from one end of the room to the other."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19019": "northwest",
+      "19034": "east"
+    },
+    "timeto": {
+      "19019": 0.2,
+      "19034": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      741,
+      998,
+      752,
+      1012
+    ]
+  }
+}

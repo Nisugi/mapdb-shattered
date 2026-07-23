@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 17682,
+    "title": [
+      "[Smuggler's Tunnels, Wide Tunnel]"
+    ],
+    "description": [
+      "Nearly a cavern unto itself, the tunnel widens considerably into a large chamber illuminated by four torches set along its length.  Two alcoves have been cut into either side of the tunnel, one with stone steps leading upwards, and another with a ladder disappearing into the ceiling.  Somewhere in the darkness, crickets chirp contently."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "17684": "climb steps"
+    },
+    "timeto": {
+      "17684": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      954,
+      1084,
+      992,
+      1121
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "murdroot",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5009013
+    ]
+  }
+}

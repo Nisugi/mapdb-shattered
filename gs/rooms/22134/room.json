@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22134,
+    "title": [
+      "[Angargreft, Burrow]"
+    ],
+    "description": [
+      "Overhead, the ceiling of the hall is a twisted fusion of stone archway and draping, oozing silk.  The stuff drips down over a pile of dull scales that litter the ragged floor around a worm's shed husk.  Greying and brittle, the remnants are immense in length, hinting at a truly colossal source."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, south, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22133": "northwest",
+      "22135": "north",
+      "22136": "south",
+      "22138": "southeast",
+      "22139": "east"
+    },
+    "timeto": {
+      "22133": 0.2,
+      "22135": 0.2,
+      "22136": 0.2,
+      "22138": 0.2,
+      "22139": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      780,
+      268,
+      796,
+      281
+    ],
+    "uid": [
+      7503485
+    ]
+  }
+}

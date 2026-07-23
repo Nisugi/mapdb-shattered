@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 4002,
+    "title": [
+      "[Griffin's Keen, Inner Trail]"
+    ],
+    "description": [
+      "Towering overhead, a black peak can be seen blocking out the night sky.  Moonlight streams eerily down the mountainside, lighting up the snow.",
+      "Towering overhead, a black peak can be seen stabbing the blue sky with thick ebon fingers.  The sunlight reflecting on ice-covered rock is almost painfully bright."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "wayto": {
+      "4001": "up",
+      "4008": "down"
+    },
+    "timeto": {
+      "4001": 0.2,
+      "4008": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      771,
+      209,
+      781,
+      219
+    ]
+  }
+}

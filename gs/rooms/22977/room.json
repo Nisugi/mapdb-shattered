@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22977,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "The river disappears underground at the foot of a rock formation to the west.  A makeshift dock of rotten logs lashed together with vines floats at the wooded water's edge.  The ground cover on the shore is thick, but a rough-hewn path can be made out, winding its way up from the dock and disappearing past the tree line."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "wayto": {
+      "22976": ";e dothistimeout 'push west',5,/you push|you can't push/i;waitrt?",
+      "22978": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22976": 2.2,
+      "22978": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1253,
+      837,
+      1274,
+      860
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083408
+    ]
+  }
+}

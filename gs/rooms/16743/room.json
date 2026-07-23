@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16743,
+    "title": [
+      "[Aradhul Road, Forest Trail]"
+    ],
+    "description": [
+      "Vines drape from branches of thickly clustered trees, their tiny pink flowers adding a splash of bright color to the more sedate hues of the forest.  Myriad vines loop over the trail for several feet, creating a colorful, partial tunnel."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16742": "northwest",
+      "16744": "southwest"
+    },
+    "timeto": {
+      "16742": 0.2,
+      "16744": 0.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      701,
+      659,
+      727,
+      681
+    ]
+  }
+}

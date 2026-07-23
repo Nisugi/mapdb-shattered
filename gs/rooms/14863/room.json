@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 14863,
+    "title": [
+      "[Halcyon Hills, Aspen Thicket]"
+    ],
+    "description": [
+      "The path winds through a shadowy growth of aspen trees.  Breezes stir the silvery leaves into a quiet murmur and give them the look of flickering silver in the moonlight.  Underfoot, thick mosses carpet the trail, muffling even the heaviest footfall, and the voices of night birds and crickets fill the night's shadows.",
+      "The path winds through a growth of aspen trees.  Their fine leaves flutter at the touch of a breeze, giving them the look of flickering silver.  Underfoot, tiny blue flowers, their blossoms both diminutive and exquisite, sprinkle the thick mosses carpeting the trail.  A host of birds inhabit the elegant trees, their voices a constant conversation within the silvery boughs."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14861": "northeast",
+      "14864": "southwest"
+    },
+    "timeto": {
+      "14861": 0.2,
+      "14864": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      171,
+      220,
+      196,
+      245
+    ],
+    "tags": [
+      "dark pink rain lily",
+      "fragrant white lily"
+    ],
+    "uid": [
+      101035
+    ]
+  }
+}

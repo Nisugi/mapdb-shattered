@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 17059,
+    "title": [
+      "[Wizard Guild, Narrow Passage]"
+    ],
+    "description": [
+      "A baleful red light along the wall emanates from the vivid mural of Krolvin ships, their sails aflame and brilliant in the gloom.  You catch the faint scent of mineral salts beneath the sharper odor of something burning."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "17052": "northeast",
+      "17060": "go opening"
+    },
+    "timeto": {
+      "17052": 0.2,
+      "17060": 0.2
+    }
+  }
+}

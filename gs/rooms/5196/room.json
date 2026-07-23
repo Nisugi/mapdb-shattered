@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 5196,
+    "title": [
+      "[Vornavian Coast, The Lagoon]"
+    ],
+    "description": [
+      "A small river pours into the lagoon from the southeast.  Rushing water sprays from slick rocks near the bank of the river, creating occasional rainbows in the sun.  A natural stone bridge crosses the river to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5195": "west",
+      "5197": "south"
+    },
+    "timeto": {
+      "5195": 0.2,
+      "5197": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      637,
+      249,
+      647,
+      259
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "dark shambler",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "withered black mushroom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      4217208
+    ]
+  }
+}

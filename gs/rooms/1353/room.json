@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 1353,
+    "title": [
+      "[Zortahg's Spine, Tail]"
+    ],
+    "description": [
+      "Wooded vales flank the highroad's ridge to the east and west.  To the south, the road ends in a fog-bound swale."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Central Caravansary",
+    "wayto": {
+      "1352": "northeast",
+      "1354": "south"
+    },
+    "timeto": {
+      "1352": 0.2,
+      "1354": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      469,
+      793,
+      479,
+      803
+    ],
+    "tags": [
+      "creature:large ogre",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4748027
+    ]
+  }
+}

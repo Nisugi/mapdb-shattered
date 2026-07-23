@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22338,
+    "title": [
+      "[Obsidian Raiment]"
+    ],
+    "description": [
+      "Lengths of dark plum brocade are suspended from thin, dark wooden beams, creating elegant walls for the large pavilion.  A hexagonal crystal lantern hangs from a thin metal chain in each corner of the area.  Woven flax mats threaded with pale grey hues cushion the floor.  Filling the shop are racks and stands displaying a wide variety of items."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22336": "out",
+      "22365": "north"
+    },
+    "timeto": {
+      "22336": 0.2,
+      "22365": 0.2
+    },
+    "uid": [
+      8209335
+    ]
+  }
+}

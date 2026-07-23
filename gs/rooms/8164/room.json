@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 8164,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "You can see various crevices of differing colors of rock in the walls of the passageway.  It appears that some have been explored further and small, rough hewn ledges have been carved to find veins of desired minerals."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "8165": "east",
+      "8170": "west"
+    },
+    "timeto": {
+      "8165": 0.2,
+      "8170": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      805,
+      575,
+      815,
+      585
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "murdroot",
+      "some wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24012
+    ]
+  }
+}

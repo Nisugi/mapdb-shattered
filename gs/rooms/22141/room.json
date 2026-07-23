@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22141,
+    "title": [
+      "[Angargreft, Spirit Walk]"
+    ],
+    "description": [
+      "Atop a set of vast stone steps, the walkway curves toward the northwest, the path guided by long-spent torches in brackets of rusted iron.  One has been wrenched free from its setting, with a gaping hole in the stone left behind.  Cold gusts of air whistle along the sepulchral halls like a chorus of mourning cries."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22113": "northwest",
+      "22142": "go steps"
+    },
+    "timeto": {
+      "22113": 0.2,
+      "22142": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      861,
+      469,
+      875,
+      484
+    ],
+    "uid": [
+      7503431
+    ]
+  }
+}

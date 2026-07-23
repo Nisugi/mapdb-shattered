@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 2311,
+    "title": [
+      "[Icemule, Hope Alley]"
+    ],
+    "description": [
+      "An enormous stretch of city wall has been lightly scored and filled with a variety of local stones to form a mosaic of eye-catching color and wondrous detail.  Citizens and visitors alike stop to admire the piece, which elevates its surroundings from a forgettable backstreet to a key site of pilgrimage and meditation.",
+      "Very few visitors disturb the shrine-like stillness of this stretch of Hope Alley.  Even by the light of moon and stars, the mosaic set into the granite defensive wall is worthy of notice."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2309": "south",
+      "2312": "north"
+    },
+    "timeto": {
+      "2309": 0.2,
+      "2312": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      1133,
+      493,
+      1153,
+      513
+    ],
+    "uid": [
+      735011
+    ]
+  }
+}

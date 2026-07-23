@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 3121,
+    "title": [
+      "[Abandoned Farm, Orchard]"
+    ],
+    "description": [
+      "Rows of apple trees stand covered with snow, their trunks curled and branches broken.  Rotting planks that once braced fruit-laden branches now curve limply against the trunks of the leafless trees."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3120": "north",
+      "3122": "east"
+    },
+    "timeto": {
+      "3120": 0.2,
+      "3122": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      745,
+      760,
+      755,
+      770
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124002
+    ]
+  }
+}

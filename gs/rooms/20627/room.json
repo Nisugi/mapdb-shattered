@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20627,
+    "title": [
+      "[Bloodriven Village, Gloam Pike]"
+    ],
+    "description": [
+      "The branches of a fragrant fir extend between two faded buildings on the western side of the road.  A small bird's nest sits on one of the higher limbs, bobbing in the breeze over the heads of passersby."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20625": "north",
+      "20629": "go building",
+      "20631": "south",
+      "21260": "go hut"
+    },
+    "timeto": {
+      "20625": 0.2,
+      "20629": 0.2,
+      "20631": 0.2,
+      "21260": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      573,
+      380,
+      602,
+      410
+    ],
+    "uid": [
+      8214518
+    ]
+  }
+}

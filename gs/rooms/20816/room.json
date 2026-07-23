@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20816,
+    "title": [
+      "[Precious Stones, Entry]"
+    ],
+    "description": [
+      "The heavy wooden doors open into a large, austere room.  At regular intervals, elaborately carved sconces dot the walls.  Though plentiful, the wall-sconces' flickering lights provide poor illumination in the cool, dank room.  The macabre, chiseled designs of the candleholders cast frightful, looming shapes upon the smooth stone walls.  A large portrait of a rather small and unassuming man is the lone decoration adorning the walls of the room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20813": "go doors",
+      "20833": "go archway"
+    },
+    "timeto": {
+      "20813": 0.2,
+      "20833": 0.2
+    }
+  }
+}

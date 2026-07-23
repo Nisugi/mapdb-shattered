@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 2091,
+    "title": [
+      "[Teras Isle, Fhorian Village]"
+    ],
+    "description": [
+      "A slight breeze brings the putrid odor of something rotting.  It overpowers even the smoky smell to which you have become accustomed since entering the village.  The assault on your sense of smell quickly sends you reeling, gasping for relief."
+    ],
+    "paths": [
+      "Obvious paths: north, south, northwest"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2090": "north",
+      "2092": "south",
+      "2102": "northwest",
+      "2104": "go warehouse"
+    },
+    "timeto": {
+      "2090": 0.2,
+      "2092": 0.2,
+      "2102": 0.2,
+      "2104": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      1050,
+      1233,
+      1058,
+      1241
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some calamia fruit",
+      "some pothinir grass",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3030229
+    ]
+  }
+}

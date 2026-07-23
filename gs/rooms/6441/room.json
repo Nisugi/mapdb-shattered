@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 6441,
+    "title": [
+      "[Abandoned Mine, Dead-end Tunnel]"
+    ],
+    "description": [
+      "This short, dead-end tunnel is featureless.  To the northwest, you can hear the steady sound of water dripping."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6440": "northwest"
+    },
+    "timeto": {
+      "6440": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1180,
+      109,
+      1190,
+      119
+    ],
+    "tags": [
+      "cave moss",
+      "creature:krolvin mercenary",
+      "creature:krolvin warfarer",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      93078
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2210,
+    "title": [
+      "[Depths of V'Tull, Crawlway]"
+    ],
+    "description": [
+      "The crawlway angles sharply here, making climbing treacherous.  Razor-sharp pieces of crystallized volcanic glass protrude from the ash-covered surface.  The walls of this pipe-like tunnel close in tightly around you, making passage slow going.  Smoky hot silt and soot swirl upward from below."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2209": ";e fput 'search'\nmove 'climb crawlway'",
+      "2211": "climb glass"
+    },
+    "timeto": {
+      "2209": 0.2,
+      "2211": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      547,
+      774,
+      557,
+      784
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom",
+      "some cave moss"
+    ],
+    "uid": [
+      3061019
+    ]
+  }
+}

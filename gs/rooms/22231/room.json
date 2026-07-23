@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22231,
+    "title": [
+      "[Ruins, Parapet Approach]"
+    ],
+    "description": [
+      "The edge of the platform is reinforced with tall, rectangular blocks, each carved with a different rune.  A set of stone steps leads north to a raised, circular terrace.  Set off to the side is an abandoned pile of wood."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22229": "southwest",
+      "22230": "northwest",
+      "22232": "north"
+    },
+    "timeto": {
+      "22229": 0.2,
+      "22230": 0.2,
+      "22232": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      816,
+      437,
+      845,
+      467
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138205
+    ]
+  }
+}

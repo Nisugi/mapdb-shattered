@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4099,
+    "title": [
+      "[Bay's Watch, East Bluffs]"
+    ],
+    "description": [
+      "Several huge grey boulders along the edge of the bluff provide a vantage point from which to enjoy the fresh air and the view of the bay and the shore below.  Windswept pines shade the area, and a path leads down the rocky slope to the sand."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4098": "northwest",
+      "4100": "down"
+    },
+    "timeto": {
+      "4098": 0.2,
+      "4100": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      982,
+      1298,
+      1000,
+      1316
+    ],
+    "uid": [
+      700066
+    ]
+  }
+}

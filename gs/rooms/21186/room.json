@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21186,
+    "title": [
+      "[Reim Settlement, Stable]"
+    ],
+    "description": [
+      "A large metal tank fills a corner of the stable.  Hanging from a spigot mounted on the front of the tank, is a dented pail filled to the brim with water.  Behind a narrow partition, several cots are set up, each equipped with a thick, cotton bedroll and a straw-filled pillow."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21185": "east"
+    },
+    "timeto": {
+      "21185": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      106,
+      505,
+      122,
+      519
+    ]
+  }
+}

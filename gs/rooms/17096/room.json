@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 17096,
+    "title": [
+      "[Cavernhold, Dead End]"
+    ],
+    "description": [
+      "You are walking along a dark passage.  Small clumps of fungus light only a small area around your feet.  The rest of the passage is dark and silent.  The passage abruptly ends, the passage to the northwest having been buried in a cave in."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "16816": "southeast"
+    },
+    "timeto": {
+      "16816": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      547,
+      805,
+      557,
+      816
+    ]
+  }
+}

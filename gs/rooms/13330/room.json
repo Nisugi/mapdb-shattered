@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 13330,
+    "title": [
+      "[Highpark Lane, Hill View]"
+    ],
+    "description": [
+      "The lane curves from a heavy canopy of trees to the west, and veers around the base of a tall hill to the east.  Gardens to either side offer a profusion of blooms that scent the air with a heady perfume.  Farther up the elevation, tall white columns and towering trees accent the hillside, alternating with gardens and terraced waterfalls, as well as beautiful villas and palazzos."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13328": "west",
+      "13331": "southeast"
+    },
+    "timeto": {
+      "13328": 0.2,
+      "13331": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1405,
+      357,
+      1423,
+      371
+    ],
+    "tags": [
+      "large sunflower",
+      "large white gardenia",
+      "luckbloom blossom",
+      "pink peony",
+      "small daisy",
+      "some sovyn clove",
+      "sprig of clematis",
+      "stargazer lily",
+      "stem of verbena"
+    ],
+    "uid": [
+      710108
+    ]
+  }
+}

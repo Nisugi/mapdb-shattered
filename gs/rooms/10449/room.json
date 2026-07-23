@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 10449,
+    "title": [
+      "[Guardian Keep, Grassy Sward]"
+    ],
+    "description": [
+      "A small rise to this area gives an unobstructed view of the surrounding grass-covered sward.  The great inner walls of the inner keep can be seen to the north, along with the well-guarded gate leading inside.  To the east and south, the outer keep walls appear as dark green hedge, caused by the copious amount of vines that infest its ramparts.",
+      "A small rise to the area gives an unobstructed view of the surrounding grass-covered sward.  The great inner walls of the inner keep can be seen illuminated by rows of brightly lit torches to the north.  To the east and south, the outer keep walls appear as a large black obstacle in the night."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "10444": "north",
+      "10448": "east",
+      "10450": "west",
+      "10452": "south",
+      "13620": "go simple shop",
+      "13621": "go tent",
+      "17306": "go pavilion"
+    },
+    "timeto": {
+      "10444": 0.2,
+      "10448": 0.2,
+      "10450": 0.2,
+      "10452": 0.2,
+      "13620": 0.2,
+      "13621": 0.2,
+      "17306": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ]
+  }
+}

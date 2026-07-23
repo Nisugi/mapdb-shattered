@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 21048,
+    "title": [
+      "[The F'Eyrie, Crater Slope]"
+    ],
+    "description": [
+      "The path winds through sharp jagged obsidian peaks turned upwards from volcanic activity.  Thick fumes rise from the crater to the west, while the east is treacherous with a long fall down the side of the volcano below.  Ash and rocks along the trail make it difficult to maneuver.",
+      "The path winds through sharp jagged obsidian peaks turned upwards from volcanic activity.  Thick fumes rise from the crater to the east, while the west is treacherous with a long fall down the side of the volcano below.  Ash and rocks along the trail make it difficult to maneuver."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest, west"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21047": "southwest",
+      "21049": "west",
+      "21050": "north"
+    },
+    "timeto": {
+      "21047": 0.2,
+      "21049": 0.2,
+      "21050": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      605,
+      145,
+      629,
+      166
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023122
+    ]
+  }
+}

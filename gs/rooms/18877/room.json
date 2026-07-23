@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18877,
+    "title": [
+      "[Spitfire, Cargo Hold Alcove]"
+    ],
+    "description": [
+      "The barrels and crates have been cleverly stacked to create a niche off the main thoroughfare winding around the cargo hold.  Brass lanterns are hung on the supporting beams, and the light shining through the lamps' amber glass bathes the small enclosure in a golden glow.  A couple of small doors are framed by the stacked cargo."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18868": "west",
+      "18878": "go hatchway",
+      "18879": "go dark hatch"
+    },
+    "timeto": {
+      "18868": 0.2,
+      "18878": 0.2,
+      "18879": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      1287,
+      377,
+      1324,
+      414
+    ]
+  }
+}

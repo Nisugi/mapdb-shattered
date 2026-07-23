@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24209,
+    "title": [
+      "[Czeroth Subterrane, Tunnels]"
+    ],
+    "description": [
+      "A spent torch lies in a puddle at the edge of the passage, its oilskin charred.  There is no sign of its owner, but it has lain in place for long enough that fungi have sprouted over its wooden shaft.  Veins of mithril ore streak through the walls to either side, the cloudy blue of the metal stark against the surrounding black granite."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24210": "southeast",
+      "24208": "northeast"
+    },
+    "timeto": {
+      "24210": 0.2,
+      "24208": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1342,
+      164,
+      1372,
+      196
+    ],
+    "uid": [
+      13041023
+    ]
+  }
+}

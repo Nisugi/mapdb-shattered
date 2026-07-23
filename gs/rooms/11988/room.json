@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11988,
+    "title": [
+      "[Old Ta'Faendryl, Foothill]"
+    ],
+    "description": [
+      "The entire northern side of the hill has slumped like the shoulders of a tired warrior giving up the battle, tumbling the structures that once rested upon this lofty perch into the shallow valley below.  A narrow path continues along the edge of the hill, leading east and southwest."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11987": "southwest",
+      "11989": "east"
+    },
+    "timeto": {
+      "11987": 0.2,
+      "11989": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      411,
+      466,
+      421,
+      476
+    ],
+    "tags": [
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some wingstem root"
+    ],
+    "uid": [
+      17004030
+    ]
+  }
+}

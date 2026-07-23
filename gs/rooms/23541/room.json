@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23541,
+    "title": [
+      "[Stay Tuned, Backroom]"
+    ],
+    "description": [
+      "The melody from the front room can still be faintly heard, its tune both beautiful and serene.  Several gilded birdcages are suspended above a black velvet-draped table.  An old stool occupies a far corner, with a smattering of wood chips scattered all around it."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "23142": "go partition"
+    },
+    "timeto": {
+      "23142": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084663
+    ]
+  }
+}

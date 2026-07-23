@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8847,
+    "title": [
+      "[Goblin Road, Alleyway]"
+    ],
+    "description": [
+      "The cobblestones turn through an area of tightly clustered cottages set across from a high wooden fence that borders the street, forming a narrow alleyway.  Some local artist has painted the fence with a fanciful mural of a group of trolls and giants engaged in some bloody sport.  Clumps of grass and a few weeds grow along the fence and between the old cobblestones."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8846": "northeast",
+      "8848": "south"
+    },
+    "timeto": {
+      "8846": 0.2,
+      "8848": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      73,
+      721,
+      93,
+      741
+    ],
+    "uid": [
+      701353
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20160,
+    "title": [
+      "[Cloud Forest, Misty Lookout]"
+    ],
+    "description": [
+      "Reaching out over a sloping cliff is a triangular flat rock bearded with a layer of moist, green moss.  Looking over the edge, the forest below stretches out in full view with many unique rock formations jutting out of the green canopy.  The warm mist from the rainforest rises up with a hazy glow.  A grove of thick-leafed trees proudly display their bright flowers and sweet fruit."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20137": "south",
+      "20147": "southwest"
+    },
+    "timeto": {
+      "20137": 0.2,
+      "20147": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1081,
+      1441,
+      1101,
+      1458
+    ]
+  }
+}

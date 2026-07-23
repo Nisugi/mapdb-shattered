@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 17958,
+    "title": [
+      "[Guild Buyer]"
+    ],
+    "description": [
+      "Crates overflowing with odds and ends line the walls.  In the middle of the room is a desk with a smoky oil lamp and a large tattered ledger on it."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17935": "north"
+    },
+    "timeto": {
+      "17935": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      1166,
+      1080,
+      1204,
+      1118
+    ],
+    "uid": [
+      264020
+    ]
+  }
+}

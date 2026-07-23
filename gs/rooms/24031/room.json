@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 24031,
+    "title": [
+      "[Lost in an Ethereal Fog]"
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Koar's Shrine",
+    "wayto": {
+      "12278": "east",
+      "24030": "west"
+    },
+    "timeto": {
+      "12278": 0.2,
+      "24030": 0.2
+    },
+    "tags": [
+      "meta:map:ignore-blanks",
+      "no-auto-map"
+    ],
+    "uid": [
+      4562103
+    ]
+  }
+}

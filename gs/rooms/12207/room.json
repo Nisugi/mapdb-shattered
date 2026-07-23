@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 12207,
+    "title": [
+      "[The Rift]"
+    ],
+    "description": [
+      "The corridor is narrow, difficult for anyone taller than the average human to make their way through.  Very little light filters in to illuminate your path.  Your feet splash with each footstep, and the floor is slick, made not of stone or soil, or anything else you have likely encountered before.  A low pulsing sound fills your ears, rhythmic and oddly familiar."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west",
+      "Obvious exits: north, southeast, west"
+    ],
+    "location": "the Rift",
+    "wayto": {
+      "2579": ";e start_room = [ 12162, 12207, 12170, 12209, 12215, 12210, 12159, 12165, 12206, 12173, 12208, nil, 12160, 12211 ]; dirs = [ 'northwest', 'north', 'northeast', 'northwest', 'northeast', 'northwest', 'northeast', 'north', 'northwest', 'west', 'east', 'northeast', 'northwest', 'northeast' ]; if index = start_room.index(Room.current.id); until checkloot.include?('thread'); move dirs[index]; index += 1; index = 0 if index >= dirs.length; end; move 'climb thread'; waitrt?; fput 'stand'; else; echo 'error: mini-script expected a different room'; end; $go2_restart = true",
+      "12162": "southeast",
+      "12165": "west",
+      "12170": "north"
+    },
+    "timeto": {
+      "2579": 6.8,
+      "12162": 0.2,
+      "12165": 0.2,
+      "12170": 0.2
+    },
+    "image": "imt-rift-1554575848.png",
+    "image_coords": [
+      829,
+      1190,
+      839,
+      1200
+    ],
+    "tags": [
+      "mass of congealed slime",
+      "withered deathblossom"
+    ],
+    "uid": [
+      4570001
+    ]
+  }
+}

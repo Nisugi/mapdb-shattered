@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22838,
+    "title": [
+      "[Innocent's End, The Broken]"
+    ],
+    "description": [
+      "Jagged metal sheets form a broken pathway across the area, forming the vague shape of a sword buried beneath the rubble of the desolate buildings on the horizon.  A quartet of gear-jointed figurines erratically move along the four corners of the neighborhood, each one garbed in the frayed remains of wool robes.  Sharply pointed ears protrude from one figurine, another covered entirely in scales across its exposed body, while the remaining duo stand facing each other, scimitar and dagger in hand."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22837": "west",
+      "22839": "east"
+    },
+    "timeto": {
+      "22837": 0.2,
+      "22839": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      996,
+      801,
+      1015,
+      823
+    ],
+    "tags": [
+      "dark cyan mistbloom",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "pale peach mistbloom"
+    ],
+    "uid": [
+      8083110
+    ]
+  }
+}

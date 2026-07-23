@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18946,
+    "title": [
+      "[Corsair's Finest, Front]"
+    ],
+    "description": [
+      "The open stall is constructed from various driftwood planks creating a make-shift kiosk.  A warped ebonwood counter is nailed to the baseboard, which wraps around the entire stall.  Displayed behind the counter is a large parchment sign that is affixed to the interior section of the stall."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "247": "out",
+      "18959": "northwest",
+      "18960": "northeast"
+    },
+    "timeto": {
+      "247": 0.2,
+      "18959": 0.2,
+      "18960": 0.2
+    }
+  }
+}

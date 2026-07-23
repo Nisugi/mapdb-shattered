@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22097,
+    "title": [
+      "[Eldurhaart, Altar of the Dragon]"
+    ],
+    "description": [
+      "Gilt scales glisten from the far wall of the hollow, picking out the sinuously muscled curves of a golden dragon depicted above a primitive altar of wrought iron and gilt.  Flames from the braziers at the hollow's perimeter reflect off of the surface of the metal, making the beast look as if it is writhing in the ruddy light.  The fire's heat is blistering and cruel in stark contrast to the whistling, knife-edged gale outside the tree."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22090": "south"
+    },
+    "timeto": {
+      "22090": 0.2
+    },
+    "uid": [
+      7503383
+    ]
+  }
+}

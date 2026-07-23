@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 5375,
+    "title": [
+      "[Noman's Land, Cave]"
+    ],
+    "description": [
+      "A large pit has been dug in the center of this cavern.  It overflows with carrion, the torsos, skulls and limbs of several species.  Several piles of urgh hides are spread about the pit as makeshift beds."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "Noman's Land",
+    "wayto": {
+      "5374": "southwest",
+      "5376": "east"
+    },
+    "timeto": {
+      "5374": 0.2,
+      "5376": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      239,
+      637,
+      249,
+      647
+    ],
+    "tags": [
+      "cyclops",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4600017
+    ]
+  }
+}

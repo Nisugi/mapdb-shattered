@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2363,
+    "title": [
+      "[Sorcerer Guild, Entrance]"
+    ],
+    "description": [
+      "Heavy fog swirls in this entrance area but does not seem to pass through the silver gate.  Sharp ivory mammoth tusks protrude outward from the top of a tall, rough-hewn ironwood fence enclosing the compound."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the town of Icemule Trace",
+    "wayto": {
+      "2362": "south",
+      "19834": "go gate"
+    },
+    "timeto": {
+      "2362": 0.2,
+      "19834": ";e Char.prof == 'Sorcerer' ? 0.2 : nil"
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      316,
+      289,
+      352,
+      325
+    ],
+    "tags": [
+      "calmintha flower",
+      "restricted:2362:prof:Sorcerer",
+      "sorcerer guild",
+      "sorcererguild"
+    ],
+    "uid": [
+      660001
+    ]
+  }
+}

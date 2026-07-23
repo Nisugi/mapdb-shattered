@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 10362,
+    "title": [
+      "[Vonder's Archery Supply]"
+    ],
+    "description": [
+      "A newly polished mahogany counter spans the length of the room, completely dividing the room in half.  Several unfinished bows hang from a rack situated behind the counter, along with several displays holding various types of archery supplies."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "3533": "out",
+      "10363": "south"
+    },
+    "timeto": {
+      "3533": 0.2,
+      "10363": 0.2
+    },
+    "tags": [
+      "fletcher"
+    ],
+    "uid": [
+      14112001
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 2564,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "Vaguely, you can make out the shadow of a large snowy hill off to the southwest.  To the east, the nebulous shapes of smaller mounds can be seen, although peering through the harsh flurries makes your eyes smart and water."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, west"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2563": "northeast",
+      "2565": "west",
+      "3554": "south"
+    },
+    "timeto": {
+      "2563": 0.2,
+      "2565": 0.2,
+      "3554": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      919,
+      485,
+      929,
+      495
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153006
+    ]
+  }
+}

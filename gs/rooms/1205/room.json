@@ -1,0 +1,101 @@
+{
+  "room": {
+    "id": 1205,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The trail curls around a steep, treeless hillside.  Tough brown grasses, pierced by an occasional thistle, cover the ground.  The trail to the south is only a few inches wide -- rain, wind and use have eroded it down to near non-existence."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1204": "south",
+      "1206": "north"
+    },
+    "timeto": {
+      "1204": 0.2,
+      "1206": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      574,
+      1116,
+      584,
+      1126
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "cluster of woad leaves",
+      "creature:great brown bear",
+      "creature:mountain ogre",
+      "creature:war troll",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "fresh cilantro",
+      "fresh lemongrass",
+      "genkew mushroom",
+      "golden apricot",
+      "golden aster",
+      "green pear",
+      "honeysuckle vine",
+      "ironfern root",
+      "leek",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "red cherries",
+      "rhubarb",
+      "rose-marrow root",
+      "shallot",
+      "slender twig",
+      "soft white mushroom",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some brostheras grass",
+      "some tree bark",
+      "sprig of alyssum",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of mournbloom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of celery",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "traesharm berry",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pansy blossom",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "woad leaves",
+      "yew twig"
+    ],
+    "uid": [
+      17115
+    ]
+  }
+}

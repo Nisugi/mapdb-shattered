@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22763,
+    "title": [
+      "[Evermore Hollow, Inner Ring]"
+    ],
+    "description": [
+      "Occupying the center of the boulevard, a two-story ebonwood building with a silver gypsum-inlaid door faces the canal where a lantern-lined cobblestone bridge spans the water, providing egress to and from a towering inn.  Narrow streets glittering with the perpetual dew and limned in violet hues from the everlasting twilight twist deeper into the sprawling town.  Trees dot the street within small expanses of grass, their limbs dappled with blue-green leaves and laden with fruit."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22751": "west",
+      "22752": "east",
+      "22757": "south",
+      "22758": "go bridge",
+      "23043": "go building"
+    },
+    "timeto": {
+      "22751": 0.2,
+      "22752": 0.2,
+      "22757": 0.2,
+      "22758": 0.2,
+      "23043": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      543,
+      435,
+      563,
+      455
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083016
+    ]
+  }
+}

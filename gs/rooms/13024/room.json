@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 13024,
+    "title": [
+      "[Bonespear Tower, Bedroom]"
+    ],
+    "description": [
+      "Oddly, this room somehow managed to escape the fury that swept through the rest of the tower, and the bed, furniture, and bookshelf are all dusty but completely undamaged.  Lying on the unscathed mattress is a skeleton with its arms crossed peacefully across its chest, the bony form still fully dressed in elegant garb."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Bonespear Tower",
+    "wayto": {
+      "5425": "go iron door"
+    },
+    "timeto": {
+      "5425": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1022,
+      1070,
+      1030,
+      1078
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      319120
+    ]
+  }
+}

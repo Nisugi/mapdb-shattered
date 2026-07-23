@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 2563,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "You trip and nearly fall over an almost invisible mound of snow.  The visibility is awful here, and your eyes are sorely strained from peering through the snow brought by the freezing wind.",
+      "You trip and nearly fall over an almost invisible mound of snow.  The visibility is awful here, and your eyes are sorely strained from peering through the snow brought by the freezing wind.  You occasionally catch a glimpse of the cold brilliance of the stars, but they neither warm nor cheer you."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2562": "southeast",
+      "2564": "southwest"
+    },
+    "timeto": {
+      "2562": 0.2,
+      "2564": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      945,
+      455,
+      955,
+      467
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153009
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24009,
+    "title": [
+      "[Steerage, Stern]"
+    ],
+    "description": [
+      "Rope-coiled rungs driven into the aft boards form a ladder of sorts, allowing quick travel to the upper decks.  Rows of casks line the walls, some clearly marked as alcohol, while others have more questionable symbols.  Bales of tobacco line the wall opposite a thick metal hatch, and large sacks of rice are piled up around a brass-handled door."
+    ],
+    "paths": [
+      "Obvious exits: north, up"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "24004": "up",
+      "24008": "north",
+      "24011": "go door"
+    },
+    "timeto": {
+      "24004": 0.2,
+      "24008": 0.2,
+      "24011": 0.2
+    },
+    "uid": [
+      7134160
+    ]
+  }
+}

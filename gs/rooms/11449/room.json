@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 11449,
+    "title": [
+      "[Tempest River, North Fork]"
+    ],
+    "description": [
+      "The rolling green surface of Maelstrom Bay stretches out westward.  Beyond it, as far as the eye can see, is the great western sea.  Although the water is deep, it's still possible to see the gold-colored sand that forms the riverbed.  To the east is the mouth of the North Fork of the Tempest River, skirting the island of River's Rest.  Tall cliffs line the mainland to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: north, east, northwest"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11436": ";e if checkspell(112) then move 'east' else move 'swim east' end; waitrt?",
+      "11437": ";e if checkspell(112) then move 'north' else move 'swim north' end; waitrt?",
+      "11448": ";e if checkspell(112) then move 'northwest' else move 'swim northwest' end; waitrt?"
+    },
+    "timeto": {
+      "11436": 2.0,
+      "11437": 2.0,
+      "11448": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      756,
+      1342,
+      766,
+      1352
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304013
+    ]
+  }
+}

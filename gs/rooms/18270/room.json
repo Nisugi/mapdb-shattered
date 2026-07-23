@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18270,
+    "title": [
+      "[Saewehna Jungle, Waterfall]"
+    ],
+    "description": [
+      "Dense shadows complicate travel along the path edging a rocky plateau.  Moonlight reflects upon the mist cascading down from the top of the falls, casting prismatic glimmers in a striking contrast to the oppressive darkness of the jungle at night.  Slick with condensation, the outcropping levels out to accommodate exploration, while the path provides a way to the next level of the waterfall."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18267": "south",
+      "18271": "go path"
+    },
+    "timeto": {
+      "18267": 0.2,
+      "18271": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      961,
+      172,
+      985,
+      196
+    ]
+  }
+}

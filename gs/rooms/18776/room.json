@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18776,
+    "title": [
+      "[Spitfire, Companionway]"
+    ],
+    "description": [
+      "The shallow hallway quickly widens to the north, giving access into 'tween deck compartments.  Anyone much taller than a halfling is almost immediately endangered by the dropped ceiling of deckbeams, which begins at the entrance of the 'tween deck dining saloon."
+    ],
+    "paths": [
+      "Obvious exits: north, up"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18775": "up",
+      "18777": "go hatch",
+      "18819": "north"
+    },
+    "timeto": {
+      "18775": 0.2,
+      "18777": 0.2,
+      "18819": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      831,
+      314,
+      869,
+      350
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 20536,
+    "title": [
+      "[Bloodriven Village, River Bank]"
+    ],
+    "description": [
+      "Small frozen tributaries feed into the Locksmehr River, creating a wide solid watercourse filled with dark ice that leads into Darkstone Bay. The narrow shoreline follows the river's edge, the barren ground providing a rundown hovel in the distance, while nearer at hand a ice and mud-covered trail provides the only pathway up the riverbank to the city gates.",
+      "Small tributaries feed into the Locksmehr River, creating a wide watercourse filled with swiftly flowing dark waters that eventually empty into Darkstone Bay.  The narrow shoreline follows the river's edge, the newly shorn grasses providing a rundown hovel in the distance, while nearer at hand a muddy trail provides the only pathway up the riverbank to the city gates."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "1932": "go wagons",
+      "20537": "up",
+      "20743": "go shore"
+    },
+    "timeto": {
+      "1932": 0.2,
+      "20537": 0.2,
+      "20743": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      631,
+      1132,
+      661,
+      1161
+    ],
+    "tags": [
+      "wagon",
+      "wagons"
+    ],
+    "uid": [
+      8214501
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 5267,
+    "title": [
+      "[Vornavian Coast, Foggy Valley]"
+    ],
+    "description": [
+      "Thick fog covers the valley floor as far as the eye can see.  Pine trees grow more dense to the southwest, and thin out considerably to the north.  The tops of bushes poke through the top of the mist that carpets the ground."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5266": ";e empty_hands; move 'climb rockslide'; waitrt?; fill_hands",
+      "5268": "north"
+    },
+    "timeto": {
+      "5266": 2.0,
+      "5268": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      678,
+      554,
+      688,
+      564
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of pinenuts",
+      "haphip root",
+      "pine cone",
+      "pine needles",
+      "pothinir grass",
+      "red vornalite mushroom",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some pine needles",
+      "some pothinir grass",
+      "some woth flower",
+      "stalk of bluebells",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "woth flower",
+      "yew twig"
+    ],
+    "uid": [
+      4214301
+    ]
+  }
+}

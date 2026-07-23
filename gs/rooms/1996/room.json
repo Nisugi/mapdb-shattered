@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 1996,
+    "title": [
+      "[Teras Isle, Logging Road]"
+    ],
+    "description": [
+      "Saplings push up through the wreckage of logging slash piled to either side of the road.  The decaying hulk of a massive fallen tree provides a counterpoint to the vibrant new growth.  Saws and axes have turned it into a pair of great bookends on either side of the road."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "1995": "east",
+      "1997": "west",
+      "12564": "go path"
+    },
+    "timeto": {
+      "1995": 0.2,
+      "1997": 0.2,
+      "12564": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      367,
+      377,
+      377,
+      387
+    ],
+    "tags": [
+      "handful of currants",
+      "handful of elderberries",
+      "red clover blossom",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3009014
+    ]
+  }
+}

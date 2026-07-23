@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24508,
+    "title": [
+      "[Raining Caves, Tunnel]"
+    ],
+    "description": [
+      "Whispers of familiar sounds echo from just beyond the immediate area, and short periods of intense illumination followed by furious cracks of thunder shake the encapsulating stone enough that handfuls of stone powder trickles from the ceiling and supplements the sodden state of the ground.  Silvery blue flecks mingle with the falling dust and simulate bioluminescent insects as they travel from ceiling downward.  There appears to be an open expanse to the north with substantial lighting."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24507": "southeast",
+      "24514": "north"
+    },
+    "timeto": {
+      "24507": 0.2,
+      "24514": 0.2
+    },
+    "uid": [
+      13150119
+    ]
+  }
+}

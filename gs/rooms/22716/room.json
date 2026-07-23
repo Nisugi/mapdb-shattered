@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22716,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Transitioning from packed dirt to smooth stones, the tunnel's floor matches its ceiling and walls, which are curved and stained with watermarks.  Thick, grey mortar fills the cracks between the stones, allowing the terrain to be flat and uniform.  Condensation at the center of the ceiling either drips with a soft *plink* upon the floor, or runs down the sides of the walls to pool in tiny rivulets that flow eastward."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22715": "east",
+      "22717": "west"
+    },
+    "timeto": {
+      "22715": 0.2,
+      "22717": 0.2
+    },
+    "uid": [
+      265404
+    ]
+  }
+}

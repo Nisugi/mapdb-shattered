@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14854,
+    "title": [
+      "[Halcyon Hills, Wooded Bluff]"
+    ],
+    "description": [
+      "Rough weathered fieldstone steps pursue a curving path down the shadowy slope of a bluff.  Dense stands of deciduous trees gather atop the bluff, as though standing guard against the intrusion of the moonlit meadow below.  Lichens clinging to the rough surface of the trees' bark glow in the murk, as though trying to illuminate the foliage of large rhododendrons and ferns crowding at the foot of the trees.",
+      "Rough weathered fieldstone steps pursue a curving path down the slope of a bluff.  Dense stands of deciduous trees gather atop the bluff, as though standing guard against the intrusion of the meadow below.  The rich tones of their lichen and moss-covered bark complement the healthy green foliage of large rhododendrons and ferns crowding their foot."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14853": "go steps",
+      "14856": "west"
+    },
+    "timeto": {
+      "14853": 0.2,
+      "14856": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      339,
+      281,
+      364,
+      304
+    ],
+    "uid": [
+      101027
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 9465,
+    "title": [
+      "[Mraent Cavern, Hidden Tunnel]"
+    ],
+    "description": [
+      "An iron trapdoor covers the entrance to this hidden tunnel, which runs from the gneiss into a layer of schist below.  The high mica content of the schist creates an unstable environment as the stone breaks off in silvery flakes at the slightest disturbance."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "wayto": {
+      "9463": ";e fput 'open trapdoor'\nmove 'go trapdoor'",
+      "9466": "down"
+    },
+    "timeto": {
+      "9463": 0.2,
+      "9466": 0.2
+    },
+    "tags": [
+      "red trafel mushroom"
+    ]
+  }
+}

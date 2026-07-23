@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 18331,
+    "title": [
+      "[Saewehna Lagoon]"
+    ],
+    "description": [
+      "Moonlight filters in through the branches of nearby trees on the shoreline, breaking apart the shadows that drift across the black surface of the lagoon.  The occasional vague shape shifts beneath the water, too dark to be properly seen as it makes its way through the lagoon's depths."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18318": "swim north",
+      "18328": "swim south",
+      "18329": "swim northeast",
+      "18330": "swim east",
+      "18332": "go shoreline",
+      "18333": "swim southeast"
+    },
+    "timeto": {
+      "18318": 0.2,
+      "18328": 0.2,
+      "18329": 0.2,
+      "18330": 0.2,
+      "18332": 0.2,
+      "18333": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      946,
+      428,
+      958,
+      440
+    ]
+  }
+}

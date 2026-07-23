@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11947,
+    "title": [
+      "[Old Ta'Faendryl, Glory Road]"
+    ],
+    "description": [
+      "Two huge marble lions crouch on either side of the road, baleful gazes focused to the east where additional representations of their kind form an honor guard along a line of cracked marble pavement.  To the west a pylon formed by a pair of truncated pyramids opens out onto the surrounding forest."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11946": "east",
+      "11948": "west"
+    },
+    "timeto": {
+      "11946": 0.2,
+      "11948": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      357,
+      599,
+      367,
+      609
+    ],
+    "tags": [
+      "some bur-clover root",
+      "some wingstem root"
+    ],
+    "uid": [
+      17004043
+    ]
+  }
+}

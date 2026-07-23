@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 11561,
+    "title": [
+      "[Branding Room]"
+    ],
+    "description": [
+      "An iron brazier is upended against the starboard bulkhead, spilling chunks of pitch-soaked wood.  Hung on the bulkhead is a rack containing a variety of smoke-blackened branding irons.  A low chest is made fast against the wall."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11560": "east",
+      "23356": "go portside door",
+      "23357": "go starboard door"
+    },
+    "timeto": {
+      "11560": 0.2,
+      "23356": 0.2,
+      "23357": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      109,
+      1184,
+      119,
+      1194
+    ],
+    "tags": [
+      "creature:krolvin corsair",
+      "creature:krolvin slaver",
+      "no forageables"
+    ],
+    "uid": [
+      420516
+    ]
+  }
+}

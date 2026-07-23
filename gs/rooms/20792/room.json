@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20792,
+    "title": [
+      "[The Jolly Geode]"
+    ],
+    "description": [
+      "The dark, musty cell is nearly barren with the exception of a small rusted shelf in the corner.  There is a distinct foul odor, which seems to emanate from a murky puddle pooling along the outer wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20753": "out",
+      "20793": "go door"
+    },
+    "timeto": {
+      "20753": 0.2,
+      "20793": 0.2
+    }
+  }
+}

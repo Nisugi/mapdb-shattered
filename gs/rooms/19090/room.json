@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19090,
+    "title": [
+      "[Kikthuum Submersible, Aft]"
+    ],
+    "description": [
+      "Behind the sail, the aft provides a place of respite and quiet away from the commotion within the submersible.  The blades of the small propelling system can be seen, the muted brass reflecting the moonlight.  The dulcet sound of the waves against steel is barely heard as the vessel rocks slightly.  A ship's mast and bridge fall up and down with the gentle flow of the river."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19087": "go sail",
+      "19091": "go bridge",
+      "19092": "go mast",
+      "19093": "go hatch"
+    },
+    "timeto": {
+      "19087": 0.2,
+      "19091": 0.2,
+      "19092": 0.2,
+      "19093": 0.2
+    }
+  }
+}

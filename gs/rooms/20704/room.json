@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20704,
+    "title": [
+      "[Duskruin Arena, Team Approach]"
+    ],
+    "description": [
+      "A circular hallway gathers around a wide arena entrance that is brightly illuminated by several torches.  An arena guard stands vigilantly awaiting groups of combatants to face off in the arena.  A ramp leads slightly upward to the solitary entrance."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20703": "up"
+    },
+    "timeto": {
+      "20703": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1504,
+      259,
+      1523,
+      277
+    ],
+    "uid": [
+      8213024
+    ]
+  }
+}

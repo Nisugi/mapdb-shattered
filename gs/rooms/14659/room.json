@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 14659,
+    "title": [
+      "[Silverwood Manor, Courtyard]"
+    ],
+    "description": [
+      "A short wall of rough grey-blue stone lines the entire expanse of the courtyard.  Leading towards the carved haon door of the manor, some short boxwood hedges line the flagstone path.  Affixed to the wall of the rather imposing structure is a gilded plaque, and flowerbeds at the manor's base boast colorful batches of delphinium, dragonstalk, and bluebells.  Partially hidden by a large fern is a donation bin."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "3506": "out",
+      "13532": ";e UserVars.silverwood_manor_town = 'Ta\\'Vaalor'; move 'go door'"
+    },
+    "timeto": {
+      "3506": 0.2,
+      "13532": ";e if UserVars.silverwood_manor_town.nil?; 0.2; else; nil; end"
+    },
+    "uid": [
+      4384003
+    ]
+  }
+}

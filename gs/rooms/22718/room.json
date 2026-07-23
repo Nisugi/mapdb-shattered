@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22718,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Puddles of flicking yellow light illuminate the eastern section of the tunnel, though it becomes fainter further to the west.  Here and there, the random sound of dripping water fills the air and echoes off the surrounding cobblestones of the wall, ceiling, and floor."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22717": "east",
+      "22719": "west"
+    },
+    "timeto": {
+      "22717": 0.2,
+      "22719": 0.2
+    },
+    "uid": [
+      265406
+    ]
+  }
+}

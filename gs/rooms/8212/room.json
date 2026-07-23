@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8212,
+    "title": [
+      "[Sea Caverns, Cooking Chamber]"
+    ],
+    "description": [
+      "Rusted iron pots are strewn about this chamber.  There's an iron cauldron boiling on the fire in the middle of the room, and the smell wafting from it is sickly sweet.  Something is roasting on a spit within the hearth against the northern wall.  A small passage leads southwest."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8197": "east",
+      "8213": "southwest"
+    },
+    "timeto": {
+      "8197": 0.2,
+      "8213": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      409,
+      103,
+      419,
+      113
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391011
+    ]
+  }
+}

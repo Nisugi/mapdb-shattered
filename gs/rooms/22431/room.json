@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22431,
+    "title": [
+      "[Island in the Steam]"
+    ],
+    "description": [
+      "Wreathed in steam from the hot spring that surrounds it, the small island is encircled by low holly bushes that are laden with bright red berries amid their verdant leaves.  Rhimar spacers set into the flagstone tiles promote the frost and snow that cling to the ground and lend the area an enchanted aspect.  A sumac gazebo rests at the center of the stonework, a brightly burning brazier housed within offering the promise of warmth."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": false,
+    "wayto": {
+      "22430": "go stones",
+      "22432": "go gazebo"
+    },
+    "timeto": {
+      "22430": 0.2,
+      "22432": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      439,
+      235,
+      482,
+      277
+    ],
+    "uid": [
+      8208834
+    ]
+  }
+}

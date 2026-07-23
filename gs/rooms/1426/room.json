@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 1426,
+    "title": [
+      "[Solhaven, Tumbledown Lane]"
+    ],
+    "description": [
+      "The rough, uneven cobblestones are stacked like stairsteps here.  The view of the bay is breathtakingly distracting.  As you gingerly pick your way, a woman carefully balancing a basket of laundry climbs past hurriedly."
+    ],
+    "paths": [
+      "Obvious paths: south, down"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1425": "south",
+      "1427": "down"
+    },
+    "timeto": {
+      "1425": 0.2,
+      "1427": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      1213,
+      136,
+      1237,
+      160
+    ],
+    "uid": [
+      4209002
+    ]
+  }
+}

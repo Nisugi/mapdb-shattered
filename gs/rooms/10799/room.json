@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 10799,
+    "title": [
+      "[Great Oak, Landing]"
+    ],
+    "description": [
+      "A wide doorway in the side of the great oak opens out onto a small landing.  Strewn with dried leaves and a thick layer of dust and grime, the landing looks out over the forest floor, some forty feet below.  From this height, it is apparent that some of the surrounding oaks have been infected with an unknown disease, altering their healthy bark to a stone-like grey and making it crack and splinter.  A barely perceptible breeze rustles the fallen leaves, causing them to swirl in a miniature whirlwind."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4747": "south",
+      "4748": "go bridge"
+    },
+    "timeto": {
+      "4747": 0.2,
+      "4748": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      887,
+      986,
+      897,
+      996
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "luckbloom blossom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13031065
+    ]
+  }
+}

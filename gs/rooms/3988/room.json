@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 3988,
+    "title": [
+      "[Griffin's Keen, Western Track]"
+    ],
+    "description": [
+      "Snow drifts accumulate on the ground and fill in the crevices and ridges of the rock face.  Days of thin sunlight and nights of bitter cold have made a permanent layer of ice on the solid rock."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "3987": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'down'",
+      "4582": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'up'"
+    },
+    "timeto": {
+      "3987": 4.2,
+      "4582": 4.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      529,
+      330,
+      539,
+      340
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302157
+    ]
+  }
+}

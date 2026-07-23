@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 6911,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "Bits of shattered stone litter the floor.  A disturbingly large hole gapes in the ceiling, and a dent has been forced into the ground just beneath it.  Judging by the size of the holes and the quantity of rock fragments, it would have taken great strength to break the boulder into manageable bits."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, south, southwest"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6910": "east",
+      "6912": "southwest",
+      "6913": "south",
+      "6914": "northeast"
+    },
+    "timeto": {
+      "6910": 0.2,
+      "6912": 0.2,
+      "6913": 0.2,
+      "6914": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      958,
+      1276,
+      968,
+      1286
+    ],
+    "tags": [
+      "cave moss",
+      "creature:dark orc",
+      "creature:giant marmot",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37005
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 10821,
+    "title": [
+      "[Under The Black Water]"
+    ],
+    "description": [
+      "Wet blackness envelops everything, and the mud grasps powerfully at feet and legs.  The lack of vision and the unsure footing in the muck below combine to confuse the senses, making direction a meaningless idea.  Even \"up\" is in question at times.  One can only swim and hope.",
+      ""
+    ],
+    "paths": [
+      "Obvious paths: east",
+      ""
+    ],
+    "location": "Gyldemar Road",
+    "wayto": {
+      "10815": ";e loop { fput 'swim'; sleep 1; wait_while { checkrt > 0 }; sleep 1; break if checkpaths('west') or checkpaths('east'); }; fill_hands",
+      "10817": ";e loop { fput 'swim'; sleep 1; wait_while { checkrt > 0 }; sleep 1; break if checkpaths('west') or checkpaths('east'); }; fill_hands"
+    },
+    "timeto": {
+      "10815": 5.0,
+      "10817": 5.0
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      782,
+      660,
+      790,
+      668
+    ]
+  }
+}

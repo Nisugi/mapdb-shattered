@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22964,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "A heavy fog hangs above the dusky river quieting the incessant babbling of shallow waters along the stone-ridden shoreline.  Here and there, the parting mists unveil natural rock formations as works of art on display for passers-by.  One particularly large boulder resembles a horned gargoyle, its bat-like wings spread upward, disappearing into a cloud of grey mist."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22963": ";e dothistimeout 'push west',5,/you push|you can't push/i;waitrt?",
+      "22965": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22963": 4.2,
+      "22965": 4.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      905,
+      763,
+      927,
+      781
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083395
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21182,
+    "title": [
+      "[Reim Castle, Vault Entry]"
+    ],
+    "description": [
+      "Solid gold walls and floors stretch outward into an enormous room.  A circular crimson rug bearing the crest of Reim fills the entirety of the floor.  Looming overhead, a massive golden vault door beckons entry further."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21183": "go golden door"
+    },
+    "timeto": {
+      "21183": 0.2
+    }
+  }
+}

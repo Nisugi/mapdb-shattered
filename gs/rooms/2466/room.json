@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 2466,
+    "title": [
+      "[Furryback's Pelt and Skin]"
+    ],
+    "description": [
+      "Stacks of hides and pelts cover the floor in this cramped shop, leaving a narrow trail to the counter.  A bright-eyed halfling sits on top of the counter, sorting through a stack of skins as he talks to himself under his breath."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2465": "out"
+    },
+    "timeto": {
+      "2465": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      849,
+      1142,
+      885,
+      1178
+    ],
+    "tags": [
+      "furrier"
+    ],
+    "uid": [
+      4043312
+    ]
+  }
+}

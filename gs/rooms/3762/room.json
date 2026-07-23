@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 3762,
+    "title": [
+      "[Swimming Hole, Waterfall]"
+    ],
+    "description": [
+      "Water gently pours down from above, creating a slight cloud of mist, though it barely disturbs the surface of the pool.  Occasionally, a small multi-colored fish can be seen just below the surface."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "3548": "swim west",
+      "3763": "go ledge"
+    },
+    "timeto": {
+      "3548": 0.2,
+      "3763": 0.2
+    },
+    "uid": [
+      3011006
+    ]
+  }
+}

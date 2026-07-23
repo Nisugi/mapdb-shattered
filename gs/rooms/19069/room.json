@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19069,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "This narrow passage, which is reasonably well lit by large amounts of the glowing moss, undulates slightly and seems to run a considerable distance in a north-south direction.  The sound of dripping water can be heard to the north while the oddly out of place smell of straw or hay comes from the south."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19068": "south",
+      "19070": "north"
+    },
+    "timeto": {
+      "19068": 0.2,
+      "19070": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1043,
+      1004,
+      1055,
+      1016
+    ]
+  }
+}

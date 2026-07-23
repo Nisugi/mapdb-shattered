@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 9567,
+    "title": [
+      "[Czeroth Caverns, Tunnel]"
+    ],
+    "description": [
+      "The walls of the tunnel are cool and dry to the touch.  Carved out of redstone, the tunnel is wide enough and tall enough to accommodate three giantmen walking abreast.  A phosphorescent mineral vein through the redstone provides a dim light.  The tunnel slopes gradually to the southwest deeper into the earth."
+    ],
+    "paths": [
+      "Obvious exits: southwest, out"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "9440": "out",
+      "9568": "southwest"
+    },
+    "timeto": {
+      "9440": 0.2,
+      "9568": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      1258,
+      168,
+      1268,
+      178
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13007001
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 102,
+    "title": [
+      "[Gorget Trails, West Cliff Face]"
+    ],
+    "description": [
+      "Fine showers of dirt and gravel periodically fall from this crumbling cliff face and pile up in shifting mounds at its base.  With insulting ease a whiptail lizard skitters straight across the rock wall."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "101": "southeast",
+      "103": "climb protrusion",
+      "1618": "east"
+    },
+    "timeto": {
+      "101": 0.2,
+      "103": 0.2,
+      "1618": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      502,
+      843,
+      512,
+      853
+    ],
+    "tags": [
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "cactus flower",
+      "elderberries",
+      "moonlight cactus-bloom",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sticks",
+      "tree bark",
+      "white lily",
+      "wild pink geranium",
+      "wild sage",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13301210
+    ]
+  }
+}

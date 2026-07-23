@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 10069,
+    "title": [
+      "[Sylvarraend, Town Commons]"
+    ],
+    "description": [
+      "Facing the square sits a well-kept building, its walls made of stacked round river rock.  The structure's clay tiled roof glows with a dull red hue, the tiles chipped here and there from years of exposure to the elements.  Flowers spill over the sides of a wooden planter next to the front door, above which hangs a carved wooden sign.",
+      "Facing the square sits a well-kept building, its walls made of stacked round river rock.  The structure's clay tiled roof glows with a dull red hue, the tiles chipped here and there from years of exposure to the elements.  Golden yellow light is barely visible in the crevice between the front door and its sturdy frame, above which hangs a carved wooden sign."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the town of Sylvarraend",
+    "wayto": {
+      "679": "east",
+      "681": "south",
+      "10070": "go building"
+    },
+    "timeto": {
+      "679": 0.2,
+      "681": 0.2,
+      "10070": 0.2
+    },
+    "uid": [
+      13050009
+    ]
+  }
+}

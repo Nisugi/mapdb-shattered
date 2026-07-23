@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 24087,
+    "title": [
+      "[Isle of Ornath, Agora Promenade]"
+    ],
+    "description": [
+      "Travertine pavers, surrounded by brightly colored, elfin creeping thyme, decorate the promenade, which hugs the cliff side and gently slopes downward away from some curved marble steps that lead to the avenue above.  Cypress trees dot the edges amid railings that offer a view of the ocean, while several shops stand opposite one another with open and inviting doorways.  A carved marble bench provides a quiet place for respite.",
+      "Travertine pavers, surrounded by brightly colored, elfin creeping thyme, decorate the promenade, which hugs the cliff side and gently slopes downward away from some curved marble steps that lead to the avenue above.  Cypress trees dot the edges amid railings that offer a view of the ocean, while two shops stand opposite with open and inviting doorways.  A carved marble bench provides a quiet place for respite."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24086": "go steps",
+      "24088": "southeast",
+      "24129": "go travertine archway",
+      "24133": "go glass door",
+      "24149": "go ivy-strewn door",
+      "24152": "go rose-etched door"
+    },
+    "timeto": {
+      "24086": 0.2,
+      "24088": 0.2,
+      "24129": 0.2,
+      "24133": 0.2,
+      "24149": 0.2,
+      "24152": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      677,
+      1299,
+      703,
+      1325
+    ],
+    "uid": [
+      7110302
+    ]
+  }
+}

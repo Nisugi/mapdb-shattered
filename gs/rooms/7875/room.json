@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 7875,
+    "title": [
+      "[Ruined Potter's Field]"
+    ],
+    "description": [
+      "Skirting the field, a simple path leads you east along the edge of a few fading gravesites.  The abandoned plots may have once had markers, but there is no remaining evidence of them."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7874": "west",
+      "7876": "east",
+      "7880": "southwest"
+    },
+    "timeto": {
+      "7874": 0.2,
+      "7876": 0.2,
+      "7880": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      816,
+      1106,
+      826,
+      1116
+    ],
+    "tags": [
+      "creature:zombie",
+      "some acantha leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wolifrew lichen"
+    ]
+  }
+}

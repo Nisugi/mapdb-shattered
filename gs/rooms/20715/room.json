@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 20715,
+    "title": [
+      "[Vornavis Caravansary, Tent Lane]"
+    ],
+    "description": [
+      "A trio of tents cluster around a firepit to the south, huddling against the considerable activity of a large caravaner's tent to the north.  Several disgruntled-looking yaks are yoked up to hitches at the tent's front, and a constant stream of caravans moves to and from its open-air embrace, filling the area with the squeaking music of wagon wheels."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5591": "west",
+      "20720": "go tent"
+    },
+    "timeto": {
+      "5591": 0.2,
+      "20720": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      561,
+      942,
+      571,
+      952
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2120060
+    ]
+  }
+}

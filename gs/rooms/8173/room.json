@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 8173,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "The vein turns slowly to the south where a larger hole has been cut from the rock, as it apparently became richer with whatever ore it yielded.  At the eastern edge of this tunnel, the passage widens, obviously to let more workers at the richer ore."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, northwest"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "8172": "northwest",
+      "8174": "northeast",
+      "8177": "east"
+    },
+    "timeto": {
+      "8172": 0.2,
+      "8174": 0.2,
+      "8177": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      806,
+      522,
+      816,
+      532
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24035
+    ]
+  }
+}

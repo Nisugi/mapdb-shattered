@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 1888,
+    "title": [
+      "[Company Store, Armory]"
+    ],
+    "description": [
+      "Large display cases line the room and provide customers with examples of local wares.  Shields of varying size and description, and of several different materials, are mounted high up on the walls.  Armor mounted upon stands fill the floor of the armory and provide an example of the quality of their workmanship."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1884": "go door",
+      "1889": "east"
+    },
+    "timeto": {
+      "1884": 0.2,
+      "1889": 0.2
+    },
+    "tags": [
+      "armorshop"
+    ],
+    "uid": [
+      3003019
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22518,
+    "title": [
+      "[West Docks, Asterfire Pier]"
+    ],
+    "description": [
+      "A large docking structure with five piers dominates the immediate area.  Water-roughened oak boards are edged in darkened glaes for added longevity and strength.  Saltstained teak support posts are set at regular intervals along the pier, each carved with \"BMC 4997.\"  Myriad docking slips provide ample portage, and every slip has canvas-wrapped thick cork bumpers.  A gem-encrusted sign strung between thick strands of hemp railing reads, \"West Docks, Asterfire Pier - Slips 11-15.\""
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "22517": "west",
+      "22519": "east"
+    },
+    "timeto": {
+      "22517": 0.2,
+      "22519": 0.2
+    },
+    "uid": [
+      7123003
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22695,
+    "title": [
+      "[Bathing Annex, Catwalk]"
+    ],
+    "description": [
+      "Cobalt-hued panes blend with frosted white to create a beautiful stained glass window that occupies the entire northern section of the small crawlspace.  Teak and cedar boards, arranged in alternating patterns, rise from the wrought-iron reinforced floor and connect the slanted ceiling, their rich fragrance making the humid air almost overwhelming."
+    ],
+    "paths": [
+      "Obvious exits: southeast, south, southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22693": "southeast",
+      "22696": "southwest",
+      "22698": "south"
+    },
+    "timeto": {
+      "22693": 0.2,
+      "22696": 0.2,
+      "22698": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      339,
+      406,
+      354,
+      422
+    ],
+    "tags": [
+      "rogue guild window"
+    ],
+    "uid": [
+      265049
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 2087,
+    "title": [
+      "[Teras Isle, Fhorian Village]"
+    ],
+    "description": [
+      "The eastern annex of the village is much smaller than the main part of the community across the river.  A dozen or so buildings once stood here, but like nearly everything else in this gloomy place, the rest have been destroyed by fire."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2068": "go footbridge",
+      "2088": "northeast",
+      "2101": "southwest",
+      "2112": "go house"
+    },
+    "timeto": {
+      "2068": 0.2,
+      "2088": 0.2,
+      "2101": 0.2,
+      "2112": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      880,
+      999,
+      890,
+      1009
+    ],
+    "tags": [
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some wingstem root",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "wild chokecherry"
+    ],
+    "uid": [
+      3030225
+    ]
+  }
+}

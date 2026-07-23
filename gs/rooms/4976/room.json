@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 4976,
+    "title": [
+      "[Maernstrike Caverns, Tunnel]"
+    ],
+    "description": [
+      "Silken threads of a gigantic spiderweb completely ensconce the far right wall of this chamber.  Some rusted, augmented chain mail armor and a visored helm, as well as the bones of various creatures, rest underneath this silent deathtrap.  Huge, beady red eyes stare out from an orifice directly above the spiderweb."
+    ],
+    "paths": [
+      "Obvious exits: southeast, south, west"
+    ],
+    "location": "the Maernstrike Caverns",
+    "wayto": {
+      "4975": "southeast",
+      "4977": "west",
+      "4978": "south"
+    },
+    "timeto": {
+      "4975": 0.2,
+      "4977": 0.2,
+      "4978": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1410,
+      335,
+      1420,
+      345
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom"
+    ],
+    "uid": [
+      13037009
+    ]
+  }
+}

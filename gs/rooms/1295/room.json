@@ -1,0 +1,84 @@
+{
+  "room": {
+    "id": 1295,
+    "title": [
+      "[Northern Caravansary, Stockade]"
+    ],
+    "description": [
+      "Vertical, rough-hewn logs form a stockade, providing some margin of safety this far from the walls of Wehnimer's Landing.  A trail worn by the passage of hooves, wheels, and booted feet leads off to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "1294": "north",
+      "1296": "southwest",
+      "9243": "go gate"
+    },
+    "timeto": {
+      "1294": 0.2,
+      "1296": 0.2,
+      "9243": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      364,
+      129,
+      374,
+      139
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:greater orc",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "genkew mushroom",
+      "huckleberries",
+      "ironfern root",
+      "luckbloom blossom",
+      "motherwort",
+      "nightbloom blossom",
+      "oak twig",
+      "rose-marrow root",
+      "slender twig",
+      "soft white mushroom",
+      "some brostheras grass",
+      "some wiregrass",
+      "sprig of alyssum",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of rosemary",
+      "sprig of wild lilac",
+      "sprit-guide-landing",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4746001
+    ]
+  }
+}

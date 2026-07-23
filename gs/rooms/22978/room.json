@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22978,
+    "title": [
+      "[Gleyminn Anni River, Rock Face]"
+    ],
+    "description": [
+      "To the southwest, an expansive rock face camouflaged with an elaborate draping of vine comes into view.  Mist crawls across the surface of the dark waters at the base of the imposing cliffs, obscuring the course of the river in that direction.  A faint buzzing sound can be heard somewhere in the distance."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "wayto": {
+      "22977": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "22979": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?",
+      "22983": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22977": 3.2,
+      "22979": 0.2,
+      "22983": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1291,
+      800,
+      1312,
+      822
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083409
+    ]
+  }
+}

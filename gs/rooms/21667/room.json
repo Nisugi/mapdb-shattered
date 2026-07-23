@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21667,
+    "title": [
+      "[Cliffwalk, Narrow Trail]"
+    ],
+    "description": [
+      "Glimmers of brightly burning torchlight arises from the town just below this narrow cliffside trail.  Minstrels wander the darkened streetscapes, lending the melodies of instruments and song to the sounds rising from below.  Accompanied by the ceaseless pounding of the ocean waves beyond, the cacophony echoes rhythmically off the surrounding, vertical cliff face."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21660": "west",
+      "21668": "east"
+    },
+    "timeto": {
+      "21660": 0.2,
+      "21668": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      402,
+      512,
+      416,
+      524
+    ],
+    "uid": [
+      7129016
+    ]
+  }
+}

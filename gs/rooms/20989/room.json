@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20989,
+    "title": [
+      "[The Forge, Storage Room]"
+    ],
+    "description": [
+      "Constructed of rough hewn planks, the room stands empty but for a rough wooden counter and a door leading to the backroom.  A red glow radiates through the door, bringing with it a blast of heat from the back room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20988": "go door"
+    },
+    "timeto": {
+      "20988": 0.2
+    }
+  }
+}

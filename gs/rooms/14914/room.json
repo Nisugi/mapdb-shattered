@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14914,
+    "title": [
+      "[Contemplation Canyon, Arbor]"
+    ],
+    "description": [
+      "Pink marble columns streaked with white quartz, black obsidian, and flecks of silvery mica hide beneath a lattice roof thickly covered with honeysuckle vines.  Sheltered by the trees that hug the creek at the base of the cliffs, the small arbor hides from the moonlight, yet still gazes out over the meadow domed with a star-filled sky.  The susurrus of rushing water nearby marks a small trailhead to the south.",
+      "Pink marble columns streaked with white quartz, black obsidian, and flecks of silvery mica hide beneath a lattice roof thickly covered with honeysuckle vines.  Sheltered by the trees that hug the creek at the base of the cliffs, the small arbor is protected from the bright sun much of the day.  The susurrus of rushing water nearby marks a small trailhead to the south."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14913": "west",
+      "14915": "south"
+    },
+    "timeto": {
+      "14913": 0.2,
+      "14915": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1233,
+      508,
+      1257,
+      533
+    ],
+    "uid": [
+      101108
+    ]
+  }
+}

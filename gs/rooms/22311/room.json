@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22311,
+    "title": [
+      "[Rumor Woods, Hackney Row]"
+    ],
+    "description": [
+      "The scents of various exotic spices mingle with the fragrance of dried hay, both of which are displayed in numerous containers scattered along the market path.  The odd variety of wares dot between the remnants of the once mighty woods, the stumps providing seating as well as displays for eager shop merchants."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22306": "east",
+      "22312": "go tent",
+      "22313": "go pavilion",
+      "22314": "west",
+      "22324": "southwest",
+      "22329": "south"
+    },
+    "timeto": {
+      "22306": 0.2,
+      "22312": 0.2,
+      "22313": 0.2,
+      "22314": 0.2,
+      "22324": 0.2,
+      "22329": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      730,
+      746,
+      775,
+      787
+    ],
+    "uid": [
+      8208726
+    ]
+  }
+}

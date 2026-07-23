@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17603,
+    "title": [
+      "[Western Harbor, Jetty]"
+    ],
+    "description": [
+      "Light glitters off of the water on the harbor side of the jetty, its smooth waters a contrast to the rough surf that crashes against the granite blocks on the eastern side.  Wrought iron railings are fused to the sandstone slabs that create a flat walking surface and extend down the length of the jetty as it travels further out into the sea.",
+      "Silvery light glitters off of the water on the harbor side of the jetty, its smooth waters a contrast to the rough surf that crashes against the granite blocks on the eastern side.  Wrought iron railings are fused to the sandstone slabs that create a flat walking surface and extend down the length of the jetty as it travels further out into the sea."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "wayto": {
+      "17588": "southwest",
+      "17604": "northwest"
+    },
+    "timeto": {
+      "17588": 0.2,
+      "17604": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      1373,
+      761,
+      1406,
+      797
+    ]
+  }
+}

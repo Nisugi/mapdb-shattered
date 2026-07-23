@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 23060,
+    "title": [
+      "[The Art of the Drapery]"
+    ],
+    "description": [
+      "Metal-framed sketchings are artfully arranged along the haon-planked walls of the shop, each depicting a silhouette draped in a hand-drawn gown of charcoal and watercolors.  A velvet-padded rack wrought into a trellis of metal roses stands opposite of a vase-framed ebonwood counter, the displays both wrapped in tendrils of faenor-forged ivy.  A trio of wire-framed mannequins stand posed alongside each wall, each figure grasping a bouquet of dried flora."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22857": "out",
+      "23061": "northwest",
+      "23062": "northeast"
+    },
+    "timeto": {
+      "22857": 0.2,
+      "23061": 0.2,
+      "23062": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084161
+    ]
+  }
+}

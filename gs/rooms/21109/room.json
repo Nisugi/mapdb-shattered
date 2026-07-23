@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21109,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "A guard tower dominates the side of the road, the dilapidated structure surrounded by a wave of diagonally placed pikes.  Chunks of flesh and leather dangle from several steel spearheads, the bloodstains trailing upwards towards the tower's entrance.  The pungent scent of decay and weapon polish waft outwards from an open slit at the top of the tower."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21108": "west",
+      "21110": "go tower",
+      "21111": "east"
+    },
+    "timeto": {
+      "21108": 0.2,
+      "21110": 0.2,
+      "21111": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      206,
+      834,
+      222,
+      849
+    ]
+  }
+}

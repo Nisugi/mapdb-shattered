@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19404,
+    "title": [
+      "[A Game Of Throwns, White Range]"
+    ],
+    "description": [
+      "Creating a narrow corridor, large bales of hay line both sides of the hurling range.  A pair of modwir poles flying brilliant, alabaster silk streamers flanks a rounded white target.  Even from this distance, a large swamp spider can be seen in the center, with rings radiating out from its body."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19403": "east",
+      "19405": "west"
+    },
+    "timeto": {
+      "19403": 0.2,
+      "19405": 0.2
+    }
+  }
+}

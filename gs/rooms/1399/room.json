@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 1399,
+    "title": [
+      "[Cairnfang, Stepfalls Gorge]"
+    ],
+    "description": [
+      "The caravan trail ascends a series of sandstone shelves alongside the river.  Having cut through the soft stone, the river fills the air with scintillating mist as it cascades over several small falls in the gorge below.  To the southwest the trail veers from the river and enters a large clearing.",
+      "The caravan trail ascends a series of sandstone shelves alongside the river.  Having cut through the soft stone, the river fills the air with rainbowed mist as it cascades over several small falls in the gorge below.  To the southwest the trail veers from the river and enters a large clearing."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "1398": "northeast",
+      "1400": "southwest"
+    },
+    "timeto": {
+      "1398": 0.2,
+      "1400": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1153,
+      779,
+      1163,
+      789
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "calamia fruit",
+      "creature:greater orc",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some calamia fruit",
+      "some talneo root",
+      "sprig of Imaera's Lace",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      4745008
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18085,
+    "title": [
+      "[Wizard Guild, Scribe's Workroom]"
+    ],
+    "description": [
+      "Hundreds of scrolls fill carved stone shelves along each wall of this workroom.  The only source of light comes from two dancing flames that rest just above the polished onyx table.  Stacks of parchment sit in the corner by a few barrels of ink."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1972": "out"
+    },
+    "timeto": {
+      "1972": 0.2
+    },
+    "image": "ti-wizard_guild.png",
+    "image_coords": [
+      933,
+      533,
+      997,
+      597
+    ],
+    "tags": [
+      "wizard alchemy administrator"
+    ]
+  }
+}

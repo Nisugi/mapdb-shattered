@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20082,
+    "title": [
+      "[Monsoon Jungle, River Descent]"
+    ],
+    "description": [
+      "A freshwater stream courses toward the distant coast, passing by a stand of towering purple-bloomed rosewoods that are festooned with parasitic strangler figs.  The small river is continuously active with whirlpools and spillways emerging and receding with liquid rapidity.  One shallow channel remains constant, clear liquid flowing steadily over its downwardly stepped bed of partially submerged stones."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20081": "go stones",
+      "20088": "east"
+    },
+    "timeto": {
+      "20081": 0.2,
+      "20088": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      980,
+      498,
+      1000,
+      519
+    ]
+  }
+}

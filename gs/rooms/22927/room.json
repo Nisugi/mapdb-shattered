@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 22927,
+    "title": [
+      "[The Graveyard Temporalis]"
+    ],
+    "description": [
+      "The wrought iron fence runs right up to the side of a decrepit three-steepled ebonwood chapel with hazy grey windows, whose steps though warped and cracked in places, appear stable enough to invite an attempt to venture inside.  A pair of torches have been mounted on either side of the chapel's double doors, and while the fire burning within them seems normal enough to the naked eye, a closer look reveals no source or fuel for the flames."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22926": "southwest",
+      "22928": "northeast",
+      "22957": "go chapel"
+    },
+    "timeto": {
+      "22926": 0.2,
+      "22928": 0.2,
+      "22957": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      158,
+      528,
+      181,
+      550
+    ],
+    "tags": [
+      "auroral starflowers",
+      "black vampire lily",
+      "cerulean starflowers",
+      "dark cyan mistbloom",
+      "deep plum direbloom",
+      "gold-cored ruby starflowers",
+      "Gosaena's grace dianthus",
+      "inky scorpidium moss",
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "misty pink dreamphlox",
+      "Mularosian whip vine",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "red-black amaranth",
+      "resurrection fern",
+      "rust scorpidium moss",
+      "saffron alpestris",
+      "sapphire blue rose",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "spectral violet dreamphlox",
+      "velvet martagon lily",
+      "velvety onyx rose",
+      "vert drake claw root",
+      "violet-tipped starflowers",
+      "wraith's hand dianthus"
+    ],
+    "uid": [
+      8083332
+    ]
+  }
+}

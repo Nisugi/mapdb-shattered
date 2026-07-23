@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 3623,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Fragile curtains of sticky cobwebs brush across your face and cling to your skin as you move through this passage.  The floor is damp and rotting, laced with patches of blue-black mold and covered with decaying carcasses, including that of a rodent, whose open eyes still gleam evilly even in death."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3692": "east",
+      "3803": "go door",
+      "3804": "go cell"
+    },
+    "timeto": {
+      "3692": 0.2,
+      "3803": 0.2,
+      "3804": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      121,
+      1063,
+      131,
+      1073
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:stone sentinel",
+      "meta:forage-sensed:day:2022-09",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Darkstone Castle",
+      "meta:mapshortname:Darkstone Castle"
+    ],
+    "uid": [
+      42008
+    ]
+  }
+}

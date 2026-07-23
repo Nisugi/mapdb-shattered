@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 2718,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "The monotonous white terrain of this area is only broken by what appears to be a well-worn path littered with tracks of some unidentified creature.  Sunken deep into the cold wet snow, the tracks seem to vanish behind a small mound of ice, though there is no trace of habitation anywhere."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2717": "south",
+      "2719": "north"
+    },
+    "timeto": {
+      "2717": 0.2,
+      "2719": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      1016,
+      420,
+      1026,
+      430
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some arctic moss",
+      "some red lichen",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561201
+    ]
+  }
+}

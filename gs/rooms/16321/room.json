@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 16321,
+    "title": [
+      "[Boreas Ridge, Gregale Way]"
+    ],
+    "description": [
+      "A variety of colorful bricks have been used to create the path, resulting in a breath-taking mosaic that strays close to the ridge's edge.  An ornate invar rail protects the passersby and affords an unobstructed view of the hills below.  An alcove paved with small octagonal stones has been carved into the mountain, and a beautiful fountain wrought into the side trickles with a constant stream of fresh mountain water.",
+      "A variety of colorful bricks have been used to create the path, resulting in a breath-taking mosaic that strays close to the ridge's edge.  An ornate invar rail protects the passersby.  An alcove paved with small octagonal stones has been carved into the mountain, and a beautiful fountain wrought into the side trickles with a constant stream of fresh mountain water.  Two large iron braziers cast a warm glow over the area, providing light and heat."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "wayto": {
+      "16320": "southwest",
+      "16322": "northwest",
+      "16326": "east"
+    },
+    "timeto": {
+      "16320": 0.2,
+      "16322": 0.2,
+      "16326": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1085,
+      114,
+      1095,
+      124
+    ],
+    "tags": [
+      "ayana lichen"
+    ]
+  }
+}

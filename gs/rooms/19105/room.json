@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19105,
+    "title": [
+      "[Lesley's Raft]"
+    ],
+    "description": [
+      "A thick tarp of mottled canvas stretches over the top of three stick-built walls, resulting in a rickety shack atop the raft.  Shelves and racks line the walls, the archery supplies hanging in between decor consisting of a colorful, lavish collection of feathers and smooth stones.  Some ale-stained barrels are arranged in a circle on the center of the floor of logs lashed tightly together.  In place of a fourth wall, open space spreads out into a fishing deck."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19103": "go doorway",
+      "19106": "go deck"
+    },
+    "timeto": {
+      "19103": 0.2,
+      "19106": 0.2
+    }
+  }
+}

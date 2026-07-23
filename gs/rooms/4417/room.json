@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 4417,
+    "title": [
+      "[Ruby Level, Passage]"
+    ],
+    "description": [
+      "A heated argument can be heard coming from the room to the north, something about cheating.  A stout dwarven woman in a thick leather apron leans against one wall, staring in consternation at a broken hammer."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "wayto": {
+      "4380": "west",
+      "4386": "east",
+      "4418": "go door",
+      "4419": "go second door",
+      "4423": "go cave",
+      "4426": "north"
+    },
+    "timeto": {
+      "4380": 0.2,
+      "4386": 0.2,
+      "4418": 0.2,
+      "4419": 0.2,
+      "4423": 0.2,
+      "4426": 0.2
+    }
+  }
+}

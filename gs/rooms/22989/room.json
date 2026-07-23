@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22989,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "In the midst of a primeval forest, the river plods on beneath a tangled canopy of vines and leaf-laden branches.  Shadowy forms seem to move across the solemn waters, while a heavy silence settles like a wet blanket over the wildwood.  Giant arboraceous ferns cover the ground alongside the river."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "wayto": {
+      "22988": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?",
+      "22990": ";e dothistimeout 'push nw',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22988": 0.2,
+      "22990": 2.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1600,
+      721,
+      1623,
+      743
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083420
+    ]
+  }
+}

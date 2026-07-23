@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20218,
+    "title": [
+      "[Mitch's Weaponry]",
+      "[Mitch's Outfitting]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a rainbow colored flag hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: north, east, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "337": "out",
+      "20220": "north",
+      "20224": "east"
+    },
+    "timeto": {
+      "337": 0.2,
+      "20220": 0.2,
+      "20224": 0.2
+    },
+    "tags": [
+      "mitch"
+    ],
+    "uid": [
+      632089
+    ]
+  }
+}

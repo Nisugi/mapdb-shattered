@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21001,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Dark drakes twist along the panels of the door where the path abruptly ends.  Power vibrates through the area, a tingling and tangy taste in the air.  Soft glows brush against the door, reflected from the votive candles lining the path to the north.  Each blade of grass, each crumble of soil, has been placed solely to draw the eye to the door blocking the path."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21000": "north",
+      "21002": "go door"
+    },
+    "timeto": {
+      "21000": 0.2,
+      "21002": 0.2
+    }
+  }
+}

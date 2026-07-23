@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21782,
+    "title": [
+      "[The Sea Hag's Roost, Front Desk]"
+    ],
+    "description": [
+      "A happy clerk in a smart blue uniform stands alert at a clean little desk.  A handful of freshly-buffed brass keys hang on the wall behind the clerk as he spins about his dominion in perpetual search for something to tidy up."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21494": "south"
+    },
+    "timeto": {
+      "21494": 0.2
+    },
+    "uid": [
+      7118318
+    ]
+  }
+}

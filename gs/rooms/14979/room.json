@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 14979,
+    "title": [
+      "[Ravenswood, Winding Path]"
+    ],
+    "description": [
+      "The dark iron fence that bounds the wooded path is covered with deep green vines that wind in and around its latticework, covering the blackened metal with a network of foliage.  Ancient yews and gnarled oaks bend over the path, and the faint call of some forest bird in the distance is the only sound."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14977": "southwest",
+      "14982": "east"
+    },
+    "timeto": {
+      "14977": 0.2,
+      "14982": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      985,
+      212,
+      1004,
+      230
+    ],
+    "tags": [
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      701210
+    ]
+  }
+}

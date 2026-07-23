@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 5041,
+    "title": [
+      "[Marshtown, Jag Hill]"
+    ],
+    "description": [
+      "The buildings rise precariously high along this section of the boardwalks that serve as the streets of this floating town.  The tall wooden buildings sway noticeably at the top, the barrels beneath creaking and groaning constantly.  The boardwalk is warped in places here, needing repair from constant exposure to the elements."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the lowlands of Marshtown",
+    "wayto": {
+      "4627": "south",
+      "5042": "northwest"
+    },
+    "timeto": {
+      "4627": 0.2,
+      "5042": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      865,
+      696,
+      875,
+      706
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4744015
+    ]
+  }
+}

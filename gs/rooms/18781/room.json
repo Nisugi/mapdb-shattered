@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18781,
+    "title": [
+      "[Spitfire, Forecastle Portside]"
+    ],
+    "description": [
+      "The forecastle deck offers a splendid view of the buildings lining the wharf, a jumble of different facades sporting all manners of color and tone.  Brightly painted signs hang from the fronts of some, emblazoned with fanciful images and names.  Lines stretch from the rail to groups of pilings along the edge of the wharf, holding the Spitfire securely at dock.  A polished flight of stairs leads down to the main deck."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18779": "climb stairs",
+      "18804": "east",
+      "18807": "northeast"
+    },
+    "timeto": {
+      "18779": 0.2,
+      "18804": 0.2,
+      "18807": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      15,
+      166,
+      54,
+      206
+    ]
+  }
+}

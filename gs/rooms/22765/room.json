@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22765,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Facing the Fallen Court across a stretch of cobbled street, the constabulary hunches amid the encroaching brush and foliage of the Bittermere Woods to the southeast and the thick iron fencing that disappears to the northwest.  Partially dilapidated homes dot the lane, their vacant windows reflecting the violet sheen of the twilight-kissed sky.  Silvery blue pampas grass grows in thick masses between the northern buildings, its feather heads swaying and rustling despite the lack of breeze."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22754": "southwest",
+      "22773": "northwest",
+      "22774": "southeast",
+      "23047": "go constabulary",
+      "23099": "go black door"
+    },
+    "timeto": {
+      "22754": 0.2,
+      "22773": 0.2,
+      "22774": 0.2,
+      "23047": 0.2,
+      "23099": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      663,
+      254,
+      685,
+      275
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083018
+    ]
+  }
+}

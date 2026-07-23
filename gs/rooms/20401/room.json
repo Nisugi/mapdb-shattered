@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 20401,
+    "title": [
+      "[Caligos Isle, Northern Passage]"
+    ],
+    "description": [
+      "A massive, distorted skull looms overhead, the steam vents lying beneath it lending an unearthly semblance of life as sulphorous vapor streams through its vacant eye sockets.  Stringy kelp dangles from its jagged teeth with a scattering of fish bones on the ground below, remnants of the creature's last meal."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20398": "east",
+      "20402": "go shack",
+      "20403": "go cobalt wagon",
+      "20404": "go pale wagon",
+      "20405": "west"
+    },
+    "timeto": {
+      "20398": 0.2,
+      "20402": 0.2,
+      "20403": 0.2,
+      "20404": 0.2,
+      "20405": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      303,
+      292,
+      315,
+      305
+    ]
+  }
+}

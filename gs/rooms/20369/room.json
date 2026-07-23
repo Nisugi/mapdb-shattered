@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20369,
+    "title": [
+      "[Caligos Peak, Twisted Pathways]"
+    ],
+    "description": [
+      "Twisting in and out of granite shadows where the mountain's peak blots out the sun, the incline of the pathway is treacherous, slippery, and overflowing with indigo-hued mists.  Gusting winds lash at the ground causing grit and sand to sting the eyes, while the ethereal tendrils of water vapor twist and turn like waves in a storm.",
+      "Twisting in and out of granite shadows where the mountain's peak blots out every ounce of moonlight, the incline of the pathway is treacherous, slippery, and overflowing with indigo-hued mists.  Gusting winds lash at the ground causing grit and sand to sting the eyes, while the ethereal tendrils of water vapor twist and turn like waves in a storm."
+    ],
+    "paths": [
+      "Obvious paths: southwest, up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20303": "southwest",
+      "20370": "up"
+    },
+    "timeto": {
+      "20303": 0.2,
+      "20370": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      332,
+      476,
+      345,
+      486
+    ]
+  }
+}

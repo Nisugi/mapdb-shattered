@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 1571,
+    "title": [
+      "[Solhaven, South Market East]"
+    ],
+    "description": [
+      "Notable amidst the array of bright awnings and wide-windowed storefronts, the largest business on the eastern edge of the market is a blue-stained modwir building with only a few narrow windows set high in the wall.  An assortment of ceramic vases, jugs and pots are lined up along the wall under the watchful eye of a rather petulant-looking apprentice."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "1554": "north",
+      "1572": "west",
+      "1573": "south",
+      "13474": "go building"
+    },
+    "timeto": {
+      "1554": 0.2,
+      "1572": 0.2,
+      "1573": 0.2,
+      "13474": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      698,
+      1396,
+      720,
+      1418
+    ],
+    "uid": [
+      4902094
+    ]
+  }
+}

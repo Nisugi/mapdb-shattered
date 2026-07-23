@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24416,
+    "title": [
+      "[Mountain Top, Cliff Trail]"
+    ],
+    "description": [
+      "A short trail, lined on either side by a short flowering shrubs, leads away from the cliff's edge and towards a short black willow gate."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24417": "go gate",
+      "24412": "south"
+    },
+    "timeto": {
+      "24417": 0.2,
+      "24412": 0.2
+    },
+    "uid": [
+      13018064
+    ]
+  }
+}

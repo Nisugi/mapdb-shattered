@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11363,
+    "title": [
+      "[Citadel, Hallway]"
+    ],
+    "description": [
+      "The smooth granite walls of this hallway were probably very beautiful when polished daily, but now appear to be sadly neglected."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11364": "north",
+      "11366": "south",
+      "11362": "east"
+    },
+    "timeto": {
+      "11364": 0.2,
+      "11366": 0.2,
+      "11362": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      177,
+      1180,
+      187,
+      1190
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377022
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 3151,
+    "title": [
+      "[Abandoned Farm, Orchard]"
+    ],
+    "description": [
+      "A ruined shack rots quietly away, all of the windows broken, and huge, gaping holes in the walls reveal the sparse, rotted interior.  Vague shapes flicker from within, perhaps nothing more than shadows."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3150": "northeast",
+      "3152": "northwest"
+    },
+    "timeto": {
+      "3150": 0.2,
+      "3152": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      984,
+      876,
+      994,
+      886
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124107
+    ]
+  }
+}

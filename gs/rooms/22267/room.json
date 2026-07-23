@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22267,
+    "title": [
+      "[Aspen Tavern, Commons]"
+    ],
+    "description": [
+      "Pleated and heavy, voluminous canvas walls of alternating azure and plum panels are held aloft by a thick frame of welded wrought iron.  Small nooks with tables and chairs are sheltered by painted screens of rice paper and bamboo and tucked against the edges of a large teak and linden floor.  Candles burn within glass jars that are suspended from the rafters, while dozens of pot-bellied ceramic stoves fill the space with cozy warmth."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22266": "out",
+      "22422": "west"
+    },
+    "timeto": {
+      "22266": 0.2,
+      "22422": 0.2
+    },
+    "uid": [
+      8208812
+    ]
+  }
+}

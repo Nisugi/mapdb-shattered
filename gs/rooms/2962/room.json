@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 2962,
+    "title": [
+      "[Abbey Dorter]"
+    ],
+    "description": [
+      "Small, poorly lit cells line the northern walls.  High, louvered windows provide the only source of light for these dormitory rooms.  Some of the cells still contain remnants of furniture, though for the most part, they are barren."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "2961": "west",
+      "2963": "east"
+    },
+    "timeto": {
+      "2961": 0.2,
+      "2963": 0.2
+    }
+  }
+}

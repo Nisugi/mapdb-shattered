@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7274,
+    "title": [
+      "[Graveyard, Creek Bed]"
+    ],
+    "description": [
+      "A shallow puddle surrounded by a darker ring of sand punctuates the otherwise dry powdery surface of the old creek bed.  Water seeps in a slow trickle between the mud-wattled logs that form the natural dam here.  The logs have fallen in a staggered pattern, acting as the only scalable way out of the gulch."
+    ],
+    "paths": [
+      "Obvious paths: northeast, up"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7273": "up",
+      "7275": "northeast"
+    },
+    "timeto": {
+      "7273": 0.2,
+      "7275": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      212,
+      355,
+      222,
+      365
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "creature:cobra",
+      "creature:death dirge",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some strigae cactus",
+      "strigae cactus",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root"
+    ],
+    "uid": [
+      2156002
+    ]
+  }
+}

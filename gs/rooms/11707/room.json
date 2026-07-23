@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 11707,
+    "title": [
+      "[Marsh Keep, East Wall]"
+    ],
+    "description": [
+      "Ending abruptly to the south, the wall continues to the north toward the end of the eastern side of the fortification.  The narrow pathway continues along the same basic direction, skirting away from the wall where the earth has given way to a gaping hole in the ground.  Footprints, none of them from the civilized races, lead in and out of the hole and down into the nearby fens."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11706": "north",
+      "11708": "south",
+      "11743": "go hole"
+    },
+    "timeto": {
+      "11706": 0.2,
+      "11708": 0.2,
+      "11743": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      1135,
+      586,
+      1145,
+      596
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "bright red cranberry",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some mistweed",
+      "some valerian root",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      376023
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 8532,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This is the northeastern corner of a great expanse of swampy land.  The path appears to lead deeper into the mist shrouded moors as it runs south."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8531": "northeast",
+      "8533": "south"
+    },
+    "timeto": {
+      "8531": 0.2,
+      "8533": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      980,
+      624,
+      990,
+      634
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some angelica root",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16020
+    ]
+  }
+}

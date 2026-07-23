@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19452,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Thick tangles of thorn-heavy brambles lie in knotted clusters along the western border of the pathway that bisects the swamp.  Several puddles of stagnant water pockmark the thick carpet of dusky brown moss that spreads across the uneven ground.  A ring of half-rotted trees leans against each other, their splintered sides and barkless faces heavy with black mold and sludge."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19451": "northwest",
+      "19456": "east"
+    },
+    "timeto": {
+      "19451": 0.2,
+      "19456": 0.2
+    }
+  }
+}

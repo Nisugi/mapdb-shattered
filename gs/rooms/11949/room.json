@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 11949,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "A block wall towers up over the path, higher by far than the tops of the trees that press up against its base like cattle seeking shelter from a storm.  A wide gap in the wall leads east into the ruins of an ancient city."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11948": "east",
+      "11950": "southwest",
+      "11976": "northwest"
+    },
+    "timeto": {
+      "11948": 0.2,
+      "11950": 0.2,
+      "11976": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      304,
+      599,
+      314,
+      609
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some basal moss",
+      "some bolmara lichen",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root"
+    ],
+    "uid": [
+      17002301
+    ]
+  }
+}

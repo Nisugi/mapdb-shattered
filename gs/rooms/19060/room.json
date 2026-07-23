@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19060,
+    "title": [
+      "[Cavernhold, Lake Shore]"
+    ],
+    "description": [
+      "This is the eastern shore of the large underground lake.  A small stream exits the lake here and disappears under the wall to the southeast.  The quiet gurgle of the tumbling water is wonderfully relaxing."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19059": "go stones",
+      "19063": "southwest"
+    },
+    "timeto": {
+      "19059": 10.0,
+      "19063": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      401,
+      627,
+      413,
+      636
+    ]
+  }
+}

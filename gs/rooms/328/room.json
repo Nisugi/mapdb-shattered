@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 328,
+    "title": [
+      "[Wehnimer's, River Ramble]"
+    ],
+    "description": [
+      "The path bends slightly here to follow the natural flow of the river.  To the west, the sounds of wheels clamoring on the cobblestones indicate that a main thoroughfare is near.  An old warehouse, seemingly abandoned yet somehow sinister-looking, casts a shadow over the dirt-paved road.",
+      "The path bends slightly here to follow the natural flow of the river.  To the west, a flurry of dust and clamor indicate that a main thoroughfare is near.  An old warehouse, seemingly abandoned yet somehow sinister-looking, casts a shadow over the dirt-paved road."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "327": "west",
+      "329": "north",
+      "335": "east",
+      "377": "south",
+      "8904": "go warehouse"
+    },
+    "timeto": {
+      "327": 0.2,
+      "329": 0.2,
+      "335": 0.2,
+      "377": 0.2,
+      "8904": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1273,
+      700,
+      1309,
+      736
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7095
+    ]
+  }
+}

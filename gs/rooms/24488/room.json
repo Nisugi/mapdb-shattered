@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24488,
+    "title": [
+      "[Thunder Hall, West]"
+    ],
+    "description": [
+      "Large spheres of glowing zorchar are embedded within the stone walls, humming with electricity and filling the space with a soft white light.  Outside, the storm rages on, but only the sound of the heavy raindrops penetrates the domed ceiling."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24484": "east"
+    },
+    "timeto": {
+      "24484": 0.2
+    },
+    "uid": [
+      13150422
+    ]
+  }
+}

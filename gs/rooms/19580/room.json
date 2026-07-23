@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19580,
+    "title": [
+      "[Cleric Guild, Training Foyer]"
+    ],
+    "description": [
+      "Ruddy light, rippling with the intensity of the heat held back by the glaes walls illuminates the passageway that leads into the depths of the training annex.  As beautiful and deadly as an exotic snake, the veins of lava undulating through the depths of the volcano, visible behind the glaes, boast all the shades of red from the duskiest red-black of a dying ember to the most brilliant orange ever produced by a sunset.  A smoothly carved archway stands in the north wall, placed strategically between veins of lava."
+    ],
+    "paths": [
+      "Obvious exits: north, west, out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19579": "out",
+      "19581": "go archway",
+      "19591": "west",
+      "19592": "north"
+    },
+    "timeto": {
+      "19579": 0.2,
+      "19581": 0.2,
+      "19591": 0.2,
+      "19592": 0.2
+    },
+    "tags": [
+      "cleric alchemy administrator"
+    ]
+  }
+}

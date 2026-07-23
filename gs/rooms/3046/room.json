@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 3046,
+    "title": [
+      "[Icemule Trace, Exterior]"
+    ],
+    "description": [
+      "Level ground makes the path more defined as the snow has been tamped down to create a firm base.  Constant traffic packs the soft powder into a thick cushion, slightly slippery from the daily melting and nightly refreezing at the edge of the glacier.  Spidery tracings of snow are plastered along the stone wall guarding the town, a result of wind kicking up the drifts.",
+      "Parallel with the stone bulwark surrounding the town, the path continues to skirt the forest edge and dodges the occasional lone fir tree before petering out at the edge of the glacier.  Leaning at an angle and with a canted tip, a nearby shadowy tree resembles a pointed hat tossed carelessly into a corner."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3045": "south"
+    },
+    "timeto": {
+      "3045": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      171,
+      921,
+      180,
+      930
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4050310
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24502,
+    "title": [
+      "[Raining Caves, Behind the Falls]"
+    ],
+    "description": [
+      "Thick and heavy, the excessive humidity is harsh enough to leave one gasping for fresh, cool air, which is severely lacking in this cave system.  Connected bridges and ledges create a navigable circle around a large chasm, and a foreboding tunnel is evident on the south ledge.  Connectors of questionable craftsmanship, made from fraying rope and moldy ironwood planks, bridge the gaps between the platforms and ledges, which would otherwise be unreachable."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24432": "go crack",
+      "24503": "go bridge",
+      "24521": "go north"
+    },
+    "timeto": {
+      "24432": 0.2,
+      "24503": 0.2,
+      "24521": 0.2
+    },
+    "uid": [
+      13150101
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19630,
+    "title": [
+      "[Sorcerer Guild, Storage Room]"
+    ],
+    "description": [
+      "A light grey tile floor supports a tall wooden cabinet against one of the room's four white walls.  Set off to one side is a large dust bin, painted as white as the walls, making it barely noticeable."
+    ],
+    "paths": [
+      "Obvious exits: east, up"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19623": "up",
+      "19631": "east"
+    },
+    "timeto": {
+      "19623": 0.2,
+      "19631": 0.2
+    },
+    "image": "ti-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      773,
+      789,
+      815,
+      830
+    ],
+    "tags": [
+      "sorcerer alchemy cleaning supplies"
+    ],
+    "uid": [
+      662030
+    ]
+  }
+}

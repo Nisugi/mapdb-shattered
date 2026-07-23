@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 22200,
+    "title": [
+      "[Atoll, Ebon Grotto]"
+    ],
+    "description": [
+      "A pile of stones operates as a platform for a black crystal embedded in the walls of the grotto.  Inlets of fresh water flow in and out with the ebbing of the tide, and hand-sized swaths spread blackened substance across the walls."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22199": "out",
+      "24526": "south"
+    },
+    "timeto": {
+      "22199": 0.2,
+      "24526": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      155,
+      329,
+      183,
+      357
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blackened moss",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "green lichen",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "sponge mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      7138118
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20075,
+    "title": [
+      "[Monsoon Jungle, Marsh's Edge]"
+    ],
+    "description": [
+      "Water from a southerly stream collects into a stagnant marsh, trickling in slowly.  An abundance of reeds, ferns, and other water plants line the soaked ground, providing cover and burrow space to insects and lizards.  The muddy pool is coated with a layer of green, mossy algae.  Colorful water flowers stand out around the outskirts of the wetlands, a bright contrast to the overall brown and green hues."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, west"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20066": "west",
+      "20074": "south",
+      "20077": "southeast"
+    },
+    "timeto": {
+      "20066": 0.2,
+      "20074": 0.2,
+      "20077": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1541,
+      500,
+      1560,
+      521
+    ]
+  }
+}

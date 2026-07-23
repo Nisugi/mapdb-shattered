@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 15536,
+    "title": [
+      "[Stavio's Magic Shoppe]",
+      "[Stavio's Combat Gear]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "wayto": {
+      "15534": "southwest"
+    },
+    "timeto": {
+      "15534": 0.2
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23840,
+    "title": [
+      "[Barrow, Corpse Walk]"
+    ],
+    "description": [
+      "Dried and dusty corpses litter the ground as if dumped from the hollows that honeycomb the walls.  Most look to have been half-krolvin, their dried skin possessing bluish or grey hues.  One niche holds a recently deceased body, the colors of its flesh not yet muted by death."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the Crawling Shore",
+    "wayto": {
+      "23814": "northeast",
+      "23841": "southeast"
+    },
+    "timeto": {
+      "23814": 0.2,
+      "23841": 0.2
+    },
+    "image": "imt-Road_to_Moonsedge-1668377644.png",
+    "image_coords": [
+      456,
+      980,
+      503,
+      1029
+    ],
+    "uid": [
+      4576157
+    ]
+  }
+}

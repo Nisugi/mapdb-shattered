@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22402,
+    "title": [
+      "[The Gift Horse, Hoof]"
+    ],
+    "description": [
+      "Wrought iron display hooks are nailed directly to the rough sycamore wall that forms the shop's western wall, while a long wooden table is pushed against the off-white canvas walls on the east.  Swaying lanterns suspended from the ceiling provide ample light, though the flames flicker as wind plays off the sailcloth roof."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": false,
+    "wayto": {
+      "22401": "north"
+    },
+    "timeto": {
+      "22401": 0.2
+    },
+    "uid": [
+      8209232
+    ]
+  }
+}

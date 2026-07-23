@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 20573,
+    "title": [
+      "[Bloodriven Village, Lyswe Court]"
+    ],
+    "description": [
+      "Stretching along the interior stone wall is an expansive courtyard with a dilapidated stone fountain, spouting water from a crack in one side, at its center.  Tall brown stone buildings line the courtyard, while green weeds grow up out of the cracks in the uneven cobblestone road.  The walls meet at a tall black iron gate that exits the village."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20572": "go gate",
+      "20574": "go solid door",
+      "20577": "east",
+      "20581": "north",
+      "24187": "go dark pavilion"
+    },
+    "timeto": {
+      "20572": 0.2,
+      "20574": 0.2,
+      "20577": 0.2,
+      "20581": 0.2,
+      "24187": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      771,
+      811,
+      803,
+      842
+    ],
+    "uid": [
+      8214505
+    ]
+  }
+}

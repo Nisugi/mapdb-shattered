@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21987,
+    "title": [
+      "[Ojandhaart, Bonfire]"
+    ],
+    "description": [
+      "A roaring bonfire burns, started from a collection of stacked pine boles.  It fills the air with smoke and the bite of hot resin.  Light from the cavorting flames drives back the gloom of the sunless sky, casting the surrounding longhouses in radiance akin to daylight.  Several huge benches made from felled trees ring the flame, heedless of the overwhelming heat belching from the pyre."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21984": "southwest",
+      "21988": "northwest"
+    },
+    "timeto": {
+      "21984": 0.2,
+      "21988": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1307,
+      1106,
+      1323,
+      1121
+    ],
+    "uid": [
+      7503305
+    ]
+  }
+}

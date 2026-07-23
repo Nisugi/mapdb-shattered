@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23603,
+    "title": [
+      "[Endeltime Estates, Banal Court]"
+    ],
+    "description": [
+      "A quartet of thatch-roofed dwellings litter the small blackened hillside, the cobbled pathway traced by a dry streambed, the shallow sands exposing the gnarled roots of a nearby witchwood tree.  Sickly grey vines snake across the banks of the stream, splaying across the grasses like thin veins of ash."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "wayto": {
+      "23600": "northwest",
+      "23604": "east"
+    },
+    "timeto": {
+      "23600": 0.2,
+      "23604": 0.2
+    },
+    "uid": [
+      8086032
+    ]
+  }
+}

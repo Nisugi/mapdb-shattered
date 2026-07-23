@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11773,
+    "title": [
+      "[Kwagmire Kourt, Outer Rim]"
+    ],
+    "description": [
+      "Wooden planks that long ago warped into bent and twisted shapes are all that allow passage into this dank, muck-filled grotto.  A few trees solemnly greet visitors to the area, their trunks deeply submerged within the swamp, and their long, thick leaves bending down so far as to brush the brackish water.",
+      "Wooden planks that long ago warped into bent and twisted shapes are all that allow passage into this dank, muck-filled grotto.  A few trees solemnly greet visitors to the area, their trunks deeply submerged within the swamp, and their long, thick leaves bending down so far as to brush the brackish water.  A pair of guttering torches cast a fitful light against the almost tangible gloom."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5046": "go gate",
+      "11774": "northeast",
+      "11778": "northwest"
+    },
+    "timeto": {
+      "5046": 0.2,
+      "11774": 0.2,
+      "11778": 0.2
+    },
+    "image": "en-vo-homes-1264234799.png",
+    "image_coords": [
+      623,
+      1451,
+      643,
+      1471
+    ],
+    "uid": [
+      712002
+    ]
+  }
+}

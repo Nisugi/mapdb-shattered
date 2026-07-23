@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 14394,
+    "title": [
+      "[Noralgar Hollow, Willows]"
+    ],
+    "description": [
+      "A thicket of willows edges the lake, their elongated branches dipping seductively into the water.  Loons swim in and out of the camouflage of the willow leaves, their unique song harmonizing with that of frogs and crickets.  Houses sit on a ridge above the boggy feet of the trees, their backs nestled into a stand of aspens."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14376": "northwest",
+      "14395": "southwest",
+      "14398": "south"
+    },
+    "timeto": {
+      "14376": 0.2,
+      "14395": 0.2,
+      "14398": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      265,
+      1304,
+      283,
+      1322
+    ],
+    "tags": [
+      "stick"
+    ],
+    "uid": [
+      702419
+    ]
+  }
+}

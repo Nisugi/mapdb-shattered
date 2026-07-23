@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22131,
+    "title": [
+      "[Angargreft, Burrow]"
+    ],
+    "description": [
+      "Stringy gunk clings to the walls in tangled, tumorous masses that exude a faint phosphorescence.  The light reveals priceless treasures of silver and gold lying in fused lumps on the uneven floor of the burrow, their pedestals broken and consumed by corrosion.  Droplets of the caustic stuff have eaten away at the floor in places, leaving holes ranging in size from pocks to potholes."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, south, southwest, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22119": "southeast",
+      "22132": "west",
+      "22133": "southwest",
+      "22135": "south",
+      "22140": "north"
+    },
+    "timeto": {
+      "22119": 0.2,
+      "22132": 0.2,
+      "22133": 0.2,
+      "22135": 0.2,
+      "22140": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      780,
+      187,
+      796,
+      202
+    ],
+    "uid": [
+      7503480
+    ]
+  }
+}

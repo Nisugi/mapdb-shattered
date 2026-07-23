@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19953,
+    "title": [
+      "[Sanctum, Hall of Making]"
+    ],
+    "description": [
+      "Flames blaze from twin casings of crystal to either side of the entry doors, green as grass and swirling in spirals both languid and unnatural.  They burn without heat in the cold chamber, revealing walls of black sandstone that embrace the circular interior like a mother's arms.  The air is still and heavy-laden with the sharpness of preservatives."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19952": "go doors",
+      "19962": "northwest",
+      "19963": "northeast"
+    },
+    "timeto": {
+      "19952": 0.2,
+      "19962": 0.2,
+      "19963": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      66,
+      185,
+      79,
+      197
+    ]
+  }
+}

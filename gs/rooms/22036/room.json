@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22036,
+    "title": [
+      "[Angargreft, Descent]"
+    ],
+    "description": [
+      "A snarling visage has been carved into the stones of the northern wall with surprising skill, its vast maw a gaping sea of shadow.  The darkness beyond is all the more impenetrable for the flickering glow of two torches hanging in sconces to either side of the portal.  They are burning blue."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22026": "south",
+      "22037": "go maw"
+    },
+    "timeto": {
+      "22026": 0.2,
+      "22037": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      820,
+      469,
+      836,
+      484
+    ],
+    "uid": [
+      7503434
+    ]
+  }
+}

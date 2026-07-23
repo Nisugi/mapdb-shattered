@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 13809,
+    "title": [
+      "[Lough Ne'halin, Aspen Copse]"
+    ],
+    "description": [
+      "The trail ends at a stand of quaking aspen, their distinctive leaves fluttering although little breeze is evident.  Grass has reclaimed the ground from the pine needles, and it grows in a lush green carpet studded with small mushrooms.  A few cottages ring the clearing, their edges blurred by the mist drifting off the lake."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13804": "south"
+    },
+    "timeto": {
+      "13804": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      600,
+      928,
+      618,
+      946
+    ],
+    "uid": [
+      702461
+    ]
+  }
+}

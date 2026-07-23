@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20545,
+    "title": [
+      "[Caligos Isle, Blind Man's Rail]"
+    ],
+    "description": [
+      "Twin railings stand at either side of the narrow pathway, the broken wood frames hanging precariously over the darkness of the cavern depths below.  The intermittent echo of rocks colliding down the walls of the chamber breaks up the otherwise monotonous silence of the area."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20516": "southwest",
+      "20541": "northwest",
+      "20546": "go rope"
+    },
+    "timeto": {
+      "20516": 0.2,
+      "20541": 0.2,
+      "20546": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      756,
+      201,
+      770,
+      214
+    ]
+  }
+}

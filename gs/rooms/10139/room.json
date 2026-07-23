@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 10139,
+    "title": [
+      "[Fethayl Bog, Meadowland]"
+    ],
+    "description": [
+      "The murk of the swamp begins to fade into a pasture of dead grass as the land rises into a hill.  Sitting alone in the middle of the meadowland is a scorched oak, its dead limbs reaching into the sky.  Crumbled blocks are scattered along the ground, some pinned into the soil by the gnarled roots which worm along the surface."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Fethayl Bog",
+    "wayto": {
+      "10136": "east",
+      "10140": "west",
+      "10156": "go opening"
+    },
+    "timeto": {
+      "10136": 0.2,
+      "10140": 0.2,
+      "10156": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1134,
+      347,
+      1144,
+      357
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "dill",
+      "flathead mushroom",
+      "genkew mushroom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "murdroot",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some brostheras grass",
+      "some motherwort",
+      "sunburst blossom",
+      "tobacco leaves",
+      "trollfear mushroom",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild orchid",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet"
+    ],
+    "uid": [
+      13038031
+    ]
+  }
+}

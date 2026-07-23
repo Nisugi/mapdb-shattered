@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 16205,
+    "title": [
+      "[Beacon Hall, Library]"
+    ],
+    "description": [
+      "Bookcases cover all the walls of this room and even extend outward from the walls in several places.  All are full of massive tomes, registers, books, pamphlets, ledgers, and all other manner of written record.  The carpet here is a plush burgundy, muffling the footsteps of those who tread among the volumes.  Several tables lit by small reading lanterns nestle among the bookcases.  Toward the back of the room, a heavy glaes door stands out in contrast to the warm hues of carpet and wood shelving."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "16203": "west",
+      "16206": "east"
+    },
+    "timeto": {
+      "16203": 0.2,
+      "16206": 0.2
+    }
+  }
+}

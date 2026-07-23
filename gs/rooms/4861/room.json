@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 4861,
+    "title": [
+      "[Gyldemar Green, Forest]"
+    ],
+    "description": [
+      "Passage is easiest to the north as the terrain slopes downward.  Not really a trail, the forest appears to have a natural path easy to navigate for man or beast.  A stand of white birch lies to the west on a small slope."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4859": "north",
+      "4862": "south"
+    },
+    "timeto": {
+      "4859": 0.2,
+      "4862": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      303,
+      561,
+      313,
+      571
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "coppery rain lily",
+      "dark pink rain lily",
+      "fiddlehead fern",
+      "silver-edged fern",
+      "some basal moss",
+      "stalk of bluebells",
+      "stick",
+      "wild beechnut",
+      "wild orchid"
+    ],
+    "uid": [
+      13028020
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22344,
+    "title": [
+      "[The Spirits Within, Wild]"
+    ],
+    "description": [
+      "Frames of driftwood form the body of the structure, rising high to meet the faded flags of leather and canvas that drape across decorated alcoves set within recess of the pentagonal design.  Woven rugs of hemp muffle the ambient noises of the outside, leaving only the soft crackle of lanterns casting beams of light towards the northern recess.  Faint wisps of incense caress the offerings laid bare before a grey marble statue, fading as they reach the open air."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22343": "out",
+      "22357": "southwest",
+      "22359": "southeast"
+    },
+    "timeto": {
+      "22343": 0.2,
+      "22357": 0.2,
+      "22359": 0.2
+    },
+    "uid": [
+      8209255
+    ]
+  }
+}

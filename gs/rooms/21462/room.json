@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 21462,
+    "title": [
+      "[Temple of Rot, Chancel]"
+    ],
+    "description": [
+      "Leading up to a raised copper dais, the polished floor has a sickly greenish hue.  It is inlaid with tiles of reddish pink stone the color of raw flesh, each etched with a swirl of smoke.  Before the dais, a grisly bronze statue stands, glistening obscenely in yellow-green light flickering from hundreds of candles crowding the borders of the chancel."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21460": "southwest",
+      "21461": "southeast",
+      "21463": "go dais"
+    },
+    "timeto": {
+      "21460": 0.2,
+      "21461": 0.2,
+      "21463": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      581,
+      135,
+      625,
+      179
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132247
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 2173,
+    "title": [
+      "[Basalt Plateau, Glaes Stella]"
+    ],
+    "description": [
+      "The trail skirts the perimeter of the huge glaes pillar.  To the north, a steep slope cants down to a third tier, which is little more than a crescent-shaped shoulder of sharp-edged scree.  Beyond, another cliff falls into a deep ravine, its bottom too deep to be visible."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2172": "east",
+      "2174": "southwest"
+    },
+    "timeto": {
+      "2172": 0.2,
+      "2174": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1208,
+      164,
+      1218,
+      174
+    ],
+    "tags": [
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3052020
+    ]
+  }
+}

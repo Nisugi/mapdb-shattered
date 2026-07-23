@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14921,
+    "title": [
+      "[Contemplation Canyon, Trail]"
+    ],
+    "description": [
+      "Curving back under the trees that line the creek, the trail resumes its faithful path after snaking out into the meadow towards a grey-blue marble arbor.  Leaping Falls can be viewed through the birches and aspens that crowd along the waterway."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14920": "northeast",
+      "14922": "south"
+    },
+    "timeto": {
+      "14920": 0.2,
+      "14922": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1155,
+      700,
+      1179,
+      725
+    ],
+    "uid": [
+      101116
+    ]
+  }
+}

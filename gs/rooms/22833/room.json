@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22833,
+    "title": [
+      "[Vigil's End, Tulip Fields]"
+    ],
+    "description": [
+      "Wide, rotating stripes of homochromous tulips, desaturated by dim ambient light, horizontally stretch across the steeply inclined earth.  A slender, cobbled trail zigzags through the muted, efflorescent rainbow, cutting past the smattering of quaint cottages staggered along its path.  Halfway up the hillside, whimsical glaesine windchimes dangle from the rafters of a latticed pergola extending off the side of a haon-shingled bungalow."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22828": "northwest",
+      "22835": "southeast",
+      "23069": "go bungalow"
+    },
+    "timeto": {
+      "22828": 0.2,
+      "22835": 0.2,
+      "23069": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1166,
+      449,
+      1189,
+      471
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083105
+    ]
+  }
+}

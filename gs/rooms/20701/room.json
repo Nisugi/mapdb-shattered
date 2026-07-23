@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20701,
+    "title": [
+      "[Duskruin Arena, Descent]"
+    ],
+    "description": [
+      "Sloping downward, smooth stone tunnel ends at an expansive stone archway, the floor lined with black slate tiles.  Iron sconces line either wall, providing uneven lighting to the hall.  The air seems to hang thick with the metallic scent of blood, though a few workers mingle about the area with buckets and mops, keeping the floor clean."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20673": "southwest",
+      "20702": "go archway"
+    },
+    "timeto": {
+      "20673": 0.2,
+      "20702": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1484,
+      319,
+      1503,
+      338
+    ],
+    "uid": [
+      8213017
+    ]
+  }
+}

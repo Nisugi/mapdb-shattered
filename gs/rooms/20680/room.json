@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20680,
+    "title": [
+      "[Duskruin Arena, Western Arc]"
+    ],
+    "description": [
+      "Hot, bright fires burn in iron baskets that have been mounted in regular intervals high on the walls of this large cavern.  Centered in the subterrane is a circular arena with a sand-covered floor.  The air carries the lingering scent of the oil used to keep the dust at a minimum.  Sloping rows of stone benches surround the floor in twelve sections, each allowing for a different spectator view."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20679": "southeast",
+      "20692": "north"
+    },
+    "timeto": {
+      "20679": 0.2,
+      "20692": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1124,
+      522,
+      1152,
+      550
+    ],
+    "uid": [
+      8213203
+    ]
+  }
+}

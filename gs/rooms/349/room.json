@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 349,
+    "title": [
+      "[East Row, Tanik Road]"
+    ],
+    "description": [
+      "A few tanik trees are set far off the beaten path of the roadway, conveniently planted to allow for growth of new buildings.  Unlike most portions of East Row, this part is not covered by shade of trees."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "347": "north",
+      "351": "west",
+      "352": "east",
+      "353": "south"
+    },
+    "timeto": {
+      "347": 0.2,
+      "351": 0.2,
+      "352": 0.2,
+      "353": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1423,
+      66,
+      1433,
+      76
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      731034
+    ]
+  }
+}

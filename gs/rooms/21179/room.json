@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21179,
+    "title": [
+      "[Reim Castle, Royal Chambers]"
+    ],
+    "description": [
+      "Velvet drapes are drawn back from a gold-framed painting, and a row of ethereal candles in glass holders illuminate the artwork.  Placed in a small vase on a pedestal next to the painting is a single red rose in full bloom.  A pair of crimson silk banners fringed with golden tassels frame either side of the hallway."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21177": "south",
+      "21180": "north"
+    },
+    "timeto": {
+      "21177": 0.2,
+      "21180": 0.2
+    }
+  }
+}

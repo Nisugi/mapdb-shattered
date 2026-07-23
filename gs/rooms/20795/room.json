@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20795,
+    "title": [
+      "[Stonefinger's Secrets, Nook]"
+    ],
+    "description": [
+      "This is a very large, partially flooded, stone room.  The uneven floor provides a mostly dry walkway to help visitors circumnavigates pools of stagnant water.  Primitive torches lining the walls provide nothing more than unhospitable light and menacing shadows.  Some signs are posted at intervals between ancient, empty wine racks."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20794": "go opening",
+      "20796": "go stairs"
+    },
+    "timeto": {
+      "20794": 0.2,
+      "20796": 0.2
+    }
+  }
+}

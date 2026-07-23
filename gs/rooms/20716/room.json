@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20716,
+    "title": [
+      "[Island Boutique]"
+    ],
+    "description": [
+      "Two driftwood-framed windows stand to either side of the entry, each displaying a mannequin dressed in the latest fashions.  Several display cases reside in the center of the room, the gems and jewelry pieces in each are illuminated by a lustrous chandelier that hangs from the slightly raised ceiling.  Two corridors lead into different sections of the shop, and between them, an ivy-painted arch is flanked by potted palms that lend their exotic scents to the room."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "3636": "out",
+      "20717": "go arch",
+      "20718": "northwest",
+      "20719": "northeast"
+    },
+    "timeto": {
+      "3636": 0.2,
+      "20717": 0.2,
+      "20718": 0.2,
+      "20719": 0.2
+    },
+    "uid": [
+      3209302
+    ]
+  }
+}

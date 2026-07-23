@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 5057,
+    "title": [
+      "[Vornavis, West Road]"
+    ],
+    "description": [
+      "The road is marked here by potholes and missing cobblestones.  Travel conditions improve to the east, but this section would be extremely hard on wagon wheels.  To the southwest, the road continues to deteriorate."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5056": "east",
+      "5058": "southwest"
+    },
+    "timeto": {
+      "5056": 0.2,
+      "5058": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      772,
+      282,
+      782,
+      292
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "bunch of wild grapes",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of blueberries",
+      "handful of currants",
+      "handful of elderberries",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4212103
+    ]
+  }
+}

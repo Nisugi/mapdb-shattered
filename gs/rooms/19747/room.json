@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19747,
+    "title": [
+      "[Zephyr Hall, Barroom]"
+    ],
+    "description": [
+      "Walls of cherry-stained satinwood surround deep leather chairs with claw-footed tables alongside.  The eastern wall is completely taken over by shelves of liquor, from the common to the exotic, arranged in neat rows behind a long wooden bar, while tall carved-legged stools offer a place to sit at the bar.  A stuffed brown otter stands on a pedestal in one corner, its fur a bit tattered where numerous hands have rubbed its belly.  An ivory chandelier illuminates the area, and a red satinwood archway leads to a dimly lit room."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19746": "go archway",
+      "19753": "west"
+    },
+    "timeto": {
+      "19746": 0.2,
+      "19753": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      2277,
+      683,
+      2402,
+      739
+    ],
+    "uid": [
+      4002115
+    ]
+  }
+}

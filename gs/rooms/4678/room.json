@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 4678,
+    "title": [
+      "[Cysaegir, Cave]"
+    ],
+    "description": [
+      "Held in place by metal pegs, thick chains serve as sconces for the mullein torches that burn brightly here.  Thick wooden planks cover an uneven floor and a detailed fresco depicting a scene of drakes hovering above a barren land sprawled with bodies covers one wall."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the village of Cysaegir",
+    "wayto": {
+      "4660": "go opening",
+      "4679": "down"
+    },
+    "timeto": {
+      "4660": 0.2,
+      "4679": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      217,
+      725,
+      241,
+      748
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14050026
+    ]
+  }
+}

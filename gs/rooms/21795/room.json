@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21795,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "A steady *drip-drip-drip* echoes off of every facet of the surrounding rock walls, lending a near-deafening reverberation to the cramped, enclosed space.  Directly overhead and continuing down one wall, a deep fissure  proves to be the source of the watery incursion.  A spiderweb of cracks spreading from it lend an air of impending danger to this part of the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest, down, out"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21793": "southwest",
+      "21796": "out",
+      "21797": "down",
+      "21798": "northwest"
+    },
+    "timeto": {
+      "21793": 0.2,
+      "21796": 0.2,
+      "21797": 0.2,
+      "21798": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      230,
+      153,
+      243,
+      166
+    ],
+    "uid": [
+      7131005
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2209,
+    "title": [
+      "[Depths of V'Tull, Crawlway]"
+    ],
+    "description": [
+      "You see a sharply descending cylindrical crawlway leading down into the depths of the volcano.  The air here is so hot it's painful to breathe.  This passageway is cramped, and the lava-scorched glassine walls seem somewhat unstable as they squeeze in from either side."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2208": "climb fissure",
+      "2210": ";e fput 'search'\nmove 'climb crawlway'"
+    },
+    "timeto": {
+      "2208": 0.2,
+      "2210": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      641,
+      773,
+      651,
+      783
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom",
+      "some cave moss"
+    ],
+    "uid": [
+      3061018
+    ]
+  }
+}

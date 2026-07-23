@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 5673,
+    "title": [
+      "[Warrens]"
+    ],
+    "description": [
+      "A massive piece of slate has been propped up so that it leans against one wall, the surface of the stone completely covered with glyphs.  Crude wax candles have been placed in a perfect semi-circle about this tablet and a few of them show signs of having been lit recently."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5651": "south",
+      "5657": "northwest",
+      "5672": "northeast"
+    },
+    "timeto": {
+      "5651": 0.2,
+      "5657": 0.2,
+      "5672": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      683,
+      687,
+      693,
+      697
+    ],
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4006014
+    ]
+  }
+}

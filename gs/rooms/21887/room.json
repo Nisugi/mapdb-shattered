@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21887,
+    "title": [
+      "[Eastern Harbor, Sandy Peninsula]"
+    ],
+    "description": [
+      "Warm beneath the heat of the sun, the glittering sands of the peninsula are surrounded on three sides by water.  On the southern side, the surf pounds against a beach dotted with umbrellas and blankets, while to the north dozens of tide pools are filled with all manner of tiny aquatic life.  A striped awning attached to a small wooden cart provides shade for a small child.  High above, cormorants dance through the crystal blue sky, their cries soft and melodic."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21875": "northwest",
+      "21888": "southeast"
+    },
+    "timeto": {
+      "21875": 0.2,
+      "21888": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      4313,
+      2162,
+      4345,
+      2192
+    ],
+    "uid": [
+      3223024
+    ]
+  }
+}

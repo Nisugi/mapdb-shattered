@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 1210,
+    "title": [
+      "[Upper Trollfang, Winding Trees]"
+    ],
+    "description": [
+      "Tall modwirs dominate the area, pulling closer together along the path as it lazily winds its way eastward.  Looking up, the tops of the trees wind along with the path making it appear as a path carved in the sky."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1209": "go gap",
+      "1211": "northeast"
+    },
+    "timeto": {
+      "1209": 0.2,
+      "1211": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      707,
+      978,
+      717,
+      988
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:tree spirit",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some bolmara lichen",
+      "some ephlox moss",
+      "some tree bark",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      2123001
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23658,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Hungry flytraps bide their time, spread open to reveal their cerise mouths, while others have tightly clamped jaws as they digest a recent meal.  Damp and mossy, the trail passes through a menagerie of exotic plants with creeping tendrils, curvy shapes, and glaring colors.  The occasional butterwort with its pastel hues appears deceptively innocuous in comparison to its gaudy surroundings."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "wayto": {
+      "23657": "west",
+      "23660": "southeast"
+    },
+    "timeto": {
+      "23657": 0.2,
+      "23660": 0.2
+    },
+    "uid": [
+      8086328
+    ]
+  }
+}

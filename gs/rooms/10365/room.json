@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 10365,
+    "title": [
+      "[Elantaran's Magic, Consignment]"
+    ],
+    "description": [
+      "Filled with many miscellaneous, alchemic products, storage bins are neatly organized throughout the room.  An orb-chased candle chandelier hangs from above, offering a source of illumination.  Two shop attendants wander about, taking inventory and keeping a watchful eye."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "10364": "east",
+      "10366": "north"
+    },
+    "timeto": {
+      "10364": 0.2,
+      "10366": 0.2
+    },
+    "tags": [
+      "consignment"
+    ],
+    "uid": [
+      160018
+    ]
+  }
+}

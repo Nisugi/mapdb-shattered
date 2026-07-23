@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7871,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "This area is illuminated by some light source you can't identify.  The light glares on the ice, reflecting off the walls, floor and ceiling.  You squint, your eyes watering."
+    ],
+    "paths": [
+      "Obvious exits: northeast, up"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "7870": "up",
+      "7872": "northeast"
+    },
+    "timeto": {
+      "7870": 0.2,
+      "7872": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      806,
+      376,
+      816,
+      386
+    ],
+    "tags": [
+      "creature:cold guardian",
+      "creature:ice troll",
+      "creature:snow crone",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      35032
+    ]
+  }
+}

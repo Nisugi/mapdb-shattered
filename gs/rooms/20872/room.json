@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20872,
+    "title": [
+      "[North Shore, Bluffs]"
+    ],
+    "description": [
+      "The cliff edge seems soft and brittle.  Chunks of multi-colored clay from the face have broken off and tumbled down to the beach below.  The ocean stretches outward toward the distant horizon."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20868": "north",
+      "20873": "south"
+    },
+    "timeto": {
+      "20868": 0.2,
+      "20873": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      593,
+      770,
+      609,
+      786
+    ],
+    "uid": [
+      700316
+    ]
+  }
+}

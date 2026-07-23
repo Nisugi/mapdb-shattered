@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 4111,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The canyon walls of this region are covered by thick trunked shrubs and hardy sedges.  The buzzing of insects and the scampering noises caused by unseen tiny feet ring off the bare rock of the walls with surprising intensity."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "4110": "southeast",
+      "4112": "northwest"
+    },
+    "timeto": {
+      "4110": 0.2,
+      "4112": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      348,
+      1088,
+      358,
+      1098
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:cave troll",
+      "creature:forest troll",
+      "creature:great brown bear",
+      "creature:grey orc",
+      "creature:large ogre",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "war troll",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14002
+    ]
+  }
+}

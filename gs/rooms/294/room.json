@@ -1,0 +1,81 @@
+{
+  "room": {
+    "id": 294,
+    "title": [
+      "[Wehnimer's, West Ring Rd.]"
+    ],
+    "description": [
+      "This cobbled road circles the town, providing access to the bazaar and the fringes of the surrounding neighborhoods.  Several night guardsmen, wearing leather armor and bearing short swords and daggers, eye the crowds and keep watch over the dim, lamplit street, where a few traders and townsmen are going about their business.",
+      "This cobbled road circles the town, providing access to the bazaar and the fringes of the surrounding neighborhoods.  Several members of the militia, wearing leather armor and bearing short swords and daggers, eye the crowds and keep silent watch over the street, which bustles with well-heeled merchants, traders and shopkeepers."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "225": "northeast",
+      "293": "south",
+      "8620": "go shop",
+      "8622": "go house",
+      "8624": "go entrance"
+    },
+    "timeto": {
+      "225": 0.2,
+      "293": 0.2,
+      "8620": 0.2,
+      "8622": 0.2,
+      "8624": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      47,
+      262,
+      85,
+      298
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7003
+    ]
+  }
+}

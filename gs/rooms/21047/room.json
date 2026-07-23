@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21047,
+    "title": [
+      "[The F'Eyrie, Crater Rim]"
+    ],
+    "description": [
+      "This section of the crater rim has numerous obsidian peaks that flank the walkable path on either side.  Some of the shiny obsidian protrusions stand taller than a giantman, with sharp jagged edges honed over time after exposure to winds at this high altitude.  Fine ash mixed with smaller obsidian shards litter the path as it weaves between the peaks."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southwest"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21046": "southwest",
+      "21048": "northeast",
+      "21049": "north"
+    },
+    "timeto": {
+      "21046": 0.2,
+      "21048": 0.2,
+      "21049": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      549,
+      198,
+      572,
+      221
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023120
+    ]
+  }
+}

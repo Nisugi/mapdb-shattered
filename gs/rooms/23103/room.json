@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23103,
+    "title": [
+      "[The Witching Flower]"
+    ],
+    "description": [
+      "Thick tangles of leafy vines twist about, covering the walls of the small cabin.  Several tendrils creep across the ceiling, their wide lengths curling about the rough wooden beams.  A dense labyrinth of vegetation encircles a tile-inlaid wooden table that rests in the center of the room."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23102": "south",
+      "23104": "north"
+    },
+    "timeto": {
+      "23102": 0.2,
+      "23104": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084442
+    ]
+  }
+}

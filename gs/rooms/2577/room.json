@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 2577,
+    "title": [
+      "[Upper Trollfang, Foothills]"
+    ],
+    "description": [
+      "From the top of this hill, you can look to the north and see the peak of the Glatoph, tallest and easternmost of the dragon's fangs in this range of mountains.  To the south and extending to the west you see the rest of the Trollfang range, fading into the hazy distance.",
+      "From the top of this hill, you can barely make out the peak of the Glatoph, tallest and easternmost of the dragon's fangs in this range of mountains.  The dark masses of the rest of the Trollfang range blot out the stars toward the western and southern horizons."
+    ],
+    "paths": [
+      "Obvious paths: north, down"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2576": "north",
+      "2578": "down"
+    },
+    "timeto": {
+      "2576": 0.2,
+      "2578": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      573,
+      897,
+      583,
+      907
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some tree bark",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      35002
+    ]
+  }
+}

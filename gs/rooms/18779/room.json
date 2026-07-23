@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18779,
+    "title": [
+      "[Spitfire, Main Deck Portside]"
+    ],
+    "description": [
+      "The forward deckhouse sits just behind the foremast, two lifeboats lashed topside-down on its roof.  Raucous laughter can occasionally be heard from the crew's quarters inside the deckhouse, mixing with the melody played by a group of minstrels strolling the wharf below the Spitfire's rail.  Sitting forward of the mast, a forehatch gives access to cargo areas below deck.  A narrow flight of stairs leads up to the forecastle deck, and there is a narrow door leading into the forward deckhouse."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18768": "south",
+      "18780": "go door",
+      "18781": "climb stairs",
+      "18802": "east"
+    },
+    "timeto": {
+      "18768": 0.2,
+      "18780": 0.2,
+      "18781": 0.2,
+      "18802": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      16,
+      239,
+      53,
+      275
+    ]
+  }
+}

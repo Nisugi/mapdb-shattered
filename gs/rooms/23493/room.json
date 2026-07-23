@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23493,
+    "title": [
+      "[Gleyminn Anni River, Bridge]"
+    ],
+    "description": [
+      "The collapse of an ancient black willow provides a makeshift bridge across the narrow, dark water for the wildlife inhabiting the riverbanks.  The boughs of the great tree stretch out lazily in the direction of the current, its branches netting a collection of fallen leaves and broken twigs that have floated downstream.  Beneath the fallen tree, a lantern hangs from a rusty nail as a warning of the low clearance."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "22960": ";e dothistimeout 'push north',5,/you push|you can't push/i;waitrt?",
+      "22967": ";e dothistimeout 'push south',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22960": 0.2,
+      "22967": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1021,
+      607,
+      1044,
+      628
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083391
+    ]
+  }
+}

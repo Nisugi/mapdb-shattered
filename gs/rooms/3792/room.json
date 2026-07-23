@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 3792,
+    "title": [
+      "[Thanatoph, Narrow Ledge]"
+    ],
+    "description": [
+      "The ledge narrows further here, forcing you to cling close to the wall to continue on your way.  Shimmying along the ledge, you notice an alcove filled with numerous chalk drawings.  As the air thins further, breathing becomes laborious, and you almost upset your balance with heavy inhalations."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3791": "down",
+      "3793": "up"
+    },
+    "timeto": {
+      "3791": 0.2,
+      "3793": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      734,
+      728,
+      744,
+      738
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:stone giant",
+      "creature:stone troll",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291036
+    ]
+  }
+}

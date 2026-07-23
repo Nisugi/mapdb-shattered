@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22212,
+    "title": [
+      "[Atoll, Ivory Path]"
+    ],
+    "description": [
+      "Ivory blocks are stacked up around a grotto to form a provisional wall.  Tall tropical trees with far-reaching fronds offer shade throughout the area.  Dark and ominous, the ocean waters crash against the shore, and jagged rocks break the sea's surface in sharp, pointed clusters."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22211": "northeast",
+      "22213": "go grotto",
+      "22214": "southwest"
+    },
+    "timeto": {
+      "22211": 0.2,
+      "22213": 0.2,
+      "22214": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      193,
+      190,
+      223,
+      219
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138110
+    ]
+  }
+}

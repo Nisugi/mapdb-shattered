@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 12303,
+    "title": [
+      "[Tigerlily Avenue]"
+    ],
+    "description": [
+      "Moonlight reflects off puddles of water on the cobblestone street, creating a cool silver glow upon the ground.  They seem to originate from an abandoned washbasin that is set into the lee of a nearby house.  Its contents slowly trickle down the sidewalk, splitting at each cobblestone to create smaller rivers before finally pouring into the street.  The effect causes ripples of moonlight to arc across the area in a chaotic dance of pure light.  Across the street, an ivy-strewn white marble edifice stands vigil in the darkness.",
+      "Sunlight reflects off sudsy puddles of water on the cobblestone streets, causing passersby to shade their eyes as they pass.  The origin of the bubbling liquid is from a washbasin set into the lee of a nearby house, its side featuring a large crack.  As its contents trickle down the sidewalk, they split at each cobblestone to create small rivers that cascade over the edge and into the street beyond.",
+      "Moonlight reflects off puddles of water on the cobblestone street, creating a cool silver glow upon the ground.  They appear to originate from an abandoned washbasin that is set into the lee of a nearby house.  Its contents slowly trickle down the sidewalk, splitting at each cobblestone to create smaller rivers before finally pouring into the street.  The effect causes ripples of moonlight to arc across the area in a chaotic dance of pure light."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "3638": "east",
+      "12300": "west",
+      "16363": "go house",
+      "22723": "go edifice"
+    },
+    "timeto": {
+      "3638": 0.2,
+      "12300": 0.2,
+      "16363": 0.2,
+      "22723": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2630,
+      1040,
+      2670,
+      1080
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      3201038
+    ]
+  }
+}

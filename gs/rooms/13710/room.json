@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 13710,
+    "title": [
+      "[Ta'Vaalor Dye Wares, Gardens]"
+    ],
+    "description": [
+      "Rainbows of flowers and various flora stretch across the ground.  The garden, easily as big as the building itself, holds a wide variety of plants used for dyeing.  A single, large apple tree stands in the center of the garden, providing the only shade in the area."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "13709": "go door"
+    },
+    "timeto": {
+      "13709": 0.2
+    },
+    "image": "en-ta_vaalor-dyers_tent-1512162732.png",
+    "image_coords": [
+      1455,
+      523,
+      1595,
+      597
+    ],
+    "tags": [
+      "some cactacae spine"
+    ],
+    "uid": [
+      34160
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 7989,
+    "title": [
+      "[Bloodriven Village, Blot Alley]"
+    ],
+    "description": [
+      "The narrow walkway is filled with shadows as the buildings on either side rise like overbearing lookouts.  A barrel sits rotting against the brick wall, bits of flaking plaster sticking to the disintegrating wood."
+    ],
+    "paths": [
+      "Obvious paths: north, west, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "12951": "west",
+      "20581": "out",
+      "20616": "north"
+    },
+    "timeto": {
+      "12951": 0.2,
+      "20581": 0.2,
+      "20616": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      771,
+      622,
+      803,
+      650
+    ],
+    "uid": [
+      8214526
+    ]
+  }
+}

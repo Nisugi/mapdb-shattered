@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 23421,
+    "title": [
+      "[Sorcerer Guild, Alchemy Nexus]"
+    ],
+    "description": [
+      "Wind whips through the open air stone room, the scent of the sea thick in the air and accompanied by the sound of crashing waves.  Five platforms extend from the immediate area and beyond them in all directions lies an endless expanse of dark water.  A glimpse over the edge of the platform reveals its location atop a great stone tower anchored in the sea, hundreds of feet above the surface of the water.  In the center of the platform stands a pillar, behind which descends a staircase."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, southwest, west"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23415": "go ledge",
+      "23422": "east",
+      "23423": "southeast",
+      "23424": "south",
+      "23425": "southwest",
+      "23426": "west",
+      "23427": "go staircase"
+    },
+    "timeto": {
+      "23415": 0.2,
+      "23422": 0.2,
+      "23423": 0.2,
+      "23424": 0.2,
+      "23425": 0.2,
+      "23426": 0.2,
+      "23427": 0.2
+    },
+    "image": "rr-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      921,
+      461,
+      961,
+      499
+    ],
+    "uid": [
+      663100
+    ]
+  }
+}

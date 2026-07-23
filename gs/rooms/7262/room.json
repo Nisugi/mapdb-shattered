@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 7262,
+    "title": [
+      "[Graveyard, Bog]"
+    ],
+    "description": [
+      "Strangely carved tombstones with fiendish faces and creatures incised upon them bear epitaphs in long-forgotten scripts.  Mute testament to slain heroes and fallen villains, the unearthly silence is broken only by the eerie rustlings of the sirenflower plants growing among the gravesites."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7252": "west",
+      "7263": "south"
+    },
+    "timeto": {
+      "7252": 0.2,
+      "7263": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      236,
+      559,
+      246,
+      569
+    ],
+    "tags": [
+      "banana leaf",
+      "blue passionflower",
+      "broken twig",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "creature:greater spider",
+      "golden hook mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "motherwort",
+      "white passionflower",
+      "wild chokecherry",
+      "yellow passionflower"
+    ],
+    "uid": [
+      18060
+    ]
+  }
+}

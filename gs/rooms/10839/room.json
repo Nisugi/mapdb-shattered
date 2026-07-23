@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 10839,
+    "title": [
+      "[River's Rest, Underbridge]"
+    ],
+    "description": [
+      "Tucked into the space between the drawbridge and the bank is a small wooden structure nearly hidden from sight by cattails and tall river grasses.  Two pathways have been cut and beaten through the abundant riverside weeds, one to the west and another down to the Tempest itself, where a small dock sits causing swirling pools in the current.  The noise of the passing water is amplified by the bridge above, creating a heightened sense of the river and the wetness in the air about it."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10838": "west",
+      "17688": "go pathway"
+    },
+    "timeto": {
+      "10838": 0.2,
+      "17688": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2422,
+      1241,
+      2461,
+      1279
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "murdroot",
+      "soft white mushroom",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2101031
+    ]
+  }
+}

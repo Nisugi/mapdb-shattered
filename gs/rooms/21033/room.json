@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21033,
+    "title": [
+      "[Artificer Tower]"
+    ],
+    "description": [
+      "Benches sit flush against the walls, forming a rounded ring of seating.  In the center of the room, steps lead both up and down.  The stone floor is covered with a thickly plush silver carpet, worked with a design of linear sapphire peacocks."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "21032": "go staircase",
+      "21034": "go stairway"
+    },
+    "timeto": {
+      "21032": 0.2,
+      "21034": 0.2
+    },
+    "uid": [
+      13204011
+    ]
+  }
+}

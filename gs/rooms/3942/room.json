@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 3942,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "You carefully pick your way around the bits and pieces of debris.  Just thinking about the nature of this debris makes you a bit nauseous.  The smell of the place is revolting, making matters even worse."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "wayto": {
+      "3937": ";e move 'southeast' while checkpaths('southeast') and (checkpaths.length <= 2); move 'northwest' while checkpaths('northwest') and (checkpaths.length != 8)"
+    },
+    "timeto": {
+      "3937": 1.6
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      580,
+      485,
+      600,
+      505
+    ]
+  }
+}

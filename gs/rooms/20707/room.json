@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20707,
+    "title": [
+      "[Underground Temple, Core]"
+    ],
+    "description": [
+      "Leaning precariously to one side, a massive stone altar dominates the southern end of the temple.  Webs of cracks and crevices mar the stone beneath and render ancient floor carvings nearly indiscernible.  Partially concealed by the altar, a small tunnel leads down into darkness."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20706": "northwest",
+      "20708": "northeast",
+      "20710": "south"
+    },
+    "timeto": {
+      "20706": 0.2,
+      "20708": 0.2,
+      "20710": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1334,
+      455,
+      1342,
+      462
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 13798,
+    "title": [
+      "[Lough Ne'halin, Selkie Clearing]"
+    ],
+    "description": [
+      "A ring of ash trees circles a small clearing encompassing a pond.  Leaves float upon its mirror-like surface like tiny ships manned with sprites.  Wild thyme crowds the pool's bank, adding perfume to the still air.  At one side stands a bronze sculpture, cast in the form of a selkie emerging from its skin with lithe glory.  The few houses sit demurely within the trees and meld with the surroundings like stones along a river bank."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13517": "southeast",
+      "13800": "west",
+      "13802": "northeast",
+      "13807": "north"
+    },
+    "timeto": {
+      "13517": 0.2,
+      "13800": 0.2,
+      "13802": 0.2,
+      "13807": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      565,
+      1072,
+      583,
+      1090
+    ],
+    "tags": [
+      "ayana leaf"
+    ],
+    "uid": [
+      702456
+    ]
+  }
+}

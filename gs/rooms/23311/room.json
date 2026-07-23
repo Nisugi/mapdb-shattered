@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 23311,
+    "title": [
+      "[Mistydeep, Northern Strand]"
+    ],
+    "description": [
+      "Thrashing furiously against the current, large, gleaming fish leap from the water, occasionally flapping against the rocks in their attempt to push northward.  Indifferent to their plight, the Mistydeep River gushes onward, scrambling headlong over every obstacle in its path.  The resultant white water kicks up a sparkling spray that spatters the shore.  Within a small oxbow, a beaver dam takes shape as the sleek animals scurry industriously to and fro.",
+      "Thrashing furiously against the current, large, gleaming fish leap from the water, occasionally flapping against the rocks in their attempt to push northward.  Indifferent to their plight, the Mistydeep River gushes onward, scrambling headlong over every obstacle in its path.  The resultant white water kicks up a sparkling spray that spatters the shore.  Within a small oxbow, a partial beaver dam squats silently in the water as its builders sleep."
+    ],
+    "paths": [
+      "Obvious paths: north, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23308": "swim northwest",
+      "23309": "swim north",
+      "23322": "swim down",
+      "23323": "climb shore"
+    },
+    "timeto": {
+      "23308": 0.2,
+      "23309": 0.2,
+      "23322": 0.5,
+      "23323": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1277,
+      924,
+      1306,
+      953
+    ],
+    "uid": [
+      14117024
+    ]
+  }
+}

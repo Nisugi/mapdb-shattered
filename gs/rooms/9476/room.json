@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 9476,
+    "title": [
+      "[Praeteria's Trinkets and Curios]"
+    ],
+    "description": [
+      "Unmarked crates line the wall opposite a small doorway, beneath a series of stone shelves.  A dwarven assistant occasionally meanders in to sort and inventory the wares.  The lone illumination for this small room is a luminescent toadstool standing in the corner, its mottled cap just barely touching the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "9475": "go doorway"
+    },
+    "timeto": {
+      "9475": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      606,
+      585,
+      616,
+      595
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13010043
+    ]
+  }
+}

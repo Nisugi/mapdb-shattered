@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 1141,
+    "title": [
+      "[Locksmehr River, Rope Bridge]"
+    ],
+    "description": [
+      "The water below is moving swiftly along the current of the Locksmehr River.  The deep roar of the rapids echoes off of the smooth rocks poking out of the river and bluffs on the surrounding banks.  A twisted pile of wood and wire lies trapped between a couple of rocks on the bank downstream."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1140": "east",
+      "1142": "west"
+    },
+    "timeto": {
+      "1140": 15.0,
+      "1142": 15.0
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      744,
+      981,
+      754,
+      991
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13000051
+    ]
+  }
+}

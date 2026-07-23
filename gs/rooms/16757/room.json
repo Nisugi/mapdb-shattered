@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 16757,
+    "title": [
+      "[Temple Wyneb, Tanthuz]"
+    ],
+    "description": [
+      "Water rushes quickly off to the southwest through a channel cut deep into the floor.  The shifting currents form intricate patterns which are magnified and reflected on the polished marble walls all around you."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "Temple Wyneb",
+    "wayto": {
+      "16754": "west",
+      "16758": "north",
+      "16760": "south",
+      "16762": "east"
+    },
+    "timeto": {
+      "16754": 0.2,
+      "16758": 0.2,
+      "16760": 0.2,
+      "16762": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      662,
+      735,
+      672,
+      745
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13300063
+    ]
+  }
+}

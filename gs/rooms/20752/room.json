@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20752,
+    "title": [
+      "[Windfellow's Retreat, Greatroom]"
+    ],
+    "description": [
+      "The black stone walls in this space are joined by a similarly crafted staircase rising from the stones underneath in a rough circular trajectory hugging the internal walls of the tower.  At the center of this room is a massive sculpture depicting a trio of gargoyles artfully arranged in attack postures, their jaws open wide and wings flared.  Torches are placed around the base of the sculpture, providing both light for the room and dramatic shadows across the sculpture's surface."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20749": "go doors",
+      "20753": "go metal door",
+      "20755": "go staircase"
+    },
+    "timeto": {
+      "20749": 0.2,
+      "20753": 0.2,
+      "20755": 0.2
+    }
+  }
+}

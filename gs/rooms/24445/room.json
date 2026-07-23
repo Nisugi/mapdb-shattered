@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24445,
+    "title": [
+      "[Giant's Ridge, Boot Trail]"
+    ],
+    "description": [
+      "Clusters of healthy trees offset similarly sized clearings from recent fires, evident by the scorched and singed flora that managed to escape the runaway burns.  Frequent lightning strikes threaten the lush beauty of the mountain ridge, but the soil appears resilient and continues to sustain and nourish the fugitive vegetation."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24446": "south",
+      "24444": "northeast"
+    },
+    "timeto": {
+      "24446": 0.2,
+      "24444": 0.2
+    },
+    "uid": [
+      13150211
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23587,
+    "title": [
+      "[Endeltime Estates, The Midian]"
+    ],
+    "description": [
+      "A quartet of veined marble pedestals hold dented bronze statues, each facing a cardinal direction, their faces gouged through in deep furrows from temple to throat.  The dirt beneath each column rises above the edges, the uneven earth tilting each one forward in a slow descent towards a row of empty homes."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "23583": "north",
+      "23586": "west",
+      "23588": "east",
+      "23591": "south"
+    },
+    "timeto": {
+      "23583": 0.2,
+      "23586": 0.2,
+      "23588": 0.2,
+      "23591": 0.2
+    },
+    "uid": [
+      8086016
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20970,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Wind chimes hanging from the branches of an old cottonwood tree create a pleasant metallic noise with each breeze.  The chimes look bright and new and the tree itself is well pruned.  A small pegasus statue stands facing the path under the tree with a small area for offerings on its pedestal.  The golden stone used to construct the statue gleams brightly in the sunlight.  As it continues to the east, the path becomes stonier."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20969": "go gate",
+      "20972": "east"
+    },
+    "timeto": {
+      "20969": 0.2,
+      "20972": 0.2
+    }
+  }
+}

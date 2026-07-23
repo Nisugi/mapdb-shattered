@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 8163,
+    "title": [
+      "[Mine, Crystal Caves]"
+    ],
+    "description": [
+      "Rose quartz and amethyst crystals glitter pastel pink and purple in this small cave.  To one side, a gruesome contrast to the delicate color of the minerals, lies the mangled body of a dwarf."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4337": "go fissure",
+      "8186": "down"
+    },
+    "timeto": {
+      "4337": 0.2,
+      "8186": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      916,
+      549,
+      926,
+      559
+    ],
+    "tags": [
+      "cave moss",
+      "creature:greater spider",
+      "ironfern root",
+      "murdroot",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24064
+    ]
+  }
+}

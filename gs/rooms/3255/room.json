@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3255,
+    "title": [
+      "[A Frozen Battlefield]"
+    ],
+    "description": [
+      "Old axes, rusted swords and broken clubs litter this icy tundra, all of them nothing more then wreckage now.  A battered, wooden sign leans toward the ground, the letters eroded and unreadable."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, west"
+    ],
+    "location": "the Ice Plains",
+    "wayto": {
+      "3256": "west"
+    },
+    "timeto": {
+      "3256": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      123,
+      225,
+      133,
+      235
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      7502018
+    ]
+  }
+}

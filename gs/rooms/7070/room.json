@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7070,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Squatting precariously atop this immense pile of dirt, debris, and animal remains, you see a small, dark opening.  Soft, shuffling sounds travel through from above, making the tiny hairs at the back of your neck stand on end."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3686": "go opening",
+      "7063": "down"
+    },
+    "timeto": {
+      "3686": 0.2,
+      "7063": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      243,
+      1042,
+      253,
+      1052
+    ],
+    "tags": [
+      "cave moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42600
+    ]
+  }
+}

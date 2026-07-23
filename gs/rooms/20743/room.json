@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20743,
+    "title": [
+      "[Bloodriven Village, Riverfront]"
+    ],
+    "description": [
+      "A thin strip of land meanders along the Locksmehr River, winding up and down in wide loops to follow the natural curves of the shore.  Dense vegetation obstructs movement inland, but a meager thinning of the greenery ahead reveals a sand-strewn dirt footpath leading to a rundown hovel."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20536": "go shore"
+    },
+    "timeto": {
+      "20536": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      633,
+      1222,
+      662,
+      1253
+    ],
+    "uid": [
+      8212530
+    ]
+  }
+}

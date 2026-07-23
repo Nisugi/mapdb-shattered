@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22497,
+    "title": [
+      "[Strength and Honor, Armor]"
+    ],
+    "description": [
+      "A metallic twang lingers in the air, and the sound of a striking forge hammer rings out somewhere just beyond the canvas of the tent walls.  A gold cloth-draped table and a wood-framed armor rack flank the walkway, ushering the path deeper into the tent."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22495": "out",
+      "22512": "south"
+    },
+    "timeto": {
+      "22495": 0.2,
+      "22512": 0.2
+    },
+    "uid": [
+      8212317
+    ]
+  }
+}

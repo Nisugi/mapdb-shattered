@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 11709,
+    "title": [
+      "[Marsh Keep, South Wall]"
+    ],
+    "description": [
+      "Running along the length of the wall east to the corner and west to the gateway, the path widens and narrows without explanation or reason.  Built of uniform grey stone, the wall retains the appearance of strength and integrity despite patches of brown moss clinging to its surface."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11708": "east",
+      "11710": "west"
+    },
+    "timeto": {
+      "11708": 0.2,
+      "11710": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      1013,
+      1161,
+      1023,
+      1171
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "bright red cranberry",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some mistweed",
+      "some valerian root",
+      "some wingstem root",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      376020
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 1969,
+    "title": [
+      "[Wizard Guild, West Hallway]"
+    ],
+    "description": [
+      "The smell of brimstone is stronger to the west.  It is noticably brighter in this hallway, even though the channel along the hall where the lava flows is no wider here.",
+      "The smell of brimstone is stronger to the west.  It is noticably brighter in this hallway, even though the channel along the hall where the lava flows is no wider here.  A strip of narrow, smooth stone spans the lava, providing access to a shadowed ingress in the northern wall."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1968": "east",
+      "18079": "go ingress",
+      "18080": "west"
+    },
+    "timeto": {
+      "1968": 0.2,
+      "18079": 0.2,
+      "18080": 0.2
+    },
+    "image": "ti-wizard_guild.png",
+    "image_coords": [
+      402,
+      535,
+      466,
+      598
+    ]
+  }
+}

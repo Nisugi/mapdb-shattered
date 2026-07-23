@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21984,
+    "title": [
+      "[Ojandhaart, Furrier]"
+    ],
+    "description": [
+      "Acrid fumes belch forth from the open windows of a huge hut with hides stretched across drying racks in the surrounding yard.  Bear and wolf pelts commingle with hides that are vivid blue and heavily scaled.  A worktable sits next to the tall doorway of the home, and a skinning knife with a blade nearly the length of a falchion's is jammed, blade first, into the wood."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21979": "southwest",
+      "21985": "go hut",
+      "21987": "northeast"
+    },
+    "timeto": {
+      "21979": 0.2,
+      "21985": 0.2,
+      "21987": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1266,
+      1145,
+      1280,
+      1161
+    ],
+    "uid": [
+      7503306
+    ]
+  }
+}

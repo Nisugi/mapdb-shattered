@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 20845,
+    "title": [
+      "[Basalt Cliff, Face]"
+    ],
+    "description": [
+      "Halfway up the cliff face is a ledge wide enough to pause on safely.  It extends further east though the footing is treacherous.  The view from here is breathtaking, with Kharam Dzu appearing like a toy town below were it not for the tiny inhabitants moving about their daily routines.",
+      "Halfway up the cliff face is a ledge wide enough to pause on safely.  It extends further east though the footing is treacherous.  The view from here is breathtaking, with starry skies above and torchlights from Kharam Dzu dotting the southern tip of the island below."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "20723": "down",
+      "21028": ";e empty_hands;loop { result = dothistimeout 'climb face', 3, /reaching the (?:top|bottom) (?:without much trouble|in no time at all).|barely breaking a sweat before you reach the (?:top|bottom).|You catch yourself just barely, scrambling back to where you started./;waitrt?;sleep 0.1;break if result =~ /reaching the (?:top|bottom) (?:without much trouble|in no time at all).|barely breaking a sweat before you reach the (?:top|bottom)./};fill_hands",
+      "21051": "east"
+    },
+    "timeto": {
+      "20723": 0.2,
+      "21028": 0.2,
+      "21051": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      101,
+      310,
+      125,
+      332
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023103
+    ]
+  }
+}

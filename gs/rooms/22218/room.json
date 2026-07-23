@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22218,
+    "title": [
+      "[Ruins, Lower Platform]"
+    ],
+    "description": [
+      "Set off to one side of this lower platform, a pair of stone chairs rest on either side of a small table.  Tall, flameless torches glow with an eerie light, casting shadows across the obsidian walkways spiraling upwards to more ruin-dotted platforms."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, southwest, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22217": "north",
+      "22219": "west",
+      "22223": "southwest",
+      "22226": "southeast",
+      "22227": "east"
+    },
+    "timeto": {
+      "22217": 0.2,
+      "22219": 0.2,
+      "22223": 0.2,
+      "22226": 0.2,
+      "22227": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      665,
+      385,
+      696,
+      414
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138202
+    ]
+  }
+}

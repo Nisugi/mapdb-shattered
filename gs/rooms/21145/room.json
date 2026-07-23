@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21145,
+    "title": [
+      "[Reim Settlement, Courtyard]"
+    ],
+    "description": [
+      "Looming overhead, a stone barracks crested by an iron-framed wooden sign fills the courtyard.  On either side of the barracks, racks are filled with assorted armaments and shields sloppily painted with faces.  The cobblestone path curves south towards a long flight of stairs."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21142": "west",
+      "21146": "go barracks",
+      "21147": "south"
+    },
+    "timeto": {
+      "21142": 0.2,
+      "21146": 0.2,
+      "21147": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      538,
+      421,
+      552
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 405,
+    "title": [
+      "[Dakris's Furs, Front Room]"
+    ],
+    "description": [
+      "This is the large front room of the furrier's shop.  Roughly hewn planks, supported by wooden barrels, span the space and serve as a counter.  Behind it presides Dakris the Furrier, purveyor of rare furs and hides.  A few simple chairs are randomly scattered along the dirt floor.  Across the room, to the southeast, you see a doorway covered only by a draped velnalin hide.",
+      "This is the large front room of the furrier's shop.  Roughly hewn planks, supported by wooden barrels, span the space and serve as a counter.  A few simple chairs are randomly scattered along the dirt floor.  Across the room, to the southeast, you see a doorway covered only by a draped velnalin hide."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "224": "out",
+      "406": "go arch",
+      "13896": "go doorway"
+    },
+    "timeto": {
+      "224": 0.2,
+      "406": 0.2,
+      "13896": 0.2
+    },
+    "tags": [
+      "furrier"
+    ],
+    "uid": [
+      5036
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21758,
+    "title": [
+      "[Kraken's Fall, First Pier]"
+    ],
+    "description": [
+      "Tie pilings, bound to the main body of the pier by large U-shaped brackets, line the western and eastern edges of the platform where cork bumpers protect the wood from incoming vessels.  Support posts tower over the pilings, their tops fitted with smooth platforms where local ospreys have built their haphazard nests, while a small white sign that reads \"Pier 1 - Slips 11-15\" is tacked to an oak barrel in the center of the walking space."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21757": "northeast",
+      "21759": "southwest"
+    },
+    "timeto": {
+      "21757": 0.2,
+      "21759": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      306,
+      670,
+      320,
+      683
+    ],
+    "uid": [
+      7118257
+    ]
+  }
+}

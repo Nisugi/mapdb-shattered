@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 6445,
+    "title": [
+      "[Abandoned Mine, Shaft]"
+    ],
+    "description": [
+      "This shaft is narrower than it appeared from above ground, and you tense as a sudden wave of claustrophobia threatens to overtake you.  A boulder has worked loose from one earthen wall, and now rests on the floor, making the space seem even more cramped."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6444": "up",
+      "6446": "go gap"
+    },
+    "timeto": {
+      "6444": 0.2,
+      "6446": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1151,
+      187,
+      1161,
+      197
+    ],
+    "tags": [
+      "cave moss",
+      "creature:krolvin mercenary",
+      "creature:krolvin warfarer",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      93079
+    ]
+  }
+}

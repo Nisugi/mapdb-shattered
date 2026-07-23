@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22476,
+    "title": [
+      "[Locksmehr River, Encampment]"
+    ],
+    "description": [
+      "Nestled amid wild boxwood and blueberry bushes, a domed sinew and hide tent is flanked by a pair of dormant torches.  Wild river grasses stand out at odd angles along a single muddy track that leads to the center of the encampment, the tamped down and broken blades a testament to recent foot traffic.  Various colored tufts of fleece cling to nearby branches and sway as the breeze of the river moves them about."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22475": "north",
+      "22477": "go tent"
+    },
+    "timeto": {
+      "22475": 0.2,
+      "22477": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      299,
+      1164,
+      329,
+      1192
+    ],
+    "uid": [
+      8214736
+    ]
+  }
+}

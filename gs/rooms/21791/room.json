@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21791,
+    "title": [
+      "[The Peaceful Porpoise, Shrine]"
+    ],
+    "description": [
+      "Flames flicker from within coral-shaped bronze sconces set into the surrounding walls, accenting tapestries depicting various sea vessels with hulls rent upon shoreline boulders.  A small river of water flows into the chamber through a glass-covered channel carved in the marble floors towards a driftwood altar set within a recess in the room's southern wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21790": "out"
+    },
+    "timeto": {
+      "21790": 0.2
+    },
+    "uid": [
+      7118389
+    ]
+  }
+}

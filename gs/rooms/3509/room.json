@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 3509,
+    "title": [
+      "[Ta'Vaalor, Gaeld Var]"
+    ],
+    "description": [
+      "Several small homes border the var, each finely crafted from grey stone and trimmed with copper guttering.  Elaborate steps lead to the front doors, each seemingly carved from large blocks of wood.  Lanterns are set above some of the doors while simple candle sconces adorn others.",
+      "Several small homes border the var, each finely crafted from grey stone and trimmed with copper guttering.  Elaborate steps lead to the front doors, each seemingly carved from large blocks of wood.  Lanterns are set above some of the doors while simple candle sconces adorn others, all burning now as they attempt to carve away at the blackness of night."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the city of Ta'Vaalor",
+    "wayto": {
+      "3507": "north",
+      "3510": "east",
+      "17805": ";e status_tags; get_result = dothis 'get my lockpick', /You remove|detach .*?<a exist=\"(?:[0-9]+)\".*?from.*?<a exist=\"(?:[0-9]+)\"/; status_tags; lockpick, container = /You remove|detach .*?<a exist=\"([0-9]+)\".*?from.*?<a exist=\"([0-9]+)\"/.match(get_result).captures[0..1]; fput 'pick shed'; fput \"_drag ##{lockpick} ##{container}\"; fput 'open shed'; move 'go shed'"
+    },
+    "timeto": {
+      "3507": 0.2,
+      "3510": 0.2,
+      "17805": 1.0
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      478,
+      784,
+      509,
+      812
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14100071
+    ]
+  }
+}

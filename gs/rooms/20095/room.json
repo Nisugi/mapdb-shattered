@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20095,
+    "title": [
+      "[Forbidden Hills, Rainforest]"
+    ],
+    "description": [
+      "A cacophony of insect sounds permeates the air, creating a melodic symphony of cheeps and chirps throughout the forest.  A small stream has wound its way down the mountain and cut a path through the forest here.  Several large stepping stones jut up from the water, making crossing the stream an easy event."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20063": "west",
+      "20096": "go stones",
+      "20097": "south"
+    },
+    "timeto": {
+      "20063": 0.2,
+      "20096": 0.2,
+      "20097": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1040,
+      1840,
+      1060,
+      1859
+    ]
+  }
+}

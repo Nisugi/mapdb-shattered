@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 6486,
+    "title": [
+      "[Huge Cavern]"
+    ],
+    "description": [
+      "A large stone structure rises up out of the sandy cavern floor.  It appears as if the face of this building has been carved from the very rock of the cavern, since you can see neither joint nor seam where the structure meets the cavern wall.  Six massive stone columns support a narrow roof which juts out over the few steps in front of a huge set of stone doors."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6485": "east",
+      "6487": ";e unless move 'go doors'; if (unlock = Spell[407]) and unlock.known? and unlock.affordable?; unlock.cast('doors'); else; echo 'waiting for the doors to open...'; nil until get =~ /^Some stone doors suddenly flies open.$/; end; move 'go doors'; end"
+    },
+    "timeto": {
+      "6485": 0.2,
+      "6487": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      394,
+      1005,
+      404,
+      1015
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 23091,
+    "title": [
+      "[The Final Iteration]"
+    ],
+    "description": [
+      "The once luxurious furnishings of the store have been overtaken by a massive assortment of spare parts, bent pieces of metal, and clusters of junk.  Dozens of pots and planters house the remains of dead vegetation in various states of decay; not a single leaf bears even a hint of greenery.  A rune-carved dark ironwood door leads to the work room in the back of the shop."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22835": "out",
+      "23092": "east",
+      "23523": "go dark door"
+    },
+    "timeto": {
+      "22835": 0.2,
+      "23092": 0.2,
+      "23523": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084401
+    ]
+  }
+}

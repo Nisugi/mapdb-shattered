@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 2066,
+    "title": [
+      "[Teras Isle, River Road]"
+    ],
+    "description": [
+      "The broad road following the bend of the river to the east, ends abruptly here, washed away by floods long since forgotten."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2065": "northeast",
+      "2067": "southwest"
+    },
+    "timeto": {
+      "2065": 0.2,
+      "2067": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      688,
+      839,
+      696,
+      847
+    ],
+    "tags": [
+      "some bur-clover root",
+      "some calamia fruit",
+      "some pothinir grass",
+      "stalk of chicory",
+      "wild chokecherry"
+    ],
+    "uid": [
+      3030224
+    ]
+  }
+}

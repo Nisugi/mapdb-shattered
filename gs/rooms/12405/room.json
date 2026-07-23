@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12405,
+    "title": [
+      "[Pig Puddle Lane, Alley]"
+    ],
+    "description": [
+      "The doorways here are all barred, and the dark windows are shuttered.  On one hovel's front stoop, several young human toughs glare at all passers-by.  Opposite them, a skinny brown mutt roots through one of the many overturned trash barrels which decorate the street."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "12404": "west",
+      "12406": "east"
+    },
+    "timeto": {
+      "12404": 0.2,
+      "12406": 0.2
+    },
+    "image": "ti-rr-homes-1264234799.png",
+    "image_coords": [
+      713,
+      905,
+      731,
+      923
+    ],
+    "uid": [
+      703315
+    ]
+  }
+}

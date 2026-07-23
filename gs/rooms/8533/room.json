@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 8533,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The ground is quite soft here and you notice that your footprints are quickly filling with water as you pass.  Swarms of bloodsucking flying insects, similar to mosquitoes but much larger, seem to sense that you are having trouble moving through this area.  They land on every inch of exposed flesh and the resulting pain is enough to cause you to cry out in frustration."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8532": ";e move 'north'; waitrt?",
+      "8534": ";e move 'west'; waitrt?"
+    },
+    "timeto": {
+      "8532": 5.0,
+      "8534": 5.0
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      980,
+      651,
+      990,
+      661
+    ],
+    "tags": [
+      "black peppercorn",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some haphip root",
+      "some talneo root",
+      "some wingstem root",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      16019
+    ]
+  }
+}

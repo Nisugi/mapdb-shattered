@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18981,
+    "title": [
+      "[Darkstone Bay]"
+    ],
+    "description": [
+      "Cold water splashes up around you, and you are caught in the midst of waves that slosh against one another near the mouth of Darkstone Bay.  A single buoy floats in the water, its red paint faded and dull.  Figures moving along the docks are tiny from this vantage point, an indication that the nearest land is quite a swim away."
+    ],
+    "paths": [
+      "Obvious paths: north, west, down"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18801": "swim west",
+      "18982": "swim north"
+    },
+    "timeto": {
+      "18801": 0.2,
+      "18982": 0.2
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7753,
+    "title": [
+      "[Mossy Caverns, Tunnel]"
+    ],
+    "description": [
+      "Small patches of glowing moss sprout from the tunnel walls here.  From the north, you hear a screeching wail that makes your skin crawl.  Southwest, the tunnel appears to open into a massive cavern."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7752": "southwest",
+      "7754": "north"
+    },
+    "timeto": {
+      "7752": 0.2,
+      "7754": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      1055,
+      1290,
+      1065,
+      1300
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "cave moss",
+      "creature:dark vysan",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "some bur-clover root",
+      "some cave moss",
+      "some pothinir grass",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4381015
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14984,
+    "title": [
+      "[Ravenswood, Streambank]"
+    ],
+    "description": [
+      "Mossy banks line both sides of the bubbling stream that disappears into a pile of stones near the graveyard wall, connected by a small stone footbridge.  Willows sway in the slight breeze, forming a canopy of leaves over the bridge, and several small homes are set in the cool shadows among the trees."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14983": "north",
+      "20838": "go footbridge"
+    },
+    "timeto": {
+      "14983": 0.2,
+      "20838": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1056,
+      284,
+      1075,
+      303
+    ],
+    "uid": [
+      701213
+    ]
+  }
+}

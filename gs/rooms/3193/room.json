@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 3193,
+    "title": [
+      "[Mausoleum, Grand Chamber]"
+    ],
+    "description": [
+      "The chamber is large, but quite simple, evidently designed to hold the large tomb resting upon the darkened soil of the floor.  Great care was evidently put into the craftsmanship of the tomb, its form elegant and worthy of a hero."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3190": "south",
+      "3194": "go tomb"
+    },
+    "timeto": {
+      "3190": 0.2,
+      "3194": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      770,
+      1143,
+      780,
+      1153
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4128064
+    ]
+  }
+}

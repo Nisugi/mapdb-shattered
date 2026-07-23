@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 8359,
+    "title": [
+      "[Spider Temple, Cell]"
+    ],
+    "description": [
+      "A small cot, shoved hastily in the corner, provides the captive's only refuge:  slumber.  Several pairs of well-tended manacles are chained from the basalt walls, which are hard and unforgiving, enduring in their silent torture longer than the mercurial will of the gods."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Spider Temple",
+    "wayto": {
+      "8318": ";e fput 'search'\nwaitrt?\nfput 'go tunnel'\nmove 'east'",
+      "8337": ";e fput 'search'\nwaitrt?\nfput 'go tunnel'\nmove 'southwest'",
+      "8354": "go door"
+    },
+    "timeto": {
+      "8318": 3.4,
+      "8337": 3.4,
+      "8354": 0.2
+    },
+    "image": "wl-spider_temple-1264234799.png",
+    "image_coords": [
+      498,
+      644,
+      508,
+      654
+    ],
+    "tags": [
+      "creature:arachne acoloyte",
+      "creature:arachne priest",
+      "creature:arachne priestess",
+      "creature:mammoth arachnid",
+      "no forageables",
+      "no-spirit-guide"
+    ],
+    "uid": [
+      13025
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20150,
+    "title": [
+      "[Cloud Forest, Riflebird Outlook]"
+    ],
+    "description": [
+      "Rising up from the jungle floor, a lone honey bee tree towers overhead, its branches reaching high up into the canopy.  Huge buttresses support it at the base and keep the giant from toppling over.  The thick bark glistens with an amber sap that oozes out from the cracks.  Hanging from the underside of each high branch are immense honeycombs surrounded by clouds of bees.  A layer of mud coats the ground that slopes upwards to the east."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20149": "east",
+      "20151": "southwest"
+    },
+    "timeto": {
+      "20149": 0.2,
+      "20151": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      920,
+      1601,
+      940,
+      1618
+    ]
+  }
+}

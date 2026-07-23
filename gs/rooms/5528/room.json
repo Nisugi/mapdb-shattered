@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 5528,
+    "title": [
+      "[Outlands Manor, Exterior]"
+    ],
+    "description": [
+      "This is the southwest corner of the manor house.  The tall grass grows unfettered, rustling softly against the walls.  The windows have long since been broken, and bits of glass sparkle in the grass.  A short distance off you can see a ruined stable set behind the house."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5527": "north",
+      "5529": "east"
+    },
+    "timeto": {
+      "5527": 0.2,
+      "5529": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      976,
+      962,
+      986,
+      972
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4215104
+    ]
+  }
+}

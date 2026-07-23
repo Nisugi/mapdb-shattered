@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 6327,
+    "title": [
+      "[Melgorehn's Reach, Tower]"
+    ],
+    "description": [
+      "Looming before you stands a tall grey tower shrouded in a misty fog.  A courtyard surrounds the tower and is protected by a massive portcullis.  A thin blanket of mist flows toward a narrow set of stairs leading down.",
+      "Looming before you stands a tall grey tower silhouetted by a dark mountain.  A courtyard surrounds the tower and is protected by a massive portcullis.  A few steps away lie a narrow set of stairs leading down."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Melgorehn's Reach",
+    "wayto": {
+      "6326": ";e move 'climb stair'",
+      "6328": "go portcullis"
+    },
+    "timeto": {
+      "6326": 0.2,
+      "6328": 0.2
+    },
+    "image": "wl-wizard_guild.jpg",
+    "image_coords": [
+      315,
+      718,
+      366,
+      766
+    ],
+    "tags": [
+      "cuctucae berry"
+    ],
+    "uid": [
+      52023
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "room": {
+    "id": 7157,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The stream disappears into a deep sink hole here.  The sound of rushing water and the cloud of fine spray is invigorating and relaxing.  You pause for a moment to look at the sink hole more closely.  It seems wider and deeper than you recall it being.  There are signs of fresh excavations around the opening."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7156": "southwest",
+      "7161": "northwest",
+      "8575": "go hole"
+    },
+    "timeto": {
+      "7156": 0.2,
+      "7161": 0.2,
+      "8575": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1060,
+      402,
+      1070,
+      412
+    ],
+    "tags": [
+      "acantha leaf",
+      "blackberries",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "creature:cockatrice",
+      "creature:lesser orc",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "pothinir grass",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some pothinir grass",
+      "some tree bark",
+      "some woth flower",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "stick",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild orchid",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      15017
+    ]
+  }
+}

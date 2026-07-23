@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 13099,
+    "title": [
+      "[Castle Varunar, Keep]"
+    ],
+    "description": [
+      "You are on a small circular stone landing.  Dripping copper colored stains adorn the walls looking as if someone had thrown buckets of blood on them.  A cut-stone spiral staircase wraps around the circular walls leading further up into what must be the castle keep.  A rusty iron ladder leads down a passage cut into the floor.",
+      "You are in a small circular stone landing.  Dripping copper colored stains adorn the walls looking as if someone had thrown buckets of blood on them.  A cut-stone spiral staircase wraps around the circular walls leading further up into what must be the castle keep.  A rusty iron ladder leads down a passage cut into the floor."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "13102": "up",
+      "15991": "climb ladder"
+    },
+    "timeto": {
+      "13102": 0.2,
+      "15991": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      509,
+      146,
+      521,
+      158
+    ],
+    "tags": [
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk"
+    ]
+  }
+}

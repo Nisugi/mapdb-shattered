@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 18292,
+    "title": [
+      "[Saewehna Jungle, Clearing]"
+    ],
+    "description": [
+      "Deep jungle opens into a large clearing, the dimness of the rainforest easing into the soft luminescence of moonlight.  Distinctly different from the forest surrounding it, the clearing offers a wide open space free of most trees and foliage.  Hard-packed dirt is softened by small patches of sun-bleached grasses and mosses.  Tiny lizards speed across the clearing, using rock piles and fallen branches as cover."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "wayto": {
+      "18293": "southwest",
+      "18340": "southeast"
+    },
+    "timeto": {
+      "18293": 0.2,
+      "18340": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      270,
+      218,
+      286,
+      234
+    ]
+  }
+}

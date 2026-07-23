@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22006,
+    "title": [
+      "[Hinterwilds, Runestone]"
+    ],
+    "description": [
+      "Skeletal and greying conifers cast a heavy shadow over a weather-worn runestone just off the edge of the trailway.  The old monolith has been forced askew by the shifting of the chill earth, and it stands at a miserable angle, pointing into the dead trees.  A faint odor of death lingers on the bitter air, and the keening of the breeze is like a banshee's wail."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22005": "northeast",
+      "22007": "northwest"
+    },
+    "timeto": {
+      "22005": 0.2,
+      "22007": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      578,
+      881,
+      593,
+      895
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root"
+    ],
+    "uid": [
+      7503137
+    ]
+  }
+}

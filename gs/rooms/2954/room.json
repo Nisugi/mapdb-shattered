@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 2954,
+    "title": [
+      "[Abbey Grand Stair Landing]"
+    ],
+    "description": [
+      "The broad landing of the grand stair is oval, with its wooden floor painted dark green.  A semi-circular railing surrounds the landing and continues up the final five steps to the upper gallery."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "wayto": {
+      "2953": "down",
+      "2955": "up"
+    },
+    "timeto": {
+      "2953": 0.2,
+      "2955": 0.2
+    }
+  }
+}

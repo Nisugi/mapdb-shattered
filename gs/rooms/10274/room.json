@@ -1,0 +1,109 @@
+{
+  "room": {
+    "id": 10274,
+    "title": [
+      "[Briar Thicket]"
+    ],
+    "description": [
+      "At the edge of the grove of crab apple trees, the bittersweet vines open onto a vast growth of hawthorn.  These massive shrubs grow to a height of more than thirty feet, completely obscuring the view to the north.  The ground runs sharply downhill to the southeast, from which direction you can hear the pleasant melody of a gently burbling brook."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the briar thicket",
+    "wayto": {
+      "10273": "southwest",
+      "10275": "southeast",
+      "10276": "north"
+    },
+    "timeto": {
+      "10273": 0.2,
+      "10275": 0.2,
+      "10276": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1301,
+      885,
+      1311,
+      895
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "dark pink rain lily",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "fuzzy peach",
+      "genkew mushroom",
+      "golden buttercup",
+      "green pear",
+      "handful of elderberries",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "raw almonds",
+      "red cherries",
+      "slender twig",
+      "small lime",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some basal moss",
+      "some bolmara lichen",
+      "some calamia fruit",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "stick",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yellow lemon",
+      "yew twig"
+    ],
+    "uid": [
+      14013004
+    ]
+  }
+}

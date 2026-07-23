@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23895,
+    "title": [
+      "[Moonsedge Castle, Service Door]"
+    ],
+    "description": [
+      "Crates and barrels of a variety of woods and makes crowd along the walls but leave an open aisle leading up to some reinforced double doors that open out onto the castle ward.  Though shut and sealed, the containers offer tantalizing hints of the goods within.  A ribbon of incarnadine silk peeks from a slat in one crate, while a distinctive barrel is redolent with odors of honey, vanilla, and cinnamon."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23894": "go doors",
+      "23898": "south"
+    },
+    "timeto": {
+      "23894": 0.2,
+      "23898": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      984,
+      586,
+      1011,
+      609
+    ],
+    "uid": [
+      4577206
+    ]
+  }
+}

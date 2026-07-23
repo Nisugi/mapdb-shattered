@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 7993,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The steep path makes travel difficult and the sight of not so well balanced boulders on the slopes above you, explains why few travellers pass this way.  An iron ring is attached to a rusty spike in the rock face and the shredded remains of a rope dangles from the ring."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "4206": "southeast",
+      "7994": "north",
+      "7997": ";e empty_hand;fput 'turn ring';move 'go hole';fill_hand"
+    },
+    "timeto": {
+      "4206": 0.2,
+      "7994": 0.2,
+      "7997": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      343,
+      680,
+      353,
+      690
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:goblin",
+      "creature:kobold",
+      "creature:lesser orc",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "some motherwort",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      20015
+    ]
+  }
+}

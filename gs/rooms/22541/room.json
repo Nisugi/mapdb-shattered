@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 22541,
+    "title": [
+      "[North Dock, Catwalk]"
+    ],
+    "description": [
+      "Varnished with crushed black coral to give purchase, the oak and teak catwalk gleams in the ambient light.  A glass and oak building and a teak and polished oak shop face one another on either side of the catwalk, each on several sturdy support posts sunk deep into the harbor.  A wide ramp leads down and away from the catwalk, while to the south, a large docking structure with ample portage is visible."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "250": "go ramp",
+      "22542": "go shop",
+      "22543": "go building",
+      "22544": "south"
+    },
+    "timeto": {
+      "250": 0.2,
+      "22542": 0.2,
+      "22543": 0.2,
+      "22544": 0.2
+    },
+    "image": "wl-docks and tavern-1642366998.jpg",
+    "image_coords": [
+      242,
+      190,
+      272,
+      220
+    ],
+    "tags": [
+      "handler",
+      "meta:mapcategory:Open Sea Adventures:Docks (WL)",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:The Docks and Rusty Cutless - Wehnimer's Landing",
+      "meta:mapshortname:Docks and Rusty Cutlass"
+    ],
+    "uid": [
+      7122101
+    ]
+  }
+}

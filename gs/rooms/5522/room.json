@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 5522,
+    "title": [
+      "[Outlands Manor, Exterior]"
+    ],
+    "description": [
+      "A rotted modwir overhang protects the west entrance of the manor house.  The door itself is made of oaken heartwood and appears to be firm and solid.  Rusted helms, aventails, and other bits of armor lie scattered about, as well as a pile of broken weapons."
+    ],
+    "paths": [
+      "Obvious paths: north, south, northwest"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5520": "northwest",
+      "5525": "north",
+      "5527": "south",
+      "5549": "go door"
+    },
+    "timeto": {
+      "5520": 0.2,
+      "5525": 0.2,
+      "5527": 0.2,
+      "5549": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      976,
+      513,
+      986,
+      523
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4215102
+    ]
+  }
+}

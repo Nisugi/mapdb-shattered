@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 5582,
+    "title": [
+      "[Vornavis Caravansary, Beast Pen]"
+    ],
+    "description": [
+      "A beast pen of rusted wrought-iron bars, each set with 6-inch spikes and curving in at the top to end in a spearpoint, stands in the northwest corner of the caravansary."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5581": "east",
+      "5583": "southwest"
+    },
+    "timeto": {
+      "5581": 0.2,
+      "5583": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      456,
+      890,
+      466,
+      900
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2120057
+    ]
+  }
+}

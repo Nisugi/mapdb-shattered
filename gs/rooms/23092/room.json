@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23092,
+    "title": [
+      "[The Final Iteration, Stamped]"
+    ],
+    "description": [
+      "Abutting the main room of the shop, this small side parlor is paneled with pale white oak planks.  A scorched dark modwir counter divides the room in half.  Threadbare cobalt rugs barely cover the scorch marks on portions of the flooring."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23091": "west"
+    },
+    "timeto": {
+      "23091": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084402
+    ]
+  }
+}

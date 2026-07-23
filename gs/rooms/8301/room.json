@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 8301,
+    "title": [
+      "[Lower Trollfang, Hut]"
+    ],
+    "description": [
+      "This hut is dark and empty, save for a few beetles and scorpions scurrying along the floor, startled by your approach.  Tiny, dense cobwebs hang from the rafters that support the straw roof.  Strands of spider silk dangling from the low roof attach themselves persistently, almost malevolently, to your clothing.  You are not inclined to stay here for very long."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8300": "out"
+    },
+    "timeto": {
+      "8300": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      12027
+    ]
+  }
+}

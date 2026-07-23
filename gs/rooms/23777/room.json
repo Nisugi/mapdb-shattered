@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 23777,
+    "title": [
+      "[Olbin Delta, Highland Ridge]"
+    ],
+    "description": [
+      "Wind whips the highland ridge overlooking the black beaches verging on the steel-colored waters of the Frostmain.  Great icebergs breach out of the waters, some the size of cities, the remnants of glaciers that have finished their long migration to the sea.  The cries of seabirds fill the air and the scent of brine is on every cutting breeze."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Crawling Shore",
+    "climate": "cold, damp",
+    "terrain": "grassland",
+    "wayto": {
+      "23775": "northeast",
+      "23778": "southwest"
+    },
+    "timeto": {
+      "23775": 0.2,
+      "23778": 0.2
+    },
+    "image": "imt-Road_to_Moonsedge-1668377644.png",
+    "image_coords": [
+      1126,
+      912,
+      1176,
+      960
+    ],
+    "tags": [
+      "acantha leaf",
+      "wolifrew lichen",
+      "cuctucae berry",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "angelica root",
+      "valerian root",
+      "pennyroyal stem",
+      "soft white mushroom",
+      "withered black mushroom",
+      "white hook mushroom",
+      "blue trafel mushroom",
+      "edelweiss",
+      "winter rose",
+      "wintergreen leaf",
+      "bright red teaberry",
+      "wild strawberry",
+      "stalk of chicory",
+      "bearberries",
+      "sprig of larkspur",
+      "small wild rose",
+      "tundra grass",
+      "wild chokecherry",
+      "bright red cranberry",
+      "golden aster",
+      "frostflower",
+      "cloudberry",
+      "luckbloom blossom",
+      "murdroot",
+      "wavepetal blossom",
+      "ironfern root",
+      "brostheras grass",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11",
+      "sunburst blossom",
+      "meta:forage-sensed:day:2022-11"
+    ],
+    "uid": [
+      4576020
+    ]
+  }
+}

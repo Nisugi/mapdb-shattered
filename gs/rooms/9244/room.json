@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 9244,
+    "title": [
+      "[Northern Caravansary, NW Corner]"
+    ],
+    "description": [
+      "A solid, log building has been built in the northwest corner of the palisade.  Split log steps lead up to the heavy, brass-bound door.  A brightly painted sign depicting a diamond the size of a melon hangs above the door."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9243": "east",
+      "9245": "south",
+      "9256": "southeast",
+      "9267": "go steps"
+    },
+    "timeto": {
+      "9243": 0.2,
+      "9245": 0.2,
+      "9256": 0.2,
+      "9267": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      36,
+      253,
+      46,
+      263
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746015
+    ]
+  }
+}

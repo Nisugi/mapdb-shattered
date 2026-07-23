@@ -1,0 +1,89 @@
+{
+  "room": {
+    "id": 9040,
+    "title": [
+      "[Vornavis, Wooded Plains]"
+    ],
+    "description": [
+      "To the west, the woods become more dense overhead, while thinning out to the east and allowing more moonlight to shine into the forest.  Owls hoot noisily from the trees, their calls echoing in the woods in all directions.",
+      "To the west, the woods become more dense overhead, while thinning out to the east and allowing more sunlight to shine into the forest.  Birds whistle shrilly from the trees, their calls echoing in the woods in all directions."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "9039": "east",
+      "9041": "west"
+    },
+    "timeto": {
+      "9039": 0.2,
+      "9041": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      587,
+      87,
+      597,
+      97
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some alder bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4212208
+    ]
+  }
+}

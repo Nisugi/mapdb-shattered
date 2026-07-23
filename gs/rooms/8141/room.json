@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8141,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "The dark cavern is formed from black lava, frozen in porous splendor.  The ceiling is low enough that crawling or stooping are the only options.  Nasty snarls in the distance suggest that stooping is better than crawling at this point."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "7905": ";e fput 'crawl crack'\nwaitrt?\nfput 'stand' unless standing?",
+      "8140": "north"
+    },
+    "timeto": {
+      "7905": 0.2,
+      "8140": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1440,
+      884,
+      1450,
+      894
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003010
+    ]
+  }
+}

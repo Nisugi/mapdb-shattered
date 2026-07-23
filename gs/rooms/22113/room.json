@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22113,
+    "title": [
+      "[Angargreft, Spirit Walk]"
+    ],
+    "description": [
+      "Aurora-lit twilight pours in through the arch at the end of the walkway, a crumbling work of heavily pocked red stone.  The stones in the eastern wall have buckled, causing a small cave in, but the ceiling still holds.  A trailing bit of silvery, translucent goo hangs from the zenith of the archway, drifting sluggishly in the gale howling through the aperture."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22112": "go arch",
+      "22141": "southeast"
+    },
+    "timeto": {
+      "22112": 0.2,
+      "22141": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      821,
+      429,
+      835,
+      443
+    ],
+    "uid": [
+      7503432
+    ]
+  }
+}

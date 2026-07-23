@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6914,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "Dirt sifts down onto your head, leaving doubts as to the stability of this corridor.  Large chunks of wall have fallen away, but the tunnel remains clear for the passage of people or goods."
+    ],
+    "paths": [
+      "Obvious exits: east, south, southwest"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6909": "east",
+      "6910": "south",
+      "6911": "southwest"
+    },
+    "timeto": {
+      "6909": 0.2,
+      "6910": 0.2,
+      "6911": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      986,
+      1249,
+      996,
+      1259
+    ],
+    "tags": [
+      "cave moss",
+      "creature:dark orc",
+      "creature:giant marmot",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37003
+    ]
+  }
+}

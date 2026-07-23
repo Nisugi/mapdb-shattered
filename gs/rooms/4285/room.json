@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 4285,
+    "title": [
+      "[Hummingbird Pond, North Bank]"
+    ],
+    "description": [
+      "Hummingbird Pond's north bank is lush with flowers and ferns.  A large blackberry bush sits right next to the water, its surface covered with a shifting, fluttering cloud of butterflies.  Honey bees visiting the thick patches of clover growing around the prickly bush provide a constant hum."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4284": "southwest",
+      "4286": "southeast"
+    },
+    "timeto": {
+      "4284": 0.2,
+      "4286": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      931,
+      514,
+      949,
+      532
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701305
+    ]
+  }
+}

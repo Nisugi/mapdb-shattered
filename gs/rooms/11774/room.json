@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 11774,
+    "title": [
+      "[Kwagmire Kourt, Outer Rim]"
+    ],
+    "description": [
+      "The deep swamp has laid claim to a wagon, but only the badly stained canvas canopy is now showing above the soupy quagmire.  Why the owner would veer off the rugged path is anyone's guess, but four of the wooden slats of the road are missing, and several others are cracked in half.  A torch has been placed on what is left of the wagon, either as a memorial or perhaps as a warning."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "11773": "southwest",
+      "11775": "northeast"
+    },
+    "timeto": {
+      "11773": 0.2,
+      "11775": 0.2
+    },
+    "image": "en-vo-homes-1264234799.png",
+    "image_coords": [
+      658,
+      1415,
+      678,
+      1435
+    ],
+    "tags": [
+      "blue passionflower",
+      "broken twig",
+      "golden hook mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "white passionflower",
+      "wild chokecherry",
+      "yellow passionflower"
+    ],
+    "uid": [
+      712003
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20971,
+    "title": [
+      "[The Keep, Entrance Hall South]"
+    ],
+    "description": [
+      "Sweeping to the top of the keep, the walls are covered in long, thin tapestries that end approximately six feet from the onyx and white marble floor.  The simplicity of the design coupled with the craftsmanship and choice of the materials lend the hall an ambiance of understated luxury.  The hall runs the length of the keep, ending in a grand staircase to the north."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20969": "go doors",
+      "21003": "go archway",
+      "21004": "east",
+      "21006": "north"
+    },
+    "timeto": {
+      "20969": 0.2,
+      "21003": 0.2,
+      "21004": 0.2,
+      "21006": 0.2
+    }
+  }
+}

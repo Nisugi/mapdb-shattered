@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24277,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "Striking veins of pale minerals cut through the russet outer wall of the natural rock gallery, thinning to glinting filaments near the ground.  The stony arteries form forking patterns that look like bolts of lightning striking, their natural beauty at odds with the grotesque growths of slime mold creeping to occlude them.  As if standing guard at the base of the wall, a stuffed dog made from tattered felt sits forgotten, dirty but otherwise unharmed."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24276": "west",
+      "24279": "southeast"
+    },
+    "timeto": {
+      "24276": 0.2,
+      "24279": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      836,
+      474,
+      867,
+      500
+    ],
+    "uid": [
+      13041224
+    ]
+  }
+}

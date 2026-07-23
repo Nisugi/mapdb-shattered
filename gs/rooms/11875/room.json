@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11875,
+    "title": [
+      "[Aqueduct]"
+    ],
+    "description": [
+      "The water rushes in from the east and is presented with a decision.  The tunnel forks.  One path leads northwest, and another leads southwest.  The water slams against the western wall, spraying and churning, then makes its decision and races off to the northwest, leaving the southwestern tunnel awash in an undisturbed pool of green water."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11874": "east",
+      "11876": "southwest",
+      "11883": "northwest"
+    },
+    "timeto": {
+      "11874": 0.2,
+      "11876": 0.2,
+      "11883": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1135,
+      1097,
+      1145,
+      1107
+    ],
+    "uid": [
+      17003019
+    ]
+  }
+}

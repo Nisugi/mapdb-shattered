@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 22169,
+    "title": [
+      "[Rapids]"
+    ],
+    "description": [
+      "Crashing to the right and left, the water divides itself around a small sandbar.  Vines are visible in the distance, hanging from a thick branch.  Broken logs line the sandbar, split asunder by the force of the rapids."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22170": ";e wait_until{Map.current.id != 22169}"
+    },
+    "timeto": {
+      "22170": 3.5
+    },
+    "tags": [
+      "aloeas stem",
+      "alpine violet",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "stalk of cattail",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "wild gooseberry"
+    ],
+    "uid": [
+      7138303
+    ]
+  }
+}

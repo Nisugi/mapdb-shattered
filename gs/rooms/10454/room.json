@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 10454,
+    "title": [
+      "[Guardian Keep, Grassy Sward]"
+    ],
+    "description": [
+      "Long colorful banners wave from the poles of the different kiosks and tents that are set up throughout the area of this grassy sward.  A few scattered groups of elven children can be seen playing tag and other games in the open spaces that exist between the various shops.",
+      "Long dark banners wave from the poles of the different kiosks and tents that are set up throughout the area of this grassy sward.  The occasional person walks through the area, shadowed by the night's darkness on errands of an unknown nature."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "6255": "go silk tent",
+      "10441": "east",
+      "10455": "north",
+      "10456": "south",
+      "10457": "west",
+      "13556": "go pavilion",
+      "13557": "go brocade tent",
+      "17332": "go shop"
+    },
+    "timeto": {
+      "6255": 0.2,
+      "10441": 0.2,
+      "10455": 0.2,
+      "10456": 0.2,
+      "10457": 0.2,
+      "13556": 0.2,
+      "13557": 0.2,
+      "17332": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "ear of corn",
+      "flathead mushroom",
+      "genkew mushroom",
+      "large sunflower",
+      "luckbloom blossom",
+      "nettle leaf",
+      "nightbloom blossom",
+      "small daisy",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sprig of jasmine",
+      "sprig of larkspur",
+      "sunburst blossom",
+      "wild strawberry"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 2354,
+    "title": [
+      "[Hall of the Dark]"
+    ],
+    "description": [
+      "This chamber is a contradiction at its very core.  It is called dark, and yet the room is bathed in golden light.  A multitude of candles burn in sconces around the chamber, their incandescence augmented by the flickering of fireflies held within a splendid crystal globe hanging from the ceiling.  The walls are vibrant with color where frescos are painted in a marvelous panorama of line and color.  And yet, despite all the trappings and luminous illumination, the chamber is as cold as a tomb."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2353": "up"
+    },
+    "timeto": {
+      "2353": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      761,
+      523,
+      797,
+      559
+    ],
+    "uid": [
+      4047017
+    ]
+  }
+}

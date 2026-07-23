@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1332,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "A bush grows along the side of the trail, its ripening berries peeking out from under the brown leaves.  A pile of gravel has been dumped to the side of the track, likely to be used for filling in the wheel ruts."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1331": "northeast",
+      "1333": "southwest"
+    },
+    "timeto": {
+      "1331": 0.2,
+      "1333": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      155,
+      896,
+      165,
+      906
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024010
+    ]
+  }
+}

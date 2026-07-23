@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24254,
+    "title": [
+      "[Crystalline Depths, Terrace]"
+    ],
+    "description": [
+      "A dark, hollow molt lies in ragged pieces across the surface of the terrace, its chitinous surface dully reflecting the light of the crystals illuminating the cavern.  Several voracious larvae feast on the husk, trailing gooey mucus over its surfaces.  More pieces litter the rocky ground below the plaza, swarming with worm-like claimants driven by the mindless hunger of infancy."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24250": "west",
+      "24248": "north"
+    },
+    "timeto": {
+      "24250": 0.2,
+      "24248": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      150,
+      325,
+      180,
+      355
+    ],
+    "uid": [
+      13041325
+    ]
+  }
+}

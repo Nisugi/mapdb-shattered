@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6727,
+    "title": [
+      "[Upper Dragonsclaw, Rocky Trail]"
+    ],
+    "description": [
+      "A steep and rocky trail heads up the mountainside.  Twisted and gnarled pines cling desperately to the few patches of soil scattered among the rocks.  From somewhere high above in the branches muted chirping and chattering fills the chilly air."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6722": "west",
+      "6728": "east"
+    },
+    "timeto": {
+      "6722": 0.2,
+      "6728": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      211,
+      846,
+      221,
+      856
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      4121012
+    ]
+  }
+}

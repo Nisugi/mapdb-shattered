@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3307,
+    "title": [
+      "[Icemule Trace, Exterior]"
+    ],
+    "description": [
+      "Several armed guards stand outside a hole in the wall, watching all who enter and exit Icemule Trace.  Halflings bundled against the cold wander in and out of the gate, some leading pack animals while others carry large packs on their back.  A trail leads off to the northeast, and although it's slick and icy, the halflings seem to pay no notice to the dangers."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Glacier",
+    "wayto": {
+      "2359": ";e fput 'give guard 5 silvers' if checknpcs('guard') and not checkinvisible and Char.citizenship != 'Icemule'; move 'go gate'",
+      "3308": "northeast"
+    },
+    "timeto": {
+      "2359": 0.2,
+      "3308": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      1074,
+      983,
+      1084,
+      993
+    ],
+    "tags": [
+      "advguard2",
+      "no forageables",
+      "advguard"
+    ],
+    "uid": [
+      4130024
+    ]
+  }
+}

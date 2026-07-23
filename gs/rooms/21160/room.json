@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21160,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "Affixed to the wall is a row of long iron spears, each twelve feet in length with viciously barbed heads.  Piled beneath the spears are folded woolen blankets with a pair of stoneware mugs sitting next to them.  The wall curves as it continues on, bending inward."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21159": "north",
+      "21161": "south"
+    },
+    "timeto": {
+      "21159": 0.2,
+      "21161": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      505,
+      638,
+      518,
+      650
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 3209,
+    "title": [
+      "[Snowflake Vale, Clearing]"
+    ],
+    "description": [
+      "Trails pass this way and that through the snowy field.  Some tracks appear to have been made by small animals, while other, larger tracks are unfamiliar to you."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3208": "southeast",
+      "3210": "north"
+    },
+    "timeto": {
+      "3208": 0.2,
+      "3210": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      355,
+      1059,
+      365,
+      1069
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "cuctucae berry",
+      "frostflower",
+      "ironfern root",
+      "luckbloom blossom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "snowy cockatrice",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "white hook mushroom",
+      "winter rose",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4128047
+    ]
+  }
+}

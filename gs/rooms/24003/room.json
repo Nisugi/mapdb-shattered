@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 24003,
+    "title": [
+      "[Lower Deck, Bow]"
+    ],
+    "description": [
+      "Rope-coiled rungs driven into the port and starboard sides near their convergence form a ladder of sorts, allowing quick travel between decks.  A bucket with a mop in it sits in a corner, ready for use on the scuffed pine floor.  Hanging next to a port side door is a large starfish, and nailed next to starboard side door is a lobster claw."
+    ],
+    "paths": [
+      "Obvious exits: south, up, down"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "24000": "up",
+      "24004": "south",
+      "24005": "go port door",
+      "24006": "go starboard door",
+      "24008": "down"
+    },
+    "timeto": {
+      "24000": 0.2,
+      "24004": 0.2,
+      "24005": 0.2,
+      "24006": 0.2,
+      "24008": 0.2
+    },
+    "uid": [
+      7134154
+    ]
+  }
+}

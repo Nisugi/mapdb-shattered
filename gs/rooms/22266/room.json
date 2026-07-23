@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22266,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Perched at the edge of a towering aspen glade, a blue and purple pavilion holds court in the snow-covered alpine grass.  Lilac alpine asters bloom amid the heavy iron support spikes that bind the structure's walls close to the ground, their pale heads nodding in the heat that permeates the canvas walls.  Moonlight illuminates the white bark of the surrounding trees, while glaesine globes bath the flame-hued leaves in prismatic hues."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast, southwest, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22265": "southeast",
+      "22267": "go pavilion",
+      "22268": "west",
+      "22277": "southwest",
+      "22416": "northeast",
+      "22419": "north"
+    },
+    "timeto": {
+      "22265": 0.2,
+      "22267": 0.2,
+      "22268": 0.2,
+      "22277": 0.2,
+      "22416": 0.2,
+      "22419": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      368,
+      528,
+      411,
+      569
+    ],
+    "uid": [
+      8208710
+    ]
+  }
+}

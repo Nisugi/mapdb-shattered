@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21041,
+    "title": [
+      "[The F'Eyrie, Crater Trail]"
+    ],
+    "description": [
+      "Rubble from past eruptions litters the ash covered path along this section of the rim.  From this vantage, nests can be seen dotting the outer slope of the volcano to the southwest, and the inner slope of the crater appears blackened and uninhabited."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21039": "east",
+      "21042": "northwest"
+    },
+    "timeto": {
+      "21039": 0.2,
+      "21042": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      158,
+      252,
+      184,
+      280
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023112
+    ]
+  }
+}

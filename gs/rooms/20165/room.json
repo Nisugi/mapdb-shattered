@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20165,
+    "title": [
+      "[Cor'rah, Humming Cloud]"
+    ],
+    "description": [
+      "Sticky and thick, the oppressive air is an unwelcome companion beneath the cave-like jungle interior.  Overhead, leafy branches overlap to create a broad living roof that filters out most of the moons' beams.  Humming loudly, a large cloud of mosquitoes constantly searches for its next unsuspecting victim.  Dotting the jungle floor, unusual piles of sticks and webbing clump beneath large fern fronds."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20142": "west",
+      "20166": "north"
+    },
+    "timeto": {
+      "20142": 0.2,
+      "20166": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2120,
+      1450,
+      2141,
+      1469
+    ]
+  }
+}

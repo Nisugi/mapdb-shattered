@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7411,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "Broken pieces of mining equipment lie scattered about the tunnel.  One large mining pick juts out from the wall next to a chalky-white outline.  The pick is the only unbroken piece of equipment in the area."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7409": "east",
+      "7412": "west"
+    },
+    "timeto": {
+      "7409": 0.2,
+      "7412": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1203,
+      56,
+      1213,
+      66
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158026
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 991,
+    "title": [
+      "[Cavern Mouth]"
+    ],
+    "description": [
+      "A large, well-lit cavern extends back into the mountain face.  Wagonloads of freight move slowly out of the cavern, stopping at the precipice's edge to await daylight and the use of the freight pulley.  The pulley appears to be closed and locked for the night.  Several large bags of salt are piled near the freight pulley.  The footing is icy, and the dwarves moving the wagons wear heavy-soled boots to provide better traction."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Zhindel's Post",
+    "wayto": {
+      "990": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nempty_hands\nmove 'climb trail'\nwaitrt?",
+      "992": "go mouth"
+    },
+    "timeto": {
+      "990": 10.0,
+      "992": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      1280,
+      710,
+      1288,
+      718
+    ],
+    "tags": [
+      "angelica root",
+      "ironfern root",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "snowberries",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13003019
+    ]
+  }
+}

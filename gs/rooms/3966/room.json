@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3966,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "The openings of small pipes are visible through the muck on the walls.  To judge from the smell, they used to deliver raw sewage into this main tunnel.  The tunnel continues to descend, as the darkness and humidity seem to close in around you."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "3937": ";e move 'east' while checkpaths('east') and (checkpaths.length <= 2); move 'west' while checkpaths('west') and (checkpaths.length != 8)"
+    },
+    "timeto": {
+      "3937": 1.6
+    }
+  }
+}

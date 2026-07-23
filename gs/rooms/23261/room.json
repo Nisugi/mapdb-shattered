@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23261,
+    "title": [
+      "[Clovertooth, Upper Gallery]"
+    ],
+    "description": [
+      "The western quadrant of the hall's upper gallery is dominated by a pair of Ossian pine doors with a quintet of silver stars above them.  Curving to follow the walkway, a blue wool runner with silver edges proceeds before the chamber.  Nooks along the walls hold snowflakes of azure glass, each resplendent and unique."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8961": "go arch",
+      "23258": "southeast",
+      "23260": "northeast",
+      "23262": "go doors"
+    },
+    "timeto": {
+      "8961": 0.2,
+      "23258": 0.2,
+      "23260": 0.2,
+      "23262": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      394,
+      986,
+      480,
+      1074
+    ],
+    "uid": [
+      4043046
+    ]
+  }
+}

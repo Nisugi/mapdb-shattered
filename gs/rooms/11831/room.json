@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11831,
+    "title": [
+      "[Old Ta'Faendryl, River Bend]"
+    ],
+    "description": [
+      "A huge pile of refuse, broken stone and rotting vegetation blocks the road to the east and spills down along the edge of the river.  A strong, musty odor of decay rises from the jumbled pile."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11830": "west"
+    },
+    "timeto": {
+      "11830": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      649,
+      812,
+      659,
+      822
+    ],
+    "tags": [
+      "some talneo root"
+    ],
+    "uid": [
+      17004022
+    ]
+  }
+}

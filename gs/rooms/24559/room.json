@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24559,
+    "title": [
+      "[Timor's Storage, Hallway]"
+    ],
+    "description": [
+      "You are in a dimly lit hallway.  The torches on the walls flicker and fade casting all manner of shadows about the hallway."
+    ],
+    "paths": [
+      "Obvious exits: west, down"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "24560": "go opening",
+      "24557": "down",
+      "24561": "west"
+    },
+    "timeto": {
+      "24560": 0.2,
+      "24557": 0.2,
+      "24561": 0.2
+    },
+    "uid": [
+      5001020
+    ]
+  }
+}

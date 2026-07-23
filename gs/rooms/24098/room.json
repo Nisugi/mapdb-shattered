@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 24098,
+    "title": [
+      "[Isle of Ornath, Agora Promenade]"
+    ],
+    "description": [
+      "Travertine pavers weave through the bright green creeping thyme, their smooth faces glistening in the moonlight like tiny ponds in a mossy plain.  Window-dotted storefronts are evenly spaced along the western edge of the promenade, their open windows spilling inviting light into the night.  Topped with glowing frosted globes, immensely tall poles decorated with flapping pennants are spaced at even intervals between the eastern guardrails."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24097": "southwest",
+      "24099": "northeast",
+      "24120": "go stained door",
+      "24122": "go cathedral-top door"
+    },
+    "timeto": {
+      "24097": 0.2,
+      "24099": 0.2,
+      "24120": 0.2,
+      "24122": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1077,
+      1379,
+      1106,
+      1405
+    ],
+    "uid": [
+      7110313
+    ]
+  }
+}

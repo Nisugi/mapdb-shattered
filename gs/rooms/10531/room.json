@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 10531,
+    "title": [
+      "[The Toadwort, Blackened Morass]"
+    ],
+    "description": [
+      "Mutated and wilted swamp buttercups droop listlessly above shallow water.  Fallen leaves and cypress needles litter the ground, almost unnoticed under the dim light of the moon.  A large hole rests near the flared base of a tree that has been split straight down its middle.  At the entrance of the hole, the shredded remains of what may have once been a cloak are visible.",
+      "Fallen leaves and cypress needles are noticeable at the bottom of the shallow water.  Mutated and wilted swamp buttercups droop listlessly above the water.  Their distorted waxy leaves, which should be a vibrant yellow, are a dull ruddy shade of brown and are splattered with bluish-green mold.  A large hole rests near the flared base of a tree that has been split straight down its middle.  At the entrance of the hole, the shredded remains of what may have once been a cloak are visible."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Toadwort",
+    "wayto": {
+      "10507": "go log",
+      "10532": "down"
+    },
+    "timeto": {
+      "10507": 0.2,
+      "10532": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      298,
+      1458,
+      309,
+      1468
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "lady slipper blossom",
+      "mistweed",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some haphip root",
+      "some wingstem root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom",
+      "wood violet"
+    ],
+    "uid": [
+      14007033
+    ]
+  }
+}

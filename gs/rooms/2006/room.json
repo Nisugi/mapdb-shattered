@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 2006,
+    "title": [
+      "[Greymist Wood, The Shroud]"
+    ],
+    "description": [
+      "Cold fog rolling in off the sea and the hot mist of the volcano mingle together so thickly, one can barely see more than a few yards.  At times the murky curtain gathers so tightly it obscures all the surroundings."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south"
+    ],
+    "location": "Greymist Woods",
+    "wayto": {
+      "2003": "south",
+      "2004": "southeast",
+      "2007": "north",
+      "2021": "east"
+    },
+    "timeto": {
+      "2003": 0.2,
+      "2004": 0.2,
+      "2007": 0.2,
+      "2021": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      257,
+      289,
+      267,
+      299
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "pink heliconia",
+      "red heliconia",
+      "some brostheras grass",
+      "some pothinir grass",
+      "some woth flower",
+      "stick",
+      "white passionflower",
+      "wild gooseberry",
+      "yellow heliconia",
+      "yellow passionflower"
+    ],
+    "uid": [
+      3021008
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "room": {
+    "id": 9243,
+    "title": [
+      "[Northern Caravansary, Interior]"
+    ],
+    "description": [
+      "Just south of here lies the caravansary green, an oasis of grass amidst the dust of the beast pens and the caravaners' tents.  Beyond it to the south stands a row of merchant wagons in the shadow of the stockade's southern wall."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, south, west"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "1295": "northeast",
+      "9244": "west",
+      "9245": "go pens",
+      "9255": "east",
+      "9256": "south"
+    },
+    "timeto": {
+      "1295": 0.2,
+      "9244": 0.2,
+      "9245": 0.2,
+      "9255": 0.2,
+      "9256": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      114,
+      249,
+      124,
+      259
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746002
+    ]
+  }
+}

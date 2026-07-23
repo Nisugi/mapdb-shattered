@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 12064,
+    "title": [
+      "[Lake, North Shore]"
+    ],
+    "description": [
+      "The water of the lake rises up above a series of stone steps leading no where.  Shards of pottery litter the rocky bank, but little remains of the homes that must have once lined the damp shore.  Perhaps this side of the river housed less opulent dwellings of brick and clay, more vulnerable to the effects of time than the granite structures in other areas of the city."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, west, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12062": "northwest",
+      "12063": "north",
+      "12065": "west",
+      "12066": "northeast"
+    },
+    "timeto": {
+      "12062": 0.2,
+      "12063": 0.2,
+      "12065": 0.2,
+      "12066": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      617,
+      280,
+      627,
+      290
+    ],
+    "tags": [
+      "bright red cranberry",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some calamia fruit",
+      "some talneo root",
+      "wood violet"
+    ],
+    "uid": [
+      17004085
+    ]
+  }
+}

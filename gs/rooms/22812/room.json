@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22812,
+    "title": [
+      "[Iceblossom Glade]"
+    ],
+    "description": [
+      "A ring of fragrant, snow-covered cedars holds the rest of the woods at bay, forming a large glade with a path leading deep into the southerly woods.  Iceblossoms, vibrant winterberries, and bright yellow aconite brighten the area, and snow blankets a merry-go-round in the middle of the glade.  A few buildings can be reached through neatly cleared paths in the snow."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22811": "west",
+      "22813": "east",
+      "23514": "go vine-twisted minaret",
+      "23552": "go sturdy shack"
+    },
+    "timeto": {
+      "22811": 0.2,
+      "22813": 0.2,
+      "23514": 0.2,
+      "23552": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1205,
+      243,
+      1228,
+      265
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083084
+    ]
+  }
+}

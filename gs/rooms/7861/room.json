@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 7861,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "A mournful whistle fills your ears, issuing from a narrow hole in the glacier.  The wind passes over the breach, coaxing the hollow wail into the air.  A totem stands on either side of the hole, silent guardians amidst the wind's song."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "7859": "south",
+      "7860": "southwest",
+      "7862": "go hole"
+    },
+    "timeto": {
+      "7859": 0.2,
+      "7860": 0.2,
+      "7862": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1041,
+      686,
+      1051,
+      696
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153030
+    ]
+  }
+}

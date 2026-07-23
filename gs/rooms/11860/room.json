@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 11860,
+    "title": [
+      "[Old Ta'Faendryl, The Palestra]"
+    ],
+    "description": [
+      "A slender Elven male crouches atop the pedestal resting in the northeast corner of the field.  Long, slender daggers rest in each of his hands, the blade of one held back and the other held forward as if poised to strike at enemies both in front and behind."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11859": "south",
+      "11861": "north",
+      "11863": "southwest"
+    },
+    "timeto": {
+      "11859": 0.2,
+      "11861": 0.2,
+      "11863": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1173,
+      557,
+      1183,
+      567
+    ],
+    "tags": [
+      "some ambrominas leaf",
+      "spearmint leaf",
+      "sprig of columbine"
+    ],
+    "uid": [
+      17004185
+    ]
+  }
+}

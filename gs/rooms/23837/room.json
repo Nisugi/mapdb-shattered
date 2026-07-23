@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23837,
+    "title": [
+      "[Crawling Shore, Hut]"
+    ],
+    "description": [
+      "Snow swathes the wood plank floor of the hut, strewn with bits of grass thatching from a ragged hole in the roofing.  A bed that is scarcely more than a wool-stuffed mattress on the ground lies half-buried under the snow, spotted with the unsavory darkness of mold.  Oddly undisturbed, a carved whalebone figurine sits atop the hearth of a fireplace in the eastern wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Crawling Shore",
+    "wayto": {
+      "23836": "out"
+    },
+    "timeto": {
+      "23836": 0.2
+    },
+    "image": "imt-Road_to_Moonsedge-1668377644.png",
+    "image_coords": [
+      305,
+      431,
+      360,
+      477
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2022-11"
+    ],
+    "uid": [
+      4576152
+    ]
+  }
+}

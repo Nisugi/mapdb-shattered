@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21497,
+    "title": [
+      "[The Sea Hag's Roost, Landing]"
+    ],
+    "description": [
+      "A large brass sea hag figurine, handsomely tarnished by time and the ocean air, sits atop the banister as if to greet guests on their way to their rooms.  A smattering of sand has collected between the planks of this landing's otherwise tidy bare wood floors.  Clinking tankards, merry voices, and other muffled sounds of life drift in from downstairs."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21494": "go staircase",
+      "21783": "go red-trimmed door",
+      "21784": "go green-trimmed door",
+      "21785": "north"
+    },
+    "timeto": {
+      "21494": 0.2,
+      "21783": 0.2,
+      "21784": 0.2,
+      "21785": 0.2
+    },
+    "uid": [
+      7118312
+    ]
+  }
+}

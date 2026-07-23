@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 15986,
+    "title": [
+      "[Coastal Cliffs, Ledges]"
+    ],
+    "description": [
+      "The wide ledge ends in a steep cliff that drops off into a desolate vista of uninhabitable rocky shore stretching off to the west.  A path winds down to the shore to the north, and a set of narrow stone steps has been carved into the rock, providing a precarious ascent to an outcropping of rock above."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "15985": "east",
+      "15987": "down"
+    },
+    "timeto": {
+      "15985": 0.2,
+      "15987": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      154,
+      290,
+      172,
+      308
+    ],
+    "uid": [
+      700408
+    ]
+  }
+}

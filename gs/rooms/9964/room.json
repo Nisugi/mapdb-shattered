@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 9964,
+    "title": [
+      "[Orcswold, Village Camp]"
+    ],
+    "description": [
+      "Rough wooden drying racks are arranged around the perimeters of the clearing, spread with animal hides in various states of tanning, and the stench that rises from the dilapidated hut near the racks hangs like a foul mist in the air.  Scraps of fur and half-dried flesh litter the ground amid tufts of scrawny weeds.",
+      "Rough wooden drying racks are arranged around the perimeters of the clearing, spread with animal hides in various states of tanning, and the stench that rises from the dilapidated hut near the racks hangs like a foul mist in the night air.  Scraps of fur and half-dried flesh litter the ground amid tufts of scrawny weeds."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9963": "west",
+      "9965": "south",
+      "9966": "southwest",
+      "9982": "go hut"
+    },
+    "timeto": {
+      "9963": 0.2,
+      "9965": 0.2,
+      "9966": 0.2,
+      "9982": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      919,
+      833,
+      927,
+      841
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cactacae spine",
+      "elderberries",
+      "golden buttercup",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "murkweed",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some wingstem root",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13034307
+    ]
+  }
+}

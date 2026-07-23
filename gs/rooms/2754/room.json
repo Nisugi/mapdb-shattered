@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 2754,
+    "title": [
+      "[Arctic Tundra]"
+    ],
+    "description": [
+      "Whirling snowstorms continue to blast mercilessly, making it difficult to see clearly.  A faint path heading east is barely discernable in the waist deep snow.  The snow fields appear to thin out to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2753": "east",
+      "2755": "southwest"
+    },
+    "timeto": {
+      "2753": 0.2,
+      "2755": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      664,
+      903,
+      674,
+      913
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "some red lichen",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4563052
+    ]
+  }
+}

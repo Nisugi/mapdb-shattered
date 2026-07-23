@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19694,
+    "title": [
+      "[Burga Hall, Game Room]"
+    ],
+    "description": [
+      "Lit by a single candle that rests atop each of several tables, the room is dim and wreathed in a thin veil of smoke that obscures the darkened corners.  A plush forest green rug covers the hardwood floor and muffles the sounds of footfalls.  Scattered atop the rug are a few black velvet settees, each one paired with a carved cherry oak end table.  The only break in the dark, matte gold paint of the walls is a rounded black oak archway that affords a glimpse of the tavern."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "19693": "go archway"
+    },
+    "timeto": {
+      "19693": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      86,
+      1726,
+      214,
+      1780
+    ],
+    "uid": [
+      4002019
+    ]
+  }
+}

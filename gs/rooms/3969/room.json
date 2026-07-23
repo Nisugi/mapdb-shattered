@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3969,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "It appears that some of the ceiling has fallen, partially damming up the noxious liquid that could only be called water by a distant stretch of the imagination.  You shudder, as you realize that in order to pass, you are going to have to wade, for at least a few feet."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "3968": "east"
+    },
+    "timeto": {
+      "3968": 0.2
+    }
+  }
+}

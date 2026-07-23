@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 10040,
+    "title": [
+      "[Black Moor, Old Barrow Road]"
+    ],
+    "description": [
+      "A crude grey limestone arch stands before the entrance to the ancient barrow, leading north into a narrow passage of free-standing slabs of weatherworn stone.  The chill wind blows strong here, its stream directed by the looming form of the barrow mound, and swirls of mist and dead black leaves dance across the dark road."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "10039": "south",
+      "10041": "east",
+      "10049": "go arch"
+    },
+    "timeto": {
+      "10039": 0.2,
+      "10041": 0.2,
+      "10049": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1348,
+      383,
+      1358,
+      393
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "greater moor wight",
+      "ironfern root",
+      "small wild rose",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13036412
+    ]
+  }
+}

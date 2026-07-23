@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22643,
+    "title": [
+      "[Carrack, Mess Hall]"
+    ],
+    "description": [
+      "Lanterns sway above a wooden table which runs the length of the hall, a wooden bench on either side providing ample seating for the ship's crew.  Stacked in one corner, casks of hard cider, ale, and other assorted potations are on tap.  A scruffy dog lies sleeping beneath the table, a chewed bone tucked securely under one paw."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22640": "west"
+    },
+    "timeto": {
+      "22640": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      396,
+      638,
+      410,
+      654
+    ],
+    "uid": [
+      -7117035
+    ]
+  }
+}

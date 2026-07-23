@@ -1,0 +1,82 @@
+{
+  "room": {
+    "id": 422,
+    "title": [
+      "[Lower Dragonsclaw, Forest]"
+    ],
+    "description": [
+      "You come across a burnt-out fire pit, evidence that others have travelled through this deep forest.  The charred remains of a large log hold no lingering warmth, but do provide a certain security with their assurance that others have passed the night here safely."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "421": "north",
+      "429": "south"
+    },
+    "timeto": {
+      "421": 0.2,
+      "429": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      550,
+      468,
+      560,
+      478
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:coyote",
+      "creature:kobold",
+      "creature:rolton",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of pinenuts",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      9036
+    ]
+  }
+}

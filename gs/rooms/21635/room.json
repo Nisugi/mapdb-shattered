@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21635,
+    "title": [
+      "[Muddy Village, Pathway]"
+    ],
+    "description": [
+      "Hoof prints, paw prints, and the barefoot prints of bi-pedal humanoids crisscross the boggy ground of this juncture.  Suspended from overhanging tree limbs, circular bone and bead talismans swing side-to-side with the occasional gusts of wind.  A few narrow beams of moonlight pierce the overhead canopy to illuminate the soggy ground."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest, west"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21634": "southwest",
+      "21636": "west",
+      "21646": "north"
+    },
+    "timeto": {
+      "21634": 0.2,
+      "21636": 0.2,
+      "21646": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      823,
+      186,
+      836,
+      198
+    ],
+    "uid": [
+      7128003
+    ]
+  }
+}

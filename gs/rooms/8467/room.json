@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 8467,
+    "title": [
+      "[Twisted Trail]"
+    ],
+    "description": [
+      "The trail skirts around the edge of the mountain.  The grey-black rocks are marked by scratches, which are too regular to be from animals or the elements.  The clouds seem particularly ominous here, and each rumble of thunder sounds threateningly close."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Temple of Love",
+    "wayto": {
+      "8466": "northeast",
+      "8468": "northwest"
+    },
+    "timeto": {
+      "8466": 0.2,
+      "8468": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      333,
+      985,
+      343,
+      995
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:wolfshade",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some tree bark",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      2155008
+    ]
+  }
+}

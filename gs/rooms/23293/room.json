@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23293,
+    "title": [
+      "[Mistydeep, Upper Reaches]"
+    ],
+    "description": [
+      "The water here is a pleasant dichotomy of quiet stillness and swirling agitation as a row of rocks dams the majority of the river's flow.  A few surging rivulets manage to break free, streaming in to fill this kidney-shaped depression.  A stone shelf beneath the rocky barrier allows those who perch there to experience leisurely water-massages."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23290": "swim northeast",
+      "23294": "swim east",
+      "23295": "swim southeast"
+    },
+    "timeto": {
+      "23290": 0.2,
+      "23294": 0.2,
+      "23295": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1043,
+      611,
+      1061,
+      631
+    ],
+    "uid": [
+      14117005
+    ]
+  }
+}

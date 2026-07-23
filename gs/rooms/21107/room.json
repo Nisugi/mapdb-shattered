@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21107,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "Piles of rocks and branches form makeshift barricades on either side of the road, their surfaces covered in layers of ash and dust.  Deeply grooved claw marks gouge a number of stones, the size matching several skeletal frames peeking out from behind the walls."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21106": "south",
+      "21108": "east"
+    },
+    "timeto": {
+      "21106": 0.2,
+      "21108": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      142,
+      835,
+      154,
+      848
+    ]
+  }
+}

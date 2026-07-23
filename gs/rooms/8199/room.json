@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 8199,
+    "title": [
+      "[Sea Caverns, Sleeping Quarters]"
+    ],
+    "description": [
+      "The walls of this chamber are lined with piles of filthy rags.  A banged-up wooden rack against the eastern wall holds various sorts of weapons, none in very good shape.  Scraps of leather, metal and various shiny objects are strewn about the floor."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8198": "south",
+      "8200": "east"
+    },
+    "timeto": {
+      "8198": 0.2,
+      "8200": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      526,
+      69,
+      536,
+      79
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391006
+    ]
+  }
+}

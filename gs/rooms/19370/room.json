@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19370,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "The bleakness of the shrub-covered landscape is accentuated by a large pile of debris heaped to the side of the pathway.  A brutish-looking, large, mangy dog is chained beside the pile, though the need for guarding such refuse seems largely unwarranted."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19369": "northwest",
+      "19371": "go tent",
+      "19372": "southeast"
+    },
+    "timeto": {
+      "19369": 0.2,
+      "19371": 0.2,
+      "19372": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      871,
+      191,
+      909,
+      227
+    ]
+  }
+}

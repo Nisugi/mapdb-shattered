@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 13429,
+    "title": [
+      "[Veythorne Manor, Lake]"
+    ],
+    "description": [
+      "The long reeds rustle and whisper with every passing breeze, and the ripples upon the water echo with the same soft resonance.  Sunlight glints like faceted jewels upon the surface of the water, and a small ivory-hued dock is directly to the southwest.",
+      "The long reeds rustle and whisper with every passing breeze, and the ripples upon the water echo with the same soft resonance.  Starlight glints like faceted sapphires upon the surface of the water, and a small ivory-hued dock is directly to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13404": ";e while Room.current.id == 13429; fput 'row south'; waitrt?; end"
+    },
+    "timeto": {
+      "13404": 10.0
+    },
+    "uid": [
+      13111051
+    ]
+  }
+}

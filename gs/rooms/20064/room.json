@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20064,
+    "title": [
+      "[Monsoon Jungle, Foothills]"
+    ],
+    "description": [
+      "Jagged piles of rock dot the ground in unintentional imitation of the mountain rising to the south. The ground hardens a bit as it slopes toward the peak above, losing some of the damp quality so characteristic of the rainforest environment."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20061": "northwest",
+      "20062": "west"
+    },
+    "timeto": {
+      "20061": 0.2,
+      "20062": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1301,
+      762,
+      1320,
+      781
+    ]
+  }
+}

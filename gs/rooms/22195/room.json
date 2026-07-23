@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22195,
+    "title": [
+      "[Widow's Beach, Stone Platform]"
+    ],
+    "description": [
+      "A raised stone platform carved into a circle bridges the final expanse between sandbar and atoll to the north.  The water churns maliciously about the platform, breaking across the basalt sides to form white-capped waves that froth back and forth before eventually calming.  A deep rumbling can be heard in the distance, with no source in sight."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22191": "south",
+      "22194": "west",
+      "22197": "north"
+    },
+    "timeto": {
+      "22191": 0.2,
+      "22194": 0.2,
+      "22197": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      293,
+      437,
+      321,
+      464
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138011
+    ]
+  }
+}

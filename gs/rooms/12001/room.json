@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 12001,
+    "title": [
+      "[Aqueduct]"
+    ],
+    "description": [
+      "A metal grate bars exit from the tunnel to the east, leaving the only means of egress to the west.  The grate is firmly set in the surrounding rock, as if someone had managed to open the rock up, slide the grate in on all sides, and then close the rock again.  On the other side of the grate, the river moves slowly past, and the height of the river allows a foot of water or so to filter into the aqueduct.  The water in the aqueduct simply pools, though, without movement or current of any kind."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12000": "west"
+    },
+    "timeto": {
+      "12000": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      388,
+      214,
+      398,
+      224
+    ],
+    "tags": [
+      "some wingstem root"
+    ],
+    "uid": [
+      17003206
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21498,
+    "title": [
+      "[Kraken's Fall, Mantle's Landing]"
+    ],
+    "description": [
+      "Encased by a small railing, the curving road affords an unobstructed view of the sea and sky.  Rough stone stairs descend to the local beach, their smooth faces carved right into the bedrock of the cliff-face and flanked by a looped rope railing anchored with driftwood.  Stained glass-paned lanterns flicker with green and blue lights upon their wrought iron pedestals as they create circles of illumination on an elegantly appointed bar."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21493": "northeast",
+      "21499": "go bar",
+      "21502": "go stairs",
+      "21506": "east"
+    },
+    "timeto": {
+      "21493": 0.2,
+      "21499": 0.2,
+      "21502": 0.2,
+      "21506": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      76,
+      308,
+      88,
+      321
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118207
+    ]
+  }
+}

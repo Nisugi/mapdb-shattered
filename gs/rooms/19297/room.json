@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19297,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "A string of brightly colored lanterns are strung between two gnarled two gnarled slash pines.  Lit from within by flickering candles, they add a splash of color and a soft glow to an otherwise drab area of scrub trees and dying grasses.  A shaky table has been set up on the grass, topped with a pyramid of murky white glass milk bottles.  Nearby, a pile of brick-colored balls rests on the ground, and a mustachioed huckster paces back and forth between the table and the pile of balls."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19295": "southeast",
+      "19298": "northwest"
+    },
+    "timeto": {
+      "19295": 0.2,
+      "19298": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      798,
+      263,
+      835,
+      299
+    ]
+  }
+}

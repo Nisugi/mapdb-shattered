@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24444,
+    "title": [
+      "[Giant's Ridge, Trailhead]"
+    ],
+    "description": [
+      "Boot treads of recent travelers form intricate criss-crossed designs across the muddy pathway in a dizzying array.  Groups of voices can barely be heard beneath the sound of the driving rain, but the inability to locate their source preserves the mystery.  Carved from petrified tree bark, a large composition sits just off the trail and is turned slightly torward the north."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24445": "southwest",
+      "24443": "northeast"
+    },
+    "timeto": {
+      "24445": 0.2,
+      "24443": 0.2
+    },
+    "uid": [
+      13150210
+    ]
+  }
+}

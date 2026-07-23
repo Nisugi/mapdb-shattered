@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14847,
+    "title": [
+      "[A Peaceful Garden]"
+    ],
+    "description": [
+      "An ancient apple tree grows from the soft ground here, its gnarled boughs covered with dozens of tiny white flowers.  The sound of singing birds fills the air along with the fountain's murmur, and the scent of flowers is almost overwhelming."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14846": "west",
+      "14848": "east"
+    },
+    "timeto": {
+      "14846": 0.2,
+      "14848": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      579,
+      520,
+      603,
+      543
+    ],
+    "tags": [
+      "small apple"
+    ],
+    "uid": [
+      101013
+    ]
+  }
+}

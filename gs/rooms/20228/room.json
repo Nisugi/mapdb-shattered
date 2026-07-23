@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20228,
+    "title": [
+      "[New Look, Hair Adornment]"
+    ],
+    "description": [
+      "In this shaded walkway between the three tents is a round iron table supporting a jar of brushes and a few pots of dye.  A cedar box full of bone hairpins and narrow strips of leather has been left right on the ground, in danger of being kicked over by a clumsy foot."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20222": "south",
+      "20229": "east",
+      "20230": "north"
+    },
+    "timeto": {
+      "20222": 0.2,
+      "20229": 0.2,
+      "20230": 0.2
+    },
+    "uid": [
+      9006424
+    ]
+  }
+}

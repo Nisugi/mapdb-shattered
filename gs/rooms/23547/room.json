@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23547,
+    "title": [
+      "[Armaments, Second Floor]"
+    ],
+    "description": [
+      "Arrow-slit windows allow the twilight colors of the sky to paint the southern stones in shades of amber, violet, and cerulean, while a large cobblestone fireplace brands the room in orange, red, and yellow hues.  Despite the warmth of the fire, the air is still damp and laced with a pervading chill.  Positioned between the spiraling stairs and a copper and oak ladder, several armaments are arranged upon statuesque stands, each depicting warriors in combat poses."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23546": "go stairs",
+      "23548": "go ladder"
+    },
+    "timeto": {
+      "23546": 0.2,
+      "23548": 0.2
+    },
+    "tags": [
+      "dark cyan mistbloom",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "tangerine mushroom"
+    ],
+    "uid": [
+      8084722
+    ]
+  }
+}

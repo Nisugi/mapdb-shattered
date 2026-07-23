@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 11023,
+    "title": [
+      "[South River Road]"
+    ],
+    "description": [
+      "You can see some of the town inhabitants sitting in the moonlight on the opposite bank of the river.  In fact, the whole town looks to be a very restful and relaxed place.  Local businesses and shops line the roads that you can see in town, displaying their goods for all to see.",
+      "You can see some of the town inhabitants sunning themselves on the opposite bank of the river.  In fact, the whole town looks to be a very restful and relaxed place.  Local businesses and shops line the roads that you can see in town, displaying their goods for all to see."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "11006": "west",
+      "11024": "northeast",
+      "16143": "go entrance"
+    },
+    "timeto": {
+      "11006": 0.2,
+      "11024": 0.2,
+      "16143": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2374,
+      1643,
+      2397,
+      1666
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "banana leaf",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "creature:blood eagle",
+      "creature:rolton",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some talneo root",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2104012
+    ]
+  }
+}

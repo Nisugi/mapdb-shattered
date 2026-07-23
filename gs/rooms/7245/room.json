@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7245,
+    "title": [
+      "[Graveyard, Tunnel]"
+    ],
+    "description": [
+      "Stone gives way to dirt walls, shored up by several stripped treetrunks.  A short, crude stairway of fir timber leads up to a hole in the earth ceiling."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7244": "go pile",
+      "7305": "southwest",
+      "7306": "go hole"
+    },
+    "timeto": {
+      "7244": 0.2,
+      "7305": 0.2,
+      "7306": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      621,
+      412,
+      631,
+      422
+    ],
+    "tags": [
+      "cave moss",
+      "creature:arch wight",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18065
+    ]
+  }
+}

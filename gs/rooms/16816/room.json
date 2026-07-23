@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 16816,
+    "title": [
+      "[Cavernhold, Long Passage]"
+    ],
+    "description": [
+      "A faint light comes from what seems to be a room to the south.  The two passages that lead to the north, however, are dimly lit by the glowing fungus."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "16810": "northeast",
+      "17096": "northwest",
+      "17097": "south"
+    },
+    "timeto": {
+      "16810": 0.2,
+      "17096": 0.2,
+      "17097": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      579,
+      837,
+      592,
+      849
+    ]
+  }
+}

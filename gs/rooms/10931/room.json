@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 10931,
+    "title": [
+      "[Khan'Kel Bazaar, Ghaza Court]"
+    ],
+    "description": [
+      "Palm trees ring a small court, dividing the houses with their luxurious fronds.  The homes are spaced more generously, some boasting attractive awnings and small patio gardens.  Residents hurry past occasionally, their arms laden with wrapped parcels, large bunches of fresh flowers and baskets full with freshly baked bread."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10930": "south"
+    },
+    "timeto": {
+      "10930": 0.2
+    },
+    "image": "ti-rr-homes-1264234799.png",
+    "image_coords": [
+      235,
+      1280,
+      255,
+      1300
+    ],
+    "uid": [
+      706270
+    ]
+  }
+}

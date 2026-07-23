@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4060,
+    "title": [
+      "[Shanty Town, Boatyard Alley]"
+    ],
+    "description": [
+      "A narrow crack in the boatyard fence between two shacks provides a view of a scenic storage yard full of salvaged boats and other jetsam and assorted trash.  Someone has stacked a pile of rusted and barnacle-encrusted junk dredged up from the river by the side of the road."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4059": "northeast",
+      "4061": "south"
+    },
+    "timeto": {
+      "4059": 0.2,
+      "4061": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      544,
+      428,
+      562,
+      446
+    ],
+    "uid": [
+      702302
+    ]
+  }
+}

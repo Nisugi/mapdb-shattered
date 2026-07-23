@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24398,
+    "title": [
+      "[Rocky Trail]"
+    ],
+    "description": [
+      "A sharp rise in temperature is welcome as the trail continues to hug the rock for a few paces, then curves again to head north.  The trees begin to thin, and the incline rises steadily underfoot."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24396": "southeast",
+      "24399": "north"
+    },
+    "timeto": {
+      "24396": 0.2,
+      "24399": 0.2
+    },
+    "uid": [
+      13018045
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22853,
+    "title": [
+      "[Fate's Holding]"
+    ],
+    "description": [
+      "Thinning and yellowing as it becomes sparser, knee-high ryegrass surrounds the simple track that follows the curving incline.  Tall cairns, sun-bleached and covered in moss, dot the landscape in small, flattened clearings within the high grass, each marking where smaller trails descend from the barrow and lead to small homes clustered on the western incline.  Supported by angular rocks and wedged deeply into the ground, a spindled branch is imbedded into the track, its thin limbs covered in hemp-strung talismans."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22852": "southeast",
+      "22854": "northeast",
+      "23050": "go wooden cottage",
+      "23140": "go red cottage"
+    },
+    "timeto": {
+      "22852": 0.2,
+      "22854": 0.2,
+      "23050": 0.2,
+      "23140": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      398,
+      757,
+      419,
+      778
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083125
+    ]
+  }
+}

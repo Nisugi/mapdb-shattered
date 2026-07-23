@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21589,
+    "title": [
+      "[Kraken's Fall, Middle Arm Ave]"
+    ],
+    "description": [
+      "Large roasting pits and domed brick ovens encircle a round shack with a peaked thatch roof, the white smoke billowing from them fragrant with the scent of roasting meats and spices.  Smooth, loose stones are scattered about the cooking vessels to prevent fires, though here and there tufts of grass still manage to grow.  A sprawling coral-roofed villa is built against the very edges of the cobblestone avenue, its white face dimpled with shuttered windows."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21579": "west",
+      "21590": "go villa",
+      "21591": "go shack",
+      "21690": "east"
+    },
+    "timeto": {
+      "21579": 0.2,
+      "21590": 0.2,
+      "21591": 0.2,
+      "21690": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      669,
+      309,
+      684,
+      321
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118216
+    ]
+  }
+}

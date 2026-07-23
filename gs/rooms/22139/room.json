@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22139,
+    "title": [
+      "[Angargreft, Burrow]"
+    ],
+    "description": [
+      "A mostly untouched stretch of the once-grand hallway is free from infestation but for a few thick threads of silk clinging to the floor.  Beneath a tangle of copper inlay in the wall that resembles the dance of the aurora's wild light, a rounded pedestal rises out of the ground.  Sitting atop it, bathed in the faint luminescence of the chamber, is a crude golden chalice."
+    ],
+    "paths": [
+      "Obvious exits: north, south, southwest, west, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22119": "north",
+      "22134": "west",
+      "22135": "northwest",
+      "22136": "southwest",
+      "22138": "south"
+    },
+    "timeto": {
+      "22119": 0.2,
+      "22134": 0.2,
+      "22135": 0.2,
+      "22136": 0.2,
+      "22138": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      821,
+      268,
+      837,
+      282
+    ],
+    "uid": [
+      7503486
+    ]
+  }
+}

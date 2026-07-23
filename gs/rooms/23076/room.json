@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23076,
+    "title": [
+      "[Icewild Hall, Solarium]"
+    ],
+    "description": [
+      "A fine drift of snow freezes the flags underfoot, their stony faces rimed with frost.  High above, the glass panes of a silvery iron-framed dome are half broken and half missing.  Powder collects on the furniture below, including a table and desk, both of which are covered in heavy folds of concealing green velvet.  A glass globe, floating and lit up with a bluish light, hangs in the middle of the chamber.  A marble arch is set into one wall, and a gilded door into another."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23075": "go marble arch",
+      "23513": "go gilded door"
+    },
+    "timeto": {
+      "23075": 0.2,
+      "23513": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084247
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 13956,
+    "title": [
+      "[Curlew Brook, Shore]"
+    ],
+    "description": [
+      "A neatly raked path winds through stands of young willows and white birches that flank the wide Mistydeep River to the east and Avocet Creek, babbling down the last stretch of its narrow course.  The path divides around a lens-shaped pool, home to a school of brilliant orange and silver fish."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Curlew Brook neighborhood",
+    "wayto": {
+      "13928": "go footbridge",
+      "13957": "north"
+    },
+    "timeto": {
+      "13928": 0.2,
+      "13957": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      662,
+      718,
+      692,
+      744
+    ],
+    "tags": [
+      "twisted twig"
+    ],
+    "uid": [
+      7056101
+    ]
+  }
+}

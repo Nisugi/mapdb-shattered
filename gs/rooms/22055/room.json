@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22055,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Fallen stones from the ceiling form a jagged hill that nearly occludes the passage to the northeast.  The ground underfoot is tacky and dark with a fluid that reeks heavily of copper.  The air is thick with its bitter odor."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22054": "southeast",
+      "22056": "northeast"
+    },
+    "timeto": {
+      "22054": 0.2,
+      "22056": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      442,
+      397,
+      459,
+      412
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503461
+    ]
+  }
+}

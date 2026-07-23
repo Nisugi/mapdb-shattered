@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 13397,
+    "title": [
+      "[Veythorne Manor, Walkway]"
+    ],
+    "description": [
+      "The surrounding trees have been thinned out a bit, allowing one to glimpse the tops of Ta'Illistim's taller buildings over the high walls.  The faint sound of trickling water echoes throughout the area, while clusters of flamestalks and orchids flank the cobblestoned path, their dark hues contrasting with the occasional pale pansy."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13393": "south",
+      "13398": "northwest"
+    },
+    "timeto": {
+      "13393": 0.2,
+      "13398": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      329,
+      123,
+      345,
+      138
+    ],
+    "uid": [
+      13111008
+    ]
+  }
+}

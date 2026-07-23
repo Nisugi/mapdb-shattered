@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19454,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Narrowing to an ultra thin track of solid ground, the pathway meanders through wide pools of stagnant water.  Duckweed and bladderwort create a verdant border to each of ovoid bodies and rainbow mold stretches across the stale surfaces.  Clouds of gnats thicken the air, their tiny bodies clinging to everything in their path."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19453": "northeast",
+      "19455": "southwest"
+    },
+    "timeto": {
+      "19453": 0.2,
+      "19455": 0.2
+    }
+  }
+}

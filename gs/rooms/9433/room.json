@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 9433,
+    "title": [
+      "[Zul Logoth, Ametrine Tunnel]"
+    ],
+    "description": [
+      "A lone stalactite has been painted with swirls of deep amethyst and streaks of sunny yellow-gold.  Elaborate feats of dwarven masonry stand on display out in front of an expansive storefront.  Idle chatter between shopkeepers, patrons, and neighbors runs together with the heavy footsteps of passersby.  Growing in the shadowed nooks of the tunnel are small clumps of softly glowing blue-green moss."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the tunnels and caverns of Zul Logoth",
+    "wayto": {
+      "9432": "north",
+      "9434": "southeast"
+    },
+    "timeto": {
+      "9432": 0.2,
+      "9434": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      1106,
+      714,
+      1126,
+      734
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13006067
+    ]
+  }
+}

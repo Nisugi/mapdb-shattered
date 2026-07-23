@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 9405,
+    "title": [
+      "[Zul Logoth, Ruby Tunnel]"
+    ],
+    "description": [
+      "The tunnel ends, widening out just a little and forming a circle.  Depictions of urban dwellings reside on the northeast, southeast and southwest walls.  A steel grey townhouse occupies the northeast wall.  The window boxes with their brightly colored mushrooms look almost real.  On the southeast wall, the flat wooden slats of a blue row house frame long vertical windows.  Strangely, the back of a home fills the southwest wall."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the tunnels and caverns of Zul Logoth",
+    "wayto": {
+      "1008": "northwest"
+    },
+    "timeto": {
+      "1008": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      495,
+      670,
+      515,
+      690
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13006007
+    ]
+  }
+}

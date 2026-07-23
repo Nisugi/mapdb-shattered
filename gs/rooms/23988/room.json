@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 23988,
+    "title": [
+      "[Flotilla, Cobalt Passage]"
+    ],
+    "description": [
+      "The flotilla's main body ends here with a small pier jutting out to the north and a large crow's nest standing tall at the outermost edge of the deck.  Various caches of weaponry are lashed along the deck at strategic locations, and partially blocking the way west, thick hempen rope coils into stacks higher than the tallest giant."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23987": "west",
+      "23989": "north"
+    },
+    "timeto": {
+      "23987": 0.2,
+      "23989": 0.2
+    },
+    "uid": [
+      7134064
+    ]
+  }
+}

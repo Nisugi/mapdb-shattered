@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14838,
+    "title": [
+      "[Halcyon Hills, Avenue of Trees]"
+    ],
+    "description": [
+      "Rows of poplar trees line both sides of a wide lane, their tall, graceful forms standing like sentries.  The way curves gently from the north to the east, disappearing into the embrace of night's shadows.  Beyond the poplars, one can glimpse a moonlit hill to the northwest.",
+      "Rows of poplar trees line both sides of a wide lane, their tall, graceful forms standing like sentries.  The way curves gently from the north to the east, and thick beds of mossy flowers grow between the double ruts, busy with the floating colors of butterflies.  Beyond the poplars, one can glimpse rolling, wooded expanses and a hill to the northwest."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14837": "go trail",
+      "14851": "north"
+    },
+    "timeto": {
+      "14837": 0.2,
+      "14851": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      207,
+      441,
+      232,
+      467
+    ],
+    "uid": [
+      101022
+    ]
+  }
+}

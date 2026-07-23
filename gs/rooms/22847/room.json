@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22847,
+    "title": [
+      "[Innocent's End, The Zoophilist]"
+    ],
+    "description": [
+      "Colorful pavilions of silk and canvas line the grass-covered walkway, the greenery being slowly consumed by a variety of animals meandering by the otter-shaped fountain in the center of the neighborhood.  Wooden-framed easels are scattered amid the chaos of mammals, the canvases propped up next to several chalk-colored chairs."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22845": "northwest",
+      "22849": "southeast"
+    },
+    "timeto": {
+      "22845": 0.2,
+      "22849": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      995,
+      879,
+      1016,
+      900
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083119
+    ]
+  }
+}

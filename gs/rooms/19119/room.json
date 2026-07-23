@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19119,
+    "title": [
+      "[Albatross, Gambler's Rest]"
+    ],
+    "description": [
+      "Darkly paneled walls are adorned with silver dice and gold playing cards, while alabaster floors are visible beneath runners of plush, royal blue carpeting.  A cherrywood bar runs the length of the room, amply stocked with shelves of various alcoholic beverages and accouterments.  An open arch to the southwest leads to the prow of the riverboat, and a wrought iron spiral staircase climbs up to the next level."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19115": "go door",
+      "19120": "climb staircase",
+      "19122": "southwest",
+      "19123": "east"
+    },
+    "timeto": {
+      "19115": 0.2,
+      "19120": 0.2,
+      "19122": 0.2,
+      "19123": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      233,
+      413,
+      266,
+      447
+    ]
+  }
+}

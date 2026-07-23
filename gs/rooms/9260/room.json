@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 9260,
+    "title": [
+      "[Caravaners' Tents]"
+    ],
+    "description": [
+      "A fair-sized, faded red tent has been pitched between the herbalist's tent and the stockade's east wall, making it difficult to get past to the tents further south along the wall."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9259": "south",
+      "9261": "north",
+      "9284": "go tent"
+    },
+    "timeto": {
+      "9259": 0.2,
+      "9261": 0.2,
+      "9284": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      246,
+      382,
+      256,
+      392
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746025
+    ]
+  }
+}

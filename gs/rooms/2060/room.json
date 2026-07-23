@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 2060,
+    "title": [
+      "[Teras Isle, Old Road]"
+    ],
+    "description": [
+      "The road sinks into a morass to the south.  To the west rise low hills, growing larger to the north and the small peak south of the volcano.  The road to the north splits the grasslands into two armies, waving at each other in silent bravado."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2059": "north",
+      "2061": "south"
+    },
+    "timeto": {
+      "2059": 0.2,
+      "2061": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      598,
+      511,
+      608,
+      521
+    ],
+    "tags": [
+      "flathead mushroom",
+      "heath aster",
+      "small daisy",
+      "small rose",
+      "some sovyn clove",
+      "some wiregrass",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      3009010
+    ]
+  }
+}

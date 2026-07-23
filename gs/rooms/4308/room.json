@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 4308,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "This passage continues from north to south.  A narrow opening in the wall on the east side of the tunnel reveals a narrow, well-mined ore vein on the eastern wall."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4307": "south",
+      "4309": "north",
+      "8172": "east"
+    },
+    "timeto": {
+      "4307": 0.2,
+      "4309": 0.2,
+      "8172": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      753,
+      497,
+      763,
+      507
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24033
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22068,
+    "title": [
+      "[Fjallarhaart, Mead Hall]"
+    ],
+    "description": [
+      "The remains of a bar the height of a tall giantman bisect the cavernous hall.  Spattered with raven droppings, the bar is bared to the elements by the crumbling roof, and the aurora's ghostly glow plays over the hall's interior.  Sharply pungent, the tang of spilled mead fends off the odor of char, but it has left the floorboards tacky in places."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22069": "out"
+    },
+    "timeto": {
+      "22069": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      322,
+      718,
+      337,
+      732
+    ],
+    "uid": [
+      7503371
+    ]
+  }
+}

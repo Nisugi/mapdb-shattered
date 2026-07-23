@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19920,
+    "title": [
+      "[Sanctum of Scales, Courtyard]"
+    ],
+    "description": [
+      "A spire stretches into the sky above the pale compound, sandstone walls streaked with shallow grooves from the pelting of the wind-driven sand.  The tower's peak is barely visible from the courtyard in the black of night.  Muffled moans emanate from the long, high-ceilinged building at the tower's base, drifting through one fractured window and echoing across the courtyard in a cacophony of echoes.",
+      "A spire stretches into the sky above the pale compound, sandstone walls streaked with shallow grooves from the pelting of the wind-driven sand.  The tower's peak is barely visible from the courtyard, courtesy of the blinding sunlight.  Muffled moans emanate from the long, high-ceilinged building at the tower's base, drifting through one fractured window and echoing across the courtyard in a cacophony of echoes."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19919": "southeast",
+      "19921": "west",
+      "19925": "east"
+    },
+    "timeto": {
+      "19919": 0.2,
+      "19921": 0.2,
+      "19925": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      595,
+      217,
+      607,
+      231
+    ]
+  }
+}

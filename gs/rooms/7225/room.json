@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7225,
+    "title": [
+      "[Under Crypt, Tunnels]"
+    ],
+    "description": [
+      "The cold here is so bad that your fingers and toes are becoming numb.  You try to stomp some warmth back into your feet but the echoes you raise makes you worry as to who or what might be listening, so you grit your teeth against their chattering and continue on."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7221": "go tunnel",
+      "7226": "west"
+    },
+    "timeto": {
+      "7221": 0.2,
+      "7226": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      796,
+      407,
+      806,
+      417
+    ],
+    "tags": [
+      "cave moss",
+      "creature:arch wight",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some cave moss",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18203
+    ]
+  }
+}

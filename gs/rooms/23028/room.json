@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23028,
+    "title": [
+      "[Third Floor, East]"
+    ],
+    "description": [
+      "The emerald-colored walls peel across the scratch marks on either side of a pine-framed curving archway, the haphazard slashes continuing along the narrow wooden door blending into the lasimor framework of the enclosure.  Stone-hewn nests adorn the railings of the wrought iron staircase, the marble cradles filled with ivoried bones fused with dark cloisonne.  A spiral wrought iron ladder leans across a parchment-filled wall, the anatomical sketchings highlighted in vivid scarlet ink."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23022": "go archway",
+      "23023": "go door",
+      "23024": "go ladder",
+      "23025": "go staircase",
+      "23029": "west"
+    },
+    "timeto": {
+      "23022": 0.2,
+      "23023": 0.2,
+      "23024": 0.2,
+      "23025": 0.2,
+      "23029": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084040
+    ]
+  }
+}

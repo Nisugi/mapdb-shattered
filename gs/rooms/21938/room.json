@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21938,
+    "title": [
+      "[Ojandhaart, Riverwalk]"
+    ],
+    "description": [
+      "Smaller clusters of longhouses look out over the frigid waters of the Issenflow, which laps at the dark shores of the village.  Several serpent-headed boats are beached along the waterside, along with great oars made from spruce.  One close to the river is peppered with tiny arrows which, despite their small size, are buried deep into the wood of the hull."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21932": "go river",
+      "21981": "northeast"
+    },
+    "timeto": {
+      "21932": 0.2,
+      "21981": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1140,
+      1264,
+      1155,
+      1279
+    ],
+    "tags": [
+      "arctic moss",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503310
+    ]
+  }
+}

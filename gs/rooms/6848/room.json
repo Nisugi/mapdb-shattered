@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6848,
+    "title": [
+      "[Badlands, Hillock]"
+    ],
+    "description": [
+      "Atop a lonely hill sits a massive granite figure.  The great stone colossus sits astride the tumbled rocks of the mount like a king enthroned.  His reign has been a tragic one, and both feet, as well as his left arm, have long since crumbled away.  He sternly surveys the lands to the south, no doubt contemplating how to regain the lost glory of his dominion.",
+      "Atop a lonely hill sits a massive granite figure, his brow limned in moonlight.  The great stone colossus sits astride the tumbled rocks of the mount like a king enthroned.  His reign has been a tragic one, and both feet, as well as his left arm, have long since crumbled away.  He sternly surveys the lands to the south, no doubt contemplating how to regain the lost glory of his dominion."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "6847": "down",
+      "6849": "climb colossus"
+    },
+    "timeto": {
+      "6847": 0.2,
+      "6849": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1151,
+      453,
+      1161,
+      463
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "creature:hill troll",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some strigae cactus",
+      "strigae cactus",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root"
+    ],
+    "uid": [
+      374013
+    ]
+  }
+}

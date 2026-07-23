@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 3202,
+    "title": [
+      "[Snowflake Vale, Forest]"
+    ],
+    "description": [
+      "A small clearing in the trees provides a welcome change from the closeness of the woods.  At the center of the clearing is a stack of dead wood, mixed with fresh pine boughs.  Small animal traps and broken bones are scattered beside the wood pile, as though discarded in a hurry."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3201": "west",
+      "3203": "north"
+    },
+    "timeto": {
+      "3201": 0.2,
+      "3203": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      174,
+      1232,
+      184,
+      1242
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some bolmara lichen",
+      "some pine needles",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4128025
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22145,
+    "title": [
+      "[Angargreft, Spirit Walk]"
+    ],
+    "description": [
+      "Part of the ceiling has collapsed into the hallway.  A fallen monolith, almost as wide as the corridor, supports what remains of the structure's integrity.  The monolith is scored with many claw marks that look to have pierced its hard stone with terrifying ease."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22144": "south",
+      "22146": "northeast"
+    },
+    "timeto": {
+      "22144": 0.2,
+      "22146": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      740,
+      428,
+      755,
+      443
+    ],
+    "uid": [
+      7503426
+    ]
+  }
+}

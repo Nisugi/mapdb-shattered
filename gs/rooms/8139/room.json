@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8139,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "The shadowy lava tunnel bends slightly before continuing into darkness.  The lower portion of the walls has been rubbed smooth, and a slight musky smell clings to the black surface."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8138": "west",
+      "8140": "southeast"
+    },
+    "timeto": {
+      "8138": 0.2,
+      "8140": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1411,
+      829,
+      1421,
+      839
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003012
+    ]
+  }
+}

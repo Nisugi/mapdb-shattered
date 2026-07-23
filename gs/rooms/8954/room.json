@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 8954,
+    "title": [
+      "[Spitfire Alley, Galleon Road]"
+    ],
+    "description": [
+      "Off to the southeast, a large peachbasket sits atop a tall staff, the pole topped with a flying Jolly Roger.  The landmark of the Crow's Nest Pub telling only part of the story of the rough and tumble origins of many of the burrow's inhabitants.  Drunken citizens totter towards their homes, mumbling to themselves in a crude attempt at singing."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3368": "west",
+      "8953": "northeast",
+      "8960": "south"
+    },
+    "timeto": {
+      "3368": 0.2,
+      "8953": 0.2,
+      "8960": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      892,
+      435,
+      912,
+      455
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      705206
+    ]
+  }
+}

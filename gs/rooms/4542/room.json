@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 4542,
+    "title": [
+      "[Dark Tunnel]"
+    ],
+    "description": [
+      "The ground before you is cluttered with rubble and huge clumps of clay and earth.  It appears that this section of the mine was once blocked off, perhaps the result of a cave in.  More recent tremors have doubtlessly cleared the way."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "4540": "east",
+      "4543": "west"
+    },
+    "timeto": {
+      "4540": 0.2,
+      "4543": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1223,
+      538,
+      1233,
+      548
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389019
+    ]
+  }
+}

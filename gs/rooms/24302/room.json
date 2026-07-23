@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24302,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Frayed ropes of rusty red-orange webbing cling to ridges in the scuffed stone and unfurl trailing filaments that flutter in the warm air.  Yellowish splatters discolor the steep slope of the tunnel floor, spreading into half-dried smears riddled with scraps of broken chitin and shreds of translucent, papery film in the descent to the southeast.  Further up the passage to the east, the faint gleam of reflected phosphorescence casts a blue sheen across the walls."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24297": "southeast",
+      "24306": "east"
+    },
+    "timeto": {
+      "24297": 0.2,
+      "24306": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1142,
+      565,
+      1171,
+      595
+    ],
+    "uid": [
+      13041114
+    ]
+  }
+}

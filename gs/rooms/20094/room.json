@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20094,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "The sound of running water can be heard nearby, but not seen.  A short distance away is an apparent pathway into the nearby forest of canopied trees with hanging vines and branches.  In one particular spot, the grass has been trampled away, as if for many years, animals have used this path to enter the forest."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20093": "go pathway",
+      "20116": "southwest"
+    },
+    "timeto": {
+      "20093": 0.2,
+      "20116": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      799,
+      1919,
+      819,
+      1939
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 5622,
+    "title": [
+      "[Vornavis, The Bog]"
+    ],
+    "description": [
+      "Cattails and tall grasses grow along the edge of the path here to either side.  Dragonflies buzz among the cattails, landing on stalks for a rest.  The blades of the tall grasses are sharp and cut at the unprotected skin of unwary travelers."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5621": "west",
+      "5623": "northeast"
+    },
+    "timeto": {
+      "5621": 0.2,
+      "5623": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      571,
+      503,
+      581,
+      513
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "luckbloom blossom",
+      "motherwort",
+      "murdroot",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "sunburst blossom",
+      "trollfear mushroom",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom",
+      "wolfsbane root"
+    ],
+    "uid": [
+      4212312
+    ]
+  }
+}

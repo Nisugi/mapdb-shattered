@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20746,
+    "title": [
+      "[Windfellow's Retreat, Bridge]"
+    ],
+    "description": [
+      "Visibility here is drastically curtailed by a near-opaque mist.  You can just make out the center rope beneath your feet as the ragged fibers of the handrails keep you on track.  The sound of breaking waves is stronger here, and a darkness looms ahead, though it's impossible to make out any details.  Becoming far clearer as it stretches towards the mainland, the rope bridge all but vanishes in the direction of the mist."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20745": "go bridge",
+      "20747": "go mist"
+    },
+    "timeto": {
+      "20745": 0.2,
+      "20747": 0.2
+    }
+  }
+}

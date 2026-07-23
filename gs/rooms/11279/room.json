@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11279,
+    "title": [
+      "[Zoo, Jadeback Cage]"
+    ],
+    "description": [
+      "This cage has a thick carpet of grass and a small stream running through it from the adjacent mountain goat cage.  The hollow carcass of a giant beetle lies near the stream, its carapace punctured by three score round holes, each a sixteenth of an inch in diameter."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11276": "out"
+    },
+    "timeto": {
+      "11276": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      669,
+      816,
+      679,
+      826
+    ],
+    "tags": [
+      "creature:crocodile",
+      "creature:monkey"
+    ],
+    "uid": [
+      377084
+    ]
+  }
+}

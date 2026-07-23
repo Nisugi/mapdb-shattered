@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23800,
+    "title": [
+      "[Frostmain Docks, Crawling Pier]"
+    ],
+    "description": [
+      "Barnacles, black and unlovely, cling thick to the pilings near the water line and hold there miraculously despite the constant pounding of the frothing main.  Bright blue crabs dwell amidst the tenacious life, skittering and crawling here and there.  They are like jewels against the tenebrous grey of the sun-battered wood."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23799": "south",
+      "23801": "north"
+    },
+    "timeto": {
+      "23799": 0.2,
+      "23801": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2008,
+      217,
+      2093,
+      296
+    ],
+    "uid": [
+      7133009
+    ]
+  }
+}

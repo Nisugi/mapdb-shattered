@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 7296,
+    "title": [
+      "[Slither Creek]"
+    ],
+    "description": [
+      "The soil beneath your feet is rockier here than to the southwest.  The slime clinging to the rocks and the creek bank complicates walking, causing the occasional slip and curse.  Above the babble of the water and your own clumsy splashing you can hear the whisper of wind through trees, speaking in a language you do not understand."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7281": "go bank",
+      "7295": "southwest",
+      "7297": "northeast"
+    },
+    "timeto": {
+      "7281": 0.2,
+      "7295": 0.2,
+      "7297": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      319,
+      152,
+      329,
+      162
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue water lily",
+      "creature:cobra",
+      "creature:death dirge",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some aloeas stem",
+      "stalk of cattail",
+      "strand of seaweed",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "white water lily",
+      "wild gooseberry",
+      "yellow water lily"
+    ],
+    "uid": [
+      2156024
+    ]
+  }
+}

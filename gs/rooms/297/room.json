@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 297,
+    "title": [
+      "[Town Square, South Alley]"
+    ],
+    "description": [
+      "This narrow alleyway passes crookedly between the old wood and stone walls of the surrounding buildings, providing a shaded byway from the busy road to the south to a small park nestled in a grassy niche to the north.  An occasional stray mutt sniffs around the foundations, searching for rats or morsels."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "288": "north",
+      "296": "south"
+    },
+    "timeto": {
+      "288": 0.2,
+      "296": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      197,
+      992,
+      234,
+      1028
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      7356
+    ]
+  }
+}

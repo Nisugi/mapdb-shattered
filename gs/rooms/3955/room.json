@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 3955,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "The tunnel slopes gently downward, and much of the floor is shattered and broken.  You could easily do without the slight movement of the air, as it only brings ever more appalling scents to your attention."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "3937": ";e move 'southwest' while checkpaths('southwest') and (checkpaths.length <= 2); move 'northeast' while checkpaths('northeast') and (checkpaths.length != 8)"
+    },
+    "timeto": {
+      "3937": 1.6
+    },
+    "tags": [
+      "no-auto-map"
+    ],
+    "uid": [
+      2134100
+    ]
+  }
+}

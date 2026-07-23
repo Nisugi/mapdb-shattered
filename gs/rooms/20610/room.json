@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20610,
+    "title": [
+      "[A Two-Story House, Entryway]"
+    ],
+    "description": [
+      "The muffled sounds of passersby trickle through the heavy metal-strapped door separating the entryway from the outside.  A thick bristly rug sits on the dark slate tile just inside the door as a token attempt to corral the mud and dirt from outside, and some polished brass coat hooks line one wall.  A wide crystal-paned door to the side leads into a dark-panelled room, and opposite it is a curving stairway.  Behind the stairway, the tantalizing smell of cooking wafts down a narrow hallway."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20607": "go metal-strapped door",
+      "20611": "go hallway",
+      "20613": "go stairway",
+      "20614": "go crystal-paned door"
+    },
+    "timeto": {
+      "20607": 0.2,
+      "20611": 0.2,
+      "20613": 0.2,
+      "20614": 0.2
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11508,
+    "title": [
+      "[Ruined Tower, Library]"
+    ],
+    "description": [
+      "Dusty tomes, most showing signs of mildew and water damage, are stacked in disarray on the wooden shelves lining the walls of this old library.  The plaster walls are badly cracked.  A moldy journal rests atop a mahogany pedestal standing near the southern wall.  A large, faintly glowing crystal is set on sculpted riverstone stand."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Ruined Tower",
+    "wayto": {
+      "11507": "north"
+    },
+    "timeto": {
+      "11507": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      765,
+      910,
+      775,
+      920
+    ],
+    "tags": [
+      "creature:hisskra chieftain",
+      "creature:hisskra warrior",
+      "creature:water wyrd",
+      "no forageables"
+    ],
+    "uid": [
+      305034
+    ]
+  }
+}

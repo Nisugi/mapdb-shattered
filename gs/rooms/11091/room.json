@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11091,
+    "title": [
+      "[In The Skiff]"
+    ],
+    "description": [
+      "This skiff is small and appears not to have seen recent use.  There are some nicks and scratches in here, perhaps from someone hiding in here long ago."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Sea Caves",
+    "wayto": {
+      "11090": "out"
+    },
+    "timeto": {
+      "11090": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      4138,
+      1650,
+      4161,
+      1673
+    ],
+    "tags": [
+      "creature:krolvin warrior",
+      "creature:krolvin wayfarer",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      26036
+    ]
+  }
+}

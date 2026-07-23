@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2232,
+    "title": [
+      "[Glaes Vein]"
+    ],
+    "description": [
+      "The tunnel doglegs around a sharp wedge of glaes protruding from the wall and takes a serious downward cant.  To the northeast, the route plunges down into deeper shadow, and an air current heavy with sulfur wafts up from within the mountain."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2231": "east",
+      "2233": "northeast"
+    },
+    "timeto": {
+      "2231": 0.2,
+      "2233": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      37,
+      960,
+      45,
+      968
+    ],
+    "uid": [
+      3051003
+    ]
+  }
+}

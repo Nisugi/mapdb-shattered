@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20742,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "The flowers of the garden have given way to a patch of wavy pothinir grass.  The green living carpet flows along the ground surrounding a magnificent oak tree which towers over the area.  At the end of the path, an opulant marble archway marks the way out of the garden."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "18189": "north"
+    },
+    "timeto": {
+      "18189": 0.2
+    }
+  }
+}

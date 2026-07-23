@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21907,
+    "title": [
+      "[The Crystal Lotus, Bedroom]"
+    ],
+    "description": [
+      "Large windows frame the small room, their glassless faces gazing out into the verdant foliage of Eastern Harbor.  Poised catty-corner, a large featherbed covered in tropical-patterned quilts rests beneath a mosquito net that is anchored in the white ceiling, while a painted cassone rests at the foot."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21855": "east"
+    },
+    "timeto": {
+      "21855": 0.2
+    },
+    "uid": [
+      3223113
+    ]
+  }
+}

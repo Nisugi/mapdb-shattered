@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21035,
+    "title": [
+      "[Ta'Illistim Keep, Locker]"
+    ],
+    "description": [
+      "You are standing in a tiny room whose facing wall is an array of small, locked doors.  One of the lockers has been removed for you and is sitting on a small counter."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "18141": "go curtain"
+    },
+    "timeto": {
+      "18141": 0.2
+    }
+  }
+}

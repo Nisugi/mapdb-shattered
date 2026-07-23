@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20525,
+    "title": [
+      "[Caligos Isle, Junder's Base]"
+    ],
+    "description": [
+      "Dark boulders edging the coastline far below appear like fragments of smoldering coal, and wisps of white fog curl upward to a thick cloud just above the towering obelisk's midpoint.  A piercing whistle trails in the wake of gusts through the ladder rungs above, leaving a hypnotic melody lingering in the dense fog."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20414": "go ladder",
+      "20526": "go rungs"
+    },
+    "timeto": {
+      "20414": 0.2,
+      "20526": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      121,
+      263,
+      133,
+      275
+    ]
+  }
+}

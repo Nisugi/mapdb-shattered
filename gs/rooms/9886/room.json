@@ -1,0 +1,101 @@
+{
+  "room": {
+    "id": 9886,
+    "title": [
+      "[Linden Grove, Path]"
+    ],
+    "description": [
+      "The path traverses a grove of tall linden trees, their trunks straight and elegant and their lowest branches beginning a good ways off the forest floor.  Beneath the leafy canopy, the ceiling hangs significantly higher than that of the surrounding forest, giving the glade the lofty majesty of a temple nave.  Across the glade's floor, the trail meanders in a loopy pattern that circles trees, crisscrosses and turns back on itself like a drunken serpent."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "the dark woods",
+    "wayto": {
+      "9885": "south",
+      "9887": "northeast",
+      "9889": "northwest",
+      "9890": "go grove"
+    },
+    "timeto": {
+      "9885": 0.2,
+      "9887": 0.2,
+      "9889": 0.2,
+      "9890": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1044,
+      221,
+      1054,
+      231
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "silver-edged fern",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some basal moss",
+      "some murkweed",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of burdock",
+      "stalk of goldenrod",
+      "stick",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yew twig"
+    ],
+    "uid": [
+      219003
+    ]
+  }
+}

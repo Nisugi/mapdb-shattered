@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 19865,
+    "title": [
+      "[Sorcerer Guild, Magic Workshop]"
+    ],
+    "description": [
+      "Something has badly battered this burled oak panelled room.  Many of the wall and ceiling boards are smashed and twisted, showing signs of massive impact and allowing moonlight to stream into the room.  In other spots short boards have been nailed over holes or used to secure the broken panelling.  The limestone floor is pitted and scarred, and here and there pieces of metal are imbedded in the stone.  In stark contrast to its damaged surroundings, a shiny iron chest squats near the center of the room.",
+      "Something has badly battered this burled oak panelled room.  Many of the wall and ceiling boards are smashed and twisted, showing signs of massive impact and allowing sunlight to stream into the room.  In other spots short boards have been nailed over holes or used to secure the broken panelling.  The limestone floor is pitted and scarred, and here and there pieces of metal are imbedded in the stone.  In stark contrast to its damaged surroundings, a shiny iron chest squats near the center of the room."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19862": "southeast",
+      "19866": "go chest",
+      "19881": "north"
+    },
+    "timeto": {
+      "19862": 0.2,
+      "19866": 0.2,
+      "19881": 0.2
+    },
+    "image": "vo-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      179,
+      321,
+      220,
+      361
+    ],
+    "tags": [
+      "sorcerer guild workshop",
+      "workshop"
+    ],
+    "uid": [
+      664008
+    ]
+  }
+}

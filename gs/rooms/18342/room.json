@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 18342,
+    "title": [
+      "[Saewehna Jungle, Coast]"
+    ],
+    "description": [
+      "The remains of broken shells and shattered wood litter the shoreline, providing a home for countless scavenger creatures to rest in during the night.  The surf takes its toll on the constantly shifting sand of the beach, yet the beauty of the ocean's moonlit horizon remains.  Hazy shafts of moonlight glint off of the splash of pink barely visible beneath the murky ocean water farther out in the waves, calling attention to the presence of a massive coral reef."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "wayto": {
+      "18300": "west",
+      "18343": "northeast"
+    },
+    "timeto": {
+      "18300": 0.2,
+      "18343": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      343,
+      505,
+      367,
+      529
+    ]
+  }
+}

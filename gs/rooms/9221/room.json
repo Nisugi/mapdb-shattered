@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 9221,
+    "title": [
+      "[Thurfel's Cellar]"
+    ],
+    "description": [
+      "A fitted stone wall blocks passage to the north.  This vantage overlooks a large divided pit filled with devices and cages."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "Thurfel's Island",
+    "wayto": {
+      "9222": "east",
+      "9234": "south"
+    },
+    "timeto": {
+      "9222": 0.2,
+      "9234": 0.2
+    },
+    "image": "imt-underground-1264234799.png",
+    "image_coords": [
+      1145,
+      922,
+      1155,
+      932
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      7532029
+    ]
+  }
+}

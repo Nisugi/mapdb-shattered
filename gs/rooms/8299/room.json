@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 8299,
+    "title": [
+      "[Lower Trollfang, Hut]"
+    ],
+    "description": [
+      "Many footprints and scuff marks, showing signs of a struggle, are all that is left to adorn this small, utilitarian thatched home."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8298": "out"
+    },
+    "timeto": {
+      "8298": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      12039
+    ]
+  }
+}

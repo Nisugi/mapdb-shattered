@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7983,
+    "title": [
+      "[Paupers, Outer Grounds]"
+    ],
+    "description": [
+      "A weathered stone building is nestled low among tall modwir and weeping willow trees.  A gleaming vultite plaque is affixed to the dark, wrought iron fence which surrounds and defines the grounds, through which formally clipped hedges and an elegant fountain in the midst of a rose garden are visible.  Beyond the wrought iron gate, a red-carpeted walkway covered by a long, narrow awning leads up to massive double doors."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "284": "go walkway",
+      "8752": "go path"
+    },
+    "timeto": {
+      "284": 0.2,
+      "8752": 0.2
+    },
+    "image": "wl-house_paupers.jpg",
+    "image_coords": [
+      129,
+      185,
+      215,
+      235
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "golden buttercup",
+      "luckbloom blossom",
+      "nightbloom blossom",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some haphip root",
+      "some lettuce",
+      "sprig of holly",
+      "yew twig"
+    ],
+    "uid": [
+      104900
+    ]
+  }
+}

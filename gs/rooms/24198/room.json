@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24198,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "The tail end of an immense vermiform corpse hangs over a short ledge leading to a tunnelway above.  Rancid sweetness fills the air, rising from the creature's vitrifying flesh and dissolving organs.  Life has sprung up in the wake of death, taking the form of countless mushrooms thriving on the lifeless body.  Most of the fungi are pale, but a few are imbued with splashes of color, from electric blues to pearlescent greens."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest, up"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24197": "up",
+      "24195": "northwest",
+      "24201": "east"
+    },
+    "timeto": {
+      "24197": 0.2,
+      "24195": 0.2,
+      "24201": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1597,
+      265,
+      1624,
+      292
+    ],
+    "uid": [
+      13041014
+    ]
+  }
+}

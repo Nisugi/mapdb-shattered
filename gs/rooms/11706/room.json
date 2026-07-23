@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 11706,
+    "title": [
+      "[Marsh Keep, East Wall]"
+    ],
+    "description": [
+      "Sparse patches of brown weeds border the pathway as it continues to follow the north-south direction of the east wall of the keep.  The tracks of a marsh deer cross back and forth over nearby ground, giving wide berth to the partial skeletal remains of a hog.  Beyond the hog skeleton, an animal trail climbs up and over an earthen barrier to disappear into the fens."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11705": "north",
+      "11707": "south"
+    },
+    "timeto": {
+      "11705": 0.2,
+      "11707": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      1135,
+      401,
+      1145,
+      411
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "bright red cranberry",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      376024
+    ]
+  }
+}

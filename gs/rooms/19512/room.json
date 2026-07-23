@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19512,
+    "title": [
+      "[Feymist Cemetery, Willow Grove]"
+    ],
+    "description": [
+      "Surrounding a grassy knoll, a grove of black willow trees stretch high into the day sky.  A large opening gapes at the base of the knoll, and a large cluster of exposed roots leads inside.  Several granite slabs lie in a crumbled heap by one of the trees, possibly once gravestones that were destroyed by the willow's growth.  The remains of a sword stick up amongst the debris."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19507": "south",
+      "19510": "west",
+      "19513": "go opening",
+      "19514": "east",
+      "19516": "north"
+    },
+    "timeto": {
+      "19507": 0.2,
+      "19510": 0.2,
+      "19513": 0.2,
+      "19514": 0.2,
+      "19516": 0.2
+    }
+  }
+}

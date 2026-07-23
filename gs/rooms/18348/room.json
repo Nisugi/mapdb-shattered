@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 18348,
+    "title": [
+      "[Basement]"
+    ],
+    "description": [
+      "Several elves stare at you, not terribly impressed at your entrance.  One of them drums his fingers impatiently on a small table, apparently waiting for something.  A rather solid door is just visible beyond the group, while a visible tunnel leads off into the darkness."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "17806": ";e if UserVars.rogue_password.nil? or UserVars.rogue_password.empty?; echo 'No Rogue Guild password has been set.'; echo 'example:  ;set change rogue_password kick, slap, turn, scratch, kick, slap'; exit; end; fput 'lean door'; UserVars.rogue_password.split(/, */).each { |verb| fput \"#{verb} door\" }; fput 'go door'",
+      "18349": "go tunnel"
+    },
+    "timeto": {
+      "17806": ";e Char.prof == 'Rogue' ? 1.6 : nil",
+      "18349": 0.2
+    },
+    "image": "en-vaalor-rogue-guild.png",
+    "image_coords": [
+      911,
+      1155,
+      949,
+      1195
+    ],
+    "tags": [
+      "restricted:17806:prof:Rogue",
+      "rogue guild"
+    ],
+    "uid": [
+      267101
+    ]
+  }
+}

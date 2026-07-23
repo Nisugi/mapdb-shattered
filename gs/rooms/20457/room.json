@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20457,
+    "title": [
+      "[Caligos Isle, Lower Berm]"
+    ],
+    "description": [
+      "Wet and dry merge here, where black sand beach and pebbled berm meet.  Digging holes exist on each side of this natural line, some filled with water post abandonment and others still mostly dry, often occupied by those seeking treasure.  Small iron torch holds set beside each depression steady rag-wrapped wood, lit and flickering in the breezy night air."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20456": "go beach",
+      "20465": "north"
+    },
+    "timeto": {
+      "20456": 0.2,
+      "20465": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      666,
+      537,
+      679,
+      549
+    ]
+  }
+}

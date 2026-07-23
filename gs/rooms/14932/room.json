@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 14932,
+    "title": [
+      "[Gladiator Falls, Cave]"
+    ],
+    "description": [
+      "Deafening thunder from the torrents of water makes conversation difficult here, yet provides an awesome display of the raw power of Gladiator Falls.  Sound echoes against arched walls hollowed by the elements."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14931": "climb ledge"
+    },
+    "timeto": {
+      "14931": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      915,
+      651,
+      939,
+      677
+    ],
+    "uid": [
+      101126
+    ]
+  }
+}

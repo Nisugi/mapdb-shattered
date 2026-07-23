@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21092,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "Skeletal trees stand guard along either side of the road, their tendril-like branches providing seating for a trio of emaciated vultures hovering above, their loud cries echoing loudly across the sky.  The dusty path shifts with changes in the wind, covering random strips of fabric and shards of metal that have accumulated along the way."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21091": "south",
+      "21093": "west"
+    },
+    "timeto": {
+      "21091": 0.2,
+      "21093": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      241,
+      1001,
+      256,
+      1014
+    ]
+  }
+}

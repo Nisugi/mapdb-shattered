@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19045,
+    "title": [
+      "[Cavernhold, Shopai Stable]"
+    ],
+    "description": [
+      "This is the room used as the stables for the small herd of shopai that the Gnolls raise and tend.  It is fenced to prevent the beasts from wandering the underground complex.  A small stream runs down the center of the passage to the north and disappears under the wall to the east."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18997": "north",
+      "19046": "south"
+    },
+    "timeto": {
+      "18997": 0.2,
+      "19046": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      406,
+      891,
+      417,
+      902
+    ]
+  }
+}

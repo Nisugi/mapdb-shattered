@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20299,
+    "title": [
+      "[Caligos Isle, Northern Ravine]"
+    ],
+    "description": [
+      "Constantly rushing air swirls about the ravine as it forcefully pushes its way out of a dark hole in the ground, its tenacious presence causing the miasmic mist and murk to vacate the area.  Deep, bone-jarring sounds, punctuated by an off-key whistle, reverberate off the shale making it difficult to hear anything in this confined space.  Despite the lack of mist, the darkness created by the high, black walls of the ravine make it difficult to see more than a hand's span away."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20300": "go galleon",
+      "20301": "go tent",
+      "20302": "south",
+      "20311": "north"
+    },
+    "timeto": {
+      "20300": 0.2,
+      "20301": 0.2,
+      "20302": 0.2,
+      "20311": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      211,
+      414,
+      223,
+      426
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 18362,
+    "title": [
+      "[South Crossing, Grassland]"
+    ],
+    "description": [
+      "The grass is worn thin by the villagers' traffic, leaving a wide patch of dirt at the center of the homes here.  A dog tethered to a fence post barks at all who pass, its exuberant enthusiasm indicating it is more interested in being friends than protecting its domain."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18352": "south",
+      "18361": "northeast"
+    },
+    "timeto": {
+      "18352": 0.2,
+      "18361": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      118,
+      660,
+      136,
+      676
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      702217
+    ]
+  }
+}

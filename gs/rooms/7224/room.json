@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7224,
+    "title": [
+      "[Underbarrow, Burial Chamber]"
+    ],
+    "description": [
+      "A nest of tangled spiderwebs sits partially hidden behind the walls of piled corpses.  Sticky, oozing white spheres of webbing are tucked into the nest, likely full of eggs laid by the arachnids.  Rows of bodies guard the nursery, both babysitters and pantries for the newborn spiders when they hatch."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7218": "southeast",
+      "7219": "east",
+      "7223": "south"
+    },
+    "timeto": {
+      "7218": 0.2,
+      "7219": 0.2,
+      "7223": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      624,
+      158,
+      634,
+      168
+    ],
+    "tags": [
+      "cave moss",
+      "creature:albino tomb spider",
+      "creature:arch wight",
+      "creature:giant albino tomb spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some cave moss",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2162118
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18309,
+    "title": [
+      "[Saewehna Jungle, Wilds]"
+    ],
+    "description": [
+      "Clusters of fireflies gather upon the low-laying fronds of moriche palms, twinkles of glowing light blinking in and out amongst the tall grass that impede passage between the palms and the vine-laden trees as they crowd for space in the jungle.  Shadows dance about the thick vegetation sprawling over the damp jungle floor, and the quiet of night is broken by the rustles of nocturnal creatures within the dense surroundings."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18308": "southwest",
+      "18310": "southeast"
+    },
+    "timeto": {
+      "18308": 0.2,
+      "18310": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      628,
+      267,
+      652,
+      291
+    ]
+  }
+}

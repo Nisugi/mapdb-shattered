@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18730,
+    "title": [
+      "[Dark Shrine, Library]"
+    ],
+    "description": [
+      "Fire has destroyed most of this room.  Charred shelves filled with ashes and the remains of countless volumes of books and scrolls line the walls.  Several tall desks occupy the center of the room, like the stumps of lightning struck trees.  The brass lamps suspended from the ceiling on long chains are covered with soot and a patina of green and grey corrosion."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "18728": "out"
+    },
+    "timeto": {
+      "18728": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      767,
+      276,
+      777,
+      286
+    ],
+    "tags": [
+      "lesser vruul"
+    ],
+    "uid": [
+      94051
+    ]
+  }
+}

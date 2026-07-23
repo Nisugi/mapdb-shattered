@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 1086,
+    "title": [
+      "[Dead Plateau]"
+    ],
+    "description": [
+      "The trail glimmers and flickers as it moves southwest and northeast.  Minute particles of a gem-like substance, imbedded in the rock surface, catch the moonlight and reflect it in tiny bursts of grey and silver.  An old sign, tumbled from its shattered post, lies alongside the trail.  The main trail follows the plateau's edge northeast and southwest, but it also appears possible to move toward the plateau's interior in a northwest direction should one wish to do so.",
+      "The trail glimmers and flickers as it moves southwest and northeast.  Minute particles of a gem-like substance, imbedded in the rock surface, catch the sunlight and reflect it in tiny bursts of blue and aquamarine.  An old sign, tumbled from its shattered post, lies alongside the trail.  The main trail follows the plateau's edge northeast and southwest, but it also appears possible to move toward the plateau's interior in a northwest direction should one wish to do so."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1085": "northeast",
+      "1087": "southwest"
+    },
+    "timeto": {
+      "1085": 0.2,
+      "1087": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1351,
+      929,
+      1361,
+      939
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ironfern root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001026
+    ]
+  }
+}

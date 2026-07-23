@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 11625,
+    "title": [
+      "[Miasmal Forest, Slough]"
+    ],
+    "description": [
+      "The soft, spongy soil of the path is dotted with myriad animal tracks.  The soil is too mucky to hold the form of the tracks well, so little can be determined from the water-filled depressions.  A trickle of slow-running water can be heard to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11620": "north",
+      "11626": "southeast"
+    },
+    "timeto": {
+      "11620": 0.2,
+      "11626": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      689,
+      640,
+      699,
+      650
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003015
+    ]
+  }
+}

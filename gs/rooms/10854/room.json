@@ -1,0 +1,84 @@
+{
+  "room": {
+    "id": 10854,
+    "title": [
+      "[River's Rest, Spring Rest]"
+    ],
+    "description": [
+      "All about, leaves and small twigs litter the forest floor, but at the forest's edge, in this clearing, brush marks in the soft dirt show the care that someone takes here.  A pool of clear water dominates the area and feeds a small stream which meanders southward beside a small path.  At the edge of the clearing, two large stone pillars mark a pathway west.  Moonlight filters through the trees and seems to invite the weary to rest here in peace.",
+      "All about, leaves and small twigs litter the forest floor, but at the forest's edge, in this clearing, brush marks in the soft dirt show the care that someone takes here.  A pool of clear water dominates the area and feeds a small stream which meanders southward beside a small path.  At the edge of the clearing, two large stone pillars mark a pathway west.  Warm sunlight filters through the trees and seems to invite the weary to rest here in peace."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10853": "east",
+      "10855": "go pillars",
+      "10856": "south",
+      "19669": "go pier"
+    },
+    "timeto": {
+      "10853": 0.2,
+      "10855": 0.2,
+      "10856": 0.2,
+      "19669": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1888,
+      926,
+      1923,
+      964
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "hall",
+      "handful of oats",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "sagebrush root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some motherwort",
+      "some murkweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of thanot",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2101011
+    ]
+  }
+}

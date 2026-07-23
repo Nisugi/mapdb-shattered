@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20853,
+    "title": [
+      "[Stone Baths, Patron Suite]"
+    ],
+    "description": [
+      "Rich grey-toned walls encompass the men's suite while midnight blue carpeting stretches across the entire floor.  A ring of high-backed chairs occupies the middle of the room with wooden drink stands positioned between each seat.  From behind a marble countertop, a burly human man greets guests while smoke trails up from his thick cigar."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "20852": "out"
+    },
+    "timeto": {
+      "20852": 0.2
+    }
+  }
+}

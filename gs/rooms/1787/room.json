@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 1787,
+    "title": [
+      "[Wraithenmist, Winding Trail]"
+    ],
+    "description": [
+      "Glimmering droplets of moisture coat the moss-covered trees and rocks, occasionally dripping to the sodden ground with a soft *plunk*.  A pile of massive boulders blocks the view to the east, the encroaching mist slamming harmlessly against the stone."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1786": "west",
+      "1788": "climb boulder"
+    },
+    "timeto": {
+      "1786": 0.2,
+      "1788": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      543,
+      51,
+      553,
+      61
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13027061
+    ]
+  }
+}

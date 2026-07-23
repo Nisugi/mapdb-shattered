@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5869,
+    "title": [
+      "[Glaise Cnoc, Cemetery]"
+    ],
+    "description": [
+      "Thick green grass blankets the ground on each side of the path.  The path continues to the north and south, as well as branching off to both the northeast and northwest.  As the path meanders south, it rises gradually as it climbs a hillock."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south, northwest"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "5868": "south",
+      "5870": "northwest",
+      "5873": "northeast",
+      "5893": "north"
+    },
+    "timeto": {
+      "5868": 0.2,
+      "5870": 0.2,
+      "5873": 0.2,
+      "5893": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "fennel bulb",
+      "large white gardenia",
+      "purple hydrangea",
+      "small green olive",
+      "some cactacae spine",
+      "some haphip root",
+      "some motherwort",
+      "some thyme",
+      "sprig of holly",
+      "stalk of tuberose",
+      "stargazer lily",
+      "stem of freesia flowers"
+    ]
+  }
+}

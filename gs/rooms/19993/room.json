@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19993,
+    "title": [
+      "[Outpost, Landing]"
+    ],
+    "description": [
+      "Positioned beneath a domed ceiling, a circular golden linden staircase winds its circular path downward towards the lower levels.  Smooth walls, left plain and white, are interrupted only where arches provide egress.  The central arch emits a faint scent of tropical flowers."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19992": "go staircase",
+      "19997": "northwest",
+      "19998": "northeast",
+      "19999": "north"
+    },
+    "timeto": {
+      "19992": 0.2,
+      "19997": 0.2,
+      "19998": 0.2,
+      "19999": 0.2
+    }
+  }
+}

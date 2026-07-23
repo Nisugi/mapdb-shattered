@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21415,
+    "title": [
+      "[Abbey Chapel, Altar]"
+    ],
+    "description": [
+      "The eastern wall is composed almost completely of leaded panes of glass that brilliantly shatter the sunlight and send it scattering in prismatic shards over the surface of a weathered stone altar.   Tall and narrow, the windows end in a trio of points covered by a single arched dripstone."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21414": "west"
+    },
+    "timeto": {
+      "21414": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      1167,
+      305,
+      1219,
+      356
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4132048
+    ]
+  }
+}

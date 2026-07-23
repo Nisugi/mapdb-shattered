@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22280,
+    "title": [
+      "[Roughened Path]"
+    ],
+    "description": [
+      "Deep with mud and surrounded by snow-speckled grass, the track stretches between an open glade of tree stumps towards a tent city that is perched to the east of a colorful aspen glade.  Glaesine orbs reflect the moonlight in a prism that creates rainbow swirls upon the ground, while a brisk arctic breeze carries with it the sound of neighing and whinnying from the distance."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22265": "northeast",
+      "22281": "go replica",
+      "22284": "go slate tent",
+      "22285": "southwest"
+    },
+    "timeto": {
+      "22265": 0.2,
+      "22281": 0.2,
+      "22284": 0.2,
+      "22285": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      368,
+      671,
+      411,
+      714
+    ],
+    "uid": [
+      8208703
+    ]
+  }
+}

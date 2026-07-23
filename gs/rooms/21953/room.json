@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 21953,
+    "title": [
+      "[Cold River, Wooded Walk]"
+    ],
+    "description": [
+      "Dense woodland crowds in upon the trail as it meanders away from the heart of town.  The branches of snow-draped trees weave together into a dark blanket that is leavened only by the occasional flicker of candlelight from ramshackle dwellings in the woods.  The whistle of wind through the branches is an ever-present melody, haunting and cold.  Bending gradually toward the northwest past a recessed dwelling, the path cuts under the shadow of a skeletal elm whose branches wait like snatching talons over the walkway."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21951": "south",
+      "21954": "go dwelling",
+      "21955": "northwest"
+    },
+    "timeto": {
+      "21951": 0.2,
+      "21954": 0.2,
+      "21955": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      503,
+      983,
+      517,
+      999
+    ],
+    "tags": [
+      "angelica root",
+      "black acorn",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "frostweed",
+      "gok nut",
+      "handful of pinenuts",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wintergreen leaf",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503208
+    ]
+  }
+}

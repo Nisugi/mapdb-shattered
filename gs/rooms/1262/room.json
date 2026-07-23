@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 1262,
+    "title": [
+      "[Frith's Inn, Parlour]"
+    ],
+    "description": [
+      "This room is a bit quieter than the main saloon.  A fireplace of large river stones dominates the far wall, a fire within it crackling cheerfully.  Sturdy tables fill the room, awaiting paying customers.  Serving wenches bustle about, always ready with a smile and a foam-topped tankard of ale."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "1263": "south"
+    },
+    "timeto": {
+      "1263": 0.2
+    },
+    "uid": [
+      412045
+    ]
+  }
+}

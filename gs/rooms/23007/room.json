@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23007,
+    "title": [
+      "[Gavelsdown Hall, Hallway]"
+    ],
+    "description": [
+      "Carved of alabaster and onyx, a pair of elegant statues flanks a flight of broad mahogany stairs, their arms raised above their head as they hold frosted orbs aloft.  Ochre fleur-de-lis patterns decorate the burgundy rug that covered the floorboards, while matching velvet swatches cover the walls.  Standing opposite the stairs are a set of polished double doors."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23005": "go stairs",
+      "23008": "go doors"
+    },
+    "timeto": {
+      "23005": 0.2,
+      "23008": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084015
+    ]
+  }
+}

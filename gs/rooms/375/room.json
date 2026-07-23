@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 375,
+    "title": [
+      "[East Row, Ebonwood Way]"
+    ],
+    "description": [
+      "Twin rows of ebonwood trees continue east and west, evenly spaced to accommodate for growth of new storefronts.  The dusty road is wide enough to allow passage for a wagon, though no deep ruts are present."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "337": "west",
+      "3878": "east"
+    },
+    "timeto": {
+      "337": 0.2,
+      "3878": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1371,
+      223,
+      1381,
+      233
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731002
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12926,
+    "title": [
+      "[Velathae, North Winter's Ring]"
+    ],
+    "description": [
+      "Polished brass lantern posts mark the alley that leads back down to the northwest.  Fences crafted of stone and brick line the street, adorned with brightly painted signs labeled with shop or family names."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "wayto": {
+      "12927": "northwest",
+      "12950": "east"
+    },
+    "timeto": {
+      "12927": 0.2,
+      "12950": 0.2
+    }
+  }
+}

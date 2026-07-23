@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 12847,
+    "title": [
+      "[A Dark Building]"
+    ],
+    "description": [
+      "Tattered black draperies span the length of the ceiling, serving no other purpose than to diffuse the sunlight streaming in through a very dirty window.  Shelves line the walls, the gaps between them filled by dust and cobwebs.  A few wooden crates lie pried open upon the floor, their surfaces awash in undulating shadows from the dim candlelight around you.",
+      "Tattered black draperies span the length of the ceiling, serving no other purpose than to diffuse the moonlight streaming in through a very dirty window.  Shelves line the walls, the gaps between them filled by dust and cobwebs.  A few wooden crates lie pried open upon the floor, their surfaces awash in undulating shadows from the dim candlelight around you."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "12844": "southeast",
+      "12846": "northeast"
+    },
+    "timeto": {
+      "12844": 0.2,
+      "12846": 0.2
+    }
+  }
+}

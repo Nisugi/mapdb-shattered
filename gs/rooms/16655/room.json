@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16655,
+    "title": [
+      "[Snowleaf's Outfitting]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A wide knotted oak counter sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "wayto": {
+      "16564": "north"
+    },
+    "timeto": {
+      "16564": 0.2
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16167,
+    "title": [
+      "[Cobbling Court, Storage Area]"
+    ],
+    "description": [
+      "Stacks of crates and barrels create a sort of crooked pathway that snakes throughout the room.  Made of pale-colored oak, a squat but sturdy counter is crowded with an assortment of odds and ends.  With her arms folded across her chest, the warehouse manager keeps a watchful eye on everyone and everything in the storage room."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "16144": "east"
+    },
+    "timeto": {
+      "16144": 0.2
+    },
+    "uid": [
+      4053005
+    ]
+  }
+}

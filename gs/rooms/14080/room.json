@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 14080,
+    "title": [
+      "[Castle Varunar, Chapel]"
+    ],
+    "description": [
+      "In the priest's quarters you find a rush covered pallet pushed against one wall.  A small writing desk with a burned-out candle and a simple chair are the only other furnishings in the room.  On the north wall a shadow of a long since removed holy symbol has been left in the plaster."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14056": "west"
+    },
+    "timeto": {
+      "14056": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      730,
+      351,
+      740,
+      361
+    ],
+    "tags": [
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4750048
+    ]
+  }
+}

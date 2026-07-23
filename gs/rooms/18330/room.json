@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 18330,
+    "title": [
+      "[Saewehna Lagoon]"
+    ],
+    "description": [
+      "Mosquitos buzz as they skim the surface of the water in the cool night air, taking a reprieve from the sweltering heat present during the day.  Shadows dance across the black surface of the water, broken only by moonlight glistening here and there on the rippling liquid."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "wayto": {
+      "18318": "swim northwest",
+      "18320": "swim northeast",
+      "18322": "swim east",
+      "18328": "swim southwest",
+      "18329": "swim north",
+      "18331": "swim west",
+      "18333": "swim south"
+    },
+    "timeto": {
+      "18318": 0.2,
+      "18320": 0.2,
+      "18322": 0.2,
+      "18328": 0.2,
+      "18329": 0.2,
+      "18331": 0.2,
+      "18333": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      967,
+      429,
+      979,
+      441
+    ]
+  }
+}

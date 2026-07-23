@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 24004,
+    "title": [
+      "[Lower Deck, Stern]"
+    ],
+    "description": [
+      "Rope-coiled rungs driven into the aft boards form a ladder of sorts, allowing quick travel between decks.  A bucket with a mop in it sits in a corner, ready for use on the scuffed pine floor.  Hanging next to a port side door is a strip of bloodied linen."
+    ],
+    "paths": [
+      "Obvious exits: north, up, down"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "24002": "up",
+      "24003": "north",
+      "24007": "go door",
+      "24009": "down"
+    },
+    "timeto": {
+      "24002": 0.2,
+      "24003": 0.2,
+      "24007": 0.2,
+      "24009": 0.2
+    },
+    "uid": [
+      7134155
+    ]
+  }
+}

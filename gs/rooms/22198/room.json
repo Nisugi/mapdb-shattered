@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22198,
+    "title": [
+      "[Atoll, Ivory Path]"
+    ],
+    "description": [
+      "Pristine white sand spans the inner and outer rings of the atoll, while a collection of tropical trees rises high overhead, their trunks leaning on one another for support.  Flecks of darker sand glimmer in the pale sand leading to the choppy water of a small inlet.  Randomly placed stepping stones of ivory create an erratic path leading along the atoll's edge."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22197": "east",
+      "22199": "northwest"
+    },
+    "timeto": {
+      "22197": 0.2,
+      "22199": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      239,
+      367,
+      268,
+      397
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138114
+    ]
+  }
+}

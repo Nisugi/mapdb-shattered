@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3128,
+    "title": [
+      "[Abandoned Farm, Field]"
+    ],
+    "description": [
+      "Ominous shapes can be seen in the distance, their shadowy figures disguised and unrecognizable in the falling snow.  Footprints lead off in every direction, some more recent then others, none of them bearing any resemblance to your own."
+    ],
+    "paths": [
+      "Obvious paths: east, south, northwest"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3127": "south",
+      "3129": "east",
+      "3136": "northwest"
+    },
+    "timeto": {
+      "3127": 0.2,
+      "3129": 0.2,
+      "3136": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      948,
+      732,
+      958,
+      742
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124116
+    ]
+  }
+}

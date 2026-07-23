@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 7782,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This small and uncharacteristically flat expanse of land surrounds the crumbling remnants of a once great tower that still manages despite its great age to stand tall.  Stones and rocks, some natural, some part of the original construct lie scattered around the landscape.  A rotted log stretches over the moat, leading shakily up to the battered and time weary doors which hang awkwardly from their hinges."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7781": "east",
+      "7783": "northwest",
+      "7788": "northeast"
+    },
+    "timeto": {
+      "7781": 0.2,
+      "7783": 0.2,
+      "7788": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      106,
+      1073,
+      116,
+      1083
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:bone golem",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14073
+    ]
+  }
+}

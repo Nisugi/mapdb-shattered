@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 1965,
+    "title": [
+      "[Kharam-Dzu, East Docks]"
+    ],
+    "description": [
+      "A lone wooden dock sways and creaks, awaiting ferryboats traveling the short distance to the mine tunnel.  Upstream, the river widens as it begins its journey to the sea.  At the northeast end of the riverfront, a small street leads away from the dock and back towards town.",
+      "A lone wooden dock sways and creaks, awaiting a ferryboat traveling the short distance to the mine tunnel.  Upstream, the river widens as it begins its journey to the sea, the color of the water shifting to a lighter hue.  At the northeast end of the riverfront, a small street leads away from the dock and back towards town."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1964": "northeast",
+      "1966": "go booth",
+      "2260": ";e unless move 'go departing ferryboat'; echo 'Waiting for ferryboat...'; waitfor 'Some dockworkers prepare a ferryboat for departure into the mine.'; move 'go departing ferryboat'; end"
+    },
+    "timeto": {
+      "1964": 0.2,
+      "1966": 0.2,
+      "2260": 90.0
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      857,
+      1045,
+      893,
+      1081
+    ],
+    "uid": [
+      3001006
+    ]
+  }
+}

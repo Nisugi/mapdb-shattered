@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 365,
+    "title": [
+      "[East Row, Modwir Way]"
+    ],
+    "description": [
+      "A single large modwir stands in the center of the intersection, forcing the traffic into a bowed diversion.  High above, the tree's clumpy branches are dotted with moderately sized cones, though a few are also scattered across the roadway below."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "361": "north",
+      "367": "west",
+      "368": "east",
+      "369": "south"
+    },
+    "timeto": {
+      "361": 0.2,
+      "367": 0.2,
+      "368": 0.2,
+      "369": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1423,
+      171,
+      1433,
+      181
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731014
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 7029,
+    "title": [
+      "[Castle Darkstone, Outer Ward]"
+    ],
+    "description": [
+      "A cold shiver runs up your back as you step gingerly around some vaguely human remains.  Who, or even what, they belonged to is quite beyond you, but their presence is enough to fill you with dread.  The inner keep continues to the east, and the southwest guardtower lies to the west."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7027": "west",
+      "7030": "east"
+    },
+    "timeto": {
+      "7027": 0.2,
+      "7030": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      514,
+      562,
+      524,
+      572
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:lesser stone gargoyle",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45119
+    ]
+  }
+}

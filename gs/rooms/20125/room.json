@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20125,
+    "title": [
+      "[Monsoon Jungle, Shallow Cavern]"
+    ],
+    "description": [
+      "Dim moonlight filters in from above, barely illuminating the area.  It is clear, however, that each wall of the cavern is spliced with thick veins of serpentine.  A thin coat of serpentine dust covers both the ground and the vines that hang down through the overhead crevice.  Lack of light makes further progress into the dark cavern impossible."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20124": "go crevice"
+    },
+    "timeto": {
+      "20124": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      979,
+      421,
+      1001,
+      440
+    ]
+  }
+}

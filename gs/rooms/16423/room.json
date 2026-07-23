@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 16423,
+    "title": [
+      "[Rogue Guild, Lounge]"
+    ],
+    "description": [
+      "Thick tapestries and richly panelled screens divide this spacious room into a dimly lit maze of pathways and corners, providing a measure of privacy to the candlelit tables arranged artfully throughout the room.  A quiet murmur of muted conversations and clinking glasses flows through the room."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16394": "west",
+      "16424": "go niche",
+      "16427": "go table",
+      "16430": "go nook",
+      "16551": "south"
+    },
+    "timeto": {
+      "16394": 0.2,
+      "16424": 0.2,
+      "16427": 0.2,
+      "16430": 0.2,
+      "16551": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      840,
+      1111,
+      879,
+      1153
+    ],
+    "tags": [
+      "rogue guild bar"
+    ],
+    "uid": [
+      261004
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12944,
+    "title": [
+      "[Velathae, Alley]"
+    ],
+    "description": [
+      "Tall buildings tower on either side of this small alley, covering it in shadow.  A large stack of marred crates rests near the end of the street, and several unmarked doors line the walls."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "wayto": {
+      "12943": "north"
+    },
+    "timeto": {
+      "12943": 0.2
+    }
+  }
+}

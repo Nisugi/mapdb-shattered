@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 10904,
+    "title": [
+      "[Drezdin's Walls]"
+    ],
+    "description": [
+      "Various wall materials are cleverly displayed in small stands that are scattered about the room.  The pungent scent of fresh cedar drifts from the displays."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10900": "west"
+    },
+    "timeto": {
+      "10900": 0.2
+    },
+    "uid": [
+      2300002
+    ]
+  }
+}

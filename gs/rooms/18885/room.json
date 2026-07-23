@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18885,
+    "title": [
+      "[Garthlan's Gear]"
+    ],
+    "description": [
+      "This tiny area is less of a room and more of a clear space in the passageway.  A single dim lantern hangs from the wall over several crates and boxes.  A few ragged, vermin-chewed tapestries lie rolled up against the western wall of the corridor."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18849": "east",
+      "18886": "south"
+    },
+    "timeto": {
+      "18849": 0.2,
+      "18886": 0.2
+    }
+  }
+}

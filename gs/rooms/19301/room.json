@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 19301,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Tall tufts of drying grasses tickle the deeply furrowed, grey bark at the base of a stately black gum.  The vibrant, purple leaves of the gum confirm the autumnal grip on the land.  Cheery music and the smells of frying food drift in on the occasional breeze from nearby.  Several colorful wagons, each painted with various deformed animals, create a semicircle around the gum."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19298": "southeast",
+      "19302": "go door",
+      "19303": "climb ladder",
+      "19304": "go wagon",
+      "19305": "go hut",
+      "19306": "west"
+    },
+    "timeto": {
+      "19298": 0.2,
+      "19302": 0.2,
+      "19303": 0.2,
+      "19304": 0.2,
+      "19305": 0.2,
+      "19306": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      703,
+      167,
+      740,
+      202
+    ]
+  }
+}

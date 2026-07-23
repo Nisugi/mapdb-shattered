@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 14038,
+    "title": [
+      "[Castle Varunar, Outer Ward]"
+    ],
+    "description": [
+      "The burnt remains of some wooden stairs are scattered about the area.  A battered wooden platform that may have anchored stairs leading to the walls ramparts sits at the bottom off the outer walls.  At the base of the platform is a broken weapons rack, seemingly fashioned to hold swords and shields for the defenders on the top of the walls."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14035": "south",
+      "14039": "north"
+    },
+    "timeto": {
+      "14035": 0.2,
+      "14039": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      843,
+      157,
+      853,
+      167
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:roa'ter",
+      "creature:rotting corpse",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some calamia fruit",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750013
+    ]
+  }
+}

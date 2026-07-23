@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2125,
+    "title": [
+      "[Lava Flows, Ashy Crust]"
+    ],
+    "description": [
+      "A layer of crusted ash tops the basalt here, a handbreadth thick and pale grey, lending a softness to the ragged stone beneath.  The only basalt clear of ash is the newest rock, still cooling."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west, northwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2124": "northeast",
+      "2126": "west",
+      "2127": "northwest"
+    },
+    "timeto": {
+      "2124": 0.2,
+      "2126": 0.2,
+      "2127": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1130,
+      624,
+      1140,
+      634
+    ],
+    "tags": [
+      "blue poppy",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050008
+    ]
+  }
+}

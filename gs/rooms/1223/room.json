@@ -1,0 +1,83 @@
+{
+  "room": {
+    "id": 1223,
+    "title": [
+      "[Vipershroud, Precipice]"
+    ],
+    "description": [
+      "The trail, coming from the southwest, suddenly ends at a sheer dropoff, perhaps caused decades before by raging floodwaters or a sudden settling of the land.  Massive tree roots extend out from the cliff face, then curl back to reenter the soil, keeping the entire face from tumbling down into the murky darkness below.  A huge boulder shores up part of the cliff, and the choking growth prevents movement along the edge for more than a few yards in either direction."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Vipershroud",
+    "wayto": {
+      "1222": "up",
+      "1224": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nempty_hands\nfput 'stance offensive'\nmove 'climb boulder'\nwaitrt?\nfput 'stance defensive'\nfill_hands"
+    },
+    "timeto": {
+      "1222": 0.2,
+      "1224": 10.0
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      153,
+      860,
+      163,
+      870
+    ],
+    "tags": [
+      "acantha leaf",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "creature:dark panther",
+      "creature:tree viper",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "luckbloom blossom",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "pothinir grass",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some haphip root",
+      "some pothinir grass",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild orchid",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      2190005
+    ]
+  }
+}

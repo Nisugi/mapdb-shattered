@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 302,
+    "title": [
+      "[Wehnimer's, Airioch Lane]"
+    ],
+    "description": [
+      "This tree-dotted lane passes through a residential pocket of the Landing.  The cobbled dirt road leads past well-kept single or two-floor houses, built of wood and stone with carved shutters and doors that can be closed against inclement weather or dangerous invasions."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "258": "east",
+      "301": "south",
+      "8753": "go path"
+    },
+    "timeto": {
+      "258": 0.2,
+      "301": 0.2,
+      "8753": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      512,
+      969,
+      548,
+      1005
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7090
+    ]
+  }
+}

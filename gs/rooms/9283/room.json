@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 9283,
+    "title": [
+      "[Forest Green Tent]"
+    ],
+    "description": [
+      "The tent poles still have that freshly-sanded gleam, and the canvas still holds the faint odor of green dye.  Even the ground looks like it hasn't had a tent pitched over it before.  This may be the nicest tent in the caravansary."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9259": "out"
+    },
+    "timeto": {
+      "9259": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4746137
+    ]
+  }
+}

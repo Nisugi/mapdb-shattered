@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24519,
+    "title": [
+      "[Raining Caves, North Ledge]"
+    ],
+    "description": [
+      "Seemingly suspended between two bridges, the north ledge does not connect with the wall at the floor, making movement somewhat problematic.  Periodic vibrations rumble through the cavern and rattle the floating stone slab, bits of rock crumbling free and falling to the chasm floor.  There are a number of persistent trickles, liquid threads from floor to ceiling, greatly resembling puppet strings."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24518": "go east bridge",
+      "24520": "go west bridge"
+    },
+    "timeto": {
+      "24518": 0.2,
+      "24520": 0.2
+    },
+    "uid": [
+      13150104
+    ]
+  }
+}

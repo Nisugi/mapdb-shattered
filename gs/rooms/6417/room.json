@@ -1,0 +1,87 @@
+{
+  "room": {
+    "id": 6417,
+    "title": [
+      "[Lysierian Hills, Green Valley]"
+    ],
+    "description": [
+      "Here amid the thick grass and lush forest of this serene valley, you happen upon a small crystal clear lake.  Two large willow trees bend gracefully in the cool night breeze, their long boughs dipping down to trace delicate patterns on the surface of the moonlit water.  Near the center of the lake, a small, dark island covered with a thicket of pine trees draws your attention.",
+      "Here amid the emerald green grass and lush forest of this lovely valley, you happen upon a small crystal clear lake.  Two large willow trees bend gracefully in the slight breeze, their long boughs dipping down to trace delicate patterns on the surface of the shimmering water.  Near the center of the lake, a small island covered with a thicket of pine trees draws your attention."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6416": "northwest",
+      "6418": "go shore",
+      "6419": "east"
+    },
+    "timeto": {
+      "6416": 0.2,
+      "6418": 0.2,
+      "6419": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      872,
+      248,
+      882,
+      258
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:krolvin mercenary",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ginger root",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some pine needles",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      93052
+    ]
+  }
+}

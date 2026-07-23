@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24380,
+    "title": [
+      "[Alpine Forest, Clearing]"
+    ],
+    "description": [
+      "A perfectly round clearing is shielded from falling snow by a thick canopy of pine branches overhead.  A lone tree stump sits in the middle of the area, in front of a long black granite table.  Shielding the bottom of the tree trunks from view are two half-circles of thorny hedges, broken only by the entrance to the clearing and by a towering spiked gate."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24379": "out",
+      "24393": "go gate"
+    },
+    "timeto": {
+      "24379": 0.2,
+      "24393": 0.2
+    },
+    "uid": [
+      13018040
+    ]
+  }
+}

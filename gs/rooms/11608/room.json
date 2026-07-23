@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 11608,
+    "title": [
+      "[Maelstrom Bay, Rocky Shelf]"
+    ],
+    "description": [
+      "This small shelf in the cliff face overlooks a small cove of large, jagged rocks.  Waves crash into the rocks below, sending up a white spray that glows eerily in the moonlight.  A large iron lantern hangs from a metal davit set firmly into the shelf.  A small tunnel enters the cliff face to the east.  A narrow path leads down to the rocks."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11607": "east",
+      "11609": "down"
+    },
+    "timeto": {
+      "11607": 0.2,
+      "11609": 0.2
+    },
+    "tags": [
+      "creature:moor hound",
+      "creature:moor witch"
+    ],
+    "uid": [
+      420045
+    ]
+  }
+}

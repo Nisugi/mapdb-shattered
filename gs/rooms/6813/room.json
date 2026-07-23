@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 6813,
+    "title": [
+      "[Wehntoph, Northern Face]"
+    ],
+    "description": [
+      "A well-defined trail leads down from this flattened area, completely clear of brush or stones.  Several small rock pikas dive for cover at your approach, chittering loudly as they flee."
+    ],
+    "paths": [
+      "Obvious paths: west, down"
+    ],
+    "location": "the northern slopes of Wehntoph",
+    "wayto": {
+      "6812": "down",
+      "6814": "west"
+    },
+    "timeto": {
+      "6812": 0.2,
+      "6814": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      671,
+      1307,
+      681,
+      1317
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:ogre warrior",
+      "creature:puma",
+      "creature:wind witch",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      4302033
+    ]
+  }
+}

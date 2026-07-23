@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24015,
+    "title": [
+      "[Grinning Shark Table]"
+    ],
+    "description": [
+      "Chairs are pushed around a squat wooden table, which is little more than a large crate on a stack of smaller crates.  Protruding through the top of the makeshift table is an imposingly large shark tooth.  The floor under the table is covered in something that is both slimy and sticky."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "24013": "out"
+    },
+    "timeto": {
+      "24013": 0.2
+    },
+    "uid": [
+      7134174
+    ]
+  }
+}

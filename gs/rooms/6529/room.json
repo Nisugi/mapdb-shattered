@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 6529,
+    "title": [
+      "[Old Noralgar Road, Prairie]"
+    ],
+    "description": [
+      "Anwyn Castle is again within sight, standing resolutely in the northwest.  This vantage offers a good view of the fortress's eastern ramparts, the dark turrets rising up from the hulking walls like spikes.  The track narrows to the north, where cliffs cut off Noralgar Road's further progress."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6528": "southwest",
+      "6530": "north"
+    },
+    "timeto": {
+      "6528": 0.2,
+      "6530": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1344,
+      1027,
+      1354,
+      1037
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "fennel bulb",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of alyssum",
+      "sprig of Imaera's Lace",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild orchid",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      4286053
+    ]
+  }
+}

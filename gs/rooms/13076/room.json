@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 13076,
+    "title": [
+      "[Forest, Snowflake Path]"
+    ],
+    "description": [
+      "Pines ring a small clearing, their branches covered with white pillows of snow and their feet snuggled with homey cabins.  A brisk wind plays havoc with the smoke drifting out of stone chimneys over the homes, tossing the fragrant clouds into zigzag patterns which drift in and around the needled boughs."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "13075": "southwest",
+      "13077": "northeast",
+      "13081": "northwest"
+    },
+    "timeto": {
+      "13075": 0.2,
+      "13077": 0.2,
+      "13081": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      308,
+      1228,
+      328,
+      1248
+    ],
+    "tags": [
+      "broken twig",
+      "cactacae spine",
+      "meta:forage-sensed:night:2022-09",
+      "pepperthorn root",
+      "small wild rose",
+      "some cactacae spine",
+      "stalk of chicory",
+      "yellow primrose"
+    ],
+    "uid": [
+      704154
+    ]
+  }
+}

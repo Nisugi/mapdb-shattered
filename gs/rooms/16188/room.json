@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 16188,
+    "title": [
+      "[Beacon Hall, Mentoring Room]"
+    ],
+    "description": [
+      "Latticed windows open out over the bay, providing an inspiring view.  A small table and a few comfortable chairs offer a quiet and intimate setting for personal instruction.  A shelf along one wall contains a variety of bound guides and treatises, and a large slate hangs on the wall opposite."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "16184": "southeast",
+      "16190": "northeast"
+    },
+    "timeto": {
+      "16184": 0.2,
+      "16190": 0.2
+    }
+  }
+}

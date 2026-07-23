@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8804,
+    "title": [
+      "[Dragonsclaw Arms, Second Floor]"
+    ],
+    "description": [
+      "A dwarven workman stands atop a ladder in the center of the hall, changing the candles in one of the chandeliers.  His movements throw flickering shadows on the deep green carpet and polished oaken walls."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8800": "west",
+      "8805": "east"
+    },
+    "timeto": {
+      "8800": 0.2,
+      "8805": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      596,
+      816,
+      614,
+      834
+    ],
+    "uid": [
+      700108
+    ]
+  }
+}

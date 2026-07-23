@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16722,
+    "title": [
+      "[Aradhul Road, Ruined Road]"
+    ],
+    "description": [
+      "Waist-high weeds sprouting along the old road, some interspersed amongst the paving stones, are joined by scrub bushes and the occasional towering tree.  A darkness hovers over the road as it leads to the north and into a thickly-canopied forest.  Barely visible over the weeds is a roughly-hewn granite tablet."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16721": "north",
+      "16723": "southeast"
+    },
+    "timeto": {
+      "16721": 0.2,
+      "16723": 0.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      277,
+      508,
+      303,
+      529
+    ]
+  }
+}

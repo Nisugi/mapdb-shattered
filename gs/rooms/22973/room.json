@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22973,
+    "title": [
+      "[Gleyminn Anni River, Cavern]"
+    ],
+    "description": [
+      "The subterraneous water passage narrows considerably without warning in this tunnel.  Lit only by a single lantern, details of the numerous rock formations are lost in vast shadows.  The wreckage of a small boat, its bow splintered against a large whale-shaped rock, bobs on the surface of the grim river."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "wayto": {
+      "22972": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?",
+      "22974": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22972": 2.2,
+      "22974": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1098,
+      876,
+      1120,
+      898
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083404
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3363,
+    "title": [
+      "[Leaftoe's Health and Bake Shop]"
+    ],
+    "description": [
+      "A brick oven radiates heat from the corner.  Flour dusts the walls and floor, almost like a light snow.  Tins of sugar and other components line shelves on the walls, and bundles of herbs hang from the ceiling.  The room is filled with happy chaos, centering on the famed baker Ma Leaftoe, who bustles about her wares."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2308": "out"
+    },
+    "timeto": {
+      "2308": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      1027,
+      699,
+      1063,
+      735
+    ],
+    "tags": [
+      "herbalist"
+    ],
+    "uid": [
+      4043866
+    ]
+  }
+}

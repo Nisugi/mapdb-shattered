@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12951,
+    "title": [
+      "[Bloodriven Village, Copper Road]"
+    ],
+    "description": [
+      "Crowded plaster buildings overlook the incredibly narrow road, their faces pockmarked with missing stucco.  Chipped bricks line the road but quickly transition to packed dirt as the street progresses away from the alley and to the west.  Bent at a funny angle, a single lamppost is planted amid the crumbling stonework."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "7989": "east",
+      "20582": "west"
+    },
+    "timeto": {
+      "7989": 0.2,
+      "20582": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      722,
+      622,
+      752,
+      651
+    ],
+    "uid": [
+      8214536
+    ]
+  }
+}

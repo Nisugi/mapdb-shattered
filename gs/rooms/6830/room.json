@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6830,
+    "title": [
+      "[Upper Trollfang, Outside Inn]"
+    ],
+    "description": [
+      "The path continues around the exterior of the drear, ramshackle shell of the old inn.  As you gaze at it, it is hard to imagine it once provided a welcome haven for weary travellers in the wilderness.  Now, as the hills of the Upper Trollfang press in around you, it inspires only a sense of fear and foreboding."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "472": "go bushes",
+      "6831": "northwest"
+    },
+    "timeto": {
+      "472": 0.2,
+      "6831": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1107,
+      717,
+      1117,
+      727
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:hill troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "some cothinar flower",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      374100
+    ]
+  }
+}

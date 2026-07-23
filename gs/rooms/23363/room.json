@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 23363,
+    "title": [
+      "[Miasmal Forest, Spectral Mist]"
+    ],
+    "description": [
+      "Weeds, black and slick with some singularly foul form of rot, grow thick in the malodorous bogs that line the twisting trails.  The bone-grey fog eddies slowly through the bent, skeletal trees.  The listless breeze is tainted with the stink of decay."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11632": ";e move 'north'; if checkpaths('northeast'); move 'northeast'; else; move 'north'; end",
+      "16122": "southeast"
+    },
+    "timeto": {
+      "11632": 0.4,
+      "16122": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      582,
+      471,
+      592,
+      481
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003040
+    ]
+  }
+}

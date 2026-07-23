@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19199,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "A neatly tended garden, oddly out of place in the otherwise marshy environment, flourishes within a tall, wire-fenced area.  Bright ribbons decorate the fence posts and wind through the wire enclosure.  A leaf-stuffed scarecrow, draped in a pink floral dress, sports a oversized lady's hat with furling ribbons dancing in the lightest breeze."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19196": "southeast",
+      "19200": "go wagon",
+      "19201": "northwest"
+    },
+    "timeto": {
+      "19196": 0.2,
+      "19200": 0.2,
+      "19201": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      463,
+      503,
+      498,
+      539
+    ]
+  }
+}

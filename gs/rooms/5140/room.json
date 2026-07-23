@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 5140,
+    "title": [
+      "[Vornavian Coast, Caverns]"
+    ],
+    "description": [
+      "The cavern levels off here for a short stretch before sloping upward to the west and downward to the east.  A crack in the north wall stretches from floor to ceiling, and many insects move in and out of the crack, drinking from the streams of running water."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5139": "west",
+      "5141": "east"
+    },
+    "timeto": {
+      "5139": 0.2,
+      "5141": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      259,
+      681,
+      269,
+      691
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red vornalite mushroom",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4202173
+    ]
+  }
+}

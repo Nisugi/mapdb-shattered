@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 5316,
+    "title": [
+      "[Deep Woods, Overgrowth]"
+    ],
+    "description": [
+      "The ground is sodden, squishing with each bit of pressure placed upon it.  The scent of mold is strong, choking out the scents of the trees and bushes attempting to grow in the greenish muck.  Mist pools here, eddying restlessly before finding its way up the small hillock to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the deep woods",
+    "wayto": {
+      "5315": "north",
+      "5317": "southwest"
+    },
+    "timeto": {
+      "5315": 0.2,
+      "5317": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1087,
+      369,
+      1097,
+      379
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:vesperti",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "soft white mushroom",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      4007013
+    ]
+  }
+}

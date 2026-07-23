@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20879,
+    "title": [
+      "[The Firebird, Upper Deck]"
+    ],
+    "description": [
+      "An ornate red bronze hatch crowns the center of the upper deck, glistening from the polished greyish wood of the planking like a jewel in the sunlight.  Spiraling wooden steps proceed down into the covered main deck, their centers worn with the passage of many feet.  A ring of etched gold surrounds the hatch.",
+      "An ornate red bronze hatch crowns the center of the upper deck, glistening from the polished greyish wood of the planking like a jewel in the starlight.  Spiraling wooden steps proceed down into the covered main deck, their centers worn with the passage of many feet.  A ring of etched gold surrounds the hatch."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20878": "go hatch",
+      "20895": "south",
+      "20897": "north"
+    },
+    "timeto": {
+      "20878": 0.2,
+      "20895": 0.2,
+      "20897": 0.2
+    },
+    "uid": [
+      4903406
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 2770,
+    "title": [
+      "[Northern Mountains, Pine Forest]"
+    ],
+    "description": [
+      "The expanse of towering pines cloaked in clumps of snow is broken by the stark silhouette of a large, wrought-iron gate straddling the trail.  It is unattached to a fence of any kind.  Across the arched top are the words 'Pinefar Trading Post', crowned by a 'P' enclosed within a circle.  Although no buildings can be seen through the gusting snow, a smudge of smoke can be glimpsed curling above the trees."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2769": "east",
+      "2771": ";e move 'north'",
+      "2796": "go path"
+    },
+    "timeto": {
+      "2769": 0.2,
+      "2771": 0.2,
+      "2796": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      355,
+      900,
+      365,
+      910
+    ],
+    "tags": [
+      "angelica root",
+      "black acorn",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "frostweed",
+      "gok nut",
+      "handful of pinenuts",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "moonflower",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "some angelica root",
+      "some bolmara lichen",
+      "some daggit root",
+      "some frostweed",
+      "some pennyroyal stem",
+      "some pine needles",
+      "some red lichen",
+      "some tree bark",
+      "some valerian root",
+      "some wyrmwood bark",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wintergreen leaf",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4563037
+    ]
+  }
+}

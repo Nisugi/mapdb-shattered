@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 14616,
+    "title": [
+      "[House Sovyn, Crystal Garden]"
+    ],
+    "description": [
+      "The flowers, trees and plants in this area of the garden seem to be made of colored crystals which chime as the wind rustles through them.  A crystal tower rises above the garden."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8754": "go path",
+      "14617": "go arch"
+    },
+    "timeto": {
+      "8754": 0.2,
+      "14617": 0.2
+    },
+    "image": "wl-house_sovyn-11481362649.png",
+    "image_coords": [
+      3,
+      1103,
+      169,
+      1192
+    ],
+    "tags": [
+      "iris blossom",
+      "small rose",
+      "some sovyn clove"
+    ],
+    "uid": [
+      210009
+    ]
+  }
+}

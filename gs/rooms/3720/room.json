@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 3720,
+    "title": [
+      "[Darkstone, Winding Tunnel]"
+    ],
+    "description": [
+      "The ceiling dips low and the floor begins rising to meet it.  You wonder if this may be the end of the line.  Still, there seems to be room to squeeze a bit further west."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3719": "northeast",
+      "3721": "west"
+    },
+    "timeto": {
+      "3719": 0.2,
+      "3721": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      650,
+      1268,
+      660,
+      1278
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:massive troll king",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      388011
+    ]
+  }
+}

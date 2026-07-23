@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 2155,
+    "title": [
+      "[Basalt Hillock, Bluff]"
+    ],
+    "description": [
+      "The trail winds around the western side of a particularly large glaes formation.  Its opposite side is blocked by a bubbling pool of magma.  Steam mixed with smoke drifts up from the pool, enveloping the rock form in a shifting mantle.  In the haze, it takes on the appearance of an old, stooped giant clutching its cloak as the wind whips the garment about."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2154": "southeast",
+      "2156": "northeast"
+    },
+    "timeto": {
+      "2154": 0.2,
+      "2156": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1208,
+      428,
+      1218,
+      438
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue poppy",
+      "cactus flower",
+      "daggerstalk mushroom",
+      "golden poppy",
+      "some brostheras grass",
+      "some tree bark",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3052002
+    ]
+  }
+}

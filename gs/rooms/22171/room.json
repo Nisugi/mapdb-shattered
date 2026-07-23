@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22171,
+    "title": [
+      "[Widow's Beach, Seashell Path]"
+    ],
+    "description": [
+      "Lush tropical foliage fades into white sands edged with tall coconut trees, and a narrow, lightly trodden path lined with seashells curves down the beach.  Barely visible amidst the dense greenery, a small vine-draped opening provides the only penetration deeper into the verdure, the sound of rapidly running water emanating from the other side."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22170": "go open",
+      "22172": "west"
+    },
+    "timeto": {
+      "22170": 0.2,
+      "22172": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      290,
+      729,
+      320,
+      758
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "meta:mapcategory:Kraken's Fall",
+      "meta:mapname:Kraken's Fall - Atoll",
+      "meta:mapshortname:Atoll",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138001
+    ]
+  }
+}

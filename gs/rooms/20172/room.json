@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20172,
+    "title": [
+      "[Cor'rah, Jungle Grove]"
+    ],
+    "description": [
+      "Creeping vines hang low, their lengths decorated by vividly hued orchid blossoms.  Coiled around a low-lying branch, poison green snakes lie motionless, their coloring providing nearly perfect camouflage until they slither away.  High overhead, two-toed sloths slowly but frequently make their way along a woody liana vine.  Infrequent breezes limp through the excessively humid air, the short-lived moments of relief from the oppressive heat a welcome torture."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20168": "southwest",
+      "20171": "southeast",
+      "20173": "west"
+    },
+    "timeto": {
+      "20168": 0.2,
+      "20171": 0.2,
+      "20173": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2040,
+      961,
+      2060,
+      979
+    ]
+  }
+}

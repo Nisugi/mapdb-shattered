@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24620,
+    "title": [
+      "[Wyvern Keep, Hallway]"
+    ],
+    "description": [
+      "A runner of thick, red woolen carpet follows the hallway north and south.  The runner covers the center of the red marble floor, providing a stable, soft, quiet area on which to walk.  Along the hallway, heavy golden velvet curtains allow entrance to private booths where one can access a personal locker.  Candles burn steadily in brass candleholders spaced evenly along the hallway's walnut walls, casting a dim but consistent illumination throughout the corridor."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "24621": "go curtain",
+      "24622": "south",
+      "10318": "north"
+    },
+    "timeto": {
+      "24621": 0.2,
+      "24622": 0.2,
+      "10318": 0.2
+    },
+    "tags": [
+      "publiclockers"
+    ],
+    "uid": [
+      14104006
+    ]
+  }
+}

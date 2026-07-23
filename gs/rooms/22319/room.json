@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22319,
+    "title": [
+      "[Rumor Woods, Equid Track]"
+    ],
+    "description": [
+      "The angled path leads towards the market area of the woods, the sound of whinnying horses emanating further south.  Staggered racks of gear are laid out on crudely forged iron forms, the saddles and reins well-crafted despite the shoddy displays.  Equine-sized breastplates and tooled harnesses sit upon woolen blankets in the stalls, protected from the muddy grounds below."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22291": "northwest",
+      "22314": "east",
+      "22320": "go shed",
+      "22321": "go stall",
+      "22323": "go tent",
+      "22324": "southeast"
+    },
+    "timeto": {
+      "22291": 0.2,
+      "22314": 0.2,
+      "22320": 0.2,
+      "22321": 0.2,
+      "22323": 0.2,
+      "22324": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      586,
+      744,
+      628,
+      789
+    ],
+    "uid": [
+      8208724
+    ]
+  }
+}

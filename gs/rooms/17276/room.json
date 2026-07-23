@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 17276,
+    "title": [
+      "[Warrior Guild, Hippodrome]"
+    ],
+    "description": [
+      "The garden is filled with topiaries, clipped hedges and geometric beds of flora.  Small shade trees provide opportunistic resting places to sit and idle the hours away, submerged in contemplation of nature."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "17273": "southwest",
+      "17277": "north"
+    },
+    "timeto": {
+      "17273": 0.2,
+      "17277": 0.2
+    },
+    "image": "warrior_guilds-1268684755.png",
+    "image_coords": [
+      1416,
+      718,
+      1438,
+      740
+    ],
+    "tags": [
+      "warrior guild leaves",
+      "warrior guild shrubbery"
+    ],
+    "uid": [
+      252056
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3699,
+    "title": [
+      "[Darkstone, A Dark Tunnel]"
+    ],
+    "description": [
+      "Darkness blankets you like a thick cloak weighing heavily across your shoulders.  Struggling to focus on something, anything, you spot a skeleton partially buried in the mud."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3698": ";e move 'go panel'",
+      "3700": "down"
+    },
+    "timeto": {
+      "3698": 0.2,
+      "3700": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      488,
+      1161,
+      498,
+      1171
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:massive troll king",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      388002
+    ]
+  }
+}

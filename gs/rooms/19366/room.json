@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19366,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "The collection of stilt-raised buildings and platforms have not hindered the expansion of greenery here.  A grouping of striped pitcher plants silently await the arrival of living meals, their coloring and scent luring in victims from both above and below."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19360": "west",
+      "19367": "go canvas tent",
+      "19368": "go yellow tent",
+      "19369": "southeast"
+    },
+    "timeto": {
+      "19360": 0.2,
+      "19367": 0.2,
+      "19368": 0.2,
+      "19369": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      776,
+      95,
+      810,
+      132
+    ]
+  }
+}

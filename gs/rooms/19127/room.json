@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19127,
+    "title": [
+      "[Albatross, Captain's Taproom]"
+    ],
+    "description": [
+      "Leaded crystal windows line the fore and starboard walls, and a lacquered rosewood bar stands at a diagonal in one corner, its gilted carvings sparkling in the starlight.  A pair of crystal doors leads to a small starboard balcony, and there is an arch in the portside wall.  Darkly hued chestnut marble covers the floor, its alabaster and gold veins forming an albatross at the center.",
+      "Leaded crystal windows line the fore and starboard walls, and a lacquered rosewood bar stands at a diagonal in one corner, its gilted carvings sparkling in the daylight.  A pair of crystal doors leads to a small starboard balcony, and there is an arch in the portside wall.  Darkly hued chestnut marble covers the floor, its alabaster and gold veins forming an albatross at the center."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19120": "climb staircase",
+      "19128": "go doors",
+      "19133": "south",
+      "19134": "east"
+    },
+    "timeto": {
+      "19120": 0.2,
+      "19128": 0.2,
+      "19133": 0.2,
+      "19134": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      368,
+      180,
+      401,
+      214
+    ]
+  }
+}

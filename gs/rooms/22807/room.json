@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22807,
+    "title": [
+      "[Icebriar Lake, Winter's Edge]"
+    ],
+    "description": [
+      "Barely visible behind large drifts of cold-hardened snow, a frozen lake glitters in the ambient light.  A large riverstone manor sits on a small rise, surrounded by several outbuildings, and the cobblestone path ends abruptly at a foreboding thicket of trees and briars.  Several twisting trails lead behind the manor to additional buildings."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22805": "northwest",
+      "22816": "go thicket",
+      "23051": "go smithy"
+    },
+    "timeto": {
+      "22805": 0.2,
+      "22816": 0.2,
+      "23051": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1321,
+      204,
+      1344,
+      227
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083079
+    ]
+  }
+}

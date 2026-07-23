@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20225,
+    "title": [
+      "[Collectibles Shop]"
+    ],
+    "description": [
+      "Numerous neatly labeled bins line the walls of this well-tended establishment, displaying a myriad of trinkets, doodads, and kitsch.  Large paned windows have been thrown open to allow ample moonlight and the comforting island breeze into the shop, though not a speck of dust or sand is visible anywhere.  Thick, immaculate rugs, in neutral earth tones, cover the center of the open floorplan, providing soft, secure footing as the shopkeeper busily checks and rechecks each bin repeatedly."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "3655": "out"
+    },
+    "timeto": {
+      "3655": 0.2
+    },
+    "tags": [
+      "collectible",
+      "collectibles"
+    ]
+  }
+}

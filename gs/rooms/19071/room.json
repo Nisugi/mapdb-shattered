@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19071,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "The quiet peeping of tiny bats echoes through this high ceilinged part of the passage.  Several bats flit northward as you enter the room and disappear in the veil of darkness that silently envelops them."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19070": "southwest",
+      "19072": "north"
+    },
+    "timeto": {
+      "19070": 0.2,
+      "19072": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1076,
+      939,
+      1087,
+      950
+    ]
+  }
+}

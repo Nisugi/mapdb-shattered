@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8153,
+    "title": [
+      "[Hummingbird Pond, South Bank]"
+    ],
+    "description": [
+      "Cottages line the road, their backs tucked neatly against the hillside. A collection of mussel shells suspended from thin silk threads hangs from a garden arch, which spans the cobbled entrance of one of the homes.  As the wind caresses them, the shells make a pleasant melody."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8152": "northwest",
+      "8154": "east"
+    },
+    "timeto": {
+      "8152": 0.2,
+      "8154": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      967,
+      692,
+      985,
+      710
+    ],
+    "tags": [
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701310
+    ]
+  }
+}

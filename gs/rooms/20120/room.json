@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20120,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "The soft green grass mutes footsteps and other movements, and its vibrant green color is dotted with patches of deep red passionflowers.  Standing tall throughout the foothills are groups of angular red heliconias standing atop lanky green stalks."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20114": "southwest",
+      "20119": "east"
+    },
+    "timeto": {
+      "20114": 0.2,
+      "20119": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      400,
+      2240,
+      419,
+      2260
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 7363,
+    "title": [
+      "[Shadow Plain]"
+    ],
+    "description": [
+      "Broken limbs from ancient trees litter the ground.  The wind blows by shaking the dark tumbleweed stuck in the tree branches.  A slimy black sludge cakes the remaining trees."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7362": "northeast",
+      "7364": "north",
+      "7385": "northwest"
+    },
+    "timeto": {
+      "7362": 0.2,
+      "7364": 0.2,
+      "7385": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1306,
+      1128,
+      1314,
+      1136
+    ],
+    "tags": [
+      "creature:night mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2160029
+    ]
+  }
+}

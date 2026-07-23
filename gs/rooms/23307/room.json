@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 23307,
+    "title": [
+      "[Mistydeep, Northern Strand]"
+    ],
+    "description": [
+      "Wild geese congregate midstream, honking noisily at anyone or anything that comes near.  Upstream, a tree-covered isle parts the waters, its lush shore creating a haven for fish and small animals.  To the east, a wide game trail leads from the riverbank into the untamed weald.  Rustling brush is accompanied by a quick glimpse of something brown, though it moved far too quickly to identify with surety.  Across the river, the shore bends gently south, with boulders of varying size extending into the water.",
+      "Small bubbles break the surface of the water as fish come to the surface to feed.  Upstream, a tree-covered isle parts the waters, its lush shore creating a haven for fish and small animals.  To the east, a wide game trail leads from the riverbank into the untamed weald.  Rustling brush is accompanied by a quick glimpse of something dark, though it moved far too quickly to identify with surety.  Across the river, the shore bends gently south, with boulders of varying size extending into the water."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23304": "swim northwest",
+      "23306": "swim west",
+      "23308": "swim southwest",
+      "23309": "swim south"
+    },
+    "timeto": {
+      "23304": 0.2,
+      "23306": 0.2,
+      "23308": 0.2,
+      "23309": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1278,
+      846,
+      1303,
+      871
+    ],
+    "uid": [
+      14117020
+    ]
+  }
+}

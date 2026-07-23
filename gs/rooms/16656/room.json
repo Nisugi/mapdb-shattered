@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16656,
+    "title": [
+      "[Underground Tunnel]"
+    ],
+    "description": [
+      "Thick spiderwebs cover the dirt walls and ceiling, the creatures moving within them only faintly visible in the dim light from the northeast.  A waft of cool air brings a damp, earthy smell from the southwest."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16650": "northeast",
+      "16667": "southwest"
+    },
+    "timeto": {
+      "16650": 0.2,
+      "16667": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      297,
+      968,
+      332,
+      1001
+    ],
+    "uid": [
+      261055
+    ]
+  }
+}

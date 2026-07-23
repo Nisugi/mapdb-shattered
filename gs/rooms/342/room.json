@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 342,
+    "title": [
+      "[East Row, Spinewood Way]"
+    ],
+    "description": [
+      "Despite the road's namesake, there isn't a single growth of spinewood to be seen.  Instead, the roadway is lined by hulking monir barrels filled with miniature stylized spinewood trees, complete with artificial pale pink flowers."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "341": "south",
+      "343": "north",
+      "354": "east"
+    },
+    "timeto": {
+      "341": 0.2,
+      "343": 0.2,
+      "354": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1344,
+      93,
+      1354,
+      103
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      731026
+    ]
+  }
+}

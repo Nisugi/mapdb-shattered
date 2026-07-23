@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20206,
+    "title": [
+      "[Jungle Clearing]"
+    ],
+    "description": [
+      "Tangled vines spill out of the jungle and past the bright white stones that create the border between the dense jungle and the moss-covered clearing.  Ruffled pink passionflowers mingle with gold yellow passionfruits along the lower edges of the cord-like vine, while broad leaves decorate the higher sections that cling to the nearby trees."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20203": "northeast",
+      "20205": "north"
+    },
+    "timeto": {
+      "20203": 0.2,
+      "20205": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1438,
+      2483,
+      1456,
+      2502
+    ]
+  }
+}

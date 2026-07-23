@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24203,
+    "title": [
+      "[Czeroth Subterrane, Tunnelway]"
+    ],
+    "description": [
+      "The cavern's ceiling droops precipitously toward a narrow tunnel in the west.  Water drips from the jagged mouth in an even patter, giving the impression of a maw trailing drips of saliva.  A patch of small crystals sprouts from the ground near the aperture.  Murky yellow light flickers fitfully in the depths of the multifaceted gems, casting a winking luminescence over shallow pools of water occupying depressions in the rough ground."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24204": "west",
+      "24195": "southwest"
+    },
+    "timeto": {
+      "24204": 0.2,
+      "24195": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1599,
+      163,
+      1620,
+      191
+    ],
+    "uid": [
+      13041016
+    ]
+  }
+}

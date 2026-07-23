@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22135,
+    "title": [
+      "[Angargreft, Burrow]"
+    ],
+    "description": [
+      "Laying in a corroded depression within the floor of the burrow, an immense wormsilk cocoon casts waves of luminescence that outshines the surrounding gunk's phosphorescent light.  Filling the pit are the fused remnants of a small fortune in golden coins, joined into a heavy mass studded here and there with trapped gemstones.  Holes worn in the ceiling reveal winking threads of the aurora in the sky above the mausoleum."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, south, west, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22119": "east",
+      "22131": "north",
+      "22132": "northwest",
+      "22133": "west",
+      "22134": "south",
+      "22139": "southeast"
+    },
+    "timeto": {
+      "22119": 0.2,
+      "22131": 0.2,
+      "22132": 0.2,
+      "22133": 0.2,
+      "22134": 0.2,
+      "22139": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      781,
+      227,
+      797,
+      241
+    ],
+    "uid": [
+      7503484
+    ]
+  }
+}

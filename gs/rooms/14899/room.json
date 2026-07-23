@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14899,
+    "title": [
+      "[Dome of Memories]"
+    ],
+    "description": [
+      "Decorative crescent openings in the ceiling grant a view of the sky above.  Moonlight filters through the openings, softly illuminating the chamber.  A small white owl rests nearby, alert but unafraid.  Its song is repetitive, but reassuring.",
+      "Decorative crescent openings in the ceiling grant a view of the sky above and create a pretty pattern of shadows upon the floor as the sunlight overhead filters through.  A small white bird trilling a pleasant song is perched nearby, quite at ease in one of the slivered vents."
+    ],
+    "paths": [
+      "Obvious exits: north, south, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14898": "down",
+      "14900": "south",
+      "14902": "north"
+    },
+    "timeto": {
+      "14898": 0.2,
+      "14900": 0.2,
+      "14902": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      975,
+      93,
+      999,
+      119
+    ],
+    "uid": [
+      101064
+    ]
+  }
+}

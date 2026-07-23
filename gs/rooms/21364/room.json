@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 21364,
+    "title": [
+      "[Red Forest, Deep Woods]"
+    ],
+    "description": [
+      "The ground is carpeted by a wide swathe of lush green foliage, the area consisting of countless small paths winding in and out of the dense woods.  Wildflowers border some of the trails, while thick patches of lichen hug the base of countless trees."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "21360": "west",
+      "21365": "north"
+    },
+    "timeto": {
+      "21360": 0.2,
+      "21365": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      633,
+      440,
+      646,
+      453
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480259
+    ]
+  }
+}

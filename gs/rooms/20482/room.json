@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20482,
+    "title": [
+      "[The Protected Coif, Salon]"
+    ],
+    "description": [
+      "Small, but cozy, this modest cabin offers little in the way of comfortable home amenities.  A small window rests above a neatly made bed, and a claw-footed dresser fits snugly against the wall beneath a teak-framed portrait.  Thin streamers of yellow silk have been hung from the ceiling in an obvious attempt to add some colorful decor to this otherwise crude dwelling, their nearly transparent skeins clinging to a smooth teak door and a nearby teak shelf."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20481": "go door"
+    },
+    "timeto": {
+      "20481": 0.2
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24477,
+    "title": [
+      "[Titan's Deluge, West Bank]"
+    ],
+    "description": [
+      "A massive stone bridge spans the crest of the waterfall, built from the same stone as the cliffs that soar around it.  Frequent bolts of lightning launched from the sky strike the water nearby, causing the formation of dense steam that floats and curls around the structure."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24476": "go bridge",
+      "24480": "northwest"
+    },
+    "timeto": {
+      "24476": 0.2,
+      "24480": 0.2
+    },
+    "uid": [
+      13150404
+    ]
+  }
+}

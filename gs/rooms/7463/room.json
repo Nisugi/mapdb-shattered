@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7463,
+    "title": [
+      "[Dark Grotto, Small Tunnel]"
+    ],
+    "description": [
+      "The irregular walls of the tunnel have been worn smooth, as if they had been polished with abrasive cloths.  There are no jagged edges, no scratches or other marks in the stone, no signs that the tunnel is anything but a natural formation."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7462": ";e fput 'kneel' unless kneeling? or (Char.race =~ /Dwarf|Halfling|Gnome/); move 'northeast'",
+      "7464": ";e fput 'kneel' unless kneeling? or (Char.race =~ /Dwarf|Halfling|Gnome/); move 'southwest'"
+    },
+    "timeto": {
+      "7462": 0.2,
+      "7464": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      834,
+      907,
+      844,
+      917
+    ],
+    "tags": [
+      "magru",
+      "some blackened moss",
+      "some cave moss",
+      "some glowing green lichen",
+      "sponge mushroom"
+    ],
+    "uid": [
+      94006
+    ]
+  }
+}

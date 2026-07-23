@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8135,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "A faintly glowing vein of quartz streaks through the dark granite of the northern wall like a bolt of lightning.  Though the width of the vein varies, the average is about a hand's span.  The quartz is an opaque white, reminiscent of dirty or cloudy ice."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8134": "northwest",
+      "8136": "east"
+    },
+    "timeto": {
+      "8134": 0.2,
+      "8136": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1306,
+      777,
+      1316,
+      787
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003016
+    ]
+  }
+}

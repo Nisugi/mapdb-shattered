@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16427,
+    "title": [
+      "[Rogue Guild, A Curtained Table]"
+    ],
+    "description": [
+      "Thick brocade curtains shield this quiet table from the rest of the room, providing a measure of privacy and muffling much of the sound from outside.  A small oil lamp in the center of the table illuminates the richly-panelled wall and the shimmering thread of the curtains."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16423": "out"
+    },
+    "timeto": {
+      "16423": 0.2
+    },
+    "uid": [
+      261008
+    ]
+  }
+}

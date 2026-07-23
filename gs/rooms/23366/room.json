@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 23366,
+    "title": [
+      "[Abbey Stables, Caravan Master]"
+    ],
+    "description": [
+      "The center of the stables has been turned into a makeshift office by an old maplewood counter that demarcates the workspace of a harried caravan master.  Framed by horse stalls along either wall, the hay-strewn space is well-lit and breezy, the air kept fresh by a large window along one wall that lets in a crisp, cold breeze."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "23365": "south",
+      "23367": "north",
+      "22154": ";e UserVars.mapdb_hinterwilds_location = 'IM';multifput 'inquire','order 3','order confirm';waitfor 'The wagon comes to a halt','The wagon draws to an abrupt halt','the caravan comes to a stop';",
+      "221": ";e multifput 'inquire','order 1','order confirm';waitfor 'The wagon comes to a halt','The wagon draws to an abrupt halt','the caravan comes to a stop';",
+      "2773": ";e multifput 'inquire','order 2','order confirm';waitfor 'The wagon comes to a halt','The wagon draws to an abrupt halt','the caravan comes to a stop';"
+    },
+    "timeto": {
+      "23365": 0.2,
+      "23367": 0.2,
+      "22154": 3600,
+      "221": 3600,
+      "2773": 3600
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      379,
+      963,
+      433,
+      1016
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:day:2022-10",
+      "silver-cost:22154:3000",
+      "silver-cost:221:3000",
+      "silver-cost:2773:3000"
+    ],
+    "uid": [
+      4132017
+    ]
+  }
+}

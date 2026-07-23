@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20453,
+    "title": [
+      "[Caligos Isle, Black Sand Runnel]"
+    ],
+    "description": [
+      "Ridges created by the most recent storm disrupt the beach with tracing mounds edging a deep runnel.  Inside the pool, stars and moonlight are reflected along the surface of the dark still water barely revealing a colony of baby starfish.  A ring of torches helps direct diggers away from the large sunken depression."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20452": "northeast",
+      "20454": "southwest"
+    },
+    "timeto": {
+      "20452": 0.2,
+      "20454": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      757,
+      535,
+      770,
+      545
+    ]
+  }
+}

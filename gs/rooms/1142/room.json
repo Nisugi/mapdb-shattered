@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 1142,
+    "title": [
+      "[Locksmehr River, Rope Bridge]"
+    ],
+    "description": [
+      "Water sprays up into the air in all directions as it pounds the large boulders of the river below the rope.  To the north, the river bends slightly as it comes down out of the mountains.  To the south it flows quickly around to the west towards Wehnimer's Landing.  The river has cut a wide swath through the lush forest, creating bluffs above the banks on either side of the rough rapids."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1141": "east",
+      "1143": "west"
+    },
+    "timeto": {
+      "1141": 15.0,
+      "1143": 15.0
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      725,
+      981,
+      735,
+      991
+    ],
+    "tags": [
+      "no forageables",
+      "some basal moss",
+      "some calamia fruit"
+    ],
+    "uid": [
+      13000050
+    ]
+  }
+}

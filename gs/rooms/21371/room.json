@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21371,
+    "title": [
+      "[Dark Cavern]"
+    ],
+    "description": [
+      "The monotony of the dusty dirt floor is unbroken save for a few patches of the same dark rock that comprise the walls of the cramped chamber peeking up through some of the more worn sections.  The angle of the tunnel turns sharply here, only a single torch upon the wall lighting the way.  A foul stench rides on the drafts flowing in from the north, saturating the moist air with the smell of rot."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "21370": "southeast",
+      "21372": "north"
+    },
+    "timeto": {
+      "21370": 0.2,
+      "21372": 0.2
+    }
+  }
+}

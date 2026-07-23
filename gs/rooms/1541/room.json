@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 1541,
+    "title": [
+      "[Solhaven, Niima's Walk]"
+    ],
+    "description": [
+      "Midway between Solhaven's shoreline and Niima's temple to the west, the solidity of the balustraded causeway gives small reassurance when flanked on either hand by Charl's realm.  The worn stones of the walk and the polished rails speak of the reverence and devotion harbored by devotees of The Daughter of the Sea, and of the countless numbers who have trod this path before."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "1538": "east",
+      "1542": "west"
+    },
+    "timeto": {
+      "1538": 0.2,
+      "1542": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      514,
+      1080,
+      538,
+      1104
+    ],
+    "uid": [
+      4902004
+    ]
+  }
+}

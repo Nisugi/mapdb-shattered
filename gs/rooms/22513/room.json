@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 22513,
+    "title": [
+      "[West Docks, Firestone Catwalk]"
+    ],
+    "description": [
+      "Alternating glaes-banded planks stretch from one end of the catwalk to the other.  An oak and glaes shop and a saltstained teak building rest on stilts above the ocean water below, and marking the top of a wide ramp, a single sun-bleached flag rests atop a nearby wooden pillar, flapping in the ever-present ocean breeze."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1870": "go ramp",
+      "22514": "go shop",
+      "22515": "go building",
+      "22516": "south"
+    },
+    "timeto": {
+      "1870": 0.2,
+      "22514": 0.2,
+      "22515": 0.2,
+      "22516": 0.2
+    },
+    "uid": [
+      7123101
+    ]
+  }
+}

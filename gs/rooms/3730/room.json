@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 3730,
+    "title": [
+      "[Thanatoph, Highland Hills]"
+    ],
+    "description": [
+      "A chill wind howls in your ears, causing you to stop for a moment to examine your surroundings and make sure that the wind is the only source of the howling.  Through the treetops to the northeast you catch a glimpse of the expanse of Potter's Field."
+    ],
+    "paths": [
+      "Obvious paths: east, west, up, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3577": "west",
+      "3729": "down",
+      "3731": "east",
+      "3764": "up"
+    },
+    "timeto": {
+      "3577": 0.2,
+      "3729": 0.2,
+      "3731": 0.2,
+      "3764": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      429,
+      912,
+      439,
+      922
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:mountain lion",
+      "creature:red bear",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291030
+    ]
+  }
+}

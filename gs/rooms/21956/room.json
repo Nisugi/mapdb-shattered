@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 21956,
+    "title": [
+      "[Brindlestoat's, Moneylender]"
+    ],
+    "description": [
+      "A crooked wooden desk dominates the small nook to the eastern end of the jeweler's shop.  A tattered green banner above is stitched with piles of glinting coins.  At the desk sits a wizened halfling moneylender who pores over his ledgers with squinting eyes."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21952": "west"
+    },
+    "timeto": {
+      "21952": 0.2
+    },
+    "tags": [
+      "bank"
+    ],
+    "uid": [
+      7503260
+    ]
+  }
+}

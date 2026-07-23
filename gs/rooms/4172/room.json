@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 4172,
+    "title": [
+      "[Minion Quarters]"
+    ],
+    "description": [
+      "This cavern is caked with dried blood which coats the floor and walls in this area drinking in all the light.  Every cave looks like the last as you struggle to find your way around inside them."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "4171": ";e unless checkloot.include?('door'); move 'south'; fput 'search'; move 'go stair'; move 'southwest'; move 'southwest'; move 'southeast'; move 'go crack'; move 'north'; end; move 'go door'",
+      "4173": ";e unless checkloot.include?('door'); move 'south'; fput 'search'; move 'go stair'; move 'southwest'; move 'southwest'; move 'southeast'; move 'go crack'; move 'north'; end; move 'south'",
+      "4174": ";e move 'south' while checkpaths('south')",
+      "16806": "north"
+    },
+    "timeto": {
+      "4171": 1.8,
+      "4173": 1.8,
+      "4174": 0.6,
+      "16806": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      767,
+      835,
+      777,
+      845
+    ],
+    "tags": [
+      "cave moss",
+      "creature:lesser mummy",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "no-auto-map",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2138116
+    ]
+  }
+}

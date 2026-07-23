@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7437,
+    "title": [
+      "[The Broken Lands, Jagged Plain]"
+    ],
+    "description": [
+      "Huge boulders and jagged rocks are the predominant features on the vast plain that stretches out to the east.  The high, sheer cliff which looms above you to the west and southwest is clean and straight, as if cut with some gargantuan knife.  The cliff face is featureless, except for a small, jagged opening at the base of the cliff."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7436": ";e move 'go opening'",
+      "7438": ";e move 'northeast'",
+      "7439": ";e move 'east'",
+      "7440": ";e move 'north'",
+      "7447": ";e move 'southeast'"
+    },
+    "timeto": {
+      "7436": 0.2,
+      "7438": 0.2,
+      "7439": 0.2,
+      "7440": 0.2,
+      "7447": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      596,
+      898,
+      606,
+      908
+    ],
+    "tags": [
+      "creature:giant fog beetle",
+      "creature:hooded figure",
+      "large black toadstool",
+      "some blackened moss"
+    ],
+    "uid": [
+      306017
+    ]
+  }
+}

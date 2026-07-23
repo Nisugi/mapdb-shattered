@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 523,
+    "title": [
+      "[Coastal Cliffs, Wrecked Village]"
+    ],
+    "description": [
+      "Grass has grown over the earthen floor of a nearby building, and moss clings to the crumbling stone, eroding it further.  A large firepit dominating the center of the main chamber indicates that this may have been a smokehouse of sorts.  A scattering of fish bones tends to support that conclusion."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "515": "north",
+      "524": "southwest"
+    },
+    "timeto": {
+      "515": 0.2,
+      "524": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      511,
+      988,
+      521,
+      998
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:leaper",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some wingstem root",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      67026
+    ]
+  }
+}

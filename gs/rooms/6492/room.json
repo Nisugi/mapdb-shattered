@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6492,
+    "title": [
+      "[Monastery, Meditation Room]"
+    ],
+    "description": [
+      "This small room is quiet and restful.  A beautiful geometric pattern has been inlaid in the west wall, with four plain stone benches facing it."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6489": "east"
+    },
+    "timeto": {
+      "6489": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      255,
+      1032,
+      265,
+      1042
+    ],
+    "tags": [
+      "creature:ki-lin",
+      "creature:monastic lich",
+      "creature:spectral monk"
+    ],
+    "uid": [
+      95159
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 17080,
+    "title": [
+      "[Manor House, Attic]"
+    ],
+    "description": [
+      "The attic extends north beneath the peak of the manor house's roof.  Within the shadows lie broken furniture, empty sacks and scattered pieces of dust-covered clothing."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "17079": "east"
+    },
+    "timeto": {
+      "17079": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      1129,
+      941,
+      1137,
+      948
+    ]
+  }
+}

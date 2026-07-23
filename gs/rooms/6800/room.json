@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 6800,
+    "title": [
+      "[Wehntoph, Northern Slopes]"
+    ],
+    "description": [
+      "The wind carries a sharp edge, cutting through even the heaviest apparel.  The vale is a distant carpet of green, and the mountain looms taller than ever.  Ragweed, spindly brush and loose stones are all that seem to take hold upon this slope."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "the northern slopes of Wehntoph",
+    "wayto": {
+      "6799": "northwest",
+      "6801": "northeast",
+      "6808": "southeast"
+    },
+    "timeto": {
+      "6799": 0.2,
+      "6801": 0.2,
+      "6808": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      525,
+      1212,
+      535,
+      1222
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "bunch of wild grapes",
+      "creature:ogre warrior",
+      "creature:puma",
+      "creature:thunder troll",
+      "creature:wind witch",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of blueberries",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "some motherwort",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4302016
+    ]
+  }
+}

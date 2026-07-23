@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22234,
+    "title": [
+      "[Ruins, Terrace of Cages]"
+    ],
+    "description": [
+      "Piles of cages strung with thick ropes border the platform, the rest of its expanse covered in petite huts.  Each hut is just large enough to fit a single bed, and some are adorned with odd bits of sinew, bone, seaweed, or shells."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22221": "south"
+    },
+    "timeto": {
+      "22221": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      511,
+      347,
+      540,
+      378
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138213
+    ]
+  }
+}

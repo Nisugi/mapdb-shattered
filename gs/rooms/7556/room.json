@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 7556,
+    "title": [
+      "[Twisting Tunnel]"
+    ],
+    "description": [
+      "The tunnel ends here in a rubble and boulder choked cave in.  Sparkling veins of minerals reflect and magnify the light shed by the glowing moss to make this dead-end well lit.  The scratching and growling that fills the rest of this network of tunnels is much fainter here as if the light has driven away the denizens of this place."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7555": "southwest"
+    },
+    "timeto": {
+      "7555": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      367,
+      882,
+      377,
+      892
+    ],
+    "tags": [
+      "ayana leaf",
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:relnak",
+      "creature:thyril",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some cave moss",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      490012
+    ]
+  }
+}

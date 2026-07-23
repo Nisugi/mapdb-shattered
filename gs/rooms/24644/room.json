@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24644,
+    "title": [
+      "[Seethe Naedal, Rocky Trail]"
+    ],
+    "description": [
+      "Climbing at steep angle, the rocky path disappears from view as it curves around a large boulder that rolled down the mountainside.  Other clear signs of weathering are evident in the awkward position of trees and shrubs clinging to the rocky wall.  Bits of dust and debris blow about as the cold wind continues in sharp, stinging gusts."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24645": "go path",
+      "24643": "south"
+    },
+    "timeto": {
+      "24645": 0.2,
+      "24643": 0.2
+    },
+    "uid": [
+      13205006
+    ]
+  }
+}

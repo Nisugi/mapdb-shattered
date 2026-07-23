@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24428,
+    "title": [
+      "[Giant's Ridge, Lower Trail]"
+    ],
+    "description": [
+      "Long tree branches bend and extend across the trail from both sides, a moderately protective canopy from recurring rainstorms.  Cut, debarked logs are evenly spaced in a line along the more lofty sections of the trail, allowing for valuable footing on an otherwise slippery slope.  A tremendous boom of thunder followed by a distant flash of light and the crackling of a tree branch ripping away from its birthplace is commonplace."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24427": "down",
+      "24429": "up"
+    },
+    "timeto": {
+      "24427": 0.2,
+      "24429": 0.2
+    },
+    "uid": [
+      13150202
+    ]
+  }
+}

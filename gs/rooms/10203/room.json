@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 10203,
+    "title": [
+      "[Grassland]"
+    ],
+    "description": [
+      "Algae-coated stones provide dry but slippery footing along the edge of the streambed.  The shadowy forms of larger boulders can be seen beneath the surface of the water, closer to the center of the stream.  To the west, the stream widens out into a small deep pond."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "10201": "north",
+      "10202": "west",
+      "10205": "east"
+    },
+    "timeto": {
+      "10201": 0.2,
+      "10202": 0.2,
+      "10205": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      173,
+      489,
+      183,
+      499
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "bunch of wild grapes",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wood violet",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      14012101
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 602,
+    "title": [
+      "[Ta'Illistim Weaponry]"
+    ],
+    "description": [
+      "Nearly dark and extremely warm, the weaponry resonates with the rythmic sound of a hammer on anvil coming from a back room.  An iron brazier casts a dim reddish light across the shop, glinting off the weapons displayed on various racks."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "528": "out"
+    },
+    "timeto": {
+      "528": 0.2
+    },
+    "tags": [
+      "weaponshop"
+    ],
+    "uid": [
+      13104075
+    ]
+  }
+}

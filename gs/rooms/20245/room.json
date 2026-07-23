@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20245,
+    "title": [
+      "[Collectibles Shop]"
+    ],
+    "description": [
+      "This carefully cut warehouse is shaped into a near perfect square.  Pedestals of living rock have been sculpted at exact intervals throughout the entire area.  Each one is carefully adorned with the finest of collectible treasures that one can find.  Several attendants wait nearby, ready to serve the needs of any potential customers."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "1010": "out"
+    },
+    "timeto": {
+      "1010": 0.2
+    },
+    "tags": [
+      "collectible",
+      "collectibles"
+    ],
+    "uid": [
+      13010050
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 8839,
+    "title": [
+      "[Troll's Way, Gnome Corner]"
+    ],
+    "description": [
+      "The jumbled lane ends in a sorry excuse for a cul-de-sac.  Buildings stand haphazardly around a disjointed turn in the road.  The homes are built of stone, with roofs thatched in scanty shrub.  A lively group of small statues stands in one corner of the circle,  carved as a trio of prancing, bearded gnomes."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8838": "east"
+    },
+    "timeto": {
+      "8838": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      146,
+      722,
+      164,
+      740
+    ],
+    "uid": [
+      701369
+    ]
+  }
+}

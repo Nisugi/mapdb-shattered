@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10376,
+    "title": [
+      "[Cleric Guild, Courtyard]"
+    ],
+    "description": [
+      "Rows of neatly-trimmed hedges line the walkway leading toward an ivory-walled building to the east, while a smaller domed structure is visible to the north.  Oak trees stretch their gnarled limbs across the sky, their large boughs filled with a healthy collection of verdant leaves.  Carved wooden benches beneath the trees bear ornate, looping designs across their richly-stained surfaces, and the buzz of daily life filters in faintly from beyond the courtyard."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "3535": "go gate",
+      "10377": "north"
+    },
+    "timeto": {
+      "3535": 0.2,
+      "10377": 0.2
+    },
+    "image": "en-ta_vaalor_cleric_guild.png",
+    "image_coords": [
+      208,
+      931,
+      260,
+      983
+    ],
+    "tags": [
+      "clericguild",
+      "small daisy",
+      "some acantha leaf"
+    ],
+    "uid": [
+      675001
+    ]
+  }
+}

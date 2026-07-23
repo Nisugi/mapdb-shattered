@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 16153,
+    "title": [
+      "[Oteska's Haven, Armory Rooftop]"
+    ],
+    "description": [
+      "The rooftop is surprisingly sturdy.  A low parapet lines the roof facing the muddy walkway between the buildings.  The light from the sun barely filters through the thick fog.  From this vantage point the rooftops of the other wooden buildings are clearly visible through the fog."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11671": "down"
+    },
+    "timeto": {
+      "11671": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      841,
+      65,
+      851,
+      75
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      5004050
+    ]
+  }
+}

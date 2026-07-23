@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22220,
+    "title": [
+      "[Ruins, Stone Bridge]"
+    ],
+    "description": [
+      "This narrow stone bridge held aloft by iron-banded pillars offers a gently curving connection point between platforms, while thin rope railings span its entirety.  A carved circular platform rests below, partially submerged in the crystal blue water."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22219": "east",
+      "22221": "southwest"
+    },
+    "timeto": {
+      "22219": 0.2,
+      "22221": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      561,
+      382,
+      592,
+      414
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138214
+    ]
+  }
+}

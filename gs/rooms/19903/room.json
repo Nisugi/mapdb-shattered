@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19903,
+    "title": [
+      "[Locus Lyceum, Entry]"
+    ],
+    "description": [
+      "Orange-dyed zebra wood spreads across the floors of the foyer and branches outward towards the eastern and western corridors, while warm tangerine-hued paint decorates the bamboo-framed paper screens that form the walls.  Two screens, one on the southern wall and the other on the northern, stand wide open and allow cool moonlight to filter through the air.  Several couches and chairs are arranged in social circles throughout the area amid a plethora of palm-potted urns and lotus-filled vases."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "3645": "go arch",
+      "19904": "northwest",
+      "19905": "north",
+      "19907": "northeast"
+    },
+    "timeto": {
+      "3645": 0.2,
+      "19904": 0.2,
+      "19905": 0.2,
+      "19907": 0.2
+    }
+  }
+}

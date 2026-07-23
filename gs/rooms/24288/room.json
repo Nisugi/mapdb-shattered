@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24288,
+    "title": [
+      "[Seething Crescent, Cells]"
+    ],
+    "description": [
+      "The overwhelming stench of blood blankets the tunnel, worsened by the heat belching from geothermic vents furrowing the walls.  Ringed by tumorous slime molds attracted by the subterranean moisture, the gashes look like wet, uneven mouths.  Several niches large enough to hold several humanoids have been etched out of the rock to either side of the winding path, half barred by walls of hardened resin.  One open chamber's floor is tacky with half-clotted gore."
+    ],
+    "paths": [
+      "Obvious exits: west, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24287": "northwest",
+      "24289": "west"
+    },
+    "timeto": {
+      "24287": 0.2,
+      "24289": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1041,
+      672,
+      1068,
+      701
+    ],
+    "uid": [
+      13041217
+    ]
+  }
+}

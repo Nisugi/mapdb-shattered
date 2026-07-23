@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20005,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Tall rosewood trees rise high up above the forest's thick canopy.  To the south, a group of slick boulders form a shallow tunnel.  Dense groups of leafy ferns grow between the wide trunks.  The thick air lies heavily on the damp vegetation."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20001": "north",
+      "20006": "go boulders",
+      "20007": "west",
+      "20014": "east"
+    },
+    "timeto": {
+      "20001": 0.2,
+      "20006": 0.2,
+      "20007": 0.2,
+      "20014": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1221,
+      421,
+      1239,
+      440
+    ]
+  }
+}

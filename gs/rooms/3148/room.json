@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 3148,
+    "title": [
+      "[Abandoned Farm, Orchard]"
+    ],
+    "description": [
+      "Tiny pawprints lead into a growth of wild brush, from which a faint rustling can be heard.  The frigid air never wearies, its touch unending and merciless."
+    ],
+    "paths": [
+      "Obvious paths: north, east, northwest"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3145": "north",
+      "3147": "northwest",
+      "3149": "east"
+    },
+    "timeto": {
+      "3145": 0.2,
+      "3147": 0.2,
+      "3149": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      1091,
+      876,
+      1101,
+      886
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124110
+    ]
+  }
+}

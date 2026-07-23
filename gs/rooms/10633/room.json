@@ -1,0 +1,107 @@
+{
+  "room": {
+    "id": 10633,
+    "title": [
+      "[Neartofar Forest]"
+    ],
+    "description": [
+      "Three trails emerge from the forest to the south and converge at the grassy bank of a river.  Frequent passage of travellers' feet has flattened the grass right up to the sandy riverbank, and similar marks on the other side indicate that the river can be crossed by pedestrian travel."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "the Neartofar Forest",
+    "wayto": {
+      "10632": "southwest",
+      "10637": "southeast",
+      "10641": "south",
+      "10642": "go river"
+    },
+    "timeto": {
+      "10632": 0.2,
+      "10637": 0.2,
+      "10641": 0.2,
+      "10642": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      519,
+      1089,
+      529,
+      1100
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "fuzzy peach",
+      "genkew mushroom",
+      "golden buttercup",
+      "green pear",
+      "handful of blueberries",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "raw almonds",
+      "red cherries",
+      "slender twig",
+      "small lime",
+      "small wild rose",
+      "soft white mushroom",
+      "some basal moss",
+      "some haphip root",
+      "some mistweed",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "stick",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yellow lemon",
+      "yew twig"
+    ],
+    "uid": [
+      14015020
+    ]
+  }
+}

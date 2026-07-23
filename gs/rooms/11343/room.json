@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11343,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The path here is about as plain as can be, rolling around in a circle to the northeast and northwest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11340": "northwest",
+      "11342": "northeast"
+    },
+    "timeto": {
+      "11340": 0.2,
+      "11342": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      656,
+      1280,
+      666,
+      1290
+    ],
+    "tags": [
+      "creature:bone golem",
+      "creature:firephantom"
+    ],
+    "uid": [
+      2102004
+    ]
+  }
+}

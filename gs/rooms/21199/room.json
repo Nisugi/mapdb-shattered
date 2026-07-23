@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21199,
+    "title": [
+      "[Reim Castle, Mess Hall]"
+    ],
+    "description": [
+      "The wing opens up into a large mess hall.  Unfinished mugs lay scattered across sturdy wooden tables.  Each table has a small glass bowl of fruit, somehow still perfectly ripe.  Situated on the far wall of the mess hall is a long low counter clean of any clutter."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21198": "northeast",
+      "21200": "swim south"
+    },
+    "timeto": {
+      "21198": 0.2,
+      "21200": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      175,
+      307,
+      190,
+      322
+    ]
+  }
+}

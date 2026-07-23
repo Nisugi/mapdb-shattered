@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19351,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "A tangle of twisted trunks with smooth, light grey bark mark the stands of wax myrtles along the pathway.  Their aromatic olive green leaves lend a pleasant fragrance to the area and the pale blue berries have attracted numerous wildfowl, judging by the variety of feathers scarttered beneath the thicket."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19345": "east",
+      "19352": "go wagon",
+      "19354": "go pavillion",
+      "19356": "southwest"
+    },
+    "timeto": {
+      "19345": 0.2,
+      "19352": 0.2,
+      "19354": 0.2,
+      "19356": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      487,
+      95,
+      521,
+      131
+    ]
+  }
+}

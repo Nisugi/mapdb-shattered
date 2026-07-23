@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21206,
+    "title": [
+      "[Reim Castle, Guest Lounge]"
+    ],
+    "description": [
+      "A row of leather sofas sit opposite some plush divans, both stacked high with an obscene amount of decorative silk pillows.  High overhead, the ceiling is replaced with a stained glass image depicting an assemblage of stars and planets.  Wisps of ethereal energy travel along the rim of a carved marble fountain stationed in the center of the lounge."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21205": "go arch"
+    },
+    "timeto": {
+      "21205": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      472,
+      274,
+      485,
+      290
+    ]
+  }
+}

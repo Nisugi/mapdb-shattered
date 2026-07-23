@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23804,
+    "title": [
+      "[Frostmain Docks, Gelid Pier]"
+    ],
+    "description": [
+      "So cold are the waters of the main that rings of ice have formed near the water line, putting out protrusions like jagged fangs.  The air is bitter cold and has an unsavory tang of too much brine upon it.  Hoarfrost climbs the pilings with silvery, grasping claws."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23803": "south",
+      "23805": "north"
+    },
+    "timeto": {
+      "23803": 0.2,
+      "23805": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2143,
+      727,
+      2222,
+      814
+    ],
+    "uid": [
+      7133022
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 14881,
+    "title": [
+      "[Garden, Fountain]"
+    ],
+    "description": [
+      "A large, many-tiered fountain immediately attracts attention, obviously intended as a centerpiece for the garden as it rises high into the air.  The neatly tended beds surrounding the courtyard are full of pansies and other small, brightly hued flowers.  Fancifully carved marble benches are set around the perimeter, providing a spot for visitors to rest and enjoy the display."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14877": "north",
+      "14879": "west",
+      "14880": "south",
+      "14883": "east"
+    },
+    "timeto": {
+      "14877": 0.2,
+      "14879": 0.2,
+      "14880": 0.2,
+      "14883": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      628,
+      365,
+      651,
+      387
+    ],
+    "uid": [
+      101094
+    ]
+  }
+}

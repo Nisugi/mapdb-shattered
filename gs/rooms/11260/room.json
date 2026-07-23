@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11260,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The walkway opens into a small square, leading up to what looks like an old gazebo.  Vines and moss are overtaking the gazebo in an apparent effort to pull it to the ground.  Other than that, there isn't much else left intact here."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11259": "northwest",
+      "11261": "west",
+      "11266": "northeast"
+    },
+    "timeto": {
+      "11259": 0.2,
+      "11261": 0.2,
+      "11266": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      360,
+      689,
+      370,
+      699
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102044
+    ]
+  }
+}

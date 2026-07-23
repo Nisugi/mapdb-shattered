@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23144,
+    "title": [
+      "[Quinton Manse, Vestibule]"
+    ],
+    "description": [
+      "Suspended from a golden chain, an enormous crystal and votive-filled chandelier hangs over a central hug and table, providing ample illumination for the circular vestibule.  Golden linden planks mix with ebonwood to create a striped paneling along the lower half of the surrounding walls, while the tops are covered in painted silk to create a colorful mural.  A flight of mahogany stairs leads to the level above, while a heavy golden linden door is open in the eastern wall and a narrow hallway provides access to a sprawling kitchen."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22751": "out",
+      "23145": "go door",
+      "23146": "west",
+      "23147": "go stairs",
+      "23150": "go hallway"
+    },
+    "timeto": {
+      "22751": 0.2,
+      "23145": 0.2,
+      "23146": 0.2,
+      "23147": 0.2,
+      "23150": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084681
+    ]
+  }
+}

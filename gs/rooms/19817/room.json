@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19817,
+    "title": [
+      "[Infirmary]"
+    ],
+    "description": [
+      "Rows of small cabinets stacked against the wall serve to hold an emergency supply of healing herbs.  A mannequin covered in bandages and tourniquets leans haphazardly in one corner, and a pair of cots stand ready to receive the wounded in another corner.  Glass plates in the ceiling allow moonlight to pour through, and creeping vines, ivies and philodendrons cover the white tile floor, the walls, and anything that fails to move regularly."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "19813": "south",
+      "19818": "north"
+    },
+    "timeto": {
+      "19813": 0.2,
+      "19818": 0.2
+    }
+  }
+}

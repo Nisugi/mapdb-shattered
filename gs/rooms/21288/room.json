@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21288,
+    "title": [
+      "[The Librarium, Study]"
+    ],
+    "description": [
+      "The ground floor of this little structure resembles a study, its many shelves overflowing with aged tomes and scrolls.  Within a glass case, three books sit on special display, while on a shelf beside them rest sheaves of neatly organized papers."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20582": "out",
+      "21289": "go stairs"
+    },
+    "timeto": {
+      "20582": 0.2,
+      "21289": 0.2
+    },
+    "uid": [
+      8212623
+    ]
+  }
+}

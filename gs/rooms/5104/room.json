@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 5104,
+    "title": [
+      "[Vornavis, West Road]"
+    ],
+    "description": [
+      "Dust stirred up by the boots of travelers hangs in the air, making mouths and throats dry.  Not even boulders exist in the flat wasteland.  The vast, gray desert stretches out in all directions, the only noticeable feature being the road which cuts through straight as an arrow."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5103": "east",
+      "5105": "west"
+    },
+    "timeto": {
+      "5103": 0.2,
+      "5105": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      765,
+      839,
+      775,
+      849
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4213118
+    ]
+  }
+}

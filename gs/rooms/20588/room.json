@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20588,
+    "title": [
+      "[Hand-N-Hand, Storage]"
+    ],
+    "description": [
+      "Dark panelling covers the walls in this small and dimly lit space.  Two grimy, rectangular windows are nestled in the middle of the outside wall, neither clean enough to let in any appreciable light.  A walnut chest with broken hinges lies beneath one of the windows, while a shipping crate, its lid removed, lies beneath the other."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20576": "west"
+    },
+    "timeto": {
+      "20576": 0.2
+    }
+  }
+}

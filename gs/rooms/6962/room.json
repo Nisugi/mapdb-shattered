@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 6962,
+    "title": [
+      "[Gorge, North Rim]"
+    ],
+    "description": [
+      "The gorge narrows here a bit, its sheer walls rising almost vertically from the stream's edges.  Tiny ledges provide many footholds, but the damp walls and tremendous height make you wonder if climbing is safe.  The path disappears into a blackened, glasslike cliff face that completely blocks the gorge to the southwest.  Looking around, you find no easy way to pass in that direction, save for some serious climbing."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6955": ";e empty_hands\nmove 'climb cliff'\nfill_hands",
+      "6963": "northeast"
+    },
+    "timeto": {
+      "6955": 0.2,
+      "6963": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      185,
+      384,
+      195,
+      394
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:centaur",
+      "creature:roater",
+      "meta:forage-sensed:day:2022-09",
+      "some bolmara lichen",
+      "sticks",
+      "sunburst blossom",
+      "yew twig"
+    ],
+    "uid": [
+      43006
+    ]
+  }
+}

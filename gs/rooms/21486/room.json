@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 21486,
+    "title": [
+      "[Wandering Eye Market, North]"
+    ],
+    "description": [
+      "Starlight illuminates the sky, though the moons never truly show their faces this close to the sheer cliff wall that stretches towards the sky.  Purple clover blossoms grow between the dark cobblestones, and tangled flaeshorn vines strive for the peak.  Smaller stalls, dark and secretive, have popped up in the shadow of the cliff, while an enormous iron-bound door is built directly into its craggy face.  A small oak and stucco shop rests on the far southern edge of the square.",
+      "Starlight illuminates the sky, though the moons never truly shows their faces this close to the sheer cliff wall that stretches towards the sky.  Purple clover blossoms grow between the dark cobblestones and tangled flaeshorn vines strive for the peak.  Smaller stalls, dark and secretive, have popped up in the shadow of the cliff, while an enormous iron-bound door is built directly into its craggy face.  A small oak and stucco shop rests on the far southern edge of the square."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21485": "go shop",
+      "21487": "go door",
+      "21488": "west",
+      "21532": "south",
+      "21545": "east"
+    },
+    "timeto": {
+      "21485": 0.2,
+      "21487": 0.2,
+      "21488": 0.2,
+      "21532": 0.2,
+      "21545": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      405,
+      306,
+      420,
+      319
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118212
+    ]
+  }
+}

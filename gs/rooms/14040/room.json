@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 14040,
+    "title": [
+      "[Castle Varunar, Outer Ward]"
+    ],
+    "description": [
+      "A fierce battle appears to have taken place here.  On the ground is a broken shield, the head of a waraxe still imbedded in it.  The walls show the sign of a fire, the scorch marks rising well above your head.  The wall is chipped in many places, and a shattered arrow lies at your feet."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14039": "east",
+      "14041": "west"
+    },
+    "timeto": {
+      "14039": 0.2,
+      "14041": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      796,
+      39,
+      806,
+      49
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:roa'ter",
+      "creature:rotting corpse",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some calamia fruit",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750015
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21153,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "A small portion of the wall is being renovated, evidenced by a pile of cobblestones stacked near a gaping hole with a collection of tools next to it.  The pathway below narrows dangerously close to the wall with a trio of ropes affixed to either side as temporary railings."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21148": "north",
+      "21154": "south"
+    },
+    "timeto": {
+      "21148": 0.2,
+      "21154": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      636,
+      420,
+      651
+    ]
+  }
+}

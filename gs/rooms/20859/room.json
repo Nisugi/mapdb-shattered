@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20859,
+    "title": [
+      "[North Shore, Beach]"
+    ],
+    "description": [
+      "Foamy waters lap at the stone jetty jutting out into the dark water.  Near its end, a grizzled old dwarf leans on a small barrel, his fishing pole resting next to him on the dock and a pipe drooping from his mouth as he sleeps peacefully.",
+      "Foamy waters lap at the stone jetty jutting out into the waves.  Near its end, a grizzled old dwarf squats on a small barrel.  With a fishing pole in his hands and a pipe stuck in his grin, he looks to be at peace."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "3863": "southwest",
+      "20860": "east"
+    },
+    "timeto": {
+      "3863": 0.2,
+      "20860": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      449,
+      698,
+      466,
+      715
+    ],
+    "uid": [
+      700303
+    ]
+  }
+}

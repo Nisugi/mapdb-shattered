@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 1251,
+    "title": [
+      "[A Rainbow-Colored Tent]"
+    ],
+    "description": [
+      "Light from a few scattered candles reflects from the gaily striped rainbow-colored walls of the tent, illuminating the bare interior with a faint multihued glow.  Bits of charred wood and fabric and what looks like a few fragments of bone are imbedded in the freshly packed dirt floor, and a vague scent of something burnt hangs in the air like a memory.",
+      "Light filters in through the gaily striped rainbow-colored walls of the tent, illuminating the bare interior with a faint multihued glow.  Bits of charred wood and fabric and what looks like a few fragments of bone are imbedded in the freshly packed dirt floor, and a vague scent of something burnt hangs in the air like a memory."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "252": "out",
+      "1252": "go tunnel"
+    },
+    "timeto": {
+      "252": 0.2,
+      "1252": 0.2
+    },
+    "image": "wl-dyers_tent-1487674019.png",
+    "image_coords": [
+      1736,
+      400,
+      1877,
+      464
+    ],
+    "tags": [
+      "ayana'al root",
+      "meta:mapcategory:Dyer's Tents:Wehnimer's Landing",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Reignbeau Caverns (Dyer's Tent)",
+      "meta:mapshortname:Reignbeau Caverns (Dyer's Tent)"
+    ],
+    "uid": [
+      34101
+    ]
+  }
+}

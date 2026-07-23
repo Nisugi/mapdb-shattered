@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24373,
+    "title": [
+      "[A Twisting Tunnel, Shaft]"
+    ],
+    "description": [
+      "The curving of the tunnel walls stops suddenly in this tiny space that is flooded with light.  Far above, an opening can be seen that reveals a tiny round patch of sky.  A sturdy iron ladder, bolted into the cave walls, leads up."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24375": "go ladder",
+      "24374": "southwest"
+    },
+    "timeto": {
+      "24375": 0.2,
+      "24374": 0.2
+    },
+    "uid": [
+      13018034
+    ]
+  }
+}

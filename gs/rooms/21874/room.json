@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21874,
+    "title": [
+      "[Eastern Harbor, Cormorant Lane]"
+    ],
+    "description": [
+      "Strong, acrid scents rise from the surf as it crashes against a low stone wall that separates the southern edge of the street from the waters of the harbor.  Sandwiched between two buildings, a small alley provides quick access to the north, while a sandy pathway leads to the beaches in the east.  Wild ducks, their sporadic quacking filling the air, swim in the cool waters and occassionally beg for treats."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21869": "go alley",
+      "21875": "go pathway",
+      "21878": "northeast",
+      "21879": "west"
+    },
+    "timeto": {
+      "21869": 0.2,
+      "21875": 0.2,
+      "21878": 0.2,
+      "21879": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3893,
+      2024,
+      3921,
+      2045
+    ],
+    "uid": [
+      3223013
+    ]
+  }
+}

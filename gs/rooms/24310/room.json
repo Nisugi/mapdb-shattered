@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 24310,
+    "title": [
+      "[Moonsedge Castle, Crypt]"
+    ],
+    "description": [
+      "An intense, burning chill suffuses the darkness of the crypt.  Braziers of ancient and corroded bronze stand on plinths before recessed niches in the walls, in which the bones of the long dead slumber.  Brittle, yellowed, and collapsing into dust from age, the remains are interred in once-fine armor that has similarly succumbed to the ravages of time."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "24311": "east",
+      "24317": "west"
+    },
+    "timeto": {
+      "24311": 0.2,
+      "24317": 0.2
+    },
+    "image": "imt-Moonsedge_Crypt-1673678727.png",
+    "image_coords": [
+      289,
+      250,
+      336,
+      293
+    ],
+    "tags": [
+      "white hook mushroom",
+      "ironfern root",
+      "bolmara lichen",
+      "wingstem root",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11"
+    ],
+    "uid": [
+      4577222
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21722,
+    "title": [
+      "[Rocky Shoals, Pier One]"
+    ],
+    "description": [
+      "A circle of charred rocks surrounding half-burnt logs marks the location of a recent cookout in the darkened shadow of the overhead pier.  Coconut crab shells, now empty of their previous inhabitants, have been discarded in scattered piles upon the pebbled sand.  Stripes of moonlight paint the ground where gaps in the wooden pier walkway lets slivers of silvery rays shine through."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21721": "southeast",
+      "21723": "west"
+    },
+    "timeto": {
+      "21721": 0.2,
+      "21723": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      720,
+      678,
+      730,
+      687
+    ],
+    "uid": [
+      7127015
+    ]
+  }
+}

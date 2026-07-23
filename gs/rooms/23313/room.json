@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23313,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "The chilly waters of the Mistydeep run swiftly at this depth, scouring clean the pale sand below.  Dark piscene forms lurk at vision's edge, but they keep their distance, making identification impossible."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23296": "swim up",
+      "23312": "swim northwest",
+      "23314": "swim south"
+    },
+    "timeto": {
+      "23296": 0.2,
+      "23312": 0.2,
+      "23314": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1124,
+      891,
+      1141,
+      909
+    ],
+    "uid": [
+      14117108
+    ]
+  }
+}

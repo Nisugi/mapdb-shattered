@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 6532,
+    "title": [
+      "[Old Noralgar Road, Cliffs]"
+    ],
+    "description": [
+      "Granite cliffs tower overhead, their faces marked with a wealth of striations and their peaks bearded with slowly drifting clouds.  A small door is cut into the stone, with seams that are joined so cleverly they are almost invisible.  To the west, the escarpment meets an imposing castle perched against the protective rock, while a glassy lake stretches from its foot into the foggy distance."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "6531": "southeast",
+      "13846": "go door"
+    },
+    "timeto": {
+      "6531": 0.2,
+      "13846": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1293,
+      922,
+      1329,
+      958
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "handful of elderberries",
+      "heath aster",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      702077
+    ]
+  }
+}

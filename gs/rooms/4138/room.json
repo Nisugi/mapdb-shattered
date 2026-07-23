@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 4138,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "Through the dense forest, you can barely make out an overgrown trail that leads northeast up a gentle slope.  As the slope rises and levels off, the foliage thins out, changing in hue from deep forest shades and refreshing greens to sere browns and dull, wilted yellows."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "4137": "south",
+      "4139": "go trail"
+    },
+    "timeto": {
+      "4137": 0.2,
+      "4139": 0.2
+    },
+    "image": "wl-graveyard-1319817361.png",
+    "image_coords": [
+      350,
+      1048,
+      360,
+      1058
+    ],
+    "tags": [
+      "blue whortleberry",
+      "bright red cranberry",
+      "cuctucae berry",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "wild chokecherry",
+      "withered black mushroom"
+    ]
+  }
+}

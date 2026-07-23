@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20405,
+    "title": [
+      "[Caligos Isle, Cliff Trail]"
+    ],
+    "description": [
+      "The path narrows here, and beyond the edge lies a steep dropoff where tiers of hexagonal basalt columns present evidence of the dire consequences of falling.  Steam rises between the stone pillars in grey tendrils, the moisture collecting on the uneven rock face.  Black-headed gulls circle overhead, dropping shells onto the the broken basalt columns.  Their piercing cries dissipate in the wind as they dive to retrieve their succulent prizes.",
+      "The path narrows here, and beyond the edge lies a steep dropoff where tiers of hexagonal basalt columns present evidence of the dire consequences of falling.  Steam rises between the stone pillars in grey tendrils, the moisture collecting on the uneven rock face.  The bleached-white skeletal remains of a few sea birds scattered atop the black basalt columns have been picked clean and glitter almost picturesquely in the moonlight."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20401": "east",
+      "20406": "go sailcloth tent",
+      "20407": "go square tent",
+      "20408": "west"
+    },
+    "timeto": {
+      "20401": 0.2,
+      "20406": 0.2,
+      "20407": 0.2,
+      "20408": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      272,
+      293,
+      284,
+      304
+    ]
+  }
+}

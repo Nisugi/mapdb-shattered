@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22873,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "The landscape climbs in a general westwardly direction here, with a split rail fence guarding the cliff-side edge as it rises.  Trees border the path, creating a natural archway of foliage that adorns the bare ground with hues ranging from ruby to gold, making each step a journey through a kaleidoscope of color."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22866": "northwest",
+      "22867": "northeast",
+      "22877": "southwest"
+    },
+    "timeto": {
+      "22866": 0.2,
+      "22867": 0.2,
+      "22877": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      293,
+      188,
+      313,
+      211
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083166
+    ]
+  }
+}

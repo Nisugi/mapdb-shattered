@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21681,
+    "title": [
+      "[Black Weald, Conversion]"
+    ],
+    "description": [
+      "A mixture of hardwoods and softwoods intermingles with verdant shrubs, thorn-laden vines, and a few hardy grasses.  Denuded stripes of yellow pulp deface the stately trunks where the antlers of large stags have stripped away swaths of protective bark.  Game trails crisscross the area, leading to and from the deeper forest."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Black Weald",
+    "wayto": {
+      "21672": "west",
+      "21680": "north"
+    },
+    "timeto": {
+      "21672": 0.2,
+      "21680": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      528,
+      151,
+      539,
+      166
+    ],
+    "uid": [
+      7130003
+    ]
+  }
+}

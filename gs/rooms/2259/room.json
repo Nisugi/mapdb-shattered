@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 2259,
+    "title": [
+      "[Glaes Caverns]"
+    ],
+    "description": [
+      "Smoke almost obscures visibility within an immense cavern, where knobby formations of glaes hulk like sleeping behemoths in the gloom.  Sparks shoot up periodically from pools of glaes at the feet of the outcroppings, lighting the chamber for a moment with their fiery arcs.  Breathing is made painful by the sulfur and heat hanging in the atmosphere."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2252": "east"
+    },
+    "timeto": {
+      "2252": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      197,
+      645,
+      207,
+      655
+    ],
+    "uid": [
+      3051024
+    ]
+  }
+}

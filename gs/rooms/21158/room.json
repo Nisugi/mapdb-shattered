@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21158,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "The wall curves inward in the direction of the structured section of the barbican ahead.  Assorted iron spikes are affixed along the inner wall, each sharpened to a vicious point.  Growing over the wall, vibrant green vines with small, budding flowers shake slightly when the wind gusts outside."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21157": "west",
+      "21159": "east"
+    },
+    "timeto": {
+      "21157": 0.2,
+      "21159": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      473,
+      604,
+      486,
+      618
+    ]
+  }
+}

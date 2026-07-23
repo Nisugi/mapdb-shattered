@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21034,
+    "title": [
+      "[Artificer Tower]"
+    ],
+    "description": [
+      "The topmost chamber of the tower benefits from the structure's domed roof, opening up the space to twice the height of the rooms below.  A ring of clerestory windows placed just beneath the cap of the dome itself let in a light tinged by their dark blue glass panes, a light which falls on the many banners and pennons hanging from the walls.  In the center of the chamber, a stairway spirals downward."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "21033": "go stairway"
+    },
+    "timeto": {
+      "21033": 0.2
+    },
+    "uid": [
+      13204012
+    ]
+  }
+}

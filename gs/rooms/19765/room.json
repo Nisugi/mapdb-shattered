@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19765,
+    "title": [
+      "[Empath Guild, Courtyard]"
+    ],
+    "description": [
+      "Showy beds of dragonstalk with their brilliant flame-hued faces line the cobblestone walk.  A neatly manicured lawn of lush grass at the center of the courtyard attracts the occasional local avian."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19763": "go doors",
+      "19773": "northwest",
+      "19776": "southwest"
+    },
+    "timeto": {
+      "19763": 0.2,
+      "19773": 0.2,
+      "19776": 0.2
+    }
+  }
+}

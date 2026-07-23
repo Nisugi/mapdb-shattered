@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19171,
+    "title": [
+      "[Feywrot Mire, Trail of Spirits]"
+    ],
+    "description": [
+      "The humidity clings to the exposed skin of any passersby, leaving fine beads of moisture condensing like a sheen of sweat.  Neither the heat nor the dampness seem to have curtailed the growth of a spreading expanse of flowering nightshade.   A collection of hooded pitcher plants flourishes nearby, encroaching slightly on the established pathway."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19169": "east",
+      "19172": "go caravan",
+      "19173": "go cottage",
+      "19174": "northwest"
+    },
+    "timeto": {
+      "19169": 0.2,
+      "19172": 0.2,
+      "19173": 0.2,
+      "19174": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      486,
+      670,
+      524,
+      708
+    ]
+  }
+}

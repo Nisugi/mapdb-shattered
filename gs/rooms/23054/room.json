@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23054,
+    "title": [
+      "[A Burning Desire, Office]"
+    ],
+    "description": [
+      "Atop a small desk, several boxes filled with various powders leave a strong, indescribable combinations of scents in the small, cramped office.  On a small silver cart, a set of mithril measuring tools and glass vials for mixing await further blending sessions.  Small flyrsilk pillows line the sides of the office, leaving the lone chair next to the desk the only suitable seating for work."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23053": "west"
+    },
+    "timeto": {
+      "23053": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084105
+    ]
+  }
+}

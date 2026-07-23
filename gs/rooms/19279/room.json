@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19279,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "Thick reeds hug the shore, blurring the line between liquid and solid.  A wing, not fully stripped of its tan spotted feathers, floats half in and half out of the shallow dark water.  A collection of owl pellets nearby displays its collection of tiny desiccated bones poking out of the disintegrating scat.  A white-washed, flat-bottomed barge has run aground, mired helplessly just a few feet from shore."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19277": "northeast",
+      "19280": "southwest"
+    },
+    "timeto": {
+      "19277": 0.2,
+      "19280": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      343,
+      168,
+      379,
+      203
+    ]
+  }
+}

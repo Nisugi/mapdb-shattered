@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20589,
+    "title": [
+      "[Bloodriven Village, Bailey Park]"
+    ],
+    "description": [
+      "An uneven stone wall serves as the village's southernmost border.  Tall conifers rise above it, their lowest branches brushing over the mortar dust along the wall's top edge.  A carved wooden dog sits at the corner as the road turns to the north."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20577": "north",
+      "20592": "east",
+      "24180": "go building"
+    },
+    "timeto": {
+      "20577": 0.2,
+      "20592": 0.2,
+      "24180": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      863,
+      984,
+      893,
+      1013
+    ],
+    "uid": [
+      8214507
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7394,
+    "title": [
+      "[Mine Shaft]"
+    ],
+    "description": [
+      "Dark shadows line the underside of the sharp stone outcroppings extending from the north wall.  The air tastes stale and musty as if this same air has been here for hundreds of years."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7389": "east",
+      "7395": "west"
+    },
+    "timeto": {
+      "7389": 0.2,
+      "7395": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1307,
+      338,
+      1315,
+      346
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389052
+    ]
+  }
+}

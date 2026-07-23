@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 10685,
+    "title": [
+      "[Catacomb, Entrance]"
+    ],
+    "description": [
+      "Flickering torches on the walls light the entrance of the catacombs.  Several chairs provide seating in what seems to serve as a waiting room.  Arches flank both sides of this room and a hallway extends to the north."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "5879": "climb steps",
+      "10686": "north",
+      "10692": "west",
+      "10693": "east"
+    },
+    "timeto": {
+      "5879": 0.2,
+      "10686": 0.2,
+      "10692": 0.2,
+      "10693": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      754,
+      583,
+      765,
+      594
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14008073
+    ]
+  }
+}

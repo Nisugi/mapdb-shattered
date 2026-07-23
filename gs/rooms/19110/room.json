@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19110,
+    "title": [
+      "[Bits and Pieces, Salesroom]"
+    ],
+    "description": [
+      "Uneven slats of wood crisscross creating a lattice-like ceiling above walls crafted from mismatched boards.  A dented door is suspended between two large crates, serving as an oddly shaped counter with several boxes shoved beneath.  Slender ropes are strung between two support beams, a variety of clothing hanging from their lengths.  An iron-bound chest sits open against the far wall next to a curtained arch.  Sunlight filters in through cracks in the roof, illuminating the tiny shop."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19104": "out",
+      "19111": "go arch"
+    },
+    "timeto": {
+      "19104": 0.2,
+      "19111": 0.2
+    }
+  }
+}

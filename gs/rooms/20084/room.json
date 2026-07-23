@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20084,
+    "title": [
+      "[Monsoon Jungle, Stepped Valley]"
+    ],
+    "description": [
+      "Levelling out from the dramatic slope to the east, the valley is an endless sea of wild greenery, stretching west as far as the eye can see.  Several large banyan trunks lay at right angles to one another, felled by storm or time.  No other landmarks exist to pinpoint where in the wilds this spot might exactly be."
+    ],
+    "paths": [
+      "Obvious paths: west, up"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20083": "up",
+      "20085": "west"
+    },
+    "timeto": {
+      "20083": 0.2,
+      "20085": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      981,
+      821,
+      1000,
+      841
+    ]
+  }
+}

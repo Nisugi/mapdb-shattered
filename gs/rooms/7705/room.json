@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7705,
+    "title": [
+      "[Shrine of Transformation, Altar]"
+    ],
+    "description": [
+      "Waiting at the end of the slope is a chamber ensconced in curving walls of blackened, blistered glass.  The shrine resides in sullen dimness alleviated only by pulses of emerald light from deep within the translucent barrier.  An immense slab of stygian granite, chased in patterns of molten copper and gold, dominates the center of the room.  Deep channels are burned out of the stone of the floor, their exacting, sinuous routes weaving a radiating and serpentine pattern around the black altar."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7704": "go slope"
+    },
+    "timeto": {
+      "7704": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      510,
+      1027,
+      521,
+      1038
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "creature:dark vysan",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "white hook mushroom",
+      "wingstem root"
+    ],
+    "uid": [
+      2163502
+    ]
+  }
+}

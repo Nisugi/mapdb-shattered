@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19111,
+    "title": [
+      "[Bits and Pieces, Backroom]"
+    ],
+    "description": [
+      "Covering most of the floor, a colorful homespun rug spreads out before a small trundle bed. A length of plain cotton sheet hangs over a small window cut in the back of the room filtering rays from the bright sun.  Centered in the small area is a rugged rocking chair, a wicker basket of mending at its side. A rough wooden table rests against the wall next to a curtained arch."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19110": "go arch"
+    },
+    "timeto": {
+      "19110": 0.2
+    }
+  }
+}

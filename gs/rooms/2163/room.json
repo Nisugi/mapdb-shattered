@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 2163,
+    "title": [
+      "[Basalt Hillock, Plateau]"
+    ],
+    "description": [
+      "The trail meanders between pools of lava and a precipice that falls away to the northwest.  Around the magma pits, ridges of cooled lava create striated parallel rings.  An excretion of still-cooling molten rock has collected in spots within the ridges, like smoking discharge around the eyes of some great lizard."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2162": "south",
+      "2164": "east"
+    },
+    "timeto": {
+      "2162": 0.2,
+      "2164": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1182,
+      321,
+      1192,
+      331
+    ],
+    "tags": [
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3052010
+    ]
+  }
+}

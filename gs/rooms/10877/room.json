@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 10877,
+    "title": [
+      "[River's Rest, Olive Grove]"
+    ],
+    "description": [
+      "Ancient olive trees, their trunks as thick and rough as the hands of old fishermen, line the pathway.  Lanterns hanging among the thick, grey-green leaves give off a pallid light.  The lanterns in the more distant trees look like fireflies.  Scattered among the trees are a few small, pastel-colored stucco buildings.",
+      "Ancient olive trees, their trunks as thick and rough as the hands of old fishermen, line the pathway.  Bright, colorful ribbons and banners are hung among the thick, grey-green leaves.  Scattered among the trees are a few small, pastel-colored stucco buildings."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east"
+    ],
+    "wayto": {
+      "10873": "east",
+      "10874": "northeast",
+      "10876": "north",
+      "16049": "go tile shop",
+      "16050": "go storefront",
+      "16051": "go stucco building",
+      "16052": "go simple shop",
+      "16053": "go clapboard building"
+    },
+    "timeto": {
+      "10873": 0.2,
+      "10874": 0.2,
+      "10876": 0.2,
+      "16049": 0.2,
+      "16050": 0.2,
+      "16051": 0.2,
+      "16052": 0.2,
+      "16053": 0.2
+    },
+    "tags": [
+      "some acantha leaf",
+      "some torban leaf"
+    ]
+  }
+}

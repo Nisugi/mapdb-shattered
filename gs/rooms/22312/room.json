@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22312,
+    "title": [
+      "[Earthtones]"
+    ],
+    "description": [
+      "Luxurious swathes of matte almond silk culminate in a high-reaching peak and drape down over a bamboo frame to serve as an austere shopping tent.  The back area houses some pearly white pine shelves, each spread with buttery suede lining to protect the delicate wares.  Beside an elongated silver-framed counter sitting at the center of the room is a graduated mistwood stand displaying a plethora of fine instruments that rest upon quilted satin."
+    ],
+    "paths": [
+      "Obvious exits: southeast, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22311": "out",
+      "22411": "southeast"
+    },
+    "timeto": {
+      "22311": 0.2,
+      "22411": 0.2
+    },
+    "uid": [
+      8209123
+    ]
+  }
+}

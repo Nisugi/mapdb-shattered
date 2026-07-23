@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 14627,
+    "title": [
+      "[Wayside Inn, Garret]"
+    ],
+    "description": [
+      "Quiet laughter and subdued conversation punctuate the otherwise peaceful atmosphere of this little room tucked beneath the garret of the inn.  The smoke-blackened wooden beams meet at an angle, cradling a brass fixture with candles that bathe the room in a soothing glow."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "3619": "go stair"
+    },
+    "timeto": {
+      "3619": 0.2
+    },
+    "tags": [
+      "node"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 14054,
+    "title": [
+      "[Noralgar Hollow, Winding Path]"
+    ],
+    "description": [
+      "Tall oaks slowly give way to a thick growth of hemlocks.  The thick, scaly trunks of the conifers peek through the foliage here and there, their color a brown that appears more purple-grey when the light changes.  To the south, the trail angles toward an immense oak, which is just visible through foliage and a couple of cottages standing along the way."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13972": "north",
+      "14083": "southeast"
+    },
+    "timeto": {
+      "13972": 0.2,
+      "14083": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      121,
+      1375,
+      139,
+      1393
+    ],
+    "tags": [
+      "some basal moss",
+      "some haphip root",
+      "stick"
+    ],
+    "uid": [
+      702408
+    ]
+  }
+}

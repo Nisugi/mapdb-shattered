@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 10781,
+    "title": [
+      "[Gyldemar Road, Ruins]"
+    ],
+    "description": [
+      "A triad of ebon pillars stands in a triangular pattern upon the road, their angular architecture resembling a singular massive claw stretching out to grasp at the sky.  A circular pattern of arcing patterns is faintly visible in the parched earth within the pillars, the faint writing similar in design to the rows upon rows of sigils incised into each of the towering monoliths.  A stillness pervades the area, broken only by the occasional chill draft of wind."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "4715": "south",
+      "18150": ";e which_spell = { 'dark eye' => 717, 'hazy black' => 704, 'slate grey' => 705, 'blood-drop' => 701, 'radiating circle' => 702, 'dark cloud' => 703 }; for pillar in [ 'black pillar', 'dark pillar', 'deep pillar' ]; result = dothistimeout 'look ' + pillar, 5, /dark cloud|dark eye|hazy black|slate grey|blood-drop|dark cloud|radiating circle|consist of|I could not find/; if spell = which_spell[result.slice(/dark cloud|dark eye|hazy black|slate grey|blood-drop|dark cloud|radiating circle/)]; 5.times { unless Spell[spell].affordable?; echo 'waiting for mana...'; wait_untill { Spell[spell].affordable? }; end; break if (cast(spell, pillar) =~ /Cast Roundtime/) }; end; end"
+    },
+    "timeto": {
+      "4715": 0.2,
+      "18150": 7.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      225,
+      869,
+      235,
+      879
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "heath aster",
+      "ironfern root",
+      "moonlight cactus-bloom",
+      "restricted:4715:prof:Sorcerer",
+      "sorcerer guild",
+      "sorcererguild",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      666001
+    ]
+  }
+}

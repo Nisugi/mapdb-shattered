@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11836,
+    "title": [
+      "[Old Ta'Faendryl, East Market]"
+    ],
+    "description": [
+      "A twisted limb has snaked its way through a fissure in the crumbling wall, stretching its way into the open plaza.  Twigs and branches claw at the crumbling stone on each edge of the gap, as if intent on forcing enough open space for the entire tree to enter.",
+      "A twisted limb has snaked its way through a fissure in the crumbling wall, stretching its way into the open plaza as if struggling to squeeze past, into the sunlight.  Twigs and branches claw at the crumbling stone on each edge of the gap, as if intent on forcing enough open space for the entire tree to enter."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11835": "west",
+      "11837": "east",
+      "11845": "north"
+    },
+    "timeto": {
+      "11835": 0.2,
+      "11837": 0.2,
+      "11845": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      783,
+      920,
+      793,
+      930
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      17004008
+    ]
+  }
+}

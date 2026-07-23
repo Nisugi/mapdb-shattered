@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7445,
+    "title": [
+      "[The Broken Lands, Jagged Plain]"
+    ],
+    "description": [
+      "The dense tangle of wildly growing crystals to the east presents a formidable barrier.  While travel through the rocks and boulders of the jagged plains is difficult, trying to make your way through the sharp outcroppings of the crystal forest would be deadly."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, west, northwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7444": ";e move 'northwest'",
+      "7448": ";e move 'south'",
+      "7456": ";e move 'southeast'",
+      "17319": ";e move 'southwest'",
+      "17327": ";e move 'west'"
+    },
+    "timeto": {
+      "7444": 0.2,
+      "7448": 0.2,
+      "7456": 0.2,
+      "17319": 0.2,
+      "17327": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      730,
+      843,
+      740,
+      853
+    ],
+    "tags": [
+      "creature:giant fog beetle",
+      "creature:hooded figure",
+      "large black toadstool",
+      "some blackened moss"
+    ],
+    "uid": [
+      306043
+    ]
+  }
+}

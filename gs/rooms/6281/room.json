@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 6281,
+    "title": [
+      "[Kobold Village, Squirrel Hutch]"
+    ],
+    "description": [
+      "Darkness shrouds this tentacle of the hutch formed from iron shields fused into a great mass.  Dozens of little blood-shot eyes stare malignantly at you from the shadows, and the air is thick with the stench of disease and four-legged reproach.  Overcome with horror, your mind slips unbidden into thoughts of the chaotic passions and horrible terror that drive these villainous abominations."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6279": "southwest"
+    },
+    "timeto": {
+      "6279": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      257,
+      508,
+      267,
+      518
+    ],
+    "tags": [
+      "cave moss",
+      "creature:rabid squirrel",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      373019
+    ]
+  }
+}

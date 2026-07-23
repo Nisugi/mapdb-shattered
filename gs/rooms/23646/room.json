@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23646,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Foliated tendrils drape from the tree boughs, creating a natural corridor for the hazy creek to wind through.  The leafy veils softly radiate an aqua phosphorescence that tints the muddy path and the wispy, spindly spider lilies sprouted along it.  Spangling the verdant curtains with points of white light, bright orbs drift aimlessly through the threadlike vines."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "wayto": {
+      "23643": "northeast",
+      "23649": "southwest"
+    },
+    "timeto": {
+      "23643": 0.2,
+      "23649": 0.2
+    },
+    "uid": [
+      8086316
+    ]
+  }
+}

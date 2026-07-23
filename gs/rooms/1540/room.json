@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 1540,
+    "title": [
+      "[Solhaven, Tidewater Road]"
+    ],
+    "description": [
+      "Hanging nets, stacked lobster cages and large wicker maunds are ranged about the intersection, and small wooden stools stand amongst partially-mended nets.  In a circle of lantern light, an older fellow is busy wrapping a rusted chain around a ground rope, a pile of recently removed wooden bobbins at his feet.",
+      "Hanging nets, stacked lobster cages, and large wicker maunds are ranged about the intersection, and small wooden stools stand amongst partially mended nets.  In a circle of lantern light, an older fellow is busy wrapping a rusted chain around a ground rope, a pile of recently removed wooden bobbins at his feet.",
+      "Hanging nets, stacked lobster cages, and large wicker maunds are ranged about the intersection, and small wooden stools stand amongst partially mended nets.  Nearby, an older fellow is busy wrapping a rusted chain around a ground rope, a pile of recently removed wooden bobbins at his feet."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west",
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "1538": "north",
+      "1546": "south",
+      "1547": "west"
+    },
+    "timeto": {
+      "1538": 0.2,
+      "1546": 0.2,
+      "1547": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      576,
+      1143,
+      600,
+      1167
+    ],
+    "uid": [
+      4902037
+    ]
+  }
+}

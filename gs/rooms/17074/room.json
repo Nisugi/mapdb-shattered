@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 17074,
+    "title": [
+      "[Running Creek Table]"
+    ],
+    "description": [
+      "Sitting close to the entrance of the room, this wooden table is covered with a soft white cloth, set with fresh picked flowers in the center.  Unlike the others in the room, these chairs are made with padded leather cushions."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10958": "out"
+    },
+    "timeto": {
+      "10958": 0.2
+    }
+  }
+}

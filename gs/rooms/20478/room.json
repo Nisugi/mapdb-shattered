@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20478,
+    "title": [
+      "[Made to Measure, Boutique]"
+    ],
+    "description": [
+      "The intimate boutique is papered with an intense viridian hue on the walls, posing a striking contrast with the lustrous black fel flooring underfoot.  Delicate silver chimes strung with paper-thin nacreous shells hang above an ornate crystalline carousel holding jewel-colored bottles.  Faceted sea glass sconces diffuse a soft lotus scent in the air, while illuminating a dark-grained maoral wardrobe and a pale thanot bureau nestled in the back corner."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20474": "out",
+      "20488": "north"
+    },
+    "timeto": {
+      "20474": 0.2,
+      "20488": 0.2
+    }
+  }
+}

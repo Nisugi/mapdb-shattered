@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 23351,
+    "title": [
+      "[The Handmaidens Room]"
+    ],
+    "description": [
+      "This room is decorated in a mad profusion of cheerful pastels.  Yellow curtains cover the large bay window opposite the door, and a thick pink rug covers the floor.  The large four-post bed features oversized pillows of pale green and blue above an elaborately embroidered comforter.  An elegant crystal vase on each night table holds a small bouquet of crocuses."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Moonglae Inn",
+    "wayto": {
+      "23350": "go door"
+    },
+    "timeto": {
+      "23350": 0.2
+    },
+    "uid": [
+      13107201
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3550,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "Between the severe winds and the sloping ground your footing is rather precarious.  To the east, a chasm drops into the glacier, heading off to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2558": "northeast",
+      "3551": "west"
+    },
+    "timeto": {
+      "2558": 0.2,
+      "3551": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1040,
+      578,
+      1050,
+      588
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153019
+    ]
+  }
+}

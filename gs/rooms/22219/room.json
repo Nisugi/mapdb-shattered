@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22219,
+    "title": [
+      "[Ruins, Stone Square]"
+    ],
+    "description": [
+      "High above the sparkling waters of the atoll, several circular platforms join together at an enormous square platform, each dotted with tiny wattle and stone hovels.  Central to the area sits an elevated stone box, its massive interior filled with rich soil.  A collection of benches surround the box, their dark stone surfaces polished clean."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22218": "east",
+      "22220": "west",
+      "22223": "south"
+    },
+    "timeto": {
+      "22218": 0.2,
+      "22220": 0.2,
+      "22223": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      612,
+      386,
+      643,
+      413
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138215
+    ]
+  }
+}

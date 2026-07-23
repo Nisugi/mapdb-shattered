@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 8157,
+    "title": [
+      "[Hummingbird Pond, Beehive Trail]"
+    ],
+    "description": [
+      "Perched on the ample shoulder of the hill, the trail skirts the incline, passing between cottages blessed with an expansive view of Hummingbird Pond as well as an impressive expanse of the surrounding countryside.  Further up, a collection of bee hives is visible, and beyond, the forest reclaims the hillside."
+    ],
+    "paths": [
+      "Obvious paths: east, up, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8152": "down",
+      "8158": "east",
+      "8160": "up"
+    },
+    "timeto": {
+      "8152": 0.2,
+      "8158": 0.2,
+      "8160": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      931,
+      621,
+      949,
+      639
+    ],
+    "tags": [
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701319
+    ]
+  }
+}

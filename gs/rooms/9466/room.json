@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 9466,
+    "title": [
+      "[Mraent Cavern, Schist Tunnel]"
+    ],
+    "description": [
+      "Silvery dust covers the floor of this low, narrow tunnel.  The walls appear to have been scraped rather than cut, and three iron buckets have spilled their contents of flaky schist onto the ground.  You see several large emeralds embedded in the walls of the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: west, up"
+    ],
+    "wayto": {
+      "9465": "up",
+      "9467": "west"
+    },
+    "timeto": {
+      "9465": 0.2,
+      "9467": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen"
+    ]
+  }
+}

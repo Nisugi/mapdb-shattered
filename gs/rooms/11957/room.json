@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 11957,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "The overgrown foliage is so dense in this part of the woods that the trail becomes extremely hard to follow.  Trees seem to grow one atop another in their struggle to reach upwards and into the light."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11956": "south",
+      "11958": "north"
+    },
+    "timeto": {
+      "11956": 0.2,
+      "11958": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      145,
+      519,
+      155,
+      529
+    ],
+    "tags": [
+      "bloodwood twig",
+      "lady slipper blossom",
+      "some acantha leaf",
+      "some basal moss",
+      "some bolmara lichen",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "stick",
+      "tkaro root",
+      "wood violet"
+    ],
+    "uid": [
+      17002318
+    ]
+  }
+}

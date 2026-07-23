@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18998,
+    "title": [
+      "[Cavernhold, Dining Room]"
+    ],
+    "description": [
+      "This large chamber is apparently used to feed the gnolls who inhabit these caverns.  Seven ridges of level stone run the length of the room and serve as tables, stone benches and chairs flanking each."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17102": "south",
+      "18989": "northwest"
+    },
+    "timeto": {
+      "17102": 0.2,
+      "18989": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      513,
+      900,
+      527,
+      914
+    ]
+  }
+}

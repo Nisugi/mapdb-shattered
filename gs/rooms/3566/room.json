@@ -1,0 +1,86 @@
+{
+  "room": {
+    "id": 3566,
+    "title": [
+      "[Thanatoph, Stone Valley]"
+    ],
+    "description": [
+      "The valley dips here providing even sharper contrast between the living green of the valley and the brown desolation of the surrounding hills and the gloomy Thanatoph.  Having retreated to more hospitable clime, the fel trees that dominated the northwestern ridgeline are nowhere to be seen.  A slightly foul undertone invades the fresh green smells of life around you."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3565": ";e group_members = nil; clear.reverse.each { |line| if line =~ /^Obvious (paths|exits)/; break; elsif line =~ /^([A-Za-z ,]+) followed\\.$/; group_members = $1.split(/, | and /); group_members.delete_if { |m| m =~ /^[Yy]our / }; group_members = nil if group_members.empty?; break; end }; move 'go pile'; if group_members; echo \"Waiting for your group... \"; begin; if get =~ /^(You reach out and hold )?([A-z][a-z]+)('s hand| joins your group)\\.$/; group_members.delete $2; end; end while group_members.length > 0; end; waitrt?",
+      "3567": "northeast"
+    },
+    "timeto": {
+      "3565": 0.2,
+      "3567": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      188,
+      754,
+      198,
+      764
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "blackberries",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "creature:mountain lion",
+      "creature:red bear",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "golden apricot",
+      "green pear",
+      "haphip root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "pothinir grass",
+      "red cherries",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some murkweed",
+      "some pothinir grass",
+      "some tree bark",
+      "some woth flower",
+      "sprig of wild lilac",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower"
+    ],
+    "uid": [
+      4291010
+    ]
+  }
+}

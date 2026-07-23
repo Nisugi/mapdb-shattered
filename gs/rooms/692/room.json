@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 692,
+    "title": [
+      "[Ta'Illistim, Weyr Var]"
+    ],
+    "description": [
+      "The street leading up to the amphitheater is nearly deserted at this hour.  A lone minstrel sits nearby, strumming his lute and softly singing a mournful tune about love long lost.  An empty alemug rests on the ground beside him, and at his feet, an upturned hat bereft of donations.",
+      "Jugglers and jongleurs occupy the cobblestoned streets near the amphitheater, entertaining passersby with their antics and songs.  Several have hats set out on the ground to catch coins from appreciative donors.  Soaring above the fray, the spire of a belltower glints in the light."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "691": "southwest",
+      "693": "east"
+    },
+    "timeto": {
+      "691": 0.2,
+      "693": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      600,
+      130,
+      623,
+      154
+    ],
+    "uid": [
+      13101033
+    ]
+  }
+}

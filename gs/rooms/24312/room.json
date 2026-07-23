@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 24312,
+    "title": [
+      "[Moonsedge Castle, Crypt]"
+    ],
+    "description": [
+      "Standing guard over squared niches in the walls, the tall bronze statue of a bearded old man raises his rod over the passageway.  Behind him, the wall is etched with an ornate gate with flourishes like wings spreading from it to either side.  One niche near the mural once held bones, but they have mostly collapsed into chalky grit."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "24313": "southwest",
+      "24311": "northwest"
+    },
+    "timeto": {
+      "24313": 0.2,
+      "24311": 0.2
+    },
+    "image": "imt-Moonsedge_Crypt-1673678727.png",
+    "image_coords": [
+      477,
+      342,
+      523,
+      384
+    ],
+    "tags": [
+      "white hook mushroom",
+      "ironfern root",
+      "bolmara lichen",
+      "wingstem root",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11"
+    ],
+    "uid": [
+      4577224
+    ]
+  }
+}

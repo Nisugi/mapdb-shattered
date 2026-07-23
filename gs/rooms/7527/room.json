@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 7527,
+    "title": [
+      "[Catacombs, Underground Lake]"
+    ],
+    "description": [
+      "Ripples from a small underground lake gently lap at the black, muddy shore in this cavernous chamber.  Occasionally, soft splashes and gurgles resound, seeming to originate to the northwest.  The shore curves north and west from here, punctuated by tracks of humans and animals and by a slimy trail whose maker you would rather not come face to face with."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7508": "go roots",
+      "7528": "north",
+      "7529": "west"
+    },
+    "timeto": {
+      "7508": 0.2,
+      "7528": 0.2,
+      "7529": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      527,
+      1288,
+      537,
+      1298
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave gnome",
+      "creature:fire salamander",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      46012
+    ]
+  }
+}

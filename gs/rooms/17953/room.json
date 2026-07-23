@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 17953,
+    "title": [
+      "[Rogue Guild, Roof]"
+    ],
+    "description": [
+      "The rooftops of the city can be seen over the low wall of the roof.  Weeds grow in the corners where years of dust and dirt have accumulated, creating small impromptu gardens."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17952": "northeast",
+      "17954": "south"
+    },
+    "timeto": {
+      "17952": 0.2,
+      "17954": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      606,
+      167,
+      648,
+      209
+    ],
+    "tags": [
+      "rogue guild plant"
+    ],
+    "uid": [
+      264029
+    ]
+  }
+}

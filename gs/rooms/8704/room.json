@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 8704,
+    "title": [
+      "[Cothinar Gardens, Circle Bower]"
+    ],
+    "description": [
+      "Brilliant red and green hummingbirds buzz around the flowering vines that cover the white wooden bower that lines the road.  A sleek grey cat stalks along the flowerbeds, chasing some elusive prey."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8703": "northeast",
+      "8705": "northwest"
+    },
+    "timeto": {
+      "8703": 0.2,
+      "8705": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      1005,
+      529,
+      1023,
+      547
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "luckbloom blossom",
+      "small daisy",
+      "soft white mushroom",
+      "some cactacae spine",
+      "some sovyn clove"
+    ],
+    "uid": [
+      701110
+    ]
+  }
+}

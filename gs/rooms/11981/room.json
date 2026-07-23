@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11981,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "Trees curl around each other in a tangle of limbs and branches that gives the appearance of a troop of performers frozen in time in the midst of a frenzied dance.  One especially huge tree dominates the pathway, forcing it to swerve northeast, around the massive trunk."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11980": "south",
+      "11982": "northeast"
+    },
+    "timeto": {
+      "11980": 0.2,
+      "11982": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      224,
+      440,
+      234,
+      450
+    ],
+    "tags": [
+      "some angelica root"
+    ],
+    "uid": [
+      17002307
+    ]
+  }
+}

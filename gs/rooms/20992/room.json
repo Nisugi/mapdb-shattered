@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20992,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Cobblestones in drab grey and tan form a swirl in the middle of the pathway, spiraling in towards a thin obsidian pedestal.  A cloudy crystal ball, polished into a perfect sphere, balances atop the pedestal.  Two yew trees, their bark grey and their branches pendulous with old needles, stoop like old men towards the ball."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20991": "east",
+      "20993": "west"
+    },
+    "timeto": {
+      "20991": 0.2,
+      "20993": 0.2
+    }
+  }
+}

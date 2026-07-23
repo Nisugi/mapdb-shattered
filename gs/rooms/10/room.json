@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10,
+    "title": [
+      "[Bank of Ta'Illistim, Lobby]"
+    ],
+    "description": [
+      "The establishment's patrons wander through a corbelled stone arch.  Fashioned of the same mica-flecked granite that graces the Sapphire Gate, the arch towers above, nearly reaching the peak of the bank's vaulted ceiling.  The arch is carved with a pattern of sinuous dahcres.",
+      "Fashioned of the same mica-flecked granite that graces the Sapphire Gate, a corbelled stone arch towers above, nearly reaching the peak of the bank's vaulted ceiling.  The establishment's patrons wander through the opening as they go about their business.  Set back in the wall is a small alcove that is partially obscured by a curtain of ivory velvet."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "9": "north",
+      "11": "go arch",
+      "12": "south",
+      "20238": "go alcove"
+    },
+    "timeto": {
+      "9": 0.2,
+      "11": 0.2,
+      "12": 0.2,
+      "20238": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      576,
+      404,
+      599,
+      426
+    ],
+    "uid": [
+      13103002
+    ]
+  }
+}

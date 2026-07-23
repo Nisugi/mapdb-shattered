@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22293,
+    "title": [
+      "[Jousting Fields, Viewing Stands]"
+    ],
+    "description": [
+      "Sturdy aspen planks stained in plum hues are set upon stumps unevenly stacked across the muddy grounds, creating a haphazard area to view the jousting grounds.  Bales of twine-bound hay provide additional seating, although handfuls of the dried grass have been plucked from numerous stacks by some unknown observer.  Tall poles frame the back of the area, each one decorated with a makeshift dragon silhouette crafted from silver-dyed canvas."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": false,
+    "wayto": {
+      "22291": "down",
+      "22386": "east"
+    },
+    "timeto": {
+      "22291": 0.2,
+      "22386": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      585,
+      672,
+      627,
+      712
+    ],
+    "uid": [
+      8208719
+    ]
+  }
+}

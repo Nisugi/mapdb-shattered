@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 3353,
+    "title": [
+      "[Magical Burrow, Sorcerers Way]"
+    ],
+    "description": [
+      "A cold breeze catches up with you, sending shivers down your spine.  Smaller, halfling homes line the streets, looking like over-sized toy models when compared to a human or giantman home."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2366": "west",
+      "3354": "northeast"
+    },
+    "timeto": {
+      "2366": 0.2,
+      "3354": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      315,
+      609,
+      351,
+      645
+    ],
+    "uid": [
+      4042118
+    ]
+  }
+}

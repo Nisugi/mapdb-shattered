@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 20581,
+    "title": [
+      "[Bloodriven Village, Wergild Way]"
+    ],
+    "description": [
+      "On either side of the crumbling cobblestone street stands a long row of three-story buildings, their brick facades covered with chipping plaster.  The occasional balcony, none appearing particularly stable, hangs along the upper floors.  Streetside posts dangle square iron cages, their candles extinguished, although the area remains full of shadows.  The otherwise unbroken line of buildings to the north is cleaved by a dark alleyway."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "7989": "go alleyway",
+      "20573": "south",
+      "20584": "west",
+      "20593": "east",
+      "21230": "go dwelling"
+    },
+    "timeto": {
+      "7989": 0.2,
+      "20573": 0.2,
+      "20584": 0.2,
+      "20593": 0.2,
+      "21230": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      773,
+      711,
+      800,
+      739
+    ],
+    "uid": [
+      8214522
+    ]
+  }
+}

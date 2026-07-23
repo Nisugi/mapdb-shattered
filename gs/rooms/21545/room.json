@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 21545,
+    "title": [
+      "[Wandering Eye Market, Northeast]"
+    ],
+    "description": [
+      "Thick blue-green grass attempts to invade the painted cobblestones of the market, their tall blades swaying in the light seaborne breeze that carries with it the scent of dog roses and mulch.  Tanner's stalls and leatherworker's booths are evenly spaced from one another, each tilted at an angle to view the other.  Parked back against the towering cliff wall that stretches into the sky, a large wooden wagon painted black and silver has its door thrown wide open, while a chest-shaped calligraphed sign and a sturdy oak ladder are lashed to its side."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, south, southwest, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21486": "west",
+      "21532": "southwest",
+      "21539": "south",
+      "21546": "go ladder",
+      "21569": "east",
+      "21571": "northeast",
+      "22240": "go wagon"
+    },
+    "timeto": {
+      "21486": 0.2,
+      "21532": 0.2,
+      "21539": 0.2,
+      "21546": 0.2,
+      "21569": 0.2,
+      "21571": 0.2,
+      "22240": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      471,
+      306,
+      484,
+      321
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118213
+    ]
+  }
+}

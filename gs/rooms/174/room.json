@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 174,
+    "title": [
+      "[Ta'Illistim, Glaendier Wey]"
+    ],
+    "description": [
+      "A round belltower, capped with a dark lapis-tiled spire, occupies the center of the courtyard.  Atop the spire, the silver and sapphire pennant of House Illistim waves slightly in the breeze.  A maoral door appears to be the only source of egress from the tower.  Near the top of the dark grey granite structure, a small window is barely visible.",
+      "A round belltower, capped with a dark lapis-tiled spire, occupies the center of the courtyard.  Atop the spire, the silver and sapphire pennant of House Illistim waves slightly in the night breeze.  A maoral door appears to be the only source of egress from the tower.  Near the top of the dark grey granite structure, a small window is barely visible."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "173": "northeast",
+      "175": "southeast",
+      "191": "northwest",
+      "634": "go door"
+    },
+    "timeto": {
+      "173": 0.2,
+      "175": 0.2,
+      "191": 0.2,
+      "634": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      894,
+      873,
+      915,
+      895
+    ],
+    "uid": [
+      13100025
+    ]
+  }
+}

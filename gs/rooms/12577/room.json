@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 12577,
+    "title": [
+      "[Volcanic Slope, Seven Falls]"
+    ],
+    "description": [
+      "The overlook approaches a series of seven immense waterfalls cascading down the mountainside to the east.  As the ledge nears the cataracts, the air is saturated with humidity from the rain of spray.  Ferns grow to lavish size, rooted in patches of earth, and palms wave huge fronds dripping with condensation."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "12576": "southwest",
+      "12578": "east"
+    },
+    "timeto": {
+      "12576": 0.2,
+      "12578": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      629,
+      72,
+      639,
+      82
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:ash hag",
+      "creature:fire giant",
+      "creature:fire ogre",
+      "creature:lava troll",
+      "golden hook mushroom",
+      "pothinir grass",
+      "some pothinir grass",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "wingstem root"
+    ],
+    "uid": [
+      3023013
+    ]
+  }
+}

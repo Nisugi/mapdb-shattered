@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 6820,
+    "title": [
+      "[Wehntoph, Northern Face]"
+    ],
+    "description": [
+      "A ragged flag pierces the ground, its rough construction nothing more than an iron pike with a tattered cloth attached.  This is as close to the peak of the mountain as is attainable, the marker before you testimony that others have travelled here as well."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest"
+    ],
+    "location": "the northern slopes of Wehntoph",
+    "wayto": {
+      "6818": "northwest",
+      "6819": "west"
+    },
+    "timeto": {
+      "6818": 0.2,
+      "6819": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      619,
+      1414,
+      629,
+      1424
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:ogre warrior",
+      "creature:puma",
+      "creature:wind witch",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some bolmara lichen",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      4302034
+    ]
+  }
+}

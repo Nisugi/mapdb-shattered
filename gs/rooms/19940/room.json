@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19940,
+    "title": [
+      "[Sanctum of Scales, Spire Base]"
+    ],
+    "description": [
+      "The hall comes to an end at the base of a huge sandstone spire, its second story balcony overlooking the regal disarray of the columned walk.  A gauze-wrapped corpse dangles from the balcony's edge, suspended from a length of black cord.  Still swinging, the corpse fixes the structure's entrance with a filmy, sightless stare."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19935": "south",
+      "19936": "west",
+      "19941": "go spire",
+      "19943": "east"
+    },
+    "timeto": {
+      "19935": 0.2,
+      "19936": 0.2,
+      "19941": 0.2,
+      "19943": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      659,
+      118,
+      674,
+      131
+    ]
+  }
+}

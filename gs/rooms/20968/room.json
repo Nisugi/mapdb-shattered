@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20968,
+    "title": [
+      "[Outer Bailey]"
+    ],
+    "description": [
+      "High, thick basalt walls rise in every direction, demarcating the perimeter of the compound.  Outbuildings dot the area, the industrious sounds of the work going on inside echoing through the yard.  A red sandstone keep rises from the center of the bailey, its doors directly opposite the portcullis.  Grass and gardens grow between the numerous footpaths between outbuildings."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20967": "go portcullis",
+      "20969": "north"
+    },
+    "timeto": {
+      "20967": 0.2,
+      "20969": 0.2
+    }
+  }
+}

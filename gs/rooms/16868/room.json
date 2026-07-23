@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 16868,
+    "title": [
+      "[Cort's Emporium, Door Decor]"
+    ],
+    "description": [
+      "Flush against the cavern wall, towering iron-worked racks are stocked with display cases and stands on all three tiers.  A pulley-rigged scaffold hangs beside the racks, ready to move an item chosen by a customer via a system of ropes and levers."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "wayto": {
+      "16867": "northeast",
+      "16869": "south"
+    },
+    "timeto": {
+      "16867": 0.2,
+      "16869": 0.2
+    }
+  }
+}

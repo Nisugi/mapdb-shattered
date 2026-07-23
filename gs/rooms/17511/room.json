@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 17511,
+    "title": [
+      "[Jirkirl's Hilltop, Small Valley]"
+    ],
+    "description": [
+      "Decumbent shrubbery covers the ground beneath the tall trees like a lush blanket.  The surrounding area is littered with needles, pine nuts and other detritus.  Churned snow and mud is thoroughly mixed along the rutted trail that leads up the mountain.  Here and there, the pathway veers off in another direction to avoid fallen trees."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "wayto": {
+      "17512": "go path"
+    },
+    "timeto": {
+      "17512": 0.2
+    },
+    "image": "highman_games-1265497377.png",
+    "image_coords": [
+      132,
+      324,
+      180,
+      372
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19453,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Bright green fiddlehead ferns grow within the soft earth of the swamp, their feathery heads swaying when anything gets too near to them.  Tiny saplings rise out of the miniature forest of greenery and stretch their spindled limbs towards the heavens.  A thick fog blankets the ground."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19450": "northeast",
+      "19454": "southwest"
+    },
+    "timeto": {
+      "19450": 0.2,
+      "19454": 0.2
+    }
+  }
+}

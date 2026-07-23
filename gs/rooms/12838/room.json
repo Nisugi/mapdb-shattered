@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 12838,
+    "title": [
+      "[Ebondrift, Destruere Strand]"
+    ],
+    "description": [
+      "An ornately beveled slate walkway circles around a brown pedestal.  On the pedestal a fire continually roars to life, and then diminishes again like a great snapdragon, filling the strand with sparks of fiery light.  Across from the pedestal slopes a path leading to a row of darkened stores.  The rest of the street is made of dark green speckled stones, some of which are small, and others are half covered with moss and heather.  Beyond the stores a multitude of houses can barely be seen."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "12831": "northeast",
+      "12840": "west",
+      "12841": "south",
+      "14377": "go walkway"
+    },
+    "timeto": {
+      "12831": 0.2,
+      "12840": 0.2,
+      "12841": 0.2,
+      "14377": 0.2
+    },
+    "uid": [
+      708507
+    ]
+  }
+}

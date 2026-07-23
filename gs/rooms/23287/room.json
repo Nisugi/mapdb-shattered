@@ -1,0 +1,93 @@
+{
+  "room": {
+    "id": 23287,
+    "title": [
+      "[Sorcerer's Isle, Forest]"
+    ],
+    "description": [
+      "Coppery beech trees and bough-spreading white oaks block out nearly all moonlight, making an eery landscape of shadow upon darkness cut with blades of silver.  Barely visible, a crooked path winds around the trunks in a north-south direction, while a narrow ravine leads down to an old creekbed.",
+      "Coppery beech trees bearing patches of lush moss, thriving parasitically on the rough grey bark, grow in small groups apart from the taller, bough-spreading white oaks.  Some of the dark green foliage bear spiny orange-red pods, hedgehog galls, temporary home for young wasps.  A crooked path winds around the trunks in a north-south direction, while a narrow ravine leads down to an old creekbed."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "23285": "northeast",
+      "23286": "climb ravine",
+      "23288": "south"
+    },
+    "timeto": {
+      "23285": 0.2,
+      "23286": 0.2,
+      "23288": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1201,
+      128,
+      1225,
+      153
+    ],
+    "tags": [
+      "acantha leaf",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of blueberries",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "pothinir grass",
+      "raw almonds",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some mistweed",
+      "some pothinir grass",
+      "some tree bark",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild orchid",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      14202022
+    ]
+  }
+}

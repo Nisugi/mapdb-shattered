@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19389,
+    "title": [
+      "[The Goblin Oddity, The Burgee]"
+    ],
+    "description": [
+      "Spanning the entire room is a wide algae-stained glass tank filled with brackish water.  Within the depths of the liquid is an enormous peat-covered burgee.  Strewn across the floor are the decaying remains of fish heads and other various sea creatures.  A large sign hanging over the tank reads, \"Noos tap da glass!\""
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19388": "east",
+      "19390": "west"
+    },
+    "timeto": {
+      "19388": 0.2,
+      "19390": 0.2
+    }
+  }
+}

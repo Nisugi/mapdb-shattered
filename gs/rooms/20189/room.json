@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20189,
+    "title": [
+      "[Shimmering Mists, Valley View]"
+    ],
+    "description": [
+      "Dirt crumbles near the cliff's edge as the trail comes to a sudden halt, giving a breathtaking view of the valley floor below.  A few shrubs and trees cling for life in the rocky soil, waiting for the next rain to wash them down the sparsely vegetated hillside.  Colorful birds of blue and yellow fly above the misty canopy of green below, their screeches resonating throughout the area."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20188": "northeast"
+    },
+    "timeto": {
+      "20188": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1998,
+      1981,
+      2021,
+      1998
+    ]
+  }
+}

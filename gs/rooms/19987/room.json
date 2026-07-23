@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19987,
+    "title": [
+      "[Monsoon Jungle, Hillside Path]"
+    ],
+    "description": [
+      "Pale brown and grey gravel is washed over the path, intermixed with the occasional leaf and broken branch.  Thick swathes of bamboo grow wild over the hill, crowding the path with their sturdy stalks."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "19986": "down",
+      "19988": "up"
+    },
+    "timeto": {
+      "19986": 0.2,
+      "19988": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      901,
+      339,
+      920,
+      359
+    ]
+  }
+}

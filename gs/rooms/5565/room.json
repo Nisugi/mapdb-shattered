@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 5565,
+    "title": [
+      "[Outlands Manor, Tower]"
+    ],
+    "description": [
+      "Empty weapon racks line the walls of this room, but not a single sword or bow has been left behind.  Only a pair of short bins that look like they might have once held crossbow quarrels remain."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5562": "south"
+    },
+    "timeto": {
+      "5562": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      976,
+      300,
+      986,
+      310
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4215166
+    ]
+  }
+}

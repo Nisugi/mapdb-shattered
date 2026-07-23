@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22987,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "Grassy mounds appear in the middle of the river, the lead-colored water moving silently around the obstructions without even a burbled objection to their presence.  The river bend widens considerably as a fork appears to the northeast.  Along the banks, nightshade sprouts from the undergrowth."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "wayto": {
+      "22986": ";e dothistimeout 'push west',5,/you push|you can't push/i;waitrt?",
+      "22991": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22986": 4.2,
+      "22991": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1484,
+      683,
+      1507,
+      705
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083418
+    ]
+  }
+}

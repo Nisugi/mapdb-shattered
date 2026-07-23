@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 10423,
+    "title": [
+      "[Bastille, Cell Corridor]"
+    ],
+    "description": [
+      "The hallway ends abruptly, with barred cell doors on two sides.  The air would smell almost clean, reminiscent of the city outside the prison, were it not for the stench pouring out of one cell.  A wooden chair rests in one corner, the abandoned seat of an absent guard."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "10422": "east"
+    },
+    "timeto": {
+      "10422": 0.2
+    }
+  }
+}

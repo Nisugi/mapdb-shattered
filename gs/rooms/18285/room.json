@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 18285,
+    "title": [
+      "[Saewehna Jungle, Coastal Cliffs]"
+    ],
+    "description": [
+      "Narrowing abruptly, the cliff becomes precarious as loose bits of earth tumble and roll down towards the tidal pools.  Evidence of an earlier landslide litters the beach below, where the debris is relentlessly pounded by the surf.  Spindly shadows rise from the gap, becoming the closed buds from a matted tangle of vegetation swaying in the night air.  Barely noticeable, a small lizard hunts for insects amongst the abundance of small outcroppings."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "18284": "north",
+      "18286": "south"
+    },
+    "timeto": {
+      "18284": 0.2,
+      "18286": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      105,
+      172,
+      129,
+      196
+    ]
+  }
+}

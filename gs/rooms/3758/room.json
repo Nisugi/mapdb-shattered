@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 3758,
+    "title": [
+      "[Melgorehn's Valley, Crossing]"
+    ],
+    "description": [
+      "Large stones peeking out of the river make a bridge here.  Silver-sided fish swim about in the water, their bodies almost indistinguishable from the moonlit ripples their movements create on the surface of the river, and crayfish scoot backwards under the rocks.  The air is cool, and should it strike your fancy, this place would make a lovely fishing and picnic spot.",
+      "Large stones peeking out of the river make a bridge here.  Silver-sided fish swim about in the water, and crayfish scoot backwards under the rocks.  The air is cool, and should it strike your fancy, this place would make a lovely fishing and picnic spot."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "3757": "northeast",
+      "3759": "west",
+      "7928": "southeast",
+      "14969": "go trail"
+    },
+    "timeto": {
+      "3757": 0.2,
+      "3759": 0.2,
+      "7928": 0.2,
+      "14969": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      949,
+      197,
+      965,
+      213
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue water lily",
+      "creature:lesser burrow orc",
+      "murdroot",
+      "some aloeas stem",
+      "stalk of cattail",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "white water lily",
+      "wild gooseberry",
+      "yellow water lily"
+    ],
+    "uid": [
+      2148001
+    ]
+  }
+}

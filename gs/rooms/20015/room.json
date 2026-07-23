@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20015,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "The ground is littered with piles of moldering leaves.  Wood is discarded atop the piles, ranging in size from twigs and sticks to an entire tree limb.  A swathe of beaten-down foliage cuts through the surrounding trees, leaving felled vegetation all around."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20002": "northeast",
+      "20007": "south"
+    },
+    "timeto": {
+      "20002": 0.2,
+      "20007": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1141,
+      340,
+      1160,
+      359
+    ]
+  }
+}

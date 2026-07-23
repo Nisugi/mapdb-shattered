@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 9868,
+    "title": [
+      "[Masked Hills, Saddle Ridge]"
+    ],
+    "description": [
+      "Looking over the edge of the path you can see a narrow crevasse with a boulder lodged in its maw.  A glossy black crow takes off, startled, from an unidentifiable mound of carrion by the trailside.  To the southwest you see the looming forms of a pair of weathered rock spires."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "9867": "southwest",
+      "9869": "north"
+    },
+    "timeto": {
+      "9867": 0.2,
+      "9869": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      798,
+      789,
+      808,
+      799
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13301187
+    ]
+  }
+}

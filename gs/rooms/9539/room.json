@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 9539,
+    "title": [
+      "[Troll Burial Grounds]"
+    ],
+    "description": [
+      "The high walls narrow to the east and west, but open up into a huge circular chamber here.  Swarms of fireflies flit to and fro over the bones, providing dim, flickering light in the gloom.  The pile of bones flattens out somewhat, though the depth of it is still undeterminable.  Several pillars surround the chamber, their height extending upwards into the darkness."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Troll Burial Grounds",
+    "wayto": {
+      "9538": "east",
+      "9540": "west"
+    },
+    "timeto": {
+      "9538": 0.2,
+      "9540": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      633,
+      1131,
+      643,
+      1141
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13011032
+    ]
+  }
+}

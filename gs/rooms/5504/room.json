@@ -1,0 +1,80 @@
+{
+  "room": {
+    "id": 5504,
+    "title": [
+      "[Vornavis, Outlands Road]"
+    ],
+    "description": [
+      "The buildings to the east are near enough to see that they are only ruins.  The roofs have all fallen in, and many are missing walls.  Vague, four-legged shapes moving about the tumbled stones do nothing to ease your mind."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5501": "west",
+      "5505": "east"
+    },
+    "timeto": {
+      "5501": 0.2,
+      "5505": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      674,
+      442,
+      684,
+      452
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "cluster of gorse",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of huckleberries",
+      "huckleberries",
+      "ironfern root",
+      "luckbloom blossom",
+      "motherwort",
+      "nightbloom blossom",
+      "oak twig",
+      "rose-marrow root",
+      "slender twig",
+      "soft white mushroom",
+      "some tree bark",
+      "sprig of alyssum",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of rosemary",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      2152011
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22719,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Dank and dark, this section of the tunnel is filled with shadows and runs heavy with the scent of rotting waste and refuse.  Thick grates to the north and south block passage into the darker depths of the sewer system, and also provide windows into the slop-filled gloom of the passage."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22718": "east",
+      "22720": "west"
+    },
+    "timeto": {
+      "22718": 0.2,
+      "22720": 0.2
+    },
+    "uid": [
+      265407
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14925,
+    "title": [
+      "[Contemplation Canyon, Trail]"
+    ],
+    "description": [
+      "Circling perfectly here is a small stand of aspens, the undersides of the spade-like leaves a soft silver in the moonlight.  At the center, a large river stone sits, its top flat like an altar and holding many offerings from those who have visited.  The trail continues behind the grove, running alongside the creek that rings the valley floor.",
+      "Circling perfectly here is a small stand of aspens, their green and golden spade-like leaves fluttering in the breeze.  At the center, a large river stone, its top flat like an altar and holding many offerings from those who have visited.  The trail continues behind the grove, running alongside the creek that rings the valley floor."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14924": "east",
+      "14928": "north"
+    },
+    "timeto": {
+      "14924": 0.2,
+      "14928": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1071,
+      742,
+      1095,
+      767
+    ],
+    "uid": [
+      101121
+    ]
+  }
+}

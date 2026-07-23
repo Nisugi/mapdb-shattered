@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 17056,
+    "title": [
+      "[Temple of Ronan, Gardens]"
+    ],
+    "description": [
+      "Climbing roses nearly cover the trellis they twine about, and deep green ivy thickly covers the outside of the temple and surrounding stone wall in this area.  Exotic ferns are mixed in with beautiful deep hued flowers of many varieties.  Here and there, the dark colors of the flowers are broken up with splashes of snowy white iris and snapdragons.  Brightly colored butterflies flit about, adding their charm to the scene."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the town of Solhaven",
+    "wayto": {
+      "17054": "north"
+    },
+    "timeto": {
+      "17054": 0.2
+    }
+  }
+}

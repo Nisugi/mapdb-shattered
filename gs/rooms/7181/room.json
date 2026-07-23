@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 7181,
+    "title": [
+      "[Graveyard, Burial Grounds]"
+    ],
+    "description": [
+      "The trail is more defined here as it winds to the east, fading into the grass as it weaves around the grounds.  The forest creates a solid wall of trees and dense underbrush to the south.  Scraggly bare trees dot the grounds, their twisted branches reaching into the sky like claws.  The air is still and heavy with the stench of decay."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west, northwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7174": "northwest",
+      "7180": "north",
+      "7182": "west",
+      "7183": "east"
+    },
+    "timeto": {
+      "7174": 0.2,
+      "7180": 0.2,
+      "7182": 0.2,
+      "7183": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      465,
+      859,
+      475,
+      869
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:lesser ghoul",
+      "creature:phantom",
+      "creature:skeleton",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "small wild rose",
+      "some cothinar flower",
+      "some wingstem root",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      2162210
+    ]
+  }
+}

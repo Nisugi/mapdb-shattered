@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19272,
+    "title": [
+      "[Rods Springs N- Blades]"
+    ],
+    "description": [
+      "Brightly colored safety ropes surround a central trapdoor, attempting to prevent the less wary from falling through it.  Polished modwir planks form the walls, floor and ceiling of the boarding cabin.  Coils of ropes and a pile of harnesses fill a corner of the sparse room, and a sturdy steel door leads into another area of the craft.  An iron-edged modwir sign rests against a nearby wall."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19266": "go trapdoor",
+      "19273": "go door",
+      "19428": "northwest",
+      "19429": "northeast"
+    },
+    "timeto": {
+      "19266": 0.2,
+      "19273": 0.2,
+      "19428": 0.2,
+      "19429": 0.2
+    }
+  }
+}

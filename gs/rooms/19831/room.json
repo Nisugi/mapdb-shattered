@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 19831,
+    "title": [
+      "[Alchemy Workroom]"
+    ],
+    "description": [
+      "Overhead, the roof is composed of dark oak beams broken by arcs of glass that intersect in the center of the ceiling to form a starburst pattern.  Directly beneath the heart of the star, a perfectly proportioned black lacquered workbench, equipped with a gold gem lens assembly, an unglazed blue pottery crucible, and an etched glass alembic, stands atop four tapered legs."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "19825": "northwest"
+    },
+    "timeto": {
+      "19825": 0.2
+    },
+    "tags": [
+      "empath alchemy workshop"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 6124,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "Standing upright becomes more difficult as the path becomes less discernible among the barren rocks.  What manner of creature could endure living in such a hostile environment?"
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6123": "northeast",
+      "6125": "southwest"
+    },
+    "timeto": {
+      "6123": 0.2,
+      "6125": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1443,
+      293,
+      1479,
+      329
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495006
+    ]
+  }
+}

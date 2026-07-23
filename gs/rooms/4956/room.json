@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 4956,
+    "title": [
+      "[Seethe Naedal, Hot Springs]"
+    ],
+    "description": [
+      "Sunlight streams through the branches of the trees that surround the springs while short bushes fight for what sun they can gain in the shadow of the pines.  Lush grass carpets the area around a circle of flat stones that surrounds the steaming pool, one side of the formation creating steps that descend into the water.  A hollow log rests nearby.",
+      "Sunlight streams through the branches of the pine trees that surround the springs while short bushes fight for what sun they can gain in the shadow of the pines.  Lush grass creates a ring of green carpet around the pool.  A hollow log rests near a circle of flat stones that surround the hot springs.",
+      "Moonlight flows through the branches of the trees that surround the springs while short bushes fill the spaces between the pines.  Lush grass carpets the area around a circle of flat stones that surrounds the steaming pool, one side of the formation creating steps that descend into the water.  A hollow log rests nearby."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Seethe Naedal",
+    "wayto": {
+      "4955": "go trail",
+      "4989": "go steps"
+    },
+    "timeto": {
+      "4955": 0.2,
+      "4989": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1361,
+      655,
+      1371,
+      665
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13025010
+    ]
+  }
+}

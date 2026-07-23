@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 21567,
+    "title": [
+      "[Kraken's Fall, South Arm Road]"
+    ],
+    "description": [
+      "Colorful pennants and banners snap and flutter in the consistent seaborne breeze from their position along the roof of a narrow log-sided hall, their colorful ends and metallic threading sparkling in the starlight.  Soft voices filter in from the west where the open-air market is quiet, while the sound easy conversation comes from the east.  A large sign post planted in the ground has several arrow-shaped planks nailed to it, each scribbled with tiny letters and images."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21539": "west",
+      "21565": "south",
+      "21568": "go hall",
+      "21569": "north",
+      "21582": "east"
+    },
+    "timeto": {
+      "21539": 0.2,
+      "21565": 0.2,
+      "21568": 0.2,
+      "21569": 0.2,
+      "21582": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      537,
+      373,
+      552,
+      386
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118223
+    ]
+  }
+}

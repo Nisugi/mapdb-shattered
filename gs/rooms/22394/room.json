@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 22394,
+    "title": [
+      "[Grand Stable, Center]"
+    ],
+    "description": [
+      "This large central area of the stable is bustling with activity.  Fresh pine struts rise from the cobblestone floors to support rafters that create a high peaked ceiling overhead, with large windows lining the walls above that allow fresh air and light into the busy space.  Traveling through the entire structure from east to west is a wide alley large enough to accommodate equine traffic.  A large chalkboard with bold yellow letters scrawled across it with yellow letters scrawled across it has been posted here, designating stall assignments and staffing."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22324": "out",
+      "22391": "east",
+      "22395": "go gate",
+      "22398": "west"
+    },
+    "timeto": {
+      "22324": 0.2,
+      "22391": 0.2,
+      "22395": 0.2,
+      "22398": 0.2
+    },
+    "uid": [
+      8209134
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19991,
+    "title": [
+      "[Guardians of Sunfist, Outpost]"
+    ],
+    "description": [
+      "Gnarled zebrawood trees rise upon either side of a wide-windowed bamboo and teak outpost, their twisted limbs reaching towards the painted structure.  Thick blankets of rust-hued moss mingle among the roots of the trees and blanket the rocks of the landscape."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19990": "southwest",
+      "19992": "go outpost"
+    },
+    "timeto": {
+      "19990": 0.2,
+      "19992": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1062,
+      100,
+      1081,
+      119
+    ]
+  }
+}

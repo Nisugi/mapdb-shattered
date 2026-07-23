@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12606,
+    "title": [
+      "[Luukos' Gullet, Outcropping]"
+    ],
+    "description": [
+      "Miraculously, a jagged bit of rock extends out into the abyss forming a wide, if somewhat curved and rough, shelf.  Searing wind, steam, and the odd chunk of molten rock hurtle upward on three sides of this hellish oasis.  Even with the bit of shelter the outcropping provides, there are few solid handholds here, and the only beings likely to want to stand here would have to be immortal, fire-proof, or suicidal."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Dark Palisade",
+    "wayto": {
+      "12607": ";e fput 'search'; dothistimeout 'get crack', 3, /^You reach/; move 'climb face'"
+    },
+    "timeto": {
+      "12607": 3.4
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      772,
+      679,
+      782,
+      689
+    ],
+    "uid": [
+      3041004
+    ]
+  }
+}

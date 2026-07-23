@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24450,
+    "title": [
+      "[Giant's Ridge, Crown View]"
+    ],
+    "description": [
+      "Following the contour of the mountainside, the trail snakes in and out of crevices like a food-seeking reptile, but serves a distinct purpose to keep travelers away from the unstable ground beyond the shield of the summit's shadow.  Charred remains of unknown creatures are piled against the rock, placed intentionally as an offering or moved there by a larger predators is unclear.  Off in the northern distance, a rising trail wavers in and out of view, but appears to lead farther up the mountain."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24449": "southwest",
+      "24451": "northeast"
+    },
+    "timeto": {
+      "24449": 0.2,
+      "24451": 0.2
+    },
+    "uid": [
+      13150216
+    ]
+  }
+}

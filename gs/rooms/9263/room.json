@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 9263,
+    "title": [
+      "[Caravaners' Tents]"
+    ],
+    "description": [
+      "A toothless old caravaner sits cross-legged in front of a sky blue tent, sawing tunelessly on a travel-battered rebec."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9253": "southwest",
+      "9262": "south",
+      "9264": "north",
+      "9287": "go tent"
+    },
+    "timeto": {
+      "9253": 0.2,
+      "9262": 0.2,
+      "9264": 0.2,
+      "9287": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      247,
+      305,
+      257,
+      315
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746022
+    ]
+  }
+}

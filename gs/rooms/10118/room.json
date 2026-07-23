@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 10118,
+    "title": [
+      "[Lake of Fear, Ferry]"
+    ],
+    "description": [
+      "The thick wooden planks of the ferry provide solid footing.  Along the center of the ferry, a striped canvas awning provides modest shelter for some rudimentary seating arrangements.  Several elven crewmen line the sides of the ferry, each grasping a thick wooden oar."
+    ],
+    "paths": [
+      "Obvious paths: out",
+      "Obvious paths: none"
+    ],
+    "location": "the Lake of Fear",
+    "wayto": {
+      "10115": ";e unless move 'out'; echo 'waiting...'; waitfor 'An elven crewmember scrambles back onto the boat and lowers the gangplank.'; move 'out'; end",
+      "10117": ";e unless move 'out'; echo 'waiting...'; waitfor 'An elven crewmember scrambles back onto the boat and lowers the gangplank.'; move 'out'; end",
+      "13977": "go awning"
+    },
+    "timeto": {
+      "10115": 9999,
+      "10117": 9999,
+      "13977": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1120,
+      1123,
+      1130,
+      1133
+    ]
+  }
+}

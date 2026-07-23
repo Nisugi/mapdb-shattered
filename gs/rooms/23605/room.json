@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23605,
+    "title": [
+      "[Endeltime Estates, The Junction]"
+    ],
+    "description": [
+      "Crumbling marble arches encircle the quartet of pathways, the carved columns consumed by ichor-stained vines climbing along the lengths of stylized fauna, stretching out before several ruined structures.  Dented braziers of rusted brass flank each arch, peeled apart as though made from fragile parchment."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "23601": "north",
+      "23604": "west",
+      "23606": "east",
+      "23608": "south"
+    },
+    "timeto": {
+      "23601": 0.2,
+      "23604": 0.2,
+      "23606": 0.2,
+      "23608": 0.2
+    },
+    "uid": [
+      8086034
+    ]
+  }
+}

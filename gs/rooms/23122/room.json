@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23122,
+    "title": [
+      "[Buckle Up]"
+    ],
+    "description": [
+      "Moonlight breaks through a single, small round window, casting a gentle beam upon an awkwardly placed splintered oak bureau containing the remnants of a large rat's nest.  Several shelves line a shroud-draped wall, most of which are broken and covered with dust.  From beyond a garland-framed arch, the sounds of creaking floorboards echo throughout the area with no hint to their source.",
+      "Daylight breaks through a single, small round window, landing upon an awkwardly placed splintered oak bureau containing the remnants of a large rat's nest.  Several shelves line a shroud-draped wall, most of which are broken and covered with dust.  From beyond a garland-framed arch, the sounds of creaking floorboards echo throughout the area with no hint to their source."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22774": "out",
+      "23531": "go garland-framed arch"
+    },
+    "timeto": {
+      "22774": 0.2,
+      "23531": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084544
+    ]
+  }
+}

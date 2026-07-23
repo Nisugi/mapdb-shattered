@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 195,
+    "title": [
+      "[Ta'Illistim, Fraendel Court]"
+    ],
+    "description": [
+      "Bright yellow and orange flowers grow abundantly from window boxes attached to each dwelling that lines the street.  The display is almost overdone, as each resident attempts to best his neighbor in the display of color.",
+      "Bright yellow and orange flowers, their colors muted by the lack of sunlight, grow abundantly from window boxes attached to each dwelling that lines the street.  The display is almost overdone, as each resident attempts to best his neighbor in the display of color."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "17": "north",
+      "194": "southwest"
+    },
+    "timeto": {
+      "17": 0.2,
+      "194": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      792,
+      618,
+      813,
+      639
+    ],
+    "uid": [
+      13100077
+    ]
+  }
+}

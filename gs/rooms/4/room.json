@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4,
+    "title": [
+      "[Zul Logoth, Winding Tunnels]"
+    ],
+    "description": [
+      "Thin veins of mica snake through the surrounding rock.  Shadowy recesses mark the entrances to other tunnels.  A faint odor of salt lingers in the air."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "wayto": {
+      "16919": "northwest"
+    },
+    "timeto": {
+      "16919": 0.2
+    }
+  }
+}

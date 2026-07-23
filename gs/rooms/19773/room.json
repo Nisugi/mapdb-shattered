@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19773,
+    "title": [
+      "[Empath Guild, Courtyard]"
+    ],
+    "description": [
+      "Neatly cultivated beds of acantha and woth scent the air with its delicate perfume.  The slender cobblestone walk that surrounds this quaint courtyard culminates in a raised patio set against a backdrop of flowering ivy."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19759": "southwest",
+      "19765": "southeast",
+      "19774": "go cottage"
+    },
+    "timeto": {
+      "19759": 0.2,
+      "19765": 0.2,
+      "19774": 0.2
+    }
+  }
+}

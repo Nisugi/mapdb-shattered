@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23785,
+    "title": [
+      "[Frostmain Docks, Port Pier]"
+    ],
+    "description": [
+      "The wood of the westernmost pier has silvered unevenly, leaving a strange stripe pattern in the warped planks as they alternate between grey and black.  The nails securing the planks are spotted with rust that makes each look as if it sits in a pool of old dried blood.  Traceries of rime glisten from the wood, lending a glint of natural beauty to the manmade decay."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23784": "east",
+      "23788": "north"
+    },
+    "timeto": {
+      "23784": 0.2,
+      "23788": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      1878,
+      1112,
+      1964,
+      1197
+    ],
+    "uid": [
+      7133011
+    ]
+  }
+}

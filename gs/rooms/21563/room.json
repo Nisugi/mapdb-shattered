@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21563,
+    "title": [
+      "[Inking Den, Hallway]"
+    ],
+    "description": [
+      "Navy blue rugs bordered with braided gold rope and bright white anchors cushion the long hallway as it stretches to the east and west.  Wrought iron rings dangle from the ceiling and hold aloft glass-fronted lanterns that shed bright yellow light and dispel all surrounding shadows.  Standing opposite each other, a windowed red door has the words, \"Office of the Registrar,\" etched into its glass, while a windowed black door has the words, \"Office of the Genealogy,\" etched on its glass."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21564": "east"
+    },
+    "timeto": {
+      "21564": 0.2
+    }
+  }
+}

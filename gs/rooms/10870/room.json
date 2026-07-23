@@ -1,0 +1,95 @@
+{
+  "room": {
+    "id": 10870,
+    "title": [
+      "[River's Rest Museum]"
+    ],
+    "description": [
+      "A dense grove of tall persimmon trees surround a small green lawn.  In the center of the lawn stands a squat, circular stucco tower illuminated by the flaming torches that line the white gravel walkway.  The torches cast strange, flickering shadows on the trees.",
+      "A dense grove of tall persimmon trees surround a small green lawn.  In the center of the lawn stands a squat, circular tower made of stucco.  Unlit torches line the white gravel walkway leading to the tower.  Muted birdsong filters in through the trees."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10868": "northeast",
+      "10997": "go doorway"
+    },
+    "timeto": {
+      "10868": 0.2,
+      "10997": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2529,
+      847,
+      2569,
+      885
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "flaeshorn berry",
+      "flaming violet",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of oats",
+      "heath aster",
+      "huckleberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "luckbloom blossom",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "purple eggplant",
+      "raspberries",
+      "red clover blossom",
+      "rose-marrow root",
+      "round white eggplant",
+      "small daisy",
+      "small dandelion",
+      "small flower",
+      "small rose",
+      "small violet",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some murkweed",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of thanot",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "wavepetal blossom",
+      "white clover blossom",
+      "white lily",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2101705
+    ]
+  }
+}

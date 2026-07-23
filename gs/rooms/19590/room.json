@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 19590,
+    "title": [
+      "[Cleric Guild, Lava Room]"
+    ],
+    "description": [
+      "The room is filled with bubbling magma.  A small island sits in the center of the pool, connected to the outside by a thin stone bridge.  On the island stands a tall statue of a woman, her wings stretching high into the cavern.  Pieces of skeletons ring both shores of the lava lake, some trying to crawl away, others towards the beautiful statue.  A pedestal of stone rests at her feet."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19589": "go tunnel"
+    },
+    "timeto": {
+      "19589": 0.2
+    },
+    "tags": [
+      "cleric alchemy guildmaster"
+    ]
+  }
+}

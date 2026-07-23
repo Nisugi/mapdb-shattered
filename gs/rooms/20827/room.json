@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20827,
+    "title": [
+      "[Dread Lord's Suite, Dining Hall]"
+    ],
+    "description": [
+      "This room is far longer than it is wide and is completely dominated by an impressively long banquet table.  Ornate candelabras are aligned perfectly down the center of the table, and beautifully carved mahogany benches with dark red cushioned seats are positioned along both its sides in perfect symmetry."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20822": "south"
+    },
+    "timeto": {
+      "20822": 0.2
+    }
+  }
+}

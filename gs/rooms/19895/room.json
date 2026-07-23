@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19895,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "The coarse sand of the bottom is nearly covered in some thick, dark weed that appears to have killed off any competing species.  The lack of any fish here suggests that they too find little of interest in the unwholesome plant."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "19894": "swim up"
+    },
+    "timeto": {
+      "19894": 0.2
+    }
+  }
+}

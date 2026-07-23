@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24504,
+    "title": [
+      "[Raining Caves, South Ledge]"
+    ],
+    "description": [
+      "Providing an encompassing glimpse of the area from this lofty vantage point, it is obvious that both moonlight and moisture are able to infiltrate the cavern given the glistening rock walls and the resulting performance of twinkles that dance around the black abyss.  In addition to the ramshackle connectors, a dark tunnel, with disembodied howls emerging from its opening, begs investigation.  A tiny trickle of water flows down the slick granite wall, easily overlooked if not for a small puddle directly beneath."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24505": "go tunnel",
+      "24515": "go east bridge",
+      "24503": "go west bridge"
+    },
+    "timeto": {
+      "24505": 0.2,
+      "24515": 0.2,
+      "24503": 0.2
+    },
+    "uid": [
+      13150109
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 1983,
+    "title": [
+      "[Temple, Meditation Sanctum]"
+    ],
+    "description": [
+      "The silent simplicity of this small room brings contemplative thoughts to mind.  Several small mats cover the polished wood floors and two worn oak benches sit empty along the wall.  A modest rosewood altar stands at one end of the room, topped with two white candles.  A gentle breeze wafts from a hallway of gleaming white marble leading to the east."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1982": "west",
+      "12603": ";e fput 'unhide' if invisible?; 4.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(Luukos' Gullet, Overhang|Temple of Luukos, Steam Chamber|Ruined Temple, Nexus)/; if result == '[Luukos\\' Gullet, Overhang]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "12622": ";e fput 'unhide' if invisible?; 4.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(Luukos' Gullet, Overhang|Temple of Luukos, Steam Chamber|Ruined Temple, Nexus)/; if result == '[Temple of Luukos, Steam Chamber]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "12701": ";e fput 'unhide' if invisible?; 4.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(Luukos' Gullet, Overhang|Temple of Luukos, Steam Chamber|Ruined Temple, Nexus)/; if result == '[Ruined Temple, Nexus]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }"
+    },
+    "timeto": {
+      "1982": 0.2,
+      "12603": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 2.8; else; nil; end",
+      "12622": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 2.8; else; nil; end",
+      "12701": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 2.8; else; nil; end"
+    },
+    "uid": [
+      3003048
+    ]
+  }
+}

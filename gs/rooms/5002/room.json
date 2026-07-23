@@ -1,0 +1,93 @@
+{
+  "room": {
+    "id": 5002,
+    "title": [
+      "[Yegharren Valley, Riverbed]"
+    ],
+    "description": [
+      "A large, flat boulder rests half-buried in the loamy ground, its surface covered with moss that is worn away in many places as if it has been used as a resting place over time.  A faint breeze wafts through from the east, bringing a faint whiff of something burning somewhere that blends with the forest scents of cedar and decaying leaves."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "4999": "west",
+      "5013": "northeast",
+      "5015": "east"
+    },
+    "timeto": {
+      "4999": 0.2,
+      "5013": 0.2,
+      "5015": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      865,
+      476,
+      873,
+      484
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "murdroot",
+      "murkweed",
+      "oak twig",
+      "pink rain lily",
+      "silver-edged fern",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of burdock",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yew twig"
+    ],
+    "uid": [
+      13034115
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14883,
+    "title": [
+      "[Garden, Butterflies]"
+    ],
+    "description": [
+      "The flowers here have been planted specifically to attract a wide assortment of butterflies.  The vegetation grows in large, colorful clumps of asters, daylilies, goldenrod, milkweed, verbena, and marigolds.  However, no activity is present in the cool darkness of the night.",
+      "The flowers here have been planted specifically to attract a wide assortment of butterflies.  The vegetation grows in large, colorful clumps of asters, daylilies, goldenrod, milkweed, verbena, and marigolds.  An occasional hummingbird makes an appearance as great swallowtails, monarchs, painted ladies, and mourning cloaks flit languidly from blossom to blossom."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14877": "northwest",
+      "14880": "southwest",
+      "14881": "west"
+    },
+    "timeto": {
+      "14877": 0.2,
+      "14880": 0.2,
+      "14881": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      664,
+      365,
+      687,
+      389
+    ],
+    "uid": [
+      101091
+    ]
+  }
+}

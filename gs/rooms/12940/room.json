@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12940,
+    "title": [
+      "[Velathae, South Winter's Ring]"
+    ],
+    "description": [
+      "A small alley descends to the southeast, leading away from Tower Hill and the town's center.  As the road declines, so does the quality of appearance and craftsmanship of the buildings that surround it."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "wayto": {
+      "12939": "southeast",
+      "12954": "west"
+    },
+    "timeto": {
+      "12939": 0.2,
+      "12954": 0.2
+    }
+  }
+}

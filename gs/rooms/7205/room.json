@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7205,
+    "title": [
+      "[Graveyard, Creek Bank]"
+    ],
+    "description": [
+      "The creek here widens and there is no way to ford it.  Steep banks to the south are directly bordered by thorny underbrush and slick gravelly trails. The only safe path is back in the direction you came."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7204": "northeast"
+    },
+    "timeto": {
+      "7204": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      156,
+      700,
+      166,
+      710
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue whortleberry",
+      "bur-clover root",
+      "creature:cobra",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some aloeas stem",
+      "some bur-clover root",
+      "wingstem root"
+    ],
+    "uid": [
+      18054
+    ]
+  }
+}

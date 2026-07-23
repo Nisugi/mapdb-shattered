@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 16371,
+    "title": [
+      "[Jadall's Outfitting]",
+      "[Jadall's General Store]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A torn sailcloth hammock and a splintered cargo crate sit in opposite corners while a worn rug rests on an unfinished wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "wayto": {
+      "12270": "out",
+      "16379": "west",
+      "16669": "east"
+    },
+    "timeto": {
+      "12270": 0.2,
+      "16379": 0.2,
+      "16669": 0.2
+    }
+  }
+}

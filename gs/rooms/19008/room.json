@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19008,
+    "title": [
+      "[Cavernhold, Loud Intersection]"
+    ],
+    "description": [
+      "Several passages meet at this point.  The northwest passage seems to lead to a room from which the loud banging of metal on metal can be clearly heard.  The other two passages are dark and silent."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19007": "northeast",
+      "19009": "northwest",
+      "19010": "southwest"
+    },
+    "timeto": {
+      "19007": 0.2,
+      "19009": 0.2,
+      "19010": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      710,
+      867,
+      721,
+      881
+    ]
+  }
+}

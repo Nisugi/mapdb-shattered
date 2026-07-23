@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 17645,
+    "title": [
+      "[Western Harbor, Mooring Pier]"
+    ],
+    "description": [
+      "Stretching out into the lapping waves, the small pier has several mooring posts that have a variety of small ships tied to them.  Several dock hands move about the area and provide assistances to those entering and exiting the boats."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "wayto": {
+      "17646": "go boats"
+    },
+    "timeto": {
+      "17646": 0.2
+    }
+  }
+}

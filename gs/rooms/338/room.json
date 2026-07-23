@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 338,
+    "title": [
+      "[East Row, Fel Road]"
+    ],
+    "description": [
+      "A squat fel tree stands at the southwest corner of the intersection.  Twin rows of small white stones mark the passage east."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "337": "south",
+      "339": "north",
+      "370": "east"
+    },
+    "timeto": {
+      "337": 0.2,
+      "339": 0.2,
+      "370": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1344,
+      198,
+      1354,
+      208
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731006
+    ]
+  }
+}

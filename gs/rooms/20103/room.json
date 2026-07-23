@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20103,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Covering the rolling foothills are blankets of lush green grass that flare with the color of thousands of wildflowers.  Nearby, a group of colorful blossoms burst out of the ground, their bright red petals edged in vibrant green.  Small tendrils of mist waft down from the hills, pooling gently in the dips and gulleys of the broad expanse.  To the south, a sheer cliff disappears into the valley below preventing all movement in that direction."
+    ],
+    "paths": [
+      "Obvious paths: north, northwest"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20101": "north",
+      "20104": "northwest"
+    },
+    "timeto": {
+      "20101": 0.2,
+      "20104": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1201,
+      2641,
+      1221,
+      2660
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 7,
+    "title": [
+      "[Ta'Illistim, BriarStone Court]"
+    ],
+    "description": [
+      "The stonework tracery rosette windows of the Moonglae Inn sparkle in the light, casting tiny rainbows of shimmering hues across the puddles of water accumulated amongst the cobblestones of the court.  The building's mica-flecked granite exterior, worn smooth with age and elements, stands testament to the city's rich and storied history."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southwest, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "6": "go inn",
+      "8": "northeast",
+      "155": "north",
+      "196": "southwest",
+      "208": "northwest"
+    },
+    "timeto": {
+      "6": 0.2,
+      "8": 0.2,
+      "155": 0.2,
+      "196": 0.2,
+      "208": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      529,
+      450,
+      551,
+      475
+    ],
+    "uid": [
+      13101017
+    ]
+  }
+}

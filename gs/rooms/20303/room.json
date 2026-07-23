@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20303,
+    "title": [
+      "[Caligos Peak, Twisting Inclines]"
+    ],
+    "description": [
+      "Shards of blackened granite rise upon either side of an uneven landing, their glossy faces aiding the rollicking mist in shrouding a view of the world below.  Sunlight is stronger at this height, though the shadows run deeper as the golden light is unable to penetrate the various crevices of the pockmarked landscape.  Disappearing into the depths below is a rickety iron-bound staircase.",
+      "Rollicking mists, limned in silver moonlight, pour over granite shards that encircling the landing and pool in shadowed crevices that pockmark a gloom-filled landscape.  Wind howls through the area as it races past a rickety iron-bound staircase on its way to the inky black depths below."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20302": "go staircase",
+      "20369": "up"
+    },
+    "timeto": {
+      "20302": 0.2,
+      "20369": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      302,
+      505,
+      314,
+      517
+    ]
+  }
+}

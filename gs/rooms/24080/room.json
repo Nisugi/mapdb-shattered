@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 24080,
+    "title": [
+      "[Garden of Order, Entry]"
+    ],
+    "description": [
+      "Sheltered from the elements, the entry to the Needle of Pentas is wreathed in an arched trellis arbor of bright white that is blanketed in ice white climbing roses.  Carefully hidden amid the verdant leaves, frosted globes shine brightly and dispel the encroaching darkness of the night.  Crushed sea shells line the pathway of the garden, the rainbow-hues of their nacre dazzling in the moonlight."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24044": "northwest",
+      "24081": "east",
+      "24084": "south",
+      "24085": "southeast"
+    },
+    "timeto": {
+      "24044": 0.2,
+      "24081": 0.2,
+      "24084": 0.2,
+      "24085": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      997,
+      819,
+      1024,
+      845
+    ],
+    "uid": [
+      7110228
+    ]
+  }
+}

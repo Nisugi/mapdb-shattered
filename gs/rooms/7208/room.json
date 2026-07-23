@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 7208,
+    "title": [
+      "[Graveyard, Burial Mound]"
+    ],
+    "description": [
+      "The dark, well-fertilized earth of the mound rises into a blackened ridge, the soft soil sinking under your feet to reveal glimpses of bleached bone and worm-eaten flesh.  A few blades of grass and rough bushes grow here, fed by the open air and the rich soil."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest, out"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7207": "out",
+      "7209": "west",
+      "7248": "northwest",
+      "7249": "north"
+    },
+    "timeto": {
+      "7207": 0.2,
+      "7209": 0.2,
+      "7248": 0.2,
+      "7249": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      478,
+      161,
+      488,
+      171
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:tomb wight",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some angelica root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2162101
+    ]
+  }
+}

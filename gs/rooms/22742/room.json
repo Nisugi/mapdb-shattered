@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22742,
+    "title": [
+      "[Sewers, Under the Scuttle]"
+    ],
+    "description": [
+      "Transitioning from cobblestones to knotty oak, the ceiling of the passage is largely hidden in shadows.  Smooth stone walls give way to a wall of packed dirt in the southeast, where a blackened wrought iron ladder disappears through a trapdoor above.  The scent of freshly baked bread mingles oddly with the overall dankness of the area."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "17600": "go ladder"
+    },
+    "timeto": {
+      "17600": 0.2
+    },
+    "uid": [
+      265423
+    ]
+  }
+}

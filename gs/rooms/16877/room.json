@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 16877,
+    "title": [
+      "[Cort's Emporium, Floor Displays]"
+    ],
+    "description": [
+      "Potted toadstools in a variety of sizes and shapes fill the air with their loamy aroma.  The fungi are inspected carefully by the emporium caretakers, taking pride in their work.  Massive racks house tables and stands crafted from stone and faux-wood."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "wayto": {
+      "16874": "southwest",
+      "16876": "north"
+    },
+    "timeto": {
+      "16874": 0.2,
+      "16876": 0.2
+    }
+  }
+}

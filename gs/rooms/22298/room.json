@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22298,
+    "title": [
+      "[Rumor Woods, Hammer Way]"
+    ],
+    "description": [
+      "A wagon filled with sawdust is parked in the middle of the road, its driver nowhere in sight.  A small group of children astride stick horses brandish aspen branches streaming cobalt banderoles, laughing and shouting as they charge at each other in turn.  A line of merchant stalls along one side of the road appear to have recently been afire, the scorched aspen wood still smoldering."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22246": "east",
+      "22249": "north",
+      "22254": "northwest",
+      "22294": "west",
+      "22299": "go tent",
+      "22300": "go stall",
+      "22302": "go wagon"
+    },
+    "timeto": {
+      "22246": 0.2,
+      "22249": 0.2,
+      "22254": 0.2,
+      "22294": 0.2,
+      "22299": 0.2,
+      "22300": 0.2,
+      "22302": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      731,
+      453,
+      776,
+      498
+    ],
+    "uid": [
+      8208737
+    ]
+  }
+}

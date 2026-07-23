@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21883,
+    "title": [
+      "[Eastern Harbor, Pier Two]"
+    ],
+    "description": [
+      "Banners and ribbons flutter gently in the seaborne breeze, their colorful ends anchored to the high pilings that surround the pier.  Polished brass lanterns stand upon either side of an enormous oak frame that arcs over a pair of smooth wooden steps that lead down the docks.  Supported by bamboo, a painted easel-style sign provides information for all to read."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21881": "north",
+      "21884": "south"
+    },
+    "timeto": {
+      "21881": 0.2,
+      "21884": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3472,
+      2447,
+      3503,
+      2471
+    ],
+    "uid": [
+      3223016
+    ]
+  }
+}

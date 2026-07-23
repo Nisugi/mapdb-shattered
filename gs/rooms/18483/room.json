@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 18483,
+    "title": [
+      "[Grawood Farmstead, Maze]"
+    ],
+    "description": [
+      "This section of the maze is absolutely crowded.  The walls of corn are planted so closely together that they are actually blocking out some of the light and it is darker here than it is in the rest of the maze.  Any attempts to move forward will have to be made very carefully to avoid damaging the cornstalks."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "wayto": {
+      "18482": "go niche",
+      "18484": "southwest"
+    },
+    "timeto": {
+      "18482": 0.2,
+      "18484": 0.2
+    }
+  }
+}

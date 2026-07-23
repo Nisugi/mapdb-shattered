@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 19738,
+    "title": [
+      "[Seamist Hall, Garden]"
+    ],
+    "description": [
+      "Several stands of beech, walnut, and mahogany grow about the garden, centered upon a huge white marble fountain.  Decorative paths of flagstone wind away from the elegant stone manor, meandering through fragrant blooming flower beds, with one branch leading to a secluded oak gazebo."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19732": "go path",
+      "19739": "go gazebo",
+      "19740": "west"
+    },
+    "timeto": {
+      "19732": 0.2,
+      "19739": 0.2,
+      "19740": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1770,
+      1592,
+      1892,
+      1645
+    ],
+    "tags": [
+      "small green olive"
+    ],
+    "uid": [
+      4002511
+    ]
+  }
+}

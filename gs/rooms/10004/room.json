@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 10004,
+    "title": [
+      "[Yegharren Valley, Ravine]"
+    ],
+    "description": [
+      "The long-buried bones of some unfortunate fallen adventurer protrude from a huge pile of jagged rocks left by the ancient landslide that buried the east end of the ravine in crumbled stone.  The walls rise steeply to both sides, revealing subtle grey patterns of striated rock."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "10003": "west",
+      "10006": "climb rocks"
+    },
+    "timeto": {
+      "10003": 0.2,
+      "10006": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1349,
+      796,
+      1359,
+      806
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue whortleberry",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13036115
+    ]
+  }
+}

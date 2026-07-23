@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23750,
+    "title": [
+      "[Dark Grotto, Dark Cavern]"
+    ],
+    "description": [
+      "Age seeps from the walls of this huge chamber, smothering everything with a dust laden blanket of silence.  There is a huge relief carved into the wall at the end of the long chamber, opposite the opening to the south."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "18718": ";e fput 'touch huge relief';fput 'say lo thal ta shin'",
+      "23749": "south"
+    },
+    "timeto": {
+      "18718": 0.2,
+      "23749": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      1000,
+      425,
+      1010,
+      435
+    ],
+    "uid": [
+      94037
+    ]
+  }
+}

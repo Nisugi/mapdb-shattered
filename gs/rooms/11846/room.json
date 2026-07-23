@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11846,
+    "title": [
+      "[Old Ta'Faendryl, Market Road]"
+    ],
+    "description": [
+      "To the northeast, the dark silhouette of a great and spacious building rises into sight.  With the foundation supporting it blocked from view, the shadowed edifice appears to float in brooding silence above the ruined city.  A few stone steps lead up to a high platform that spreads out to the north.",
+      "To the northeast, a great and spacious building rises into sight.  With the foundation supporting it blocked from view, the sparkling white edifice appears to float in brooding silence above the ruined city.  A few stone steps lead up to a high platform that spreads out to the north."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11844": "east",
+      "11845": "southeast",
+      "11849": "south",
+      "11850": "go steps"
+    },
+    "timeto": {
+      "11844": 0.2,
+      "11845": 0.2,
+      "11849": 0.2,
+      "11850": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      673,
+      660,
+      683,
+      670
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      17004024
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 22748,
+    "title": [
+      "[Evermore Hollow, Inner Ring]"
+    ],
+    "description": [
+      "Glistening in the perpetual twilight, large cobblestone pavers stretch across the cramped streets from the edges of gabled buildings to the bowing bridge.  Lampposts wreathed in verdigris copper hold frosted globes aloft, the dim light spilling from them painting the area in a sheen of violet while doing nothing to dispel the shadows of a twining pathway.  Double doors provide entry to a thatch-roofed building, a wooden sign in wrought iron scrollwork above, that is connected to a smaller structure by a moss-covered lancet stone archway."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22753": "go twining pathway",
+      "22754": "go lancet archway",
+      "22758": "go bridge",
+      "22759": "southwest",
+      "22760": "southeast",
+      "23002": "go double doors"
+    },
+    "timeto": {
+      "22753": 0.2,
+      "22754": 0.2,
+      "22758": 0.2,
+      "22759": 0.2,
+      "22760": 0.2,
+      "23002": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      543,
+      254,
+      565,
+      275
+    ],
+    "tags": [
+      "dark cyan mistbloom",
+      "exit",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "meta:mapcategory:Events and Festivals",
+      "meta:mapname:Ebon Gate - Naidem 2022 - Part 1",
+      "meta:mapshortname:Ebon Gate - Naidem 2022 - Part 1",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "tangerine mushroom"
+    ],
+    "uid": [
+      8083001
+    ]
+  }
+}

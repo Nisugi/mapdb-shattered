@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 9937,
+    "title": [
+      "[Yegharren Plain, Trees]"
+    ],
+    "description": [
+      "A raised mound of earth provides root for a clump of hardy trees and temporary shelter for many passing creatures, judging by the number of foot and claw prints and the scratch-marked trunks.  A variety of colorful birds perch in the branches above, chirping and singing in a chaotic chorale.",
+      "A raised mound of earth provides root for a clump of hardy trees and temporary shelter for many passing creatures, judging by the number of foot and claw prints and the scratch-marked trunks.  Several night-dwelling birds perch in the branches above, filling the darkness with their mournful song."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9932": "west",
+      "9933": "north",
+      "9934": "east",
+      "9936": "south"
+    },
+    "timeto": {
+      "9932": 0.2,
+      "9933": 0.2,
+      "9934": 0.2,
+      "9936": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1052,
+      651,
+      1061,
+      661
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bright red teaberry",
+      "broken twig",
+      "some torban leaf",
+      "some tree bark"
+    ],
+    "uid": [
+      13034403
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 9423,
+    "title": [
+      "[Zul Logoth, Opal Tunnel]"
+    ],
+    "description": [
+      "Evenly spaced, brightly-colored pots illuminate this well-traveled tunnel with a soft white and peach glow.  The low din of bartering and trading dwarves echo off the high ceiling, occasionally pierced by the hearty laughter of a merchant striking an opportune deal.  Carts laden with goods and wares continually pass in and out of a large invar-braced archway."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "wayto": {
+      "1001": "southwest",
+      "9424": "northeast",
+      "16856": "go archway",
+      "16857": "go shaped door",
+      "16858": "go invar door"
+    },
+    "timeto": {
+      "1001": 0.2,
+      "9424": 0.2,
+      "16856": 0.2,
+      "16857": 0.2,
+      "16858": 0.2
+    },
+    "tags": [
+      "pepperthorn root",
+      "shop"
+    ]
+  }
+}

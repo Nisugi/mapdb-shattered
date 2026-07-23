@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22447,
+    "title": [
+      "[Summit Manor, Parlor]"
+    ],
+    "description": [
+      "Curved, panelled walls enclose the spacious parlor, broken only by a banded wooden door.  The large upholstered furniture gives the room a permanent, solid feel, while the oversized stone fireplace provides warmth and ambiance, both day and night.  Recessed shelving holds hundreds, perhaps thousands, of books, and the windows are covered by heavy brocade drapes."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22446": "go door"
+    },
+    "timeto": {
+      "22446": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      317,
+      436,
+      369,
+      490
+    ],
+    "uid": [
+      8211326
+    ]
+  }
+}

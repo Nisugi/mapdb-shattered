@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 528,
+    "title": [
+      "[Ta'Illistim, Shimmarglin Court]"
+    ],
+    "description": [
+      "Townsfolk meander into and out of the city's weaponry shop, carrying fat purses on the way in and large packages on the way out.  Three of the city guardsmen stand near the establishment's door, keeping a watchful eye on the comings and goings."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "187": "northwest",
+      "529": "southeast",
+      "602": "go weaponer"
+    },
+    "timeto": {
+      "187": 0.2,
+      "529": 0.2,
+      "602": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1270,
+      513,
+      1293,
+      532
+    ],
+    "uid": [
+      13100041
+    ]
+  }
+}

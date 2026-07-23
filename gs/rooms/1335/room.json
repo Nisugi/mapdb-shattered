@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 1335,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "A hut nestles forlornly in the lee of a large rock outcropping.  Just beyond it, the trail veers southwest in the first of a series of switchbacks, climbing towards the pass between Tors Aganrahk and Soranrahk."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1334": "north",
+      "1336": "southwest",
+      "9319": "go hut"
+    },
+    "timeto": {
+      "1334": 0.2,
+      "1336": 0.2,
+      "9319": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      128,
+      975,
+      138,
+      985
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some brostheras grass",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024013
+    ]
+  }
+}

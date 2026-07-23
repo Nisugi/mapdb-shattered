@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22132,
+    "title": [
+      "[Angargreft, Burrow]"
+    ],
+    "description": [
+      "The expansive hallway has been turned into a twisting warren of tunnelways by fallen rock and hanging wormsilk.  Its denizens seem to have little trouble moving through the debris, as the pitted tunnels they have left behind are everywhere, marked by liquid-smooth and undulating edges eaten out of the stone itself.  Strangely, a single untouched tapestry hangs from the far wall, depicting a luminous humanoid figure with long limbs and a dragon's wings."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, southeast, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22131": "east",
+      "22133": "south",
+      "22135": "southeast",
+      "22140": "northeast"
+    },
+    "timeto": {
+      "22131": 0.2,
+      "22133": 0.2,
+      "22135": 0.2,
+      "22140": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      740,
+      187,
+      755,
+      203
+    ],
+    "uid": [
+      7503482
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 7629,
+    "title": [
+      "[Rocky Shore, Boulder Field]"
+    ],
+    "description": [
+      "You are standing at the base of a boulder the size of the Moot Hall in Wehnimer's at the very least.  Wedged tightly in the space between it and the cliff, you notice cracks and fissures of sufficient number and placement to give a brave person a chance of gaining the summit of this rock."
+    ],
+    "paths": [
+      "Obvious paths: northeast, up"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7628": "northeast",
+      "7630": "up"
+    },
+    "timeto": {
+      "7628": 0.2,
+      "7630": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      358,
+      637,
+      368,
+      647
+    ],
+    "tags": [
+      "broken twig",
+      "meta:forage-sensed:day:2022-09",
+      "strand of seaweed"
+    ],
+    "uid": [
+      84154
+    ]
+  }
+}

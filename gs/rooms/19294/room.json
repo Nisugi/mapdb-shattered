@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19294,
+    "title": [
+      "[Wasp Your Back]"
+    ],
+    "description": [
+      "Drab, mud-patched walls of various earthy colors, reinforced with woven reeds and grass, support a massive cracked wood shelf along the circumference of the misshapen structure.  Across from the entrance, a section of the hardened mud floor slopes sharply upward to a platform overhead."
+    ],
+    "paths": [
+      "Obvious exits: up, out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19290": "out",
+      "19436": "up"
+    },
+    "timeto": {
+      "19290": 0.2,
+      "19436": 0.2
+    }
+  }
+}

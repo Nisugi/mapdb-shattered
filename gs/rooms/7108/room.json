@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 7108,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "A dozen large barrels are stacked in here, and the acid smell of sour vinegar is staggering.  The wood of the barrels is old and rotted, and a touch could cause them to disintegrate, a truly horrifying thought."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7107": "go door"
+    },
+    "timeto": {
+      "7107": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      1055,
+      1113,
+      1065,
+      1123
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:huge mein golem",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      44044
+    ]
+  }
+}

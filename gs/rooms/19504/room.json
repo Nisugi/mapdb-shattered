@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19504,
+    "title": [
+      "[Swamp Sparkles, Private Corner]"
+    ],
+    "description": [
+      "The far corner of the pavilion has been sectioned off by a gauzy gold silk drape to provide a private space.  Across the floor is a sprawl of luxurious silk and velvet pillows."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19503": "go drape"
+    },
+    "timeto": {
+      "19503": 0.2
+    }
+  }
+}

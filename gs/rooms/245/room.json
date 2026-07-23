@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 245,
+    "title": [
+      "[Wehnimer's, Atropa St.]"
+    ],
+    "description": [
+      "Here Atropa Street meets Dragonsclaw Road, which traverses the Landing to the south, and combines with Taarna Road to the west.  A gentle rise in the ground affords a glimpse of the hills and open countryside that lie beyond the town walls far to the south."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "244": "south",
+      "322": "west",
+      "9242": "go walkway"
+    },
+    "timeto": {
+      "244": 0.2,
+      "322": 0.2,
+      "9242": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      893,
+      347,
+      929,
+      383
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7057
+    ]
+  }
+}

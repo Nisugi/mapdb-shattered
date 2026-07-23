@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 24314,
+    "title": [
+      "[Moonsedge Castle, Crypt]"
+    ],
+    "description": [
+      "The shadows of the square-cut niches are nearly impenetrable, their oppressive darkness concealing all but the faintest hints of the remains within.  One skull has its fleshless features turned toward the aisle.  Scratch marks around one of its eyes indicate that a creature has made a nest within.  Cut into the stone of the floor, steps proceed northward, rising in a slow climb toward a raised dais at the center of the crypt."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "24318": "north",
+      "24315": "west",
+      "24313": "east"
+    },
+    "timeto": {
+      "24318": 0.2,
+      "24315": 0.2,
+      "24313": 0.2
+    },
+    "image": "imt-Moonsedge_Crypt-1673678727.png",
+    "image_coords": [
+      292,
+      434,
+      336,
+      478
+    ],
+    "tags": [
+      "white hook mushroom",
+      "ironfern root",
+      "bolmara lichen",
+      "wingstem root",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11"
+    ],
+    "uid": [
+      4577226
+    ]
+  }
+}

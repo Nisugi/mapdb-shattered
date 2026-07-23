@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19012,
+    "title": [
+      "[Cavernhold, Pearl Intersection]"
+    ],
+    "description": [
+      "Water drips from the ceiling here and falls into a small pool in the center of this large intersection.  The combination of dissolved minerals and the agitation caused by the falling water has allowed a large number of cave pearls to form."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19011": "southwest",
+      "19013": "east",
+      "19014": "north"
+    },
+    "timeto": {
+      "19011": 0.2,
+      "19013": 0.2,
+      "19014": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      840,
+      708,
+      851,
+      719
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 3207,
+    "title": [
+      "[Snowflake Vale, Clearing]"
+    ],
+    "description": [
+      "The trees of the forest give way suddenly to a snowy clearing.  Several jagged-edged stumps peek cautiously from beneath their blanket of snow, as though inquiring if it is safe to come out."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3205": "go path",
+      "3208": "east",
+      "3211": "west"
+    },
+    "timeto": {
+      "3205": 0.2,
+      "3208": 0.2,
+      "3211": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      354,
+      1086,
+      364,
+      1096
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "cuctucae berry",
+      "frostflower",
+      "ironfern root",
+      "luckbloom blossom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "snowy cockatrice",
+      "some acantha leaf",
+      "some angelica root",
+      "some brostheras grass",
+      "some tundra grass",
+      "some valerian root",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "white hook mushroom",
+      "winter rose",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4128045
+    ]
+  }
+}

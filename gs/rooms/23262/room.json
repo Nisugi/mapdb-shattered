@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23262,
+    "title": [
+      "[Clovertooth, Council Chambers]"
+    ],
+    "description": [
+      "Lit by a quartet of heavy silver candelabras, the chambers are a spacious, windowless stone den with lush tapestries hanging from the walls.  The hangings muffle echoes in the chamber to a muted whisper.  Spaced around a paneled hoarbeam table are a number of patterned leather chairs, each well-maintained.  The sole means of egress from the chamber appears to be a pair of Ossian pine doors, each marked with a rampant mule in silver."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23261": "go doors"
+    },
+    "timeto": {
+      "23261": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      198,
+      988,
+      290,
+      1076
+    ],
+    "uid": [
+      4043047
+    ]
+  }
+}

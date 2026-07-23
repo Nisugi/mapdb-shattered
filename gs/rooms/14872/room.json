@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14872,
+    "title": [
+      "[Forest, Fallen Log]"
+    ],
+    "description": [
+      "A fallen log half blocks the passage in to the forest.  It has been awhile since the tree fell -- the log is rotting and slightly damp.  At first glance it appears dead, though a closer look reveals that it is actually teeming with life.  Small ants scurry across the surface while a brightly colored beetle chases them down."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14871": "go path",
+      "14934": "northwest"
+    },
+    "timeto": {
+      "14871": 0.2,
+      "14934": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      530,
+      291,
+      556,
+      317
+    ],
+    "uid": [
+      101162
+    ]
+  }
+}

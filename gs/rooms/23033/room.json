@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23033,
+    "title": [
+      "[Second Floor, East Hallway]"
+    ],
+    "description": [
+      "A floor-to-ceiling mirror framed in black-lacquered wings has been affixed to the vert-colored walls opposite of the wrought iron railing, the looking glass half-concealed by a curtain of tatted dark lace.  Graduated clay pots of tangled ivy obscure an ebonwood-framed door, the tapered ends withering beneath a vertical birdcage nestled in the far corner.  Wisps of brittle webs float on ethereal currents across the wainscotted paneling affixed above the geometric design adorning the floor below."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23016": "go door",
+      "23032": "west"
+    },
+    "timeto": {
+      "23016": 0.2,
+      "23032": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084045
+    ]
+  }
+}

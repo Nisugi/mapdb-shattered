@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21043,
+    "title": [
+      "[The F'Eyrie, Ocean Overlook]"
+    ],
+    "description": [
+      "Passage around a small peak along the crater rim curves to the west, allowing a view of the open ocean stretching out as far as the eye can see.  Nests are lodged between rocks and crevices covering the rocky spire.  Even though the footing here is thick with ash, it is still manageable."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21042": "southeast",
+      "21053": "northeast"
+    },
+    "timeto": {
+      "21042": 0.2,
+      "21053": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      48,
+      144,
+      71,
+      166
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023109
+    ]
+  }
+}

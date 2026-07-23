@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18729,
+    "title": [
+      "[Dark Shrine, Storage Room]"
+    ],
+    "description": [
+      "Several tall jars lie on their sides in a heap along one wall next to a stack of heavy disks.  Along the opposite wall is a collection of large ceramic urns, which reek with a fetid sweet odor."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "18728": "out"
+    },
+    "timeto": {
+      "18728": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      965,
+      275,
+      975,
+      286
+    ],
+    "tags": [
+      "lesser vruul"
+    ],
+    "uid": [
+      94049
+    ]
+  }
+}

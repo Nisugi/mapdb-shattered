@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 311,
+    "title": [
+      "[Wehnimer's, Shanty Town]"
+    ],
+    "description": [
+      "A few scraggly trees cast dark shadows over this clearing at the center of an assortment of ramshackle huts.  Although the area seems dark and deserted, occasional movements in the windows of the huts indicate that the road may not be unobserved.  Small footpaths lead in several directions.  The hut closest to the street seems to be built largely of broken crates.",
+      "A few scraggly trees frame this clearing at the center of an assortment of ramshackle huts.  Although the area seems deserted, occasional movements in the windows of the huts indicate that the road may not be unobserved.  Small footpaths lead in several directions.  The hut closest to the street seems to be built largely of broken crates."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "310": "west",
+      "312": "east",
+      "315": "south",
+      "7514": "go hut"
+    },
+    "timeto": {
+      "310": 0.2,
+      "312": 0.2,
+      "315": 0.2,
+      "7514": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1123,
+      967,
+      1159,
+      1003
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7023
+    ]
+  }
+}

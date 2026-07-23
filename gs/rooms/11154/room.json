@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 11154,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "Small clumps of grass grow from the many piles of rotting straw lining this brick street, casting up invisible fumes that make your eyes water slightly."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11153": "north",
+      "11155": "south"
+    },
+    "timeto": {
+      "11153": 0.2,
+      "11155": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1170,
+      743,
+      1180,
+      753
+    ],
+    "tags": [
+      "bright red cranberry",
+      "creature:greater ghoul",
+      "creature:zombie rolton"
+    ],
+    "uid": [
+      2102014
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19082,
+    "title": [
+      "[Cavernhold, Inside Pavilion]"
+    ],
+    "description": [
+      "This rugged structure appears to have been built specifically to house the only prominent feature in the room: a steeply spiralling staircase that cuts through the rock floor of the pavillion and leads down to a darkened chamber below."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19083": "out"
+    },
+    "timeto": {
+      "19083": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1108,
+      453,
+      1120,
+      464
+    ]
+  }
+}

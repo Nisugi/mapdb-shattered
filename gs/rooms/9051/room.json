@@ -1,0 +1,93 @@
+{
+  "room": {
+    "id": 9051,
+    "title": [
+      "[Vornavis, Wooded Plains]"
+    ],
+    "description": [
+      "Light seeps in to the darkness from the southeast, while to the north and west, the darkness becomes nearly absolute.  A slight breeze can be heard stirring trees to the southeast, but the breeze does not reach here to break the stifling stillness of the air."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "9050": "west",
+      "9052": "southeast",
+      "9053": "north"
+    },
+    "timeto": {
+      "9050": 0.2,
+      "9052": 0.2,
+      "9053": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      560,
+      167,
+      570,
+      177
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some alder bark",
+      "some basal moss",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "stick",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4212219
+    ]
+  }
+}

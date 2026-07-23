@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21479,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "The cave opens up to encompass a vast underground lake.  Colorful bands of algae ring the shore, lit by large colonies of glowing fungus.  A natural stone bridge arcs over the lake and ends at a ledge halfway up the cave wall."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "21475": "southeast",
+      "21478": "southwest"
+    },
+    "timeto": {
+      "21475": 0.2,
+      "21478": 0.2
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22189,
+    "title": [
+      "[Widow's Beach, Sandbar]"
+    ],
+    "description": [
+      "The sandbar abruptly ends here, and piles of rocks loosely pushed together form a bridge continuing onward.  Waves snake through the rockpiles as they roll to and from the beach, creating tiny, white-capped swirls.  Strange, cylindrical pillars of carved stone are positioned as handholds along the uneven path."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22187": "north",
+      "22190": "east"
+    },
+    "timeto": {
+      "22187": 0.2,
+      "22190": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      241,
+      634,
+      272,
+      662
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138007
+    ]
+  }
+}

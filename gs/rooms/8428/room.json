@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8428,
+    "title": [
+      "[Thanatoph Bowels, Cavern]"
+    ],
+    "description": [
+      "The walls of the cavern glitter in the dim light from the many veins of metallic ores embedded within clear channels of calcite.  Several ruts have been ground into the dirt, forming patterns that are almost artistic in their nature."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8420": "west",
+      "8427": "east",
+      "8430": "south"
+    },
+    "timeto": {
+      "8420": 0.2,
+      "8427": 0.2,
+      "8430": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1292,
+      665,
+      1302,
+      675
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293047
+    ]
+  }
+}

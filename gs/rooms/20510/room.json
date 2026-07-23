@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20510,
+    "title": [
+      "[Caligos Isle, Chamber of Vices]"
+    ],
+    "description": [
+      "Set below the frayed rope bridge is a still basin of water, the liquid casting mirrored reflections of the teeth-like stalactites that barely puncture the surface.  Concretions litter the water's edge, the small pearl-sized matter scattered between what appears to be submerged skulls of unknown origin."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20505": "east",
+      "20511": "go bridge"
+    },
+    "timeto": {
+      "20505": 0.2,
+      "20511": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      514,
+      232,
+      528,
+      243
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20078,
+    "title": [
+      "[Monsoon Jungle, Cliffside]"
+    ],
+    "description": [
+      "Thick vegetation grows right up to the sheer cliffs that separate the jungle from the ocean.  Rich salt air drifts down from the heights above and the crashing of waves echoes from the sea beyond.  Several tall durian trees rise up above the jungle, the faintly lingering, faintly sulphuric, scent of their fruit mingling with the coastal brine."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20073": "northwest"
+    },
+    "timeto": {
+      "20073": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1620,
+      821,
+      1640,
+      839
+    ]
+  }
+}

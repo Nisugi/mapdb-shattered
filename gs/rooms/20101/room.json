@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20101,
+    "title": [
+      "[Forbidden Hills, Rainforest]"
+    ],
+    "description": [
+      "Stuck in the side of one of the trees at the river's edge is a short, stubby arrow adorned with grungy green parrot feathers.  It is difficult to tell how long the arrow has been lodged in the tree, especially when the dampness and constant droplets of water cause the dead wood to decay quicker than normal.  A few large stones serve as a pathway to the river's edge."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20098": "west",
+      "20102": "go pathway",
+      "20103": "south"
+    },
+    "timeto": {
+      "20098": 0.2,
+      "20102": 0.2,
+      "20103": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1200,
+      1921,
+      1219,
+      1939
+    ]
+  }
+}

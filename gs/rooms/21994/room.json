@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21994,
+    "title": [
+      "[Hinterwilds, Geistwalk]"
+    ],
+    "description": [
+      "The white stone road is shattered by a great hump of disturbed ground.  Whatever broke the earth did so with force great enough to send spiderwebbing cracks out through the surrounding hardpack.  The jagged edges of the broken stones glint oddly in the aurora's light where they are not drowning in the fallen needles of fir and spruce and pine.  Remnants of the roadway dot the ground to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21993": "southeast",
+      "21995": "northwest",
+      "22019": "northeast"
+    },
+    "timeto": {
+      "21993": 0.2,
+      "21995": 0.2,
+      "22019": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1064,
+      840,
+      1078,
+      855
+    ],
+    "uid": [
+      7503125
+    ]
+  }
+}

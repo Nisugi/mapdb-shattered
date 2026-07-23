@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 3553,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "The wind here is too fierce for you to see anything but flying snow.  You can barely make out general paths to the west, southwest and southeast, and hope that going one of those directions will lead to a bit of shelter."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "3552": "southeast",
+      "3554": "west",
+      "7855": "southwest"
+    },
+    "timeto": {
+      "3552": 0.2,
+      "3554": 0.2,
+      "7855": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      947,
+      511,
+      957,
+      521
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153012
+    ]
+  }
+}

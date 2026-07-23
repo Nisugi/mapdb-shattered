@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20881,
+    "title": [
+      "[The Firebird, Main Deck]"
+    ],
+    "description": [
+      "Framed by hanging curtains of burgundy velvet, a wide archway marks the forward end of the main deck.  It bears a rim of red brass and gold with a stylized phoenix of red lacquer at the zenith.  Nearby, a detailed painting of Icemule Trace breaks the paneled uniformity of the hallway's starboard wall.",
+      "Framed by hanging curtains of burgundy velvet, a wide archway marks the forward end of the main deck.  It bears a rim of red brass and gold with a stylized phoenix of red lacquer at the zenith.  Nearby, a cross-hatched burnt sienna door breaks the paneled uniformity of the hallway's starboard wall."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20880": "north",
+      "20884": "go archway"
+    },
+    "timeto": {
+      "20880": 0.2,
+      "20884": 0.2
+    },
+    "uid": [
+      4903410
+    ]
+  }
+}

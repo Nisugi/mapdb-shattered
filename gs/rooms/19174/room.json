@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19174,
+    "title": [
+      "[Feywrot Mire, Ring of Cypress]"
+    ],
+    "description": [
+      "Tall and spindly trees rise from the spongy, leaf-strewn ground, stretching upward to blend into a wall of sickly brown.  The air is still and sticky, leaving a layer of moisture clinging to any exposed skin.  Several hillocks and mounds of brown dirt are visible in the nearby outer swamp."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19171": "southeast",
+      "19175": "go shack",
+      "19177": "northwest"
+    },
+    "timeto": {
+      "19171": 0.2,
+      "19175": 0.2,
+      "19177": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      438,
+      622,
+      475,
+      659
+    ]
+  }
+}

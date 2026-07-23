@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18363,
+    "title": [
+      "[Melgorehn's Crossing, Riverbank]"
+    ],
+    "description": [
+      "People of varying races stroll along the path, enjoying the quaint charm of this hamlet.  They walk alone or in groups, occasionally stopping to speak to a passerby.  The river picks up not far to the south, its surface breaking into a rolling boil as it enters a long riffle."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14969": "south"
+    },
+    "timeto": {
+      "14969": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      190,
+      588,
+      208,
+      605
+    ],
+    "tags": [
+      "wild chokecherry"
+    ],
+    "uid": [
+      702204
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24503,
+    "title": [
+      "[Raining Caves, Rickety Bridge]"
+    ],
+    "description": [
+      "Spanning the distance to an upper southern ledge, this bridge doesn't seem sturdy enough to support the weight of a single individual, much less a group of multiples.  Wide gaps between each of its wooden slats give a bird's eye view of the rocky cavern floor, which appears to be littered with skeletal remains.  Faint growls and snorts echo through the area, but it's difficult to pinpoint their origin, as every sound seems to bounce off the walls multiple times."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24504": "go south ledge",
+      "24502": "go west ledge"
+    },
+    "timeto": {
+      "24504": 0.2,
+      "24502": 0.2
+    },
+    "uid": [
+      13150110
+    ]
+  }
+}

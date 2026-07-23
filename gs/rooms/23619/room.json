@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 23619,
+    "title": [
+      "[Endeltime Estates, The Branch]"
+    ],
+    "description": [
+      "An awning spreads from an empty chateau toward a wood-framed patio, the canvas ripped asunder, exposing the overturned chairs and cushions littered along the floor.  Several broken instruments lay against the blackened walls of the dwelling, their bodies gutted and left beside a bent music stand."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "wayto": {
+      "23609": "north",
+      "23618": "west",
+      "23620": "east"
+    },
+    "timeto": {
+      "23609": 0.2,
+      "23618": 0.2,
+      "23620": 0.2
+    },
+    "uid": [
+      8086048
+    ]
+  }
+}

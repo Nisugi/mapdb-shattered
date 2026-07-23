@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22030,
+    "title": [
+      "[Angargreft, Sanguine Grove]"
+    ],
+    "description": [
+      "In the shadow of the fane, clusters of glistening ice crystals crowd around the edges of a thick crimson pond.  The basin is fed by a lethargic spill of crimson fluid trickling down the bordering wall, but its source is lost amidst the shattered ruin of the western terrace above."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22029": "southeast",
+      "22147": "north"
+    },
+    "timeto": {
+      "22029": 0.2,
+      "22147": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      659,
+      549,
+      674,
+      564
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503410
+    ]
+  }
+}

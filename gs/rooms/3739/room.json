@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 3739,
+    "title": [
+      "[Silvergate, Main Hallway]"
+    ],
+    "description": [
+      "Although large and open, this hallway manages to feel cozy.  Burgundy wool carpet covers the stone floors and a wide stone staircase with garland-trimmed bannisters which rises gracefully to the upper levels of this fine old manor house.  Carved oak display cases flank the foot of the stairs and fill most of the eastern wall.  Opposite the stairs, well-cushioned sofas and chairs are grouped around each of four large leaded glass windows."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "3736": "east",
+      "3740": "north",
+      "14674": "go staircase"
+    },
+    "timeto": {
+      "3736": 0.2,
+      "3740": 0.2,
+      "14674": 0.2
+    },
+    "image": "wl-silvergate_inn-1487242763.png",
+    "image_coords": [
+      757,
+      335,
+      840,
+      390
+    ],
+    "uid": [
+      109010
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20395,
+    "title": [
+      "[Caligos Isle, Northeast Vantage]"
+    ],
+    "description": [
+      "A skeletal tree clings to a nearby ledge, a rotting ship's wheel lodged securely within the grasp of its spindly branches.  Beneath its distorted shadow, a cave mouth gapes like an open wound in the rock face.",
+      "A skeletal tree clings to a nearby ledge, a rotting ship's wheel lodged securely within the grasp of its spindly branches.  Beneath its distorted shadow cast through a radiant moon, a cave mouth gapes like an open wound in the rock face."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20389": "south",
+      "20396": "go tavern",
+      "20397": "go wagon",
+      "20398": "west",
+      "20513": "go mouth"
+    },
+    "timeto": {
+      "20389": 0.2,
+      "20396": 0.2,
+      "20397": 0.2,
+      "20398": 0.2,
+      "20513": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      423,
+      291,
+      437,
+      305
+    ]
+  }
+}

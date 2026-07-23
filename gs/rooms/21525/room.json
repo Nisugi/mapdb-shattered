@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21525,
+    "title": [
+      "[Kraken's Fall, Deadeye's Road]"
+    ],
+    "description": [
+      "Starlight and a cool sea breeze laden with the scent of dog roses and salty air dance across the rough oak railing that lines the southern edge of the cobblestone, the barrier blocking the casual passersby from an accidental slip while doing little to nothing to prevent curious adventures from seeking the rocky shoals beyond.  A large two-story warehouse dominates the northern view of the open-air market beyond, the large structure quiescent and dark."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21521": "north",
+      "21523": "west",
+      "21526": "go warehouse",
+      "21527": "east"
+    },
+    "timeto": {
+      "21521": 0.2,
+      "21523": 0.2,
+      "21526": 0.2,
+      "21527": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      340,
+      507,
+      353,
+      521
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118237
+    ]
+  }
+}

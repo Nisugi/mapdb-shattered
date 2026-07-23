@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 7148,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "The floor in this passage is uneven and none too stable beneath your feet, but you probably don't want to examine the litter too closely.  A dim light dances in a pot set high on one wall, casting flickering shadows all around."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7147": "north",
+      "7150": "southwest"
+    },
+    "timeto": {
+      "7147": 0.2,
+      "7150": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      899,
+      528,
+      909,
+      538
+    ],
+    "tags": [
+      "creature:kiramon defender",
+      "creature:kiramon worker"
+    ],
+    "uid": [
+      41002
+    ]
+  }
+}

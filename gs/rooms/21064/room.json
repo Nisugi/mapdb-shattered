@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21064,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Rune-carved mooring stones secure massive iron chains at the edge of a nearly vertical precipice.  A small pool of clear water reflects the sky overhead and a tall, craggy peak in the distance.  To the east, a narrow footpath leads away from an abandoned guardhouse."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21065": "go mist",
+      "21066": "east"
+    },
+    "timeto": {
+      "21065": 0.2,
+      "21066": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      604,
+      902,
+      618,
+      915
+    ]
+  }
+}

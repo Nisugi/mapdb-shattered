@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23268,
+    "title": [
+      "[Clovertooth Hall, Saferoom]"
+    ],
+    "description": [
+      "Judging from the time-rounded stones and smooth floor, the saferoom is old, but it is kept free of dust.  Crates and barrels full of preserved foodstuffs are stacked floor to ceiling, filling the air with the sharp odor of brine and more muted hints of dry meat and fish.  A large metal lever protrudes from one wall."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23252": "pull lever"
+    },
+    "timeto": {
+      "23252": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      1351,
+      1373,
+      1442,
+      1464
+    ],
+    "uid": [
+      4043091
+    ]
+  }
+}

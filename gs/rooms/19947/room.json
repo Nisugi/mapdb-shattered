@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19947,
+    "title": [
+      "[Sanctum Tower, First Floor]"
+    ],
+    "description": [
+      "Interleaved brass and copper ornamentation gleams from the edges of an arched niche along the western wall.  Nearby, the smooth facade of pale sandstone is marred by a crusted brown stain, as if something has slid down the wall into a heap, but the source of the blotch is nowhere to be seen.  A faint iron tang clings to the air."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19941": "southeast",
+      "19949": "north"
+    },
+    "timeto": {
+      "19941": 0.2,
+      "19949": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      67,
+      318,
+      80,
+      329
+    ]
+  }
+}

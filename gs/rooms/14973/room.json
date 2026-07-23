@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 14973,
+    "title": [
+      "[Ravenswood, Forest]"
+    ],
+    "description": [
+      "The heavy iron fence that borders the area winds to the west, covered with masses of thick green vines.  Closely spaced trees form a dark canopy of leaves over the path, and patches of lilies of the valley form fragrant splashes of white in the shade."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14972": "north",
+      "14974": "southeast"
+    },
+    "timeto": {
+      "14972": 0.2,
+      "14974": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      842,
+      284,
+      860,
+      301
+    ],
+    "tags": [
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      701205
+    ]
+  }
+}

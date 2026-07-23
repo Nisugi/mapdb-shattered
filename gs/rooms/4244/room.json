@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 4244,
+    "title": [
+      "[The Slope, Canyon Floor]"
+    ],
+    "description": [
+      "Moving around in this maze would be easier for a drake, who could use each large boulder as a stepping stone.  The walls of the canyon appear to be turning, the wall face twisting in to the west and to the south, while the path still wanders around each huge boulder."
+    ],
+    "paths": [
+      "Obvious paths: north, northwest"
+    ],
+    "location": "the Slope",
+    "wayto": {
+      "4243": "northwest",
+      "4245": "north"
+    },
+    "timeto": {
+      "4243": 0.2,
+      "4245": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1333,
+      522,
+      1343,
+      532
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:black bear",
+      "creature:great boar",
+      "creature:hill troll",
+      "creature:manticore",
+      "creature:war troll",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      395029
+    ]
+  }
+}

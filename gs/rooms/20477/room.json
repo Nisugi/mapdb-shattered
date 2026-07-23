@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20477,
+    "title": [
+      "[Captain's Quarters, Great Cabin]"
+    ],
+    "description": [
+      "A bank of large, grate-hatched windows provide invited guests a vantage point to gaze down and out upon the incoming swells surrounding the aftcastle deck.  A polished oak desk spread with quills, an inkwell, and logbooks sits to one side, and a high-backed, red leather chair is tucked neatly beneath it.  Tapestry-covered sofas provide additional seating and a pale woolen carpet cushions the teak planked flooring."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Damsel of the Deep",
+    "wayto": {
+      "20476": "out",
+      "20490": "south"
+    },
+    "timeto": {
+      "20476": 0.2,
+      "20490": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      544,
+      746,
+      558,
+      760
+    ]
+  }
+}

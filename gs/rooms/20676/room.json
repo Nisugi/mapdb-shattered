@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20676,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "Adorned with colorful banners and lined with burning iron sconces, this narrow stone passageway arches along the outer curve of the arena itself.  The cries and cheers from the crowd within the arena can be heard echoing throughout the hall."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20671": "east",
+      "20677": "northwest"
+    },
+    "timeto": {
+      "20671": 0.2,
+      "20677": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1303,
+      591,
+      1332,
+      622
+    ],
+    "uid": [
+      8213003
+    ]
+  }
+}

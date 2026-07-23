@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16341,
+    "title": [
+      "[Alerr's General Store]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A wide knotted oak counter sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "wayto": {
+      "16340": "north"
+    },
+    "timeto": {
+      "16340": 0.2
+    }
+  }
+}

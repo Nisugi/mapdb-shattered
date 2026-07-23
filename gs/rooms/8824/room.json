@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 8824,
+    "title": [
+      "[Drumble's Oddities]"
+    ],
+    "description": [
+      "Drumble's dimly lit shop is piled to the rafters with a tangle of tables.  From each tottering pile protrudes a strange combination of plain and polished and white-painted table legs, the item to which they belong quite indiscernible without close inspection.  Drumble himself leans casually against one particularly diverse stack, grumbling quietly to himself every time a customer requests a deeply-buried item."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8823": "west"
+    },
+    "timeto": {
+      "8823": 0.2
+    },
+    "uid": [
+      3204
+    ]
+  }
+}

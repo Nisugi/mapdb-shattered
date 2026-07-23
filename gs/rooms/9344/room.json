@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 9344,
+    "title": [
+      "[Rocky Pass]"
+    ],
+    "description": [
+      "The rock-strewn floor of this pass leads on between towering black stone walls.  Piles of broken stone at the base of the walls show where pieces have fallen in the past.  The wind causes a lonely whistling sound as it blows through the pass.  A few stunted bushes indicate how difficult it is for anything to survive in such inhospitable and rocky ground."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "9343": "south",
+      "9345": "north"
+    },
+    "timeto": {
+      "9343": 0.2,
+      "9345": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1213,
+      325,
+      1225,
+      337
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:mist wraith",
+      "creature:revanant",
+      "creature:zombie rolton",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "realm-boundary",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      630001
+    ]
+  }
+}

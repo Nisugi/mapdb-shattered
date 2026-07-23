@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 21982,
+    "title": [
+      "[Ojandhaart, Mead Hall]"
+    ],
+    "description": [
+      "Past a long timber hall that smells heavily of honey and spirits, the frozen earth gives way to crude planking stretching out onto the river.  A garland of woven iceblossoms hangs from the open door, but the dark green leaves are beginning to brown.  The mead hall's open windows look out onto the lonesome dock to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21939": "southeast",
+      "21979": "northwest",
+      "21983": "go hall"
+    },
+    "timeto": {
+      "21939": 0.2,
+      "21979": 0.2,
+      "21983": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1265,
+      1226,
+      1281,
+      1239
+    ],
+    "tags": [
+      "angelica root",
+      "black acorn",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "frostweed",
+      "gok nut",
+      "handful of pinenuts",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wintergreen leaf",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503311
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19925,
+    "title": [
+      "[Sanctum of Scales, Courtyard]"
+    ],
+    "description": [
+      "Massive columns of alabaster flank a pair of bronze double doors and continue in evenly spaced intervals along the western pathway.  Each pillar is entwined by an immense serpent of bronze, polished to a burnished luster despite the chaotic dance of the desert winds.  Miniscule grains of airborne sand shimmer in the moonlight, blown about by the chill gale.",
+      "Massive columns of alabaster flank a pair of bronze double doors and continue in evenly spaced intervals along the western pathway.  Each pillar is entwined by an immense serpent of bronze, polished to a burnished luster despite the chaotic dance of the desert winds.  Miniscule grains of airborne sand shimmer in the sunlight, quickened into stinging motes by its furious heat."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19918": "south",
+      "19920": "west",
+      "19926": "go doors",
+      "19927": "east"
+    },
+    "timeto": {
+      "19918": 0.2,
+      "19920": 0.2,
+      "19926": 0.2,
+      "19927": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      660,
+      217,
+      674,
+      230
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22632,
+    "title": [
+      "[Brigantine, Cargo Hold]"
+    ],
+    "description": [
+      "Crates and barrels fill the cargo hold, all the supplies a crew might need for a long journey.  A few treasure chests fastened with heavy locks are partially concealed underneath the stairs leading up onto the deck.  Piles of sailcloth and tangled nets have been left here for mending."
+    ],
+    "paths": [
+      "Obvious exits: east, west, up"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22630": "up",
+      "22635": "east",
+      "22637": "west"
+    },
+    "timeto": {
+      "22630": 0.2,
+      "22635": 0.2,
+      "22637": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      355,
+      457,
+      371,
+      472
+    ],
+    "uid": [
+      -7117022
+    ]
+  }
+}

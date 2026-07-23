@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19283,
+    "title": [
+      "[Feywrot Mire, Western Walkway]"
+    ],
+    "description": [
+      "Thick cedar planks have been fastened horizontally on raised supports, granting reasonably safe egress above the dark black water.  Bulging hillocks of vegetation and algal mats give the illusion of solid ground in some spots below."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19282": "east",
+      "19284": "west"
+    },
+    "timeto": {
+      "19282": 0.2,
+      "19284": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      163,
+      383,
+      198,
+      419
+    ]
+  }
+}

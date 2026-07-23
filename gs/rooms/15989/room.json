@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 15989,
+    "title": [
+      "[Coastal Cliffs, Rocky Slope]"
+    ],
+    "description": [
+      "A trail winds up the cliffside, ending at a jumble of rocks that shields this drier patch of ground from the surf-pounded waterfront.  Hardy grasses grow in clumps along the foot of the cliff, and screeching fenvaoks call out from their nests in the rocks above."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "15987": "west",
+      "15990": "southeast"
+    },
+    "timeto": {
+      "15987": 0.2,
+      "15990": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      189,
+      344,
+      207,
+      362
+    ],
+    "uid": [
+      700410
+    ]
+  }
+}

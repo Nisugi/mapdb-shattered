@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 1110,
+    "title": [
+      "[Overland Trail]"
+    ],
+    "description": [
+      "A huge basalt plateau looms just to the east.  It is an edifice of sheer rock pushing hundreds of feet into the air.  The trail climbs the side of the tower, somehow finding a path until it reaches the top.  Although it looks like a tough climb, it is the only marked trail leading to the east.  The trail continues northwest, approaching a group of trees and then up into the barren hills.  The route into the hills looks a bit easier than the plateau route, but not much."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1109": "east",
+      "1111": "west"
+    },
+    "timeto": {
+      "1109": 0.2,
+      "1111": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1073,
+      894,
+      1083,
+      904
+    ],
+    "tags": [
+      "blueberries",
+      "broken twig",
+      "cactacae spine",
+      "cactus flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "elderberries",
+      "handful of currants",
+      "Imaera's Lace",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "wild grapes",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13000085
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 10489,
+    "title": [
+      "[Yander's Farm, Barn]"
+    ],
+    "description": [
+      "The rear of the barn appears as new and sturdy as any of the other sides.  A sliding door is mounted on the west end of the wall.  Paths extend through the weeds in different directions.  The path to the southwest appears well traveled, as does the path to the west.  Those to the east and southeast are somewhat more overgrown with weeds and more difficult to follow.  A large mound rises to the east, and it appears to defy the weeds that cluster around it."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, southwest, west"
+    ],
+    "location": "Yander's Farm",
+    "wayto": {
+      "6020": "southeast",
+      "6022": "east",
+      "6023": "west",
+      "10488": "southwest"
+    },
+    "timeto": {
+      "6020": 0.2,
+      "6022": 0.2,
+      "6023": 0.2,
+      "10488": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      700,
+      401,
+      710,
+      411
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14005010
+    ]
+  }
+}

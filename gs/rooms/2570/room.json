@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 2570,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "The ice glistens brilliant white, dazzling your eyes.  Frigid wind howls across the landscape, chilling you to the very marrow of your bones.  Upslope, to the west, you see a dark spot that might be a cave.  Even if it's not very deep, it might provide shelter for a while.",
+      "The cold blue-white radiance of the ice in the moonlight makes it difficult to judge distances.  Frigid wind howls across the landscape, chilling you to the very marrow of your bones.  Upslope and to the west, you see a dark spot that might be a cave.  Even if it's not very deep, it might provide shelter for a while."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, up"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2569": "northeast",
+      "2571": "southwest",
+      "7869": "up"
+    },
+    "timeto": {
+      "2569": 0.2,
+      "2571": 0.2,
+      "7869": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      730,
+      618,
+      740,
+      628
+    ],
+    "tags": [
+      "angelica root",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      35029
+    ]
+  }
+}

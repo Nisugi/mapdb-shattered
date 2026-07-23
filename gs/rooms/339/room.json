@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 339,
+    "title": [
+      "[East Row, Modwir Way]"
+    ],
+    "description": [
+      "A pair of modwirs stand sentinel for the roadway heading east.  A cooing morning dove lends a rhythmic pace to the surroundings, causing merchant and townsfolk alike to walk slowly along the dusty paths in measured time."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "338": "south",
+      "340": "north",
+      "366": "east"
+    },
+    "timeto": {
+      "338": 0.2,
+      "340": 0.2,
+      "366": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1344,
+      144,
+      1350,
+      152
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731011
+    ]
+  }
+}

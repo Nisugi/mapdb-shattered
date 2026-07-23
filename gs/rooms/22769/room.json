@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22769,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Perched on the edge of Nature's Glade, the cobblestone road is awash with verdant hues.  High viridian hedges block the view of Winterbriar Orchard to the north, while dense growth hides the view of the Gleyminn Anni River to the south where a flora-edged spindled pathway descends.  Though both places are not visible, their presence is evident by the sound of rushing waters and the scent of fragrant lilac."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22755": "northeast",
+      "22777": "southeast",
+      "22778": "northwest",
+      "22781": "go pathway"
+    },
+    "timeto": {
+      "22755": 0.2,
+      "22777": 0.2,
+      "22778": 0.2,
+      "22781": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      391,
+      467,
+      413,
+      487
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083022
+    ]
+  }
+}

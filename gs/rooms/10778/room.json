@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 10778,
+    "title": [
+      "[Calelith Villa, Hayloft]"
+    ],
+    "description": [
+      "The loft has a musty smell, most likely from what remains of the old hay.  Sunlight enters through the open loft doors, used for lifting hay into the loft.  An owl sits perched in the rafters overhead, his head swiveling at the slightest sound."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "10776": "climb ladder"
+    },
+    "timeto": {
+      "10776": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      63,
+      374,
+      73,
+      384
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13028063
+    ]
+  }
+}

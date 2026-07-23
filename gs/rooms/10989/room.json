@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 10989,
+    "title": [
+      "[Cleric Guild, Garden Shrine]"
+    ],
+    "description": [
+      "Cloaked in shades of deep verdant, this small retreat is enshrouded by willows all around, while vines of ivy twine around their bases.  Flowers of every hue imaginable blossom here and there, adding a splash of vibrant color to the lush green which is so prominent in the area.  Standing to the north, a wooden statue of a woman with benevolent eyes gazes down kindly at you, and at her feet lies a simple wooden altar, its surface completely covered by flourishing white lilies."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10988": "south"
+    },
+    "timeto": {
+      "10988": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2050,
+      1005,
+      2090,
+      1042
+    ],
+    "tags": [
+      "fragrant white lily",
+      "small rose"
+    ],
+    "uid": [
+      673011
+    ]
+  }
+}

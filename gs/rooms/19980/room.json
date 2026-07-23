@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19980,
+    "title": [
+      "[Sea of Fire, The Hammer]"
+    ],
+    "description": [
+      "A narrow pathway of sawtoothed stone curves up the base of the gargantuan spire, beginning at a rocky outcropping near the base and rising toward the formation's flaring head.  Although ragged and sharp-edged, the path ascends too evenly to be entirely natural.  It proceeds past colorful swirls on the hammer's face, and these, at least, are certainly not the work of a mortal hand."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19979": "up",
+      "19981": "go outcropping"
+    },
+    "timeto": {
+      "19979": 0.2,
+      "19981": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      528,
+      448,
+      543,
+      462
+    ]
+  }
+}

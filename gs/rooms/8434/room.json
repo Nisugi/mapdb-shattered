@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 8434,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The surrounding landscape begins a gradual ascent to the south as you are nearing the base of the Dragonsclaw Mountains.  This region is heavily forested and the trees are large and ancient."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8433": "north",
+      "8435": "go clearing",
+      "8516": "east"
+    },
+    "timeto": {
+      "8433": 0.2,
+      "8435": 0.2,
+      "8516": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      714,
+      812,
+      724,
+      822
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16012
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20085,
+    "title": [
+      "[Monsoon Jungle, Stepped Valley]"
+    ],
+    "description": [
+      "Though as verdant and overwhelmed by the growth of grasses and ferns as the rest of the valley, a raised plateau to the north does provide some means of visually pinpointing location.  A few large boulders litter the ground, perhaps washed down from the sloping sides of the tableland during harsh weather."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20084": "east",
+      "20086": "climb plateau"
+    },
+    "timeto": {
+      "20084": 0.2,
+      "20086": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      901,
+      821,
+      920,
+      840
+    ]
+  }
+}

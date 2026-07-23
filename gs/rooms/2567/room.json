@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 2567,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "Two large totems of snow-covered ice stand here, side by side, before a large snowy hill.  They have been carved from the ice in shapes too intricate for the shrieking wind to have made and tower twenty feet into the air, as if marking this place, or posting a warning.  You shiver, not entirely from the cold, at the implication that something that large might not want you here."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2566": "northeast",
+      "2568": "west",
+      "3617": "southeast"
+    },
+    "timeto": {
+      "2566": 0.2,
+      "2568": 0.2,
+      "3617": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      811,
+      538,
+      821,
+      548
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153001
+    ]
+  }
+}

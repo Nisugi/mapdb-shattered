@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 13173,
+    "title": [
+      "[A Weathered Shack]"
+    ],
+    "description": [
+      "Long modwir shelves lined with various potions, tools, and the unidentifiable remains of plants dominate one side of this relatively large shack.  A simple counter sits near the rear of the room directly in front of a thick wooden door."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "4618": "out"
+    },
+    "timeto": {
+      "4618": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      142004
+    ]
+  }
+}

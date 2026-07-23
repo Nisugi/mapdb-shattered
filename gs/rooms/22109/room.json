@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22109,
+    "title": [
+      "[Angargreft, Hanging Gardens]"
+    ],
+    "description": [
+      "Raised plots of soil once boasted saplings taller than a man, but they have dwindled to grey and frozen skeletons in the untended earth, which itself has caked over with murky frost.  The terrace extends to the east, but as it does, the stones become uneven and pockmarked with corroded pits that have undermined their integrity.  Runnels formed by the same substance have etched wide trails in the construction underfoot."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22108": "east",
+      "22110": "south",
+      "22114": "north"
+    },
+    "timeto": {
+      "22108": 0.2,
+      "22110": 0.2,
+      "22114": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      942,
+      268,
+      957,
+      282
+    ],
+    "uid": [
+      7503470
+    ]
+  }
+}

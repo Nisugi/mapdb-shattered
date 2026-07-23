@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21931,
+    "title": [
+      "[Cold River, Dock]"
+    ],
+    "description": [
+      "A grim black dock pokes out into the Issenflow, its warped planks glinting with ice in the aurora's light.  Two shipping boats and a dilapidated barge are tied to the dock poles.  The sound of the water slapping their hulls provides sullen percussion, accompanied only by the taunting babble of the river's sluggish flow."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21932": "go river",
+      "21943": "east"
+    },
+    "timeto": {
+      "21932": 0.2,
+      "21943": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      419,
+      1025,
+      433,
+      1039
+    ],
+    "tags": [
+      "advguild",
+      "arctic moss",
+      "bright red teaberry",
+      "frostweed",
+      "ironfern root",
+      "murdroot",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      7503207
+    ]
+  }
+}

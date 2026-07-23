@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 24079,
+    "title": [
+      "[Garden of Chaos, Boulder]",
+      "[Garden of Chaos, Fountain]"
+    ],
+    "description": [
+      "Encircled by towering shards of blackened granite, the large patio is formed of terracotta and illuminated by glazed ceramic torches that rest upon wrought iron tables.  Black sands fill a pit at the center where an enormous boulder is split down the middle, a male statue resting against its cracked face.  On the opposite edges of the sand, a copper female statue crouches."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, west, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24074": "southwest",
+      "24075": "west",
+      "24076": "northwest",
+      "24077": "northeast",
+      "24078": "southeast"
+    },
+    "timeto": {
+      "24074": 0.2,
+      "24075": 0.2,
+      "24076": 0.2,
+      "24077": 0.2,
+      "24078": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1079,
+      579,
+      1106,
+      605
+    ],
+    "tags": [
+      "supernode"
+    ],
+    "uid": [
+      7110227
+    ]
+  }
+}

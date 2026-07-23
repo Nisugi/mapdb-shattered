@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20417,
+    "title": [
+      "[Caligos Isle, Courtyard]"
+    ],
+    "description": [
+      "A desolate and withered garden occupies the entirety of the courtyard.  The air is stale and fetid, and the reek of standing water perfumes the air.  In the center of an otherwise stagnant pool, a single spring bubbles erratically several inches above the surface of the murky water.  Cracked and chipped walls are painted with faded seascapes, each prominently featuring a blackened coiled sea creature."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20416": "go gate",
+      "20437": "west"
+    },
+    "timeto": {
+      "20416": 0.2,
+      "20437": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      91,
+      354,
+      103,
+      365
+    ]
+  }
+}

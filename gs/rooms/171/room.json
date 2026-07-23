@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 171,
+    "title": [
+      "[Ta'Illistim, Kaerinar Wey]"
+    ],
+    "description": [
+      "Several elves loiter outside a small grey slate-clad shop, smoking cigars and conversing jovially amongst themselves.  The shop's thick blue tiled roof gleams dully in the light.  An engraved faenor plaque swings from the doorpost.",
+      "Several elves loiter outside a small grey slate-clad shop, smoking cigars and conversing quietly amongst themselves.  The shop's thick blue tiled roof gleams dully in the moonlight.  An engraved faenor plaque swings from the doorpost."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "170": "southwest",
+      "172": "east",
+      "196": "north",
+      "13240": "go smokeshop"
+    },
+    "timeto": {
+      "170": 0.2,
+      "172": 0.2,
+      "196": 0.2,
+      "13240": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      481,
+      546,
+      503,
+      568
+    ],
+    "uid": [
+      13100094
+    ]
+  }
+}

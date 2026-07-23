@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 3578,
+    "title": [
+      "[Thanatoph, Upper Landing]"
+    ],
+    "description": [
+      "Set before a massive stone stronghold is a landing shaped like a crescent moon.  An enormous stone altar reigns over the landing, leaving very little room to maneuver.  The wind tugs at you, forcing you to hold onto the altar to steady yourself.  The landing below you appears small and forlorn, the ancient stone stairs their only lifeline.  Behind the altar, a set of massive intricately carved ora double doors stand guard over the entrance to the stone stronghold."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3577": ";e group_members = nil; clear.reverse.each { |line| if line =~ /^Obvious (paths|exits)/; break; elsif line =~ /^([A-Za-z ,]+) followed\\.$/; group_members = $1.split(/, | and /); group_members.delete_if { |m| m =~ /^[Yy]our / }; group_members = nil if group_members.empty?; break; end }; move 'climb stair'; if group_members; echo \"Waiting for your group... \"; begin; if get =~ /^(You reach out and hold )?([A-z][a-z]+)('s hand| joins your group)\\.$/; group_members.delete $2; end; end while group_members.length > 0; end; waitrt?",
+      "3579": "go doors"
+    },
+    "timeto": {
+      "3577": 0.2,
+      "3579": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      403,
+      839,
+      413,
+      849
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291044
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19137,
+    "title": [
+      "[Albatross, Dart Room]"
+    ],
+    "description": [
+      "The mahogany flooring here is scuffed, especially a several yard area directly in front of a gold-edged rosewood dart board set with thin sapphire rings.  Comfortable couches and chairs are scattered about at safe distances from the dart board and its flight path.  A scrap of vellum has been nailed to the wall."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19123": "north"
+    },
+    "timeto": {
+      "19123": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      333,
+      480,
+      366,
+      513
+    ]
+  }
+}

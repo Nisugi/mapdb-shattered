@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 11698,
+    "title": [
+      "[Marsh Keep, Southwest Corner]"
+    ],
+    "description": [
+      "Numerous grey shrubs, expanding from the shallow valley between the earthen barriers and the wall, have encompassed the footpath as it rounds the southwest corner of the keep.  Narrow and indistinct animal trails weave through the shrubs and out of sight to the east.  Flecks of rotting meat are caught on the short little branches of the shrubs, filling the air with their nauseating decay."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11697": "east",
+      "11699": "north"
+    },
+    "timeto": {
+      "11697": 0.2,
+      "11699": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      349,
+      1162,
+      359,
+      1172
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "bright red cranberry",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some mistweed",
+      "some pennyroyal stem",
+      "some valerian root",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      376032
+    ]
+  }
+}

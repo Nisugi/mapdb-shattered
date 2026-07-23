@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19161,
+    "title": [
+      "[Feywrot Mire, Green Shoreline]"
+    ],
+    "description": [
+      "Dotted with a plethora of tiny holes, the muck at the edge of shoreline appears solid.  Miniscule rivulets of water cut spiderweb-thin patterns through the dirt, exposing the limestone base underneath.  Overhead, the branches of cypress trees spread far and wide, their drooping limbs dripping with thick moss."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19160": "east",
+      "19162": "northwest"
+    },
+    "timeto": {
+      "19160": 0.2,
+      "19162": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      487,
+      744,
+      523,
+      780
+    ]
+  }
+}

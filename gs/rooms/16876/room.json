@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 16876,
+    "title": [
+      "[Cort's Emporium, Wall Displays]"
+    ],
+    "description": [
+      "Roaring laughter booms over a stone partition, a reminder of just how large this furniture warehouse is.  Keen-eyed dwarves walk by, in search of spectacular additions for their shops.  A particularly appealing display has drawn the attention of several customers, rushing in to get their fill."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "wayto": {
+      "16875": "northwest",
+      "16877": "south"
+    },
+    "timeto": {
+      "16875": 0.2,
+      "16877": 0.2
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3225,
+    "title": [
+      "[Icemule Trace, Exterior]"
+    ],
+    "description": [
+      "A slight grade makes traversing this section of the path a bit more challenging.  The fight to maintain balance has been lost many times, apparent from the arm-deep holes next to several footsteps.  Chimneys thick with smoke protrude from the rooftops of buildings that begin to crest over the city walls from this angle."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3224": "south",
+      "3226": "north"
+    },
+    "timeto": {
+      "3224": 0.2,
+      "3226": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      254,
+      550,
+      264,
+      560
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4050307
+    ]
+  }
+}

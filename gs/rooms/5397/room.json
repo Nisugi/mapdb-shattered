@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 5397,
+    "title": [
+      "[Ruined Courtyard]"
+    ],
+    "description": [
+      "What might have been a fountain or sculpture at one time now lies ruined in several jagged pieces upon the ground, most of the stone debris blackened as if hit by lightning.  The brush surrounding the artwork is hardly more than ash now, giving further evidence that something malevolent might have occured in this area."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Bonespear Tower",
+    "wayto": {
+      "5394": "east",
+      "5399": "north"
+    },
+    "timeto": {
+      "5394": 0.2,
+      "5399": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1198,
+      987,
+      1206,
+      995
+    ],
+    "tags": [
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of blueberries",
+      "handful of currants",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      319007
+    ]
+  }
+}

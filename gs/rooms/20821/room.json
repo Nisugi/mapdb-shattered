@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20821,
+    "title": [
+      "[Dread Lord's Suite, Entry]"
+    ],
+    "description": [
+      "This room is a stark departure from the dark stone that comprises the rest of the keep.  The walls in this area are wooden, smoothly crafted and uniformly painted a neutral eggshell hue.  A small alcove sits to one side, containing a pedestal with an open book on it.  The light sound of a stringed instrument drifts through the area, though its source can't be seen.  Underfoot is a plush carpet tastefully coordinated with the color of the walls."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20817": "go doors",
+      "20822": "north"
+    },
+    "timeto": {
+      "20817": 0.2,
+      "20822": 0.2
+    }
+  }
+}

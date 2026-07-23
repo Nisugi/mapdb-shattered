@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 12394,
+    "title": [
+      "[Golvern Street]"
+    ],
+    "description": [
+      "As you wander among the small shops lining this cobblestone street, the ear-splitting curses of a spluttering dwarf assault your ears.  He stands in front of a cart, thrashing his arms in the air and berating his bored-looking burro.  The other dwarves who amble by afford him a wide berth."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "12393": "east",
+      "12395": "west",
+      "20240": "go warehouse"
+    },
+    "timeto": {
+      "12393": 0.2,
+      "12395": 0.2,
+      "20240": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      1123,
+      345,
+      1153,
+      375
+    ],
+    "uid": [
+      3001038
+    ]
+  }
+}

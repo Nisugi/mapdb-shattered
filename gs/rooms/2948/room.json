@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 2948,
+    "title": [
+      "[Abbey Kitchen Garden]"
+    ],
+    "description": [
+      "Cracked stone pavers wind their way between bare sections of earth that are decorated with aged brass placards describing what was once grown here.  Thick timbers are propped within the crumbling door frame of a stone archway, keeping it from collapsing completely."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "wayto": {
+      "2947": "south",
+      "2949": "east",
+      "2972": "go doorway"
+    },
+    "timeto": {
+      "2947": 0.2,
+      "2949": 0.2,
+      "2972": 0.2
+    },
+    "tags": [
+      "bright red cranberry",
+      "frostflower",
+      "luckbloom blossom",
+      "moonflower",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sweetfern stalk",
+      "white hook mushroom",
+      "winter rose"
+    ]
+  }
+}

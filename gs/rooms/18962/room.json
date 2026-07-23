@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18962,
+    "title": [
+      "[Aroma Therapy]"
+    ],
+    "description": [
+      "A tight rattan mesh arcs overhead to form a nearly impenetrable dome supported by the tall hedges all around.  The dome's thickness reduces this glade to near darkness.  Hundreds of steel cylinders, one foot in diameter and polished to a mirror-like sheen, support a single candle each at heights ranging from ground level to above a giantman's head.  Fifty of the candles are of various shapes and sizes, only one of which is lit at any one time.  The rest are tall white candles that blaze brilliantly."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18230": "northeast",
+      "18254": "north",
+      "18966": "east"
+    },
+    "timeto": {
+      "18230": 0.2,
+      "18254": 0.2,
+      "18966": 0.2
+    },
+    "image": "wl-empath_guild-1305919234.png",
+    "image_coords": [
+      347,
+      276,
+      379,
+      311
+    ]
+  }
+}

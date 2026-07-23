@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12271,
+    "title": [
+      "[Anthurium Way]"
+    ],
+    "description": [
+      "A thick stand of trees has grown up along both sides of the path, casting deep shadows upon the trail and somewhat blocking the view ahead.  Greyish moss hangs from the leaf-covered branches, gently swaying with the island breeze.  A colorful red parrot lands on the ground, then flies off squawking with triumph while carrying a fat green bug in its beak.",
+      "A thick stand of trees has grown up along both sides of the path, blocking the light of the moon and stars from reaching the trail and making it quite difficult to see.  Moss illuminated by numerous glow worms in the tree's branches hang from the leaf-covered boughs and gently sway with the island breeze."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "wayto": {
+      "12270": "east",
+      "12272": "south",
+      "16367": "go simple shop",
+      "16558": "go glass-front shop",
+      "16559": "go edifice",
+      "16560": "go bungalow",
+      "16561": "go cabana"
+    },
+    "timeto": {
+      "12270": 0.2,
+      "12272": 0.2,
+      "16367": 0.2,
+      "16558": 0.2,
+      "16559": 0.2,
+      "16560": 0.2,
+      "16561": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1120,
+      550,
+      1130,
+      560
+    ]
+  }
+}

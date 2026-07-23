@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 18830,
+    "title": [
+      "[Stashers and Slashers, Foyer]"
+    ],
+    "description": [
+      "Dark wood paneling lines the walls of the foyer, offset by bright white porcelain plates affixed firmly to the wall by steel bracketing and lit by candle-filled lamps dangling overhead.  Standing against the wall opposite the open stained-glass hatch is a tufted brown leather couch, which is flanked on either side by low wooden endtables."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18829": "go hatch",
+      "18918": "northwest",
+      "18919": "northeast",
+      "18920": "north"
+    },
+    "timeto": {
+      "18829": 0.2,
+      "18918": 0.2,
+      "18919": 0.2,
+      "18920": 0.2
+    }
+  }
+}

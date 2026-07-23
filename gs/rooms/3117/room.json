@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3117,
+    "title": [
+      "[Abandoned Barn, Pen]"
+    ],
+    "description": [
+      "A dark brown pit bubbles and froths in this open-air enclosure.  The snow melts around the muddy ooze creating dark rivulets.  Your nose tells you that this was once the pigsty of the farm."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3104": "east"
+    },
+    "timeto": {
+      "3104": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      645,
+      543,
+      655,
+      553
+    ],
+    "tags": [
+      "arctic moss",
+      "ironfern root",
+      "murdroot",
+      "some arctic moss",
+      "some wingstem root"
+    ],
+    "uid": [
+      4124008
+    ]
+  }
+}

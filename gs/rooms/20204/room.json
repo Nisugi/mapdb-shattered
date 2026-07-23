@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20204,
+    "title": [
+      "[Jungle Clearing]"
+    ],
+    "description": [
+      "Large stones mark the border of the clearing and stand out brightly against the rich hues of the encroaching jungle.  Occupying one corner of the clearing is a series of tangled vines that have grown together in mimicry of a tree.  Coarse, round kiwifruits dangle from their spindled blossoms amid ruffled yellow flowers and bright white blossoms with yellow hearts."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20203": "southeast",
+      "20205": "south"
+    },
+    "timeto": {
+      "20203": 0.2,
+      "20205": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1435,
+      2322,
+      1458,
+      2343
+    ]
+  }
+}

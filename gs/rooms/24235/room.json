@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24235,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "The tunnel splits around a nigh-transparent crystalline column embedded with metallic red and gold rutile filaments.  Butter yellow gossamer clings to the northeast fork, partially occluding the passage from floor to ceiling along one side.  The northwest fork is clear of obstructions, though puddles of some sticky substance meander across the uneven stone.  Droplets of foul-smelling water trail away to the south."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24236": "northwest",
+      "24234": "south",
+      "24237": "northeast"
+    },
+    "timeto": {
+      "24236": 0.2,
+      "24234": 0.2,
+      "24237": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1191,
+      261,
+      1221,
+      289
+    ],
+    "uid": [
+      13041125
+    ]
+  }
+}

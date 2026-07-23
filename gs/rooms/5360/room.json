@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 5360,
+    "title": [
+      "[Noman's Land, Valley]"
+    ],
+    "description": [
+      "There's little vegetation here -- it's mostly rocks and mud.  The few gnarled trees struggling to survive have been stripped of their leaves.  Well-trodden, soggy paths lead off to the southwest and southeast, past low walls of stacked rocks."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "Noman's Land",
+    "wayto": {
+      "5079": "north",
+      "5361": "southwest",
+      "5362": "southeast"
+    },
+    "timeto": {
+      "5079": 0.2,
+      "5361": 0.2,
+      "5362": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      187,
+      466,
+      197,
+      476
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "bright red cranberry",
+      "bur-clover root",
+      "calamia fruit",
+      "motherwort",
+      "murdroot",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some calamia fruit",
+      "some motherwort",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4600002
+    ]
+  }
+}

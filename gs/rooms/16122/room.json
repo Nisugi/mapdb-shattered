@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 16122,
+    "title": [
+      "[Miasmal Forest, Spectral Mist]"
+    ],
+    "description": [
+      "The thick, clammy fog hugs the marshy ground, obscuring the twisting trails that wind through the bent, skeletal trees and the noxious quagmire.  Weeds, black and slick with some form of rot, choke the malodorous bogs.  The air, tainted with the stink of decay, hangs still and heavy.",
+      "Weeds, black and slick with some singularly foul form of rot, grow thick in the malodorous bogs that line the twisting trails.  The bone-grey fog eddies slowly through the bent, skeletal trees.  The listless breeze is tainted with the stink of decay."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11612": ";e move ['northwest','southwest'][rand(2)] while checkpaths == [ 'ne', 'se', 'sw', 'nw' ]; move 'northwest' if checkpaths('northwest'); move 'west' if checkpaths('west')",
+      "11618": ";e move ['northwest','southwest'][rand(2)] while checkpaths == [ 'ne', 'se', 'sw', 'nw' ]; move 'east' if checkpaths('east'); move 'southeast' if checkpaths('southeast')",
+      "11630": ";e move ['northeast','southeast'][rand(2)] while checkpaths == [ 'ne', 'se', 'sw', 'nw' ]"
+    },
+    "timeto": {
+      "11612": 10.0,
+      "11618": 10.0,
+      "11630": 10.0
+    },
+    "tags": [
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse"
+    ],
+    "uid": [
+      5003034
+    ]
+  }
+}

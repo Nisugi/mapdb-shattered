@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 17579,
+    "title": [
+      "[Annex, Twilight Hall Lobby]"
+    ],
+    "description": [
+      "Simple, but elegant, the teakwood flooring of this room is polished to a lustrous sheen.  A scarlet velvet pennant edged with silver and deep blue hangs near a heavy, white muslin curtain."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "12296": "out",
+      "17580": "go curtain"
+    },
+    "timeto": {
+      "12296": 0.2,
+      "17580": 0.2
+    }
+  }
+}

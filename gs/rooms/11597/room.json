@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 11597,
+    "title": [
+      "[Smuggler's Lair, Storage]"
+    ],
+    "description": [
+      "A group of large iron-banded barrels, all lying on their sides, are aligned in one corner of the room.  A line of smaller barrels is stacked from floor to ceiling against the west wall.  An oval table stands in the middle of the room, with four small kegs placed around it like stools.  A layer of fine dust covers everything."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11596": "east",
+      "11598": "south"
+    },
+    "timeto": {
+      "11596": 0.2,
+      "11598": 0.2
+    },
+    "tags": [
+      "creature:moor hound",
+      "creature:moor witch"
+    ],
+    "uid": [
+      420031
+    ]
+  }
+}

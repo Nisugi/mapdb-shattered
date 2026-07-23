@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 10712,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "A giantman skeleton hangs from the outer wall, still in the shackles that held its living form.  Several of the ribs show deep gouges while the breast bone is cracked severely.  Darkness obscures some of the more gruesome aspects of the skeleton.  The skull lies shattered at the feet of the grisly sight.",
+      "A giantman skeleton hangs from the outer wall, still in the shackles that held its living form.  Several of the ribs show deep gouges while the breast bone is cracked severely.  The skull lies shattered at the feet of the grisly sight."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10711": "north",
+      "10713": "southwest"
+    },
+    "timeto": {
+      "10711": 0.2,
+      "10713": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      601,
+      297,
+      612,
+      308
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011010
+    ]
+  }
+}

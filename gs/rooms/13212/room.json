@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 13212,
+    "title": [
+      "[Shimmarglin Inn, Counter]"
+    ],
+    "description": [
+      "Curving along this darkened corner of the tavern is a polished counter of lacquered black oak.  Matching padded stools are set before the bar, their brass legs etched with a pattern of peacock feathers.  A series of crystal lanterns hangs from the ceiling, the light from inside shedding a warm glow over the room."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Shimmarglin Inn",
+    "wayto": {
+      "599": "out"
+    },
+    "timeto": {
+      "599": 0.2
+    },
+    "uid": [
+      13108014
+    ]
+  }
+}

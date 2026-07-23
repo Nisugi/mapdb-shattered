@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24149,
+    "title": [
+      "[Natural Permeations, Entry]"
+    ],
+    "description": [
+      "Pale light from the moons streams through multi-paned windows flanking the shop's ash-framed doorway, washing the shop in a gentle glow.  Large, circular polished hoops of white macrame alternate between unlit oil sconces, partially obscuring pine walls.  Several piles of neatly stacked woods litter the floors, with one serving as a makeshift pedestal.  Just out of the way, in a far corner of the room, rests a mahogany-framed sign hanging above a well-tended hole."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24087": "go doorway",
+      "24150": "east",
+      "24151": "west"
+    },
+    "timeto": {
+      "24087": 0.2,
+      "24150": 0.2,
+      "24151": 0.2
+    },
+    "uid": [
+      7110461
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5792,
+    "title": [
+      "[Zaerthu Tunnels, Cavern]"
+    ],
+    "description": [
+      "Drifts of refuse have collected between stalagmites rising from the cavern floor, white bones visible amidst the less identifiable debris.  A sharp animal reek pervades the chamber, though its source is invisible in the greenish glow of luminescent fungi festooning the uneven ceiling."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Zaerthu Tunnels",
+    "wayto": {
+      "5791": "south",
+      "5793": "climb hole"
+    },
+    "timeto": {
+      "5791": 0.2,
+      "5793": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      268,
+      785,
+      278,
+      795
+    ],
+    "tags": [
+      "murdroot",
+      "pothinir grass",
+      "some bur-clover root",
+      "some pothinir grass",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13009031
+    ]
+  }
+}

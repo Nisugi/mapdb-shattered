@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 5121,
+    "title": [
+      "[Vornavis, Sandy Path]"
+    ],
+    "description": [
+      "The dunes grow taller here for a stretch, making the path a bit like a ravine though a series of small hills.  Tall grasses grow in patches on the dunes, swaying slightly in the breeze and hissing as sand blows through the reeds."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5120": "northeast",
+      "5122": "southwest"
+    },
+    "timeto": {
+      "5120": 0.2,
+      "5122": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      277,
+      998,
+      287,
+      1008
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "cactacae spine",
+      "murdroot",
+      "some cactacae spine",
+      "tiger lily",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      4213135
+    ]
+  }
+}

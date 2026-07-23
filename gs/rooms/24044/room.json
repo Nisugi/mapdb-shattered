@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 24044,
+    "title": [
+      "[Needle of Pentas, Foyer]"
+    ],
+    "description": [
+      "Fine-grained and weathered granite blocks, ranging in size from small and flat rectangles to thick and large squares, form the walls and ceiling of the circular chamber.  Towering archways, five in total, are evenly spaced throughout, their hazy openings glowing with a dim light.  Five teardrop-shaped lanterns dangle from golden chains around a central, spiral staircase that ascends to the floor above."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, southeast, southwest, northwest, out"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24043": "out",
+      "24045": "go staircase",
+      "24056": "southwest",
+      "24062": "northwest",
+      "24068": "north",
+      "24074": "northeast",
+      "24080": "southeast"
+    },
+    "timeto": {
+      "24043": 0.2,
+      "24045": 0.2,
+      "24056": 0.2,
+      "24062": 0.2,
+      "24068": 0.2,
+      "24074": 0.2,
+      "24080": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      918,
+      737,
+      945,
+      764
+    ],
+    "uid": [
+      7110101
+    ]
+  }
+}

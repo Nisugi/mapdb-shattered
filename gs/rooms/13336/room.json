@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 13336,
+    "title": [
+      "[Highpark, Nob Hill]"
+    ],
+    "description": [
+      "The imposing homes dotting the slopes of Nob Hill display the height of elven architecture, with imposing facades and sculpted gardens at their foot.  Fountains are plentiful, throwing water droplets into the air from a host of fanciful forms.  The cobblestone lane climbs to the south, rounding the hill as it goes."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13335": "down",
+      "13450": "up"
+    },
+    "timeto": {
+      "13335": 0.2,
+      "13450": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1456,
+      200,
+      1471,
+      215
+    ],
+    "tags": [
+      "some sovyn clove",
+      "stargazer lily"
+    ],
+    "uid": [
+      710117
+    ]
+  }
+}

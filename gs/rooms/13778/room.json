@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 13778,
+    "title": [
+      "[Ravelin, River's Edge]"
+    ],
+    "description": [
+      "River birds dart to and fro as they search for a choice morsel dropped from the fishermen's haul.  Nets spread out drying on tall wooden structures line the bank downstream from the dock, their latticed cords impeccably mended.  The slate of the square to the northwest lines the riverbank, providing a perfect place to take in the sights of the river and a border for the grassy lawn between the bank and the rest of the gentle slope.",
+      "A black-capped night heron hunches on a piling, keeping silent sentry over the starlit surface of the stream.  Nets spread out drying on tall wooden structures line the bank downstream from the dock, their latticed cords impeccably mended.  The slate of the square to the northwest lines the riverbank, providing a perfect place to take in the sights of the river and a border for the grassy lawn between the bank and the rest of the gentle slope."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the hamlet of Ravelin",
+    "wayto": {
+      "10681": "northwest",
+      "13922": "go dock"
+    },
+    "timeto": {
+      "10681": 0.2,
+      "13922": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      410,
+      1014,
+      434,
+      1036
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "striped heart mushroom",
+      "talneo root",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yabathilium fruit",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      14200004
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 8185,
+    "title": [
+      "[Mine, Crystal Caves]"
+    ],
+    "description": [
+      "Great outcroppings of citrine give this cavern a warm, golden radiance.  As you look around, you notice that many of the crystals are shattered, their fragments littering the floor.  You hear a dripping sound in the distance, but can't quite figure out where it's coming from."
+    ],
+    "paths": [
+      "Obvious exits: east, south, down"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "8182": "south",
+      "8184": "east",
+      "8186": "down"
+    },
+    "timeto": {
+      "8182": 0.2,
+      "8184": 0.2,
+      "8186": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      991,
+      443,
+      1001,
+      453
+    ],
+    "tags": [
+      "cave moss",
+      "creature:crystal golem",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24062
+    ]
+  }
+}

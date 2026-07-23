@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 18340,
+    "title": [
+      "[Saewehna Jungle, Clearing]"
+    ],
+    "description": [
+      "Sky and ground open out from the solid foliage surrounding the clearing.  Moonlight streams in, unfettered by the diffusing leaves of the jungle canopy, accompanied by fresh floral-scented breezes that regularly sweep through the area.  Lush ground cover swathes the clearing floor with soft, cushioning grasses, an open invitation to rest beneath the starry night sky.  Delicate flowers sway gently, their tightly furled buds silhouetted in the dim light."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "wayto": {
+      "18292": "northwest",
+      "18294": "southwest"
+    },
+    "timeto": {
+      "18292": 0.2,
+      "18294": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      299,
+      248,
+      313,
+      262
+    ]
+  }
+}

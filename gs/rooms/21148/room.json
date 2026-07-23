@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21148,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "Alternating in height, the stone walls of the barbican are carved with narrow slits set in equal distances apart.  Neatly piled next to each wall opening is a pile of bolts and arrows with thick, green fluid dried to the tips."
+    ],
+    "paths": [
+      "Obvious paths: east, south, down"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21147": "down",
+      "21153": "south",
+      "21157": "east"
+    },
+    "timeto": {
+      "21147": 0.2,
+      "21153": 0.2,
+      "21157": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      604,
+      419,
+      616
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 3619,
+    "title": [
+      "[Wayside Inn, Dining Room]"
+    ],
+    "description": [
+      "This ramshackle hostel bears the signs of rough use by hard-bitten travellers and headstrong adventurers.  Several blade-scarred tables and low stools are lined up against the walls, while the central area is dominated by a large firepit around which is a low platform covered with a few ratty bearskins.  The clatter of clay tankards and the smell of humble victuals provide some small comfort to the steady stream of wayfarers who pause here to meet and greet one another."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "221": "out",
+      "9652": "south",
+      "14627": "go stair"
+    },
+    "timeto": {
+      "221": 0.2,
+      "9652": 0.2,
+      "14627": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      658,
+      251,
+      668,
+      261
+    ]
+  }
+}

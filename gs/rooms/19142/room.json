@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19142,
+    "title": [
+      "[Let It Ride, Diamond Room]"
+    ],
+    "description": [
+      "Small windows along one wall permit a view of the lower decks and the night-darkened waters far below.  Richly hued chestnut marble flooring sparkles as if dusted with gold, and rosewood paneling polished to a luminous glow encloses the room.  However, the focal point is a tile table sparkling with diamonds.  A dealer stands behind the table, and a sign is propped up on it.",
+      "Small windows along one wall permit a view of the lower decks and the sunlight-drenched waters far below.  Richly hued chestnut marble flooring sparkles as if dusted with gold, and rosewood paneling polished to a luminous glow encloses the room.  However, the focal point is a tile table sparkling with diamonds.  A dealer stands behind the table, and a sign is propped up on it."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19135": "go arch"
+    },
+    "timeto": {
+      "19135": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      541,
+      80,
+      575,
+      114
+    ]
+  }
+}

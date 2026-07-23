@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21141,
+    "title": [
+      "[Reim Settlement, Courtyard]"
+    ],
+    "description": [
+      "The cobblestone pavers split into two paths, one veering to the north, as the rest continue in a circle to the southwest.  A series of lush, green, freshly trimmed topiaries in the shape of animals line the path leading north towards the massive castle.  Cresting the top of the topiaries is a small nest, long vacant of any avian."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21134": "southwest",
+      "21140": "southeast",
+      "21143": "north"
+    },
+    "timeto": {
+      "21134": 0.2,
+      "21140": 0.2,
+      "21143": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      306,
+      506,
+      321,
+      518
+    ]
+  }
+}

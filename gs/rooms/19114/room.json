@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19114,
+    "title": [
+      "[Inside the Netting]"
+    ],
+    "description": [
+      "Several faded pillows lay scattered within the tented mantle provided by the netting.  A ring of salt surrounds one particular pillow, which is set as far from the raft's edge as possible.  A careful tear in the gauzy material leads back to the raft."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "19112": "go tear"
+    },
+    "timeto": {
+      "19112": 0.2
+    }
+  }
+}

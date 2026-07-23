@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20708,
+    "title": [
+      "[Underground Temple, Scintillant]"
+    ],
+    "description": [
+      "White marble torches affixed along the walls emit a radiant glow and direct focus toward the center of the room.  Stationed atop a tri-tiered platform, a large white opal, representative of the moon of Liabo, is nestled within a gold-threaded white velvet blanket."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west, northwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20705": "northwest",
+      "20706": "west",
+      "20707": "southwest"
+    },
+    "timeto": {
+      "20705": 0.2,
+      "20706": 0.2,
+      "20707": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1354,
+      433,
+      1362,
+      442
+    ]
+  }
+}

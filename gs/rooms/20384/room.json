@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20384,
+    "title": [
+      "[Steep Insights, West Alcove]"
+    ],
+    "description": [
+      "A slight alcove on the west side of the cottage holds a large rusted tin chest filled with colorful tea containers, a small square oak box holding several infusers, and a round woven reed basket of flavorings designed to enhance your beverages.  The repaired roof overhead is not perfectly done, with evident gaps between the boards stuffed with dried sphagnum moss.  The scent of earth almost overwhelms the other delicate fragrances here."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20307": "east",
+      "20386": "northeast"
+    },
+    "timeto": {
+      "20307": 0.2,
+      "20386": 0.2
+    }
+  }
+}

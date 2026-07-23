@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 8980,
+    "title": [
+      "[Gooseberry Room]"
+    ],
+    "description": [
+      "An enormous crystal chandelier sparkles in the ceiling.  The smaller crystal pieces are cut in the shape of plump gooseberries.  Yellow candlelight brightens the glaes-veined, green marble floor."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "3434": "go gooseberry arch",
+      "16851": "lean book in bookcase"
+    },
+    "timeto": {
+      "3434": 0.2,
+      "16851": 0.2
+    }
+  }
+}

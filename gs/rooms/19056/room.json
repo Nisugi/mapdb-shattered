@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19056,
+    "title": [
+      "[Cavernhold, Lake Shore]"
+    ],
+    "description": [
+      "This is the southwest shore of the underground lake.  No wind exists in this underground realm, so the waters are calm and placid causing interesting rippled patterns to form on the soft sand of the beach."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19055": "east",
+      "19057": "go boat",
+      "19058": "northwest",
+      "19061": "south",
+      "19062": "southeast"
+    },
+    "timeto": {
+      "19055": 0.2,
+      "19057": 0.2,
+      "19058": 0.2,
+      "19061": 0.2,
+      "19062": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      304,
+      659,
+      315,
+      669
+    ]
+  }
+}

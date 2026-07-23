@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7745,
+    "title": [
+      "[Mossy Caverns, Hot Springs]"
+    ],
+    "description": [
+      "The tunnel expands here into a small cave.  Yellow strands of vapor rise towards the ceiling from a large natural hot spring in the center of the cavern.  Steam pours from several fissures in the ground surrounding the spring, and the air is warm and humid.  You notice two holes in the ceiling that the steam seems to escape through.  Strangely, the holes do not look natural."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7744": "northeast",
+      "7746": "south"
+    },
+    "timeto": {
+      "7744": 0.2,
+      "7746": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      839,
+      1209,
+      849,
+      1219
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "cave moss",
+      "creature:dark vysan",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "some bur-clover root",
+      "some cave moss",
+      "some pothinir grass",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4381007
+    ]
+  }
+}

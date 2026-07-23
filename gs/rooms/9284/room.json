@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 9284,
+    "title": [
+      "[Faded Red Tent]"
+    ],
+    "description": [
+      "A pair of straw-filled canvas pallets lie on the ground, stained and dirty, but probably softer than the ground itself."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9260": "out"
+    },
+    "timeto": {
+      "9260": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4746136
+    ]
+  }
+}

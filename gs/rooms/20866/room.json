@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20866,
+    "title": [
+      "[North Shore, Woods]"
+    ],
+    "description": [
+      "Tall conifers with drooping boughs have flourished in the sandy soil.  Scattered pine needles and browning pinecones carpet the loamy ground.  Winding between the trees the path continues from east to west."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20865": "east",
+      "20867": "west"
+    },
+    "timeto": {
+      "20865": 0.2,
+      "20867": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      521,
+      733,
+      539,
+      751
+    ],
+    "uid": [
+      700318
+    ]
+  }
+}

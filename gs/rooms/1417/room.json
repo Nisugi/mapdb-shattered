@@ -1,0 +1,89 @@
+{
+  "room": {
+    "id": 1417,
+    "title": [
+      "[Cairnfang Crossing, South]"
+    ],
+    "description": [
+      "The Hangman's Bridge spans the Cairnfang River, while a short distance to the east what appears to be a tavern or inn stands between the road and the riverbank.  The road continues to the east past the building, following the southern bank of the river."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "1416": "go bridge",
+      "1418": "west",
+      "4616": "east"
+    },
+    "timeto": {
+      "1416": 0.2,
+      "1418": 0.2,
+      "4616": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      1174,
+      595,
+      1184,
+      605
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "heath aster",
+      "huckleberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "luckbloom blossom",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "raspberries",
+      "red clover blossom",
+      "rose-marrow root",
+      "small apple",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small violet",
+      "small wild rose",
+      "soft white mushroom",
+      "some motherwort",
+      "some wiregrass",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "wavepetal blossom",
+      "white clover blossom",
+      "white lily",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2130003
+    ]
+  }
+}

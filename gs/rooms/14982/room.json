@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 14982,
+    "title": [
+      "[Ravenswood, Winding Path]"
+    ],
+    "description": [
+      "The ancient stone wall of the graveyard rises behind the trees to the east, its rough surface etched with symbols and charms to ward the dark forces that dwell within.  The mossy trail curves along the wall, shaded by the thick overhanging trees."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14979": "west",
+      "14983": "southeast"
+    },
+    "timeto": {
+      "14979": 0.2,
+      "14983": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1021,
+      212,
+      1039,
+      230
+    ],
+    "tags": [
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      701211
+    ]
+  }
+}

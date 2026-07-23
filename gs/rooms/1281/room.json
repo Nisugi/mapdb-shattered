@@ -1,0 +1,86 @@
+{
+  "room": {
+    "id": 1281,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "You are standing on the northern bank of a wide and surprisingly deep stream.  The trail splits here as it follows the course of the water.  The main trail runs off to the southeast while a smaller trail heads northwest."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1280": "north",
+      "1282": "southeast",
+      "7158": "northwest"
+    },
+    "timeto": {
+      "1280": 0.2,
+      "1282": 0.2,
+      "7158": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      740,
+      455,
+      750,
+      465
+    ],
+    "tags": [
+      "acantha leaf",
+      "blackberries",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "creature:cockatrice",
+      "creature:lesser orc",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some murkweed",
+      "some tree bark",
+      "some woth flower",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "walnuts",
+      "white passionflower",
+      "wild chokecherry",
+      "wild orchid",
+      "willow twig",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      15009
+    ]
+  }
+}

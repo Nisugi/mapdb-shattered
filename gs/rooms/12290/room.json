@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 12290,
+    "title": [
+      "[East Guardtower, Interior]"
+    ],
+    "description": [
+      "Rows upon rows of cots line the walls, each one perfectly made and tidy.  Many of the cots are occupied by the sleeping soldiers who take the night watch.  Strewn across a nearby table is a stack of iron helms and several bundles of razor-sharp pilums.",
+      "Rows upon rows of cots line the walls, each one perfectly made and tidy.  Many of the cots are occupied by the sleeping soldiers who take the day watch.  Strewn across a nearby table is a stack of iron helms and several bundles of razor-sharp pilums."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3666": "out"
+    },
+    "timeto": {
+      "3666": 0.2
+    },
+    "tags": [
+      "debt"
+    ]
+  }
+}

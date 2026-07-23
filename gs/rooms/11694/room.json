@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 11694,
+    "title": [
+      "[Millah's Fens, Keep Approach]"
+    ],
+    "description": [
+      "An imposing keep rises out of the surrounding mist and fens to dominate the view to the northeast.  Encircling the keep are great earthen bulwarks decorated sporadically with gnarled willow and sycamore trees, designed to prevent any encroachment towards the walls by the fens.  Widening from the animal path that wound through the weeds, the trail broadens into a narrow dirt road leading towards the keep."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11693": "southwest",
+      "11695": "northeast"
+    },
+    "timeto": {
+      "11693": 0.2,
+      "11695": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      600,
+      1198,
+      610,
+      1208
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some calamia fruit",
+      "some talneo root",
+      "some wingstem root",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      376018
+    ]
+  }
+}

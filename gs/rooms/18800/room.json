@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18800,
+    "title": [
+      "[Spitfire, Quarter Boat]"
+    ],
+    "description": [
+      "The longboat is constructed of polished white planks traversed with butter-yellow oak ribs.  Diffused light permeates the canvas tarp covering the boat -- and you -- creating a cozy enclosure, albeit a low-ceilinged one.  A rope ladder drapes over the edge of the boat.  The halfling sitting here appears to be quite at home.  He bends over a small object, totally engrossed, while his hands work over it so rapidly it's hard to follow their progress.  His busy eyebrows dance in league with his flying fingers."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18799": "climb rail",
+      "18801": "climb ladder"
+    },
+    "timeto": {
+      "18799": 0.2,
+      "18801": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      234,
+      529,
+      270,
+      566
+    ]
+  }
+}

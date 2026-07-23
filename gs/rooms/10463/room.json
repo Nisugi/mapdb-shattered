@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 10463,
+    "title": [
+      "[Guardian Keep, Grassy Sward]"
+    ],
+    "description": [
+      "The inward curving keep wall to the south and west protects the grassy sward of the inner keep.  A few festive colored kiosks have been placed near the western wall allowing the merchants within an unobstructed view to the east.  A couple people can be seen diligently carting goods to and from various destinations around the area.",
+      "The inward curving keep wall to the south and west protects the grassy sward of the inner keep.  A few kiosks have been placed under the shadow of the western wall allowing the merchants within an unobstructed view to the east.  Illuminated by only a few scattered torches, a few people can be seen diligently carting goods to and from various destinations around the moonlit area."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "wayto": {
+      "10460": "east",
+      "10464": "north",
+      "13566": "go brocade tent",
+      "17333": "go silk tent",
+      "18050": "go simple shop"
+    },
+    "timeto": {
+      "10460": 0.2,
+      "10464": 0.2,
+      "13566": 0.2,
+      "17333": 0.2,
+      "18050": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "luckbloom blossom",
+      "small daisy",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sprig of larkspur"
+    ]
+  }
+}

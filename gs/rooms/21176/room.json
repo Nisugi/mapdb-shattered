@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21176,
+    "title": [
+      "[Reim Castle, Royal Chambers]"
+    ],
+    "description": [
+      "A small serving tray rests beneath an arched window, offering respite to those who pass.  Beside the window is a low marble bench with a variety of refreshments.  The natural lighting from the window illuminates the nearby wall, causing flecks of gold to shimmer in the light."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21175": "southeast",
+      "21178": "north"
+    },
+    "timeto": {
+      "21175": 0.2,
+      "21178": 0.2
+    }
+  }
+}

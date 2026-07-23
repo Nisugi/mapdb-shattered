@@ -1,0 +1,85 @@
+{
+  "room": {
+    "id": 4213,
+    "title": [
+      "[Valley]"
+    ],
+    "description": [
+      "The tall grasses recede as you near a line of pine trees which have been spared the axe.  Dense undergrowth now blocks the trail and moonlight must work to find its path through the treelimbs.",
+      "The tall grasses recede as you near a line of pine trees which have been spared the axe.  Dense undergrowth now blocks the trail and sunlight must work to find its path through the treelimbs."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "4212": "north",
+      "4214": "go path",
+      "4275": "northwest",
+      "4299": "west",
+      "4339": "go footpath"
+    },
+    "timeto": {
+      "4212": 0.2,
+      "4214": 0.2,
+      "4275": 0.2,
+      "4299": 0.2,
+      "4339": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      500,
+      866,
+      510,
+      876
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:manticore",
+      "creature:thrak",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of pinenuts",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      20037
+    ]
+  }
+}

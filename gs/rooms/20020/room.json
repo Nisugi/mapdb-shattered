@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20020,
+    "title": [
+      "[Circle of Trees, Platform Level]"
+    ],
+    "description": [
+      "Dark bark encapsulates the trunk of the rosewood tree around which various platforms and ramps have been affixed to thicker branches.  Hanging liana vines add a touch of color to the otherwise green and brown landscape.  A strong, sweet smell lingers in the air here, a mixture of the liana blooms as well as the rosewood tree itself.  Mingled with the vines, a woven rope disappears below the platform, heading toward the ground far below."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20019": "go rope",
+      "20031": "southeast",
+      "20035": "go vines"
+    },
+    "timeto": {
+      "20019": 0.2,
+      "20031": 0.2,
+      "20035": 0.2
+    }
+  }
+}

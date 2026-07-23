@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3829,
+    "title": [
+      "[Burnt Tart Table]"
+    ],
+    "description": [
+      "A slightly foul scent fills the air over this table, as if Master Tartlicker left a tart baking a bit too long.  The top of the table is seared with a burn mark from something rather small and terribly hot."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3408": "out"
+    },
+    "timeto": {
+      "3408": 0.2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21143,
+    "title": [
+      "[Reim Settlement, Courtyard]"
+    ],
+    "description": [
+      "The cobblestone path stops suddenly; continuing in its place are solid golden tiles leading up to the castle.  A massive castle spans as far as the eye can see with a towering gate beckoning entry."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21141": "south",
+      "21144": "go gate"
+    },
+    "timeto": {
+      "21141": 0.2,
+      "21144": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      307,
+      474,
+      321,
+      487
+    ]
+  }
+}

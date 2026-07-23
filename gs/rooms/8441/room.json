@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 8441,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "The path widens here, and passes through a little hollow in the side of the mountain.  Rough-hewn blockish rocks form a crude rectangle on the ground.  It looks like the ruins of a small hut or shed, with only the foundation left."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8440": "northwest",
+      "8442": "east"
+    },
+    "timeto": {
+      "8440": 0.2,
+      "8442": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      633,
+      909,
+      643,
+      919
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:grey orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16053
+    ]
+  }
+}

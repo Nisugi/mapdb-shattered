@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 3738,
+    "title": [
+      "[Silvergate, Dining Room]"
+    ],
+    "description": [
+      "Sounds of silver on china combine with the aroma of well-prepared food to whet your appetite for a meal prepared by Wehnimer's finest.  Wooden beams overhead and the sight of a large boar roasting on a large spit remind you of a hunting lodge you once knew.  Laden with platters of food and drink, waiters navigate the many tables filling this room, efficiently seeing to their guests' needs.  Counting yourself lucky to find an empty chair in this well-frequented hall, you settle to enjoy your meal."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "3736": "south"
+    },
+    "timeto": {
+      "3736": 0.2
+    },
+    "image": "wl-silvergate_inn-1487242763.png",
+    "image_coords": [
+      883,
+      236,
+      967,
+      289
+    ],
+    "uid": [
+      109004
+    ]
+  }
+}

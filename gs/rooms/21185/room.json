@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21185,
+    "title": [
+      "[Reim Settlement, Stable]"
+    ],
+    "description": [
+      "Several rows of stacked cages are placed evenly apart down one wall, and another is hung with a collection of hammers and rakes.  The floor is swept clean of any hay, revealing the Reim crest carved with intricate detail in the oaken floorboards.  The ceiling sweeps upwards, creating a breathtaking vault of assorted aged and knotted woods."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21184": "east"
+    },
+    "timeto": {
+      "21184": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      142,
+      504,
+      156,
+      517
+    ]
+  }
+}

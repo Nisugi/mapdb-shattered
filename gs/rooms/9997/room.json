@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 9997,
+    "title": [
+      "[Yegharren Valley, Ravine]"
+    ],
+    "description": [
+      "A twenty-foot-high mound of earth blocks passage to the west, its steep borders slick with mud as if it had been washed down into the grotto by centuries of rain and drainage.  Thick patches of weeds grow in profusion around the dirt, but the bare ravine floor to the east is stony and desolate."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9996": "climb mound",
+      "9998": "east"
+    },
+    "timeto": {
+      "9996": 0.2,
+      "9998": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1235,
+      770,
+      1245,
+      780
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of blueberries",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13036111
+    ]
+  }
+}

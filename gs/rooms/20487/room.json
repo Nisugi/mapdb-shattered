@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20487,
+    "title": [
+      "[B. Witching]"
+    ],
+    "description": [
+      "The walls of this small cabin have been painted a matte shade of black, and thin stripes of dark violet stretch from ceiling to floor.  Silver-armed sconces supporting ebon satin shades spill pools of light on the floor, and a matching three-armed candlestick sits at the center of a round ebonwood table.  Nearby, a lavender velvet-lined tray sits atop a simple display, and a silver-inked black parchment sign is propped alongside."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20483": "out"
+    },
+    "timeto": {
+      "20483": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      547,
+      718,
+      557,
+      730
+    ]
+  }
+}

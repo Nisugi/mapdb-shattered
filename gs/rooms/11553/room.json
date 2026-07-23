@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 11553,
+    "title": [
+      "[Shattered Moors, Trail]"
+    ],
+    "description": [
+      "A damp haze fills the air...not wet enough to be mist, not opaque enough to be fog.  The trail, winding through hummocks of gorse and heather, is spongy underfoot.  A wide trail or an under-used road lies beyond a weedy footpath leading northwest."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11540": "south",
+      "11554": "southwest",
+      "11611": "go footpath"
+    },
+    "timeto": {
+      "11540": 0.2,
+      "11554": 0.2,
+      "11611": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      432,
+      653,
+      444,
+      665
+    ],
+    "tags": [
+      "alligator lily",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:moor eagle",
+      "creature:moor hound",
+      "creature:moor witch",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      420025
+    ]
+  }
+}

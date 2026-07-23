@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11355,
+    "title": [
+      "[Citadel, Outside Gates]"
+    ],
+    "description": [
+      "As would be expected of wizards, the normal drawbridge construction is missing from the entrance to the citadel.  Traversing the ravine that surrounds the citadel is a large contraption which resembles a balance with several levers and ropes attached.  On the other side of the ravine you can see two doors which form the entrance to the citadel."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11354": "west",
+      "11357": ";e empty_hands\nold_stance = checkstance\nfput 'stance offensive' unless old_stance == 'offensive'\nuntil !checkpaths\nfput 'stand' unless standing?\nfput 'climb ledge'\nsleep 0.1\nwaitrt?\nend\nfput 'stance ' + old_stance unless old_stance == 'offensive'"
+    },
+    "timeto": {
+      "11354": 0.2,
+      "11357": 20
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      177,
+      1401,
+      187,
+      1411
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377001
+    ]
+  }
+}

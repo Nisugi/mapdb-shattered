@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 21941,
+    "title": [
+      "[Rawknuckle's, Watering Hole]"
+    ],
+    "description": [
+      "Low eaves, stained black with smoke, do little to keep out the icy chill of the outdoors, though they have been sealed in many places with acrid pine pitch.  The floor is an artless mosaic of uneven planks, most badly warped, and the nails securing them are more rust than iron.  Behind a carved counter of time-silvered wood is a collection of racks holding dusty bottles in a variety of colors."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21940": "east",
+      "21942": "out"
+    },
+    "timeto": {
+      "21940": 0.2,
+      "21942": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      501,
+      1064,
+      518,
+      1082
+    ],
+    "tags": [
+      "advguard2"
+    ],
+    "uid": [
+      7503251
+    ]
+  }
+}

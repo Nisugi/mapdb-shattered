@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20250,
+    "title": [
+      "[Collectibles Shop]"
+    ],
+    "description": [
+      "Numerous baubles and trinkets fill nearly every available nook and cranny of the building.  Dark and musty, a slight hint of dust and mildew hangs heavily in the air.  Sturdy shelves and deep oak bins strive fruitlessly to contain the jumbled mess.  Several attendents move confidently among the items, seemingly knowing exactly where everything is."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "3503": "out"
+    },
+    "timeto": {
+      "3503": 0.2
+    },
+    "tags": [
+      "collectible",
+      "collectibles"
+    ],
+    "uid": [
+      14103475
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19897,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "Several large boulders rising up from the sandy bottom dominate this stretch of the riverbed, rising far enough up to be a hazard to navigation without breaking the surface.  The algae and moss that have taken up residence there serve, in turn, as host to schools of minnows that nibble at their edges with dainty jabs."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest, northwest, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "19896": "swim up"
+    },
+    "timeto": {
+      "19896": 0.2
+    }
+  }
+}

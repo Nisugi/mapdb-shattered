@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14935,
+    "title": [
+      "[Forest, Wooden Bridge]"
+    ],
+    "description": [
+      "A small patch of moonlight peeks through the lush forest canopy overhead, creating a beam of light right at the base of an oak tree.  Dozens of wildflowers are illuminated by the beam, blooming thicker here than most other places in the forest.  Built over a wide rushing creek is a small wooden bridge.",
+      "A small patch of sunlight peeks through the lush forest canopy overhead, creating a beam of light right at the base of an oak tree.  Dozens of wildflowers thrive in the beam, blooming thicker here than most other places in the forest.  Built over a wide rushing creek is a small wooden bridge."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14934": "go bridge",
+      "14936": "northeast"
+    },
+    "timeto": {
+      "14934": 0.2,
+      "14936": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      495,
+      208,
+      519,
+      233
+    ],
+    "uid": [
+      101164
+    ]
+  }
+}

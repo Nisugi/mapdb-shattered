@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 3158,
+    "title": [
+      "[Frozen Garden, Pond]"
+    ],
+    "description": [
+      "Small groves of evergreen trees grow at the edge of a small, frozen pond.  A thin ribbon of ice leads from the pond and marks what was once a shallow stream.  Snow drifts climb above the edges of the stream creating a narrow gully for it to wind its way through."
+    ],
+    "paths": [
+      "Obvious paths: east, south, northwest"
+    ],
+    "location": "the Frozen Garden",
+    "wayto": {
+      "3157": "east",
+      "3159": "northwest"
+    },
+    "timeto": {
+      "3157": 0.2,
+      "3159": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      101,
+      655,
+      111,
+      665
+    ],
+    "tags": [
+      "angelica root",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some bolmara lichen",
+      "some frostweed",
+      "some pine needles",
+      "some tree bark",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4160003
+    ]
+  }
+}

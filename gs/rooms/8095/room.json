@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8095,
+    "title": [
+      "[Luinne Bheinn, Settlement]"
+    ],
+    "description": [
+      "A sturdy smithy stands to the north, acrid smoke wafting from its chimney.  The door leading into the smithy is split, the upper part usually open to let heat inside escape.  A few farm tools, damaged and speckled with rust, lean against the smithy.  A large, but simple, house stands to the south."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8091": "northeast",
+      "8098": "west",
+      "8119": "go door"
+    },
+    "timeto": {
+      "8091": 0.2,
+      "8098": 0.2,
+      "8119": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1080,
+      838,
+      1090,
+      848
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251048
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12668,
+    "title": [
+      "[Teras Isle, Underwater]"
+    ],
+    "description": [
+      "The water swirls slowly and calms slightly as a current eddies gently upward.  It lasts only for a brief moment, however, as the tranquility is quickly obliterated by the brutal renewal of the vortex."
+    ],
+    "wayto": {
+      "12662": ";e Room[12677].wayto['12662'].call",
+      "12677": ";e Room[12662].wayto['12677'].call",
+      "22465": ";e Room[12662].wayto['22465'].call"
+    },
+    "timeto": {
+      "12662": 0.2,
+      "12677": 0.2,
+      "22465": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      1020,
+      973,
+      1040,
+      993
+    ],
+    "uid": [
+      3031013
+    ]
+  }
+}

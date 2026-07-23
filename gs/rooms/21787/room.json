@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21787,
+    "title": [
+      "[The Sea Hag's Roost, Balcony]"
+    ],
+    "description": [
+      "This small balcony offers little else in the way of view except the cliff wall into which all of Kraken's Fall is built.  Clotheslines stretch from the balcony's edge to the face of the cliff, from which linens of all manner flutter in the sea breeze."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21785": "out"
+    },
+    "timeto": {
+      "21785": 0.2
+    }
+  }
+}

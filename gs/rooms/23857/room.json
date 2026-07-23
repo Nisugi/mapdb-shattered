@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23857,
+    "title": [
+      "[Moonsedge, Bramble Street]"
+    ],
+    "description": [
+      "A trio of gibbets stands along the roadside, suspending rusty metal cages.  Though two are empty, one cage holds charred bones, the skeleton fused together by combustion.  The ghoulish instruments of execution were set up with little regard for the windows of the bordering businesses, including a tailor shop with boarded windows and a padlock securing its door."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23848": "north",
+      "23858": "south",
+      "23869": "east"
+    },
+    "timeto": {
+      "23848": 0.2,
+      "23858": 0.2,
+      "23869": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      380,
+      222,
+      399,
+      243
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577012
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 23781,
+    "title": [
+      "[Olbin Delta, Old Road]"
+    ],
+    "description": [
+      "Woods crowd in on the highland ridge, but the old hoarbeams and Ossian pines do not grow thick enough to conceal an ancient roadway that glides southward toward the hills bordering the southernmost reaches of the delta.  Despite the proximity of the ocean, nary a seabird cry can be heard.  A splintered signpost gestures in the road's direction, but whatever writing once graced its face is long gone."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Crawling Shore",
+    "climate": "cold, damp",
+    "terrain": "grassland",
+    "wayto": {
+      "23779": "northeast",
+      "23782": "south",
+      "24319": ";e fput 'search'; move 'go glade'"
+    },
+    "timeto": {
+      "23779": 0.2,
+      "23782": 0.2,
+      "24319": 0.2
+    },
+    "image": "imt-Road_to_Moonsedge-1668377644.png",
+    "image_coords": [
+      913,
+      1056,
+      956,
+      1100
+    ],
+    "tags": [
+      "acantha leaf",
+      "wolifrew lichen",
+      "cuctucae berry",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "angelica root",
+      "valerian root",
+      "pennyroyal stem",
+      "soft white mushroom",
+      "withered black mushroom",
+      "white hook mushroom",
+      "blue trafel mushroom",
+      "edelweiss",
+      "winter rose",
+      "wintergreen leaf",
+      "bright red teaberry",
+      "wild strawberry",
+      "stalk of chicory",
+      "bearberries",
+      "sprig of larkspur",
+      "small wild rose",
+      "tundra grass",
+      "wild chokecherry",
+      "bright red cranberry",
+      "golden aster",
+      "frostflower",
+      "cloudberry",
+      "luckbloom blossom",
+      "murdroot",
+      "wavepetal blossom",
+      "ironfern root",
+      "brostheras grass",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11",
+      "sunburst blossom",
+      "meta:forage-sensed:day:2022-11"
+    ],
+    "uid": [
+      4576023
+    ]
+  }
+}

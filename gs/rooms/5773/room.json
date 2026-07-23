@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 5773,
+    "title": [
+      "[Mraent Cavern, Granite Wound]"
+    ],
+    "description": [
+      "A rare formation of red granite provides an opportunity for an odd artistic expression.  A crevice, suggestive of a knife wound, has been carved into one of the walls of this square room.  Thick waves of blood red granite seem to pour out of this crevice and collect on the floor below."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Mraent Caverns",
+    "wayto": {
+      "5772": "north"
+    },
+    "timeto": {
+      "5772": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      384,
+      204,
+      394,
+      214
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "giant glowing toadstool",
+      "glowing toadstool",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13008022
+    ]
+  }
+}

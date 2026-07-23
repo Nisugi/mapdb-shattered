@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 1249,
+    "title": [
+      "[Alchemist's House, Shop]"
+    ],
+    "description": [
+      "The front part of the small house serves as an alchemist's shop.  The cramped room is filled with various ramshackle furnishings holding all manner of amulets, wands, phials, and magical potions.  A locked glass-paned bookcase holds ancient volumes and magical scrolls.  A strong steel door is set into the back wall."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "333": "out",
+      "1250": "go doorway",
+      "6256": "east",
+      "19546": "go steel door"
+    },
+    "timeto": {
+      "333": 0.2,
+      "1250": 0.2,
+      "6256": 0.2,
+      "19546": 0.2
+    },
+    "tags": [
+      "alchemist"
+    ],
+    "uid": [
+      5010
+    ]
+  }
+}

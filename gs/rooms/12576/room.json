@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 12576,
+    "title": [
+      "[Volcanic Slope, Stream Overlook]"
+    ],
+    "description": [
+      "To the north, the granite rock tilts steeply up necessitating a climb, while to the northeast, the way follows the course of the dark, rushing sluice.  Small pools of water dot the face of the stone terrace, collected from the ever-present spray.  Moonlight glints off the pools' surfaces, showing occasional ripples that betray the presence of denizens within their limited domain.",
+      "To the north, the granite rock tilts steeply up, necessitating a climb, while to the northeast, the way follows the course of the rushing sluice.  Small pools of water dot the face of the stone terrace, collected from the ever-present spray, and gulls stalk their edges in search of small crustaceans.  The querulous birds create a din with their raucous cries."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, west, up"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "12575": "southwest",
+      "12577": "northeast",
+      "12579": "up",
+      "12581": "west"
+    },
+    "timeto": {
+      "12575": 0.2,
+      "12577": 0.2,
+      "12579": 0.2,
+      "12581": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      602,
+      100,
+      612,
+      110
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:ash hag",
+      "creature:fire giant",
+      "creature:fire ogre",
+      "creature:lava troll",
+      "golden hook mushroom",
+      "pothinir grass",
+      "some bolmara lichen",
+      "some pothinir grass",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "wingstem root"
+    ],
+    "uid": [
+      3023012
+    ]
+  }
+}

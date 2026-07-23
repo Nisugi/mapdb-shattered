@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 241,
+    "title": [
+      "[Wehnimer's, Banker's Square]"
+    ],
+    "description": [
+      "The eastern road leads closer to the river, which can be smelled but not seen from here.  The southern road constricts as it makes a straight cut towards the modwir palisade that surrounds the town, avoiding the maze-like side streets of the riverfront and Shanty Town, which are haunted by dockworkers, warehouse porters, and wharf rats.  A dusty pile of rubble might have been a building once, but whatever it was is unrecognizable now."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "240": "west",
+      "242": "north",
+      "253": "east",
+      "255": "south"
+    },
+    "timeto": {
+      "240": 0.2,
+      "242": 0.2,
+      "253": 0.2,
+      "255": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      892,
+      701,
+      928,
+      737
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7078
+    ]
+  }
+}

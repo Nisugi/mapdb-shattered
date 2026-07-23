@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 16314,
+    "title": [
+      "[Atrium, Hallway]"
+    ],
+    "description": [
+      "A honeysuckle-embroidered curtain hangs on one wall, providing access to a small alcove.  More curtains can be seen farther down the hallway."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "12291": "west",
+      "16318": "east"
+    },
+    "timeto": {
+      "12291": 0.2,
+      "16318": 0.2
+    },
+    "tags": [
+      "publiclockers"
+    ]
+  }
+}

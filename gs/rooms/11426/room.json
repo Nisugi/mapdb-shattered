@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11426,
+    "title": [
+      "[The Pit]"
+    ],
+    "description": [
+      "You are trapped in a very deep pit.  It really smells of rotted meat here.  If you dare to look about you, you'll see the moldy bones of others who did not escape."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Hidden Vale",
+    "wayto": {
+      "11423": "climb opening"
+    },
+    "timeto": {
+      "11423": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      811,
+      1360,
+      817,
+      1366
+    ],
+    "tags": [
+      "creature:cave bear",
+      "creature:mountain troll",
+      "creature:troll chieftain"
+    ],
+    "uid": [
+      40013
+    ]
+  }
+}

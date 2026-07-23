@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 7014,
+    "title": [
+      "[Castle Darkstone, Guardtower]"
+    ],
+    "description": [
+      "Simple furniture once adorned this room, but it has now been reduced to splinters and dust.  The round stone walls seem firm enough, though, considering their age and use.  Light filters down from above through cracks in the roof illuminating the swirling dust in fingers of gold."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7002": "out",
+      "7015": "go steps"
+    },
+    "timeto": {
+      "7002": 0.2,
+      "7015": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      360,
+      374,
+      370,
+      384
+    ],
+    "tags": [
+      "creature:stone gargoyle",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      45139
+    ]
+  }
+}

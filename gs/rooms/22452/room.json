@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22452,
+    "title": [
+      "[Ostwicke Hall, Storage]"
+    ],
+    "description": [
+      "The room is stuffy from the lack of air movement around the piles of boxes stacked high against the walls.  A wardrobe is wedged between two such stacks against the back wall, filled to capacity with dusty academic regalia, moth-eaten costumes, and frayed robes."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22451": "out"
+    },
+    "timeto": {
+      "22451": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      673,
+      93,
+      724,
+      144
+    ],
+    "uid": [
+      8211319
+    ]
+  }
+}

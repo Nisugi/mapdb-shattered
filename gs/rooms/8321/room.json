@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 8321,
+    "title": [
+      "[Lower Trollfang, Near Shrine]"
+    ],
+    "description": [
+      "Moving through deeper gloom, only luck keeps you on your path here, among the black leg-like wings of the structure.  Shadows cast by trees in the nearby forest sway in the wind, seeming to lend the shrine a fearsome life all its own."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8320": "west",
+      "8322": "northeast"
+    },
+    "timeto": {
+      "8320": 0.2,
+      "8322": 0.2
+    },
+    "image": "wl-spider_temple-1264234799.png",
+    "image_coords": [
+      611,
+      1177,
+      621,
+      1187
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:arachne servant",
+      "creature:major spider",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      12043
+    ]
+  }
+}

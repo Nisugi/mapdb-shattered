@@ -1,0 +1,82 @@
+{
+  "room": {
+    "id": 427,
+    "title": [
+      "[Lower Dragonsclaw, Wooded Hills]"
+    ],
+    "description": [
+      "Peering downslope between the modwirs, you get a panoramic view of the next valley over to the west, and a glimpse of the Darkstone Bay to the north.  The rocky slope is treacherous here though, so you pull your attention away from the land miles away and back to what's under your feet, as you continue along the path."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "426": "southeast",
+      "428": "northeast",
+      "13064": "go trail"
+    },
+    "timeto": {
+      "426": 0.2,
+      "428": 0.2,
+      "13064": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      400,
+      366,
+      410,
+      376
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:velnalin",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of pinenuts",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      9070
+    ]
+  }
+}

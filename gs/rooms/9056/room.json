@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 9056,
+    "title": [
+      "[Warrior Guild Entryway]"
+    ],
+    "description": [
+      "The unadorned facade of a sturdy limestone building rises before you, its weathered surface broken only by several vertical slits in the ancient stone and a heavy mithril portcullis bearing an engraved brass plaque.  Well-groomed hedges fill the small flagstone courtyard with a peaceful scent of sunlit leaves, but the sounds of grunts and clashing weapons echoing from somewhere above dispel any sense of calm.",
+      "The unadorned facade of a sturdy limestone building rises before you, its weathered surface broken only by several vertical slits in the ancient stone and a heavy mithril portcullis bearing an engraved brass plaque.  Well-groomed hedges fill the small flagstone courtyard with a peaceful scent of moonlit leaves, but the sounds of grunts and clashing weapons echoing from somewhere above dispel any sense of calm."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Solhaven's Warrior Guild",
+    "wayto": {
+      "1459": "go steps",
+      "17001": "go portcullis"
+    },
+    "timeto": {
+      "1459": 0.2,
+      "17001": ";e Char.prof == 'Warrior' ? 0.2 : nil"
+    },
+    "image": "warrior_guilds-1268684755.png",
+    "image_coords": [
+      1047,
+      349,
+      1067,
+      370
+    ],
+    "tags": [
+      "meta:mapcategory:Elven Nations",
+      "meta:mapcategory:Guilds",
+      "meta:mapcategory:Icemule Trace",
+      "meta:mapcategory:River's Rest",
+      "meta:mapcategory:Teras Isle",
+      "meta:mapcategory:Vornavis",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Warrior Guilds"
+    ],
+    "uid": [
+      254001
+    ]
+  }
+}

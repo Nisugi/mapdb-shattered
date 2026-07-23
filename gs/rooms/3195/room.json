@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 3195,
+    "title": [
+      "[Snowflake Vale, Forest]"
+    ],
+    "description": [
+      "The icy path emerges from the darkness of the evergreen forest into a shallow valley of mixed conifers and deciduous trees.  The valley floor is snow-covered, making the meandering trails highly visible."
+    ],
+    "paths": [
+      "Obvious paths: north, northwest"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3177": "go path",
+      "3196": "northwest",
+      "3200": "north"
+    },
+    "timeto": {
+      "3177": 0.2,
+      "3196": 0.2,
+      "3200": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      201,
+      1340,
+      211,
+      1350
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "handful of snowberries",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some angelica root",
+      "some frostweed",
+      "some tree bark",
+      "some valerian root",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4128018
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22967,
+    "title": [
+      "[Gleyminn Anni River, Shrine]"
+    ],
+    "description": [
+      "The flow of the river is splintered by a small islet camouflaged in a dense thicket of white alders.  To the southwest, the current runs swift, forming muddy swirls and foaming eddies before disappearing into a thick brume.  A small shrine at the water's edge is marked with illegible runes."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22966": "push southwest",
+      "22968": "push southeast",
+      "23493": ";e dothistimeout 'push north',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22966": 0.2,
+      "22968": 0.2,
+      "23493": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1021,
+      645,
+      1044,
+      667
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083398
+    ]
+  }
+}

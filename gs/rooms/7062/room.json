@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7062,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "A skeletal arm protrudes, fingers outstretched in a gesture of supplication, from the rubble of a section of collapsed dirt wall."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7061": "northeast",
+      "7063": "southwest"
+    },
+    "timeto": {
+      "7061": 0.2,
+      "7063": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      271,
+      899,
+      281,
+      909
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42514
+    ]
+  }
+}

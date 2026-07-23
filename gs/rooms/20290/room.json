@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20290,
+    "title": [
+      "[Weave and Wear]"
+    ],
+    "description": [
+      "Filtering through the skylight above, beams of bright sunlight fill the small area inside the wagon.  Draped over a rafter above, bundles of colorful feathers swing to and fro.  Some shelves are placed over a narrow wooden table, its surface covered with bits of leaves and flower petals.  Strands of ivy climb down a small painted door from a narrow box tacked to its surface.",
+      "Filtering through the skylight above, beams of pale light illuminate the small area inside the wagon.  Draped over the rafter above, bundles of colorful feathers swing to and fro.  Some shelves hang above a narrow wooden table, its surface covered with bits of leaves and flower petals.  Strands of ivy climb down a small painted door from a narrow box tacked to its surface."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20289": "go door"
+    },
+    "timeto": {
+      "20289": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png"
+  }
+}

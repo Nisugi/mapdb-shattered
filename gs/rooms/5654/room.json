@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5654,
+    "title": [
+      "[Warrens]"
+    ],
+    "description": [
+      "A deep rumble can be heard reverberating about the burrow, sounding almost as if it were coming from within the walls.  It's hard to determine exactly what might cause such a noise, but judging from the rhythm of the sound, it clearly isn't natural."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5653": "southeast",
+      "5656": "north"
+    },
+    "timeto": {
+      "5653": 0.2,
+      "5656": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      630,
+      739,
+      640,
+      749
+    ],
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4006011
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 3679,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "You are forced to take a moment to remove the cakes of snow from your eyelashes before continuing on.  The wind is as bad as ever, turning the simple task of walking into the challenge of a lifetime."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "3678": "east",
+      "3680": "southwest"
+    },
+    "timeto": {
+      "3678": 0.2,
+      "3680": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      959,
+      689,
+      969,
+      699
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153021
+    ]
+  }
+}

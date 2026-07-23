@@ -1,0 +1,101 @@
+{
+  "room": {
+    "id": 4793,
+    "title": [
+      "[Gyldemar Road]"
+    ],
+    "description": [
+      "The cobblestone road rolls off to the north and climbs the hillside to the west.  A wide causeway branches off to the southeast, its surface paved with huge, flat stones.  An occasional pine rises to the sky, but for the most part the area is dominated by spreading oaks and a species of low, thorny shrub.  The density of the shrubs and the sharpness of their serrated leaves are usually convincing enough to keep travelers from wandering off the marked paths."
+    ],
+    "paths": [
+      "Obvious paths: north, up"
+    ],
+    "location": "Gyldemar Road",
+    "wayto": {
+      "4792": "up",
+      "4794": "go causeway",
+      "10812": "north"
+    },
+    "timeto": {
+      "4792": 0.2,
+      "4794": 0.2,
+      "10812": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      641,
+      720,
+      651,
+      730
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "green pear",
+      "handful of blueberries",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pecans",
+      "pink rain lily",
+      "raw almonds",
+      "red cherries",
+      "silver-edged fern",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of burdock",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yew twig"
+    ],
+    "uid": [
+      13032034
+    ]
+  }
+}

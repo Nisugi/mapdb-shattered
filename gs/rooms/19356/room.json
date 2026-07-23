@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19356,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "The scent of honeysuckle and cypress plays upon each passing breeze that gives the branch-bound, feathery, draping moss an eerie life of its own.  Animal tracks and bootprints overlap in the soft earth, though it would be hard to tell who was following who."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19351": "northeast",
+      "19357": "southwest"
+    },
+    "timeto": {
+      "19351": 0.2,
+      "19357": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      438,
+      145,
+      474,
+      179
+    ]
+  }
+}

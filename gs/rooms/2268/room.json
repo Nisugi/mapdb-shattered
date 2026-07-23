@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 2268,
+    "title": [
+      "[Abandoned Mine]"
+    ],
+    "description": [
+      "The spluttering glow of torchlight illuminates a marbled black stone and rainbow glaes wall blocking further travel to the south.  A few deep niches carved into the rockface look as if the miners who worked this strike might have been planning further excavation to the south, though it was obviously abandoned for some reason.",
+      "The spluttering glow of torchlight illuminates a marbled black stone and rainbow glaes a cracked stone and glaes wall blocking further travel to the south.  A few deep niches carved into the rockface look as if the miners who worked this strike might have been planning further excavation to the south, though it was obviously abandoned for some reason."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast"
+    ],
+    "location": "the Abandoned Mine",
+    "wayto": {
+      "2267": "northeast",
+      "2269": "north",
+      "2273": "go crevice"
+    },
+    "timeto": {
+      "2267": 0.2,
+      "2269": 0.2,
+      "2273": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      521,
+      1079,
+      531,
+      1089
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "murdroot",
+      "red trafel mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3005010
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22841,
+    "title": [
+      "[Innocent's End, The Ruined]"
+    ],
+    "description": [
+      "The walkway fades into hard-packed sand as you step into the area, the coastline engulfed by larger-than-life toy frigates forming a monstrous wall looming across the horizon.  Churning greyish black waters lap against the dilapidated pier, continously slapping faded flags against the wooden logs.  Blue-furred stuffed animals dart in and out of half-toppled huts of palm fronds, their veiny hands repeatedly gripping each doorway with a faint snarl."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22840": "west",
+      "22842": "east"
+    },
+    "timeto": {
+      "22840": 0.2,
+      "22842": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1111,
+      801,
+      1133,
+      822
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "pearly green vine",
+      "vert drake claw root",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083113
+    ]
+  }
+}

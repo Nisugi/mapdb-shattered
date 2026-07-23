@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22693,
+    "title": [
+      "[Bathing Annex, Catwalk]"
+    ],
+    "description": [
+      "Alternating teak and cedar boards rise upon the western edge of the very narrow room, while large stained glass windows form the eastern wall.  Curved walls lead away to the north and south, while a rusted ladder rises out of a large hole in the floor and leads to the sewers below."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22692": "go ladder",
+      "22695": "northwest",
+      "22697": "southwest"
+    },
+    "timeto": {
+      "22692": 0.2,
+      "22695": 0.2,
+      "22697": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      404,
+      471,
+      418,
+      486
+    ],
+    "tags": [
+      "rogue guild window"
+    ],
+    "uid": [
+      265046
+    ]
+  }
+}

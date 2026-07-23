@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 3231,
+    "title": [
+      "[Icemule Trace, West Road]"
+    ],
+    "description": [
+      "The cobblestone road continues east and west between the narrow buildings.  To the east the foot traffic seems to grow considerably worse.  A gate is just visible at the western end of the road."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3230": "west",
+      "3232": "east",
+      "3423": "go walkway"
+    },
+    "timeto": {
+      "3230": 0.2,
+      "3232": 0.2,
+      "3423": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      316,
+      787,
+      352,
+      823
+    ],
+    "uid": [
+      4042103
+    ]
+  }
+}

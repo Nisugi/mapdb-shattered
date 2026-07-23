@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19574,
+    "title": [
+      "[Cleric Guild, Teras Isle]"
+    ],
+    "description": [
+      "The rough outlines of half pillars have been hewn from the rock, giving the feel of a crude temple.  Two statues, one carved from shimmering glaes and the other from soapstone in a sickly shade of green, glare at each other in the center of the room.  The figures stand on a pedestal of black stone, words painstakingly chipped into the surface.  The angry glow from a small lava window in the floor provides illumination."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, west, northwest, out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "12543": "out",
+      "19576": "northwest",
+      "19579": "west",
+      "19582": "southwest",
+      "19585": "southeast",
+      "19586": "northeast"
+    },
+    "timeto": {
+      "12543": 0.2,
+      "19576": 0.2,
+      "19579": 0.2,
+      "19582": 0.2,
+      "19585": 0.2,
+      "19586": 0.2
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22375,
+    "title": [
+      "[Caravan Trail]"
+    ],
+    "description": [
+      "Slipping through a red-speckled carpet of bearberry shrubs, a serpentine track follows the wide curve of the northeastern hillock.  Peaked tents draped in jewel-toned bourde are staggered along the verdant slope amid moonlit sprays of blooming snow gentian.  Shielded baskets filled with fire shed a comfortable heat throughout the area, the flames within hissing and snapping in defiance to the ever-present alpine winds."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22372": "northwest",
+      "22376": "go tent",
+      "22377": "go pavilion",
+      "22380": "south"
+    },
+    "timeto": {
+      "22372": 0.2,
+      "22376": 0.2,
+      "22377": 0.2,
+      "22380": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1095,
+      815,
+      1138,
+      857
+    ],
+    "uid": [
+      8208759
+    ]
+  }
+}

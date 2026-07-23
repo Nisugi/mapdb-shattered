@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22209,
+    "title": [
+      "[Atoll, Shattered Shell Shore]"
+    ],
+    "description": [
+      "Further out to sea, the ocean waters glow a crystal blue, a stark difference to the dark waters surrounding the atoll.  As the terrain widens along the ring of the beach, the obsidian path suddenly narrows, the sand below the consistency of fine gravel stippled with assorted fragments of strange shells."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22207": "southeast",
+      "22210": "northwest"
+    },
+    "timeto": {
+      "22207": 0.2,
+      "22210": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      335,
+      138,
+      366,
+      168
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138107
+    ]
+  }
+}

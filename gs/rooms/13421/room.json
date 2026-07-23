@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 13421,
+    "title": [
+      "[Veythorne Manor, Gardens]"
+    ],
+    "description": [
+      "A plethora of tiny saplings grow among the grassy patches of earth that lack a thick carpet of verdant moss, their tiny leaves stretching forth to harvest a plentiful bounty of sunlight.  Half-buried stones peek out from beneath the ground, each ringed by a variety of wildflowers and stargazer lilies.  Deep shadows obscure the southeastern path, the dark boughs of the trees overhead closing in tight to form a velvety shroud of darkness.",
+      "A plethora of tiny saplings grow among the grassy patches of earth that lack a thick carpet of verdant moss, their tiny leaves illuminated dimly by the faint starlight.  Half-buried stones peek out from beneath the ground, each ringed by a variety of wildflowers and stargazer lilies.  Deep shadows obscure the southeastern path, the dark boughs of the trees overhead closing in tight to form a velvety shroud of darkness -- yet brief pinpoints of light wink in and out of existence within the blackness."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13415": "north",
+      "13416": "west",
+      "13420": "south",
+      "13424": "southeast",
+      "13425": "east"
+    },
+    "timeto": {
+      "13415": 0.2,
+      "13416": 0.2,
+      "13420": 0.2,
+      "13424": 0.2,
+      "13425": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      186,
+      152,
+      202,
+      167
+    ],
+    "tags": [
+      "large white gardenia",
+      "npchealer",
+      "small rose"
+    ],
+    "uid": [
+      13111033
+    ]
+  }
+}

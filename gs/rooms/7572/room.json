@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7572,
+    "title": [
+      "[Dark Cavern, Tunnels]"
+    ],
+    "description": [
+      "The passage widens here, and the dirt floor is scattered with the remains of a vicious battle.  Skeletons of gnomes, some still hung with scraps of tattered leather, lie among the dried and broken jaws and limbs of giant ants.  Glowing lichen from the walls has crept over many of the corpses, its greenish light illuminating the eerie tableau."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the dark caverns",
+    "wayto": {
+      "7571": "southeast",
+      "7573": "north"
+    },
+    "timeto": {
+      "7571": 0.2,
+      "7573": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      118,
+      1289,
+      128,
+      1299
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant ant",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some bur-clover root",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      47006
+    ]
+  }
+}

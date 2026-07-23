@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19582,
+    "title": [
+      "[Cleric Guild, Meditation Room]"
+    ],
+    "description": [
+      "A lava window opens on the east side of the floor.  Through it, a huge river of brilliant orange magma can be seen, flowing eastward with inexorable force.  Around it the rock shines more brightly than three torches combined, a sharp contrast to the dark sky above."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19574": "northeast",
+      "19583": "southwest"
+    },
+    "timeto": {
+      "19574": 0.2,
+      "19583": 0.2
+    }
+  }
+}

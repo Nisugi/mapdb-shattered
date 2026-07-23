@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 26,
+    "title": [
+      "[Ta'Illistim, Glaendier Wey]"
+    ],
+    "description": [
+      "The cobblestoned wey widens abruptly as it meets Shimmarglin Court.  The hue and cry from the denizens of the huge plaza echoes off the stone buildings lining the wey.  A trickle of patrons flows to and from a nearby well-kept cottage."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "25": "west",
+      "27": "northeast",
+      "1439": "go cottage"
+    },
+    "timeto": {
+      "25": 0.2,
+      "27": 0.2,
+      "1439": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1150,
+      771,
+      1173,
+      794
+    ],
+    "uid": [
+      13100029
+    ]
+  }
+}

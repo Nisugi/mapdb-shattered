@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 16870,
+    "title": [
+      "[Cort's Emporium, Signs]"
+    ],
+    "description": [
+      "A red-bearded dwarven engraver works tirelessly in a large alcove, honoring requests for his handcarved signs and plaques.  Stacks of metal sheets and stone slabs flank the partially curtained opening.  Wrought iron racks house numerous miniature potted luminescent toadstools, providing ample illumination."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "wayto": {
+      "16869": "northwest",
+      "16873": "east"
+    },
+    "timeto": {
+      "16869": 0.2,
+      "16873": 0.2
+    }
+  }
+}

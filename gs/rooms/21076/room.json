@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21076,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Across from a tall stone building with no windows, the forge fires have gone out in a blacksmith's stall.  Rusty horseshoes are nailed above the work shed, and a thick, green scum lines a shallow water trough near the anvil.  Weapons and armor in need of repair are stacked haphazardly in a cart out front."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21075": "east",
+      "21077": "go building",
+      "21078": "north"
+    },
+    "timeto": {
+      "21075": 0.2,
+      "21077": 0.2,
+      "21078": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      602,
+      835,
+      618,
+      850
+    ]
+  }
+}

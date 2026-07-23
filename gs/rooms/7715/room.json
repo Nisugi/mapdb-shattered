@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 7715,
+    "title": [
+      "[Caverns, Tunnel]"
+    ],
+    "description": [
+      "Pieces of a few broken skulls lie discarded upon the ground where the tunnel curves sharply under a low patch of the ceiling.  Faint striations are visible in the dense rock, their greyish tones blending with the pale limestone and dried strands of vegetation in an elaborate shifting pattern."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7713": "east",
+      "7716": "southwest"
+    },
+    "timeto": {
+      "7713": 0.2,
+      "7716": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      299,
+      1362,
+      309,
+      1372
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:lesser shade",
+      "creature:pale crab",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2163610
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21187,
+    "title": [
+      "[Reim Settlement, Dungeon]"
+    ],
+    "description": [
+      "Hanging from a pair of racks on the wall, a series of stained and rusted tools have been abandoned.  A narrow gate lies on the ground beside the entrance, its hinges ripped from the wall.  Positioned beneath a narrow skylight is a single circular pit, filled with charred pieces of bones."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21139": "north",
+      "21188": "west",
+      "21192": "east"
+    },
+    "timeto": {
+      "21139": 0.2,
+      "21188": 0.2,
+      "21192": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      209,
+      670,
+      222,
+      684
+    ],
+    "tags": [
+      "rogue guild toolbenchs"
+    ]
+  }
+}

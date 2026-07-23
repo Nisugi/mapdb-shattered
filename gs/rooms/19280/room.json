@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19280,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "The brackish water flows past the shoreline so slowly that floating debris makes nearly imperceptible progress.  A swath of flattened reeds and grasses leads from the water's edge to a raised berm of debris.  Remnants of a single broken eggshell are all that mark this as a now abandoned empty nest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19279": "northeast",
+      "19281": "south"
+    },
+    "timeto": {
+      "19279": 0.2,
+      "19281": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      272,
+      240,
+      307,
+      276
+    ]
+  }
+}

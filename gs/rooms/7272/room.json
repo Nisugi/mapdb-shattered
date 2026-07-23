@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7272,
+    "title": [
+      "[Graveyard, Bog]"
+    ],
+    "description": [
+      "The overflow from the dammed creek floods this low-lying part of the graveyard, spilling over the banks and creating a sea of muck and ruins.  The graves here are all despoiled, the ornate coffins and their inhabitants long since victims to mouldering, watery decay and determined grave robbers.  A few rotted splinters of wood, corroded iron and brass fittings, and darkened shards of bone have been pushed to the surface of the bog."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7251": "southeast",
+      "7252": "east",
+      "7263": "south"
+    },
+    "timeto": {
+      "7251": 0.2,
+      "7252": 0.2,
+      "7263": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      183,
+      560,
+      193,
+      570
+    ],
+    "tags": [
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "creature:greater spider",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "sunburst blossom",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      18049
+    ]
+  }
+}

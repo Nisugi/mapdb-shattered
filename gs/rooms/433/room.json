@@ -1,0 +1,88 @@
+{
+  "room": {
+    "id": 433,
+    "title": [
+      "[Lower Dragonsclaw, Forest]"
+    ],
+    "description": [
+      "There is a break in the trees here, several charred trunks bearing witness to a past forest fire or act of nature.  A modwir lies across the ground, the scars of a lightning strike etched into its blackened trunk.  Just near the remaining tree stump, you notice a dirt footpath leading south."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "430": "northeast",
+      "432": "northwest",
+      "434": "southeast",
+      "453": "go clearing",
+      "3769": "go footpath"
+    },
+    "timeto": {
+      "430": 0.2,
+      "432": 0.2,
+      "434": 0.2,
+      "453": 0.2,
+      "3769": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      523,
+      602,
+      533,
+      612
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:coyote",
+      "creature:rolton",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of pinenuts",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      9041
+    ]
+  }
+}

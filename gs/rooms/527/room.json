@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 527,
+    "title": [
+      "[Ta'Illistim, Fraendel Court]"
+    ],
+    "description": [
+      "Multi-leveled residences line either side of the street, each containing etched glaesine windows adorned with bright window coverings.  The neighbors appear to be trying to best each other in some sort of competition for attention.  As you gaze at each dwelling, something different catches your eye with each glance.",
+      "Multi-leveled residences line either side of the street, each containing etched glaesine windows adorned with bright window coverings.  The neighbors appear to be trying to best each other in some sort of competition for attention, and as you gaze at each dwelling, something different catches your eye with each glance."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "15": "north",
+      "194": "southeast"
+    },
+    "timeto": {
+      "15": 0.2,
+      "194": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      672,
+      618,
+      694,
+      638
+    ],
+    "uid": [
+      13100091
+    ]
+  }
+}

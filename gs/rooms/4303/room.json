@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4303,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "A large boulder blocks the middle of the tunnel here.  In the ceiling above is a jagged hole where it was ripped away from the native stone of the mountain."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4302": "south",
+      "4304": "north"
+    },
+    "timeto": {
+      "4302": 0.2,
+      "4304": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      755,
+      629,
+      765,
+      639
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24003
+    ]
+  }
+}

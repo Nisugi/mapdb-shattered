@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20388,
+    "title": [
+      "[The Old One-Two, Entry]"
+    ],
+    "description": [
+      "Whitewashed walls of polished oak encircle the tiny room, the north and south panels are interrupted by an unadorned exit and a curtained archway.  Sunlight streams through the openings and spills in circles upon the brown rug and dark oak table that occupy the center of the space.  At each corner, frosted glass globes lay dormant and forgotten.",
+      "Whitewashed walls of polished oak encircle the tiny room, the north and south panels are interrupted by an unadorned exit and a curtained archway.  Silvery moonlight brightens the entries and creates a soft nimbus upon the brown rug and dark oak table that rest at the center of the space.  Brightly illuminated glass globes are hung within each corner, their cheery flames casting shadows upon the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20387": "go exit",
+      "20393": "southeast",
+      "20394": "northeast"
+    },
+    "timeto": {
+      "20387": 0.2,
+      "20393": 0.2,
+      "20394": 0.2
+    }
+  }
+}

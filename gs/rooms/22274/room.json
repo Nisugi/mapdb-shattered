@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22274,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Blue and grey shale slabs form a low wall to the south that is riddled with a blanket of green alpine moss, the dark mounds giving the ancient structure a mottled appearance.  Zebra-stripped aspen trees stretch their spindled limbs to the sky, their branches laden with flame-hued leaves that are shaped like spear heads.  Positioned to the northwest to the converging trails, a hunter green geteld with bright white embroidery along its edges sits in a bed of wooly ice blue moss."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22268": "northeast",
+      "22270": "north",
+      "22272": "west",
+      "22275": "go geteld",
+      "22277": "east"
+    },
+    "timeto": {
+      "22268": 0.2,
+      "22270": 0.2,
+      "22272": 0.2,
+      "22275": 0.2,
+      "22277": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      221,
+      598,
+      265,
+      641
+    ],
+    "uid": [
+      8208712
+    ]
+  }
+}

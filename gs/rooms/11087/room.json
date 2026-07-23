@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 11087,
+    "title": [
+      "[Sand Bar]"
+    ],
+    "description": [
+      "Although this section of the cove is deserted except for the occasional seagull, a wide, well-travelled path leads toward the water's edge, where you can see a great deal of activity."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Sea Caves",
+    "wayto": {
+      "11086": "south",
+      "11088": "go path"
+    },
+    "timeto": {
+      "11086": 0.2,
+      "11088": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      4291,
+      1171,
+      4313,
+      1193
+    ],
+    "tags": [
+      "bur-clover root",
+      "creature:krolvin mercenary",
+      "creature:krolvin warrior",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some bur-clover root",
+      "some wingstem root",
+      "strand of seaweed",
+      "wingstem root"
+    ],
+    "uid": [
+      26001
+    ]
+  }
+}

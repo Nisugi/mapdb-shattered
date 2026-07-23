@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 2949,
+    "title": [
+      "[Abbey Chapel Garden]"
+    ],
+    "description": [
+      "A small marble fountain marks the end of the cloistered walk to the east.  Thorny rose bushes clamber over the lowest tier of the fountain, their dark spikes creating traceries around the blurred cream-colored marble."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "2948": "west",
+      "2950": "east"
+    },
+    "timeto": {
+      "2948": 0.2,
+      "2950": 0.2
+    },
+    "tags": [
+      "bright red cranberry",
+      "frostflower",
+      "luckbloom blossom",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sweetfern stalk",
+      "white hook mushroom",
+      "winter rose"
+    ]
+  }
+}

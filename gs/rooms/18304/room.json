@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18304,
+    "title": [
+      "[Saewehna Jungle, Swamp]"
+    ],
+    "description": [
+      "Woody vines hang in the shadows from the nearby trees, looking like slimy locks of hair in the dimness.  Light is at a premium in the depths of night, the faint luminescence from a few toadstools offering what little ambient illumination can be found.  Hindering travel, ankle-deep mud spreads across the ground, the overpowering scent of decay rising from its surface."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, northwest"
+    ],
+    "wayto": {
+      "18301": "southwest",
+      "18305": "northwest",
+      "18306": "south"
+    },
+    "timeto": {
+      "18301": 0.2,
+      "18305": 0.2,
+      "18306": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      485,
+      267,
+      509,
+      291
+    ]
+  }
+}

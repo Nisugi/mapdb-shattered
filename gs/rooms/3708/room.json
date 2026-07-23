@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3708,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "The sound of your own footsteps echoes around you in the silent, cavernous chamber.  The silence is disturbing, and you sense that you are being watched.  Your head is filled with the pounding noise of your own heartbeat."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3707": "east",
+      "3709": "go door"
+    },
+    "timeto": {
+      "3707": 0.2,
+      "3709": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      310,
+      1091,
+      320,
+      1101
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:stone sentinel",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      42033
+    ]
+  }
+}

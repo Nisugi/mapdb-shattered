@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 8303,
+    "title": [
+      "[Lower Trollfang, Hut]"
+    ],
+    "description": [
+      "Tiny chips of obsidian left over from the sharpening of daggers and repair of spears litter the floor of this simple hut.  A worn and tattered blanket is all that covers a small cot in the corner."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8302": "out"
+    },
+    "timeto": {
+      "8302": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      12041
+    ]
+  }
+}

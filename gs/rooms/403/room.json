@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 403,
+    "title": [
+      "[Tykel's Arms, Backroom]"
+    ],
+    "description": [
+      "This is the quiet backroom of the weaponsmith's shop.  Here are stored prized pieces of exquisite armor and weapons, most either ancient heirlooms or crafted by famous armorers from throughout the land."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "402": "go door",
+      "404": "go stair"
+    },
+    "timeto": {
+      "402": 0.2,
+      "404": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      356,
+      350,
+      392,
+      386
+    ],
+    "uid": [
+      2009
+    ]
+  }
+}

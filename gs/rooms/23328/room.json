@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23328,
+    "title": [
+      "[A Small Passageway]"
+    ],
+    "description": [
+      "This is a small room, featureless except for a note tacked to the wall.  Some narrow steps lead down."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "17994": "go panel",
+      "23329": "down"
+    },
+    "timeto": {
+      "17994": 0.2,
+      "23329": 0.2
+    },
+    "image": "rr-rogue_guild-1305438533.png",
+    "image_coords": [
+      195,
+      205,
+      219,
+      227
+    ],
+    "uid": [
+      263044
+    ]
+  }
+}

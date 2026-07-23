@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23947,
+    "title": [
+      "[Crooked Docks, Maelstrom Pier]"
+    ],
+    "description": [
+      "Five crooked piers float haphazardly along the outer edge of the flotilla, a series of ropes and pulleys hanging at the ready to collapse the docking system at a moment's notice for rapid travel.  The uneven decks are comprised of dozens of types of wood, most resembling salvage from ships' hulls, and some ragged bits of cork serve as minimal padding at each docking slip.  A battered sign reads, \"Maelstrom Pier - Slips 1-5,\" and a whirlpool sucking a ship into its depths is carved into it."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west, up"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23946": "west",
+      "23948": "southwest",
+      "23952": "southeast",
+      "23972": "up"
+    },
+    "timeto": {
+      "23946": 0.2,
+      "23948": 0.2,
+      "23952": 0.2,
+      "23972": 0.2
+    },
+    "uid": [
+      7134006
+    ]
+  }
+}

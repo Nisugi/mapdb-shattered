@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20924,
+    "title": [
+      "[Delirium Giftshop, Storage]"
+    ],
+    "description": [
+      "A wide and colorful banner proclaims, \"~Get Your Souvenirs Here~\" from its prominent spot along the back wall.  Toys and various knick-knacks lay scattered across an upholstered bench that is positioned in front of a colorfully decorated mannequin."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20913": "west",
+      "20925": "north"
+    },
+    "timeto": {
+      "20913": 0.2,
+      "20925": 0.2
+    }
+  }
+}

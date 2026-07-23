@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20515,
+    "title": [
+      "[Mist Survivor, Cave]"
+    ],
+    "description": [
+      "Driftwood branches are piled at the mouth of the cave providing little shelter from the stinging saltwater breezes.  Behind an empty firepit, a trail of pale pink seashells leads across the sandy floor to a dark hole at the back of the grotto."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20514": "out"
+    },
+    "timeto": {
+      "20514": 0.2
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21547,
+    "title": [
+      "[Unburied Treasures]"
+    ],
+    "description": [
+      "The salt-bleached floorboards of this wagon groan ominously underfoot, and a stuffed seagull eyes you suspiciously from a prominent perch directly over the driftwood countertop that dominates the space.  Small chests and crates litter the floor, stacked haphazardly atop each other in places, and each containing some manner of bauble or trinket.  The air is humid and dank in this place, combining with the small room to create a stifling ambience."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21545": "out",
+      "21577": "east"
+    },
+    "timeto": {
+      "21545": 0.2,
+      "21577": 0.2
+    }
+  }
+}

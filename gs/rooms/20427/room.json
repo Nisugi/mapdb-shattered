@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20427,
+    "title": [
+      "[The Walrus' Whim]"
+    ],
+    "description": [
+      "Jagged shale rocks jut up from the sandy floor and create an uneven terrain to traverse, which is odd in this small space that is surrounded by thick canvas walls.  Bowls of oil and fire illuminate everything in sight, including the half-desiccated carcass of some forgotten sea creature near the eastern edge of the pavilion.  A large flat-topped boulder blocks the path between the western and southwestern egresses."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20400": "southwest",
+      "20428": "west"
+    },
+    "timeto": {
+      "20400": 0.2,
+      "20428": 0.2
+    }
+  }
+}

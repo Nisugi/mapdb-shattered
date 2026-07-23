@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20132,
+    "title": [
+      "[Alhan'aht River, Cascade Cliff]"
+    ],
+    "description": [
+      "Dense jungle, dark and quiet, spreads out both below and above you, the vast array of ferns, bamboo, palms, and figs but a dot among the other foliage.  Just below, a thick blanket of water cascades into a large pool, creating a delicate roaring sound as the water crashes down.  A variety of blooms surround the pool, providing splashes of vivid color illuminated by the moonlight."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "20131": "go rafts",
+      "20133": "go vines"
+    },
+    "timeto": {
+      "20131": 0.2,
+      "20133": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1201,
+      1241,
+      1220,
+      1259
+    ]
+  }
+}

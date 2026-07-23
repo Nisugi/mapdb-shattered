@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 3666,
+    "title": [
+      "[East Guardtower]"
+    ],
+    "description": [
+      "The guardtower has been built from blocks of rock and mortar, creating a strong barrier against intruders.  The angled roof has been tiled in a bright terra cotta which reflects the moonlight and appears a muted mauve in the night.",
+      "The guardtower has been built from blocks of rock and mortar, creating a strong barrier against intruders.  The angled roof has been tiled in a bright terra cotta which reflects the sunlight and appears almost on fire."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "wayto": {
+      "3665": "west",
+      "12290": "go guardtower"
+    },
+    "timeto": {
+      "3665": 0.2,
+      "12290": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2911,
+      2163,
+      2947,
+      2197
+    ]
+  }
+}

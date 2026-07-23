@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 8126,
+    "title": [
+      "[Dubh Brugh, Cave]"
+    ],
+    "description": [
+      "The hollow may be cold and clammy, but it is also impossible for large beasts to enter.  Nasty snarls from somewhere outside the opening almost make it possible to forget the shivering and the darkness.  Almost, but not quite."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8125": "go opening"
+    },
+    "timeto": {
+      "8125": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1241,
+      643,
+      1251,
+      653
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003026
+    ]
+  }
+}

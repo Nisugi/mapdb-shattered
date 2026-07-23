@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22569,
+    "title": [
+      "[North 'Haven Quay, Catwalk]"
+    ],
+    "description": [
+      "Water-darkened oak and fel have been intentionally scuffed to provide purchase on the perpetually slippery catwalk.  Set side by side along it are a polished oak shop and a glass-paneled oak building, both held up with several support posts of saltstained ironwood.  A wide ramp heads away from the catwalk and its large docking structure."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "1484": "go ramp",
+      "22570": "go shop",
+      "22571": "go building",
+      "22572": "northwest"
+    },
+    "timeto": {
+      "1484": 0.2,
+      "22570": 0.2,
+      "22571": 0.2,
+      "22572": 0.2
+    },
+    "tags": [
+      "handler"
+    ],
+    "uid": [
+      7124101
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 22391,
+    "title": [
+      "[Grand Stable, East Wing]"
+    ],
+    "description": [
+      "Numerous bales of freshly cut golden hay fill a large stall on the northern side of the spacious alley.  Red-handled pitchforks stand upright, spearing the hay bales, while a small green cart stands close by.  Stray stalks of hay weave themselves between the cracks of the dark grey cobblestones that make up the floor.  On the southern side of the wide alley are two stalls, their lower half-doors latched with blued-steel hardware."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22330": "east",
+      "22392": "go east stall",
+      "22393": "go west stall",
+      "22394": "west"
+    },
+    "timeto": {
+      "22330": 0.2,
+      "22392": 0.2,
+      "22393": 0.2,
+      "22394": 0.2
+    },
+    "uid": [
+      8209135
+    ]
+  }
+}

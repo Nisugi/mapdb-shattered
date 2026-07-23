@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 10441,
+    "title": [
+      "[Guardian Keep, Outer Gate]"
+    ],
+    "description": [
+      "Two unlit torches are mounted on either side of the bailey gate leading back out to the city.  A trio of well-traveled paths has been trampled through the grass leading off to the north, west, and east.  Various shoppers can be seen entering the area and heading off down the paths towards shops located throughout the grassy sward.",
+      "The light cast from the two burning torches on either side of the bailey gate illuminates the area.  A trio of well-traveled paths has been trampled through the grass leading off to the north, west, and east.  Unidentifiable persons can be seen entering the area and heading off down the paths towards lighted shops located throughout the grassy sward."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "wayto": {
+      "3520": "go gate",
+      "10442": "north",
+      "10450": "east",
+      "10454": "west"
+    },
+    "timeto": {
+      "3520": 0.2,
+      "10442": 0.2,
+      "10450": 0.2,
+      "10454": 0.2
+    },
+    "tags": [
+      "blaestonberry blossom",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "bunch of wild grapes",
+      "crimson dragonstalk",
+      "flathead mushroom",
+      "handful of mustard seeds",
+      "juicy plum",
+      "large sunflower",
+      "luckbloom blossom",
+      "nettle leaf",
+      "nightbloom blossom",
+      "purple clover blossom",
+      "rose-marrow root",
+      "small rose",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some mistweed",
+      "some sovyn clove",
+      "some wheat grass",
+      "sprig of alyssum",
+      "sprig of ivy",
+      "sunburst blossom",
+      "trollfear mushroom",
+      "vermilion fire lily",
+      "wild chokecherry",
+      "wild orchid",
+      "wild strawberry",
+      "wintergreen leaf"
+    ]
+  }
+}

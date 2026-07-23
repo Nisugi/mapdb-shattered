@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 354,
+    "title": [
+      "[East Row, Spinewood Way]"
+    ],
+    "description": [
+      "A profusion of decorative grasses fills the area between the shops, while to the south, a line of monir trees is visible beyond the rooftops.  Lining the way east and west, fake carved spinewood trees sprout out with stylized vigor from yellow ceramic pots."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "342": "west",
+      "355": "east"
+    },
+    "timeto": {
+      "342": 0.2,
+      "355": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1371,
+      92,
+      1381,
+      102
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      731027
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2883,
+    "title": [
+      "[Northern Slopes, Narrow Chute]"
+    ],
+    "description": [
+      "The wintry winds are unable to invade this narrow chute.  Formed by a fracture in the slope, it slices vertically through the basalt, a deep scar marring the mountain.  To either side, dark rock walls constrict the narrow space available.  An outcropping looms overhead, capping the upper end of the chute."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the Sleeping Lady Mountains",
+    "wayto": {
+      "2881": ";e \n\t\tresolve=Spell['Sigil of Resolve']\n\t\thaste=Spell['Haste']\n\t\tif $go2_ice_mode == :wait || Skills.survival < 50 || percentencumbrance >= 50\n\t\t\techo 'trying not to slip...'; sleep 6\n\t\telsif resolve.known? && resolve.affordable? && !resolve.active?\n\t\t\tresolve.cast\n\t\tend\n\t\tresult = fput 'down'\n\t\tif result =~ /^Rushing heedlessly/\n\t\t\thaste.cast if haste.known? && haste.affordable? && !haste.active?\n\t\t\tfput 'stand'\n\t\t\t$go2_restart = true\n\t\tend\n\t",
+      "2884": ";e \n\t\tresolve=Spell['Sigil of Resolve']\n\t\thaste=Spell['Haste']\n\t\tif $go2_ice_mode == :wait || Skills.survival < 50 || percentencumbrance >= 50\n\t\t\techo 'trying not to slip...'; sleep 6\n\t\telsif resolve.known? && resolve.affordable? && !resolve.active?\n\t\t\tresolve.cast\n\t\tend\n\t\tresult = fput 'climb outcropping'\n\t\tif result =~ /^Rushing heedlessly/\n\t\t\thaste.cast if haste.known? && haste.affordable? && !haste.active?\n\t\t\tfput 'stand'\n\t\t\t$go2_restart = true\n\t\tend\n\t"
+    },
+    "timeto": {
+      "2881": 7.0,
+      "2884": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      1321,
+      229,
+      1331,
+      239
+    ],
+    "tags": [
+      "bolmara lichen",
+      "ironfern root",
+      "no-auto-map",
+      "some wingstem root"
+    ],
+    "uid": [
+      4560047
+    ]
+  }
+}

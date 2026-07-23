@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 17723,
+    "title": [
+      "[Embarkation]"
+    ],
+    "description": [
+      "This small grassy area barely encroaches on the swamp.  A black wrought iron gate stands partially open, supported between two walls over which a thick privet hedge towers from the other side.  The brackish swamp water appears undisturbed as it extends back into the cypress forest, and dragonflies skim the water's surface, looking for a meal in the oppressive humidity.  A long bridge stretches out into the mists to the north."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "unreachable",
+    "wayto": {
+      "10864": "go gate",
+      "17724": "go bridge"
+    },
+    "timeto": {
+      "10864": 0.2,
+      "17724": 0.2
+    }
+  }
+}

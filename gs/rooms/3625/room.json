@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 3625,
+    "title": [
+      "[Aesthetic Aster Table]"
+    ],
+    "description": [
+      "A tall, slender ceramic vase filled with golden asters sits primly in the center of the table.  Carefully starched and folded linen napkins sit squarely in the centers of four matching pewter plates."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20726": "out"
+    },
+    "timeto": {
+      "20726": 0.2
+    },
+    "image": "GSF-Shattered-Nexus-1609037072.png",
+    "image_coords": [
+      23,
+      286,
+      60,
+      324
+    ],
+    "tags": [
+      "nexus room"
+    ]
+  }
+}

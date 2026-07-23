@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 17939,
+    "title": [
+      "[Rogue Guild, Corridor]"
+    ],
+    "description": [
+      "Footsteps echo through the long empty corridor.  The bare floor and faded, water-stained walls do nothing to muffle any sound.  A large carved arch leads to a sitting room, the courtyard visible through the windows beyond."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17938": "go arch",
+      "17943": "south"
+    },
+    "timeto": {
+      "17938": 0.2,
+      "17943": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      709,
+      680,
+      749,
+      718
+    ],
+    "uid": [
+      264021
+    ]
+  }
+}

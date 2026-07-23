@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 8938,
+    "title": [
+      "[Wizard Guild, Balcony]"
+    ],
+    "description": [
+      "Curving gently to the east and west, the arms of the balcony surround the open column of air in the middle of the tower.  From here, the full length of the zorchar rod centering the tower is visible as it stretches up and through the domed quartz ceiling that supports the observatory on the top floor."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8937": "east",
+      "8939": "west",
+      "15911": "go arch"
+    },
+    "timeto": {
+      "8937": 0.2,
+      "8939": 0.2,
+      "15911": 0.2
+    }
+  }
+}

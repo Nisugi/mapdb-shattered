@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22421,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Steam wafts through the air as it takes leave of a blue and purple pavilion to the southeast, the scent of warm bread and hot clove-spiced teas mingling in its ethereal vapors.  Verdant green grasses lean towards the relative warmth of the bustling structure, while the snow retreats to the opposing side of nearby trails.  The sound of jovial voices filters through the air, though the particular conversations are muffled by layers of canvas and fleece."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, south, southwest, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22268": "south",
+      "22270": "southwest",
+      "22419": "east",
+      "22422": "go pavilion",
+      "22423": "northwest",
+      "22428": "northeast"
+    },
+    "timeto": {
+      "22268": 0.2,
+      "22270": 0.2,
+      "22419": 0.2,
+      "22422": 0.2,
+      "22423": 0.2,
+      "22428": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      295,
+      454,
+      338,
+      495
+    ],
+    "uid": [
+      8208714
+    ]
+  }
+}

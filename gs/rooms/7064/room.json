@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7064,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "The dirt walls are damp and pitted with the burrows of small, nocturnal creatures.  A thin, sticky webwork covers the wall to your left, dotted with the corpses of hapless rodents and slugs."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7063": "northeast",
+      "7065": "southwest"
+    },
+    "timeto": {
+      "7063": 0.2,
+      "7065": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      216,
+      953,
+      226,
+      963
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42501
+    ]
+  }
+}

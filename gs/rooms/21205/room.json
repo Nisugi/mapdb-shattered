@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21205,
+    "title": [
+      "[Reim Castle, East Wing]"
+    ],
+    "description": [
+      "The chamber narrows artistically along a gold-covered lattice rug.  A row of narrow skylights shine light upon support beams below, casting shadows in a matching latticework pattern to the rug.  Draped with curtains, a carved gold arch leads deeper into the visitor's wing.  A servants bell hangs from a simple hook on the inside of the arch."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21204": "southwest",
+      "21206": "go arch"
+    },
+    "timeto": {
+      "21204": 0.2,
+      "21206": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      438,
+      274,
+      454,
+      289
+    ]
+  }
+}

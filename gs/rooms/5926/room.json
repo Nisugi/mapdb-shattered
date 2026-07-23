@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 5926,
+    "title": [
+      "[Catacombs, Passageway]"
+    ],
+    "description": [
+      "The ceiling and walls to the east have cracked and crumbled under the weight of the solid ground above.  A makeshift brace lies broken off to the side of the passageway.  An elven corpse lies half buried under a large boulder that fell from the ceiling.  Rotten torches and wooden mallets are scattered among the rocky debris."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "5925": "west",
+      "5927": "east"
+    },
+    "timeto": {
+      "5925": 0.2,
+      "5927": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      317,
+      902,
+      323,
+      913
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14009039
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 18478,
+    "title": [
+      "[Grawood Farmstead, Maze]"
+    ],
+    "description": [
+      "The thick carpeting of corn husks crunch softly underfoot as you make your way through the winding maze.  Flowers have been strewn across the field, littering the ground with patches of color."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "wayto": {
+      "18477": "northeast",
+      "18479": "southeast"
+    },
+    "timeto": {
+      "18477": 0.2,
+      "18479": 0.2
+    }
+  }
+}

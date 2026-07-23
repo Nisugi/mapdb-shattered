@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 417,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "You have reached the intersection of a small path, which heads off to the south and the Merchant's Road, which follows the coast as it winds northwest and ends at the entrance to Wehnimer's Landing to the east."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "219": "go path",
+      "415": "southeast",
+      "418": "northwest",
+      "24649": "go arch"
+    },
+    "timeto": {
+      "219": 0.2,
+      "415": 0.2,
+      "418": 0.2,
+      "24649": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      546,
+      137,
+      556,
+      147
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:kobold",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      9005
+    ]
+  }
+}

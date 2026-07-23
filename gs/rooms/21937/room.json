@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21937,
+    "title": [
+      "[Hinterwilds, Issenflow Banks]"
+    ],
+    "description": [
+      "Fir and tamarack trees near to the edge of the water shake and shiver in the gusting gales coming off of the river.  Near to the water's edge, an woven bark basket lies on its side, half-frozen into the ice.  The basket is great in size and would be extremely cumbersome even if it weren't partially imprisoned in unyielding frost."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21932": "go river",
+      "21965": "northwest",
+      "21967": "northeast"
+    },
+    "timeto": {
+      "21932": 0.2,
+      "21965": 0.2,
+      "21967": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      961,
+      1221,
+      976,
+      1236
+    ],
+    "tags": [
+      "arctic moss",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503112
+    ]
+  }
+}

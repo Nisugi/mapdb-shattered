@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 8436,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "You stand at the base of a harsh, craggy mountain.  The few trees in sight are greyish-green, their leaves sparse.  The ground here is rocky and uneven, the footing dangerous to the unwary."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8435": "east",
+      "8437": "north",
+      "8442": "southwest"
+    },
+    "timeto": {
+      "8435": 0.2,
+      "8437": 0.2,
+      "8442": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      687,
+      881,
+      697,
+      891
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:grey orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some alder bark",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16051
+    ]
+  }
+}

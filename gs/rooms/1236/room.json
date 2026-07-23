@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 1236,
+    "title": [
+      "[Vipershroud, Brackish Stream]"
+    ],
+    "description": [
+      "A dark, brackish, slow-moving stream emerges from under some thick, dangerous-looking brambles and meanders off to the northeast.  Several stones, strategically placed, allow dry passage across the stream to the heavily shaded, moss-choked path running northwest and southwest.  Swarming insects, spawned from the standing pools, add a buzzing, biting layer of black fog to the already misty atmosphere."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Vipershroud",
+    "wayto": {
+      "1235": "southwest",
+      "1237": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'go stream'; waitrt?",
+      "9621": "northwest"
+    },
+    "timeto": {
+      "1235": 0.2,
+      "1237": 10.0,
+      "9621": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      154,
+      649,
+      164,
+      659
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue water lily",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bur-clover root",
+      "creature:dark panther",
+      "creature:tree viper",
+      "murdroot",
+      "some aloeas stem",
+      "some bur-clover root",
+      "some reeds",
+      "stalk of cattail",
+      "strand of seaweed",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "white water lily",
+      "wild gooseberry",
+      "wingstem root",
+      "yellow water lily"
+    ],
+    "uid": [
+      2190019
+    ]
+  }
+}

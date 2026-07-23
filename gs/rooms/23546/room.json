@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 23546,
+    "title": [
+      "[Armaments of the Destroyer]"
+    ],
+    "description": [
+      "Cold radiates from the stone floor, leaving the air of the keep damp and uninviting.  Spiraling stairs hug the outer wall, offering passage to the floor above, while a pair of heavy wooden double doors provides egress to the street beyond.  Several armor stands are arranged along the curve of the room, faded pennants and tapestries hanging above them and fluttering in an unfelt breeze."
+    ],
+    "paths": [
+      "Obvious exits: none",
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22830": "go wooden doors",
+      "23547": "go spiraling stairs"
+    },
+    "timeto": {
+      "22830": 0.2,
+      "23547": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084721
+    ]
+  }
+}

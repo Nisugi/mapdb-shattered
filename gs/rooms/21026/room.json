@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21026,
+    "title": [
+      "[The Keep Rooftop, Southeast]"
+    ],
+    "description": [
+      "Key-shaped openings in the parapet allow a clear, protected view of the lands to the southeast.  The fortress' polished basalt ramparts are clearly visible below, the sentries patrolling them looking small from this great height.  A small stack of boulders sits in the corner, ready for use."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21021": "north",
+      "21024": "northwest",
+      "21025": "west"
+    },
+    "timeto": {
+      "21021": 0.2,
+      "21024": 0.2,
+      "21025": 0.2
+    }
+  }
+}

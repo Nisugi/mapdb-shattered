@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 1289,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "Chest high ferns sway slowly as you pass along this stretch of shadowed roadway.  Tall fir trees stand like great red pillars against the deep blue sky and provide the cooling shade necessary for the ferns to thrive."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1288": "northwest",
+      "1290": "south"
+    },
+    "timeto": {
+      "1288": 0.2,
+      "1290": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1033,
+      571,
+      1043,
+      581
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16023
+    ]
+  }
+}

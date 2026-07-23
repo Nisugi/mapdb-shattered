@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7308,
+    "title": [
+      "[Graveyard, Burial Mound]"
+    ],
+    "description": [
+      "This is the burial chamber of a great warrior-king.  There are empty chests made of precious woods, now mildewed and rotten with fittings of beaten gold and silver.  Rusted weapons are scattered about.  A wooden coffin, carved in the shape of a proud warship with a dragon prow, lies at the far side of the circular room."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7307": "west",
+      "7309": "southeast"
+    },
+    "timeto": {
+      "7307": 0.2,
+      "7309": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      724,
+      332,
+      734,
+      342
+    ],
+    "tags": [
+      "cave moss",
+      "creature:tomb wight",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18031
+    ]
+  }
+}

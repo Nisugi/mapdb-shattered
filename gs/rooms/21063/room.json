@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21063,
+    "title": [
+      "[Reim Settlement, Chain]"
+    ],
+    "description": [
+      "Dense clouds obscure the view below.  Further up in the distance, at the end of the iron fetters, a floating island appears, its landscape reminiscent of a mountain peak with a castle nestled on a high cliff.  The massive chains continue their climb upward on an interlocking path of chaos."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21064": "climb chains"
+    },
+    "timeto": {
+      "21064": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      636,
+      967,
+      650,
+      979
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22755,
+    "title": [
+      "[Evermore Hollow, Nature's Glade]"
+    ],
+    "description": [
+      "Framed by the shelter of viridian hedges, a well-trodden cobblestone pathway is interrupted by the sprawling presence of a cushioned blue-green lawn that spreads outward in a perfect circle.  Silver-white sheets hide the backs of the shops and houses that abut the space to create a buffer between the noise of the inner ring, though the expanse is interrupted briefly by an arching arbor.  Fragrant lilac trees dapple the space, their ornamental canopies carefully sculpted and laden with lacelike flowers."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22749": "go pathway",
+      "22751": "go arbor",
+      "22761": "northeast",
+      "22769": "southwest",
+      "22798": "go lilac tunnel"
+    },
+    "timeto": {
+      "22749": 0.2,
+      "22751": 0.2,
+      "22761": 0.2,
+      "22769": 0.2,
+      "22798": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      421,
+      436,
+      444,
+      457
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083008
+    ]
+  }
+}

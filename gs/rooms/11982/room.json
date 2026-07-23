@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11982,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "Rocks as sharp as fangs break through the surface of the earth as the trail climbs toward a low line of foothills to the north.  The path to the southwest leads into a deeper portion of the woods."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11981": "southwest",
+      "11983": "northeast"
+    },
+    "timeto": {
+      "11981": 0.2,
+      "11983": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      249,
+      411,
+      259,
+      421
+    ],
+    "tags": [
+      "some angelica root"
+    ],
+    "uid": [
+      17002308
+    ]
+  }
+}

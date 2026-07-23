@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 13344,
+    "title": [
+      "[Ta'Illistim, Sylvar Pointe]"
+    ],
+    "description": [
+      "A small stone birdbath resides in the center of the clearing, its statuary carved in the fanciful image of a playful drake swooping down into the water contained within its bowl.  Fat yellow bumblebees whir about the nearby butterfly bushes and deep red verbena.",
+      "Several lanterns hung from the boughs of a nearby tree cast dim light across the clearing.  A small stone birdbath resides in the center of the grass, its statuary carved in the fanciful image of a playful drake swooping down into the water contained within its bowl.  The chirping of crickets and quiet croaking of frogs is all that disturbs the peaceful night air."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13343": "southwest",
+      "13345": "east"
+    },
+    "timeto": {
+      "13343": 0.2,
+      "13345": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1342,
+      85,
+      1365,
+      107
+    ],
+    "tags": [
+      "large sunflower",
+      "small anemone",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some haphip root",
+      "some sovyn clove",
+      "sprig of foxglove",
+      "stalk of monkeyflower",
+      "stargazer lily"
+    ],
+    "uid": [
+      13100067
+    ]
+  }
+}

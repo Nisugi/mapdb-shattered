@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20765,
+    "title": [
+      "[Cultivated Couturier, Salon]"
+    ],
+    "description": [
+      "Separated from the main room of the tent by a curtain of glaes-beaded strands, this small nook is filled with bolts of cloth and baskets of thread.  Various patterns, needles, and scissors cover the surface of a large worktable.  Several small benches are placed about a thick wool carpet covering the ground."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20764": "go curtain"
+    },
+    "timeto": {
+      "20764": 0.2
+    }
+  }
+}

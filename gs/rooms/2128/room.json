@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 2128,
+    "title": [
+      "[Lava Flows, Sinkholes]"
+    ],
+    "description": [
+      "Streams of molten lava from the southern ridgeline vanish into sinkholes here, the liquid stone returning to subterranean realms through holes burned in the older basalt.  With molten lava vanishing almost underfoot the ground here is uncomfortable to even walk on, and the heated air feels like an oven."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2127": "east",
+      "2129": "west"
+    },
+    "timeto": {
+      "2127": 0.2,
+      "2129": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1077,
+      596,
+      1087,
+      606
+    ],
+    "tags": [
+      "blue poppy",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050011
+    ]
+  }
+}

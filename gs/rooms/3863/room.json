@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 3863,
+    "title": [
+      "[North Shore, Beach]"
+    ],
+    "description": [
+      "Sparkling blue white-capped waves roll inward, breaking onto the beach.  Broken bits of seashells and dried seaweed are intermingled with the sand.  White-winged gulls float lazily overhead, riding the crisp offshore breeze.",
+      "Dark white-capped waves roll inward, breaking onto the beach.  Broken bits of seashells and dried seaweed are intermingled with the sand.  A few seabirds float lazily overhead even in the night, riding the crisp offshore breeze."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "3862": "south",
+      "20859": "northeast"
+    },
+    "timeto": {
+      "3862": 0.2,
+      "20859": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      414,
+      733,
+      431,
+      751
+    ],
+    "tags": [
+      "kylan berry",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "white clover blossom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      700302
+    ]
+  }
+}

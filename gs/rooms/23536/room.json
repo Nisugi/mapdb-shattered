@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23536,
+    "title": [
+      "[The Witching House, Undercroft]"
+    ],
+    "description": [
+      "Beyond the shelter of the black marble arch, a long corridor of stone blocks forms a passage that leads into utter darkness to the far west.  All sounds are muted, though the sounds of steps reverberate in a disconcerting, cyclical echo."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "23128": "go black arch",
+      "23538": "west"
+    },
+    "timeto": {
+      "23128": 0.2,
+      "23538": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084608
+    ]
+  }
+}

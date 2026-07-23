@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 7707,
+    "title": [
+      "[Caverns, Tunnel]"
+    ],
+    "description": [
+      "A cramped, narrow tunnel leads to the west, a faint scent of musty stone and stale air wafting from within.  A few scattered shards of bone lie half-buried in the dirt still heaped at the foot of the roughly cut walls."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7706": "go tunnel",
+      "7708": "go wall",
+      "7712": "west"
+    },
+    "timeto": {
+      "7706": 0.2,
+      "7708": 0.2,
+      "7712": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      380,
+      1335,
+      390,
+      1345
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:lesser shade",
+      "creature:pale crab",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2163602
+    ]
+  }
+}

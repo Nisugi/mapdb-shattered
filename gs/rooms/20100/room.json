@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20100,
+    "title": [
+      "[Forbidden Hills, Rainforest]"
+    ],
+    "description": [
+      "Here at the edge of the river, the ground is soft and mushy, and a thin blanket of freshly fallen leaves covers many other layers of dead foliage in varying stages of decay.  Ideal for insects, the moist surface is teeming with life.  Ants scurry back and forth, and all sorts of worms wriggle about, digging holes throughout the damp ground."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20099": "west"
+    },
+    "timeto": {
+      "20099": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1279,
+      1839,
+      1300,
+      1859
+    ]
+  }
+}

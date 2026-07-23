@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 22074,
+    "title": [
+      "[Fjallarhaart, Ruins]"
+    ],
+    "description": [
+      "Larger by far than the surrounding structures, the village's great hall has a yawning entrance flanked by toppled statues that are defaced to the point of unrecognizability.  The rankness of decaying meat wafts like fetid breath from the mouth of the longhouse, cloying in its rancid sweetness.  Even the shreds of mist whispering over the ground seem to avoid the place."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22072": "south",
+      "22075": "go longhouse",
+      "22076": "north"
+    },
+    "timeto": {
+      "22072": 0.2,
+      "22075": 0.2,
+      "22076": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      201,
+      760,
+      216,
+      774
+    ],
+    "tags": [
+      "angelica root",
+      "arctic brambles",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bright red cranberry",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "luckbloom blossom",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "sassafras leaf",
+      "soft white mushroom",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "withered black mushroom",
+      "wyrmwood bark",
+      "yew twig"
+    ],
+    "uid": [
+      7503324
+    ]
+  }
+}

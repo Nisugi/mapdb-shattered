@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 13062,
+    "title": [
+      "[Thistleberry's Hut, Consignment]"
+    ],
+    "description": [
+      "Unrecognizable aromas hang in the air, although fainter than in the front of the shop.  A scuffed manifest lies attached to a short counter by a tarnished metal ring.  Cupboards line the back wall, their doors marred by dents and random scorch marks."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "12469": "out",
+      "13063": "east"
+    },
+    "timeto": {
+      "12469": 0.2,
+      "13063": 0.2
+    },
+    "tags": [
+      "consignment"
+    ],
+    "uid": [
+      160007
+    ]
+  }
+}

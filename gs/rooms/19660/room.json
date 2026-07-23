@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 19660,
+    "title": [
+      "[Swirling Nexus, Transport Hub]"
+    ],
+    "description": [
+      "Warm wind rushes through the area in a constant cyclone, carrying with it the floral scents of each corner of Elanthia, all blending with the smell of ozone.  Eight gently pointed alcoves, spaced like the points of a star, spread out from this center room, each one painted a different hue.  A large black directional sign takes up residence in the center of the white marble floor, its bold white writing standing out against the dark background."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest, down"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19661": "south",
+      "19662": "southwest",
+      "19663": "west",
+      "19664": "northwest",
+      "19665": "north",
+      "19666": "northeast",
+      "19667": "east",
+      "19668": "southeast",
+      "21836": "down"
+    },
+    "timeto": {
+      "19661": 0.2,
+      "19662": 0.2,
+      "19663": 0.2,
+      "19664": 0.2,
+      "19665": 0.2,
+      "19666": 0.2,
+      "19667": 0.2,
+      "19668": 0.2,
+      "21836": 0.2
+    }
+  }
+}

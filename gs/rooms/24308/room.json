@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24308,
+    "title": [
+      "[Kresh Warrens, Egg Vault]"
+    ],
+    "description": [
+      "Rippled stone around the southwest tunnel mouth gives way to the organic folds and striations of a natural cavern.  Shallow, meandering pools stretch further into the vault, churned silt clouding the blue-green water nearest their elevated edges.  Tendrils of warm mist rise from the water's surface and fill the air with a complex melange of odorous fumes.  Rosy eggs, fogged over by the heat, spill from cavities and clefts in the walls and gather in the pools, cohering in gently undulating mats."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24240": "southwest",
+      "24307": "southeast"
+    },
+    "timeto": {
+      "24240": 0.2,
+      "24307": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1244,
+      65,
+      1275,
+      91
+    ],
+    "uid": [
+      13041129
+    ]
+  }
+}

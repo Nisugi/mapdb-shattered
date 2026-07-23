@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3755,
+    "title": [
+      "[Thanatoph, Eastern Slope]"
+    ],
+    "description": [
+      "The path trudging around the slopes ends abruptly, only to be picked up again on the other side of a large hole.  You have to scramble around the hole to continue on your way.  Looking into the breach you realize that the mountain simply gave way, tired of carrying the path on its shoulders."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3754": "down",
+      "3756": "northwest"
+    },
+    "timeto": {
+      "3754": 0.2,
+      "3756": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      511,
+      884,
+      521,
+      894
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:mountain lion",
+      "creature:red bear",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291042
+    ]
+  }
+}

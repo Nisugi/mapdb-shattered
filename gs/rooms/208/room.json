@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 208,
+    "title": [
+      "[Ta'Illistim, BriarStone Court]"
+    ],
+    "description": [
+      "Ringed by stone buildings, the view afforded is one of the bustling heart of Ta'Illistim.  The center of the court is a bustle of activity, as throngs of citizenry and travellers pass through the western center of the city on their way to various destinations."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "7": "southeast",
+      "8": "east",
+      "155": "northeast",
+      "156": "northwest",
+      "157": "southwest",
+      "196": "south",
+      "207": "north",
+      "638": "west"
+    },
+    "timeto": {
+      "7": 0.2,
+      "8": 0.2,
+      "155": 0.2,
+      "156": 0.2,
+      "157": 0.2,
+      "196": 0.2,
+      "207": 0.2,
+      "638": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      470,
+      392,
+      517,
+      438
+    ],
+    "tags": [
+      "trash"
+    ],
+    "uid": [
+      13101016
+    ]
+  }
+}

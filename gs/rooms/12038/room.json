@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 12038,
+    "title": [
+      "[Basilica Platform, Second Level]"
+    ],
+    "description": [
+      "The irregular shadows of night darkened ruins spread out to the east of the pyramid.  Wide stone steps lead down to the streets below.",
+      "A gleam of water can be seen to the north where a wide, muddy river running from the east spreads into a shallow lake.  Wide stone steps lead down to the platform below."
+    ],
+    "paths": [
+      "Obvious paths: south, west, down"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12034": "down",
+      "12037": "south",
+      "12039": "west"
+    },
+    "timeto": {
+      "12034": 0.2,
+      "12037": 0.2,
+      "12039": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      779,
+      461,
+      787,
+      469
+    ],
+    "uid": [
+      17004162
+    ]
+  }
+}

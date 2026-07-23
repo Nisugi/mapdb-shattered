@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23896,
+    "title": [
+      "[Moonsedge Castle, Gardens]"
+    ],
+    "description": [
+      "The shadow of a lone yew tree stretches long and dark over the resplendence of the overrun garden's flowers, its boughs still white with trapped snowfall.  Old and wide-bodied, the tree has an immense trunk that is thick and ungainly, gnarled from long years of growth.  A thin path proceeds underneath the conifer's drooping, scratching branches, winding northeastward."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23893": "south",
+      "23897": "northeast"
+    },
+    "timeto": {
+      "23893": 0.2,
+      "23897": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      683,
+      466,
+      705,
+      489
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577115
+    ]
+  }
+}

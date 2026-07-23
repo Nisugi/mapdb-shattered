@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23497,
+    "title": [
+      "[The Four Humours, Office]"
+    ],
+    "description": [
+      "A barnacle-covered tapestry stretches across the back wall of this cramped office, partially covering the polished wooden wall underneath.  A wide claw-footed desk takes up most of the space, while an elaborately embroidered rug spreads across the floor.  The subtle scent of medicinal herbs wars with the sharp, metallic tang of blood in the still air."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "23049": "out"
+    },
+    "timeto": {
+      "23049": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084082
+    ]
+  }
+}

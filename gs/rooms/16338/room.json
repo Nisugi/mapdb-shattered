@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 16338,
+    "title": [
+      "[Firefly Villa, Merchant Lounge]"
+    ],
+    "description": [
+      "Stained glass windows, each decorated with wild tropical blooms, casts a myriad of rainbow hues upon the lush white carpeting that blankets the room.  Sconces upon the walls house tiny copper-sided lanterns, their faces depicting the cut-out images of fireflies, damselflies, and dragonflies.  Scattered in an informal pattern about the room are soft divans, plump couches, and robust armchairs.  A carved double-wide archway leads into the hallway beyond.",
+      "Stained glass windows, each decorated with wild tropical blooms, seem dark and faded.  Sconces upon the walls house tiny copper-sided lanterns, their faces depicting the cut-out images of fireflies, damselflies, and dragonflies that cast a warm glow upon the plush white carpeting that blankets the room.  Scattered in an informal pattern about the room are soft divans, plump couches, and robust armchairs.  A carved double-wide archway leads into the hallway beyond."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "wayto": {
+      "12331": "go archway",
+      "16339": "north"
+    },
+    "timeto": {
+      "12331": 0.2,
+      "16339": 0.2
+    }
+  }
+}

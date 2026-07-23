@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19520,
+    "title": [
+      "[Feymist Cemetery, Thicket]"
+    ],
+    "description": [
+      "Heavy clumps of grass and bramble surround the area.  The remains of several gorcrows are tangled in a nearby shrub, their fate caused by whatever tempted them in the foliage."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19510": "southwest",
+      "19516": "northeast"
+    },
+    "timeto": {
+      "19510": 0.2,
+      "19516": 0.2
+    }
+  }
+}

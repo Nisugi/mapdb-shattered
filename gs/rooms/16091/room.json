@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 16091,
+    "title": [
+      "[Turpin's Merchant Supplies]"
+    ],
+    "description": [
+      "Pots of paint, their lips smeared with a startling array of colors, are lined up on a bench.  Stacked against the wall are planks of various types of wood in a number of different sizes.  Ceramic tiles of the purest white, the deepest blue, and the brightest green are stacked in wooden crates against the wall."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "wayto": {
+      "16090": "east",
+      "16095": "north"
+    },
+    "timeto": {
+      "16090": 0.2,
+      "16095": 0.2
+    }
+  }
+}

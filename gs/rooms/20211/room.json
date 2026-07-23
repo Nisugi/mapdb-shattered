@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20211,
+    "title": [
+      "[Alhan'naht River, South Wilds]"
+    ],
+    "description": [
+      "Choked with broken pieces from the floating meadows of the north, the river narrows perceptively to the south and becomes clogged with thick grasses.  Large posts flank a narrow dock that sticks out into the wider parts of the river and allows easy passage to drier lands."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20210": "push n",
+      "20212": "go dock",
+      "20217": "push s"
+    },
+    "timeto": {
+      "20210": 5,
+      "20212": 0.2,
+      "20217": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1579,
+      2800,
+      1600,
+      2820
+    ]
+  }
+}

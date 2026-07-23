@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24515,
+    "title": [
+      "[Raining Caves, Rickety Bridge]"
+    ],
+    "description": [
+      "With even the most careful of steps, the bridge sways back and forth in a precarious manner, creaking and groaning as if it could surrender to its shoddy condition at any moment.  Worn smooth after excessive use, the ropes used for handholds bear an unfortunate side effect of the excessive humidity:  a chalky, dark green mold.  Splintered sections of wood detach from the structure's main slats with a distressing crack, similar to that of a bone breaking."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24504": "go south ledge",
+      "24516": "go east ledge"
+    },
+    "timeto": {
+      "24504": 0.2,
+      "24516": 0.2
+    },
+    "uid": [
+      13150108
+    ]
+  }
+}

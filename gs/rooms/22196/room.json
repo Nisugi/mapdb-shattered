@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22196,
+    "title": [
+      "[Widow's Beach, Atoll Path]"
+    ],
+    "description": [
+      "White sand with a smattering of darker pebbles tangles its way into the rock bridge as it ends.  A single palm tree stands tall against the challenges of life and nature.  The path twists closer toward a large atoll."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22190": "southwest",
+      "22191": "northwest"
+    },
+    "timeto": {
+      "22190": 0.2,
+      "22191": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      340,
+      586,
+      369,
+      614
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138009
+    ]
+  }
+}

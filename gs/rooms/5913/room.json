@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 5913,
+    "title": [
+      "[Catacombs, Tunnels]"
+    ],
+    "description": [
+      "An ungodly funk permeates throughout this chamber, and the reason for the stench rests along the southern wall.  Slumped in the corner rests the decaying corpse of a fallen warrior.  In his hands, he still clutches his instruments of warfare.  Pity, for they obviously did very little to fend off whatever may have killed him."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "5912": "go door",
+      "5914": "east"
+    },
+    "timeto": {
+      "5912": 0.2,
+      "5914": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      355,
+      742,
+      362,
+      751
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14009005
+    ]
+  }
+}

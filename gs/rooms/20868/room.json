@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20868,
+    "title": [
+      "[North Shore, Bluffs]"
+    ],
+    "description": [
+      "The cliffs overlooking the beach are formed from rainbow colored clay.  Bright colored streaks of pink, red, and blue can be spotted running down the face of the cliff.  Along the edge of the bluff, a few boulders provide places for sitting and watching the surf below."
+    ],
+    "paths": [
+      "Obvious paths: south, west, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20865": "west",
+      "20869": "down",
+      "20872": "south"
+    },
+    "timeto": {
+      "20865": 0.2,
+      "20869": 0.2,
+      "20872": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      592,
+      733,
+      611,
+      751
+    ],
+    "uid": [
+      700311
+    ]
+  }
+}

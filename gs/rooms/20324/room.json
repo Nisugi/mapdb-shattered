@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20324,
+    "title": [
+      "[Caligos Isle, Hollow Ridge]"
+    ],
+    "description": [
+      "Darkened sea caves rise like crookedly bent fingers from the gleaming waters that surround a wide expanse of mottled phosphorus rock.  Sections of the geographical lacework brood overhead, the arcing stippled curvatures touched with sheer sunlight in their circular hollows.  Opaque silver-grey fog clings in heavy bands about the ridge, slowly drifting outward to the rippling ocean.",
+      "Darkened sea caves rise like crookedly bent fingers from the gleaming waters that surround a wide expanse of mottled phosphorus rock.  Sections of the geographical lacework brood overhead, the arcing stippled curvatures touched with sheer moonbeams in their circular hollows.  Opaque silver-grey fog clings in heavy bands about the ridge, slowly drifting outward to the rippling ocean."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20321": "north",
+      "20325": "go caves",
+      "20327": "go wagon",
+      "20328": "go hut",
+      "20329": "southeast"
+    },
+    "timeto": {
+      "20321": 0.2,
+      "20325": 0.2,
+      "20327": 0.2,
+      "20328": 0.2,
+      "20329": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      181,
+      505,
+      194,
+      517
+    ]
+  }
+}

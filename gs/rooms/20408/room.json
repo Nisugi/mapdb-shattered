@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20408,
+    "title": [
+      "[Caligos Isle, Cliff Trail]"
+    ],
+    "description": [
+      "A stagnant pool sits beneath a rocky overhang covered in a sickly orange-green slime.  The accumulated moisture oozes down the slime formation, leaving miscolored droplets beneath it.  A collection of unoccupied snail shells litter the pathway, crunching underfoot as any pass by.",
+      "A stagnant pool sits beneath a rocky overhang covered in a sickly orange-green slime.  The accumulated moisture oozes down the slime formation, leaving miscolored droplets underfoot.  The occasional unseen figures journeying in the darkness cause a strange crunching sound as they pass."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20405": "east",
+      "20409": "go wagon",
+      "20410": "west"
+    },
+    "timeto": {
+      "20405": 0.2,
+      "20409": 0.2,
+      "20410": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      242,
+      293,
+      253,
+      305
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 4571,
+    "title": [
+      "[Griffin's Keen, Valley of Peace]"
+    ],
+    "description": [
+      "A worn track threads through piles of broken rock and snow-covered scree.  More suited to mountain rolton than the upright races, it winds up and around toward the north face of the mountainside."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4570": "up",
+      "4572": "down"
+    },
+    "timeto": {
+      "4570": 0.2,
+      "4572": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      610,
+      300,
+      620,
+      310
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302145
+    ]
+  }
+}

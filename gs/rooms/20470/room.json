@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20470,
+    "title": [
+      "[Caligos Isle, Upper Berm]"
+    ],
+    "description": [
+      "Long and sloping, the berm running along the basalt cliffs shows some signs of digging, more remote from the more popular and softer sand of the lower beach.  Small white-bodied terns with frilled black head caps skitter here and there, searching for their next meal."
+    ],
+    "paths": [
+      "Obvious paths: southeast, up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20469": "southeast",
+      "20471": "up"
+    },
+    "timeto": {
+      "20469": 0.2,
+      "20471": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      543,
+      383,
+      558,
+      396
+    ]
+  }
+}

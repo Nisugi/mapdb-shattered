@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 17949,
+    "title": [
+      "[Rogue Guild, Ballroom]"
+    ],
+    "description": [
+      "The marble floors of the former ballroom are covered with training mats.  Heavy velvet curtains and shuttered windows exclude any light from the outside, but the tinkling glass chandelier provides ample light for the members to work at their tasks."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17948": "east",
+      "17950": "climb stairs"
+    },
+    "timeto": {
+      "17948": 0.2,
+      "17950": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      851,
+      331,
+      891,
+      369
+    ],
+    "tags": [
+      "rogue guild dirt",
+      "rogue guild mannequin",
+      "rogue guild mannequins"
+    ],
+    "uid": [
+      264013
+    ]
+  }
+}

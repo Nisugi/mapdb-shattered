@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20461,
+    "title": [
+      "[Caligos Isle, Sea Cave Mouth]"
+    ],
+    "description": [
+      "Once at sea level, now only entrenched at high tide, the wide mouth of a shallow cave is an open, jagged, teeth-like formation of broken basalt.  Black sand, a combination of the rock particles and ancient lava formations shattered when it reached the cooler sea, is deposited from one end to the other of this narrow beach.  Neither the moonlight nor a pair of larger flickering torches pierce beyond the dark opening, and a tumble of boulders prevents further access."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20460": "southeast",
+      "20462": "northwest"
+    },
+    "timeto": {
+      "20460": 0.2,
+      "20462": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      545,
+      536,
+      557,
+      547
+    ]
+  }
+}

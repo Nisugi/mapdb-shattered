@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21118,
+    "title": [
+      "[Reim Settlement, Guard Camp]"
+    ],
+    "description": [
+      "Immense grey pavilions dominate the area, many collapsed and exposed to flame and sword.  Racks of mechanical crossbows sit untouched between the structures, their once polished surfaces now left in a rusty disarray.  The shredded flaps of one building expose swiftly moving shadows, the faint sound of moaning fading in and out of existence."
+    ],
+    "paths": [
+      "Obvious paths: west, out"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21117": "west",
+      "21119": "out"
+    },
+    "timeto": {
+      "21117": 0.2,
+      "21119": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      308,
+      934,
+      322,
+      948
+    ]
+  }
+}

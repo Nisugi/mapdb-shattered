@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 10133,
+    "title": [
+      "[Fethayl Bog, Fallen Tree]"
+    ],
+    "description": [
+      "An enormous tree lays across the path, crushed vegetation splayed out beneath the trunk.  Jagged splinters protrude through thick crusts of mud and moss, and the pale roots of a sapling form a knotted mesh over the stump.  The bark is covered in shelf fungus and mushrooms while darkened areas show where the wood has long since rotted away.  To the northwest, a lake of thick, roiling mud inhibits passage."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Fethayl Bog",
+    "wayto": {
+      "10130": ";e move 'go mud'; waitrt?",
+      "10134": "east",
+      "10135": "southwest"
+    },
+    "timeto": {
+      "10130": 5.0,
+      "10134": 0.2,
+      "10135": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1161,
+      229,
+      1171,
+      239
+    ],
+    "tags": [
+      "bolmara lichen",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "some bolmara lichen",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      13038006
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12672,
+    "title": [
+      "[Teras Isle, Underwater]"
+    ],
+    "description": [
+      "A deafening roar engulfs the area as the water continues to jet through the trench, but has little effect on the aquatic life that moves along and against the current here.  Jagged rocks and vividly colored corals stick out sharply from the stone walls, adding yet another element of danger to the treacherous path."
+    ],
+    "wayto": {
+      "12662": ";e Room[12677].wayto['12662'].call",
+      "12677": ";e Room[12662].wayto['12677'].call",
+      "22465": ";e Room[12662].wayto['22465'].call"
+    },
+    "timeto": {
+      "12662": 0.2,
+      "12677": 0.2,
+      "22465": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      1214,
+      1028,
+      1234,
+      1048
+    ],
+    "uid": [
+      3031019
+    ]
+  }
+}

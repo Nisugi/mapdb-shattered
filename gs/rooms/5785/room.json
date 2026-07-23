@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 5785,
+    "title": [
+      "[Zaerthu Tunnels, Stream]"
+    ],
+    "description": [
+      "The cavern floor slopes down to a sluggish subterranean stream.  Scintillant insects dance above the water's surface, their reflections dim as if the surface of the water were coated with oil.  The stream's bank looks wide enough to follow north, but a rockfall chokes off the southern passage along the water."
+    ],
+    "paths": [
+      "Obvious exits: north, northwest"
+    ],
+    "location": "the Zaerthu Tunnels",
+    "wayto": {
+      "5784": "northwest",
+      "5786": "north"
+    },
+    "timeto": {
+      "5784": 0.2,
+      "5786": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      401,
+      891,
+      411,
+      901
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "murdroot",
+      "soft white mushroom",
+      "some talneo root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13009037
+    ]
+  }
+}

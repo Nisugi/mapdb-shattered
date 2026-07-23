@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24245,
+    "title": [
+      "[Seething Crescent, Recess]"
+    ],
+    "description": [
+      "The branching tunnelway slims into a narrow recess, walls pressing in on both sides.  Heat from nearby vents and the closeness of the space conspire to magnify the odor of old rot rising from a corpse propped up against the wall of the chamber.  Mushrooms sprout from the figure's drooping flesh, the decay of which has been accelerated by the hot dampness of the nook.  The fungi make it impossible to discern the deceased individual's features, or even its gender."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24242": "southwest",
+      "24246": "east"
+    },
+    "timeto": {
+      "24242": 0.2,
+      "24246": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      685,
+      421,
+      712,
+      451
+    ],
+    "uid": [
+      13041227
+    ]
+  }
+}

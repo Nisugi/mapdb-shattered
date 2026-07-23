@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22979,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "The languid river flows between steep banks, its steel grey waters offering no reflection of the skies overhead.  A dented helm has been discarded in the mud along the shore and nearby a hatchet is sunk into a fallen timber.  Smoke can be seen in the distance drifting upwards in random patterns."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "wayto": {
+      "22978": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?",
+      "22980": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22978": 0.2,
+      "22980": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1330,
+      838,
+      1352,
+      859
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083410
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 18283,
+    "title": [
+      "[Saewehna Jungle, Overlook]"
+    ],
+    "description": [
+      "Tangy ocean breezes whip across the stubby grasses dotting the near-barren overlook.  Small pinpoints of light pierce the eddying mist from above, the starlight dancing briefly in the ocean waves.  At the base of the overlook dark shapes interspersed with glints of light can be seen on the water.  Dense and uninviting, the pitch black jungle looms to the east in a stark contrast to the airy coastal cliffs continuing southward."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "wayto": {
+      "18282": "east",
+      "18284": "south"
+    },
+    "timeto": {
+      "18282": 0.2,
+      "18284": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      105,
+      77,
+      129,
+      101
+    ]
+  }
+}

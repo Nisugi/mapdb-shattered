@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 7660,
+    "title": [
+      "[Sea Cave, Flat Area]"
+    ],
+    "description": [
+      "The floor of this low, dry chamber is spotted with holes; some of them shallow indentations a stride across and some deep fissures blacker than night.  One of the largest holes descends into a narrow passage."
+    ],
+    "paths": [
+      "Obvious exits: southeast, down"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7659": "southeast",
+      "7661": "down"
+    },
+    "timeto": {
+      "7659": 0.2,
+      "7661": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      808,
+      307,
+      818,
+      317
+    ],
+    "tags": [
+      "creature:shelfae chieftain",
+      "creature:shelfae soldier",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      84416
+    ]
+  }
+}

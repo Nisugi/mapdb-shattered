@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 16379,
+    "title": [
+      "[Jadall's Magic Shoppe]",
+      "[Jadall's General Store]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  An oversized sea chest sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "16371": "east"
+    },
+    "timeto": {
+      "16371": 0.2
+    }
+  }
+}

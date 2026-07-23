@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7807,
+    "title": [
+      "[Cave, Rat Room]"
+    ],
+    "description": [
+      "The quiet scurrying of tiny feet and the hushed peeps that fill the air tell you that you've stumbled into a lair of small rats.  The smell of rotting flesh is quite strong here.  Apparently the rats don't lack a food supply."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7806": "southeast",
+      "7808": "northwest"
+    },
+    "timeto": {
+      "7806": 0.2,
+      "7808": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      249,
+      641,
+      259,
+      651
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14037
+    ]
+  }
+}

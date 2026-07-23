@@ -1,0 +1,106 @@
+{
+  "room": {
+    "id": 16139,
+    "title": [
+      "[Maelstrom Bay, Cemetery Gate]"
+    ],
+    "description": [
+      "A high crumbling riverstone wall runs to the edge of the bluff to the north and disappears into the jungle to the south.  Set in the center of the wall is a large stone arch flanked on either side with the remains of rusted metal hinges.  Two dirt ruts cut through the grass from the east, passing directly under the arch to the interior of the cemetery.  Along the length of the wall grow several clusters of lilies."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "11008": "east",
+      "16014": "go arch"
+    },
+    "timeto": {
+      "11008": 0.2,
+      "16014": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2090,
+      1724,
+      2113,
+      1746
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:blood eagle",
+      "creature:rolton",
+      "daggerstalk mushroom",
+      "dill",
+      "ear of corn",
+      "flaeshorn berry",
+      "flaming violet",
+      "flathead mushroom",
+      "fresh broccoli",
+      "fresh lemongrass",
+      "garlic",
+      "genkew mushroom",
+      "golden buttercup",
+      "green cabbage",
+      "handful of oats",
+      "heath aster",
+      "huckleberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple cabbage",
+      "purple clover blossom",
+      "purple eggplant",
+      "raspberries",
+      "red clover blossom",
+      "rose-marrow root",
+      "round white eggplant",
+      "small daisy",
+      "small dandelion",
+      "small flower",
+      "small rose",
+      "small violet",
+      "small wild rose",
+      "soft white mushroom",
+      "some brostheras grass",
+      "some motherwort",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of thanot",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "tobacco leaves",
+      "wavepetal blossom",
+      "white clover blossom",
+      "white lily",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "yellow clover blossom",
+      "yellow primrose",
+      "yellow squash",
+      "zucchini"
+    ],
+    "uid": [
+      2104500
+    ]
+  }
+}

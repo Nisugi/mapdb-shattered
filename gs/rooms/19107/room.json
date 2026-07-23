@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19107,
+    "title": [
+      "[Deck 'em]"
+    ],
+    "description": [
+      "Plain driftwood planks support a tin roof carefully lashed to metal hooks at their corners with thick cord.  Small portal windows line the room at about knee height to a human, allowing in reflected moonlight that dances across the walls .  The scuffed oak decking is partially covered by a roughly woven reed mat sitting in its center.  Above a short snack table hangs a low greasy metal shelf while a curtain of small gears strung together leads further into the boat.  Sitting to either side of the curtain are an upturned barrel and a crate."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19103": "out",
+      "19108": "go curtain"
+    },
+    "timeto": {
+      "19103": 0.2,
+      "19108": 0.2
+    }
+  }
+}

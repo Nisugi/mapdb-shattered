@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16720,
+    "title": [
+      "[Aradhul Road, Trail]"
+    ],
+    "description": [
+      "A cluster of massive trees casts a dense shadow over this part of the forest, their gnarled roots protruding from the ground and creating a tangled maze which encroaches on a forgotten stone structure.  From between the roots and trunks of these behemoths, a single empty window glares out over a vine-covered stone wall.  Nearby stands a lone stone column, its height nearly overcome by vines and broad, verdant leaves."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16719": ";e resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'climb wall'; waitrt?",
+      "16721": "southwest"
+    },
+    "timeto": {
+      "16719": 10.2,
+      "16721": 0.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      327,
+      409,
+      351,
+      429
+    ]
+  }
+}

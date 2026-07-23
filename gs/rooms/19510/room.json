@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19510,
+    "title": [
+      "[Feymist Cemetery, Crux]"
+    ],
+    "description": [
+      "An immense marble headstone topped with an iron cross looms over the area, dominating the western half of the cemetery.  The remains of a fieldstone walkway branch out from the headstone and abruptly end at a freshly dug grave."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19509": "southeast",
+      "19512": "east",
+      "19520": "northeast"
+    },
+    "timeto": {
+      "19509": 0.2,
+      "19512": 0.2,
+      "19520": 0.2
+    }
+  }
+}

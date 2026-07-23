@@ -1,0 +1,90 @@
+{
+  "room": {
+    "id": 1175,
+    "title": [
+      "[Locksmehr River Trail]"
+    ],
+    "description": [
+      "The bluff to the east has dropped off into the river, and the thick forest is so close to the edge as to prevent movement along the bluff in that direction.  The trail winds down the side of the bluff in a narrow and treacherous manner until it reaches a large section of rubble strewn below.  Negligence could send one plummeting either into the rushing river or onto the sharp rocks.  Neither one would be pleasant.  To the northwest the trail easily follows the edge of the bluff."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1174": "down",
+      "1176": "northwest"
+    },
+    "timeto": {
+      "1174": 0.2,
+      "1176": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      501,
+      616,
+      511,
+      626
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:great boar",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ginger root",
+      "golden buttercup",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "murkweed",
+      "oak twig",
+      "pink rain lily",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of burdock",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "walnuts",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      13000017
+    ]
+  }
+}

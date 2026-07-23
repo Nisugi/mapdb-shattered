@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 14981,
+    "title": [
+      "[Ravenswood, Streambank]"
+    ],
+    "description": [
+      "A shallow stream bubbles through the forest, bounded by banks of green moss on both sides.  Ancient willows lean over the gurgling water, their leaves nearly meeting the cool, shaded ground.  A set of smooth stepping stones forms a slippery path across the stream."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14980": "north"
+    },
+    "timeto": {
+      "14980": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1021,
+      283,
+      1039,
+      301
+    ],
+    "uid": [
+      701216
+    ]
+  }
+}

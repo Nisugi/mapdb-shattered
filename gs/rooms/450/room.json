@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 450,
+    "title": [
+      "[Melgorehn's Reach, The Shadow]"
+    ],
+    "description": [
+      "You are in a grassy area which is presently darkened by the shadow of a peculiar mountain jutting from the ground.  It is unusual in the fact that no other mountains exist in this area, and you can remember a time when there certainly wasn't one here."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Melgorehn's Reach",
+    "wayto": {
+      "449": "west",
+      "451": "northeast",
+      "6326": "go path"
+    },
+    "timeto": {
+      "449": 0.2,
+      "451": 0.2,
+      "6326": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      657,
+      651,
+      667,
+      661
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some brostheras grass",
+      "some valerian root",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      52021
+    ]
+  }
+}

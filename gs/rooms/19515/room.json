@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19515,
+    "title": [
+      "[Feymist Cemetery, Slough]"
+    ],
+    "description": [
+      "The ground is quite soft, with dark patches of lichen covering much of the dead trees that lie upon the soil.  Several gravestones, most of which are sunken into the ground, spiral around a faceless marble head."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19514": "southeast",
+      "19516": "northwest"
+    },
+    "timeto": {
+      "19514": 0.2,
+      "19516": 0.2
+    }
+  }
+}

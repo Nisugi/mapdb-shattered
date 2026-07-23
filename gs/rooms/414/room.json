@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 414,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "The shore extends into a small, sandy promontory that juts into Darkstone Bay.  The Landing's great river gate lies southeast of here, guarded on either side by tall twin towers.  To the west, this path continues on between Wehnimer's wooden palisade and the sandy beaches along the bay."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "413": "west"
+    },
+    "timeto": {
+      "413": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      768,
+      223,
+      778,
+      233
+    ],
+    "tags": [
+      "creature:kobold",
+      "creature:rolton",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      9075
+    ]
+  }
+}

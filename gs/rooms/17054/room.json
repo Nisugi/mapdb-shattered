@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 17054,
+    "title": [
+      "[Temple of Ronan, Courtyard]"
+    ],
+    "description": [
+      "Huge trees shade silver trimmed ebonwood benches that are placed here and there in pairs, giving an appearance of twilight even during the brightest of days.  A peaked obsidian arch flanked by two guards gives entrance to the temple itself, and a stone walled koi pond sits in one corner."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "the town of Solhaven",
+    "wayto": {
+      "17049": "north",
+      "17053": "east",
+      "17055": "go arch",
+      "17056": "south"
+    },
+    "timeto": {
+      "17049": 0.2,
+      "17053": 0.2,
+      "17055": 0.2,
+      "17056": 0.2
+    }
+  }
+}

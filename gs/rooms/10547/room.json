@@ -1,0 +1,90 @@
+{
+  "room": {
+    "id": 10547,
+    "title": [
+      "[Lunule Weald, Felwood Grove]"
+    ],
+    "description": [
+      "Dead leaves and undergrowth surround a large boulder at the edge of a dark forest of fel trees.  The screech of an owl deep in the gloom of the forest echoes eerily in the silence.",
+      "Dead leaves and undergrowth surround a large boulder at the edge of a dark forest of fel trees.  The loud caw of a crow deep in the gloom of the forest echoes eerily in the silence."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10546": "northwest",
+      "10555": "go boulder",
+      "10559": "east"
+    },
+    "timeto": {
+      "10546": 0.2,
+      "10555": 0.2,
+      "10559": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      611,
+      1617,
+      622,
+      1627
+    ],
+    "tags": [
+      "acantha leaf",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "pothinir grass",
+      "raw almonds",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some pothinir grass",
+      "some tree bark",
+      "some woth flower",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild orchid",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      14016019
+    ]
+  }
+}

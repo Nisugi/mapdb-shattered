@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 2971,
+    "title": [
+      "[Abbey Chapel, Altar]"
+    ],
+    "description": [
+      "The eastern wall is composed almost completely of leaded panes of glass.  The windows, tall and narrow, end in a trio of points covered by a single arched dripstone."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "2970": "west"
+    },
+    "timeto": {
+      "2970": 0.2
+    }
+  }
+}

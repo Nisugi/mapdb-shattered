@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20102,
+    "title": [
+      "[Alhan'aht River, Landing]"
+    ],
+    "description": [
+      "Several rafts are tied to anchor on either side of the smooth oak dock that occupies most of the rocky landing.  Broad-leafed tropical plants display signs of recent cutting along the edges of the clearing, while a pathway of granite, pebbles, vines, and dirt arcs across the river towards the distant shore."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20101": "go pathway",
+      "20115": "go rafts"
+    },
+    "timeto": {
+      "20101": 0.2,
+      "20115": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1340,
+      1919,
+      1360,
+      1939
+    ]
+  }
+}

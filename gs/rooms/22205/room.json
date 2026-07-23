@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22205,
+    "title": [
+      "[Atoll, Obsidian Pathway]"
+    ],
+    "description": [
+      "Obsidian stepping stones zig and zag along in a haphazard version of a path, some joined together by an even darker substance of unknown origins.  At the water's edge, a sun-bleached piece of driftwood rests next to shards of salt-stained, shattered obsidian.  A break in the copse of dark trees lining the inner atoll allows a view of the shimmering center point."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22203": "southwest",
+      "22206": "north"
+    },
+    "timeto": {
+      "22203": 0.2,
+      "22206": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      426,
+      278,
+      455,
+      307
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138104
+    ]
+  }
+}

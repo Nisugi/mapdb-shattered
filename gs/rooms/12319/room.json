@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 12319,
+    "title": [
+      "[Luna Rest Tavern, Common Room]"
+    ],
+    "description": [
+      "Pale green curtains frame the windows of the tavern, their expanses filled with glass panes bound in place by oak lattices.  Various tables are scattered about the room and surrounded by cozy chairs covered with rich plum cushions.  To the north the scent of roasting meats and sweet treats wafts in, while the sound of a quiet harp drifts in from the south.",
+      "Pale green curtains frame the windows of the tavern, their expanses filled with glass panes bound in place by oak lattices.  Various tables are scattered about the room and surrounded by cozy chairs covered with rich plum cushions.  To the north the scent of roasting meats and sweet treats wafts in, while the sound of laughter and music drifts in from the south."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "12317": "south",
+      "16420": "go archway",
+      "16429": "north"
+    },
+    "timeto": {
+      "12317": 0.2,
+      "16420": 0.2,
+      "16429": 0.2
+    }
+  }
+}

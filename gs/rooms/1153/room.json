@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1153,
+    "title": [
+      "[Locksmehr River Trail, Swamp]"
+    ],
+    "description": [
+      "A small, swampy clearing is surrounded by the dense forest on the northern and western sides.  The large branches of the trees along the perimeter create a canopy of leaves above with just patches of moonlight penetrating the foliage.  Hollow logs lie half covered by water and mud, moss and fungi growing from the decay.  Quiet bubbling sounds emanate from the water as frogs and other critters surface out of and dive into the swamp.",
+      "A small, swampy clearing is surrounded by the dense forest on the northern and western sides.  The large branches of the trees along the perimeter create a canopy of leaves above with just patches of sunlight penetrating the foliage.  Hollow logs lie half covered by water and mud, moss and fungi growing from the decay.  Quiet bubbling sounds emanate from the water as frogs and other critters surface out of and dive into the swamp."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1152": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'northeast'",
+      "1154": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'south'"
+    },
+    "timeto": {
+      "1152": 0.2,
+      "1154": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      656,
+      321,
+      666,
+      331
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "calamia fruit",
+      "creature:great boar",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13000039
+    ]
+  }
+}

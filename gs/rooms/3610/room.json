@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3610,
+    "title": [
+      "[Flying Tart Table]"
+    ],
+    "description": [
+      "Remnants of a vicious food fight are scattered about this table.  Bits of tarts stick to the walls and chairs and litter the table with multi-colored scraps."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3408": "out"
+    },
+    "timeto": {
+      "3408": 0.2
+    }
+  }
+}

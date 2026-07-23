@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11168,
+    "title": [
+      "[Garrison, Hallway]"
+    ],
+    "description": [
+      "A large, rusting chunk of the portcullis, broken away by some great force, lies on the ground.  Scrapes and gouges mar the walls and floors, accompanied by splotches and dark stains."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11167": "go portcullis",
+      "11169": "north",
+      "11170": "west"
+    },
+    "timeto": {
+      "11167": 0.2,
+      "11169": 0.2,
+      "11170": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      598,
+      497,
+      608,
+      507
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "no forageables"
+    ],
+    "uid": [
+      2100002
+    ]
+  }
+}

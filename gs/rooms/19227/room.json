@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19227,
+    "title": [
+      "[Feymist Inn, Upstairs Hallway]"
+    ],
+    "description": [
+      "Heavy creaking arises with even the lightest step upon the stairtreads and hallway planking, making a serrupticious rendevous in the adjoining inn rooms unlikely.  Bright copper sconces provide the only illumination, both day and night, in this windowless space.  Glass knobs reflect the dim, flickering light, inviting guests into each of four carved wooden doors."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19225": "climb staircase",
+      "19228": "go cypress-carved door",
+      "19229": "go sawgrass-carved door",
+      "19230": "go gum-carved door",
+      "19231": "go magnolia-carved door"
+    },
+    "timeto": {
+      "19225": 0.2,
+      "19228": 0.2,
+      "19229": 0.2,
+      "19230": 0.2,
+      "19231": 0.2
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 1338,
+    "title": [
+      "[The Saddle]"
+    ],
+    "description": [
+      "Sun-bleached bones and the rusted remains of weapons and armor poke through the windswept snow.  Cold winds blowing across the plateau from the north are funneled through the pass, and carry enough moisture to bear a bone-chilling bite."
+    ],
+    "paths": [
+      "Obvious paths: south, down"
+    ],
+    "location": "the Central Caravansary",
+    "wayto": {
+      "1337": "down",
+      "1339": "south",
+      "3891": "go path"
+    },
+    "timeto": {
+      "1337": 0.2,
+      "1339": 0.2,
+      "3891": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      150,
+      1002,
+      160,
+      1012
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:spotted lynx",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root"
+    ],
+    "uid": [
+      4748300
+    ]
+  }
+}

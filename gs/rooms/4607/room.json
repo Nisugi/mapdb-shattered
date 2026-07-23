@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 4607,
+    "title": [
+      "[Griffin's Keen, Ruby Point]"
+    ],
+    "description": [
+      "To the north, the DragonSpine Mountains march off into the distance, their moonlit white grandeur providing a breathtaking backdrop for the climb.  By contrast, the peak just across the valley looks less inviting, topped as it is with jagged black outcroppings of stone.",
+      "To the north, the DragonSpine Mountains march off into the distance, their blue-white grandeur providing a breathtaking backdrop for the climb.  By contrast, the peak just across the valley looks less inviting, topped as it is with jagged black outcroppings of stone."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "wayto": {
+      "4606": "northwest",
+      "4609": "down"
+    },
+    "timeto": {
+      "4606": 0.2,
+      "4609": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      744,
+      171,
+      754,
+      181
+    ]
+  }
+}

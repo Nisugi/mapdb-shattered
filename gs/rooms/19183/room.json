@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19183,
+    "title": [
+      "[Hair Apparent, Showroom]"
+    ],
+    "description": [
+      "Black stripes have been painted upon the bright white walls in a flowing pattern to elicit the appearance of a zebra's hide.  Circles of lush, vibrant purple velvet have been draped over otherwise nondescript furniture, creating luxurious stands for the wagon's wares.  The smell of musky perfume is overpowering, though its source is not readily apparent."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19182": "out",
+      "19419": "north"
+    },
+    "timeto": {
+      "19182": 0.2,
+      "19419": 0.2
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11262,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The castle wall was completely demolished here, the rubble littering the area completely, leaving a spectacular view of the plains outside."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11261": "north",
+      "11263": "east"
+    },
+    "timeto": {
+      "11261": 0.2,
+      "11263": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      333,
+      716,
+      343,
+      726
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102046
+    ]
+  }
+}

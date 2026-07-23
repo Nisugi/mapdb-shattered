@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 16539,
+    "title": [
+      "[Gibreficul's Weaponry]",
+      "[Alyssea's Outfitting]"
+    ],
+    "description": [
+      "Enclosed by thick slate walls, the shop features an intricate sea creatures display in the center of its slate floor.  A Four Winds Isle map hangs under the skylight-set ceiling.  Right near the front is a heavy ale barrel and a salt-crusted sandstone case."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, out"
+    ],
+    "wayto": {
+      "12267": "out",
+      "16384": "northwest",
+      "16591": "northeast"
+    },
+    "timeto": {
+      "12267": 0.2,
+      "16384": 0.2,
+      "16591": 0.2
+    }
+  }
+}

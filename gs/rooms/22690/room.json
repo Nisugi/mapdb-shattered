@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22690,
+    "title": [
+      "[Rogue Guild, Sewers]"
+    ],
+    "description": [
+      "Several off-shoot tunnels line the northern wall, solid iron gates blocking them off after just a few inches.  Small pools of stagnant water gather along the floor of the wide tunnel.  A soft plinking sound can be heard coming from one of the northern tunnels."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22688": "east",
+      "22691": "west"
+    },
+    "timeto": {
+      "22688": 0.2,
+      "22691": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      537,
+      339,
+      551,
+      353
+    ],
+    "tags": [
+      "rogue guild plant"
+    ],
+    "uid": [
+      265006
+    ]
+  }
+}

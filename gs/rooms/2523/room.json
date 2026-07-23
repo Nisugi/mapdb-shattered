@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 2523,
+    "title": [
+      "[Blue Glacier, Mountain Pass]"
+    ],
+    "description": [
+      "Staring at the grotesque, frozen foot of some poor soul protruding from beneath the rockslide tells you this mountain has been forsaken by the gods and is no fit place for man nor beast.  You glance furtively upwards, ever fearful that the rocks above will tumble down upon you."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2522": "east",
+      "2524": "climb rockslide"
+    },
+    "timeto": {
+      "2522": 0.2,
+      "2524": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      1047,
+      556,
+      1057,
+      566
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "calamintha blossom",
+      "creature:ghost wolf",
+      "ironfern root",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snowberries",
+      "some arctic moss",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4044114
+    ]
+  }
+}

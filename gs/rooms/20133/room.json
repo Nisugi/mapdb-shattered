@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20133,
+    "title": [
+      "[Alhan'aht River, Cliff's Edge]"
+    ],
+    "description": [
+      "With very little warning, the path veers away from the riverbank just as the edge of a short cliff comes into view.  The nearby water tumbles neatly over the edge, though the path instead banks downward in a steep slope before it also seems to fall off over the edge.  A thick grip of vines rooted squarely and firmly around the base of several giant, gnarled trees spills over the edge of the cliff, just where the path itself ends."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "20132": "go vines",
+      "20134": "southeast",
+      "20135": "east"
+    },
+    "timeto": {
+      "20132": 0.2,
+      "20134": 0.2,
+      "20135": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1279,
+      1240,
+      1300,
+      1261
+    ]
+  }
+}

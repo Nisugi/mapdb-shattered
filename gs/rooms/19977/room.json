@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19977,
+    "title": [
+      "[Sea of Fire, Singing Sands]"
+    ],
+    "description": [
+      "A deep valley, practically a ravine, darts between a pair of rumbling dunes.  The black giants threaten to collapse in at any moment to crush the winding pathway of moonlit sand.  In the middle of the fleeting trail, the constant shifting of the sands has revealed a bleached and fleshless bessho skeleton.",
+      "A deep valley, practically a ravine, darts between a pair of rumbling dunes.  The towheaded giants threaten to collapse in at any moment to crush the winding pathway of powder-fine sand.  In the middle of the fleeting trail, the constant shifting of the sands has revealed a bleached and fleshless bessho skeleton."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19976": "southeast",
+      "19978": "east"
+    },
+    "timeto": {
+      "19976": 0.2,
+      "19978": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      528,
+      350,
+      542,
+      363
+    ]
+  }
+}

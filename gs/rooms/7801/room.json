@@ -1,0 +1,81 @@
+{
+  "room": {
+    "id": 7801,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "Huge trees huddle close together here and little light filters through the dense crown of lush foliage.  Nearly hidden in the deep shadows, and well off the trail, is a tall wooden obelisk."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7800": "west",
+      "7802": "south"
+    },
+    "timeto": {
+      "7800": 0.2,
+      "7802": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      348,
+      899,
+      358,
+      909
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:cave troll",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ginger root",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some pine needles",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      14022
+    ]
+  }
+}

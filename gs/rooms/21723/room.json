@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21723,
+    "title": [
+      "[Rocky Shoals, Pier One]"
+    ],
+    "description": [
+      "Sounds of footsteps mingle with the calls of vendors from the wooden pier directly overhead.  Though the headspace is not abundant, the relative dryness of the sand and rocks makes the ground in this area relatively easy to traverse.  Tracks crisscrossing beneath the pier hint at the bounty that awaits a patient hunter."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21722": "east",
+      "21724": "southwest"
+    },
+    "timeto": {
+      "21722": 0.2,
+      "21724": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      695,
+      678,
+      705,
+      687
+    ],
+    "uid": [
+      7127016
+    ]
+  }
+}

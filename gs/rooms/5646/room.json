@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5646,
+    "title": [
+      "[Warrens]"
+    ],
+    "description": [
+      "The rough texture of the passage appears to have been dug by hand or claw and looks to have been quite a job.  A mass of plantlike tendrils hanging from the top of the passage partially cover a flat stone that has been pushed into the wall.  The face of the stone is completely marred by scratches and marks."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5644": "north",
+      "5649": "southwest"
+    },
+    "timeto": {
+      "5644": 0.2,
+      "5649": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      762,
+      713,
+      772,
+      723
+    ],
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4006002
+    ]
+  }
+}

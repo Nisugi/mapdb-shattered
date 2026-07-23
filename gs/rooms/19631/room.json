@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19631,
+    "title": [
+      "[Sorcerer Guild, Pantry]"
+    ],
+    "description": [
+      "One white half-circle wall encloses this room and its grey tile floor.  A sturdy wooden shelf hangs by itself on the wall.  A marble-topped table serves as a centerpiece, while a store room clerk monitors the room's goings-on."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19630": "west"
+    },
+    "timeto": {
+      "19630": 0.2
+    },
+    "image": "ti-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      914,
+      790,
+      956,
+      831
+    ],
+    "tags": [
+      "sorcerer alchemy shop"
+    ],
+    "uid": [
+      662031
+    ]
+  }
+}

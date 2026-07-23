@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20728,
+    "title": [
+      "[The Wayside Lodge, Chamber]"
+    ],
+    "description": [
+      "Tables and chairs of all shapes, sizes and states of disrepair fill this large, undecorated chamber."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20726": "north"
+    },
+    "timeto": {
+      "20726": 0.2
+    },
+    "image": "GSF-Shattered-Nexus-1609037072.png",
+    "image_coords": [
+      135,
+      381,
+      173,
+      417
+    ],
+    "tags": [
+      "nexus room"
+    ],
+    "uid": [
+      3007
+    ]
+  }
+}

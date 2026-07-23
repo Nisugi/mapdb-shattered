@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 6563,
+    "title": [
+      "[Anwyn Castle Yard]"
+    ],
+    "description": [
+      "The castle yard is bordered here by a quaint, old chapel on the east and the flanking tower of the inner castle wall on the west.  The tower looks to be three stories in height at least, and is topped by a crow-stepped gable.  To the north, the castle yard stops at the foot of a sizable wall."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Castle Anwyn",
+    "wayto": {
+      "6561": "southwest",
+      "6564": "north"
+    },
+    "timeto": {
+      "6561": 0.2,
+      "6564": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1392,
+      708,
+      1402,
+      718
+    ],
+    "tags": [
+      "creature:carceris",
+      "creature:greenwing hornet",
+      "creature:moaning spirit",
+      "creature:nonomino",
+      "no forageables"
+    ],
+    "uid": [
+      4285024
+    ]
+  }
+}

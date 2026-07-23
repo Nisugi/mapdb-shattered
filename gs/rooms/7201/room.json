@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 7201,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "Glancing quickly to the south, you see the rear of the crypt and the gray gravel path encircling it.  Turning the corner at the edge of the bog, you struggle to suppress the feeling of queasiness in the pit of your stomach that the dreary view instills in you."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7197": "north",
+      "7202": "west"
+    },
+    "timeto": {
+      "7197": 0.2,
+      "7202": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      262,
+      647,
+      272,
+      657
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:cobra",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18043
+    ]
+  }
+}

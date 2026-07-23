@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 8702,
+    "title": [
+      "[Cothinar Gardens, Circle Bower]"
+    ],
+    "description": [
+      "A tall fence of painted white wooden latticework winds along the road in a circle, covered with a variety of flowering vines and buzzing with bees and glittering hummingbirds.  Beds of roses and lilies border the outer side of the circle."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8701": "north",
+      "8703": "southeast"
+    },
+    "timeto": {
+      "8701": 0.2,
+      "8703": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      1004,
+      456,
+      1022,
+      474
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "luckbloom blossom",
+      "small daisy",
+      "soft white mushroom",
+      "some calamia fruit",
+      "some haphip root",
+      "some sovyn clove",
+      "sprig of holly",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      701108
+    ]
+  }
+}

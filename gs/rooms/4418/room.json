@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4418,
+    "title": [
+      "[Ruby Level, Office]"
+    ],
+    "description": [
+      "A battered fel desk and a few old chairs furnish this room.  Behind the desk is a wall-sized map of the mine encompassing all five levels.  There appears to be a sixth level in the works, but that portion of the map isn't terribly detailed."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "4417": "go door"
+    },
+    "timeto": {
+      "4417": 0.2
+    }
+  }
+}

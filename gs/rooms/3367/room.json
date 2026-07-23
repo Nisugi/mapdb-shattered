@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 3367,
+    "title": [
+      "[Spitfire Alley, Galleon Road]"
+    ],
+    "description": [
+      "Some children built a snowman on the northwest corner of the street, its stick arms standing out as if poised for battle.  A passerby changed the image a bit, adding a black head scarf and a black patch over the sculpture's eye, leaving a dueling snowpirate to fend off invisible attackers."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3366": "southeast",
+      "3368": "east"
+    },
+    "timeto": {
+      "3366": 0.2,
+      "3368": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      820,
+      434,
+      840,
+      454
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      705208
+    ]
+  }
+}

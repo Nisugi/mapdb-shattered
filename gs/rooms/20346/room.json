@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20346,
+    "title": [
+      "[Siren's Call, Mezzanine]"
+    ],
+    "description": [
+      "Open to the tavern's interior on one side and the downward slope of the mountain on the other, the mezzanine is buffeted by cool, soft breaths of air stirred by waves breaking on the shore far below.  Half of the sheltering overhang is an outcropping of rock, while the rest is a retractable oilcloth canopy in a deep shade of blue.  Each of the canopy's supports are moored in sculpted stone planters carved out from the rocky floor.  A narrow stairway leads down to the bar."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20345": "go stairway",
+      "20347": "south",
+      "20348": "north"
+    },
+    "timeto": {
+      "20345": 0.2,
+      "20347": 0.2,
+      "20348": 0.2
+    }
+  }
+}

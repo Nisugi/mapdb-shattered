@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 3434,
+    "title": [
+      "[Silvermule, Corridor]"
+    ],
+    "description": [
+      "The corridor is lined with piles of neatly folded--and empty--money sacks.  Boxes of playing cards are stacked upon closed crates bearing labels from the Borthuum Mining Company."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3433": ";e move 'south' while checkpaths.length == 2",
+      "3435": ";e move 'north' while checkpaths.length == 2",
+      "8980": ";e move 'north' if GameObj.loot.find { |obj| obj.name =~ /Sylvanfair placard|Helden placard/ }; move 'south' if GameObj.loot.find { |obj| obj.name =~ /Moonstone placard|Obsidian Tower placard/ }; move 'south' if GameObj.loot.find { |obj| obj.name =~ /Willow placard|Beacon Hall placard/ }; move 'south' if GameObj.loot.find { |obj| obj.name =~ /Arcane Masters placard|Phoenix placard/ }; move 'south' if GameObj.loot.find { |obj| obj.name =~ /Aspis placard|Silvergate Inn placard/ }; move 'go gooseberry arch';"
+    },
+    "timeto": {
+      "3433": 1.0,
+      "3435": 1.0,
+      "8980": 1.0
+    },
+    "image": "imt-silvermule_gaming_hall-1484821104.png",
+    "image_coords": [
+      912,
+      983,
+      1053,
+      1041
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4043241
+    ]
+  }
+}

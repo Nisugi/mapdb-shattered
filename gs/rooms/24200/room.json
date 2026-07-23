@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24200,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "Mineral deposits reminiscent of spent candle wax cascade down the face of a short cliff, offering easy handholds on the way up to a raised tunnelway.  Stalagmites crowd the cavern floor, their spindly forms elongated as if they are stretching to reach their mated stalactites on the raised ceiling.  Water drips musically over the raised ledge, echoing strangely off of the forest of stone."
+    ],
+    "paths": [
+      "Obvious exits: northeast, up"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24199": "up",
+      "24217": "northeast"
+    },
+    "timeto": {
+      "24199": 0.2,
+      "24217": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1648,
+      361,
+      1676,
+      392
+    ],
+    "uid": [
+      13041008
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 3826,
+    "title": [
+      "[Thanatoph, Valley Ridge]"
+    ],
+    "description": [
+      "The tall fel trees thin out somewhat as the ridge dives back into the valley below.  Sounds of the bustling activity of wyvernflies emanate from the elderberry brambles that blanket this area.  The overgrown brambles give way to a well-trodden path leading northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3564": "down",
+      "3825": "northwest",
+      "3831": "northeast"
+    },
+    "timeto": {
+      "3564": 0.2,
+      "3825": 0.2,
+      "3831": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      166,
+      681,
+      176,
+      691
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "brostheras grass",
+      "cactus flower",
+      "creature:mountain lion",
+      "creature:red bear",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "flathead mushroom",
+      "golden apricot",
+      "green pear",
+      "meta:forage-sensed:day:2022-09",
+      "murkweed",
+      "nightbloom blossom",
+      "pothinir grass",
+      "red cherries",
+      "slender twig",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some murkweed",
+      "some pothinir grass",
+      "some tree bark",
+      "spotted heart mushroom",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stick",
+      "sticks",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "withered black mushroom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      4291005
+    ]
+  }
+}

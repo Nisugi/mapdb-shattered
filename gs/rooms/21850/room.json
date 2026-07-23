@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21850,
+    "title": [
+      "[Eastern Harbor, Sea Turtle Lane]"
+    ],
+    "description": [
+      "Slender ebon veins riddle the marble face of the reed-thatched building located along the northern edge of the cobblestone street, while golden sunlight reflects off of the elegant bronze sign that is bolted to the structure's walls.  Overlooking the buildings of the lane below, the southern edge of the street is covered with lush lawns and a series of cultivated exotic flowers.  Several shepherd's crook lamp posts run in a solid line from east to west, their dormant lanterns glistening in the sunlight."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21845": "northeast",
+      "21851": "go building",
+      "21853": "west"
+    },
+    "timeto": {
+      "21845": 0.2,
+      "21851": 0.2,
+      "21853": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3890,
+      1603,
+      3923,
+      1631
+    ],
+    "uid": [
+      3223005
+    ]
+  }
+}

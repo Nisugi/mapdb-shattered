@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 11614,
+    "title": [
+      "[Miasmal Forest, Slough]"
+    ],
+    "description": [
+      "The stench of rotting swampgrass mingles with the odor of wet bark and decaying wood.  The pathway is bounded by thick, foul muck.  The path disappears east and west into the thick fog."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11613": "west",
+      "11615": "south",
+      "11616": "east"
+    },
+    "timeto": {
+      "11613": 0.2,
+      "11615": 0.2,
+      "11616": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      577,
+      654,
+      587,
+      664
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some mistweed",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003012
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19421,
+    "title": [
+      "[The Secluded Smith, Small]"
+    ],
+    "description": [
+      "A simple pallet takes up space near the back of the tent.  The remainder is occupied by a battered wooden table."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19240": "east"
+    },
+    "timeto": {
+      "19240": 0.2
+    }
+  }
+}

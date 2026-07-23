@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19208,
+    "title": [
+      "[Feywrot Mire, Ring of Runes]"
+    ],
+    "description": [
+      "A thick stand of swamp sumac has claimed ownership of this moist, sloping ground.  The smooth, grey bark and verdant growth give little indication that this foliage should be avoided.  The pathway circles widely around the stand, to prevent all but the foolish from errantly brushing up against the greenery."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19206": "southwest",
+      "19213": "north"
+    },
+    "timeto": {
+      "19206": 0.2,
+      "19213": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      920,
+      527,
+      956,
+      563
+    ]
+  }
+}

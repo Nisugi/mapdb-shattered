@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 609,
+    "title": [
+      "[Ta'Illistim, Caear Var]"
+    ],
+    "description": [
+      "Crowds of patrons flock towards a large stone building.  The structure's central rotunda, covered with deep blue tiles, glitters brightly in the sunlight.  Heavily carved columns inlaid with glimmering multi-colored stones flank the structure's wide front doors."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "608": "southwest",
+      "610": "north",
+      "4022": "go shop"
+    },
+    "timeto": {
+      "608": 0.2,
+      "610": 0.2,
+      "4022": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      959,
+      346,
+      980,
+      366
+    ],
+    "uid": [
+      13101057
+    ]
+  }
+}

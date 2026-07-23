@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19576,
+    "title": [
+      "[Cleric Guild, Meditation Room]"
+    ],
+    "description": [
+      "A breath of cooler air blows in through a chimney to the surface, providing a bit of respite from the blasting heat.  Glimmering fragments of rainbow glaes sparkle out from the walls and floor, surrounding you in a universe of underground stars.  A rough bench has been carved from one wall."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19574": "southeast",
+      "19577": "northwest"
+    },
+    "timeto": {
+      "19574": 0.2,
+      "19577": 0.2
+    }
+  }
+}

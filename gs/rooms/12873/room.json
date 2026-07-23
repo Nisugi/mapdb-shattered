@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12873,
+    "title": [
+      "[Velathae, West Sunset Street]"
+    ],
+    "description": [
+      "The road continues with little notable change.  Small, thatch-roofed houses line the plots of land to the east and west, most accompanied by a small storage shed or garden.  A wooden fence has been raised before three houses along the strip, and one of its posts has been crafted to hold a single lantern."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "wayto": {
+      "12871": "west",
+      "12923": "north"
+    },
+    "timeto": {
+      "12871": 0.2,
+      "12923": 0.2
+    }
+  }
+}

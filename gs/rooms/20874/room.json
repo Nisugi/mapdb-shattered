@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20874,
+    "title": [
+      "[North Shore, Riverbank]"
+    ],
+    "description": [
+      "The river's current is much stronger here and not at all suitable for wading.  Boats moving upstream need to break out the oars or hope for favorable winds.  Fragrant wildflowers poke out of the thick green grass growing along the sides of the banks."
+    ],
+    "paths": [
+      "Obvious paths: north, up"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20873": "up",
+      "20875": "north"
+    },
+    "timeto": {
+      "20873": 0.2,
+      "20875": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      628,
+      841,
+      647,
+      857
+    ],
+    "uid": [
+      700314
+    ]
+  }
+}

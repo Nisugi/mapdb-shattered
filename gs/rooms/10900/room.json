@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 10900,
+    "title": [
+      "[Fyria's Fireplaces]"
+    ],
+    "description": [
+      "Fireplaces, braziers and firepits are scattered haphazardly about this small room."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10899": "north",
+      "10901": "west",
+      "10904": "east"
+    },
+    "timeto": {
+      "10899": 0.2,
+      "10901": 0.2,
+      "10904": 0.2
+    },
+    "uid": [
+      2300005
+    ]
+  }
+}

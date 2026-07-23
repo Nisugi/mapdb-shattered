@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6118,
+    "title": [
+      "[Twin Canyons, Western Canyon]"
+    ],
+    "description": [
+      "Making a slight bend here, the canyon winds its way around the rock outcrop.  Deep shadows permeate the canyon as it narrows, making the darkness of night seem almost an ink black void.  Chattering noises can be distinctly heard from a large crack in the rockface to the east while water slowly drips from icicles that hang from smaller cracks in the southern canyon wall."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, down"
+    ],
+    "location": "Wehntoph",
+    "wayto": {
+      "6117": "southeast",
+      "7921": "down",
+      "14725": "east"
+    },
+    "timeto": {
+      "6117": 0.2,
+      "7921": 0.2,
+      "14725": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      279,
+      1329,
+      289,
+      1339
+    ],
+    "tags": [
+      "creature:nasty little gremlin",
+      "creature:slimy little grub"
+    ]
+  }
+}

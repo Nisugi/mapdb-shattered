@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 10456,
+    "title": [
+      "[Guardian Keep, Outer Wall]"
+    ],
+    "description": [
+      "Sunlight reflects off a recently cleaned section of the keep wall, further illuminating the already bright corner area of the outer wall.  A few wooden stands and merchant tents have been set up here, taking advantage of the extra light to show off their goods.",
+      "Moonlight reflects off a recently cleaned section of the keep wall, further illuminating the torch lit corner area of the outer wall.  A few wooden stands and merchant tents have been set up here, taking advantage of the extra light to show off their goods."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "wayto": {
+      "10454": "north",
+      "10459": "west",
+      "13581": "go canvas tent",
+      "13582": "go shop",
+      "13583": "go silk tent",
+      "17304": "go pavilion"
+    },
+    "timeto": {
+      "10454": 0.2,
+      "10459": 0.2,
+      "13581": 0.2,
+      "13582": 0.2,
+      "13583": 0.2,
+      "17304": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some brostheras grass",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom",
+      "wild orchid"
+    ]
+  }
+}

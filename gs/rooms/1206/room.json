@@ -1,0 +1,85 @@
+{
+  "room": {
+    "id": 1206,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The trail narrows here and the branches of the trees meet over your head, casting deep shadows all around.  You brush against a pine tree and pick up a smear of gluey black sap down your arm.  The sharp scent of the resin bites your nose and throat, and your attempts to clean the goop off only spreads it around."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1205": "south",
+      "1207": "north"
+    },
+    "timeto": {
+      "1205": 0.2,
+      "1207": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      573,
+      1087,
+      583,
+      1097
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:great brown bear",
+      "creature:mountain ogre",
+      "creature:war troll",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ginger root",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some tree bark",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      17116
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4565,
+    "title": [
+      "[Griffin's Keen, Emerald Point]"
+    ],
+    "description": [
+      "Still steep, the path here winds down the side of the peak.  To the east, the next peak shines white in the clear moonlight.",
+      "Still steep, the path here winds down the side of the peak.  To the east, the next peak shines bright white in the harsh sunlight."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4561": "down",
+      "4566": "northwest"
+    },
+    "timeto": {
+      "4561": 0.2,
+      "4566": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      665,
+      169,
+      675,
+      179
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302110
+    ]
+  }
+}

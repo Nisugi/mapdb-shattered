@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 5368,
+    "title": [
+      "[Noman's Land, Cave Mouth]"
+    ],
+    "description": [
+      "The ledge here at the mouth of the cave provides a splendid view of the valley below in all its mud-spattered, ill-smelling beauty.  The cave entrance itself is at least twenty feet high, and a dank, sickly-sweet smoke wafts from it.  To the southwest, a dimly lit passage leads deeper into the hillside."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Noman's Land",
+    "wayto": {
+      "5363": "go path",
+      "5369": "southwest"
+    },
+    "timeto": {
+      "5363": 0.2,
+      "5369": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      186,
+      585,
+      196,
+      595
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "bright red cranberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cyclops",
+      "motherwort",
+      "murdroot",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "some wingstem root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4600010
+    ]
+  }
+}

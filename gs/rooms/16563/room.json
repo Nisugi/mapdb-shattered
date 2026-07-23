@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16563,
+    "title": [
+      "[Rogue Guild, Warehouse]"
+    ],
+    "description": [
+      "The wooden walls of this small warehouse are lined with piles of barrels and crates, arranged carefully around the well-swept floor.  The merchandise looks fresh here, the containers formed of sturdy wood without signs of rot and labeled with the names of nearby ports of call."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16557": "go door",
+      "16565": "south"
+    },
+    "timeto": {
+      "16557": 0.2,
+      "16565": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      346,
+      501,
+      382,
+      540
+    ],
+    "uid": [
+      261024
+    ]
+  }
+}

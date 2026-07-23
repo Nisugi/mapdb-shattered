@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 9134,
+    "title": [
+      "[Subterranean Island, Hillock]"
+    ],
+    "description": [
+      "This small hill rises forlornly just above the water's edge.  Jagged rocks surround a tiny inaccessible cove on the north shore.  There is something unsettling about the place."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the subterranean tunnels",
+    "wayto": {
+      "9133": "south"
+    },
+    "timeto": {
+      "9133": 0.2
+    },
+    "image": "imt-underground-1264234799.png",
+    "image_coords": [
+      108,
+      833,
+      118,
+      843
+    ],
+    "tags": [
+      "some wingstem root"
+    ],
+    "uid": [
+      4045243
+    ]
+  }
+}

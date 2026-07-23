@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 3996,
+    "title": [
+      "[Griffin's Keen, Switchbacks]"
+    ],
+    "description": [
+      "Shallow steps carved into the trail give the illusion of purchase, but the years have smoothed them over with layers of ice.  What once were vertical edges and flat surfaces are now no more than blurry stripes on the ground.  Near the topmost step, a large hole in the rock face looks like it leads to a sheltered spot."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "wayto": {
+      "3995": "southwest",
+      "3997": "northeast",
+      "9876": "go hole"
+    },
+    "timeto": {
+      "3995": 0.2,
+      "3997": 0.2,
+      "9876": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      807,
+      222,
+      817,
+      232
+    ]
+  }
+}

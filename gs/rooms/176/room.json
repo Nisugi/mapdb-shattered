@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 176,
+    "title": [
+      "[Ta'Illistim, Ellaerin Var]"
+    ],
+    "description": [
+      "Near the southwest end of the var, a round belltower stands tall above the rooftops, considerably higher than the massive city wall.  Blue fire glints from the tower's lapis-tiled spiral cap.",
+      "Near the southwest end of the var, a round belltower stands tall above the rooftops, considerably higher than the massive city wall.  Pale moonlight glints from the tower's lapis-tiled spiral cap."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "175": "southwest",
+      "177": "northeast"
+    },
+    "timeto": {
+      "175": 0.2,
+      "177": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1007,
+      866,
+      1028,
+      888
+    ],
+    "uid": [
+      13100023
+    ]
+  }
+}

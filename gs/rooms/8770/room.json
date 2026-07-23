@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8770,
+    "title": [
+      "[Liabo Circle, Voln's Way]"
+    ],
+    "description": [
+      "A white marble statue of Voln stands beside the road, arms and face raised up toward the sky.  A group of children stare up at it, listening to their fat, half-elven teacher.  Two of the students near the back of the group whisper to each other, giggling softly."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8756": "west",
+      "8769": "east"
+    },
+    "timeto": {
+      "8756": 0.2,
+      "8769": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      524,
+      1262,
+      542,
+      1280
+    ],
+    "uid": [
+      701063
+    ]
+  }
+}

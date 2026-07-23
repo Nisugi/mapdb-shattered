@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20325,
+    "title": [
+      "[Caligos Isle, Basin Caves]"
+    ],
+    "description": [
+      "The rocky landscape slopes downward into the belly of some high-appointed sea caves deeply eroded into the precipitous mountainside.  Pale salt striations paint tenuous, wavy designs upon the back walls, tattooed by fluctuating water levels through the ages.  An impressive view of the far-reaching blue-black ocean unravels before the eyes, winding its way free from the low-hanging trenches of dense silver fog."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20324": "out",
+      "20326": "go pathway"
+    },
+    "timeto": {
+      "20324": 0.2,
+      "20326": 0.2
+    }
+  }
+}

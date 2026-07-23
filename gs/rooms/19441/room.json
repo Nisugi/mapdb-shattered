@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19441,
+    "title": [
+      "[Haunted Pass, Dense Trees]"
+    ],
+    "description": [
+      "Thick woods block most the view here, only allowing travel along the path heading northeast.  The soil is quite wet and covered with all sorts of foliage and wildlife.  A putrid odor wafts in from the path, which leads back out into the outer swamp."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19469": "northeast",
+      "19483": "go path"
+    },
+    "timeto": {
+      "19469": 0.2,
+      "19483": 0.2
+    }
+  }
+}

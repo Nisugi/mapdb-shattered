@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 18354,
+    "title": [
+      "[Melgorehn's Crossing, Grassland]"
+    ],
+    "description": [
+      "The landscape is in transition.  Not far to the south, the fertile plains quickly surrender the riverbottom to a dense forest.  It seems to have mattered not to the villagers, however.  The rows of buildings proceed on in both directions without interruption."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18353": "southeast",
+      "18359": "north"
+    },
+    "timeto": {
+      "18353": 0.2,
+      "18359": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      82,
+      696,
+      99,
+      711
+    ],
+    "tags": [
+      "some ambrominas leaf"
+    ],
+    "uid": [
+      702209
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22779,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Parted slightly, the enormous wrought iron gates that provide entry to the graveyard via a well-trod dirt path cast long shadows on the cobblestone street.  A short wall built partly of wrought iron and partly of stone rises to the north while curving to the northwest on the opposite side."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22770": "southwest",
+      "22771": "northeast",
+      "22953": "go path"
+    },
+    "timeto": {
+      "22770": 0.2,
+      "22771": 0.2,
+      "22953": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      359,
+      315,
+      382,
+      335
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083032
+    ]
+  }
+}

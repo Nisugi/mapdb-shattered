@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14885,
+    "title": [
+      "[Arboretum, Stream Bank]"
+    ],
+    "description": [
+      "The trail ends abruptly at the edge of a swift stream.  Lichen-covered granite lines the bank, and mossy round stones can be seen under the water.  The brook foams white where it passes around obstacles and is crystal clear in the small pools and eddies.  Moonlight streams through the trees, reflecting off the creek with a silvery brilliance.",
+      "The trail ends abruptly at the edge of a swift stream.  Lichen-covered granite lines the bank, and mossy round stones can be seen under the water.  The brook foams white where it passes around obstacles and is crystal clear in the small pools and eddies.  Sunlight streams through the trees, reflecting off the creek with a bright glare."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14878": "west",
+      "14886": "go rock"
+    },
+    "timeto": {
+      "14878": 0.2,
+      "14886": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      807,
+      472,
+      832,
+      497
+    ],
+    "uid": [
+      101088
+    ]
+  }
+}

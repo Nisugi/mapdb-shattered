@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23607,
+    "title": [
+      "[Endeltime Estates, Mawk Street]"
+    ],
+    "description": [
+      "An imposing tree stands to the side of the home-littered path, the haon's gnarled branches providing a perch for a pair of grey-ruffed vultures searching for carrion.  The trunk has been littered with piles of small bones and beaks, the remains of a small carcass buried amongst the leaves and cartilage."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "wayto": {
+      "23602": "northeast",
+      "23606": "west"
+    },
+    "timeto": {
+      "23602": 0.2,
+      "23606": 0.2
+    },
+    "uid": [
+      8086036
+    ]
+  }
+}

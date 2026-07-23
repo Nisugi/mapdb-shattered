@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21087,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "A spacious pavilion with a domed roof rises from a clearing in the pines down a winding path off of the cobblestone lane.  Patches of odd-shaped mushrooms in a range of colors sprout up along the path and continue along a rock wall in front of a sizable establishment constructed of timber and rough stone.  A threadbare standard hangs limply from a pole mounted to the doorpost."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21085": "west",
+      "21088": "go establishment",
+      "21089": "north"
+    },
+    "timeto": {
+      "21085": 0.2,
+      "21088": 0.2,
+      "21089": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      803,
+      836,
+      816,
+      848
+    ]
+  }
+}

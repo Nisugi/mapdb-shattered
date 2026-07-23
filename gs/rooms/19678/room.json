@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19678,
+    "title": [
+      "[Mistral Hall, Chapel]"
+    ],
+    "description": [
+      "Light and airy, this half-circle room has been converted into a small shrine.  Woven meditation mats are spread across the hardwood floor, offering a place for restful repose.  The curved, pale green painted wall sports an open window and thin, sheer ocean blue curtains that flutter in the occasional breeze.  A low oak and seashell altar stands beneath the window, opposite from both a rounded oak arch that leads to the next room and a narrow set of stairs that heads up through an opening in the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "19677": "go arch",
+      "19679": "go stairs"
+    },
+    "timeto": {
+      "19677": 0.2,
+      "19679": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      4385,
+      717,
+      4509,
+      770
+    ],
+    "uid": [
+      4002307
+    ]
+  }
+}

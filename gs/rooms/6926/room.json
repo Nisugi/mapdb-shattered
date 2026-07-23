@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 6926,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "Dark and narrow, this section of tunnel is any claustrophobic's nightmare.  The dirt raining down from the ceiling certainly does not help matters, only serving to exacerbate the feeling of being closed in.  Ambient light filters in from other areas, providing only scant illumination."
+    ],
+    "paths": [
+      "Obvious exits: north, south, southwest, west"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6910": "north",
+      "6913": "west",
+      "6915": "southwest",
+      "6925": "south"
+    },
+    "timeto": {
+      "6910": 0.2,
+      "6913": 0.2,
+      "6915": 0.2,
+      "6925": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      988,
+      1303,
+      998,
+      1313
+    ],
+    "tags": [
+      "cave moss",
+      "creature:dark orc",
+      "creature:giant marmot",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37006
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24368,
+    "title": [
+      "[A Wide Tunnel]"
+    ],
+    "description": [
+      "The walls of this tunnel are smooth and lit by a series of rotting torches, each one burning with strange, thin golden flames.  The ground here is smooth, even, and free of debris."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24367": "south",
+      "24369": "north"
+    },
+    "timeto": {
+      "24367": 0.2,
+      "24369": 0.2
+    },
+    "uid": [
+      13018028
+    ]
+  }
+}

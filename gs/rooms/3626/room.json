@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3626,
+    "title": [
+      "[Crumbly Tart Table]"
+    ],
+    "description": [
+      "Tart crumbs litter the floor beneath this table, crunching under your feet as you approach.  A tiny black kitten sniffs at the crumbs on the floor."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3408": "out"
+    },
+    "timeto": {
+      "3408": 0.2
+    }
+  }
+}

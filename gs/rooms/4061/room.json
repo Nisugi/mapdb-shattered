@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4061,
+    "title": [
+      "[Shanty Town, Boatyard Alley]"
+    ],
+    "description": [
+      "The muddy lane curves around the tall wooden fence that surrounds the boatyard, and shouting and banging noises from the other side fill the air, along with a pervasive scent of paint, sawdust, and old fish.  Rundown shacks line the fence and fill the puddle-strewn flatland that extends to the river's edge."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4055": "south",
+      "4060": "north"
+    },
+    "timeto": {
+      "4055": 0.2,
+      "4060": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      544,
+      465,
+      562,
+      483
+    ],
+    "uid": [
+      702301
+    ]
+  }
+}

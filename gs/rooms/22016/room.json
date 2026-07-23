@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 22016,
+    "title": [
+      "[Hinterwilds, Hoarbriar]"
+    ],
+    "description": [
+      "The icy briar thins a bit, attenuating further as the passage between the bramble widens into a full-fledged clearing toward the south.  Canine paw prints mar the earth in abundance, made indelible by a slick coat of frost.  The persistent wind rustles through the thorny underbrush bordering the area with a low and mournful howl."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south, west, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22012": "west",
+      "22013": "northwest",
+      "22014": "south",
+      "22017": "north",
+      "22082": "northeast"
+    },
+    "timeto": {
+      "22012": 0.2,
+      "22013": 0.2,
+      "22014": 0.2,
+      "22017": 0.2,
+      "22082": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      902,
+      1002,
+      917,
+      1016
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503153
+    ]
+  }
+}

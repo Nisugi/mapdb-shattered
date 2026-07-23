@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19073,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "The passage is fairly wide here, and a chilly draft seems to be coming from the south, carrying a faintly acrid odor.  Further to the north, the roof of the passage is low enough to cause even the shorter races of Elanthia to stoop while travelling this route."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19072": "go opening",
+      "19074": "north"
+    },
+    "timeto": {
+      "19072": 0.2,
+      "19074": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1076,
+      820,
+      1086,
+      832
+    ]
+  }
+}

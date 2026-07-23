@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11292,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "Only small areas of the stone walls making up this building are free of scorch marks and cracks.  It's obvious that this was the scene of intense fighting, as the defenders made a desperate last stand.  To the east the walkway leads past a fractured stone entryway.  To the northwest it heads towards a small green mound."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11224": "northwest",
+      "11293": "east"
+    },
+    "timeto": {
+      "11224": 0.2,
+      "11293": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      496,
+      688,
+      506,
+      698
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102034
+    ]
+  }
+}

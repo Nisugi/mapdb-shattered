@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 185,
+    "title": [
+      "[Ta'Illistim, Shimmarglin Court]"
+    ],
+    "description": [
+      "A steady patronage frequents a nearby building, undoubtedly a bakery judging from the fragrant scents emanating from within.  Several beds bursting with rosemary, lavender, thyme, and other herbs frame the shop's cobblestoned walk."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "184": "southeast",
+      "186": "northeast",
+      "188": "go dais",
+      "4011": "go bakery"
+    },
+    "timeto": {
+      "184": 0.2,
+      "186": 0.2,
+      "188": 0.2,
+      "4011": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1055,
+      583,
+      1077,
+      606
+    ],
+    "uid": [
+      13100044
+    ]
+  }
+}

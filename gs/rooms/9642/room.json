@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 9642,
+    "title": [
+      "[Temple Courtyard]"
+    ],
+    "description": [
+      "A low sandstone building crouches in the center of this expansive courtyard, its mass a dramatic contrast to the gracefully tapering towers that surround it.  Carved benches wide enough for two are connected by walkways made slippery with moss that grows lushly in the interstices between the flagstones."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "9641": "go door",
+      "9643": "southwest",
+      "9646": "southeast"
+    },
+    "timeto": {
+      "9641": 0.2,
+      "9643": 0.2,
+      "9646": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      687,
+      664,
+      697,
+      674
+    ],
+    "tags": [
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "Imaera's Lace",
+      "luckbloom blossom",
+      "motherwort",
+      "pink passionflower",
+      "pothinir grass",
+      "purple passionflower",
+      "red passionflower",
+      "soft white mushroom",
+      "wavepetal blossom",
+      "white passionflower",
+      "withered black mushroom",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      2191015
+    ]
+  }
+}

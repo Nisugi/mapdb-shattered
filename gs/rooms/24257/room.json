@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24257,
+    "title": [
+      "[Crystalline Depths, Terrace]"
+    ],
+    "description": [
+      "Hundreds of large, ovoid eggs with leathery shells crowd the raised plaza.  They wobble fretfully, cradled by vesicles sprouting from a fibrous coating that amost completely consumes the pockmarked surface of the platform.  Stringy lengths of the substance form long tendrils anchored to crags in the nearby rock walls.  In the shadow of the terrace, the ground is honeycombed with waxy chambers sealed with hardened resin."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24258": "east",
+      "24256": "north"
+    },
+    "timeto": {
+      "24258": 0.2,
+      "24256": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      355,
+      328,
+      380,
+      355
+    ],
+    "uid": [
+      13041305
+    ]
+  }
+}

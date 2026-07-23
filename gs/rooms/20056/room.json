@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20056,
+    "title": [
+      "[Monsoon Jungle, Corpse Copse]"
+    ],
+    "description": [
+      "What distinguishes this portion of the jungle is the abundant growth of rafflesia, many of the fungi in bloom with their enormous flame-hued flowers.  Lying low to the ground, the parasitic plants attach to the root systems of the multitude of liana vines growing up the trunks and limbs of a tight stand of rubber trees and a single ancient banyan tree.  The stench given off by the rafflesia blooms is pervasive, similar to that of rotting flesh and attracting flies by the hundreds."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20014": "west",
+      "20053": "east",
+      "20057": "south"
+    },
+    "timeto": {
+      "20014": 0.2,
+      "20053": 0.2,
+      "20057": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1381,
+      421,
+      1400,
+      440
+    ]
+  }
+}

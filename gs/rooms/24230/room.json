@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24230,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Moisture clings to the rippled rock walls, beading and sluicing downward at intervals.  At a sharp bend in the passage, the tunnel floor rucks upward at an angle.  A craggy jumble of broken stone riddled with gem-bright inclusions clutters the low ground and makes for treacherous footing."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24231": "west",
+      "24229": "southwest"
+    },
+    "timeto": {
+      "24231": 0.2,
+      "24229": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1395,
+      416,
+      1420,
+      439
+    ],
+    "uid": [
+      13041106
+    ]
+  }
+}

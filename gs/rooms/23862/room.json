@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23862,
+    "title": [
+      "[Moonsedge, Bramble Street]"
+    ],
+    "description": [
+      "All that remains of a once-prosperous alchemist's shop is a pile of charred wreckage.  A gleaming steel sign protrudes from the ruins, its edges catching the moonlight.  The glass of broken vials and beakers litters the destruction, shining like a reflected constellation of stars from the collapsed pile of stone and wood."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23858": "north",
+      "23860": "west",
+      "23863": "south"
+    },
+    "timeto": {
+      "23858": 0.2,
+      "23860": 0.2,
+      "23863": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      377,
+      344,
+      400,
+      362
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577022
+    ]
+  }
+}

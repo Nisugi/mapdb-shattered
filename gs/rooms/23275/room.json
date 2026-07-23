@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 23275,
+    "title": [
+      "[Sorcerer's Isle, Cliff]"
+    ],
+    "description": [
+      "Barely visible at this end of the island are the silhouettes of both banks of the river.  The occasional pier for the random boats and barges that traverse this waterway extends like a dark finger into a indigo night.  The sounds of baritone bullfrogs and tenor crickets create an evening symphony.",
+      "Clearly visible at this end of the island are both banks of the river.  The occasional pier for the random boats and barges that traverse this waterway, and a motley assortment of grazing livestock spot the grassy knolls sloping down towards the rocky shores."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "23274": "southeast",
+      "23276": "north"
+    },
+    "timeto": {
+      "23274": 0.2,
+      "23276": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      958,
+      325,
+      985,
+      353
+    ],
+    "tags": [
+      "blue passionflower",
+      "broken twig",
+      "cactus flower",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "meta:forage-sensed:night:2022-09",
+      "pepperthorn root",
+      "small wild rose",
+      "stalk of chicory",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "yellow passionflower",
+      "yellow primrose"
+    ],
+    "uid": [
+      14202010
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6899,
+    "title": [
+      "[Smuggling Tunnels, Storage]"
+    ],
+    "description": [
+      "Rudimentary animal pens, small and cramped in this limited space, divide the room off.  The northern edge of them has been scorched and damaged, but the rest still stand, devoid of occupants.  Torches still burn in their holders on the walls, filling the room with a ruddy glow."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6895": "east",
+      "6897": "north",
+      "6898": "southeast"
+    },
+    "timeto": {
+      "6895": 0.2,
+      "6897": 0.2,
+      "6898": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1050,
+      1329,
+      1060,
+      1339
+    ],
+    "tags": [
+      "cave moss",
+      "creature:giant marmot",
+      "creature:wraith",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37029
+    ]
+  }
+}

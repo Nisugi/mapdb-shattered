@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8426,
+    "title": [
+      "[Thanatoph Bowels, Cavern]"
+    ],
+    "description": [
+      "The thin path continues along the underground stream, the path treacherous and twisted as it skirts a forest of stalactites.  Below, in the thin cut, faint illumination creates odd reflections that dance upon the surface of the water.  Muffled quakes shatter the silence at random intervals and send up clouds of dust, but there is no trace of their source."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest, west"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8425": "southwest",
+      "8427": "north",
+      "8430": "west"
+    },
+    "timeto": {
+      "8425": 0.2,
+      "8427": 0.2,
+      "8430": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1328,
+      699,
+      1338,
+      709
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293045
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21663,
+    "title": [
+      "[Cliffwalk, Narrow Ledge]"
+    ],
+    "description": [
+      "A sheer drop-off punctuates any attempts at travel toward the west, while a narrow, rocky trail funnels off to the east.  Some craggy steps carved into the cliff appear to lead downward toward an open space filled with greenery below.  The scratching of claws against stone can be heard from somewhere close by, but the identity of the creature causing it is obscured by the darkness."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21662": "east",
+      "21664": "down"
+    },
+    "timeto": {
+      "21662": 0.2,
+      "21664": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      436,
+      380,
+      448,
+      394
+    ],
+    "uid": [
+      7129007
+    ]
+  }
+}

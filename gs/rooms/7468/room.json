@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7468,
+    "title": [
+      "[Dark Grotto, Small Tunnel]"
+    ],
+    "description": [
+      "The tunnel is quiet.  Abnormally so.  Even the sounds that you make as you navigate the tunnel are muted and seem to die in the air almost immediately.  There are no echoes from the stone surfaces as one might expect in a tunnel through solid rock."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, southwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7467": ";e fput 'kneel' unless kneeling? or (Char.race =~ /Dwarf|Halfling|Gnome/); move 'southwest'",
+      "7469": ";e fput 'kneel' unless kneeling? or (Char.race =~ /Dwarf|Halfling|Gnome/); move 'south'",
+      "7475": ";e fput 'kneel' unless kneeling? or (Char.race =~ /Dwarf|Halfling|Gnome/); move 'northeast'"
+    },
+    "timeto": {
+      "7467": 0.2,
+      "7469": 0.2,
+      "7475": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      860,
+      934,
+      870,
+      944
+    ],
+    "tags": [
+      "magru",
+      "some cave moss",
+      "some glowing green lichen"
+    ],
+    "uid": [
+      94011
+    ]
+  }
+}

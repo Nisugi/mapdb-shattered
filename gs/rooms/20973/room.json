@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20973,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "To the east, the surroundings become progressively less rocky.  Rose bushes, blooming riotously in a variety of colors, spring from the ground and creep tenaciously through the rocky outcroppings.  Verdant vines surround a small shrine against the wall.  A few bouquets of maidenhair fern and roses are propped in front of the shrine."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20972": "west",
+      "20974": "east"
+    },
+    "timeto": {
+      "20972": 0.2,
+      "20974": 0.2
+    }
+  }
+}

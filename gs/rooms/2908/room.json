@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 2908,
+    "title": [
+      "[Southern Slopes, Alpine Ridge]"
+    ],
+    "description": [
+      "Aspen cover the ridge, some as slender as an elf's wrist.  The trees are almost as white as the snow, a stark contrast to the dark colored spruce and maple that also reside upon this mountain.  Peculiarly, the aspen spring from the ground perpendicular to the angled ridge, only to curve straight upwards after a few feet.  Northwards, the grade of the mountain steepens until it joins a rocky shelf above."
+    ],
+    "paths": [
+      "Obvious paths: east, west, up"
+    ],
+    "location": "the Sleeping Lady Mountains",
+    "wayto": {
+      "2902": "west",
+      "2909": ";e move 'east'",
+      "2918": "up"
+    },
+    "timeto": {
+      "2902": 0.2,
+      "2909": 0.2,
+      "2918": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      1105,
+      394,
+      1115,
+      404
+    ],
+    "tags": [
+      "angelica root",
+      "bright red teaberry",
+      "broken twig",
+      "frostweed",
+      "iceblossoms",
+      "murdroot",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some angelica root",
+      "some bolmara lichen",
+      "some tree bark",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4560022
+    ]
+  }
+}

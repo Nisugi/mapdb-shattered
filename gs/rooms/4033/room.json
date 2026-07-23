@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4033,
+    "title": [
+      "[Hall of Patrons, Vestibule]"
+    ],
+    "description": [
+      "Cool marble floors and frescoed walls enclose this spacious entryway.  Candlelight flickers brightly from brass wall sconces, illuminating the area and seamless marble columns support a large archway to the north, opening into a large rotunda.  To the south, large gated doors stand open."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "745": "north",
+      "1830": ";e fput 'unhide' if invisible?; 4.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:High Plains, Moorgate|Wraithenmist, Fishing Dock|Maaghara Labyrinth)/; if result == '[Wraithenmist, Fishing Dock]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "4034": "east",
+      "4038": "go doors",
+      "9823": ";e fput 'unhide' if invisible?; 4.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:High Plains, Moorgate|Wraithenmist, Fishing Dock|Maaghara Labyrinth)/; if result == '[Maaghara Labyrinth]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "10010": ";e fput 'unhide' if invisible?; 4.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:High Plains, Moorgate|Wraithenmist, Fishing Dock|Maaghara Labyrinth)/; if result == '[High Plains, Moorgate]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }"
+    },
+    "timeto": {
+      "745": 0.2,
+      "1830": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 2.8; else; nil; end",
+      "4034": 0.2,
+      "4038": 0.2,
+      "9823": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 2.8; else; nil; end",
+      "10010": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 2.8; else; nil; end"
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      368,
+      2138,
+      503,
+      2191
+    ],
+    "tags": [
+      "meta:mapcategory:Elven Nations",
+      "meta:mapname:Elven Nations - Ta'Illistim Buildings",
+      "meta:mapshortname:Ta'Illistim Buildings"
+    ],
+    "uid": [
+      13109002
+    ]
+  }
+}

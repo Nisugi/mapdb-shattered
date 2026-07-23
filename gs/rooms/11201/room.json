@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11201,
+    "title": [
+      "[An Ancient Oak]"
+    ],
+    "description": [
+      "This branch is about as high as you can go, since the next one appears to be about 8 feet over your head.  It's not a particularly comfortable spot, as the branch you're standing on is only about 2 feet thick.  Far above, you can see an armored skeleton impaled on a broken branch.  It's hard to imagine how it got up there, much less managed to impale itself horizontally on the branch."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11162": "down"
+    },
+    "timeto": {
+      "11162": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      913,
+      565,
+      923,
+      575
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102070
+    ]
+  }
+}

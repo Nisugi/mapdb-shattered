@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 1104,
+    "title": [
+      "[Dead Plateau]"
+    ],
+    "description": [
+      "The Dead Plateau's interior spreads out to the northeast as far as the eye can see.  A flat expanse of wind-scoured rock, the plateau would be easily traversable except for the myriad crevices and cracks that run helter-skelter throughout the interior.  Some are small and easily crossed, while others yawn widely with no discernible bottom.  Only the edge of the plateau appears relatively intact, and it is this edge that the trail follows."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1103": "southeast",
+      "1105": "northeast"
+    },
+    "timeto": {
+      "1103": 0.2,
+      "1105": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1074,
+      928,
+      1084,
+      938
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ephlox moss",
+      "luckbloom blossom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some ephlox moss",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13001006
+    ]
+  }
+}

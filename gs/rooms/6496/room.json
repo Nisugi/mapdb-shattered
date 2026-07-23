@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6496,
+    "title": [
+      "[Monastery, Hallway]"
+    ],
+    "description": [
+      "This narrow cramped hallway is just an extension of that to the south.  The stones in the walls, floor and ceiling continue to be ill-fitted and uneven.  The prisonlike quality of this area is heightened by the drab bare wall which abruptly ends the hallway to the north. Six identical wooden doors lead off this hallway."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6495": "south"
+    },
+    "timeto": {
+      "6495": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      255,
+      821,
+      265,
+      831
+    ],
+    "tags": [
+      "creature:ki-lin",
+      "creature:monastic lich",
+      "creature:spectral monk"
+    ],
+    "uid": [
+      95173
+    ]
+  }
+}

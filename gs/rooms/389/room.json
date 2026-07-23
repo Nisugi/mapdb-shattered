@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 389,
+    "title": [
+      "[Moot Hall, Storage Hall]"
+    ],
+    "description": [
+      "You are in a darkly lit hallway which travels east and west.  On the north wall is a curtained opening."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "388": "west",
+      "24638": "east"
+    },
+    "timeto": {
+      "388": 0.2,
+      "24638": 0.2
+    },
+    "image": "wl-moot_hall-1486755929.png",
+    "image_coords": [
+      861,
+      1120,
+      1003,
+      1180
+    ],
+    "tags": [
+      "locker",
+      "no-auto-map",
+      "publiclockers",
+      "publiclockers"
+    ],
+    "uid": [
+      54002
+    ]
+  }
+}

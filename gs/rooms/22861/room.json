@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22861,
+    "title": [
+      "[Fate's Holding, The Cauldron]"
+    ],
+    "description": [
+      "Curtains of grandpa's beard moss drape smaller tree species with their scraggly stems, slowly descending into pendant shapes that brush the rocky terrain with their curly ends.  Burning brightly in a small clearing off the edge of the path, a bonfire covered with a cauldron-strung dried oak tripod dispels the dark of the woods.  Nearly luminous in the firelight, peat moss blankets those trees untouched by its loftier cousin and is home to stepping stones that connect several huts lurking in the forest's miasma to the path."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22860": "east",
+      "22862": "northwest"
+    },
+    "timeto": {
+      "22860": 0.2,
+      "22862": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      397,
+      873,
+      417,
+      893
+    ],
+    "tags": [
+      "dark cyan mistbloom",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "pale peach mistbloom"
+    ],
+    "uid": [
+      8083133
+    ]
+  }
+}

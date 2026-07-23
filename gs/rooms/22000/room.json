@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 22000,
+    "title": [
+      "[Hinterwilds, Boreal Forest]"
+    ],
+    "description": [
+      "Despite the intensity of the cold, life flourishes in small sanctuaries cradled by the boles of great conifers.  Patches of bright-berried holly grow despite rime caking their spiked leaves.  The trees themselves, spruce, pine, tamarack, and fir, are laden with cones and richly green, as if the cruel weather is little bother to them."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21999": "east",
+      "22001": "southwest"
+    },
+    "timeto": {
+      "21999": 0.2,
+      "22001": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      821,
+      841,
+      835,
+      855
+    ],
+    "tags": [
+      "angelica root",
+      "black acorn",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "frostweed",
+      "gok nut",
+      "handful of pinenuts",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wintergreen leaf",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503141
+    ]
+  }
+}

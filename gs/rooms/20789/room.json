@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20789,
+    "title": [
+      "[Nishaye Accoutrements]"
+    ],
+    "description": [
+      "Continuing from the western room, the kakore plank floor glows warmly beneath the moonlight that spills from a broad window of artfully distorted glass.  Marble tiles overtake the golden wood as it transitions northward, their soft creamy hue mirroring the textured walls and ceiling.  A framed spray of preserved fireleaf leaves is flanked by two bronze sconces above a glossed red maple trestle table."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20775": "west"
+    },
+    "timeto": {
+      "20775": 0.2
+    }
+  }
+}

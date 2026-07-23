@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 7168,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "Here a few of the perfectly fitted granite blocks of the crypt have been chipped away flake by flake over the ages by persistent forces.  Brownish mosses and powdery lichen have taken hold in the crannies, further weakening the stone.  The sharp bits of stone are scattered over the blunter pebbles of the path."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7167": "south",
+      "7169": "north"
+    },
+    "timeto": {
+      "7167": 0.2,
+      "7169": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      193,
+      833,
+      203,
+      843
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:goblin",
+      "creature:lesser ghoul",
+      "creature:phantom",
+      "creature:skeleton",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      18010
+    ]
+  }
+}

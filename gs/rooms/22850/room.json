@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22850,
+    "title": [
+      "[Innocent's End, The Adventurers]"
+    ],
+    "description": [
+      "The cobblestones merge into the wood planking that forms the walkway, the sideless deck connected to several ship-shaped buildings by brightly painted gangplanks.  Cannons flank each windowed ship, occasionally firing a volley of confetti across the area, the parti-colored parchment dotting the crystalline blue waters below."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22848": "northeast",
+      "22851": "southwest"
+    },
+    "timeto": {
+      "22848": 0.2,
+      "22851": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1112,
+      917,
+      1133,
+      941
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083122
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20019,
+    "title": [
+      "[Circle of Trees, Ground Level]"
+    ],
+    "description": [
+      "Warm breezes consistently sweep the area, bringing with them the faint scent of brine, and rustling the leaves of the nearby rosewood tree.  A woven rope hangs down from some unknown height and it sways gently with the slow, steady movement of the branches high above."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20017": "southeast",
+      "20020": "go rope",
+      "20121": "north"
+    },
+    "timeto": {
+      "20017": 0.2,
+      "20020": 0.2,
+      "20121": 0.2
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20542,
+    "title": [
+      "[Caligos Isle, Shadow Playground]"
+    ],
+    "description": [
+      "The air weighs heavily with the overwhelming scent of sulfur, the plumes of gas stabbing out from vein-like fissures covering the shadowed ground.  Loose rocks, jarred from the inward angled walls, become heated projectiles as they roll across the temperamental fissures."
+    ],
+    "paths": [
+      "Obvious exits: northwest, up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20502": "go fissure",
+      "20541": "up",
+      "20547": "northwest"
+    },
+    "timeto": {
+      "20502": 0.2,
+      "20541": 0.2,
+      "20547": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      605,
+      201,
+      618,
+      212
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 10554,
+    "title": [
+      "[Lunule Weald, Knoll]"
+    ],
+    "description": [
+      "A piercing whistle reverberates through the area, drowning out all other sound.  The ground slopes slightly and the thick grass is slick and treacherous.  A single bleached, jagged bone is set into the ground and tethered to the bone is a small piece of thick blue material, flapping in the light breeze."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10553": "northeast",
+      "10555": "southeast"
+    },
+    "timeto": {
+      "10553": 0.2,
+      "10555": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      519,
+      1585,
+      529,
+      1597
+    ],
+    "tags": [
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of currants",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      14016016
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 13274,
+    "title": [
+      "[West Wing]"
+    ],
+    "description": [
+      "The corridor stretches away to the north and southeast.  The high vaulted ceiling lowers here, supporting a small chandelier filled with burning, cream-colored candles."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Lost Home",
+    "wayto": {
+      "13273": "southeast",
+      "13448": "north"
+    },
+    "timeto": {
+      "13273": 0.2,
+      "13448": 0.2
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      185,
+      174,
+      242,
+      227
+    ],
+    "uid": [
+      13112012
+    ]
+  }
+}

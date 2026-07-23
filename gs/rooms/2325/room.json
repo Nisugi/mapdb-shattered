@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2325,
+    "title": [
+      "[Temple Burrow, Lumnis Street]"
+    ],
+    "description": [
+      "This area is very quiet except for the serene sounds of a tiny runnel of icy water tripping down the edge of the street.  Most of the hustle and bustle seems to be in front of the Temple, leaving this place devoid of activity.  A subtle pattern of interlocking rings is picked out in the cobblestones, lightly rimed with ice."
+    ],
+    "paths": [
+      "Obvious paths: east, up"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2322": "east",
+      "2332": "up"
+    },
+    "timeto": {
+      "2322": 0.2,
+      "2332": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      848,
+      432,
+      884,
+      468
+    ],
+    "uid": [
+      4042016
+    ]
+  }
+}

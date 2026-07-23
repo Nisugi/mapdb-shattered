@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 24067,
+    "title": [
+      "[Garden of the Spirit, Fountain]"
+    ],
+    "description": [
+      "Cobalt tiled pathways surrounded in bright yellow moss converge upon this small courtyard, which is filled with the soft sound of mechanical buzzing and purring.  At the heart of the space, a half-wall of metallic parrots lifts from the glass-like surface of a small pool of water recessed into the ground.  Rising from the aquatic depths, a beautiful copper statue greets a copper and carnelian sun that is brightly illuminated by some unseen source."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, southwest, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24062": "southeast",
+      "24063": "east",
+      "24064": "northeast",
+      "24065": "northwest",
+      "24066": "southwest"
+    },
+    "timeto": {
+      "24062": 0.2,
+      "24063": 0.2,
+      "24064": 0.2,
+      "24065": 0.2,
+      "24066": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      757,
+      577,
+      783,
+      604
+    ],
+    "tags": [
+      "supernode"
+    ],
+    "uid": [
+      7110215
+    ]
+  }
+}

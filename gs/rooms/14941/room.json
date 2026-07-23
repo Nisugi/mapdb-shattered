@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 14941,
+    "title": [
+      "[Peaceful Meadow, Oak Tree]"
+    ],
+    "description": [
+      "Standing alone in the center of this peaceful meadow is a gigantic oak tree.  Wildflowers have grown haphazardly throughout the grass creating an array of colors that spreads across the entire meadow.  Off in the distance a small group of tawny deer can be seen grazing, with an enormous buck keeping watch."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14940": "west"
+    },
+    "timeto": {
+      "14940": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      676,
+      159,
+      747,
+      207
+    ],
+    "uid": [
+      101170
+    ]
+  }
+}

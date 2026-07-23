@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 14078,
+    "title": [
+      "[Castle Varunar, Stables]"
+    ],
+    "description": [
+      "Rows of rotting leather harnesses and rusted bits are arranged on the stained wooden walls.  A pile of mildewed saddle blankets has been tossed carelessly in the corner and a decomposed saddle rests on one of the many stall doors."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14075": "south",
+      "14077": "northwest"
+    },
+    "timeto": {
+      "14075": 0.2,
+      "14077": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      760,
+      75,
+      770,
+      85
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some angelica root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750073
+    ]
+  }
+}

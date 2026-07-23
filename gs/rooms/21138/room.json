@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21138,
+    "title": [
+      "[Reim Settlement, Dungeon]"
+    ],
+    "description": [
+      "A single, narrow hole is carved directly overhead, casting a spotlight into the center of the dungeon.  Water trickles down the moss-covered stone walls, the drops echoing loudly amidst the sounds of strange clicking, hissing, and screams.  The stairwell narrows as it continues down, deeper into the dungeon."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21137": "up",
+      "21139": "down"
+    },
+    "timeto": {
+      "21137": 0.2,
+      "21139": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      207,
+      604,
+      222,
+      617
+    ]
+  }
+}

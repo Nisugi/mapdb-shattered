@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 8445,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "The bleak, grey landscape stretches out, above and below the path.  A dirty white fungus crawls up the cliff, its surface veined with brownish fibers and broken by occasional yellowish pustules.  It looks like it should be poisonous, whether it is or not."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8444": "southwest",
+      "8446": "north"
+    },
+    "timeto": {
+      "8444": 0.2,
+      "8446": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      570,
+      803,
+      580,
+      813
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:dark shambler",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some alder bark",
+      "some angelica root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16059
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20540,
+    "title": [
+      "[Damsel of the Deep, Main Deck]"
+    ],
+    "description": [
+      "A natural coating of rubbed teak oil leaves the decking planks gleaming in the moonlight, while encompassing brass railings have been polished to the point where one can see their own reflection at a glance.  The softer summer rings striating the teak planks have been worn ever so slightly, giving a natural no-slip purchase underfoot.  Though no deck chairs are present, there remains ample standing room along the railings, gifting an unfettered view of the moonlit waters below."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Damsel of the Deep",
+    "wayto": {
+      "20253": "go gangplank",
+      "20472": "north",
+      "20475": "south"
+    },
+    "timeto": {
+      "20253": 0.2,
+      "20472": 0.2,
+      "20475": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      483,
+      686,
+      497,
+      699
+    ]
+  }
+}

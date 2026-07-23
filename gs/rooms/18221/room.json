@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 18221,
+    "title": [
+      "[Stryos Home, Smithy]"
+    ],
+    "description": [
+      "The ground floor of the smithy is one large room with an open back wall.  Hammers and tongs hang from the walls while chisels and other tools lay arranged neatly on wooden benches around the room.  Four grinding wheels of differing coarseness, two sturdy anvils, and three quenching barrels are spread around the stone floor.  Braziers in each corner of the room glow brightly, casting shadows around the room.  A cobblestone path leads back to the front of the house."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "wayto": {
+      "18220": "go path",
+      "18222": "northeast"
+    },
+    "timeto": {
+      "18220": 0.2,
+      "18222": 0.2
+    }
+  }
+}

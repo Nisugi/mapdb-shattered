@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21296,
+    "title": [
+      "[Shield Thyself, Extension]"
+    ],
+    "description": [
+      "Polished cobblestones, lined with chipped curbs, stretch across the floor of the narrow shop, while high above colorful canvas squares are layered and stretched taut to form a protective canopy over the wares.  Boarded up windows are fitted with hooks and pegs to display some of the wares for sale here, while a small woven basket on the ground holds other items."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "21251": "south"
+    },
+    "timeto": {
+      "21251": 0.2
+    },
+    "uid": [
+      8212655
+    ]
+  }
+}

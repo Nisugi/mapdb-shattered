@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22035,
+    "title": [
+      "[Angargreft, Spirit Walk]"
+    ],
+    "description": [
+      "The slabs of ruddy, iron-laden stone that comprise the floor slowly rise as the corridor bends to the northeast.  To either side of the walkway, alcoves that are many times a man's height are recessed into the walls, their edges rough and obviously the work of primitive architects.  They are denuded of whatever treasures they once held, but pottery shards and bits of broken bone swept to the corridor's borders hint at vases and ancient art."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22025": "west",
+      "22143": "northeast"
+    },
+    "timeto": {
+      "22025": 0.2,
+      "22143": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      861,
+      549,
+      875,
+      565
+    ],
+    "uid": [
+      7503428
+    ]
+  }
+}

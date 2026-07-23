@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20154,
+    "title": [
+      "[Cloud Forest, Giant Banyans]"
+    ],
+    "description": [
+      "In this cluster of two dozen enormous banyans, it becomes difficult to distinguish what set of woody tubers belong to each specific tree as the makeshift trunks entwine freely.  Spreading round crowns of elliptical leaves cover the area above with a thick yellow-green canopy.  Much further below, aerial-generated roots dig shallowly into the earth to produce a thin surface network.  On some of the largest of these strangler figs, scaly grey bark has fallen off to expose a smooth black inner core."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest, northwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20153": "northeast",
+      "20155": "northwest",
+      "20157": "southwest",
+      "20159": "east"
+    },
+    "timeto": {
+      "20153": 0.2,
+      "20155": 0.2,
+      "20157": 0.2,
+      "20159": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      679,
+      1760,
+      700,
+      1778
+    ]
+  }
+}

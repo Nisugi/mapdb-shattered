@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 2409,
+    "title": [
+      "[Icemule Trace, South Road]"
+    ],
+    "description": [
+      "A narrow house juts into the street, as though pushed off its foundation by the expanding gaming hall to the southwest.  You step carefully along the cobblestones and try not to glance into the open window at street level."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2302": "north",
+      "2410": "south"
+    },
+    "timeto": {
+      "2302": 0.2,
+      "2410": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      583,
+      964,
+      619,
+      1000
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042228
+    ]
+  }
+}

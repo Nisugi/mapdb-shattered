@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 495,
+    "title": [
+      "[Coastal Cliffs]"
+    ],
+    "description": [
+      "Deep crevices have split the solid rock beneath your feet, and you catch a glimpse of what must surely be the center of Elanthia as you carefully step over and around them.  The sound of the sea echoes up through some of the crevices, indicating the presence of underground water flows."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "494": "northeast",
+      "496": "west"
+    },
+    "timeto": {
+      "494": 0.2,
+      "496": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      214,
+      826,
+      224,
+      836
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:carrion worm",
+      "creature:sea nymph",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      67015
+    ]
+  }
+}

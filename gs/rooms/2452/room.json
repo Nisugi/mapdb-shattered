@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2452,
+    "title": [
+      "[Icemule Trace, East Road]"
+    ],
+    "description": [
+      "Short, sturdy buildings line both sides of the road here, providing homes to the merchants of Icemule Trace.  A gnarled and twisted tree guards the south edge of the road, its roots snaking along the dirt road underfoot.  Beneath the tree, a scattering of leaves litters the ground."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2451": "west",
+      "2455": "east",
+      "2456": "south"
+    },
+    "timeto": {
+      "2451": 0.2,
+      "2455": 0.2,
+      "2456": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      937,
+      788,
+      973,
+      824
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042304
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11272,
+    "title": [
+      "[Zoo, Slate Path]"
+    ],
+    "description": [
+      "The skeleton of a long-dead crocodile rests on a small island in the middle of one of the tanks.  Beside it lies what was probably its last meal, the remains of a half-eaten man in rotted leather armor.  The other pool holds a small variety of catfish, and a large school of minnows upon which the catfish feed."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11271": "northwest"
+    },
+    "timeto": {
+      "11271": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      535,
+      843,
+      545,
+      853
+    ],
+    "tags": [
+      "creature:crocodile",
+      "creature:monkey"
+    ],
+    "uid": [
+      377056
+    ]
+  }
+}

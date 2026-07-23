@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 18786,
+    "title": [
+      "[New Look, Short and Tall]"
+    ],
+    "description": [
+      "Here inside the tent, the light wicker frame that provides support is just visible between the wool blankets used to help muffle sound.  A massive apparatus bearing a strong resemblance to a stretching rack is dwarfed only by a device whose purpose seems to involve a great deal of crushing and compacting.  Stuck into the ground is a tall pole marked off at intervals with red paint."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "18785": "west",
+      "18790": "southeast",
+      "18791": "northeast"
+    },
+    "timeto": {
+      "18785": 0.2,
+      "18790": 0.2,
+      "18791": 0.2
+    },
+    "image_coords": [
+      547,
+      595,
+      563,
+      611
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      9006448
+    ]
+  }
+}

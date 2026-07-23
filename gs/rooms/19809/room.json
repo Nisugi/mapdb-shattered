@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19809,
+    "title": [
+      "[Empath Guild, Alchemic Storage]"
+    ],
+    "description": [
+      "Dark and light bricks line the walls from floor to ceiling and are illuminated by copper oil sconces hung from decorative wrought iron hooks.  Glass-front cupboards etched with acantha leaves line the three walls above cedar counter tops, which have storage drawers beneath."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19807": "west"
+    },
+    "timeto": {
+      "19807": 0.2
+    },
+    "tags": [
+      "empath alchemy shop",
+      "Solhaven empath alchemy shop"
+    ]
+  }
+}

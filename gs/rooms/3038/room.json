@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 3038,
+    "title": [
+      "[Icemule Trace, Exterior]"
+    ],
+    "description": [
+      "To the south, the glow of lamps backlights the protective town walls, providing assurance that civilization is nearby.  Continuing northward, the snowy path climbs a small hill before disappearing into the darkness created by a stand of trees.  In the quiet of the night, the soft strain of tavern music drifts on the wind."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "3039": "go pathway",
+      "3069": "south"
+    },
+    "timeto": {
+      "3039": 0.2,
+      "3069": 0.2
+    }
+  }
+}

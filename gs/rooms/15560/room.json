@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 15560,
+    "title": [
+      "[Phelin's Outfitting]",
+      "[Phelin's General Store]"
+    ],
+    "description": [
+      "Beneath a high arched ceiling, a tattered merchant permit hangs on one of the textured blue silk walls.  A carved oak table and an engraved pine case sit in opposite corners while a worn rug rests on a dark mahogany floor."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "15559": "east"
+    },
+    "timeto": {
+      "15559": 0.2
+    }
+  }
+}

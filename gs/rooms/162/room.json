@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 162,
+    "title": [
+      "[Ta'Illistim, Vaeshean Wey]"
+    ],
+    "description": [
+      "The deep grey slate roof of the local clerical shop is lined with shallow grooves from years of wind and weather.  Thick beds of acantha intermingled with blaestonberry bushes surround the building, the fragrance of the blossoms permeating the air.  An engraved silver sign is tacked to the blue front door."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "161": "north",
+      "163": "south",
+      "13297": "go shop"
+    },
+    "timeto": {
+      "161": 0.2,
+      "163": 0.2,
+      "13297": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      243,
+      595,
+      265,
+      615
+    ],
+    "uid": [
+      13101007
+    ]
+  }
+}

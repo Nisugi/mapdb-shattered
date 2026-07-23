@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 7061,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Massive piles of musty dirt and rubble make squeezing through narrow openings in this roughly hewn passage quite difficult.  The tunnel branches in three directions here."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7060": "northeast",
+      "7062": "southwest",
+      "7069": "north"
+    },
+    "timeto": {
+      "7060": 0.2,
+      "7062": 0.2,
+      "7069": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      296,
+      872,
+      306,
+      882
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42513
+    ]
+  }
+}

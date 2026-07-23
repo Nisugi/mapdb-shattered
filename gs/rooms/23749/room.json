@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23749,
+    "title": [
+      "[Dark Grotto, Long Stairway]"
+    ],
+    "description": [
+      "A gargantuan stairway descends from the landing here, reaching down along a solid stone wall into a huge cavern, farther than you can see.  The stair is a marvel, an engineering feat of unparalleled proportions.  The broad steps are more than twenty feet wide, some seven or eight feet deep, and about three feet high.  The floor of the huge cavern lies so far below that all detail is lost in the distance.  A large, dark tunnel has been bored into the stone wall."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "23748": ";e waitrt?; 8.times { if standing?; break; else; fput 'stand'; sleep 0.2; waitrt?; end }; move 'down'; sleep 0.2; waitrt?; 8.times { if standing?; break; else; fput 'stand'; sleep 0.2; waitrt?; end }; waitrt?",
+      "23750": "go tunnel"
+    },
+    "timeto": {
+      "23748": ";e if Spell['Haste'].active?; (15 * [((80 - ([Spells.majorelemental,Stats.level].min/5) - (Skills.elair/5)) / 100.0), 0.4].max).floor + 0.2; else; 15.2; end",
+      "23750": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      1001,
+      489,
+      1012,
+      498
+    ],
+    "uid": [
+      94036
+    ]
+  }
+}

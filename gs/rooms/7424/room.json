@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7424,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "Dark mud covers the ground making each step more difficult in maintaining your balance.  The mud carries a rather putrid scent which you wish you hadn't bothered to breathe in."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7410": "northeast",
+      "7425": "south"
+    },
+    "timeto": {
+      "7410": 0.2,
+      "7425": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1177,
+      109,
+      1187,
+      119
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158020
+    ]
+  }
+}

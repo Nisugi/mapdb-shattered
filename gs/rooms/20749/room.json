@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20749,
+    "title": [
+      "[Windfellow's Retreat, Courtyard]"
+    ],
+    "description": [
+      "The keep widens dramatically in this space, exposing a length of open ground with full view of the misty skies above.  Underneath is a heavy layer of straw which serves to reinforce footing and cut down on muddy conditions.  Dotting the courtyard are a variety of wagons and tents, many with signs proclaiming their wares."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20748": "go archway",
+      "20750": "go ink-splattered wagon",
+      "20751": "go white wagon",
+      "20752": "go doors",
+      "20762": "go ebonwood wagon",
+      "20763": "east"
+    },
+    "timeto": {
+      "20748": 0.2,
+      "20750": 0.2,
+      "20751": 0.2,
+      "20752": 0.2,
+      "20762": 0.2,
+      "20763": 0.2
+    }
+  }
+}

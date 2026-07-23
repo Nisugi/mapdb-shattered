@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 16115,
+    "title": [
+      "[A Fallen Giant]"
+    ],
+    "description": [
+      "The tumble of fast-moving water suffuses the air with constant sound and a glimmering display of light dances through the trees that edge this stretch of grass and thick scrub.  The remnant of an ancient tree fills this clearing.  The sheer breadth of the stump and its ragged summit overhead can only hint at the once great majesty of this forest king.",
+      "The tumble of fast-moving water suffuses the air with constant sound and the rough, gnarled boughs of trees give way here to stretch of grass and thick scrub.  The remnant of an ancient tree fills this clearing, its height bare of bark and bleached to the mottled hue of bone.  The sheer breadth of the stump and its ragged summit overhead can only hint at the once great majesty of this forest king.  A rough track cuts through the woods to the north."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "16016": "north",
+      "16054": "go bore"
+    },
+    "timeto": {
+      "16016": 0.2,
+      "16054": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2691,
+      1613,
+      2713,
+      1635
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "brostheras grass",
+      "chronomage",
+      "daggerstalk mushroom",
+      "flaeshorn berry",
+      "flaming violet",
+      "flathead mushroom",
+      "genkew mushroom",
+      "Imaera's Lace",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pink clover blossom",
+      "pothinir grass",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "tobacco leaves",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      2104401
+    ]
+  }
+}

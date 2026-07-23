@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19079,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "The air smells moister here, evidence that water is somewhere nearby. There is more rubble in this section of the natural corridor, and footing is a bit treacherous here.  There is a slight depression in the ground to one side of the trail, and stones dislodged by your passage clatter into it."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19078": "south",
+      "19080": "northeast"
+    },
+    "timeto": {
+      "19078": 0.2,
+      "19080": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1075,
+      658,
+      1088,
+      670
+    ]
+  }
+}

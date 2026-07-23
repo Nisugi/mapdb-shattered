@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18836,
+    "title": [
+      "[The Lorikeet's Aviary, Workroom]"
+    ],
+    "description": [
+      "The room is bare and simply appointed, with a planked mahogany floor and a single long bench that runs the length of the chamber.  A parchment sign is tacked on the wall just to one side of the only doorway."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18824": "go doorway"
+    },
+    "timeto": {
+      "18824": 0.2
+    }
+  }
+}

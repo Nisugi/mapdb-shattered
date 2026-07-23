@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20984,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Mounds have been made in this area, obviously not natural, yet blending in with the surroundings.  A dark stone walkway snakes along the rise, leading to a cavern hollowed out of the largest of the hills.  A white chalk crown is traced on the mound's side, the contrast against the dark soil clearly visible in the starlight.  Below the mound, the grassy expanse of the bailey spreads out into the darkness.",
+      "Mounds have been made in this area, obviously not natural, yet blending in with the surroundings.  A dark stone walkway snakes along the rise, leading to a cavern hollowed out of the largest of the hills.  A white chalk crown is traced on the mound's side, large enough to be visible from every vantage within the bailey.  Below the mound, the grassy expanse of the bailey spreads out in verdant glory."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20983": "southeast",
+      "20985": "go walkway",
+      "20986": "west"
+    },
+    "timeto": {
+      "20983": 0.2,
+      "20985": 0.2,
+      "20986": 0.2
+    },
+    "uid": [
+      14116019
+    ]
+  }
+}

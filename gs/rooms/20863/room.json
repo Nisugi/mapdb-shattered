@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20863,
+    "title": [
+      "[North Shore, Bay View]"
+    ],
+    "description": [
+      "The coast below seems to extend out for miles.  The ocean dances and sparkles as its deep waters constantly move governed only by the tides.  Off in the distance ships sail slowly across the horizon."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20862": "southwest",
+      "20864": "south",
+      "20871": "east"
+    },
+    "timeto": {
+      "20862": 0.2,
+      "20864": 0.2,
+      "20871": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      593,
+      663,
+      609,
+      679
+    ],
+    "uid": [
+      700307
+    ]
+  }
+}

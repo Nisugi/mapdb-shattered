@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2198,
+    "title": [
+      "[Eye of V'Tull, Inner Circle]"
+    ],
+    "description": [
+      "Ash drifts heavily in the air, and the continued formation of crystals causes the glowing rock to intensify the light as it bounces and compounds itself off the walls.  The thick layer of soot on the floor does little to insulate the heat that rises from beneath its surface."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2197": "northwest",
+      "2199": "southeast"
+    },
+    "timeto": {
+      "2197": 0.2,
+      "2199": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      795,
+      628,
+      803,
+      636
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom",
+      "some cave moss"
+    ],
+    "uid": [
+      3061003
+    ]
+  }
+}

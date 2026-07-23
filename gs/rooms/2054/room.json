@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2054,
+    "title": [
+      "[Teras Isle, River's Edge]"
+    ],
+    "description": [
+      "A strong river surges down from the southern mountain and away northeast toward the sea.  Across its width are strung a hundred sturdy ropes, intertwined through pulleys, anchored at both ends, and supporting an almost fluid wooden tunnel that bobs above the water as though likely to fall at any moment.  But the carved runes of countless dwarven craftsmen mark the entrance to the suspension bridge, and it is unlikely to fall before you grow old and grey."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2053": "west",
+      "2055": "go bridge",
+      "24522": "go shack"
+    },
+    "timeto": {
+      "2053": 0.2,
+      "2055": 0.2,
+      "24522": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      446,
+      377,
+      456,
+      387
+    ],
+    "tags": [
+      "red clover blossom",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3009020
+    ]
+  }
+}

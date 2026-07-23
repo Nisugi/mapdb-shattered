@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14870,
+    "title": [
+      "[Arboretum, Forest Path]"
+    ],
+    "description": [
+      "The leaf-covered path wanders through an area in transition.  Large tree specimens from the arboretum are surrounded by wild seedlings trying to stake out their territory, while sword ferns and underbrush have already established their domain.  A large moss-covered maple has fallen nearby, its roots at the base of the giant trunk flaring high into the air.",
+      "The leaf-covered path wanders through an area in transition.  Large tree specimens from the arboretum are surrounded by wild seedlings trying to stake out their territory, while sword ferns and underbrush have already established their domain.  A large moss-covered maple has fallen nearby, its roots at the base of the giant trunk flaring high into the air.  From overhead, squirrels can be heard scolding and occasionally seen leaping from tree to tree."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14869": "go trail",
+      "14873": "west",
+      "14874": "east"
+    },
+    "timeto": {
+      "14869": 0.2,
+      "14873": 0.2,
+      "14874": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      603,
+      472,
+      627,
+      497
+    ],
+    "uid": [
+      101085
+    ]
+  }
+}

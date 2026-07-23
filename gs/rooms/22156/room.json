@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22156,
+    "title": [
+      "[The Long Snow, Expanse]"
+    ],
+    "description": [
+      "A small hillock rises to the south, breaching out of an otherwise featureless expanse of white snow and dark sky.  Fireglow flickers at the summit, a lonesome beacon amid the oppressive gloom and bitter cold.  In the darkness, the sounds of barking sled dogs and muted chatter from up above travel strangely, carrying for unusual distances as hollow echoes."
+    ],
+    "paths": [
+      "Obvious paths: north, up"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22154": "up",
+      "22157": "north"
+    },
+    "timeto": {
+      "22154": 0.2,
+      "22157": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      741,
+      1459,
+      756,
+      1473
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503003
+    ]
+  }
+}

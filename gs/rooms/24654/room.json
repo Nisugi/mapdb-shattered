@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24654,
+    "title": [
+      "[Restroom]"
+    ],
+    "description": [
+      "Cramped and largely featureless, the restroom has chipped tile floors and is filled with a dull fluorescent hum.  The single porcelain sink, set beneath a scratched mirror, shows its years through spots and hairline cracks.  Scratched into the mirror's surface, a crude arrow points downward, accompanied by the bizarre instruction, \"Men, please use the ladies' urinal.\"  The faint smell of stale disinfectant lingers, but doesn't conceal the scent of urine."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "24655": "out"
+    },
+    "timeto": {
+      "24655": 0.2
+    },
+    "uid": [
+      13040111
+    ]
+  }
+}

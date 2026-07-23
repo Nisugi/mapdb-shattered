@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24297,
+    "title": [
+      "[Kresh Warrens, Chute]"
+    ],
+    "description": [
+      "Overhead, swirling vapor only partially conceals the deep claw marks that pattern the shadowed granite.  Several elongated egg casings jut from hollows in the rock nearer the tunnel floor and disgorge a viscous fluid from their ruptured sides.  The yellowish substance pools in the grooved stone and oozes over the lip of a nearby stone chute."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24296": "go chute",
+      "24302": "northwest",
+      "24303": "southwest"
+    },
+    "timeto": {
+      "24296": 0.2,
+      "24302": 0.2,
+      "24303": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1191,
+      614,
+      1225,
+      646
+    ],
+    "uid": [
+      13041115
+    ]
+  }
+}

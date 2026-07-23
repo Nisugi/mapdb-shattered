@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 20620,
+    "title": [
+      "[Bloodriven Village, Faida Lane]"
+    ],
+    "description": [
+      "Stretching high into the horizon to the east are the tall, white-capped peaks of the Dragonspine Mountains, sheer cliffs adorning the slopes like armor.  Battered cobblestones line the road, with tall buildings lining either side of the thoroughfare.  A crumbling stone wall is all that separates the town from the beginning of the mountain slopes."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20615": "southeast",
+      "20621": "go building",
+      "20623": "go space",
+      "20625": "northwest",
+      "21255": "go shack"
+    },
+    "timeto": {
+      "20615": 0.2,
+      "20621": 0.2,
+      "20623": 0.2,
+      "20625": 0.2,
+      "21255": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      733,
+      350,
+      762,
+      379
+    ],
+    "uid": [
+      8214516
+    ]
+  }
+}

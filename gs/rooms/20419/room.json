@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20419,
+    "title": [
+      "[Fantabulous]"
+    ],
+    "description": [
+      "Scratched tanik wood boards line the wagon's floor, covered in part by a bright red rug.  A long linden table stands against one wall, while a heavy oak stand sits against the opposite wall."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20416": "out",
+      "20439": "north"
+    },
+    "timeto": {
+      "20416": 0.2,
+      "20439": 0.2
+    }
+  }
+}

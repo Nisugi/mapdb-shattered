@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22640,
+    "title": [
+      "[Carrack, Cargo Hold]"
+    ],
+    "description": [
+      "Below deck, the cargo hold is fully stocked with supplies needed for a long journey at sea.  Oaken barrels and burlap sacks line the walls, while baskets swing from the ceiling teeming with dry goods and herbs.  Crates stamped with exotic ports of call sit under the stairs leading up to a hatch above."
+    ],
+    "paths": [
+      "Obvious exits: east, west, up"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22638": "up",
+      "22643": "east",
+      "22645": "west"
+    },
+    "timeto": {
+      "22638": 0.2,
+      "22643": 0.2,
+      "22645": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      356,
+      639,
+      370,
+      654
+    ],
+    "uid": [
+      -7117032
+    ]
+  }
+}

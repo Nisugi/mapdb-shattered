@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20349,
+    "title": [
+      "[Siren's Call, Mezzanine]"
+    ],
+    "description": [
+      "Trailed along the railing of the mezzanine is a dark green-leafed vine, laden with clusters of coral honeysuckle blossoms, their deep crimson coloring stark against the grey of the stone.  The ambient noise of the tavern is but a whisper here, largely muted beneath the hushed roar of crashing waves.  In the distance, the note of a ship's bell tolls, though its source is lost within the mists shrouding the sea."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20348": "south",
+      "20350": "north"
+    },
+    "timeto": {
+      "20348": 0.2,
+      "20350": 0.2
+    }
+  }
+}

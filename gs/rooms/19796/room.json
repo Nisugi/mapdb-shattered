@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19796,
+    "title": [
+      "[Training Garden]"
+    ],
+    "description": [
+      "A long terrace snakes around the side of the cliff to the east.  Light blue ice plant cascades down the northern wall from above, clinging to the white limestone outcroppings.  To the south the ground drops steeply away, tumbling over the wall into the canal below.  Various stations have been set up to allow training in weaponry, martial arts, and bodybuilding, and several sets of sandbags rest under a tall gingko tree.  Far to the east, two figures stand as if awaiting someone."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19791": "go stairway",
+      "19797": "go annex",
+      "19802": "east"
+    },
+    "timeto": {
+      "19791": 0.2,
+      "19797": 0.2,
+      "19802": 0.2
+    }
+  }
+}

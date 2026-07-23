@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8369,
+    "title": [
+      "[Stronghold, Walk of the Shaman]"
+    ],
+    "description": [
+      "The convolution of the hallway results in each segment of its passage possessing the intimacy of a small chamber.  Sight to higher and lower sections is limited, blocked by the densely carved walls and the gloom.  The clouds of dust have compressed into a low-lying fog, which drifts up the corridor with a steady resolution."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "8368": "down",
+      "8370": "up"
+    },
+    "timeto": {
+      "8368": 0.2,
+      "8370": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      740,
+      356,
+      750,
+      366
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ],
+    "uid": [
+      4292038
+    ]
+  }
+}

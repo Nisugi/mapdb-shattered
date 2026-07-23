@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16740,
+    "title": [
+      "[Aradhul Road, Forest Trail]"
+    ],
+    "description": [
+      "The thick forest closes in on the trail, threatening to overcome it, but never quite succeeding.  High overhead, the branches entwine with vines, creating a lush, green canopy.  Light filters through, dappling the trail and shifting with each movement of leaf or branch above."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16739": "north",
+      "16741": "south"
+    },
+    "timeto": {
+      "16739": 0.2,
+      "16741": 0.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      651,
+      508,
+      676,
+      533
+    ]
+  }
+}

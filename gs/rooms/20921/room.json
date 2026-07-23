@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20921,
+    "title": [
+      "[Delirium Manor, Garden]"
+    ],
+    "description": [
+      "Row upon row of neglected sunflowers stretch across the garden.  Pale yellow petals lay curled at their feet, while large and drooping heads hang bereft of seeds.  Fibrous, twine-bound stalks stand erect against tall wooden stakes, like long dead soldiers who can never leave their posts."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20920": "go trellis",
+      "20922": "west",
+      "20923": "east"
+    },
+    "timeto": {
+      "20920": 0.2,
+      "20922": 0.2,
+      "20923": 0.2
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11057,
+    "title": [
+      "[Port Valley, Streambank]"
+    ],
+    "description": [
+      "The stream bends sharply here, the southern end of a lazily flowing 'S'.  A small path has been trudged through the wildflowers down to the waters.  Tiny footprints cover the mud at the water's edge."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "11056": "southwest",
+      "16013": "go footbridge"
+    },
+    "timeto": {
+      "11056": 0.2,
+      "16013": 0.2
+    },
+    "image": "ti-rr-homes-1264234799.png",
+    "image_coords": [
+      938,
+      1234,
+      958,
+      1254
+    ],
+    "uid": [
+      706104
+    ]
+  }
+}

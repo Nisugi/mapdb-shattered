@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 6397,
+    "title": [
+      "[Blackened Cave, Cavern]"
+    ],
+    "description": [
+      "Large, lichen-covered stalactites hang from the low cavern ceiling.  Should one of them fall on you, it would surely mean your death.  The treacherously loose ground doesn't really help matters much at all."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6396": "southwest",
+      "6398": "north"
+    },
+    "timeto": {
+      "6396": 0.2,
+      "6398": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      438,
+      515,
+      448,
+      525
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "cave moss",
+      "creature:fire cat",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "fire rat",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "some cave moss"
+    ],
+    "uid": [
+      92122
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 337,
+    "title": [
+      "[East Row, Ebonwood Way]"
+    ],
+    "description": [
+      "Passing beyond a tall brick brewery to the northwest, a row of scraggly new ebonwood trees line the pathway heading east, while a broad fel tree marks the road to the north.",
+      "Passing beyond a tall brick brewery to the northwest, a heavy shadow casts the area in a neutral light.  A row of scraggly new ebonwood trees line the pathway heading east, while a broad fel tree marks the road to the north."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "336": "west",
+      "338": "north",
+      "375": "east",
+      "20218": "go fieldstone shop",
+      "20729": "go simple shop"
+    },
+    "timeto": {
+      "336": 0.2,
+      "338": 0.2,
+      "375": 0.2,
+      "20218": 0.2,
+      "20729": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1344,
+      222,
+      1352,
+      230
+    ],
+    "tags": [
+      "shop",
+      "shops",
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731001
+    ]
+  }
+}

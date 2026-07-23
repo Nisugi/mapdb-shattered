@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11187,
+    "title": [
+      "[Garrison, Hallway]"
+    ],
+    "description": [
+      "Dozens of tapestries and paintings once hung along this hallway.  Now, all but one have been ripped to shreds.  The remaining painting is so badly stained by blood that you cannot even guess what it portrayed."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "3848": "north",
+      "3849": "south",
+      "3865": "west",
+      "11183": "east"
+    },
+    "timeto": {
+      "3848": 0.2,
+      "3849": 0.2,
+      "3865": 0.2,
+      "11183": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      516,
+      329,
+      526,
+      339
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "no forageables"
+    ],
+    "uid": [
+      2100023
+    ]
+  }
+}

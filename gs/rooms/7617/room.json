@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 7617,
+    "title": [
+      "[Rocky Shore, Outside Haven]"
+    ],
+    "description": [
+      "Standing here in the lee of the building, you can smell the ancient wood that makes the wall of the haven.  Ancient graffiti, carved by long dead fisherfolk, has been scoured by wind and sand until it can no longer be read."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7613": "southeast",
+      "7618": "northeast"
+    },
+    "timeto": {
+      "7613": 0.2,
+      "7618": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      332,
+      502,
+      342,
+      512
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      84117
+    ]
+  }
+}

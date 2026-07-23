@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23586,
+    "title": [
+      "[Endeltime Estates, Maudel Lane]"
+    ],
+    "description": [
+      "A tiered marble fountain sits cradled between skeletal hedges, the cracked structure filled with murky black waters dotted with decaying plant matter.  The feminine form of the adorning statue has been shattered into asymmetric pieces, the laurel-adorned head resting amongst the sea of weeds before the empty chateau set behind the decorations."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23585": "west",
+      "23587": "east"
+    },
+    "timeto": {
+      "23585": 0.2,
+      "23587": 0.2
+    },
+    "uid": [
+      8086015
+    ]
+  }
+}

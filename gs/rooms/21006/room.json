@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 21006,
+    "title": [
+      "[The Keep, Entrance Hall North]"
+    ],
+    "description": [
+      "Alternating squares of onyx and white marble cover the floor.  Tapestries march along the gallery on both sides, ending at a grand staircase at the north end of the hall that leads to an upper floor.  To the west a set of double doors, adorned with gracefully shaped brass handles, mark the entrance to the library.  The low, soothing sound of meditation chimes drifts through the hall from the chamber to the east."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20971": "south",
+      "21007": "go doors",
+      "21008": "go staircase",
+      "21012": "east"
+    },
+    "timeto": {
+      "20971": 0.2,
+      "21007": 0.2,
+      "21008": 0.2,
+      "21012": 0.2
+    }
+  }
+}

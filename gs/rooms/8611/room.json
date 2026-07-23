@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8611,
+    "title": [
+      "[Krag Slopes, Dark Cavern]"
+    ],
+    "description": [
+      "The dim light that creeps into this dark cavern through the crack leading outside does little to dispel the encroaching shadows.  The floor is relatively clear except for a massive pile of rocks close to the back wall.",
+      "The dim moonlight that creeps into this dark cavern through the crack leading outside does little to dispel the encroaching darkness.  The floor is relatively clear except for a massive pile of rocks close to the back wall."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6134": "go crack",
+      "8612": "east"
+    },
+    "timeto": {
+      "6134": 0.2,
+      "8612": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1360,
+      893,
+      1396,
+      929
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      495030
+    ]
+  }
+}

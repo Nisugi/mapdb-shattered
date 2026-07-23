@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19963,
+    "title": [
+      "[Sanctum, Hall of Making]"
+    ],
+    "description": [
+      "Beneath a series of blindingly bright soulstones suspended from the ceiling on thick chains, there lies a long steel table affixed with cuffs at the side and bottom.  By its side, atop a small acacia wood stool, are arrayed a series of small knives, prongs, and other tools on a spread of clean linen.  The entire area is impeccably clean save for a single tiny stain that has sunk indelibly into the sandstone floor, reddening it."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19953": "southwest",
+      "19964": "northwest"
+    },
+    "timeto": {
+      "19953": 0.2,
+      "19964": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      98,
+      151,
+      113,
+      166
+    ]
+  }
+}

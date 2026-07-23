@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19756,
+    "title": [
+      "[Empath Guild, Foyer]"
+    ],
+    "description": [
+      "Lustrous ceramic tiles radiate from a gilded marble plaque in concentric rings in a spectrum of soft pastel hues.  Plush runners flank the wide corridors of the entryway to the Ta'Illistim Empath Guild.  Silvery moonlight filters in through tall windows, casting the hall in an ethereal glow."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "179": "go doors",
+      "19757": "west",
+      "19762": "east"
+    },
+    "timeto": {
+      "179": 0.2,
+      "19757": 0.2,
+      "19762": 0.2
+    }
+  }
+}

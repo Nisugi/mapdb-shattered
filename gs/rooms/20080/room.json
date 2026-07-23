@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20080,
+    "title": [
+      "[Monsoon Jungle, Stepped Valley]"
+    ],
+    "description": [
+      "Bounded on the north and south by steeply rising jungle highlands and on the west by a shallow freshwater pool, the valley here lies out straight only to the east.  Grasses and ferns dominate the landscape.  Thus, any travel eastward involves pushing through vegetation that grows over giantman height and is alive with a multitude of insects."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20011": "east",
+      "20081": "go pool"
+    },
+    "timeto": {
+      "20011": 0.2,
+      "20081": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1060,
+      581,
+      1080,
+      599
+    ]
+  }
+}

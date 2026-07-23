@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 271,
+    "title": [
+      "[Wehnimer's, Stormarm St.]"
+    ],
+    "description": [
+      "This intersection links the bazaar routes with those bisecting and encircling the Landing.  A few ruddyfaced sailors, loudmouthed dockworkers, and off-duty soldiers linger along the wall of a tavern, which is set back from the side of the road up a slight incline.  A shaky wooden stairway, the bane of many an overimbiber's existence, leads up to the tavern door."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "263": "west",
+      "270": "north",
+      "272": "south",
+      "3809": "go stairway"
+    },
+    "timeto": {
+      "263": 0.2,
+      "270": 0.2,
+      "272": 0.2,
+      "3809": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      738,
+      351,
+      774,
+      387
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7055
+    ]
+  }
+}

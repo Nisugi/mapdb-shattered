@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 18791,
+    "title": [
+      "[New Look, Distinctive Marks]"
+    ],
+    "description": [
+      "The strange emptiness of this portion of the tent gives it an even more ominous feel.  The only object is an upright wooden box just large enough to contain one person.  Its narrow door latches solidly on the outside."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "18786": "southwest",
+      "18790": "south"
+    },
+    "timeto": {
+      "18786": 0.2,
+      "18790": 0.2
+    },
+    "image_coords": [
+      547,
+      595,
+      563,
+      611
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      9006452
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22966,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "Along this stretch of the river, the once-smooth waters swirl and froth, while shadowy shapes circle like sharks beneath the leaden surface.  A thin shroud of hazy mist envelops the watercourse to the southwest.  Along the bank, the trees stand silent guard and an owl hoots in the distance.",
+      "Along this stretch of the river, the once-smooth waters swirl and froth, while shadowy shapes circle like sharks beneath the leaden surface.  A thin shroud of hazy mist envelopes the watercourse to the southwest.  Along the bank, the trees stand silent guard and an owl hoots in the distance."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22965": "push southwest",
+      "22967": "push northeast"
+    },
+    "timeto": {
+      "22965": 0.2,
+      "22967": 2.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      981,
+      684,
+      1003,
+      707
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083397
+    ]
+  }
+}

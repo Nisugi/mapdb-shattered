@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 3862,
+    "title": [
+      "[North Shore, Sandy Path]"
+    ],
+    "description": [
+      "Deep white sand winds closer down to the shoreline.  Scrub bushes and low dunes line the path.  A few thatched roof beach-houses stand out from behind the dunes.",
+      "Deep white sand winds closer down to the shoreline, glowing in the shifting moonlight.  Scrub bushes and low dunes line the path.  A few thatched roof beach-houses stand out from behind the dunes."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "411": "go gate",
+      "3863": "north",
+      "20858": "northeast"
+    },
+    "timeto": {
+      "411": 0.2,
+      "3863": 0.2,
+      "20858": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      414,
+      770,
+      431,
+      785
+    ],
+    "tags": [
+      "meta:mapcategory:Neighborhoods",
+      "meta:mapcategory:Premium",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Neighborhoods of Wehnimer's Landing #2",
+      "orange tiger lily",
+      "some bur-clover root",
+      "some cactacae spine",
+      "some wingstem root"
+    ],
+    "uid": [
+      700301
+    ]
+  }
+}

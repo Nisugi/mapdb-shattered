@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18266,
+    "title": [
+      "[Saewehna Jungle, Small Clearing]"
+    ],
+    "description": [
+      "The trees have been cleared out here to create space for a large bamboo changing hut.  A trio of flickering torches positioned near the hut cast light upon the lettered sign propped up against it and provide some illumination for the narrow footpath worn into the soil in the direction of the nearby lagoon."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18265": "go steps",
+      "18267": "go footpath",
+      "18316": "go hut"
+    },
+    "timeto": {
+      "18265": 0.2,
+      "18267": 0.2,
+      "18316": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      818,
+      326,
+      842,
+      350
+    ]
+  }
+}

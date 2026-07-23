@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21167,
+    "title": [
+      "[Reim Castle, West Wing]"
+    ],
+    "description": [
+      "A row of gold-framed windows are set into wide cubbyholes, each draped with gold-embroidered crimson velvet curtains.  In front of each window is a wilted flower in a ceramic vase bearing the crest of Reim.  Overhead, a diamond-crusted chandelier hangs dangerously low, with a small ladder next to it."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21165": "east",
+      "21168": "west"
+    },
+    "timeto": {
+      "21165": 0.2,
+      "21168": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      275,
+      341,
+      288,
+      352
+    ]
+  }
+}

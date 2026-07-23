@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18880,
+    "title": [
+      "[The Companion's Companion, Eats]"
+    ],
+    "description": [
+      "Large palm fronds line the walls, giving the small alcove a slightly crowded feel.  Pushed together as if to make more shopping room, a pale-colored natural wood block, a tiered silvery modwir stand, and a metal-hooked spinewood rack offer a variety of containers and provisions for the discerning companion owner."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18842": "north",
+      "18881": "south"
+    },
+    "timeto": {
+      "18842": 0.2,
+      "18881": 0.2
+    }
+  }
+}

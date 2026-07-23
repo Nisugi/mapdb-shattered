@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 12346,
+    "title": [
+      "[Boreas Meadows, Auster Court]"
+    ],
+    "description": [
+      "A low stone wall meanders along here in a state of disrepair, various stones lying to either side of it leaving small gaps.  Behind the wall sits the remains of a small stone cottage covered with a riot of trumpetvine.  Hummingbirds flit about, sampling the flowers on the vines.",
+      "A low stone wall meanders along here in a state of disrepair, various stones lying to either side of it leaving small gaps.  Behind the wall sits the remains of a small stone cottage covered with a riot of trumpetvine.  The small chittering noises of bats can be heard from inside the cottage, one occasionally swooping out a window frame to search for bugs."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "wayto": {
+      "12343": "north"
+    },
+    "timeto": {
+      "12343": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1105,
+      235,
+      1115,
+      245
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "pepperthorn root"
+    ]
+  }
+}

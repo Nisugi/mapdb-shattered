@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19514,
+    "title": [
+      "[Feymist Cemetery, Mire]"
+    ],
+    "description": [
+      "Cracked and weathered tombstones litter the area, most of which are crooked and sinking into the wet ground.  A grove of large moss-covered yews circles the mire, blocking much of the sunlight.  Somewhat sunken, a headless cracked marble sculpture stands near a shattered headstone."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west, northwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19511": "southwest",
+      "19512": "west",
+      "19515": "northwest"
+    },
+    "timeto": {
+      "19511": 0.2,
+      "19512": 0.2,
+      "19515": 0.2
+    }
+  }
+}

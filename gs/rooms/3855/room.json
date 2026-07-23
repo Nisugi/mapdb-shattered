@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 3855,
+    "title": [
+      "[Public Lockers]"
+    ],
+    "description": [
+      "You are standing in a tiny room whose facing wall is an array of small, locked doors.  One of the lockers has been removed for you and is sitting on a small counter."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "389": "go open",
+      "24638": "go opening"
+    },
+    "timeto": {
+      "389": 0.2,
+      "24638": 0.2
+    },
+    "uid": [
+      54005
+    ]
+  }
+}

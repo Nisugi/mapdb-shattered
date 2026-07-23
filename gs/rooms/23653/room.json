@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23653,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Narrow and straight, the trail cuts through the center of a monumental fairy ring created by fly agaric.  Pleated parasol mushrooms spread across the clearing like blanched grass, dwarfed by the sky-high circle and surrounding forest.  The fungal field luminesces in rippling waves, the rhythmic ebb and flow reminiscent of moonlit waves rolling through a vast ocean."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "23650": "north",
+      "23655": "south"
+    },
+    "timeto": {
+      "23650": 0.2,
+      "23655": 0.2
+    },
+    "uid": [
+      8086323
+    ]
+  }
+}

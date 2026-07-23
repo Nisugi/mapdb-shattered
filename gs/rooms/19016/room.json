@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19016,
+    "title": [
+      "[Cavernhold, Jewelworks]"
+    ],
+    "description": [
+      "Seven large workbenches nearly fill this chamber.  Attached to each bench is a small forge and on every work surface can be seen the tools necessary for the creation of jewelry."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19015": "northeast",
+      "19017": "south"
+    },
+    "timeto": {
+      "19015": 0.2,
+      "19017": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      871,
+      772,
+      882,
+      783
+    ]
+  }
+}

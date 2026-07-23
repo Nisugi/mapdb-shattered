@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12865,
+    "title": [
+      "[Velathae, South Sunrise Road]"
+    ],
+    "description": [
+      "Moonlight filters through the clouds above in weak streaks, casting a silvery light upon the area.  Dark shadows dance and swirl about the muddy road, disturbed only by the occasional dark creature that flies through the streams of light.  Pungent odors waft from the spilled contents of a toppled fruit cart that rests near the fence to the south."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "12866": "west"
+    },
+    "timeto": {
+      "12866": 0.2
+    }
+  }
+}

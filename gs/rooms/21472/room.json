@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21472,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "Stalactites hang from the low ceiling of this dank cave.  The sound of dripping water echoes against the smooth walls, and patches of glowing fungus cling to every nook and cranny."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "21473": "north"
+    },
+    "timeto": {
+      "21473": 0.2
+    }
+  }
+}

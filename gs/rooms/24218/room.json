@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24218,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Glimmers of amber light dance along the tunnel mouth to to the northeast, highlighting the deep gouges that mar the stone.  Rough prisms of ametrine embedded in the walls throw violet and gold sparks back at the intrusive illumination.  The broad corridor dug through the granite follows a pronounced curve as it winds, arcing progressively upward, to the southeast."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24219": "southeast",
+      "24212": "northeast"
+    },
+    "timeto": {
+      "24219": 0.2,
+      "24212": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1091,
+      465,
+      1120,
+      494
+    ],
+    "uid": [
+      13041111
+    ]
+  }
+}

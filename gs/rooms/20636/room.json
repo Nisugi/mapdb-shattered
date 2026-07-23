@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20636,
+    "title": [
+      "[Crosswinds and Crosshairs]"
+    ],
+    "description": [
+      "Crude wooden planks make up much of the interior of this wagon, with large battered cogs and sheets of metal secured to the walls with uneven rivets serving as the only decoration.  One wall is covered with brass hooks in a haphazard fashion to display wares behind a worn counter."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20635": "out"
+    },
+    "timeto": {
+      "20635": 0.2
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 2018,
+    "title": [
+      "[Basalt Flats, Colossal Boulder]"
+    ],
+    "description": [
+      "A huge boulder sits next to the trail, towering overhead in the moonlight like a hulking giant watching any who traverses the path.  Its granite composition is foreign to the surrounding basalt, as though the stone was dropped here by something so monumental that hefting such a boulder would pose no difficulty.  Beneath its considerable overhang, the darkness is dense and visibility, nonexistent.",
+      "A huge boulder sits next to the trail, towering overhead like a hulking giant watching any who traverses the path.  Its granite composition is foreign to the surrounding basalt, as though the stone was dropped here by something so monumental that hefting such a boulder would pose no difficulty.  Beneath its considerable overhang, mosses thrive in the perpetual shade."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, up"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "2015": "northeast",
+      "2019": "east",
+      "2020": "up",
+      "14711": "go tunnel"
+    },
+    "timeto": {
+      "2015": 0.2,
+      "2019": 0.2,
+      "2020": 0.2,
+      "14711": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      406,
+      207,
+      416,
+      217
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:ash hag",
+      "creature:fire giant",
+      "creature:fire ogre",
+      "creature:lava troll",
+      "golden hook mushroom",
+      "pothinir grass",
+      "some bolmara lichen",
+      "some pothinir grass",
+      "some wingstem root",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "wingstem root"
+    ],
+    "uid": [
+      3023006
+    ]
+  }
+}

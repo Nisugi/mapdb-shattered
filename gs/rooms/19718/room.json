@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19718,
+    "title": [
+      "[Seamist Hall, Front Lawn]"
+    ],
+    "description": [
+      "Meandering through a rolling lawn of thick green grass, a decorative stone path leads from a white steel gate to a large riverstone manor.  Tall modwir trees grow throughout the grounds, shading the building beyond.  Thick heliotrope bushes dotted with beautiful purple blossoms flank some steps leading up to the front porch, and add bright color to the verdant surroundings.  Hanging from carved wooden poles, colorful lanterns line the walkway, guiding the way with their flickering lights."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "1477": "go gate",
+      "19728": "go steps"
+    },
+    "timeto": {
+      "1477": 0.2,
+      "19728": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1708,
+      2255,
+      1830,
+      2305
+    ],
+    "uid": [
+      4002501
+    ]
+  }
+}

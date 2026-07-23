@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 11954,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "The crumbling remains of a hollowed out tree lays splayed out across the trail.  Red lichen, white mushrooms and velvet green moss create a subtle blending of color along the length of the trunk, nature's colors splayed over a canvas of wood."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11953": "southeast",
+      "11955": "west"
+    },
+    "timeto": {
+      "11953": 0.2,
+      "11955": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      169,
+      571,
+      179,
+      581
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some basal moss",
+      "some bolmara lichen",
+      "sprig of mistletoe",
+      "tkaro root"
+    ],
+    "uid": [
+      17002315
+    ]
+  }
+}

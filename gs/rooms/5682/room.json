@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 5682,
+    "title": [
+      "[Hall of the Claw]"
+    ],
+    "description": [
+      "Dark marble columns ascend toward the arched ceiling, their golden capitals formed into the shape of large, spread claws.  Crossed slashes form a ragged, interlinked pattern across the walls, the gouges in the marble quite deep.  A simple velvet rug of crimson leads further north toward a dark, circular chamber."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "5681": "south",
+      "5683": "north"
+    },
+    "timeto": {
+      "5681": 0.2,
+      "5683": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4900608
+    ]
+  }
+}

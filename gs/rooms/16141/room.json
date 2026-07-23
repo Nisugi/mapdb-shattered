@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 16141,
+    "title": [
+      "[Boreas Hills, Etesian Terrace]"
+    ],
+    "description": [
+      "The ground slopes upwards a bit towards the north here, as two rows of currant bushes line a street leading off the main road.  Small paths wind their way from the road to the doors of several well-kept houses.",
+      "The ground slopes upwards a bit towards the north here, as two rows of currant bushes line a street leading off the main road.  Small paths wind their way from the road to several well-kept houses, lit lamps hanging next to their doors."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "wayto": {
+      "16118": "southeast",
+      "16142": "southwest",
+      "16300": "north"
+    },
+    "timeto": {
+      "16118": 0.2,
+      "16142": 0.2,
+      "16300": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1045,
+      215,
+      1055,
+      225
+    ],
+    "tags": [
+      "luckbloom blossom"
+    ]
+  }
+}

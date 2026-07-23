@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 19191,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "A large copper still is perched upon a stand of iron grating near a cleared and rock-lined fire circle.  Wooden buckets filled with rainwater have capped off spigots near their bases and rest on three flat, low-cut stumps nearby.  Coils of hammered copper tubing encircle the still's base and a stack of firewood awaits the next brewing.  Beyond the apparatus is a seedy-looking tavern, and to the east is an enormous ancient banyan."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19184": "go banyan",
+      "19201": "south",
+      "19288": "west",
+      "19317": "north",
+      "19321": "go tavern",
+      "19322": "go shack",
+      "19339": "go pavilion"
+    },
+    "timeto": {
+      "19184": 0.2,
+      "19201": 0.2,
+      "19288": 0.2,
+      "19317": 0.2,
+      "19321": 0.2,
+      "19322": 0.2,
+      "19339": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      415,
+      383,
+      451,
+      419
+    ]
+  }
+}

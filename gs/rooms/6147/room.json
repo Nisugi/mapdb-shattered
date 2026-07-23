@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 6147,
+    "title": [
+      "[Upper Krag Slopes]"
+    ],
+    "description": [
+      "As the mountainside becomes steeper, it is evident that the summit cannot be too far away.  The thin, frigid air hampers breathing and the rough rock surface of the wall facing offers little in the way of handholds."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, southwest, west, northwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6143": "southeast",
+      "6144": "southwest",
+      "6146": "east",
+      "6148": "west",
+      "6149": "northwest",
+      "6150": "northeast"
+    },
+    "timeto": {
+      "6143": 0.2,
+      "6144": 0.2,
+      "6146": 0.2,
+      "6148": 0.2,
+      "6149": 0.2,
+      "6150": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      892,
+      759,
+      928,
+      795
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:krag dweller",
+      "creature:krag yeti",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495112
+    ]
+  }
+}

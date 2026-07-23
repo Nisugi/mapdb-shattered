@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23414,
+    "title": [
+      "[Sorcerer Guild, Library]"
+    ],
+    "description": [
+      "Shelves resting against the redwood walls display an extensive assortment of reading materials.  Several circular communal reading tables occupy the center of the room with six chairs placed around each table.  A heavy layer of sawdust covers the floor, effectively eliminating the sound of passage.  A rectangular skylight allows moonlight to stream liberally into the room, illuminating the tables, shelves, and a rather stern-looking librarian seated at a corner desk.  Several torches also burn brightly."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23408": "go tunnel",
+      "23415": "north",
+      "23418": "go arch",
+      "23420": "go mist"
+    },
+    "timeto": {
+      "23408": 0.2,
+      "23415": 0.2,
+      "23418": 0.2,
+      "23420": 0.2
+    },
+    "image": "rr-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      643,
+      462,
+      679,
+      500
+    ],
+    "uid": [
+      663008
+    ]
+  }
+}

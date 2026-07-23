@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23937,
+    "title": [
+      "[Moonsedge Castle, Ward]"
+    ],
+    "description": [
+      "Hiding in the shadows of the high curtain wall, the kennels are dark and silent, the yips and cries of dogs a conspicuous absence.  Part of the flagstone path diverts toward the building, an open-air collection of grated cages with a veranda anchored to the interior wall.  There is a long trough before it to water the dogs, but the leftover water has a skim of black and green moss across it."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23890": "northwest",
+      "23935": "east",
+      "23938": "go kennels"
+    },
+    "timeto": {
+      "23890": 0.2,
+      "23935": 0.2,
+      "23938": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      802,
+      826,
+      827,
+      846
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577118
+    ]
+  }
+}

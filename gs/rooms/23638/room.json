@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23638,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Virid vegetation covers the rolling earth, ripe with fanning ferns and leafy laurels.  Unusually immense, green ball dianthus speckle the abundant verdure with shaggy, lime-hued domes.  The lush greenery is shot with sprigs of chartreuse orchids, their labella blushed a rich cerise shade.  Emitting a pale inner glow, tiny spheres dart through gaps in the flora."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "23635": "north",
+      "23637": "west",
+      "23639": "east",
+      "23640": "south"
+    },
+    "timeto": {
+      "23635": 0.2,
+      "23637": 0.2,
+      "23639": 0.2,
+      "23640": 0.2
+    },
+    "uid": [
+      8086308
+    ]
+  }
+}

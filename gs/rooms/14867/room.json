@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14867,
+    "title": [
+      "[Halcyon Hills, Stand of Pines]"
+    ],
+    "description": [
+      "The graceful boles of the pines are generously situated with plenty of room for their sweeping boughs, almost as though each had been individually placed by a master gardener.  Here and there, a few oaks have invaded the piney host, their leaves a pleasing contrast to the spiny conifer foliage.  To the northeast stands a domed grotto comprised of lichen-covered fieldstone, its configuration that of a crescent with its opening facing the eastern horizon.",
+      "The graceful boles of pines are generously situated with plenty of room for their sweeping boughs, almost as though each had been individually placed by a master gardener.  Here and there, a few oaks have invaded the piney host, their leaves a pleasing contrast to the spiny conifer foliage.  To the northeast stands a domed grotto comprised of lichen-covered fieldstone, its configuration that of a crescent with its open arms facing the eastern horizon."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14866": "south",
+      "14868": "go grotto"
+    },
+    "timeto": {
+      "14866": 0.2,
+      "14868": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      64,
+      221,
+      87,
+      243
+    ],
+    "uid": [
+      101039
+    ]
+  }
+}

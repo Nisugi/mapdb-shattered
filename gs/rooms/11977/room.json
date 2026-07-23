@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 11977,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "Skirting the edge of a particularly dense tract of wood, the beaten footpath runs from the south to the northwest.  On each side of the path, gaps in the tree line reveal nothing but dark, murky shadows.",
+      "Skirting the edge of a particularly dense tract of wood, the beaten footpath runs from the south to the northwest.  On each side of the path, gaps in the tree line reveal little but brambles and the trunks of more trees."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11976": "south",
+      "11978": "northwest"
+    },
+    "timeto": {
+      "11976": 0.2,
+      "11978": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      277,
+      546,
+      287,
+      556
+    ],
+    "tags": [
+      "some angelica root",
+      "some basal moss",
+      "some bolmara lichen",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root"
+    ],
+    "uid": [
+      17002303
+    ]
+  }
+}

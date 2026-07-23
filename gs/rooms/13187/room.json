@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 13187,
+    "title": [
+      "[Lumnis' Temple, Gardens]"
+    ],
+    "description": [
+      "Majestic oak trees sway in the breeze over a well-manicured emerald green lawn.  Dominating the center of the garden, cascading waters flow from a towering marble fountain.  Stylized garden beds, brimming with lavender and roses, create a sweet scent that drifts gently in the air.  In a stately fashion, a pair of elegantly carved drake statues, one of ebon and one of gold, flank the approach to a wide, gold-flecked stone door."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "1480": "go gate",
+      "13207": "go door",
+      "14217": "go path"
+    },
+    "timeto": {
+      "1480": 0.2,
+      "13207": 0.2,
+      "14217": 0.2
+    },
+    "tags": [
+      "layer of onion skin",
+      "small apple",
+      "small daisy",
+      "some cactacae spine",
+      "some haphip root",
+      "some mezereon bark",
+      "sprig of foxglove",
+      "trumpet vine tendril"
+    ],
+    "uid": [
+      4742102
+    ]
+  }
+}

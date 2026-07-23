@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20254,
+    "title": [
+      "[The Mobile Smithy]"
+    ],
+    "description": [
+      "At the back of the wagon is a small hearth filled with brightly burning charcoal.  A large bellow hangs out an opening in the side which is controlled by a mechanical chain overhead.  Standing near a wide cooling tank is an invar anvil with a number of tongs and forging hammers leaning against it.  Slabs of rhimar are placed throughout the wagon to help with the immense heat in the cramped space."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20239": "out"
+    },
+    "timeto": {
+      "20239": 0.2
+    },
+    "image": "GSF-Shattered-Nexus-1609037072.png",
+    "image_coords": [
+      574,
+      287,
+      610,
+      323
+    ]
+  }
+}

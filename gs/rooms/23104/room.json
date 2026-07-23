@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23104,
+    "title": [
+      "[The Witching Flower]"
+    ],
+    "description": [
+      "Creeping along the ceiling and walls of the room, a thick labyrinth of leafy vines creates a verdant enclosure, allowing only a series of wooden hooks to peek through.  Tendrils of greenery weave in and out, blanketing the floor and surrounding a tall oak hutch.  The foliage travels around a glass-inlaid ironwood door, a small copper handle barely visible through the massive tangle."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23103": "south",
+      "23525": "go ironwood door"
+    },
+    "timeto": {
+      "23103": 0.2,
+      "23525": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084443
+    ]
+  }
+}

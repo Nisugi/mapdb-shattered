@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20772,
+    "title": [
+      "[Windfellow's Retreat, Courtyard]"
+    ],
+    "description": [
+      "Featuring a huge old sycamore tree, this section of the courtyard has been festooned with multiple mismatched banners.  Benches have been placed under the expansive tree in what appears to be an attempt at hospitality.  If one could ignore the malodourous ambiance and muddy straw-covered ground, this would be a nice place to rest."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20763": "west",
+      "20773": "go pavilion",
+      "20774": "go kakore wagon",
+      "20776": "go tanik wagon",
+      "20777": "east"
+    },
+    "timeto": {
+      "20763": 0.2,
+      "20773": 0.2,
+      "20774": 0.2,
+      "20776": 0.2,
+      "20777": 0.2
+    }
+  }
+}

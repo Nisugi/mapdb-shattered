@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23158,
+    "title": [
+      "[East Docks, Soaring Wyvern Pier]"
+    ],
+    "description": [
+      "Thick seaweed hued in varying shades of greens, browns, and greys swirls about the thick pine posts that support the tigerwood pier.  Long panels of cork line each slip, their canvas and sailcloth coverings stained with muck and saltwater.  Dark iron chains hang from a weathered post, supporting a large cedar sign that swings in the ocean breeze."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Elven Nations Port",
+    "wayto": {
+      "23159": "east",
+      "23163": "south"
+    },
+    "timeto": {
+      "23159": 0.2,
+      "23163": 0.2
+    },
+    "image": "en-ta_vaalor_port-1662946910.png",
+    "image_coords": [
+      807,
+      131,
+      825,
+      149
+    ],
+    "uid": [
+      7136002
+    ]
+  }
+}

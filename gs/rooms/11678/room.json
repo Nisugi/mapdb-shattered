@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 11678,
+    "title": [
+      "[Oteska's Haven, Tavern Rooftop]"
+    ],
+    "description": [
+      "The rooftop is surprisingly sturdy.  A low parapet lines the roof facing the muddy walkway between the buildings.  The light from the moon barely filters through the thick fog.  From this vantage point the rooftops of the other wooden buildings are clearly visible through the fog."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11677": "down"
+    },
+    "timeto": {
+      "11677": 0.2
+    },
+    "tags": [
+      "creature:greater bog troll",
+      "creature:greater fetid corpse",
+      "creature:greater moor wight",
+      "creature:luminous spectre",
+      "creature:swamp hag"
+    ]
+  }
+}

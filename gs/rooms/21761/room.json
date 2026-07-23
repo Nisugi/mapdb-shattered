@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21761,
+    "title": [
+      "[Kraken's Fall, Second Pier]"
+    ],
+    "description": [
+      "Black bands are painted onto the high pilings that flank the pier, two on the east and three on the west, while small signs with slip numbers on them are tacked just beneath.  A larger sign proclaiming \"Pier 2 - Slips 5-10\" is tied to an oak and copper barrel that is filled with thick cork panels and heavily corded tie-off ropes.  The sound of waves crashing against the shore echoes through the area."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21529": "north",
+      "21762": "south"
+    },
+    "timeto": {
+      "21529": 0.2,
+      "21762": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      406,
+      638,
+      419,
+      650
+    ],
+    "uid": [
+      7118251
+    ]
+  }
+}

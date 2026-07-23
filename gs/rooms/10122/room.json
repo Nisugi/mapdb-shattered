@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 10122,
+    "title": [
+      "[Fearling Pass, Rocky Trail]"
+    ],
+    "description": [
+      "Meadowlike fields awash with wildflowers stretch in all directions, a symphony of crickets and locusts filling the air with their song.  Lakebed rocks occasionally line the trail, an ancient effort to keep the encroaching weeds from overtaking the pass."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, northwest"
+    ],
+    "location": "Fearling Pass",
+    "wayto": {
+      "10121": "northwest",
+      "10123": "east",
+      "10158": "southeast"
+    },
+    "timeto": {
+      "10121": 0.2,
+      "10123": 0.2,
+      "10158": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      693,
+      317,
+      703,
+      327
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "handful of elderberries",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "shallot",
+      "sky-blue delphinuris",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14002003
+    ]
+  }
+}

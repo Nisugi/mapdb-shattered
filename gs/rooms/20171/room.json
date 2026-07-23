@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20171,
+    "title": [
+      "[Cor'rah, Ruined Jungle]"
+    ],
+    "description": [
+      "Barren by most jungle standards, the area has a charred and dead feel to it.  Tree trunks show their trial by fire with alligator-scale burn patterns running up their length.  Singed flowers and ash mix in the dark soil as the jungle begins to heal itself once more.  Hot, humid air barely circulates, and the oppressive atmosphere is heightened by the lack of jungle sounds.  Small glimpses of new life poke their way out of the ashen soil, a testament to the hardiness of the region."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20170": "south",
+      "20172": "northwest"
+    },
+    "timeto": {
+      "20170": 0.2,
+      "20172": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2180,
+      1101,
+      2199,
+      1118
+    ]
+  }
+}

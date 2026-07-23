@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23636,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Dainty vines laden with cream-throated lapis blossoms twist down slender tree trunks and tumble over the ground, tangling hazardously over the path as it meanders through the unbridled garden.  Casting a somber illumination over the tall flower spikes, deep blue-violet orbs drift through the profusion of wild indigo flourishing within their verdant leaves."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "wayto": {
+      "23633": "north",
+      "23639": "southwest"
+    },
+    "timeto": {
+      "23633": 0.2,
+      "23639": 0.2
+    },
+    "uid": [
+      8086306
+    ]
+  }
+}

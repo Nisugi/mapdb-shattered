@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 9823,
+    "title": [
+      "[Maaghara Labyrinth]"
+    ],
+    "description": [
+      "A small pool of water has collected in a depression upon the ground, a thick root hanging from the ceiling dripping water into it constantly.  The narrow walls descend to meet the floor in a sharp angle, their surfaces smooth and featureless except for the occasional small rock or root breaking the monotony of packed earth."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Maaghara Tower",
+    "wayto": {
+      "9734": ";e next_exit = { 9823 => [ 'southeast', 'southwest', 'southwest', 'east', 'southwest', 'southeast', 'south' ], 9818 => [ 'east', 'southwest', 'west', 'west', 'northeast', 'northeast', 'northwest' ], 9808 => [ 'east', 'east', 'east', 'northeast', 'west' ], 9788 => [ 'southwest', 'southeast', 'southwest' ], 9784 => [ 'southeast', 'south', 'northeast', 'north', 'west', 'west', 'west' ] }; loop { if move 'go root'; nil until get == '[Maaghara Tower, Refuse Heap]'; fput 'stand' unless standing?; waitrt?; break; else; if dir_list = next_exit[Room.current.id]; dir_list.each { |dir| if (bounty? =~ /^You have made contact with the child/) and (child = GameObj.npcs.find { |npc| npc.noun == 'child' }); move dir; 50.times { break if GameObj.npcs.any? { |npc| npc.id == child.id }; sleep 0.1 }; else; move dir; end }; else; echo 'error: out of cheese'; break; end; end }",
+      "9822": "southeast",
+      "9824": "southwest"
+    },
+    "timeto": {
+      "9734": 100.0,
+      "9822": 0.2,
+      "9824": 0.2
+    },
+    "image": "en-tower-1264234799.png",
+    "image_coords": [
+      1070,
+      465,
+      1080,
+      475
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13022005
+    ]
+  }
+}

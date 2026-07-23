@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 6515,
+    "title": [
+      "[Old Noralgar Road]"
+    ],
+    "description": [
+      "The derelict thoroughfare emerges from the thickets and trees, offering an engaging, moonlit panorama of the surroundings.  To the north lies a lake, with dense banks of fog drifting across its surface like clouds against a gray sky.  The road meanders away to the east, where it finally crosses a grassy plain.  Barely visible on the lake's eastern shores, a fortress with crenellations rises up out of the mist.  A thick forest stands impassively to the southwest.",
+      "The derelict thoroughfare emerges from the thickets and trees, offering an engaging panorama of the surroundings.  To the north lies a lake, with dense banks of fog drifting across its surface like clouds against a gray sky.  The road meanders away to the east, where it finally crosses a grassy plain.  Barely visible on the lake's eastern shores, a fortress with crenellations rises up out of the mist.  A thick forest stands impassively to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6514": "northwest",
+      "6516": "east"
+    },
+    "timeto": {
+      "6514": 0.2,
+      "6516": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      977,
+      1029,
+      987,
+      1039
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4286010
+    ]
+  }
+}

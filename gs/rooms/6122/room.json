@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 6122,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "The slope grows even steeper as the mountain trail gives way to little more than an uneven path.  A blanket of gloom permeates the surrounding dark rock that is obviously the result of volcanic activity."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6121": "northeast",
+      "6123": "southwest"
+    },
+    "timeto": {
+      "6121": 0.2,
+      "6123": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1576,
+      159,
+      1612,
+      195
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495004
+    ]
+  }
+}

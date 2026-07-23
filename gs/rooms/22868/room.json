@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22868,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "A rotund little shop nestled at the end of the rows of trees is strung with strands of diamond-shaped paper lanterns, each tiny flame within illuminating the dyed vellum to cast off shades of crimson, russet, and yellow-gold.  A few scattered wooden chairs sit around small tables beneath the lanterns, with a coppery spigotted urn on a stand arranged with clear glass mugs near the shop's door.  There's a paper note affixed to the urn."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22867": "west",
+      "22869": "east",
+      "23125": "go shop"
+    },
+    "timeto": {
+      "22867": 0.2,
+      "22869": 0.2,
+      "23125": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      371,
+      150,
+      392,
+      172
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083161
+    ]
+  }
+}

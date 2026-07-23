@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 12786,
+    "title": [
+      "[McKyren's End, Heaven's Rounder]"
+    ],
+    "description": [
+      "The tunnel curves around an outcropping of granite.  In the low light, tiny flecks of mica embedded in the salmon-colored slabs composing the floor twinkle demurely.  A few wisps of ground fog drift along the corridor, their undersides tinted with a blush of ash rose reflected off the rock beneath them."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "12785": "south",
+      "12787": "west"
+    },
+    "timeto": {
+      "12785": 0.2,
+      "12787": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      682,
+      556,
+      690,
+      564
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "cave moss",
+      "daggerstalk mushroom",
+      "pepperthorn root"
+    ],
+    "uid": [
+      3063005
+    ]
+  }
+}

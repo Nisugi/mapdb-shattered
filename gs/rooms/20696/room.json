@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20696,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "Intricately carved into the wall of the corridor is a depiction of a grand battle.  Fighters do battle with gnarled ogres and decaying undead, while other adventurers fire arrows or throw spells from other corners of the engraving.  Burning iron sconces are fastened to the wall at either side, their light emphasizing the deep grooves as shadows across the scene."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20689": "west",
+      "20695": "southeast"
+    },
+    "timeto": {
+      "20689": 0.2,
+      "20695": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1542,
+      150,
+      1573,
+      180
+    ],
+    "uid": [
+      8213009
+    ]
+  }
+}

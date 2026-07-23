@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 6491,
+    "title": [
+      "[Monastery, Kitchen]"
+    ],
+    "description": [
+      "The scent of fresh baked bread and the odor of the cooking fire somehow still linger in the air of this modest kitchen.  A large stone worktable occupies the center of the room, ringed with an array of cooking utensils that hang from hooks over the table.  The fireplace on the east wall is a gaping hole of brick, blackened with ages of soot and ash."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6489": "west",
+      "6490": "southwest"
+    },
+    "timeto": {
+      "6489": 0.2,
+      "6490": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      308,
+      1031,
+      318,
+      1041
+    ],
+    "tags": [
+      "creature:ki-lin",
+      "creature:monastic lich",
+      "creature:spectral monk"
+    ],
+    "uid": [
+      95160
+    ]
+  }
+}

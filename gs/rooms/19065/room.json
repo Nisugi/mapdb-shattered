@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19065,
+    "title": [
+      "[Cavernhold, Lake Shore]"
+    ],
+    "description": [
+      "This is the northwest shore of the lake.  Sitting in the shadows of a small recess is a heavy table of blue-black stone, while scattered about are the many tools necessary for the cleaning and preparing of fresh fish."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19058": "southwest",
+      "19064": "northeast"
+    },
+    "timeto": {
+      "19058": 0.2,
+      "19064": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      298,
+      588,
+      309,
+      599
+    ]
+  }
+}

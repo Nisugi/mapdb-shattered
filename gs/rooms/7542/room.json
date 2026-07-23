@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 7542,
+    "title": [
+      "[Catacombs, Secret Workshop]"
+    ],
+    "description": [
+      "This seems to be a secret workshop of some sort.  Weapons in various states of completion are held in locked vises atop a large wooden workbench.  Shelves filled with finely made tools line the walls.  Against one corner leans a huge broadsword, the hugest you have ever seen."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7540": ";e empty_hands; move 'pull cresset'; fill_hands"
+    },
+    "timeto": {
+      "7540": 0.4
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      421,
+      1208,
+      431,
+      1218
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      46027
+    ]
+  }
+}

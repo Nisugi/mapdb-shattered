@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24193,
+    "title": [
+      "[Czeroth Subterrane, Column]"
+    ],
+    "description": [
+      "Rising out of the smooth-worn floor of the tunnel is a massive mineral column as big around as a mighty oak.  It spreads into thick branches as it reaches the ceiling of the cavern before finally merging with the darker stone there.  Veins of the same pale stone wind through the walls of ubiquitous black granite.  Despite the stillness of the air currents, faint snatches of a scent like stale vinegar waft through the air in unpleasant drifts."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24194": "south",
+      "24192": "northeast"
+    },
+    "timeto": {
+      "24194": 0.2,
+      "24192": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1498,
+      167,
+      1524,
+      190
+    ],
+    "uid": [
+      13041003
+    ]
+  }
+}

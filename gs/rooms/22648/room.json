@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22648,
+    "title": [
+      "[Galleon, Helm]"
+    ],
+    "description": [
+      "Bars for a wooden capstan are stacked neatly alongside heaps of coiled rope ready to be wound around its wooden drum and to the anchor beneath the ship.  Atop a small platform, a sea blue ironwood wheel takes pride of place at the ships helm below the mizzenmast, just a stones throw away from a wooden door leading to the captain's quarters."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22647": "east",
+      "22650": "go door"
+    },
+    "timeto": {
+      "22647": 0.2,
+      "22650": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      314,
+      787,
+      329,
+      803
+    ],
+    "uid": [
+      -7117041
+    ]
+  }
+}

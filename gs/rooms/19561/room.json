@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19561,
+    "title": [
+      "[Albatross, Bewildered Buffet]"
+    ],
+    "description": [
+      "Leaded crystal windows line the aft and starboard walls, with daylight pouring in from the outside and shining upon the buffet.  Darkly hued chestnut marble covers the floor, its alabaster and gold veins forming an albatross at the center.  Just around the corner from the tapestry-lined hallway are a pair of crystal doors leading toward the kitchen."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19549": "go hallway"
+    },
+    "timeto": {
+      "19549": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      71,
+      441,
+      90,
+      461
+    ]
+  }
+}

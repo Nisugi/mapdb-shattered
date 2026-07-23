@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23734,
+    "title": [
+      "[Arena of the Abyss, Influx]"
+    ],
+    "description": [
+      "The sky above is broken and stained a menacing crimson hue, with lightning spearing across at intervals to illuminate the massive, bruised clouds against the ruddy backdrop.  Nothing of the incongruous heavens is solid or sure, though the ground is stable enough, black sands scattered deep over hard-packed earth.  A portal stands at the rear of the arena, corkscrewing within a frame set directly into the wall, its viridian mists chased by violet arcs of energy that charge the air with the scent of ozone."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest, up, out"
+    ],
+    "location": "the Realm of Naidem",
+    "wayto": {
+      "22770": "out",
+      "23735": "up",
+      "23738": "northwest",
+      "23739": "northeast"
+    },
+    "timeto": {
+      "22770": 0.2,
+      "23735": 0.2,
+      "23738": 0.2,
+      "23739": 0.2
+    },
+    "tags": [
+      "arena"
+    ],
+    "uid": [
+      8225001
+    ]
+  }
+}

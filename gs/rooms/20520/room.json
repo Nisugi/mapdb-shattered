@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20520,
+    "title": [
+      "[Caligos Isle, Unfettered Pass]"
+    ],
+    "description": [
+      "Grey and smooth, large standing stones tower over the area, their shadows elongated upon the black sands as the moon and stars move about the sky.  Tufts of new grass, some high and willowy while others are short and ungregarious, occupy the northern edge, where bone white foundation stones glimmer in the moonlight.  A faded pathway, slowly giving over to new growth, cuts a straight path through the grasses and into the north."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20521": "north",
+      "20534": "south"
+    },
+    "timeto": {
+      "20521": 0.2,
+      "20534": 0.2
+    }
+  }
+}

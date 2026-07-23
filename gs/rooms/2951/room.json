@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 2951,
+    "title": [
+      "[Abbey Lavatory]"
+    ],
+    "description": [
+      "Shallow stone basins line the walls on either side of the narrow, arched room.  Water drips continuously from lead pipes set into the walls above the troughs, apparently disgorging the contents of a cistern somewhere above."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "2950": "north",
+      "2952": "south"
+    },
+    "timeto": {
+      "2950": 0.2,
+      "2952": 0.2
+    }
+  }
+}

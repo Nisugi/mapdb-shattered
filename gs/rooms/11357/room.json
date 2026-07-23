@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11357,
+    "title": [
+      "[Ravine Bottom]"
+    ],
+    "description": [
+      "You are at the very bottom of a ravine.  Above you looms an odd structure with ropes and pulleys and lots of things that do complex stuff.  It looks as if the only way out of here is up the southern wall."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11355": "climb wall",
+      "11358": ";e while XMLData.room_title == '[Ravine Bottom]'; fput 'search'; move 'climb footholds'; waitrt?; end; fill_hands"
+    },
+    "timeto": {
+      "11355": 0.2,
+      "11358": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      236,
+      1338,
+      248,
+      1350
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19186,
+    "title": [
+      "[Black Banyan, Westerly Limb]"
+    ],
+    "description": [
+      "A mass of woven ropes, akin to a loose net, forms a protective tunnel around the heavy bough.  Openings in the mesh provide porthole views beyond the edge of the tree and down the western slope of the hill it sits upon.  A bit of graffito scratched is scratched into the banyan's bark, within easy reading distance of a natural arch leading into the interior of the tree itself."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19185": "go arch",
+      "19187": "west"
+    },
+    "timeto": {
+      "19185": 0.2,
+      "19187": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1099,
+      677,
+      1135,
+      713
+    ]
+  }
+}

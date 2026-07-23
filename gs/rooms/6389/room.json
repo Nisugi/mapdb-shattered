@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 6389,
+    "title": [
+      "[Smokey Cave, Tunnel]"
+    ],
+    "description": [
+      "You are in a broad twisting tunnel.  There is a strong odor of burnt wood pervading the entire area.  The floor, walls and ceiling of the entire length of this tunnel are covered in the same fine black grit as you have seen throughout all of these caves."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6386": "east",
+      "6390": "southwest"
+    },
+    "timeto": {
+      "6386": 0.2,
+      "6390": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      500,
+      376,
+      510,
+      386
+    ],
+    "tags": [
+      "creature:fire cat",
+      "creature:fire rat",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables",
+      "striped warcat"
+    ],
+    "uid": [
+      92036
+    ]
+  }
+}

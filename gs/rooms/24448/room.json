@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24448,
+    "title": [
+      "[Giant's Ridge, Boot Trail]"
+    ],
+    "description": [
+      "Crossing a wide stream to connect the western and eastern side of the ridge is a felled-timber bridge that stands a few feet above the rushing water.  Faint outlines of a towering peak, higher than any other visible point in the vicinity, becomes visible when the cloud cover thins to a translucent veil and reveals the hidden beauty.  Intense golden flashes illuminate the sky behind the concealing nimbus in a captivating light show."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24447": "go bridge",
+      "24449": "east"
+    },
+    "timeto": {
+      "24447": 0.2,
+      "24449": 0.2
+    },
+    "uid": [
+      13150214
+    ]
+  }
+}

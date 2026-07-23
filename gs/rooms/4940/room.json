@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 4940,
+    "title": [
+      "[Gyldemar Forest, The Barrens]"
+    ],
+    "description": [
+      "Splinters of wood, now blackened, lie like fallen pine needles throughout the area.  Only a single stump interrupts the field of blasted wood.",
+      "Splinters of wood, now blackened, lie like fallen pine needles throughout the area.  Only a single stump interrupts the field of blasted wood, a dangerous obstacle in the black of the night."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4938": "east",
+      "4939": "northeast",
+      "4941": "west"
+    },
+    "timeto": {
+      "4938": 0.2,
+      "4939": 0.2,
+      "4941": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      928,
+      571,
+      936,
+      579
+    ],
+    "tags": [
+      "blueberries",
+      "broken twig",
+      "cactacae spine",
+      "cactus flower",
+      "elderberries",
+      "fire lily",
+      "handful of currants",
+      "Imaera's Lace",
+      "moonlight cactus-bloom",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some cactacae spine",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "wild grapes",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13030072
+    ]
+  }
+}

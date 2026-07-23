@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21766,
+    "title": [
+      "[Kraken's Fall, Third Pier]"
+    ],
+    "description": [
+      "Stretching out into the ocean, the long pier stabs through the water on a southeasterly track and provides a panoramic view of the entire dock system from shore to sea.  Faded green rope is tightly woven around the tops of nearby tie pilings, the lower half of which is covered in mooring hitches that have been cut free of their ships.  A painted square of verdant green and bright white letters proclaims this section of the pier as \"Pier 3 - Slips 6-10.\""
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21765": "northwest",
+      "21768": "southeast"
+    },
+    "timeto": {
+      "21765": 0.2,
+      "21768": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      471,
+      638,
+      484,
+      651
+    ],
+    "uid": [
+      7118246
+    ]
+  }
+}

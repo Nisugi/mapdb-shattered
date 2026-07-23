@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 2751,
+    "title": [
+      "[Arctic Tundra]"
+    ],
+    "description": [
+      "Through the falling snow a tall structure is visible to the east, but deep snow drift prevents travel in that direction.  Trails lead west and southeast."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2750": "southeast",
+      "2752": "west"
+    },
+    "timeto": {
+      "2750": 0.2,
+      "2752": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      716,
+      875,
+      726,
+      885
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "some red lichen",
+      "some wyrmwood bark",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4563055
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "room": {
+    "id": 478,
+    "title": [
+      "[Coastal Cliffs]"
+    ],
+    "description": [
+      "A brisk wind from the Bay lashes against your skin as you move along the coastal cliffs overlooking the deep blue of the Darkstone to the north.  Scraggly tree roots dangle from the rock face and provide a crude shelter for nesting fenvaoks."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "418": "go road",
+      "479": "west",
+      "526": "go gate"
+    },
+    "timeto": {
+      "418": 0.2,
+      "479": 0.2,
+      "526": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      655,
+      848,
+      665,
+      858
+    ],
+    "tags": [
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:carrion worm",
+      "creature:sea nymph",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Coastal Cliffs",
+      "meta:mapshortname:Coastal Cliffs",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some valerian root",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      67060
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 6297,
+    "title": [
+      "[Dirt Mines, Sluice]"
+    ],
+    "description": [
+      "The pipe runs northeast and southwest.  A foot or two of dark water pours down the pipe, carrying bits of flotsam beneath the dark eddies.  The slightest misstep threatens to turn the reckless explorer into sewage bound for some subterranean marsh."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6296": "go crack",
+      "6298": "northeast",
+      "6300": "southwest"
+    },
+    "timeto": {
+      "6296": 0.2,
+      "6298": 0.2,
+      "6300": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      250,
+      97,
+      260,
+      107
+    ],
+    "tags": [
+      "creature:giant rat",
+      "creature:kobold",
+      "creature:rabid squirrel",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot"
+    ],
+    "uid": [
+      372022
+    ]
+  }
+}

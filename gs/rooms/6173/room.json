@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 6173,
+    "title": [
+      "[Hidden Plateau]"
+    ],
+    "description": [
+      "A dull stone fountain rests near the base of the chipped marble staircase that leads into the palace ruins.  Scattered cobblestones circle around the fountain and head away to the west, hinting at a long overgrown road."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "The Hidden Plateau",
+    "wayto": {
+      "6172": "west",
+      "6175": "go staircase"
+    },
+    "timeto": {
+      "6172": 0.2,
+      "6175": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      144,
+      819,
+      178,
+      853
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:krag yeti",
+      "creature:lesser minotaur",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2167123
+    ]
+  }
+}

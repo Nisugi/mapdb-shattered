@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 6306,
+    "title": [
+      "[Dirt Mines, Mud Pits]"
+    ],
+    "description": [
+      "Moss and lichen hang from every solid surface.  Among them, small glowing beetles dangle in squirming clumps and flit about, making much more racket than anything so small has any business doing."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6305": "southwest",
+      "6307": "west"
+    },
+    "timeto": {
+      "6305": 0.2,
+      "6307": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      144,
+      83,
+      154,
+      93
+    ],
+    "tags": [
+      "creature:giant rat",
+      "creature:kobold",
+      "creature:rabid squirrel",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot"
+    ],
+    "uid": [
+      372032
+    ]
+  }
+}

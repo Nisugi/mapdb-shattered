@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22798,
+    "title": [
+      "[Winterbriar Orchard]"
+    ],
+    "description": [
+      "Dark green hedges with rime-touched briars grow tall and thick, separating the area from the town beyond, and dozens of fruit trees grow in perfectly neat rows along one side of a wide cobblestone path.  Across the path, several cozy homes are scattered across a tree-strewn meadow and tucked amidst the edge of the hedges.  Several smaller walkways lead off the main path to more distant structures, and the main path forks widely, offering a choice between southeasterly and southwesterly."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22755": "go lilac tunnel",
+      "22799": "southwest",
+      "22800": "southeast",
+      "23102": "go riverstone cabin"
+    },
+    "timeto": {
+      "22755": 0.2,
+      "22799": 0.2,
+      "22800": 0.2,
+      "23102": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1205,
+      87,
+      1228,
+      109
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083070
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23922,
+    "title": [
+      "[Moonsedge Castle, Master Suite]"
+    ],
+    "description": [
+      "A high ceiling with raw timber rafters crowns the vast antechamber of the master suite.  Brilliantly illuminated by dozens of beeswax candles, the room's windows are smothered by heavy curtains of dark crimson velvet, the draperies marked with the same moon and bramble sigil as a heavy bloodwood door.  Along one wall, a luxuriant couch lazes, bright scarlet pillows vivid against its dark leather surface."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23921": "go door",
+      "23923": "north"
+    },
+    "timeto": {
+      "23921": 0.2,
+      "23923": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      1109,
+      285,
+      1127,
+      305
+    ],
+    "uid": [
+      4577247
+    ]
+  }
+}

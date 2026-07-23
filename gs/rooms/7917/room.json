@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 7917,
+    "title": [
+      "[Twin Canyons, Rockface Slope]"
+    ],
+    "description": [
+      "Atop the rubble, the western wall contains several cracks and crevices that could easily be used as foot and handholds.  About two hundred feet above, a natural ledge juts out from the wall, a small stream of water flowing over the edge and shimmering like liquid silver as it rains down nearby.  To the northeast the jagged top of the rock outcrop can be seen as well as the rim of the eastern canyon."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Wehntoph",
+    "wayto": {
+      "6116": "down",
+      "7918": ";e empty_hands; move 'climb wall'; fill_hands"
+    },
+    "timeto": {
+      "6116": 0.2,
+      "7918": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      207,
+      1358,
+      217,
+      1368
+    ],
+    "tags": [
+      "creature:slimy little grub"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24305,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Deep blue eostone crystals bristle within irregular hollows spanning the rocky ceiling and stretching down one wall, reminiscent of riven geodes embedded in the stone.  At a bend in the tunnel, rough-faced veins of cloudy violet protrude from high above and wind in sinuous descent, disappearing into the scuffed earth beneath.  Distant thuds and staccato clicks vibrate through the passage in an audible reminder of the warrens' habitation."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24304": "southeast",
+      "24226": "north"
+    },
+    "timeto": {
+      "24304": 0.2,
+      "24226": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1039,
+      562,
+      1067,
+      594
+    ],
+    "uid": [
+      13041118
+    ]
+  }
+}

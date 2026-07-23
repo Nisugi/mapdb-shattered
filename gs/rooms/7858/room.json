@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 7858,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "Ice crumbles from under your feet as you stand at the edge of the chasm, falling too far for you to see them hit the bottom.  It is obvious that the glacier is not very solid here, making it a dangerous place to stand."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "7857": "northwest",
+      "7859": "northeast",
+      "7860": "north"
+    },
+    "timeto": {
+      "7857": 0.2,
+      "7859": 0.2,
+      "7860": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1014,
+      740,
+      1024,
+      750
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153029
+    ]
+  }
+}

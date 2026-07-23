@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22193,
+    "title": [
+      "[Widow's Beach, Atoll Path]"
+    ],
+    "description": [
+      "Jagged dark rocks and compacted sand create a reasonably sturdy path, lined with tall, cylindrical pillars of even darker stone.  The sea collides against both sides of the path, dissipating impotently against the implacable basalt protection.  Far in the distance, a circular stone platform is visible, the atoll looming behind it."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22192": "south",
+      "22194": "east"
+    },
+    "timeto": {
+      "22192": 0.2,
+      "22194": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      193,
+      434,
+      222,
+      464
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138013
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 12020,
+    "title": [
+      "[Old Ta'Faendryl, Amphitheater]"
+    ],
+    "description": [
+      "Grass grows in rich abundance across this open field, spreading out in every direction in rippled waves of gold and green.  A series of terraced benches rises to the west."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12016": "south",
+      "12018": "southeast",
+      "12019": "northeast",
+      "12021": "east",
+      "12026": "climb benches"
+    },
+    "timeto": {
+      "12016": 0.2,
+      "12018": 0.2,
+      "12019": 0.2,
+      "12021": 0.2,
+      "12026": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      930,
+      501,
+      938,
+      509
+    ],
+    "uid": [
+      17004191
+    ]
+  }
+}

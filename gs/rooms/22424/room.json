@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22424,
+    "title": [
+      "[Summit Academy, Lake Sasalis]"
+    ],
+    "description": [
+      "Firs, cedars, pines, and spruce trees converge at the edge of the woods, sentries before the brilliant Lake Sasalis.  Its frozen surface is preternaturally smooth, affording a perfect reflected image of the surrounding mountains.  The snow is crisp with a crystalline coating of ice, marred only by a line of large pawprints near the treeline."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22423": "go path",
+      "22433": "go cabin",
+      "22434": "south"
+    },
+    "timeto": {
+      "22423": 0.2,
+      "22433": 0.2,
+      "22434": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      674,
+      383,
+      724,
+      435
+    ],
+    "uid": [
+      8211332
+    ]
+  }
+}

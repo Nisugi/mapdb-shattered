@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 1623,
+    "title": [
+      "[Gorget Trails, Fissure]"
+    ],
+    "description": [
+      "To the north the trail disappears into a dark gap between the weathered rock walls.  A tattered bird's nest sits atop a small shelf jutting out from the cliff face.  Though long abandoned, several pale grey feathers still flutter among the interwoven twigs and dried grass."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "1622": "southwest",
+      "1624": "north"
+    },
+    "timeto": {
+      "1622": 0.2,
+      "1624": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      772,
+      871,
+      782,
+      881
+    ],
+    "tags": [
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "cactus flower",
+      "elderberries",
+      "moonlight cactus-bloom",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sticks",
+      "tree bark",
+      "white lily",
+      "wild pink geranium",
+      "wild sage",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13301219
+    ]
+  }
+}

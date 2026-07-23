@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 4982,
+    "title": [
+      "[Maernstrike Caverns, Tunnel]"
+    ],
+    "description": [
+      "An unexplainable wind howls throughout this cyclopean chamber, kicking up and stirring huge clouds of dust.  Columns of stalagmites dot the surface of the ground.  They appear to have been artfully arranged by the creators of the caverns themselves.  Some are so tall they seem to be connecting with the stalactites on the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "the Maernstrike Caverns",
+    "wayto": {
+      "4981": "up",
+      "4983": "down"
+    },
+    "timeto": {
+      "4981": 0.2,
+      "4983": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1357,
+      362,
+      1365,
+      370
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom"
+    ],
+    "uid": [
+      13037014
+    ]
+  }
+}

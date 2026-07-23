@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7497,
+    "title": [
+      "[Catacombs, Tunnel]"
+    ],
+    "description": [
+      "The tunnel continues on in a seemingly endless fashion.  The slimy, slippery lichen brushes you now and again as you advance, causing you to shiver from its cold, clammy touch."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7496": "northeast",
+      "7498": "southeast"
+    },
+    "timeto": {
+      "7496": 0.2,
+      "7498": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      714,
+      968,
+      724,
+      978
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:giant rat",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      46055
+    ]
+  }
+}

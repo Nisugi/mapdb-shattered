@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 2700,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "Piles of black stones act as trailmarkers strung out to the southeast and southwest, marking the least treacherous path up the mountainside.  Deep rumbles can be heard with alarming regularity as massive snowslides flatten anything in their path, knocked loose by loud noises and the relentless arctic wind."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2699": "southeast",
+      "2701": "southwest"
+    },
+    "timeto": {
+      "2699": 0.2,
+      "2701": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      895,
+      339,
+      905,
+      349
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some red lichen",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561110
+    ]
+  }
+}

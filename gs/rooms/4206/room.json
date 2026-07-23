@@ -1,0 +1,102 @@
+{
+  "room": {
+    "id": 4206,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This hill crest reveals three routes to follow.  You have a choice of continuing upward to the ridge crest, or over a small hill and into a winding run under the ridge, as the trail downward to the south is the final choice."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "4205": "south",
+      "4207": "northeast",
+      "7993": "northwest"
+    },
+    "timeto": {
+      "4205": 0.2,
+      "4207": 0.2,
+      "7993": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      369,
+      709,
+      379,
+      719
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:goblin",
+      "creature:kobold",
+      "creature:lesser orc",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "fresh cilantro",
+      "fresh lemongrass",
+      "genkew mushroom",
+      "golden apricot",
+      "golden aster",
+      "green pear",
+      "honeysuckle vine",
+      "ironfern root",
+      "leek",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "red cherries",
+      "rhubarb",
+      "rose-marrow root",
+      "shallot",
+      "slender twig",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some motherwort",
+      "some wiregrass",
+      "sprig of alyssum",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of mournbloom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of celery",
+      "stalk of chicory",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "traesharm berry",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pansy blossom",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "woad leaves",
+      "yew twig"
+    ],
+    "uid": [
+      20013
+    ]
+  }
+}

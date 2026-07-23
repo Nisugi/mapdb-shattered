@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20847,
+    "title": [
+      "[Grey Wind Manor, Porch]"
+    ],
+    "description": [
+      "Shadows drip from the eaves, and a light coating of mist covers the floorboards of the porch.  The manor sports no visible windows, just a massive set of double doors of engraved ebon oak."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Grey Wind Manor",
+    "wayto": {
+      "6322": "go steps",
+      "20848": "go doors"
+    },
+    "timeto": {
+      "6322": 0.2,
+      "20848": 0.2
+    },
+    "uid": [
+      11000005
+    ]
+  }
+}

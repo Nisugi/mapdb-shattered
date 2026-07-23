@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 1672,
+    "title": [
+      "[Teorainn Dale, Yew Wood]"
+    ],
+    "description": [
+      "Young yew trees grow thickly along the paths.  Large shards of dark stone lie scattered among the ferns.  Through the trees to the southwest you catch a glimpse of a very large boulder."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest, down"
+    ],
+    "location": "Teorainn Dale",
+    "wayto": {
+      "1652": "down",
+      "1664": "southwest",
+      "1670": "northwest"
+    },
+    "timeto": {
+      "1652": 0.2,
+      "1664": 0.2,
+      "1670": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1001,
+      798,
+      1011,
+      808
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "handful of elderberries",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of sky-blue delphinuris",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13024047
+    ]
+  }
+}

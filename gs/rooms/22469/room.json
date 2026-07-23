@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22469,
+    "title": [
+      "[Locksmehr River, Dock]"
+    ],
+    "description": [
+      "New planks rest against old ones in an alternating pattern that suggests recent repairs to the yawning dock, while scrubbed pylons wrapped in fresh rope display signs of antiquity.  Freshly shorn grasses ring the eastern edge of the shoreline where benches rest on the side of a pathway that splits in twain, causing one section to lead to the river's edge and the other to the village of Bloodriven.  Bobbing at anchor, a vessel with a mast carefully wrapped in glacial blue sails has a lowered gangplank."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20537": "east",
+      "22470": "go gangplank",
+      "22472": "down"
+    },
+    "timeto": {
+      "20537": 0.2,
+      "22470": 0.2,
+      "22472": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      460,
+      702,
+      490,
+      732
+    ],
+    "uid": [
+      8214701
+    ]
+  }
+}

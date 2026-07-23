@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 12317,
+    "title": [
+      "[Luna Rest Tavern, Barroom]"
+    ],
+    "description": [
+      "Stretching from one end of the room to the other is an enormous bar, its glossy surface illuminated by glaesine orbs that dangle from the ceiling.  Surrounding the bar are several some wooden stools, their spindle legs carved into the shape of dragonflies and their backs embossed with the image of luna moths.  Brighter lights spill in from the commons to the north, while sunlight streaks across the teak floors from the open doors.",
+      "Stretching from one end of the room to the other is an enormous bar, its glossy surface illuminated by glaesine orbs that dangle from the ceiling.  Surrounding the bar are several some wooden stools, their spindle legs carved into the shape of dragonflies and their backs embossed with the image of luna moths.  Brighter lights spill in from the commons to the north, while moonlight streaks across the teak floors from the open doors."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "wayto": {
+      "12319": "north",
+      "16428": "go doors"
+    },
+    "timeto": {
+      "12319": 0.2,
+      "16428": 0.2
+    }
+  }
+}

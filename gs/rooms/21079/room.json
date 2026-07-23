@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21079,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Nestled between shops that line the corner, a tall tower looks out over the village square.  A constant clicking emanates from behind a clockwork face at the top of the tower, although the hands appear to be stuck at three o'clock.  At its base, a small courier's post stands empty, a pile of undelivered messages in a metal bin near the door."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21071": "south",
+      "21073": "east"
+    },
+    "timeto": {
+      "21071": 0.2,
+      "21073": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      670,
+      803,
+      684,
+      815
+    ]
+  }
+}

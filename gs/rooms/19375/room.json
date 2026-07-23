@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19375,
+    "title": [
+      "[Brush With Death, Gallery]"
+    ],
+    "description": [
+      "Brilliantly lit by candles along each surface, the white velvet walls are bordered with gold embroidery and decked with vivid paintings.  Cherry-hued curtains fall in flowing drapes around the artwork, creating soft borders.  Neatly placed against the far wall, a tidy stack of reproductions of each painting stand under the watchful eye of an elven clerk."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19373": "southeast"
+    },
+    "timeto": {
+      "19373": 0.2
+    }
+  }
+}

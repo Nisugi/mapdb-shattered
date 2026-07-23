@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 5079,
+    "title": [
+      "[Noman's Land, Muddy Trail]"
+    ],
+    "description": [
+      "A crude wooden sign stands sentry at the head of the trail here.  The muddy ground is filled with footprints, some of which are disturbingly large.  To the south, a clump of low hills squats around a small valley."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Noman's Land",
+    "wayto": {
+      "5077": "go trail",
+      "5360": "south"
+    },
+    "timeto": {
+      "5077": 0.2,
+      "5360": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      187,
+      440,
+      197,
+      450
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "bright red cranberry",
+      "bur-clover root",
+      "calamia fruit",
+      "motherwort",
+      "murdroot",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4600001
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20876,
+    "title": [
+      "[The Firebird, Main Deck Nexus]"
+    ],
+    "description": [
+      "A cluster of glowing glimaerstones is set into the paneled wooden ceiling, encased in a globe of rainbow glaes.  They suffuse the nexus of two hallways with multihued light that awakens many hues in the grey planking of the deck.  A painted crimson door breaches one wall, standing opposite a painting of a slumbering seaside town."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20844": "east",
+      "20877": "west",
+      "20878": "south",
+      "20885": "north"
+    },
+    "timeto": {
+      "20844": 0.2,
+      "20877": 0.2,
+      "20878": 0.2,
+      "20885": 0.2
+    },
+    "uid": [
+      4903413
+    ]
+  }
+}

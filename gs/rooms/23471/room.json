@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23471,
+    "title": [
+      "[Sorcerer Guild, Tunnel]"
+    ],
+    "description": [
+      "Light filters in from above, pushing back the darkness in the tunnel to the west.  The walls are rough and uneven, though the stone floor has been intentionally smoothened."
+    ],
+    "paths": [
+      "Obvious exits: east, west, up"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23470": "up",
+      "23472": "west",
+      "23476": "east"
+    },
+    "timeto": {
+      "23470": 0.2,
+      "23472": 0.2,
+      "23476": 0.2
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      621,
+      741,
+      659,
+      779
+    ],
+    "uid": [
+      668013
+    ]
+  }
+}

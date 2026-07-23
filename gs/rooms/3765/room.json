@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 3765,
+    "title": [
+      "[Thanatoph, Narrow Ledge]"
+    ],
+    "description": [
+      "The wind picks up, pounding you with gust after gust, forcing you to bend to block out its chilling effects.  Glancing at an avalanche waiting to happen, you decide to move quickly from under the mass of loose boulders and stones above you."
+    ],
+    "paths": [
+      "Obvious paths: south, west, up"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3764": "west",
+      "3766": "south",
+      "3789": "up"
+    },
+    "timeto": {
+      "3764": 0.2,
+      "3766": 0.2,
+      "3789": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      733,
+      830,
+      743,
+      840
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:stone giant",
+      "creature:stone troll",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291032
+    ]
+  }
+}

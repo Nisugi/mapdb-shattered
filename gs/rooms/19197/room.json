@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19197,
+    "title": [
+      "[Lovely Livery]"
+    ],
+    "description": [
+      "Golden mistwood poles provide support for overlapping swathes of blue and silver silk that create the ceiling and walls of this large pavilion.  Embroidered throw rugs cover the ground, with a few stray blades of grass poking through here and there where the coverings meet.  Gold lanterns pierced with sunburst patterns host tiny cobalt beeswax candles, casting flickering light over a spindly silver table."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west, out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19196": "out",
+      "19415": "west",
+      "19416": "south",
+      "19417": "east",
+      "19418": "north"
+    },
+    "timeto": {
+      "19196": 0.2,
+      "19415": 0.2,
+      "19416": 0.2,
+      "19417": 0.2,
+      "19418": 0.2
+    }
+  }
+}

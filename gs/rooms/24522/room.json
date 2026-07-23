@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 24522,
+    "title": [
+      "[A Weathered Shack]"
+    ],
+    "description": [
+      "Long modwir shelves lined with various potions, tools, and the unidentifiable remains of plants dominate one side of this relatively large shack.  A simple counter sits near the rear of the room directly in front of a thick wooden door."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "2054": "out"
+    },
+    "timeto": {
+      "2054": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      446,
+      377,
+      456,
+      387
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      142002
+    ]
+  }
+}

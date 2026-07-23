@@ -1,0 +1,105 @@
+{
+  "room": {
+    "id": 228,
+    "title": [
+      "[Town Square Central]"
+    ],
+    "description": [
+      "This is the heart of the main square of Wehnimer's Landing.  The impromptu shops of the bazaar are clustered around this central gathering place, where townsfolk, travellers, and adventurers meet to talk, conspire or raise expeditions to the far-flung reaches of Elanith.  At the north end, an old well, with moss-covered stones and a craggy roof, is shaded from the moonlight by a strong, robust tree.  The oak is tall and straight, and it is apparent that the roots run deep.",
+      "This is the heart of the main square of Wehnimer's Landing.  The impromptu shops of the bazaar are clustered around this central gathering place, where townsfolk, travellers, and adventurers meet to talk, conspire or raise expeditions to the far-flung reaches of Elanith.  At the north end of the space, an old well, with moss-covered stones and a craggy roof, is shaded by a strong, robust tree.  The oak is tall and straight, and it is apparent that the roots run deep.",
+      "This is the heart of the main square of Wehnimer's Landing.  The impromptu shops of the bazaar are clustered around this central gathering place, where townsfolk, travellers, and adventurers meet to talk, conspire or raise expeditions to the far-flung reaches of Elanith.  At the north end, an old well, with moss-covered stones and a craggy roof, is shaded from the moonlight by a strong, robust tree.  The oak is tall and straight, and it is apparent that the roots run deep.",
+      "This is the heart of the main square of Wehnimer's Landing.  The impromptu shops of the bazaar are clustered around this central gathering place, where townsfolk, travellers, and adventurers meet to talk, conspire or raise expeditions to the far-flung reaches of Elanith.  At the north end, an old well, with moss-covered stones and a craggy roof, is shaded from the moonlight by a strong, robust tree.  The oak is tall and straight, and it is apparent that the roots run deep."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, southwest, west, northwest"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "227": "northwest",
+      "229": "east",
+      "276": "northeast",
+      "282": "southeast",
+      "284": "southwest",
+      "285": "west",
+      "3668": ";e UserVars.mapdb_fwi_return_room = Room.current.id;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end;pause 0.5;$go2_restart=true;",
+      "7562": "go well",
+      "8665": "climb tree"
+    },
+    "timeto": {
+      "227": 1.0,
+      "229": 1.0,
+      "276": 1.0,
+      "282": 1.0,
+      "284": 1.0,
+      "285": 1.0,
+      "3668": ";e if (!UserVars.mapdb_fwi_trinket.nil? and !UserVars.mapdb_fwi_trinket.empty?); 10.0;else;nil;end;",
+      "7562": 1.0,
+      "8665": 1.0
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      277,
+      615,
+      313,
+      651
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana leaf",
+      "ayana root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:mapcategory:Towns",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Town Map",
+      "meta:mapshortname:Wehnimer's Landing",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "no-auto-map",
+      "node",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some murkweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprit-guide-landing",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "town",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose",
+      "urchin-access",
+      "urchin guide tsc"
+    ],
+    "uid": [
+      7120
+    ]
+  }
+}

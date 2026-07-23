@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20600,
+    "title": [
+      "[Bloodriven Village, Faida Lane]"
+    ],
+    "description": [
+      "Scraps of paper litter the shadowy entrance to a dark alleyway.  From the southeast comes the faint sound of off-key tinkling, while any passing footsteps are muffled by the abundance of pine needles scattered on the cobblestone road."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20599": "go alleyway",
+      "20607": "northwest",
+      "20640": "southeast"
+    },
+    "timeto": {
+      "20599": 0.2,
+      "20607": 0.2,
+      "20640": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1293,
+      913,
+      1323,
+      942
+    ],
+    "uid": [
+      8214513
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21477,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "The passageway bends sharply and the ceiling dips dangerously low.  It is difficult not to brush against the damp cave walls, and the patches of fungus have clearly seen some abuse as a result.  The air to the east feels very warm and damp."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "21476": "southeast",
+      "21478": "east"
+    },
+    "timeto": {
+      "21476": 0.2,
+      "21478": 0.2
+    }
+  }
+}

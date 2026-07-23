@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 8537,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The mist seems to lift slightly in this area and you are afforded a view of a large pool of bubbling dark water.  The trail seems to follow along the banks of the water and you find the black depths to be both fascinating and hideous."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8536": ";e move 'east'; waitrt?",
+      "8538": ";e move 'northwest'; waitrt?"
+    },
+    "timeto": {
+      "8536": 5.0,
+      "8538": 5.0
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      900,
+      652,
+      910,
+      662
+    ],
+    "tags": [
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "flathead mushroom",
+      "some bur-clover root",
+      "some talneo root",
+      "stalk of cattail",
+      "water chestnut"
+    ]
+  }
+}

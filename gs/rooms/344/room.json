@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 344,
+    "title": [
+      "[East Row, Pine Point]"
+    ],
+    "description": [
+      "The backside of cottages on the rocky cliffs of Bay's Watch neighborhood is barely visible beyond the dense stand of aged pine trees to the north.  There are mere clumps of grass to the side of the dirt and rock-strewn road."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "343": "south",
+      "345": "east"
+    },
+    "timeto": {
+      "343": 0.2,
+      "345": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1344,
+      40,
+      1354,
+      50
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      731036
+    ]
+  }
+}

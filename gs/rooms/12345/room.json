@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 12345,
+    "title": [
+      "[Boreas Meadows, Levantera Road]"
+    ],
+    "description": [
+      "The street begins to slowly slant upwards here as the meadows begin to give way to the hills.  A few berry bushes can be seen scattered about, small birds perched upon them joyfully feasting.",
+      "The street begins to slowly slant upwards here as the meadows begin to give way to the hills.  A few berry bushes can be seen scattered about, a bat occasionally swooping down to snatch a berry before flying off again."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "wayto": {
+      "12342": "east",
+      "14994": "northwest"
+    },
+    "timeto": {
+      "12342": 0.2,
+      "14994": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1085,
+      195,
+      1095,
+      205
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "pepperthorn root"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 3447,
+    "title": [
+      "[Icemule, Brewer's Alley]"
+    ],
+    "description": [
+      "The alley dead ends here at the base of an intricately carved statue set flush against the northern wall.  The cobblestones look to be in dire need of cleaning, as small bits of refuse can be seen strewn about the alley.",
+      "The alley dead ends here at the base of an intricately carved statue set flush against the northern wall.  The shadows make it difficult to see the cobblestones in any great detail, though strewn bits of refuse can be easily observed as dark unidentifiable objects here and there."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3446": "south"
+    },
+    "timeto": {
+      "3446": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      49,
+      956,
+      67,
+      974
+    ],
+    "uid": [
+      735031
+    ]
+  }
+}

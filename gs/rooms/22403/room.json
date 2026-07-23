@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22403,
+    "title": [
+      "[The Colorful Carapace]"
+    ],
+    "description": [
+      "Beautifully colored patterns have been painted on sheets of parchment and pinned in an orderly fashion along the nearest tent wall.  Small gauze pouches of dried herbs hang between the side poles, releasing their delicate fragrance into the air."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": false,
+    "wayto": {
+      "22333": "southeast",
+      "22405": "northeast"
+    },
+    "timeto": {
+      "22333": 0.2,
+      "22405": 0.2
+    },
+    "uid": [
+      8209263
+    ]
+  }
+}

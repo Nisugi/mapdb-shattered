@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7054,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Tightly-woven spider webs blanket the walls and cling to your face and hair as you slip through the narrow crevice that passes for a tunnel.  Blind centipedes writhe frantically, trapped in the webs, awaiting death."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7052": "southwest",
+      "7055": "northeast"
+    },
+    "timeto": {
+      "7052": 0.2,
+      "7055": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      323,
+      790,
+      333,
+      800
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42519
+    ]
+  }
+}

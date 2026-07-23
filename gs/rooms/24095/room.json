@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24095,
+    "title": [
+      "[Isle of Ornath, Agora Courtyard]"
+    ],
+    "description": [
+      "Scattered herbs tiptoe into the courtyard from just beyond the wrought iron railing that guards the cliff's edge, their fragrance filling the sea-born air.  Starlight plays upon the metal of a small table surrounded by blue-cushioned chairs that is perfectly positioned to take in the panoramic ocean view."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24091": "northwest",
+      "24094": "southwest",
+      "24096": "northeast"
+    },
+    "timeto": {
+      "24091": 0.2,
+      "24094": 0.2,
+      "24096": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      998,
+      1621,
+      1024,
+      1645
+    ],
+    "uid": [
+      7110310
+    ]
+  }
+}

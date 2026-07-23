@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 18195,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "Shadows overtake this corner of the garden lending a somber mood to the atmosphere.  A circle of red willow trees droop towards each other as if brooding over some unfortunate twist of fate.",
+      "Deeper shadows overtake this corner of the garden lending a somber mood to the atmosphere.  A circle of red willow trees droop toward each other as if brooding over some unfortunate twist of fate."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "wayto": {
+      "18194": "south",
+      "18196": "northwest"
+    },
+    "timeto": {
+      "18194": 0.2,
+      "18196": 0.2
+    },
+    "uid": [
+      312018
+    ]
+  }
+}

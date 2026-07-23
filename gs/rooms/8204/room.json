@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8204,
+    "title": [
+      "[Sea Caverns, Tunnel]"
+    ],
+    "description": [
+      "The dank rock walls are close, but it's not as claustrophobic here as in other parts of these caverns.  The garbage, however, seems to be uniformly deep.  A curious 'whisper' of sound can be heard coming from the southeast direction.  To the southwest, a visible trail has been forged through the muck on the tunnel floor."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, southwest"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8203": "north",
+      "8205": "southeast",
+      "8207": "southwest"
+    },
+    "timeto": {
+      "8203": 0.2,
+      "8205": 0.2,
+      "8207": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      552,
+      184,
+      562,
+      194
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391015
+    ]
+  }
+}

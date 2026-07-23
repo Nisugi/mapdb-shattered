@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 2838,
+    "title": [
+      "[Northern Slopes, Quiet Forest]"
+    ],
+    "description": [
+      "The thick tree coverage runs up to the edge of a steep cliff and provides welcome shelter from the harsh wind. Without those frigid gusts howling through the tree branches, the forest is remarkably peaceful. Several sets of tracks wind chaotically through the forest, and a few disappear up a fairly steep incline."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Sleeping Lady Mountains",
+    "wayto": {
+      "2837": ";e empty_hands\nmove 'climb cliff'\nwaitrt?\nfill_hands",
+      "2839": "climb incline",
+      "2872": "west"
+    },
+    "timeto": {
+      "2837": 0.2,
+      "2839": 0.2,
+      "2872": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      302,
+      1322,
+      312,
+      1332
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "golden aster",
+      "handful of snowberries",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some arctic moss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4565004
+    ]
+  }
+}

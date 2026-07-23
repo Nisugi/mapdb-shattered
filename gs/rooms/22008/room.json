@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22008,
+    "title": [
+      "[Fjallarhaart, Approach]"
+    ],
+    "description": [
+      "A gigantic chunk of black stone in the middle of the path leads up to a mist-choked settlement with raw timber walls.  Its appears to have been the rune-carved keystone of a cracked black granite arch marking the road that climbs into the village.  Dead trees coated in a grim, murky frost lend the entire area an ill cast that is amplified by the sweetness of death on the bitter wind."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22007": "east",
+      "22009": "go arch"
+    },
+    "timeto": {
+      "22007": 0.2,
+      "22009": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      498,
+      841,
+      513,
+      855
+    ],
+    "uid": [
+      7503139
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22409,
+    "title": [
+      "[Tortoise Holdings, Enclosures]"
+    ],
+    "description": [
+      "The open air enclosure houses a quartet of similar, but smaller enclosures, each one heavily reinforced by iron pipes to prevent collapse.  Lengths of colorful linen have been draped between the areas, the fabric embroidered with elaborate stylizations of large-shelled reptiles."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": false,
+    "wayto": {
+      "22326": "west",
+      "22410": "go enclosure"
+    },
+    "timeto": {
+      "22326": 0.2,
+      "22410": 0.2
+    },
+    "uid": [
+      8209254
+    ]
+  }
+}

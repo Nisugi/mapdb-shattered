@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23614,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "The gravel scattered across the ground has been stained in globules of sticky black ichor, the liquid streaked across the battered doorways of several structures along the path.  Broken planks and various debris litter the grass between the homes, the wood branded with undecipherable runes."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23613": "west",
+      "23615": "east"
+    },
+    "timeto": {
+      "23613": 0.2,
+      "23615": 0.2
+    },
+    "uid": [
+      8086043
+    ]
+  }
+}

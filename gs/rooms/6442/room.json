@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6442,
+    "title": [
+      "[Abandoned Mine, Cold Tunnel]"
+    ],
+    "description": [
+      "The rails end here, at an odd looking wooden barricade.  An old mine cart lies overturned against one wall of smooth rock."
+    ],
+    "paths": [
+      "Obvious exits: north, west, northwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6438": "northwest",
+      "6443": "north",
+      "6444": "west"
+    },
+    "timeto": {
+      "6438": 0.2,
+      "6443": 0.2,
+      "6444": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1178,
+      162,
+      1188,
+      172
+    ],
+    "tags": [
+      "cave moss",
+      "creature:krolvin mercenary",
+      "creature:krolvin warfarer",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      93073
+    ]
+  }
+}

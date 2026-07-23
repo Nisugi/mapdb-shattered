@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 1317,
+    "title": [
+      "[Plateau, Flynth Lake]"
+    ],
+    "description": [
+      "A cabin at the water's edge provides protection from the elements for those who travel the trail regularly.  Built more recently, a barn similarly shelters their animals.  Pulled up onto the shore and tied to a nearby tree, a dinghy looks big enough for two fishermen."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1316": "northeast",
+      "1318": "southwest",
+      "9314": "go cabin",
+      "9315": "go barn"
+    },
+    "timeto": {
+      "1316": 0.2,
+      "1318": 0.2,
+      "9314": 0.2,
+      "9315": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      133,
+      583,
+      143,
+      593
+    ],
+    "tags": [
+      "acantha leaf",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:urgh",
+      "ephlox moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "some acantha leaf",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "talneo root",
+      "white hook mushroom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      2131017
+    ]
+  }
+}

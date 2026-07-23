@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 6129,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "Movement over the rough, uneven terrain is slow and very taxing, allowing more time for the frigid air to penetrate clothing and set teeth chattering.  The deadly combination of severe cold and increased exertion is sure to dull the senses of the unwary hunter."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6128": "northwest",
+      "6130": "east"
+    },
+    "timeto": {
+      "6128": 0.2,
+      "6130": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1309,
+      626,
+      1345,
+      662
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495011
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 8633,
+    "title": [
+      "[Wehnimer's Travel Office]"
+    ],
+    "description": [
+      "The small back room is painted bright white and three wrought iron candelabras provide ample light.  Travelers converse and mingle, discussing geography and history in hushed tones.  On either side of a red curtain leading north is a red-cushioned bench and a small cart containing refreshments."
+    ],
+    "paths": [
+      "Obvious exits: north, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8632": "north",
+      "8634": "down"
+    },
+    "timeto": {
+      "8632": 0.2,
+      "8634": 0.2
+    },
+    "uid": [
+      112012
+    ]
+  }
+}

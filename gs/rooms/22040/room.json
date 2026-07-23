@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22040,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Primitive hieroglyphs form uneven lines on the walls, clustered heavily around the niches to either side of the walkway.  An old corpse has partially toppled from its resting place, leaving its sunken eye sockets to stare blankly down the corridor as it approaches a bend to the west.  Tantalizing flickers of light from that direction reflect in watery ripples off of the puddles on the uneven floor."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22039": "northeast",
+      "22041": "west"
+    },
+    "timeto": {
+      "22039": 0.2,
+      "22041": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      321,
+      517,
+      336,
+      533
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503438
+    ]
+  }
+}

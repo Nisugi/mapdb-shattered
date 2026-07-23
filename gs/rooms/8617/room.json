@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 8617,
+    "title": [
+      "[Blacksmith Yard, Walkway]"
+    ],
+    "description": [
+      "Spanning the short stretch of yard between what appears to be a slate-roofed merchant's stall to the north and Iron Jack's forge, a narrow walkway of paired flagstones runs north to south.  Beyond the stall, the south wall of the city stable forms the backdrop for a row of small, stone-chimneyed sheds."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8616": "south",
+      "8618": "north"
+    },
+    "timeto": {
+      "8616": 0.2,
+      "8618": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      505,
+      438,
+      514,
+      446
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4907001
+    ]
+  }
+}

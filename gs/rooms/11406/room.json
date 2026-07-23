@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 11406,
+    "title": [
+      "[Cavern, Ledge]"
+    ],
+    "description": [
+      "You are balanced on a small ledge which is jutting out from a soft waterfall which forms the north wall.  Below is the cavern floor and above you can make out the edge of a chamber.  From here you can see more hand-holds which can get you to the top."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "the Hidden Vale",
+    "wayto": {
+      "11405": "down",
+      "11407": "up"
+    },
+    "timeto": {
+      "11405": 0.2,
+      "11407": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      747,
+      1166,
+      757,
+      1176
+    ],
+    "tags": [
+      "creature:cave troll",
+      "creature:hill troll",
+      "creature:mountain troll"
+    ],
+    "uid": [
+      36004
+    ]
+  }
+}

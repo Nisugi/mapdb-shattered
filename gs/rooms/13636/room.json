@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 13636,
+    "title": [
+      "[Ntao's General Store]"
+    ],
+    "description": [
+      "Beneath a sturdy oak beam ceiling, an old elven war banner hangs on one of the textured ivory silk walls.  A iron-bound ebonwood chest and an intricately carved ebonwood stand sit in opposite corners while a tarnished brass urn rests on a glossy black ebonwood floor."
+    ],
+    "paths": [
+      "Obvious exits: northwest, out"
+    ],
+    "wayto": {
+      "10445": "out",
+      "13648": "northwest"
+    },
+    "timeto": {
+      "10445": 0.2,
+      "13648": 0.2
+    }
+  }
+}

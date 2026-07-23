@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20904,
+    "title": [
+      "[Woodlands, Blackberry Patch]"
+    ],
+    "description": [
+      "The trail bends from the north to the west through a sunny clearing that breaks the deep woods.  Tangles of blackberry bushes grow around the trunks of the scattered trees, their brambles extending into the small paths that lead to homes in the underbrush.  A flock of blackbirds have stopped to rest in the branches of a nearby oak, filling the clearing with their cries."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20905": "west"
+    },
+    "timeto": {
+      "20905": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      522,
+      559,
+      538,
+      574
+    ],
+    "uid": [
+      700351
+    ]
+  }
+}

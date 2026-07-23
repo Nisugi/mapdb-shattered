@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 17935,
+    "title": [
+      "[Guild Shop]"
+    ],
+    "description": [
+      "Brass sconces provide the only light in here except a few stray rays of sunshine filtering through the boarded window.  The shopkeeper cleans his nails with a broken lockpick while keeping a watchful eye on the merchandise."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17934": "go door",
+      "17958": "south"
+    },
+    "timeto": {
+      "17934": 0.2,
+      "17958": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      1166,
+      980,
+      1206,
+      1012
+    ],
+    "tags": [
+      "rogue guild shop"
+    ],
+    "uid": [
+      264019
+    ]
+  }
+}

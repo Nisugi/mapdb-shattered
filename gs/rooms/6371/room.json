@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 6371,
+    "title": [
+      "[Labyrinth, The Dark Altar]"
+    ],
+    "description": [
+      "Deep grooves and gashes carved into the walls and floor form a series of archaic runes.  Torn tapestries and shattered artifacts have been tossed away from the carvings and now lie scattered about in pieces."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "The Hidden Plateau",
+    "wayto": {
+      "6370": "east"
+    },
+    "timeto": {
+      "6370": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1011,
+      527,
+      1029,
+      545
+    ],
+    "tags": [
+      "creature:minotaur magi",
+      "creature:minotaur warrior"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 16316,
+    "title": [
+      "[Atrium, Hallway]"
+    ],
+    "description": [
+      "A snapdragon-embroidered curtain hangs on one wall, providing access to a small alcove.  More curtains can be seen farther down the hallway."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "16317": "west"
+    },
+    "timeto": {
+      "16317": 0.2
+    },
+    "tags": [
+      "publiclockers"
+    ]
+  }
+}

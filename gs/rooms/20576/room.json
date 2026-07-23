@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20576,
+    "title": [
+      "[Hand-N-Hand, Parlor]"
+    ],
+    "description": [
+      "Heavy scuff marks mar the flooring in the few spots that remain visible through the blanketing layers of sand and dirt.  An iron-banded shipping trunk sits just inside the doorway, nearly blocking egress to the rest of the space.  Across the room, a short circular table draped in mildewed canvas holds merchandise on display beneath a grimy window."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20573": "out",
+      "20588": "east"
+    },
+    "timeto": {
+      "20573": 0.2,
+      "20588": 0.2
+    }
+  }
+}

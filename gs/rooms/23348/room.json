@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23348,
+    "title": [
+      "[A Narrow Passage]"
+    ],
+    "description": [
+      "This small, dark space between the buildings allows barely enough room to squeeze through the gap in the rough walls.  Sounds of the city street echo from beyond an outcropping in the stone."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "243": "out"
+    },
+    "timeto": {
+      "243": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      944,
+      1109,
+      981,
+      1150
+    ],
+    "uid": [
+      261102
+    ]
+  }
+}

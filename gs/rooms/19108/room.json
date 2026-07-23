@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19108,
+    "title": [
+      "[The Ausmological Workshop]"
+    ],
+    "description": [
+      "Taking up nearly the entire back wall of the room, a short filthy workbench is piled with works-in-progress.  Sitting behind the workbench, a short stool provides a spot to sit while working, while a greasy toolbox sits nearby.  With the exception of a well maintained square in the center of the room, the decking is scraped, scuffed, and outright gouged.  A pile of miscellaneous parts, filled with various unidentifiable bits in various states of disrepair, sits in a corner of the room.  A curtain leads to the front room of the houseboat."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19107": "go curtain"
+    },
+    "timeto": {
+      "19107": 0.2
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 16469,
+    "title": [
+      "[Melorna's Boutique]"
+    ],
+    "description": [
+      "Painted silk screens are set before wide oak window, blocking the view of the shop from anyone that might peep in from outside.  A long copper rack takes up the space of one entire wall and is filled with hanging garments, while the other walls house a variety of baskets and chests."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "wayto": {
+      "12280": "west",
+      "16346": "southwest"
+    },
+    "timeto": {
+      "12280": 0.2,
+      "16346": 0.2
+    }
+  }
+}

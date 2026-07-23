@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 14173,
+    "title": [
+      "[Temple of Lorminstra, Hallway]"
+    ],
+    "description": [
+      "A forest green curtain fills a doorway in the corridor's northeast wall."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "14171": "northwest",
+      "14174": "go curtain",
+      "14188": "southeast"
+    },
+    "timeto": {
+      "14171": 0.2,
+      "14174": 0.2,
+      "14188": 0.2
+    },
+    "uid": [
+      4742020
+    ]
+  }
+}

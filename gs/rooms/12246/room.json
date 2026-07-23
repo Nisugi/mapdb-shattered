@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 12246,
+    "title": [
+      "[The Rift, Scatter]"
+    ],
+    "description": [
+      "Frigid white snow assaults any exposed skin in a shower of burning cold.  The storm obscures everything around, making visibility even a few feet away impossible.",
+      "Burning white sand assaults any exposed skin in a shower of abrasive grittiness.  The storm obscures everything around, making visibility even a few feet away impossible."
+    ],
+    "paths": [
+      "Obvious exits: north, northwest, up",
+      "Obvious paths: north, northwest, up"
+    ],
+    "location": "the Rift",
+    "wayto": {
+      "12245": "up",
+      "12253": "northwest",
+      "12255": "north"
+    },
+    "timeto": {
+      "12245": 0.2,
+      "12253": 0.2,
+      "12255": 0.2
+    },
+    "image": "imt-scatter-1264234799.png",
+    "image_coords": [
+      182,
+      598,
+      208,
+      624
+    ],
+    "uid": [
+      4571020
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 6540,
+    "title": [
+      "[Abandoned Village]"
+    ],
+    "description": [
+      "The edifice of this building is stained white, a reminder of the birds that nest in the peak of the roof, hidden under the exposed timbers.  Large windows flank the door, open to the elements.  To the left of the building lies a pile of rocks, ranging from the size of a giantman, to pebbles."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6535": "east",
+      "6539": "north",
+      "6541": "go door"
+    },
+    "timeto": {
+      "6535": 0.2,
+      "6539": 0.2,
+      "6541": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1136,
+      1029,
+      1146,
+      1039
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4286067
+    ]
+  }
+}

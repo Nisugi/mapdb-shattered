@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11829,
+    "title": [
+      "[Old Ta'Faendryl, River Edge]"
+    ],
+    "description": [
+      "Cracks and crannies of broken stone tumbled all along river's edge provide a haven for tiny creatures of the night.  A low drone of insect song fills the air.",
+      "Green moss creeps silently over the blocks of stone tumbled all along river's edge.  The fuzzy surface shines dark and wet in the light of the sun."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11828": "west",
+      "11830": "east"
+    },
+    "timeto": {
+      "11828": 0.2,
+      "11830": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      596,
+      810,
+      606,
+      820
+    ],
+    "tags": [
+      "some talneo root"
+    ],
+    "uid": [
+      17004020
+    ]
+  }
+}

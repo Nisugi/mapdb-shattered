@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 23306,
+    "title": [
+      "[Mistydeep, Northern Strand]"
+    ],
+    "description": [
+      "Breaking around the shore of a broad forested island, two branches of the Mistydeep converge to resume their joint ramble southeastward.  Casting a long shadow across the water is a multi-turreted tower that reaches skyward.  The dusky granite, of which the tower is constructed, is so cunningly crafted that some portions appear carved from a natural rock formation.  Numerous narrow windows gape uncovered, revealing only darkness within.  Skirting the building, a tangled thicket keeps outsiders at bay."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south, west, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23304": "swim north",
+      "23305": "swim west",
+      "23307": "swim east",
+      "23308": "swim south",
+      "23309": "swim southeast",
+      "23320": "swim down"
+    },
+    "timeto": {
+      "23304": 0.2,
+      "23305": 0.2,
+      "23307": 0.2,
+      "23308": 0.2,
+      "23309": 0.2,
+      "23320": 0.5
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1243,
+      850,
+      1262,
+      869
+    ],
+    "uid": [
+      14117019
+    ]
+  }
+}

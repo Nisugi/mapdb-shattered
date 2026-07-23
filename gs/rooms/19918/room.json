@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19918,
+    "title": [
+      "[Sanctum of Scales, Gates]"
+    ],
+    "description": [
+      "A towering black ora gate spans an opening between two massive sand-blasted walls, marking the southern perimeter of the open courtyard.  Huge slabs of bone white sandstone spread concentrically outward from a seal of bronze and copper branding the ground before the gateway.  Cold moonlight glints off of the disk's surface, outlining a tangle of serpents etched into its face.",
+      "A towering black ora gate spans an opening between two massive sand-blasted walls, marking the southern perimeter of the open courtyard.  Huge slabs of bone white sandstone spread concentrically outward from a seal of bronze and copper branding the ground before the gateway.  Hot sunlight glints off of the disk's surface, outlining a tangle of serpents etched into its face."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19917": "go gate",
+      "19919": "west",
+      "19925": "north",
+      "19983": "east"
+    },
+    "timeto": {
+      "19917": 0.2,
+      "19919": 0.2,
+      "19925": 0.2,
+      "19983": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      661,
+      251,
+      674,
+      263
+    ]
+  }
+}

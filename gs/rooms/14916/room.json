@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 14916,
+    "title": [
+      "[Contemplation Canyon, Trail]"
+    ],
+    "description": [
+      "The trail splits here, crossing over the creek by way of an arrangement of small stepping stones, framing the shallow sloping banks hiding under bordering trees.  Wintergreen and watercress grow in abundance amid the thick moss buffering the twin shores.  The outer trail continues under the riparian tunnel ringing the canyon, while the inner trail moves off towards Archer Falls."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14915": "northwest",
+      "14917": "go stones",
+      "14918": "south"
+    },
+    "timeto": {
+      "14915": 0.2,
+      "14917": 0.2,
+      "14918": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1270,
+      587,
+      1293,
+      609
+    ],
+    "uid": [
+      101110
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 8435,
+    "title": [
+      "[Upper Trollfang, Dead Path]"
+    ],
+    "description": [
+      "At a fork in the trail stands a dead tree.  A little clearing opens to the north."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8434": "go clearing",
+      "8436": "west",
+      "8508": "go path"
+    },
+    "timeto": {
+      "8434": 0.2,
+      "8436": 0.2,
+      "8508": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      713,
+      882,
+      723,
+      892
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:darkwoode",
+      "creature:greater orc",
+      "creature:werebear",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      16042
+    ]
+  }
+}

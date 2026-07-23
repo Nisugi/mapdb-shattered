@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 22750,
+    "title": [
+      "[Evermore Hollow, Inner Ring]"
+    ],
+    "description": [
+      "Multiple lanes converge upon the dappled cobblestones of the avenue, though one such pathway transitions into a bowed cobblestone bridge that disappears in a shroud of mist as it crosses the canal.  Verdigris-topped lanterns with colored glass panes illuminate the arch they are mounted from in an orange sheen, while a departing pathway is left to violet-sheened shadows.  Four peaks, each topped with a gable, dominate the multistory manor that overlooks the street."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22754": "go pathway",
+      "22756": "go arch",
+      "22758": "go bridge",
+      "22760": "northwest",
+      "22762": "southwest",
+      "22766": "east",
+      "23009": "go manor"
+    },
+    "timeto": {
+      "22754": 0.2,
+      "22756": 0.2,
+      "22758": 0.2,
+      "22760": 0.2,
+      "22762": 0.2,
+      "22766": 0.2,
+      "23009": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      663,
+      375,
+      687,
+      397
+    ],
+    "tags": [
+      "dark cyan mistbloom",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "tangerine mushroom"
+    ],
+    "uid": [
+      8083003
+    ]
+  }
+}

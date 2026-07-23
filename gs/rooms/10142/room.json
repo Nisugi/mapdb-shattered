@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 10142,
+    "title": [
+      "[Fethayl Bog]"
+    ],
+    "description": [
+      "Murky water spreads across the area in dark pools, the still surface unbroken except for the occasional stray bubble.  A few small patches of land have escaped the water's reach, clumps of sickly-looking grass clinging to them.  A mild stench of decay hangs across the area, the putrid smell accompanied by the deep croaking of frogs.",
+      "Murky water spreads across the area in dark pools, the still surface unbroken except for the occasional flurry of splashes.  A few small patches of land have escaped the water's reach, clumps of sickly-looking grass clinging to them.  A mild stench of decay hangs across the area, the putrid smell accompanied by the loud humming emanating from a cloud of mosquitoes."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Fethayl Bog",
+    "wayto": {
+      "10140": "east",
+      "10143": "south"
+    },
+    "timeto": {
+      "10140": 0.2,
+      "10143": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1011,
+      348,
+      1021,
+      358
+    ],
+    "tags": [
+      "bolmara lichen",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      13038014
+    ]
+  }
+}

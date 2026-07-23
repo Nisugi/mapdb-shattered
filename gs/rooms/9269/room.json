@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 9269,
+    "title": [
+      "[Stonebiter's Gemporium]"
+    ],
+    "description": [
+      "A steel-framed display case with clear glaes panes takes up most of this small room.  Within it, pieces of jewelry and unmounted gems lie strikingly displayed on a bed of black velvet."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9268": "west"
+    },
+    "timeto": {
+      "9268": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4746119
+    ]
+  }
+}

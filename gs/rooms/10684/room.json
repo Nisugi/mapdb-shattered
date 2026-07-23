@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 10684,
+    "title": [
+      "[Glaise Cnoc, Columbarium]"
+    ],
+    "description": [
+      "Recessed into the walls are hundreds of niches, each containing urns of cremated remains.  Below each niche small plaques are engraved with the names of those within.  In one corner of the room, an old vase holds the dried out remains of various flowers."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "5875": "out"
+    },
+    "timeto": {
+      "5875": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      569,
+      664,
+      581,
+      676
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14008065
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3767,
+    "title": [
+      "[Thanatoph, Dead-end]"
+    ],
+    "description": [
+      "The trail turns into the mountain, winding through a narrow trail edged with tall cliffs to either side.  Finally, it dead-ends at a rough jumble of stones.  Small enclaves and crevices cultivate deep shadows as the cold sun fights its way past the towering rock.",
+      "The trail turns into the mountain, winding through a narrow trail edged with tall cliffs to either side.  Finally, it dead-ends at a rough jumble of stones."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3766": "southeast",
+      "3787": ";e fput 'search'\nmove 'go crevice'"
+    },
+    "timeto": {
+      "3766": 0.2,
+      "3787": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      707,
+      880,
+      717,
+      890
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:stone giant",
+      "creature:stone troll",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291101
+    ]
+  }
+}

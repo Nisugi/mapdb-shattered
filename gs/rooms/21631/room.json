@@ -1,0 +1,105 @@
+{
+  "room": {
+    "id": 21631,
+    "title": [
+      "[Widowmaker's Road, Animal Track]"
+    ],
+    "description": [
+      "Verdant green foliage and thick underbrush stand-off against boulders and rough dirt as the animal track slips through the area on its way to the nearby road.  Thick-bladed grass struggles for purchase on the southern edge, while its cousins to the north grow unhindered within the shelter of the Weald's trees."
+    ],
+    "paths": [
+      "Obvious paths: northeast",
+      "Obvious paths: north, northeast"
+    ],
+    "location": "Widowmaker's Road",
+    "wayto": {
+      "21628": "go track",
+      "21686": "northeast",
+      "22165": "north"
+    },
+    "timeto": {
+      "21628": 0.2,
+      "21686": 0.2,
+      "22165": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      262,
+      318,
+      276,
+      331
+    ],
+    "tags": [
+      "alpine violet",
+      "ambrominas leaf",
+      "angelica root",
+      "barley grass",
+      "bearberries",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "brostheras grass",
+      "crimson dragonstalk",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "fire lily",
+      "flathead mushroom",
+      "golden buttercup",
+      "heath aster",
+      "honeysuckle vine",
+      "huckleberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "juicy plum",
+      "luckbloom blossom",
+      "monkey grass",
+      "motherwort",
+      "murdroot",
+      "nettle leaf",
+      "orris root",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "raspberries",
+      "red clover blossom",
+      "rose-marrow root",
+      "small apple",
+      "small daisy",
+      "small dandelion",
+      "small flower",
+      "small pumpkin",
+      "small rose",
+      "small violet",
+      "small wild rose",
+      "soft white mushroom",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of columbine",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "sprig of lavender",
+      "sprig of wild phlox",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "stalk of monkeyflower",
+      "wavepetal blossom",
+      "white clover blossom",
+      "white lily",
+      "wild carrot",
+      "wild grapes",
+      "wild orchid",
+      "wild pansy blossom",
+      "wild sage",
+      "wild strawberry",
+      "wild tulip",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7119116
+    ]
+  }
+}

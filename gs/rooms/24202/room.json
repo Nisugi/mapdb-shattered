@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24202,
+    "title": [
+      "[Czeroth Subterrane, Lake]"
+    ],
+    "description": [
+      "Waves that are barely more than ripples roll along the surface of the underground lake, driven by the unseen currents of the frigid water.  The ruins of a small boat lie on the rocky shore, far beyond the grasp of the water.  Mushrooms and lichen have spread over the wood as if eager to devour it."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24201": "southeast",
+      "24216": "east"
+    },
+    "timeto": {
+      "24201": 0.2,
+      "24216": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1596,
+      213,
+      1625,
+      238
+    ],
+    "uid": [
+      13041012
+    ]
+  }
+}

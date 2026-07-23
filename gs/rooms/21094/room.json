@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21094,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "Clouds of ash and dust form a thick curtain along the barren road, the faint scent of decay and metal intermingling from an unknown origin.  Clay-filled fissures litter the path ahead, creating an uneven surface of rocks and sand, ever shifting with the changes in weather."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21093": "south",
+      "21095": "north"
+    },
+    "timeto": {
+      "21093": 0.2,
+      "21095": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      210,
+      969,
+      222,
+      982
+    ]
+  }
+}

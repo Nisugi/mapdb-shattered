@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18310,
+    "title": [
+      "[Saewehna Jungle, Wilds]"
+    ],
+    "description": [
+      "A stand of tree ferns occupies the shadows of the northwest corner of the area, their tree-like trunks extending far into the canopy to push the massive leaves through the overlaying mist.  In contrast, the clusters of ferns growing closer to the floor flourish in the hazy moonlight admitted between the capirona trees inhabiting the jungle.  The stems of twisting, braided liana vines mingle with the shadows, their enshrouded forms strikingly similar to dangling snakes as they sway in the night breeze."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18309": "northwest",
+      "18311": "east"
+    },
+    "timeto": {
+      "18309": 0.2,
+      "18311": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      675,
+      315,
+      699,
+      339
+    ]
+  }
+}

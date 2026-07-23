@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 15673,
+    "title": [
+      "[Library Aies, Hall of Magic]"
+    ],
+    "description": [
+      "Silvery grey marble gleams across the floor, shimmering slightly in the light cast from a glaesine chandelier suspended above.  Tall ebonwood bookcases line the walls of this circular room, lined with volumes both thick and thin.  A lone red velvet chair rests to one side of the door.",
+      "Silvery grey marble gleams across the floor, shimmering slightly in the light cast from a glaesine chandelier suspended above.  Tall tall ebonwood bookcases line the walls of this circular room, lined with volumes both thick and thin.  A lone red velvet chair rests to one side of the door."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24673": "out"
+    },
+    "timeto": {
+      "24673": 0.2
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      164,
+      1219,
+      222,
+      1274
+    ],
+    "uid": [
+      13106019
+    ]
+  }
+}

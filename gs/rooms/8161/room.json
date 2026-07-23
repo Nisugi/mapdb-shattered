@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8161,
+    "title": [
+      "[Hummingbird Pond, East Bank]"
+    ],
+    "description": [
+      "The cobblestone walk veers toward the pond, following it so closely, one misstep will leave the unwary pedestrian ankle-deep in pond water.  A cottage sits on pilings sunk into the pond's mud floor, its gardens composed of water lilies.  Raised stones offer a walkway to the cottage's round door.  Baskets of blooming jasmine hang from the eaves, spicing the air with exotic perfume."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8155": "southeast",
+      "8162": "northeast"
+    },
+    "timeto": {
+      "8155": 0.2,
+      "8162": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1002,
+      621,
+      1020,
+      639
+    ],
+    "tags": [
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701313
+    ]
+  }
+}

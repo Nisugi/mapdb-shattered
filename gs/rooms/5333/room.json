@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 5333,
+    "title": [
+      "[Vornavian Coast, The Lake]"
+    ],
+    "description": [
+      "The beginnings of a house lie to the southeast of the path here.  Apparently, someone had begun building a cabin of sorts.  The frame is broken and burned, and the tools used to start building lie about the area, rusting and rotting away."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5332": "southwest",
+      "5334": "northeast"
+    },
+    "timeto": {
+      "5332": 0.2,
+      "5334": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1257,
+      688,
+      1267,
+      698
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "creature:centaur",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4218114
+    ]
+  }
+}

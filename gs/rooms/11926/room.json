@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11926,
+    "title": [
+      "[Old Ta'Faendryl, East Woods]"
+    ],
+    "description": [
+      "The path rises up an incline, slipping between two massive granite rocks that guard the way in sullen silence.  Bushes encircle each hulking grey stone like shield men crouched protectively around the feet of their captain."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11925": "northeast",
+      "11927": "west"
+    },
+    "timeto": {
+      "11925": 0.2,
+      "11927": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1294,
+      737,
+      1304,
+      747
+    ],
+    "uid": [
+      17002209
+    ]
+  }
+}

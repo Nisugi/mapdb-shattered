@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16432,
+    "title": [
+      "[Firefly Villa, Landing]"
+    ],
+    "description": [
+      "Polished alabaster rises from the winding stairs at this corner of the corridor and mimics the frothy flow of waves cresting upon the plum carpet.  Decorative mother-of-pearl balusters are evenly spaced to match the wave-shaped steps as they descend to the landing below, while near at hand they culminate in a pair of banisters fashioned into the semblance of paired mermaids holding urns above their heads."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "wayto": {
+      "12337": "east",
+      "16431": "climb stairs",
+      "16434": "south"
+    },
+    "timeto": {
+      "12337": 0.2,
+      "16431": 0.2,
+      "16434": 0.2
+    }
+  }
+}

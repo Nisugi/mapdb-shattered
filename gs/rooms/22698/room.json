@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22698,
+    "title": [
+      "[Bathing Annex, Catwalk]"
+    ],
+    "description": [
+      "Suspended from heavy ironwood beams that are reinforced with wrought iron, a slender catwalk stretches across a frosted glass ceiling that is beaded with sweat.  Cobalt and mist grey panes form an elegant stained glass window above, their interwoven designs creating a compass rose upon a sea of blue.  Sunlight bleeds through the decorative panels and heats the air to an almost intolerable level."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22695": "north"
+    },
+    "timeto": {
+      "22695": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      339,
+      470,
+      354,
+      487
+    ],
+    "tags": [
+      "rogue guild plant",
+      "rogue guild window"
+    ],
+    "uid": [
+      265050
+    ]
+  }
+}

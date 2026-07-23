@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22324,
+    "title": [
+      "[Rumor Woods, Equid Track]"
+    ],
+    "description": [
+      "Tall bales of hay litter between the freshly cut stumps of the the area, the grass flanked by a plethora of horseshoes, bits, and buckets of feed.  Loud whinnies seem to echo from behind a wide door, followed by the hammering of iron upon iron, and the sharp whistling from a far away stall."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22311": "northeast",
+      "22314": "north",
+      "22319": "northwest",
+      "22325": "go door",
+      "22326": "go enclosure",
+      "22328": "go tent",
+      "22329": "east"
+    },
+    "timeto": {
+      "22311": 0.2,
+      "22314": 0.2,
+      "22319": 0.2,
+      "22325": 0.2,
+      "22326": 0.2,
+      "22328": 0.2,
+      "22329": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      659,
+      818,
+      701,
+      861
+    ],
+    "uid": [
+      8208728
+    ]
+  }
+}

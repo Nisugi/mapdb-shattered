@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7347,
+    "title": [
+      "[Dark Pasture, Black Stream]"
+    ],
+    "description": [
+      "Walking down the bank into the stream bed, you notice that it's not as dry as you thought.  Instead of water, a black viscous liquid oozes slowly beneath your feet, a ghastly echo of the water that once ran here."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7344": "east",
+      "7346": "northwest",
+      "7374": "southwest"
+    },
+    "timeto": {
+      "7344": 0.2,
+      "7346": 0.2,
+      "7374": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1042,
+      811,
+      1050,
+      819
+    ],
+    "tags": [
+      "black slime",
+      "creature:shadow mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "some fetid black slime",
+      "some longgrass"
+    ],
+    "uid": [
+      2161011
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20136,
+    "title": [
+      "[Alhan'aht River, Step Stones]"
+    ],
+    "description": [
+      "Moving along downstream, the current of the river is noticeably strong, tugging and pulling at the branches and hanging vines that hang down into it.  Several smooth grey rocks jut out of the blackened path, providing easy stepping stones through the otherwise leech-infested mud.  As if to provide handholds, bamboo stalks are intersperced alongside the path.  A strong buzzing sound emanates from all around to mix with the hypnotic sounds of the river."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "20134": "northwest",
+      "20137": "go vines",
+      "20139": "east"
+    },
+    "timeto": {
+      "20134": 0.2,
+      "20137": 0.2,
+      "20139": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1519,
+      1521,
+      1540,
+      1539
+    ]
+  }
+}

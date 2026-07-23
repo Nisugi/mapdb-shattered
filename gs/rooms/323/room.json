@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 323,
+    "title": [
+      "[Wehnimer's, Lanthar Rd.]"
+    ],
+    "description": [
+      "Lanthar Road leads east and west here, serving as a passage between the local inns and warehouses bordering the riverfront district and the center of Wehnimer's Landing.  A stray jarlik sniffs at a patch of grass growing between cracks in the cobbled pavement to one side of the road."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "243": "east",
+      "320": "west",
+      "8830": "go gate"
+    },
+    "timeto": {
+      "243": 0.2,
+      "320": 0.2,
+      "8830": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      813,
+      526,
+      849,
+      562
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7068
+    ]
+  }
+}

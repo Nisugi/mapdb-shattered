@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21136,
+    "title": [
+      "[Reim Settlement, Stable]"
+    ],
+    "description": [
+      "Bales of hay are stacked to the ceiling along the walls of the stable, and a single stool sits underneath a leather harness hanging from a low beam that stretches from the east wall to the west.  A myriad of tools used to clean and groom animals hang in an orderly fashion on an iron rack.  Below the tool rack is a small shelf filled with iron ingots."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21135": "out",
+      "21184": "west"
+    },
+    "timeto": {
+      "21135": 0.2,
+      "21184": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      209,
+      506,
+      219,
+      520
+    ]
+  }
+}

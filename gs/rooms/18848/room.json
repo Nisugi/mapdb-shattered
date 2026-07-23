@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 18848,
+    "title": [
+      "[Spitfire, Cargo Hold]"
+    ],
+    "description": [
+      "A large stack of crates, boxes and barrels blocks further progress, forcing the aisle to turn back upon itself.  From one of the larger barrels sitting to the side, a small flicker of light peeks out from cracks marring its wooden slats."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18843": "southeast",
+      "18849": "go hatch",
+      "18850": "go carved door",
+      "18851": "go barrel",
+      "18852": "go wooden door",
+      "18853": "go black door",
+      "18854": "southwest"
+    },
+    "timeto": {
+      "18843": 0.2,
+      "18849": 0.2,
+      "18850": 0.2,
+      "18851": 0.2,
+      "18852": 0.2,
+      "18853": 0.2,
+      "18854": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      1287,
+      159,
+      1324,
+      197
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20590,
+    "title": [
+      "[The Cover Up, Men's Room]",
+      "[Abandoned Building]"
+    ],
+    "description": [
+      "Dark and reflective, the surrounding walls are covered in smooth ebony planks that have been secured with silver-headed nails.  A marble-topped iron stand with a small crystal bowl flanks one side of the entrance, and a pair of well-dressed mannequins have been situated in front of a tri-mirrored wall, giving the illusion of a much larger collection of display models.  Sheer black lace hangs over a doorway leading to the back of the shop.",
+      "Not a single piece of furniture is left in this dusty room.  A splintered crate filled with random litter sits against one wall, beneath a cracked and dirty window.  The air holds a foul, musty odor that emanates strongly from the piles of rat droppings located in the shadowy corners."
+    ],
+    "paths": [
+      "Obvious exits: out",
+      "Obvious paths: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20589": "out",
+      "20591": "go doorway"
+    },
+    "timeto": {
+      "20589": 0.2,
+      "20591": 0.2
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21989,
+    "title": [
+      "[Ojandhaart, Henge]"
+    ],
+    "description": [
+      "The gigantic longhouses thin toward the northern verges of the village, where an ancient stone henge is comprised of vast standing stones in a rough semicircle.  Granite braziers the size of boulders are positioned along the ring, and their leaping flames envelop the boulders in a dance of dark shadows and golden light.  A path of crushed rock marches toward a breach in the henge."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21978": "southwest",
+      "21988": "southeast",
+      "21990": "go henge"
+    },
+    "timeto": {
+      "21978": 0.2,
+      "21988": 0.2,
+      "21990": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1223,
+      1027,
+      1239,
+      1039
+    ],
+    "uid": [
+      7503303
+    ]
+  }
+}

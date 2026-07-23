@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 3592,
+    "title": [
+      "[Stronghold, Barracks]"
+    ],
+    "description": [
+      "The barracks looks more like a mausoleum than a billet, with its double row of huge stone slabs marching down the cavernous chamber.  Above, the ceiling arches into multiple peaks, each sending ribs of stone down the walls that take on a skeletal quality in the half-light.  A deep layer of dust rises on each side of the center path through the rows of bier-like bunks."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3590": ";e unless (move 'go door'); echo 'Waiting for the door to open... '; waitfor 'You hear a soft click from the door and it suddenly flies open.'; move 'go door'; end",
+      "3593": "east"
+    },
+    "timeto": {
+      "3590": 0.2,
+      "3593": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      544,
+      577,
+      554,
+      587
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ]
+  }
+}

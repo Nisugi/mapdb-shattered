@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23052,
+    "title": [
+      "[The Gouged Heart, Workroom]"
+    ],
+    "description": [
+      "An umber velvet curtain opens into a small workroom; a set of workbenches pushed to one side for ease of use.  A latticework chair sits before a small desk, its thin legs marking lines in the wooden shavings that cover the floor.  Tucked beside the desk, an assortment of papers has haphazardly stuffed into a haon box."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23051": "go curtain"
+    },
+    "timeto": {
+      "23051": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084102
+    ]
+  }
+}

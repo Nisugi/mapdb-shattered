@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12459,
+    "title": [
+      "[Hedgerows, Mosquito Lane]"
+    ],
+    "description": [
+      "Small, brightly-colored bungalows sidle up against each other, though not quite close enough to be crowded together.  Saturated primar cover just about every house, at once both extremely loud and quite cheerful.  Birds flit back and forth from tree to tree, scolding each other, while others sing happily."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "12458": "south",
+      "12460": "north"
+    },
+    "timeto": {
+      "12458": 0.2,
+      "12460": 0.2
+    },
+    "image": "ti-rr-homes-1264234799.png",
+    "image_coords": [
+      866,
+      582,
+      884,
+      600
+    ],
+    "uid": [
+      703118
+    ]
+  }
+}

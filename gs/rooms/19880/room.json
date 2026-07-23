@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19880,
+    "title": [
+      "[Sorcerer Guild, Hot Tub]"
+    ],
+    "description": [
+      "You walk up the driftwood steps and lower yourself down into the hot, swirling seawater, its warmth gently massaging your muscles and relaxing your mind and body."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19879": "swim out"
+    },
+    "timeto": {
+      "19879": 0.2
+    },
+    "image": "vo-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      320,
+      182,
+      359,
+      221
+    ],
+    "uid": [
+      664012
+    ]
+  }
+}

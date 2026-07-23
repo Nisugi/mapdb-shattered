@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22422,
+    "title": [
+      "[Aspen Tavern, Kitchen]"
+    ],
+    "description": [
+      "Oak barrels line the edge of the linden and teak platform that forms the pavilion's floor, the filled containers housing various liquids on tap.  Tiered baskets descend on chains from the wrought iron ceiling, the latter of which is used to support the heavy panels of blue and purple that form the ceiling and walls.  A long counter supported by modwir tree stumps is laden with various dishes and pitchers."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22267": "east",
+      "22421": "out"
+    },
+    "timeto": {
+      "22267": 0.2,
+      "22421": 0.2
+    },
+    "uid": [
+      8208819
+    ]
+  }
+}

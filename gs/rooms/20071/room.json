@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20071,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Towering and visually dominating, a huge beech tree stands watch over the forest.  Its buttressed roots fan out about the trunk, creating bridges and archways, some large enough to walk or crawl under.  A rich green moss covers the sturdy liana vines that climb down the tree and hang from the branches.  Collecting into pools on the large leaves of the jungle plants, moisture from the ever-present mist thickly coats each visible surface."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20065": "north",
+      "20072": "southeast",
+      "20073": "northeast"
+    },
+    "timeto": {
+      "20065": 0.2,
+      "20072": 0.2,
+      "20073": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1460,
+      819,
+      1480,
+      838
+    ]
+  }
+}

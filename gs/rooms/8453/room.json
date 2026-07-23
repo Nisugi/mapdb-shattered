@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 8453,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "Wind whips through your hair, raising chilblains on your face, and anywhere else that's exposed to the air.  Frost is forming in the shadows of the rocks, leaving the footing icy and treacherous."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8452": "northwest",
+      "8454": "northeast"
+    },
+    "timeto": {
+      "8452": 0.2,
+      "8454": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      536,
+      690,
+      546,
+      700
+    ],
+    "tags": [
+      "angelica root",
+      "creature:skeletal giant",
+      "creature:storm giant",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      16068
+    ]
+  }
+}

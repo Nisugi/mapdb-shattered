@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 11471,
+    "title": [
+      "[Maelstrom Bay, Bottom]"
+    ],
+    "description": [
+      "The sandy bay floor is crisscrossed with the tracks of marine life...crabs, lobsters, sea slugs, bay roaches.  A hazy spray of silt is suspended in the water, carried slowly eastward by the gentle current.  A pair of sea fans, like the ears of an elephant, grows out of the golden sand of the bay floor."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, south, southwest, west, northwest, up"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11464": ";e move 'swim southwest'; waitrt?",
+      "11467": ";e move 'swim south'; waitrt?",
+      "11468": ";e move 'swim southeast'; waitrt?",
+      "11470": ";e move 'swim east'; waitrt?",
+      "11472": ";e move 'swim up'; waitrt?",
+      "11473": ";e move 'swim west'; waitrt?",
+      "11474": ";e move 'swim northwest'; waitrt?",
+      "11477": ";e move 'swim north'; waitrt?"
+    },
+    "timeto": {
+      "11464": 2.0,
+      "11467": 2.0,
+      "11468": 2.0,
+      "11470": 2.0,
+      "11472": 3.0,
+      "11473": 2.0,
+      "11474": 2.0,
+      "11477": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      949,
+      1207,
+      959,
+      1217
+    ],
+    "uid": [
+      304227
+    ]
+  }
+}

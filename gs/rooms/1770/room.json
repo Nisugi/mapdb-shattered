@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 1770,
+    "title": [
+      "[Sylvarraend Road]"
+    ],
+    "description": [
+      "A cracked support in the fence leans downwards as the fence begins to sag.  Insects rummage along the surface of the wood seeking to make a home.  Pale moonlight reflects off the surface of a lake in the distance to the southeast.",
+      "A cracked support in the fence leans downwards as the fence begins to sag.  Insects rummage along the surface of the wood seeking to make a home.  A clear blue lake can be seen in the distance to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Sylvarraend Road",
+    "wayto": {
+      "1774": "southeast",
+      "10111": "west"
+    },
+    "timeto": {
+      "1774": 0.2,
+      "10111": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      909,
+      1070,
+      919,
+      1080
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13049046
+    ]
+  }
+}

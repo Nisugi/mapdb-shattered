@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20836,
+    "title": [
+      "[Rat Workshop]"
+    ],
+    "description": [
+      "Uneven gaps between the rough-hewn planks of the walls make it clear that the workshop's walls are intended to only block out the worst of the weather.  Crowded with a grinder, polisher and a workbench with a vise, this room is perhaps a third of the building's interior.  Besides the exit, a grey iron door pierces the center of the hut's one interior wall.  For whatever reason, the bases of the workbench, grinder and polisher have each been carved with images of scampering rats."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8618": "out",
+      "20837": "go door"
+    },
+    "timeto": {
+      "8618": 0.2,
+      "20837": 0.2
+    }
+  }
+}

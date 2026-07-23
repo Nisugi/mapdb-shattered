@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21792,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "Pale grey rock lines the walls, ceiling, and floor in this tight space.  Moonlight from the southeast filters in from the entrance, but its rays reach no further than halfway down the narrow tunnel.  A slight rut has been worn away down the middle, showing where the passing of many feet has eroded the surface of the floor."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21630": "southeast",
+      "21793": "northeast"
+    },
+    "timeto": {
+      "21630": 0.2,
+      "21793": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      164,
+      221,
+      174,
+      230
+    ],
+    "uid": [
+      7131003
+    ]
+  }
+}

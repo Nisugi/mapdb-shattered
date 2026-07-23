@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23057,
+    "title": [
+      "[Tippy Toes, Living Quarters]"
+    ],
+    "description": [
+      "A pair of high-backed chairs separated by a low table huddle in front of a dark stone fireplace, the dying embers of a fire glowing within.  Along one grey-striped, papered wall sits a sturdy oaken sideboard with open drawers, its contents neat and orderly.  Tucked away beneath a narrow stairway, wooden bins full of colorful bits of fabric are nearly hidden from view."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23056": "south",
+      "23505": "go narrow stairway"
+    },
+    "timeto": {
+      "23056": 0.2,
+      "23505": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084142
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21870,
+    "title": [
+      "[Harbor Bistro, Courtyard]"
+    ],
+    "description": [
+      "Rough grey and brick-red cobblestones pave the immediate area, which is encapsulated by an iron rail fence with a low gate, and the storefront itself.  The brown brick exterior is broken only by two expansive windows that reflect the sunlight and obscure any view of the interior.  Several carved stone benches stand before the open glass-paned door that leads inside.  An engraved metal sign jutting from the wall near the door swings in the slight breeze, creaking loudly with every forward motion."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21869": "go gate",
+      "21871": "go door"
+    },
+    "timeto": {
+      "21869": 0.2,
+      "21871": 0.2
+    },
+    "uid": [
+      3223171
+    ]
+  }
+}

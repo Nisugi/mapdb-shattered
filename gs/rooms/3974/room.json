@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3974,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "The air smells unbelievably fresh, and you inhale great gasping breaths, having nearly forgotten what fresh air smells like.  You seem to have reached the end of the tunnel, as it empties out into a large underground river.  The slope is quite steep, and the small stream of sludge would be racing along, if it were any less thick."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "3970": "west"
+    },
+    "timeto": {
+      "3970": 0.2
+    }
+  }
+}

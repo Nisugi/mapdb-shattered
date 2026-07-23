@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 20720,
+    "title": [
+      "[Dazh's Caravans, Conductor]"
+    ],
+    "description": [
+      "Sweat and horseflesh conspire to form a tangy musk around the open-air business, which is astir with dozens of patrons with dustcloaks and knapsacks full of clothing, all gathered around a high counter at the center of the area.  A small fel sign sits atop the counter.  Stalls with horses and the occasional yierka line the western wall, tended by a team of sweating and overworked grooms.  The clank of wagons departing and arriving is a constant addition to the din."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "20715": "go caravansary"
+    },
+    "timeto": {
+      "20715": 0.2
+    },
+    "uid": [
+      4216901
+    ]
+  }
+}

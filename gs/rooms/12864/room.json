@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 12864,
+    "title": [
+      "[Velathae, South Sunrise Road]"
+    ],
+    "description": [
+      "An old dirt road runs through a gap in the post and rail wooden fence that encircles the town, where it forks to the north, east, and west.  Splotches of sickly plants sprout from the ground in a vain attempt at life, their stems and leaves drooping and slumped."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "12863": "south",
+      "12865": "west",
+      "12916": "north"
+    },
+    "timeto": {
+      "12863": 0.2,
+      "12865": 0.2,
+      "12916": 0.2
+    }
+  }
+}

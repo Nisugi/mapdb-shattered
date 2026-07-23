@@ -1,0 +1,90 @@
+{
+  "room": {
+    "id": 5100,
+    "title": [
+      "[Vornavis, West Road]"
+    ],
+    "description": [
+      "A deep trench has been dug alongside the path here, and is filled with branches and rotting apples.  The edges of the trench show signs of scorching, indicating that the trench is used for regular burning.  Diseased and damaged fruits and trees are discarded and burned here."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5099": "northeast",
+      "5101": "west"
+    },
+    "timeto": {
+      "5099": 0.2,
+      "5101": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      869,
+      814,
+      879,
+      824
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of elderberries",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some basal moss",
+      "some calamia fruit",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4213114
+    ]
+  }
+}

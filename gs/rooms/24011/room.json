@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24011,
+    "title": [
+      "[Rear Observation Cabin]"
+    ],
+    "description": [
+      "A multi-paned window takes up a majority of one wall and affords a view of the rear berthing compartment.  A row of cushion-topped crates are situated around the open window.  Several names are written in chalk on the wall next to a brass-handled door, and all of the names are crossed out except for one -- Bo'sun Jones."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "24009": "go door"
+    },
+    "timeto": {
+      "24009": 0.2
+    },
+    "uid": [
+      7134164
+    ]
+  }
+}

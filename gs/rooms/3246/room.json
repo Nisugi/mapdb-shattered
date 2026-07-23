@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3246,
+    "title": [
+      "[A Frozen Battlefield]"
+    ],
+    "description": [
+      "The constant wind has created a large berm of snow and ice, its small crest blocking the view to the west.  Odd thudding noises rumble the ground, the frost dancing with each new thump."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast"
+    ],
+    "location": "the Ice Plains",
+    "wayto": {
+      "3247": "southeast"
+    },
+    "timeto": {
+      "3247": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      42,
+      455,
+      52,
+      465
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      7502008
+    ]
+  }
+}

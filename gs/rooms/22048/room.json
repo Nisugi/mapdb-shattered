@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22048,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Urns and skulls line rough-edged niches in the walls pressing in on the tall, narrow tunnelway.  One skull, dislodged from its resting place, stares up from the earth, its sockets empty and accusatory.  The ground is rough and uneven, cratered where loose stones have been pried free by passersby."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22037": "south",
+      "22054": "northeast"
+    },
+    "timeto": {
+      "22037": 0.2,
+      "22054": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      444,
+      477,
+      459,
+      492
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503459
+    ]
+  }
+}

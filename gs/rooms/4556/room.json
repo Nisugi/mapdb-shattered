@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 4556,
+    "title": [
+      "[Dark Shaft]"
+    ],
+    "description": [
+      "Bits of broken chain and wood lay strewn about the area in a chaotic pattern.  Amongst the odd decoration, small black splotches of some unidentifiable substance have been splattered about.",
+      "Bits of broken chain and wood lay strewn about area in a chaotic pattern.  Amongst the odd decoration, small black splotches of some unidentifiable substance have been splattered about."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "4554": "east",
+      "4557": "north",
+      "4558": "west"
+    },
+    "timeto": {
+      "4554": 0.2,
+      "4557": 0.2,
+      "4558": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1040,
+      538,
+      1050,
+      548
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389004
+    ]
+  }
+}

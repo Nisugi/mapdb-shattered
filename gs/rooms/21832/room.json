@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21832,
+    "title": [
+      "[Czeroth Labyrinth, Nexus]"
+    ],
+    "description": [
+      "Several tunnels crisscross through this jagged black granite nexus. Embedded into the rock, iridescent crimson crystals peek out of crevices like fireflies in a black forest.   A pool of thick bluish green goop occupies the center of the intersection, reeking strongly of decomposition and sewage.  Cracks riddle the ground nearby, offering glimpses of dark tunnels deep below the cavern floor.",
+      "Several tunnels crisscross through this jagged black granite nexus. Embedded into the rock, iridescent crimson crystals peek out of crevices like fireflies in a black forest.   A pool of thick bluish green goop occupies the center of the intersection, reeking strongly of decomposition and sewage."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21830": "northwest",
+      "21831": "southwest",
+      "21833": "southeast",
+      "21834": "northeast",
+      "24191": "go crack"
+    },
+    "timeto": {
+      "21830": 0.2,
+      "21831": 0.2,
+      "21833": 0.2,
+      "21834": 0.2,
+      "24191": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      821,
+      311,
+      845,
+      333
+    ],
+    "uid": [
+      13007224
+    ]
+  }
+}

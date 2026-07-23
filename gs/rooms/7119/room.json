@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 7119,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "You hear a steady dripping sound, the PLOPLOPLOP of water trickling slowly from a height.  The stone under your feet is patchy with moss, but there's no other indication of water nearby."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7118": "east",
+      "7153": "go door"
+    },
+    "timeto": {
+      "7118": 0.2,
+      "7153": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      841,
+      1150,
+      851,
+      1160
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:huge mein golem",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      44008
+    ]
+  }
+}

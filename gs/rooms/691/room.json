@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 691,
+    "title": [
+      "[Ta'Illistim, Weyr Var]"
+    ],
+    "description": [
+      "A round belltower, capped with a dark lapis-tiled spire, occupies the center of the courtyard.  Atop the spire, the silver and sapphire pennant of House Illistim waves slightly in the night breeze.  An ironwood door appears to be the only source of egress from the tower.  Near the top of the dark grey granite structure, a small window is barely visible.",
+      "A round belltower, capped with a dark lapis-tiled spire, occupies the center of the courtyard.  Atop the spire, the silver and sapphire pennant of House Illistim waves slightly in the breeze.  An ironwood door appears to be the only source of egress from the tower.  Near the top of the dark grey granite structure, a small window is barely visible."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "690": "southwest",
+      "692": "northeast",
+      "13364": "go door"
+    },
+    "timeto": {
+      "690": 0.2,
+      "692": 0.2,
+      "13364": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      565,
+      166,
+      587,
+      187
+    ],
+    "uid": [
+      13101032
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11160,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The old walkway approaches from the south and branches to pass around an old fountain, in the shape of a rearing horse.  To the northeast is an old two-story building.  A peculiar odor fills the area, slightly sweet and musty, rather like that of decaying flowers."
+    ],
+    "paths": [
+      "Obvious paths: north, south, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11159": "south",
+      "11161": "north",
+      "11322": "northwest"
+    },
+    "timeto": {
+      "11159": 0.2,
+      "11161": 0.2,
+      "11322": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      940,
+      688,
+      950,
+      698
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton"
+    ],
+    "uid": [
+      2102023
+    ]
+  }
+}

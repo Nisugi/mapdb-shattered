@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 2079,
+    "title": [
+      "[Teras Isle, Forest]"
+    ],
+    "description": [
+      "Here at the edge of the ruined village, the dense tangle of prickly vines choke off almost every path between the trees which make up this thick forest."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2078": "southeast",
+      "2080": "north",
+      "12634": "go smithy"
+    },
+    "timeto": {
+      "2078": 0.2,
+      "2080": 0.2,
+      "12634": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      270,
+      838,
+      280,
+      848
+    ],
+    "tags": [
+      "slender twig",
+      "some brostheras grass",
+      "some haphip root",
+      "some pothinir grass",
+      "some talneo root",
+      "some tree bark",
+      "some woth flower"
+    ],
+    "uid": [
+      3030217
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19962,
+    "title": [
+      "[Sanctum, Hall of Making]"
+    ],
+    "description": [
+      "Lit by a lamp burning with cold viridian flame, a desk of black widowwood rests along the curved chamber wall, topped with tiered boxes of carved bone that hold tidy sheaves of neatly inked paper.  The characteristic fragrance of the widowwood is a muted, distant thing, chased away by the bitter acridity of preservatives hanging heavy on the air."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19953": "southeast",
+      "19964": "northeast"
+    },
+    "timeto": {
+      "19953": 0.2,
+      "19964": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      32,
+      152,
+      46,
+      164
+    ]
+  }
+}

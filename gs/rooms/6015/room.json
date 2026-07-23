@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 6015,
+    "title": [
+      "[Yander's Farm, Tool Storage]"
+    ],
+    "description": [
+      "A large selection of implements hangs from the walls and beams in this section of the barn.",
+      "A large selection of implements hangs from the walls and beams in this section of the barn.  Scythes and sickles, their long, curved blades honed to a gleaming sharpness, adorn one area of the walls, while picks and shovels in nearly new condition are affixed in another area.  A heavy spool of thick rope nestles into the southeast corner.  The chaff is heavily scuffed and disturbed as if something or someone has been traveling between the tools and the barn door with great regularity."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Yander's Farm",
+    "wayto": {
+      "6014": "west"
+    },
+    "timeto": {
+      "6014": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      778,
+      455,
+      788,
+      465
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14005006
+    ]
+  }
+}

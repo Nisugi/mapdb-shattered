@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 14489,
+    "title": [
+      "[Aquarium, Ocean Oddities]"
+    ],
+    "description": [
+      "A thick ironwood frame surrounds a tall, rectangular tank that has one side to the room's western wall.  The aquarium sits upon a massive, flat-cut tree trunk, a few of its blunted roots left to stretch out across the floor like winding tentacles.  Large, dark forms can be seen moving within the water, though the container itself is not lit."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "14484": "northeast",
+      "14490": "southeast"
+    },
+    "timeto": {
+      "14484": 0.2,
+      "14490": 0.2
+    },
+    "uid": [
+      411158
+    ]
+  }
+}

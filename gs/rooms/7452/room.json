@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7452,
+    "title": [
+      "[The Broken Lands, Jagged Plain]"
+    ],
+    "description": [
+      "The terrain here is little more than a jumble of huge boulders and jagged rocks.  A dense fog obscures your vision, and everywhere you look, everything looks the same."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, west, northwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7446": ";e move 'west'",
+      "7447": ";e move 'northwest'",
+      "7451": ";e move 'south'",
+      "7453": ";e move 'east'",
+      "7454": ";e move 'southeast'",
+      "17319": ";e move 'north'"
+    },
+    "timeto": {
+      "7446": 0.2,
+      "7447": 0.2,
+      "7451": 0.2,
+      "7453": 0.2,
+      "7454": 0.2,
+      "17319": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      650,
+      951,
+      660,
+      961
+    ],
+    "tags": [
+      "creature:giant fog beetle",
+      "creature:hooded figure",
+      "large black toadstool",
+      "some blackened moss"
+    ],
+    "uid": [
+      306028
+    ]
+  }
+}

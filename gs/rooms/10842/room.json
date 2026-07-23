@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 10842,
+    "title": [
+      "[River's Rest, River Road]"
+    ],
+    "description": [
+      "River Road ends at the shore of a mighty bay and the sight of the river spilling into it is awe inspiring.  Dancing over a bed of small stones and almost lost in thick clumps of reeds, a small creek meanders from the north and turns to empty into the bay east of this sandy point.  A dilapidated pier juts into the river, its pilings standing strong against the river current, but its planking now hazardous.  Drifting on the breeze is the lonely cry of a waterbird hunting its dinner."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10841": "east",
+      "10843": ";e fput 'go pier';result = matchtimeout 2, /Dilapidated Pier|already someone occupying/;fput 'go pier' if result =~ /already someone occupying/",
+      "10844": "go path",
+      "10856": "go footbridge",
+      "10897": "go cottage",
+      "20244": "go warehouse"
+    },
+    "timeto": {
+      "10841": 0.2,
+      "10843": 0.2,
+      "10844": 0.2,
+      "10856": 0.2,
+      "10897": 0.2,
+      "20244": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1980,
+      1162,
+      2016,
+      1198
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "banana leaf",
+      "black peppercorn",
+      "bur-clover root",
+      "cactacae spine",
+      "cardamom",
+      "cumin seeds",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "pink peppercorn",
+      "sagebrush root",
+      "small coconut",
+      "some acantha leaf",
+      "some cactacae spine",
+      "star anise",
+      "tiger lily",
+      "vanilla bean",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      2101003
+    ]
+  }
+}

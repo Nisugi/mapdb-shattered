@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 22752,
+    "title": [
+      "[Evermore Hollow, Inner Ring]"
+    ],
+    "description": [
+      "Surrounded by bright lanterns, a sprawling manor gazes upon the open canal and bridges with dark windows and shadowed gables.  Blue-green grasses decorate the lawn, growing duskier the further they are from the violet-sheened light, while bushes dabbled with blossoms form a corridor leading to the manor's entry.  A well-trodden cobblestone pathway cuts through the streets to the east of the structure, while a dull green moss-covered stone arch connects the manor to its nearest neighbor."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22756": "go pathway",
+      "22757": "go arch",
+      "22758": "go bridge",
+      "22762": "northeast",
+      "22763": "west",
+      "23151": "go manor"
+    },
+    "timeto": {
+      "22756": 0.2,
+      "22757": 0.2,
+      "22758": 0.2,
+      "22762": 0.2,
+      "22763": 0.2,
+      "23151": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      603,
+      435,
+      625,
+      455
+    ],
+    "tags": [
+      "dark cyan mistbloom",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "tangerine mushroom"
+    ],
+    "uid": [
+      8083005
+    ]
+  }
+}

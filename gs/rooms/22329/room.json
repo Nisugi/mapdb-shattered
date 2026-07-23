@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 22329,
+    "title": [
+      "[Rumor Woods, Equid Track]"
+    ],
+    "description": [
+      "Roughly carved poles stand high above the stables, each one strung with a dragon-sewn pennant of plum and silver hues.  The hay-strewn path leads up to a wide door, the entrance surrounded by worn-out saddles, dulled lances, and other equipment switched out between contests."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, west, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22306": "northeast",
+      "22311": "north",
+      "22314": "northwest",
+      "22324": "west",
+      "22330": "go door",
+      "22331": "go lean-to",
+      "22332": "go golden tent",
+      "22333": "go green-on-brown tent"
+    },
+    "timeto": {
+      "22306": 0.2,
+      "22311": 0.2,
+      "22314": 0.2,
+      "22324": 0.2,
+      "22330": 0.2,
+      "22331": 0.2,
+      "22332": 0.2,
+      "22333": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      730,
+      819,
+      775,
+      861
+    ],
+    "uid": [
+      8208729
+    ]
+  }
+}

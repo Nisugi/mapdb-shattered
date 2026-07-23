@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22760,
+    "title": [
+      "[Evermore Hollow, Inner Ring]"
+    ],
+    "description": [
+      "Overlooking the canal that separates an island-bound inn from the rest of the town square, cobblestones kissed by dew stretch across the ground to create an uneven lane illuminated by verdigris copper lampposts.  A cramped and narrow alley winds its way northward, the wrought iron arms of mounted shop signs casting shadows upon the walls and arches that decorate its edges.  Sitting solitary upon one corner, a windowed chalet with a dramatically pitched roof is marked by the crest of an alchemist."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22748": "northwest",
+      "22750": "southeast",
+      "22754": "northeast",
+      "23039": "go chalet"
+    },
+    "timeto": {
+      "22748": 0.2,
+      "22750": 0.2,
+      "22754": 0.2,
+      "23039": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      603,
+      314,
+      624,
+      335
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083013
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18988,
+    "title": [
+      "[Cavernhold, Sloping Passage]"
+    ],
+    "description": [
+      "The floor of the northeast end of this passage is considerably higher than that of the southwest end.  Made of packed dirt, it is difficult to tell if it is natural or if the Gnolls have brought in quantities of dirt to create this slope."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18987": "northeast",
+      "18989": "southwest"
+    },
+    "timeto": {
+      "18987": 0.2,
+      "18989": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      504,
+      749,
+      515,
+      761
+    ]
+  }
+}

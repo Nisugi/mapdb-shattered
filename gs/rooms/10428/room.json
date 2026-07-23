@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 10428,
+    "title": [
+      "[Samyrle's Salon, Men's Wear]"
+    ],
+    "description": [
+      "A large glaes bay window hides behind sheer gold-threaded ivory voile curtains, giving discriminating shoppers a modicum of privacy as they look over the displayed wares.  Suspended by thin gold chains in the center of the window, an ebonwood sign has been painted with the name of the shop on both sides."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "10427": "east"
+    },
+    "timeto": {
+      "10427": 0.2
+    }
+  }
+}

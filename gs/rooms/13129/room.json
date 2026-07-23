@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 13129,
+    "title": [
+      "[Wizard Guild, Repository]"
+    ],
+    "description": [
+      "Reinforced steel shelves and racks provide adequate storage and easy access to items required by guild members.  A bespectacled, red-robed dwarf carefully catalogs the inventory between attending to the needs of his customers."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "9556": "go door"
+    },
+    "timeto": {
+      "9556": 0.2
+    }
+  }
+}

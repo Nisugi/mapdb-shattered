@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24574,
+    "title": [
+      "[Public Lockers]"
+    ],
+    "description": [
+      "You are standing in a small stall whose facing wall is filled with an array of small, secured lockers.  One of the lockers has been removed for you and is sitting on the counter in front of you."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "24573": "go opening"
+    },
+    "timeto": {
+      "24573": 0.2
+    },
+    "uid": [
+      5001127
+    ]
+  }
+}

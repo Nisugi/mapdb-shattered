@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 705,
+    "title": [
+      "[Ta'Illistim, Glamesine Var]"
+    ],
+    "description": [
+      "The var snakes gently around a corner, winding its way past the back doors of cottages and shops.  Each doorstep is as neatly kept as the last, swept clean of debris and planted on each side with a stunning variety of flowering plants.  A tavern stands nearby, a mithglin plaque swinging from its doorpost.  Here and there along the var, a window shines in the darkness.",
+      "The var snakes gently around a corner, winding its way past the back doors of cottages and shops.  Each doorstep is as neatly kept as the last, swept clean of debris and planted on each side with a stunning variety of flowering plants.  A tavern stands nearby, a mithglin plaque swinging from its doorpost."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "698": "north",
+      "706": "southwest",
+      "707": "southeast"
+    },
+    "timeto": {
+      "698": 0.2,
+      "706": 0.2,
+      "707": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1113,
+      382,
+      1137,
+      401
+    ],
+    "uid": [
+      13100054
+    ]
+  }
+}

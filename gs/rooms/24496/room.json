@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24496,
+    "title": [
+      "[Titan's Crown, Tempest Isle]"
+    ],
+    "description": [
+      "Huge mud puddles create slick terrain that makes every step hazardous.  The torrential downpour keeps coming, ensuring that the puddles will never disappear.  A softly glowing hemisphere of bright white zorchar rests on the ground, perfectly aligned with one of the obsidian spires of the large ring at the center of the island."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24491": "go ring",
+      "24495": "west",
+      "24497": "south"
+    },
+    "timeto": {
+      "24491": 0.2,
+      "24495": 0.2,
+      "24497": 0.2
+    },
+    "uid": [
+      13150414
+    ]
+  }
+}

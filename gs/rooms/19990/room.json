@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19990,
+    "title": [
+      "[A Winding Trail]"
+    ],
+    "description": [
+      "Winding and steep, the trail moves from the jungle floor towards a ridge of gnarl-limbed zebrawood trees.  Bamboo and wire fencing is used to hold back the multiple tangles of liana, sweet pea, and calabash vines that threaten to clog the walking area.  At the bend, a cluster of rocks has been piled in an odd arrangement."
+    ],
+    "paths": [
+      "Obvious paths: northeast, down"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19989": "down",
+      "19991": "northeast"
+    },
+    "timeto": {
+      "19989": 0.2,
+      "19991": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      980,
+      179,
+      1001,
+      198
+    ]
+  }
+}

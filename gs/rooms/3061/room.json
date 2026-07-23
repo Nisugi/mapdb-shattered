@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 3061,
+    "title": [
+      "[Icemule Trace, Snowfield]"
+    ],
+    "description": [
+      "An icy blast of wind from the north tugs at you, making it difficult to walk.  It is only luck which keeps you from falling into the drifts that line the trails."
+    ],
+    "paths": [
+      "Obvious paths: north, down"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3060": "north",
+      "3062": "down"
+    },
+    "timeto": {
+      "3060": 0.2,
+      "3062": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      546,
+      754,
+      556,
+      764
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bright red teaberry",
+      "edelweiss",
+      "frostflower",
+      "golden aster",
+      "iceblossoms",
+      "ironfern root",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "snow lily",
+      "some angelica root",
+      "some arctic moss",
+      "some pennyroyal stem",
+      "some tundra grass",
+      "some valerian root",
+      "sprig of edelweiss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4128034
+    ]
+  }
+}

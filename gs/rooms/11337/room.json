@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 11337,
+    "title": [
+      "[Citadel, Gardens]"
+    ],
+    "description": [
+      "The citadel wall to the south darkens the area, stunting the growth of the deciduous trees in this part of the garden.  Their leaves, now fallen, create a soft humus that softens your footsteps.  While not as cold or as dark as the area to the west, the fall-like chill here is enough to cause you to want to move on."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11334": "northeast",
+      "11336": "west"
+    },
+    "timeto": {
+      "11334": 0.2,
+      "11336": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1034,
+      984,
+      1044,
+      994
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton",
+      "sassafras leaf",
+      "slender twig",
+      "some bolmara lichen",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some valerian root",
+      "sweetfern stalk",
+      "tkaro root",
+      "wild pink geranium",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      2102057
+    ]
+  }
+}

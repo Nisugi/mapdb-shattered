@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20289,
+    "title": [
+      "[Weave and Wear]"
+    ],
+    "description": [
+      "Lining one wall of the spacious wagon is a narrow table covered with vases of various shapes and sizes all filled with bright flowers.  Bunches of blossoms peek from inside baskets hanging from the rafters, their rich colors creating a brilliant canopy.  Standing to one side of a small painted door is a large wooden crate overflowing with a wide variety of gardening tools."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20287": "out",
+      "20290": "go door"
+    },
+    "timeto": {
+      "20287": 0.2,
+      "20290": 0.2
+    }
+  }
+}

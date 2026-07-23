@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 3465,
+    "title": [
+      "[Snowy Plains, Deep Freeze]"
+    ],
+    "description": [
+      "As you plod along in this wintry wasteland, you find it hard to avoid the slippery ice patches.  The snowfall has reduced visibility to less than an arm's length and it is decidedly colder."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "3464": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'east'",
+      "3466": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'southwest'"
+    },
+    "timeto": {
+      "3464": 0.2,
+      "3466": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      836,
+      608,
+      846,
+      618
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "broken twig",
+      "creature:arctic titan",
+      "creature:cold guardian",
+      "creature:frost giant",
+      "ironfern root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4044130
+    ]
+  }
+}

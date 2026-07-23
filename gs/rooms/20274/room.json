@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20274,
+    "title": [
+      "[Caligos Isle, Southern Slope]"
+    ],
+    "description": [
+      "The slope grows steep here, with a long stone bench carved into the cliffside.  Loose scree gives way underfoot for those journeying to or from the large wooden dock to the west.  Deep swells in the distance transition to roiling white caps closer to the rocky shore.  A steep, lichen-covered cliff face rises to one side of the narrow pathway, forming a mountain whose peak is shrouded into obscurity by a thick mantle of deep indigo fog.",
+      "The slope grows steep here, with a long stone bench carved into the cliffside.  Loose rocks give way underfoot for those journeying to or from the large wooden dock to the west.  The wind-whipped sway of dock-bound lanterns flash swathes of light sporadically across the blackened seas, displaying only briefly the deep swells from afar, as well as the roiling white caps closing in on the rocky shore.  The surrounding towering landforms are alternately illuminated and then plunged again into darkness on the whim of the powerful breezes."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20262": "west",
+      "20275": "go copper-banded wagon",
+      "20276": "go oak wagon",
+      "20277": "east"
+    },
+    "timeto": {
+      "20262": 0.2,
+      "20275": 0.2,
+      "20276": 0.2,
+      "20277": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      303,
+      596,
+      315,
+      608
+    ]
+  }
+}

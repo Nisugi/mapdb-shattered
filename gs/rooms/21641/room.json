@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21641,
+    "title": [
+      "[Muddy Village, Pathway]"
+    ],
+    "description": [
+      "Deep holes lay in wait across the narrow pathway, their muddy margins slick with green and black slime.  The top of one abandoned leather boot peeks over the lip of one deep depression.  A set of humanoid footprints, one booted, one bare, fades away farther down the path.  An enclosing wall of briars surrounds the site, while verdant vines drape down from the treetops above, as if to offer aid to those entrapped in the sucking mud."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21639": "northeast",
+      "21642": "southeast"
+    },
+    "timeto": {
+      "21639": 0.2,
+      "21642": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      724,
+      183,
+      738,
+      197
+    ],
+    "uid": [
+      7128007
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20514,
+    "title": [
+      "[Caligos Isle, Cavern Tunnel]"
+    ],
+    "description": [
+      "Mismatched rows of stalactites drape diagonally along the rock-laden path, the icicle-like formations creating tapered conduits for the droplets of water that mix with the dusty floor below.  A small line of footprints has been imprinted into the muddy puddles, disappearing entirely before the trail ends."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20513": "up",
+      "20515": "go cave",
+      "20516": "down"
+    },
+    "timeto": {
+      "20513": 0.2,
+      "20515": 0.2,
+      "20516": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      605,
+      322,
+      617,
+      335
+    ]
+  }
+}

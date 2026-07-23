@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20764,
+    "title": [
+      "[Cultivated Couturier, Showroom]"
+    ],
+    "description": [
+      "Dark violet silk drapes over twin poles of ebonwood placed at either side of the area, giving the tent a spacious interior.  A pair of velvet-covered trays rest upon a beautifully carved table.  Displayed on a polished copper rack, a wide variety of colorful garments hang above a small wooden stand containing a variety of sandals.  Several glaes orbs hang from the supports, illuminating the shop with a warm glow."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20763": "out",
+      "20765": "go curtain"
+    },
+    "timeto": {
+      "20763": 0.2,
+      "20765": 0.2
+    }
+  }
+}

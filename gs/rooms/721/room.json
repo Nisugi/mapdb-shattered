@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 721,
+    "title": [
+      "[Ta'Illistim, Aaendarein Var]"
+    ],
+    "description": [
+      "The var winds to its end beneath a tall stone outcropping.  Nestled beneath the shelter of the rocky cliff face, a small shop boasts a welcoming sign swinging from a post beside the doorstep.  Small beds planted with brightly colored perennials reflect a bit of the shimmering moonlight on their dew-soaked petals.",
+      "The var winds to its end beneath a tall stone outcropping.  Nestled beneath the shelter of the rocky cliff face, a small shop boasts a welcoming sign swinging from a post beside the doorstep.  Small beds planted with brightly colored perennials bring a bit of gaiety to an otherwise rocky area."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "720": "southwest",
+      "3728": "go shop"
+    },
+    "timeto": {
+      "720": 0.2,
+      "3728": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1508,
+      417,
+      1532,
+      438
+    ],
+    "uid": [
+      13100036
+    ]
+  }
+}

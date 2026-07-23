@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 695,
+    "title": [
+      "[Ta'Illistim, Sylvar Wey]"
+    ],
+    "description": [
+      "The wey is empty at this hour of the night, the cottages mostly dark save for a glowing lantern here and there.  From the window of a nearby cottage, you hear a young woman giving voice to a sweet, sad song.",
+      "An elderly, bespectacled elf struggles to maintain his hold on a pile of scrolls that seems determined to wriggle out of his grasp.  Walking southwest in the direction of the library, he seems completely unaware of his surroundings and he blunders and bumps into his fellow travelers.  From the window of a nearby cottage, you hear a young woman giving voice to a sweet, sad song."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19": "southwest",
+      "696": "northeast"
+    },
+    "timeto": {
+      "19": 0.2,
+      "696": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      994,
+      405,
+      1017,
+      426
+    ],
+    "uid": [
+      13100073
+    ]
+  }
+}

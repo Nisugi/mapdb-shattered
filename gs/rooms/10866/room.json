@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 10866,
+    "title": [
+      "[River's Rest, Sandy Path]"
+    ],
+    "description": [
+      "To one side of this sandy path is a forest and to the other the seemingly endless bramble thicket that only the foolhardy would dare to travel.  Shifting with each footstep that touches it, the path shimmers in the moonlight, constantly changing - always the same.  Swiftly moving water is heard to the east and north, although the source is not yet visible to the eye.",
+      "To one side of this sandy path is a forest and to the other the seemingly endless bramble thicket that only the foolhardy would dare to travel.  Shifting with each footstep that touches it, the path shimmers in the sunlight, constantly changing - always the same.  Swiftly moving water is heard to the east and north, although the source is not yet visible to the eye."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10860": "south",
+      "10867": "go hedge",
+      "10868": "west",
+      "10878": "north",
+      "16024": "go statue"
+    },
+    "timeto": {
+      "10860": 0.2,
+      "10867": 0.2,
+      "10868": 0.2,
+      "10878": 0.2,
+      "16024": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2688,
+      768,
+      2724,
+      805
+    ],
+    "tags": [
+      "flaming violet",
+      "handful of oats",
+      "luckbloom blossom",
+      "pepperthorn root",
+      "purple eggplant",
+      "round white eggplant",
+      "small dandelion",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some murkweed",
+      "some sovyn clove"
+    ],
+    "uid": [
+      2101100
+    ]
+  }
+}

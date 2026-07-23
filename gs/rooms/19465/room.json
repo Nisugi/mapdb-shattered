@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19465,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Jagged rocks line the western edge of the pathway that winds its way through the swamp, while the eastern track slips away into the scum-covered watercourse.  Towering trees block the sky, offering very little light to penetrate through the flora.  Skeins of half-rotted vines drape in uneven lengths from the decaying monstrosities and are coated with slime."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west, northwest"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19463": "southwest",
+      "19466": "northwest",
+      "19467": "west"
+    },
+    "timeto": {
+      "19463": 0.2,
+      "19466": 0.2,
+      "19467": 0.2
+    }
+  }
+}

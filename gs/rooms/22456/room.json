@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22456,
+    "title": [
+      "[Ostwicke Hall, Dressing Room]"
+    ],
+    "description": [
+      "Several wooden tables stand along the southern wall.  Before each table are several chairs, with a mirror hanging above the table before each seat.  Luminescent orbs glow brightly around each mirror.  One corner of the room is crowded with a desk topped by all manner of gaudy jewelry, painted masks, and colorful wigs."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22454": "north"
+    },
+    "timeto": {
+      "22454": 0.2
+    },
+    "uid": [
+      8211394
+    ]
+  }
+}

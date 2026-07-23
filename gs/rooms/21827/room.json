@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21827,
+    "title": [
+      "[Czeroth Labyrinth, Tunnel]"
+    ],
+    "description": [
+      "Twisting into the darkness, clusters of crimson crystals spiral around the curves of this passage carved from the black granite deep in the earth.  A narrow crevice filled with dagger-like protrusions to the west offers a hazardous descent to the level below.  Putrid aromas float in the still air."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, down"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21826": "down",
+      "21830": "northeast",
+      "21831": "southeast"
+    },
+    "timeto": {
+      "21826": 0.2,
+      "21830": 0.2,
+      "21831": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      686,
+      312,
+      708,
+      332
+    ],
+    "uid": [
+      13007222
+    ]
+  }
+}

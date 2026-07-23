@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22258,
+    "title": [
+      "[Horsing Around, Showroom]"
+    ],
+    "description": [
+      "Scorch marks and soot stain the canvas near a small workbench in one corner of this modest shop.  An intricate contraption hangs from the ridgepole.  A confusing jumble of polished brass mirrors and gears, the contraption serves to magnify light from a single oil lamp and focus it on a single display case in the center of the area."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": false,
+    "wayto": {
+      "22254": "out"
+    },
+    "timeto": {
+      "22254": 0.2
+    },
+    "uid": [
+      8209141
+    ]
+  }
+}

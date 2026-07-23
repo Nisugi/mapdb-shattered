@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 3678,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "Before you is a desolate windswept plain of ice and snow.  The visibility is beyond bad, with no hills to lessen the wind chill or block the windborn ice."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "3551": "north",
+      "3679": "west",
+      "7860": "southeast"
+    },
+    "timeto": {
+      "3551": 0.2,
+      "3679": 0.2,
+      "7860": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      987,
+      685,
+      997,
+      695
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153025
+    ]
+  }
+}

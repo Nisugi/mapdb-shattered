@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18254,
+    "title": [
+      "[Training Garden]"
+    ],
+    "description": [
+      "A roughly rectangular acre of moonlit lawn spreads out to the north.  Tall dark green hedges define the area's border, with the closest exits being openings in the southern and eastern directions.  Various workstations for the improvement of martial arts, weaponry, and bodybuilding occupy positions under spreading walnut and chestnut trees.  Several unlit torches accompany each station.  Nearby, sandbags lie haphazardly piled under one particularly gnarled chestnut tree."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "17730": "go annex",
+      "18230": "east",
+      "18239": "north",
+      "18962": "south"
+    },
+    "timeto": {
+      "17730": 0.2,
+      "18230": 0.2,
+      "18239": 0.2,
+      "18962": 0.2
+    },
+    "image": "wl-empath_guild-1305919234.png",
+    "image_coords": [
+      341,
+      217,
+      387,
+      259
+    ]
+  }
+}

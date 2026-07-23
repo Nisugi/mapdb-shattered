@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 21933,
+    "title": [
+      "[Cold River, Issenflow Banks]"
+    ],
+    "description": [
+      "A sluggish flow of crystal clear water laps languidly at snow-clad banks.  Though the river is ebon in the twilight, the ripples of the aurora reflect in distorted tangles over its waters.  The far shore is lost in a blanket of thick mist that prowls low over the river's surface.  Fishing poles lean against the rear wall of a nearby hut with a pine-and-pitch facade, though a nearby spruce drying rack is bare of fish."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21932": "go river",
+      "21942": "east",
+      "21946": "go hut"
+    },
+    "timeto": {
+      "21932": 0.2,
+      "21942": 0.2,
+      "21946": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      461,
+      1065,
+      475,
+      1080
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "frostweed",
+      "ironfern root",
+      "murdroot",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      7503203
+    ]
+  }
+}

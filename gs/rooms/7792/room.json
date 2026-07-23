@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7792,
+    "title": [
+      "[Cave, Roaring Room]"
+    ],
+    "description": [
+      "The sound of your breathing seems to be amplified by the curved walls and ceiling of this chamber.  The resulting roar is somewhat disturbing as it seems to come from all directions at once."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7791": "southeast",
+      "7793": "east",
+      "7799": "northwest"
+    },
+    "timeto": {
+      "7791": 0.2,
+      "7793": 0.2,
+      "7799": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      118,
+      794,
+      128,
+      804
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14053
+    ]
+  }
+}

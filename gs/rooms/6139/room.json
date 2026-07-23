@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 6139,
+    "title": [
+      "[Upper Krag Slopes]"
+    ],
+    "description": [
+      "The heavy clouds that wreathe the mountain and the billowing ground fog combine to reduce visibility to a bare minimum.  All sound is muffled as well, adding an eerie tone to this desolate place."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6138": "west",
+      "6142": "northwest"
+    },
+    "timeto": {
+      "6138": 0.2,
+      "6142": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1160,
+      892,
+      1196,
+      928
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:krag dweller",
+      "creature:krag yeti",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495106
+    ]
+  }
+}

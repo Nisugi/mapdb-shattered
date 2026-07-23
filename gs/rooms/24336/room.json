@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24336,
+    "title": [
+      "[Solhaven, Death Row]"
+    ],
+    "description": [
+      "In this deepest portion of the dungeon, the air is stale and barely breathable.  Huge iron doors of steel lined with krodera bars are set solidly in the stone to prevent any chance of escape from the final confinement."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "24335": "go steps"
+    },
+    "timeto": {
+      "24335": 0.2
+    },
+    "uid": [
+      4740140
+    ]
+  }
+}

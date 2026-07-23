@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7336,
+    "title": [
+      "[Shadow Valley, Dark Pasture]"
+    ],
+    "description": [
+      "Little is left of what once was a lush green pasture.  Barren and devoid of life, only a few rotted stumps scattered across the pasture remain to prove that life once thrived here."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7335": "southwest",
+      "7337": "southeast"
+    },
+    "timeto": {
+      "7335": 0.2,
+      "7337": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1122,
+      731,
+      1130,
+      739
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "creature:shadow mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2161003
+    ]
+  }
+}

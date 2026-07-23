@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24645,
+    "title": [
+      "[Seethe Naedal, Way Station]"
+    ],
+    "description": [
+      "Standing to the side of a small wooden cabin is a large corral of mules, their braying echoing across the mountainside.  Drifts of snow brush up against a crude log building tucked against the rocky hillside.  A chill wind blows about the plateau, swirling snowflakes throughout the air with icicles hanging from most surfaces."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24646": "go building",
+      "24647": "go cabin",
+      "24644": "go path"
+    },
+    "timeto": {
+      "24646": 0.2,
+      "24647": 0.2,
+      "24644": 0.2
+    },
+    "uid": [
+      13205101
+    ]
+  }
+}

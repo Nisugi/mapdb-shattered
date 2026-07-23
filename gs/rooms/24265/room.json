@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24265,
+    "title": [
+      "[Crystalline Depths, Terrace]"
+    ],
+    "description": [
+      "The construction of the terrace is clearly not of humanoid design, eschewing conveniences like steps and siding and favoring organic shapes with odd elongations.  Looking as if it is grown rather than shaped, the stone has wide pores and a faintly translucent patches that are reminiscent of rosin.  At the terrace's northwestern extreme, it stretches into a languid bridge spanning to another platform constructed above the lowest reaches of the cavern."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24266": "southwest",
+      "24271": "east",
+      "24264": "north"
+    },
+    "timeto": {
+      "24266": 0.2,
+      "24271": 0.2,
+      "24264": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      350,
+      575,
+      379,
+      607
+    ],
+    "uid": [
+      13041313
+    ]
+  }
+}

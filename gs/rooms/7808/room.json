@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7808,
+    "title": [
+      "[Cave, Bear Room]"
+    ],
+    "description": [
+      "A small hole in the ceiling of this chamber appears to be the source of the moving air.  Apparently the differential temperatures between the mouth of the cave, the cave itself and the air above the hole are causing the movement."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7807": "southeast",
+      "7809": "southwest"
+    },
+    "timeto": {
+      "7807": 0.2,
+      "7809": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      213,
+      605,
+      223,
+      615
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14038
+    ]
+  }
+}

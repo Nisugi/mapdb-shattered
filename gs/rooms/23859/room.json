@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 23859,
+    "title": [
+      "[Moonsedge, Countinghouse]"
+    ],
+    "description": [
+      "The countinghouse is a spacious business.  Dozens of desks line the walls, protected by metal grates that are smothered by rust, leaving an unpleasant coppery tang in the air.  Tarnished, a silver emblem in the form of a currency scale is inlaid into the stone face of the northern wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23858": "out"
+    },
+    "timeto": {
+      "23858": 0.2
+    },
+    "uid": [
+      4577056
+    ]
+  }
+}

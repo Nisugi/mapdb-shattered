@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19123,
+    "title": [
+      "[Albatross, Cashier]"
+    ],
+    "description": [
+      "White alabaster and dark mahogany flooring are cleverly conjoined into the image of a giant roulette wheel.  Heavy tapestries hang from the walls, each depicting gamblers winning at different games.  Some shallow steps lead down into the roulette pit that are position between a gold-trimmed rosewood door and an expansive mahogany archway."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19119": "west",
+      "19124": "go archway",
+      "19125": "go door",
+      "19126": "go steps",
+      "19137": "south"
+    },
+    "timeto": {
+      "19119": 0.2,
+      "19124": 0.2,
+      "19125": 0.2,
+      "19126": 0.2,
+      "19137": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      333,
+      414,
+      365,
+      446
+    ]
+  }
+}

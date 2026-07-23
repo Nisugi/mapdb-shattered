@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22820,
+    "title": [
+      "[Vigil's End, Legion Lane]"
+    ],
+    "description": [
+      "Smoke lingers in the air, thinly veiling clusters of charred homes with a grey haze.  Splintered wood boards up the windows, pale yellow light escaping from the cracks.  Threadbare banners adorn the eaves of a long slate-roofed house with a stone facade peaked by stepped gables.  Laden with decomposing burlap sacks, a toppled rickety cart sprawls before the porch, scattering rotten apricots across the mud-swept cobblestones."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22819": "west",
+      "22821": "east"
+    },
+    "timeto": {
+      "22819": 0.2,
+      "22821": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1166,
+      334,
+      1189,
+      357
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083092
+    ]
+  }
+}

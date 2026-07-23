@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20017,
+    "title": [
+      "[Circle of Trees, Ground Level]"
+    ],
+    "description": [
+      "A tall cedar tree stands in the center of a patch of leafy ferns.  Dotted among the plants are several types of colorful flowers that have closed their petals and bowed their heads.  A section of the ferns has been trampled to form a thin trail that winds its way toward the center of the circle of trees."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20003": "east",
+      "20018": "go trail",
+      "20019": "northwest"
+    },
+    "timeto": {
+      "20003": 0.2,
+      "20018": 0.2,
+      "20019": 0.2
+    }
+  }
+}

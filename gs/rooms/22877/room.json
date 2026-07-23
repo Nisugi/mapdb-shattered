@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22877,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "Over the cliff side of the rise, red-gold light sweeps up into the underside of the trees, setting the leaves with their already vibrant fall colors aflame with illumination.  It makes the path ahead well lit and rather like strolling through a hall of stained glass windows lit by sunlight.  Off to one side of the path is a great heaping pile of fall leaves."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22873": "northeast",
+      "22881": "southwest"
+    },
+    "timeto": {
+      "22873": 0.2,
+      "22881": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      255,
+      227,
+      276,
+      248
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083170
+    ]
+  }
+}

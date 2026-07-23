@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22714,
+    "title": [
+      "[Eastern Harbor, Sewers]"
+    ],
+    "description": [
+      "Large squares of white cobbles form the walls and ceiling of the tunnel, while a dirt floor stretches to the north and south.  Devoid of ornamentation, the only decoration in this passage is a pair of matching torches that dispel the darkness of Mist Harbor's underbelly with their steady glow.\""
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22713": "southeast",
+      "22715": "west"
+    },
+    "timeto": {
+      "22713": 0.2,
+      "22715": 0.2
+    },
+    "uid": [
+      265402
+    ]
+  }
+}

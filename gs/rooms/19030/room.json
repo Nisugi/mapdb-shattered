@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19030,
+    "title": [
+      "[Cavernhold, Sculpted Passage]"
+    ],
+    "description": [
+      "This is apparently the entrance to an area that has been mined.  Small amounts of ore can still be seen in the walls.  It has been sculpted to best display the twists and turns of the parent rock.  The Gnolls always leave these small traces of ore in place as tribute to the Mountain Father and this simple, yet appropriate, homage to their deity is beautiful to observe."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19024": "south",
+      "19031": "northwest"
+    },
+    "timeto": {
+      "19024": 0.2,
+      "19031": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1003,
+      644,
+      1013,
+      654
+    ]
+  }
+}

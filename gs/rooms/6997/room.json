@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 6997,
+    "title": [
+      "[Castle Darkstone]"
+    ],
+    "description": [
+      "You are standing before the main gate of a decrepit ruin of stone, which appears to have once been a great fortress.  A moat filled with brackish water and foul smells surrounds the ruin, providing safeguard against intruders."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6995": "west",
+      "6998": ";e result = dothistimeout 'look drawbridge', 8, /^You can see that the other end is level with this one, and the whole contraption looks fairly safe|^You can see that the other end is level with this one, firmly resting on the ground on the opposite side of the moat|^From this angle, all you can see of the wooden drawbridge are the thick planks and logs on the underside, and a frayed length of rope dangling from one of the supports at the closest edge/; if result =~ /^From this angle, all you can see of the wooden drawbridge are the thick planks and logs on the underside, and a frayed length of rope dangling from one of the supports at the closest edge/; if Char.race =~ /^(?:Halfling|Dwarf|Burghal Gnome|Forest Gnome)$/; loop { result = dothistimeout 'jump', 3, /^You leap toward a frayed length of rope, but can't quite grasp it!|^A deep, rumbling creak vibrates through you, as a wooden drawbridge drops to the ground on this side of the moat|^You can't do that while sitting/; waitrt?; fput 'stand' unless standing?; waitrt?; break unless result =~ /^You leap toward a frayed length of rope, but can't quite grasp it!|^You can't do that while sitting/ }; else; fput 'pull rope'; end; end; move 'go drawbridge'"
+    },
+    "timeto": {
+      "6995": 0.2,
+      "6998": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      185,
+      701,
+      195,
+      711
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "creature:centaur",
+      "creature:roater",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      45103
+    ]
+  }
+}

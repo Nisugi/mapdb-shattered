@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24516,
+    "title": [
+      "[Raining Caves, East Ledge]"
+    ],
+    "description": [
+      "Chilled beads of water rain down from the cave's stone canopy, a veil of moisture clouding the main panorama.  Partially excavated, with a mining pick lodged into the granite and its wooden handle broken in half, a small alcove gathers a pool of water as its entrance slopes downward.  An iron lantern with yellowed glass panes hangs from a patinaed copper hook."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24515": "go bridge",
+      "24517": "north"
+    },
+    "timeto": {
+      "24515": 0.2,
+      "24517": 0.2
+    },
+    "uid": [
+      13150107
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21165,
+    "title": [
+      "[Reim Castle, West Wing]"
+    ],
+    "description": [
+      "Framed with solid gold, an iron-bound door, carved from dark heartwood bars the way forward.  Above the door is a golden plaque, elegantly hung from two golden rods.  The plush carpet from the south continues to the west, leading down another wing of the castle."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21144": "south",
+      "21166": "go door",
+      "21167": "west"
+    },
+    "timeto": {
+      "21144": 0.2,
+      "21166": 0.2,
+      "21167": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      307,
+      340,
+      319,
+      354
+    ],
+    "tags": [
+      "rogue guild master"
+    ]
+  }
+}

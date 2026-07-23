@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 378,
+    "title": [
+      "[House Aspis, Outside the Gate]"
+    ],
+    "description": [
+      "At the end of the quiet lane you come upon a high stone wall.  Set into the midst of the wall is an elaborate wrought iron gate.  Next to the gate, a polished silver plaque is inset into the stonework."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "376": "west"
+    },
+    "timeto": {
+      "376": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1421,
+      792,
+      1457,
+      828
+    ],
+    "uid": [
+      102599
+    ]
+  }
+}

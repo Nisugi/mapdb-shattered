@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22445,
+    "title": [
+      "[Brickburn Hall, Corridor]"
+    ],
+    "description": [
+      "Ornate sconces spaced evenly along the walls illuminate the elegant doors on either side of the corridor.  At the end, a jalousie-topped doorway has been bolted shut, closing off the passage from the rest of the building."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22444": "east"
+    },
+    "timeto": {
+      "22444": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      119,
+      356,
+      168,
+      409
+    ],
+    "uid": [
+      8211321
+    ]
+  }
+}

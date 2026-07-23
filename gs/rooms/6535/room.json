@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 6535,
+    "title": [
+      "[Abandoned Village]"
+    ],
+    "description": [
+      "The hard packed dirt is broken here and there by small tufts of grass, pushing through the surface.  On each side of the square loom seemingly abandoned buildings, their doors absent from vandalism or decay.  A bird darts out from one of the eaves, the noise of its wings shattering the still air."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, west"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6521": "southeast",
+      "6536": "east",
+      "6540": "west"
+    },
+    "timeto": {
+      "6521": 0.2,
+      "6536": 0.2,
+      "6540": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1161,
+      1028,
+      1171,
+      1038
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4286063
+    ]
+  }
+}

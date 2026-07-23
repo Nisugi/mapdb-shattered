@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 4036,
+    "title": [
+      "[Hall of Patrons, Corridor]"
+    ],
+    "description": [
+      "The walls of the corridor are unadorned except for a pair of brass wall sconces, used to illuminate the area.  There are doors on either side of the corridor and one at the end.  An arch to the south opens into the rotunda and silver-veined marble covers the floor."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "745": "south"
+    },
+    "timeto": {
+      "745": 0.2
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      408,
+      1895,
+      464,
+      1950
+    ],
+    "uid": [
+      13109020
+    ]
+  }
+}

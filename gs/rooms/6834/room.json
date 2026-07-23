@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6834,
+    "title": [
+      "[Upper Trollfang, Outside Inn]"
+    ],
+    "description": [
+      "The hills huddle close to the path here, a smallish formation of earth and gravel looming directly above you.  Its surface is divided into networks of rain-washed gullies and channels.  The hillock casts an ominous gloom upon the path and the old inn.",
+      "The hills huddle close to the path here, a smallish formation of earth and gravel looming directly above you.  Its surface is divided into networks of rain-washed gullies and channels.  The night casts a sinister darkness upon the path and the old inn."
+    ],
+    "paths": [
+      "Obvious paths: southwest, up"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "6833": "southwest",
+      "6835": "up"
+    },
+    "timeto": {
+      "6833": 0.2,
+      "6835": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1107,
+      610,
+      1117,
+      620
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:hill troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "some cothinar flower",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      374104
+    ]
+  }
+}

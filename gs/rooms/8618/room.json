@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 8618,
+    "title": [
+      "[Public Workshops Supply Stall]"
+    ],
+    "description": [
+      "A tin-clad counter occupies the center of the stall, and a large sign hangs from the main post that rises in the stall's center.  An almost grim faced half-elf, with broad shoulders and muscled biceps, stands behind the counter, a polished mithril toothpick held in her teeth."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8617": "south"
+    },
+    "timeto": {
+      "8617": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      505,
+      411,
+      514,
+      420
+    ],
+    "tags": [
+      "forge"
+    ],
+    "uid": [
+      4907003
+    ]
+  }
+}

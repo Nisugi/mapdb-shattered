@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 21387,
+    "title": [
+      "[Abbey, Courtyard]"
+    ],
+    "description": [
+      "A pair of wide double doors leads into the abbey's receiving hall, part of an old stonehold built into the mountainside.  A carved stone wall hewn from massive blocks of granite encircles the courtyard and continues along the edge of the abbey.  To the northwest, the smell and sound of horses and mules rises from timber-framed stables against the wall."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "2937": "go doors",
+      "21390": "northwest",
+      "21391": "northeast"
+    },
+    "timeto": {
+      "2937": 0.2,
+      "21390": 0.2,
+      "21391": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      716,
+      962,
+      770,
+      1016
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:day:2022-10"
+    ],
+    "uid": [
+      4132014
+    ]
+  }
+}

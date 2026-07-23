@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21010,
+    "title": [
+      "[The Keep, Kitchen]"
+    ],
+    "description": [
+      "A swinging door provides glimpses of the long tables and benches in the refectory each time it opens.  The walls of the kitchen are lined with counters, water tubs, and stone-lined ovens positioned to vent excess heat through the outer wall.  The floor is slightly slick from spilled food but the kitchen is otherwise clean."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21009": "go door",
+      "21027": "south"
+    },
+    "timeto": {
+      "21009": 0.2,
+      "21027": 0.2
+    }
+  }
+}

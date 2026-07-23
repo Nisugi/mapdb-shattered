@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 22078,
+    "title": [
+      "[Fjallarhaart, Ruins]"
+    ],
+    "description": [
+      "Mist blankets the ground, muting sound and obscuring sight.  Corpses have been left to rot beneath the aurora's light.  Their jangled limbs poke out of the dense fog here and there.  They would be reminiscent of broken toys, were the corpses not many times the size of a man."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22076": "southwest",
+      "22080": "northeast"
+    },
+    "timeto": {
+      "22076": 0.2,
+      "22080": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      242,
+      679,
+      256,
+      693
+    ],
+    "tags": [
+      "bearberries",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "ironfern root",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      7503331
+    ]
+  }
+}

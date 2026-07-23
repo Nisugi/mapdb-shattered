@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 23953,
+    "title": [
+      "[Crooked Docks, Mermaid Pier]"
+    ],
+    "description": [
+      "Five crooked piers float haphazardly along the outer edge of the flotilla, a series of ropes and pulleys hanging at the ready to collapse the docking system at a moment's notice for rapid travel.  The uneven decks are comprised of dozens of types of wood, most resembling salvage from ships' hulls, and some ragged bits of cork serve as minimal padding at each docking slip.  Hanging from a rickety railing, a battered sign inlaid with a bejeweled mermaid reads, \"Mermaid Pier - Slips 6-10.\""
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23952": "northeast",
+      "23954": "southwest"
+    },
+    "timeto": {
+      "23952": 0.2,
+      "23954": 0.2
+    },
+    "uid": [
+      7134012
+    ]
+  }
+}

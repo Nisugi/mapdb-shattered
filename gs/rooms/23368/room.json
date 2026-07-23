@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 23368,
+    "title": [
+      "[Abandoned Manor, Remains]"
+    ],
+    "description": [
+      "What may once have been a fine house now lies hollow and guttered.  All that is left standing is the rickety skeleton of the structure, heavily blackened with char in some areas.  A mixture of dust, dead leaves, and decaying pieces of wood form the debris that nearly covers the floor."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Forgotten Vineyard",
+    "wayto": {
+      "5383": "out",
+      "23369": ";e fput 'search';move 'go trapdoor'"
+    },
+    "timeto": {
+      "5383": 0.2,
+      "23369": 3.2
+    },
+    "image": "vo-forgotten_vineyard-1653511567.png",
+    "image_coords": [
+      302,
+      1404,
+      351,
+      1451
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "meta:mapcategory:Vornavis",
+      "meta:mapname:Vornavis - Forgotten Vineyard",
+      "meta:mapshortname:Forgotten Vineyard"
+    ],
+    "uid": [
+      4225001
+    ]
+  }
+}

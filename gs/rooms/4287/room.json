@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 4287,
+    "title": [
+      "[Hummingbird Pond, Bridgeunder]"
+    ],
+    "description": [
+      "An arched bridge spans the avenue.  Halflings crossing overhead stop occasionally to peer down over the rail in curiosity.  The underside of the bridge is decorated with a painted mural depicting a festival of some sort, celebrated with a bountiful feast.  Halflings munch cheerfully on all sorts of roasted meats and pastries.  Houses crowd next to the bridge's elegantly carved pilings, lending charm to the bridge's belly."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4286": "southwest",
+      "4288": "southeast"
+    },
+    "timeto": {
+      "4286": 0.2,
+      "4288": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1002,
+      514,
+      1020,
+      532
+    ],
+    "tags": [
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701307
+    ]
+  }
+}

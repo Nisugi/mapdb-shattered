@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22054,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Tangled in a blanket of gnarled roots that have breached through the near wall, a breached crypt stands atop a raised dais of ruddy stone that is marked with the flaking remnants of a golden sunburst.  Undermined by the root structure of the vast and ancient trees aboveground, the wall has begun to buckle, flooding the ground with cold earth and stone."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22048": "southwest",
+      "22055": "northwest"
+    },
+    "timeto": {
+      "22048": 0.2,
+      "22055": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      483,
+      437,
+      498,
+      452
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503460
+    ]
+  }
+}

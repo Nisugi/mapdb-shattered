@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24672,
+    "title": [
+      "[Library Aies, Hall of Time]"
+    ],
+    "description": [
+      "The black granite floor tiles are speckled with tiny golden flecks that glimmer gently in the light from several amber glaesine sconces mounted on the silk-draped walls.  Circular shelves rest in the center of the room, carved of finely grained thanot and edged in gilded dahcres."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24671": "out"
+    },
+    "timeto": {
+      "24671": 0.2
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      286,
+      1220,
+      344,
+      1277
+    ],
+    "uid": [
+      13106017
+    ]
+  }
+}

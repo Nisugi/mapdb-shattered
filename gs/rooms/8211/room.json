@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 8211,
+    "title": [
+      "[Sea Caverns, Sleeping Quarters]"
+    ],
+    "description": [
+      "This southwest corner of the cavern is strewn with bits of leather and broken weapons.  Some old swords in better repair, although not by much, are stacked haphazardly against the wall.  A pile of various types of skulls nearby seems like a small monument to carnage."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8208": "north",
+      "8209": "east",
+      "8210": "northeast"
+    },
+    "timeto": {
+      "8208": 0.2,
+      "8209": 0.2,
+      "8210": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      553,
+      263,
+      563,
+      273
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391022
+    ]
+  }
+}

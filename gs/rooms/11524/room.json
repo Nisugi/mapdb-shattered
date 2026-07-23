@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11524,
+    "title": [
+      "[Ruined Dungeon, Cell]"
+    ],
+    "description": [
+      "A few tattered scraps of ticking are scattered in one corner of this dank cell, the final remnants of a rotted bedding pile.  Faint scratch marks can be seen on the wall beside the door, signifying a long-forgotten prisoner's accounting tablet."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the Ruined Tower",
+    "wayto": {
+      "11523": "northwest"
+    },
+    "timeto": {
+      "11523": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      1061,
+      982,
+      1071,
+      992
+    ],
+    "tags": [
+      "creature:hisskra chieftain",
+      "creature:hisskra warrior",
+      "creature:water wyrd",
+      "no forageables"
+    ],
+    "uid": [
+      305010
+    ]
+  }
+}

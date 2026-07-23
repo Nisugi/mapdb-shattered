@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 24490,
+    "title": [
+      "[Titan's Crown, Tempest Isle]"
+    ],
+    "description": [
+      "Choppy waves of the turbulent lake assail the shore, but the way back to the lake shore is the shortest here.  Glowing softly, a hemisphere of dark blue zorchar rests on the ground, perfectly aligned with one of the zorchar-veined obsidian spires of the large ring at the center of the island."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24491": "go ring",
+      "24492": "south",
+      "24495": "east",
+      "24482": "swim lake"
+    },
+    "timeto": {
+      "24491": 0.2,
+      "24492": 0.2,
+      "24495": 0.2,
+      "24482": 0.2
+    },
+    "uid": [
+      13150412
+    ]
+  }
+}

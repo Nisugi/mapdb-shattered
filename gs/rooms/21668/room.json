@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 21668,
+    "title": [
+      "[Cliffwalk, Rockslide Alley]"
+    ],
+    "description": [
+      "To the east, only a tangle of downed saplings half-buried in rocky debris marks the end of the narrow trail.  Inebriated revelers and sailors from the nearby piers wander the darkened streets of the town far below, attempting to avoid the spotlight of bright, burning lanterns held aloft by roving watchmen and guards.  The tantalizing aroma of meats, slow roasting in overnight braziers, drifts upward on the rising breeze, seducing the occasional hunter to abandon this harsh and near-barren terrain."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21667": "west"
+    },
+    "timeto": {
+      "21667": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      434,
+      511,
+      448,
+      527
+    ],
+    "uid": [
+      7129017
+    ]
+  }
+}

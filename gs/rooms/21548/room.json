@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21548,
+    "title": [
+      "[Inking Den, Storage Hallway]"
+    ],
+    "description": [
+      "Stretching the length of the eastern wall, bright tiles of various hues and sizes are fitted together to create a rolling sea mosaic.  Beneath the churning waves mermaids frolic with dolphins, while sea hags coax sailors from their ships.  A large wrought iron ring anchored to the ceiling holds a glass-paned lantern over a curtained opening and provides ample illumination over the navy blue and gold rug-covered ground."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21487": "southeast",
+      "21549": "go opening",
+      "21550": "northwest"
+    },
+    "timeto": {
+      "21487": 0.2,
+      "21549": 0.2,
+      "21550": 0.2
+    },
+    "image": "kf-inking_den-1615857364.png",
+    "image_coords": [
+      321,
+      551,
+      348,
+      574
+    ],
+    "tags": [
+      "publiclockers"
+    ],
+    "uid": [
+      7121101
+    ]
+  }
+}

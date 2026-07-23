@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 9356,
+    "title": [
+      "[Cave Entrance]"
+    ],
+    "description": [
+      "Moonlight slants in the opening from outside, but deeper in the cave there is little illumination at all, and it may be difficult to see if you go any further inside.  Water drips from the ceiling of the cave in a slow, steady *plop*.",
+      "Light slants in the opening from outside, but deeper in the cave there is little light at all, and it may be difficult to see if you go any further inside.  Water drips from the ceiling of the cave in a slow, steady *plop*."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "9355": "go opening",
+      "9357": "northeast"
+    },
+    "timeto": {
+      "9355": 0.2,
+      "9357": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      956,
+      115,
+      968,
+      127
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      630015
+    ]
+  }
+}

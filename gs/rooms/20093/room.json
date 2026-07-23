@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20093,
+    "title": [
+      "[Forbidden Hills, Rainforest]"
+    ],
+    "description": [
+      "Just inside the canopied green forest, it looks and feels like a completely different world compared to the open grassy foothills just a few steps away.  The foliage is so thick, the sky cannot be seen."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20063": "north",
+      "20094": "west"
+    },
+    "timeto": {
+      "20063": 0.2,
+      "20094": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      960,
+      1919,
+      980,
+      1939
+    ]
+  }
+}

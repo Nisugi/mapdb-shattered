@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22709,
+    "title": [
+      "[Rogue Guild, Workshop]"
+    ],
+    "description": [
+      "Smooth wooden panels give the small, circular room a finished look, while shelves make the space feel cramped and tiny.  Set beneath brass lanterns, a row of cluttered toolbenches provides several flat surfaces to work in."
+    ],
+    "paths": [
+      "Obvious exits: southeast, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22708": "go ladder",
+      "22710": "go toolbenches",
+      "22711": "south",
+      "22712": "southeast"
+    },
+    "timeto": {
+      "22708": 0.2,
+      "22710": 0.2,
+      "22711": 0.2,
+      "22712": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      734,
+      602,
+      749,
+      618
+    ],
+    "tags": [
+      "rogue guild workshop"
+    ],
+    "uid": [
+      265033
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 3987,
+    "title": [
+      "[Griffin's Keen, Western Track]"
+    ],
+    "description": [
+      "The difficult path clings to the mountainside, sloping acutely.  A lone bush grows right out of the mountain face, and the rocky trail is speckled with clumps of wet snow."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "3986": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'down'",
+      "3988": "up"
+    },
+    "timeto": {
+      "3986": 4.2,
+      "3988": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      530,
+      372,
+      540,
+      382
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302161
+    ]
+  }
+}

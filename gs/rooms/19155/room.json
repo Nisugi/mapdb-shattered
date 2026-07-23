@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19155,
+    "title": [
+      "[Brumas' Toy Wagon, Dark Embrace]"
+    ],
+    "description": [
+      "The wagon is rather small and could only house a handful of occupants, at least comfortably.  One corner of the floor is covered in colorful stuffing and red paint as if it were the aftermath of a toy onslaught, while a tiny red music box rests upon a stand and fills the wagon with an eerie dirge."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19153": "out"
+    },
+    "timeto": {
+      "19153": 0.2
+    }
+  }
+}

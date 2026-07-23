@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2330,
+    "title": [
+      "[Temple Burrow, Cholen Lane]"
+    ],
+    "description": [
+      "A small red schoolhouse is illuminated by moonlight, its bell silently waiting to call the children in from play.  The air is brisk, made chilly by the glacier to the north, and the flowers in the schoolyard are small and hearty.  The snow here is particularly plentiful and wet, some of it having been pushed into the leftover rolls and mounds of assorted snow creations.",
+      "A small red schoolhouse brightens the area, the pealing of the bell filling your ears.  An old halfling schoolmistress stands at the door, calling the children in from play.  The air is brisk, made chilly by the glacier to the north, and the flowers in the schoolyard are small and hearty.",
+      "A small red schoolhouse is illuminated by moonlight, its bell silently waiting to call the children in from play.  The air is brisk, made chilly by the glacier to the north, and the flowers in the schoolyard are small and hearty."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2329": "southeast",
+      "2331": "north"
+    },
+    "timeto": {
+      "2329": 0.2,
+      "2331": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      670,
+      608,
+      706,
+      644
+    ],
+    "uid": [
+      4042006
+    ]
+  }
+}

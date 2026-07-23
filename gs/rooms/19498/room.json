@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19498,
+    "title": [
+      "[Black Banyan, Easterly Limb]"
+    ],
+    "description": [
+      "The branch curves, nearly doubling back on itself.  Taking advantage of the doubly-wide expanse of wood, a platform is laid out between the two sections of undulation, bridging the gap with worn planks.  Except for the drop below, and the multitude of leaves above, the space isn't much different from any ground-based street."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19497": "southwest",
+      "19499": "northwest"
+    },
+    "timeto": {
+      "19497": 0.2,
+      "19499": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1386,
+      749,
+      1424,
+      785
+    ]
+  }
+}

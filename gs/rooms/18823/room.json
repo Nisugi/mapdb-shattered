@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 18823,
+    "title": [
+      "[Spitfire, Cargo Hold]"
+    ],
+    "description": [
+      "The hold is primarily taken up by cargo stacked meticulously to the ceiling.  Aisles leading east and west circle the central blockade created by stacks of barrels and crates.  Along the Spitfire's sloping hull, brass lanterns are mounted, shedding puddles of warm light across the deck."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18820": "south",
+      "18824": "go narrow arch",
+      "18825": "go mahogany arch",
+      "18826": "go wooden arch",
+      "18827": "go hatch",
+      "18829": "west",
+      "18832": "east"
+    },
+    "timeto": {
+      "18820": 0.2,
+      "18824": 0.2,
+      "18825": 0.2,
+      "18826": 0.2,
+      "18827": 0.2,
+      "18829": 0.2,
+      "18832": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      1287,
+      522,
+      1323,
+      558
+    ]
+  }
+}

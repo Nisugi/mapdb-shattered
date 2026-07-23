@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19369,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "One very large tent of green canvas stretches across the entire space overhead, offering abundant shelter from the elements.  The front and side flaps are rolled up and secured with leather ties, leaving the swamp in full view.  Sturdy, hand-scraped oak poles support the weight of the heavy fabric, giving even the tallest guests plenty of headroom inside."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19366": "northwest",
+      "19370": "southeast"
+    },
+    "timeto": {
+      "19366": 0.2,
+      "19370": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      822,
+      142,
+      860,
+      180
+    ]
+  }
+}

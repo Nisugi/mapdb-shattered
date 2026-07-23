@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24291,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "A rough-edged corridor branches off from the main path along the uneven rim, descending toward an unseen chamber.  Wafts of heated air, heavy-laden with a cloyingly sweet odor reminiscent of fresh honey, sigh from the mouth of the passage.  Several clusters of crystal sprout from the inner wall of the rim, pulses of light rising and falling in their depths in perfect rhythm."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24292": "west",
+      "24300": "south",
+      "24290": "northeast"
+    },
+    "timeto": {
+      "24292": 0.2,
+      "24300": 0.2,
+      "24290": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      889,
+      824,
+      916,
+      849
+    ],
+    "uid": [
+      13041209
+    ]
+  }
+}

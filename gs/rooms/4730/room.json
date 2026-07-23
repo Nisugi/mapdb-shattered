@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 4730,
+    "title": [
+      "[Gyldemar Forest, Cobbled Path]"
+    ],
+    "description": [
+      "Broken yellowed cobblestones meander among the dense woods, half lost in the creeping tendrils and fallen leaves of the forest floor.  Overhead, the sky is barely visible through the heavy shadows created by overgrown oak trees.  Hidden amongst the thick foliage in the uppermost branches, a dark thing moves slightly, watching from above.",
+      "Broken cobblestones meander among the dense woods, half lost in the creeping tendrils and fallen leaves of the forest floor.  Overhead, the dim night sky is barely visible through the overgrown oak trees.  Hidden amongst the thick foliage in the uppermost branches, a thing darker than the night moves slightly, watching from above."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4729": "northwest",
+      "4731": "go undergrowth",
+      "4732": "southeast"
+    },
+    "timeto": {
+      "4729": 0.2,
+      "4731": 0.2,
+      "4732": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      569,
+      922,
+      579,
+      932
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "luckbloom blossom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13031008
+    ]
+  }
+}

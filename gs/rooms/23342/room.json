@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23342,
+    "title": [
+      "[A Dank Tunnel]"
+    ],
+    "description": [
+      "The air is cool and damp, smelling slightly of mildew.  The sound of small scurrying feet and faint squeaks echo through the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "23341": "go opening",
+      "23343": "west"
+    },
+    "timeto": {
+      "23341": 0.2,
+      "23343": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      501,
+      576,
+      539,
+      613
+    ],
+    "uid": [
+      264034
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 15980,
+    "title": [
+      "[Coastal Cliffs, Gnarled Trees]"
+    ],
+    "description": [
+      "A narrow trail winds through a thicket of gnarled trees, leading further down the cliffside into an open area.  A few cabins and cottages nestle among the trees, which provide a bit of shelter from the stiff bay winds."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "480": "go trail",
+      "15981": "down",
+      "15982": "east"
+    },
+    "timeto": {
+      "480": 0.2,
+      "15981": 0.2,
+      "15982": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      261,
+      254,
+      279,
+      272
+    ],
+    "tags": [
+      "sassafras leaf",
+      "some ephlox moss",
+      "stick"
+    ],
+    "uid": [
+      700401
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 12779,
+    "title": [
+      "[Fangthryn Cavern]"
+    ],
+    "description": [
+      "The silhouettes of four large pillars in the cavern's center tower up from drifting patches of low-lying fog like colossal sentinels guarding the chamber.  Occasional thumps find their way in, low and heavy in timbre, and muffled by distance.  These echo hollowly, bouncing from the stone walls as if they are panicked birds trapped inside a room."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest, west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "12778": "west",
+      "12780": "south",
+      "12781": "southwest"
+    },
+    "timeto": {
+      "12778": 0.2,
+      "12780": 0.2,
+      "12781": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      708,
+      449,
+      718,
+      459
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "cave moss",
+      "daggerstalk mushroom",
+      "pepperthorn root"
+    ],
+    "uid": [
+      3063011
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18957,
+    "title": [
+      "[Dinner for Two]"
+    ],
+    "description": [
+      "Though the fragrance of roses drifts past from another part of the pavilion, the dominant smells here are the savory fragrances arising from the small cooking pans balanced atop various braziers.  A crystal-topped table to one side supports a display of fine dishes, and the white basket beneath it contains eating utensils.  Samples of the cuisine for sale have been arranged atop a white cotton-draped counter."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18952": "south",
+      "18958": "north"
+    },
+    "timeto": {
+      "18952": 0.2,
+      "18958": 0.2
+    }
+  }
+}

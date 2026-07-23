@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19092,
+    "title": [
+      "[River Rovers, Trawler]"
+    ],
+    "description": [
+      "Hooked to the barge by a series of ropes, this small trawl scrapes against the larger boat.  The stump of a once tall mast stands jagged where it cracked and fell over, creating a walkway.  Once white, the paint of this vessel has long faded to a dull grey, its name undecipherable under layers of built up minerals along the hull."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19090": "go mast",
+      "19103": "go rope bridge",
+      "19109": "go jute bridge"
+    },
+    "timeto": {
+      "19090": 0.2,
+      "19103": 0.2,
+      "19109": 0.2
+    }
+  }
+}

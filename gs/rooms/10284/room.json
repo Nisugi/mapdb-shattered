@@ -1,0 +1,101 @@
+{
+  "room": {
+    "id": 10284,
+    "title": [
+      "[Briar Thicket]"
+    ],
+    "description": [
+      "The ladder reaches a wooden platform in the heart of the briar thicket.  Constructed of pine boards, now weathered and warped and eaten by worms, the platform offers little in the way of shelter or security.  A three-legged stool dangles from a thorny branch several feet above the platform, almost as if the hawthorn grabbed it as the thicket grew.  A series of handholds have been cleared of thorns to allow those with sufficient courage to climb even higher into the thicket."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the briar thicket",
+    "wayto": {
+      "10283": "climb ladder",
+      "10285": "up"
+    },
+    "timeto": {
+      "10283": 0.2,
+      "10285": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1276,
+      700,
+      1286,
+      710
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "fuzzy peach",
+      "genkew mushroom",
+      "golden buttercup",
+      "green pear",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "raw almonds",
+      "red cherries",
+      "slender twig",
+      "small lime",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some basal moss",
+      "some calamia fruit",
+      "some haphip root",
+      "some torban leaf",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yellow lemon",
+      "yew twig"
+    ],
+    "uid": [
+      14013014
+    ]
+  }
+}

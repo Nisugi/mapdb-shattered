@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 334,
+    "title": [
+      "[Wehnimer's, East Ring Rd.]"
+    ],
+    "description": [
+      "The broad, red brick bulk of a local brewery dominates the street.  A few night workers clad in drab smocks and leather aprons loiter around the structure, taking a break for a pipe and a mug of ale.  The old oaken sign that hangs above the brewery gate squeaks back and forth on iron hinges in the night wind that blows in from the waters to the north and west.",
+      "The broad, red brick bulk of a local brewery dominates the street, and all activity on this block seems to center around it.  Workers clad in drab smocks and leather aprons wander in and out of the structure, and grim-faced militiamen brush past them.  The old oaken sign that hangs above the brewery gate squeaks back and forth on iron hinges in the wind that blows in from the waters to the north and west."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south",
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "332": "north",
+      "335": "south",
+      "336": "east",
+      "8910": "go gate"
+    },
+    "timeto": {
+      "332": 0.2,
+      "335": 0.2,
+      "336": 0.2,
+      "8910": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1356,
+      572,
+      1392,
+      608
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7102
+    ]
+  }
+}

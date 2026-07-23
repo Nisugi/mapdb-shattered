@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6112,
+    "title": [
+      "[Twin Canyons, Eastern Canyon]"
+    ],
+    "description": [
+      "Jutting up like a knife, a rift in the rock floor rises two feet, forming a large step.  The canyon widens here allowing large portions of the silvery night sky to be seen.  Resting along the northeast wall of the canyon, piles of rubble show signs of recent additions.  Echoing sounds can be heard from all directions while a chattering noise can be heard from the south, coming from wide cracks in the rock outcrop."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, northwest"
+    ],
+    "location": "Wehntoph",
+    "wayto": {
+      "6111": "northwest",
+      "6113": "southeast",
+      "14724": "south"
+    },
+    "timeto": {
+      "6111": 0.2,
+      "6113": 0.2,
+      "14724": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      359,
+      1328,
+      369,
+      1338
+    ],
+    "tags": [
+      "creature:nasty little gremlin",
+      "creature:slimy little grub"
+    ]
+  }
+}

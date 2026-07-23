@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 21055,
+    "title": [
+      "[A Tunneled Approach]"
+    ],
+    "description": [
+      "A narrow inlet of water trickles into a circular pond that lays eerily still, a watery vortex spinning in its center.  Glowing veins of assorted minerals, rich with ore deposits, line the walls from floor to ceiling.  Pooling on the floor of the cavern is a thick white mist that obscures the surroundings."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Thurfel's Island",
+    "wayto": {
+      "9147": "go vortex",
+      "21057": "up"
+    },
+    "timeto": {
+      "9147": 0.2,
+      "21057": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      769,
+      1067,
+      782,
+      1080
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-10",
+      "meta:mapcategory:Icemule Trace",
+      "meta:mapname:Icemule Trace - The Settlement of Reim",
+      "meta:mapshortname:The Settlement of Reim",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      7530033
+    ]
+  }
+}

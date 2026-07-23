@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11194,
+    "title": [
+      "[Garrison, Hallway]"
+    ],
+    "description": [
+      "It appears that the soldiers tried to barricade against the trolls and krolvin, but failed.  Broken furnishings are strewn about in a disorder that matches the skeletons which also lie here."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "3881": "south",
+      "3882": "north",
+      "3884": "west",
+      "11193": "east"
+    },
+    "timeto": {
+      "3881": 0.2,
+      "3882": 0.2,
+      "3884": 0.2,
+      "11193": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      516,
+      193,
+      526,
+      203
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "no forageables"
+    ],
+    "uid": [
+      2100038
+    ]
+  }
+}

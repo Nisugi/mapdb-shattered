@@ -1,0 +1,97 @@
+{
+  "room": {
+    "id": 4207,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "You reach this nobby hill that is devoid of vegetation.  It appears that various travelers have camped in this place and you can see half buried trash from these previous visitors."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "4206": "southwest",
+      "4208": "north"
+    },
+    "timeto": {
+      "4206": 0.2,
+      "4208": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      395,
+      681,
+      405,
+      691
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:goblin",
+      "creature:kobold",
+      "creature:lesser orc",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "fresh cilantro",
+      "fresh lemongrass",
+      "genkew mushroom",
+      "golden apricot",
+      "golden aster",
+      "green pear",
+      "honeysuckle vine",
+      "ironfern root",
+      "leek",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "red cherries",
+      "rhubarb",
+      "rose-marrow root",
+      "shallot",
+      "slender twig",
+      "soft white mushroom",
+      "some ambrominas leaf",
+      "sprig of alyssum",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of mournbloom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of celery",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "traesharm berry",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pansy blossom",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "woad leaves",
+      "yew twig"
+    ],
+    "uid": [
+      20014
+    ]
+  }
+}

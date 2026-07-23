@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19757,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "Floral bursts rendered in vibrant threads adorn the plush runners traversing the corridor.  Flush against the walls, several slender mistwood tables hold freshly picked bouquets."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19756": "east",
+      "19758": "northwest"
+    },
+    "timeto": {
+      "19756": 0.2,
+      "19758": 0.2
+    }
+  }
+}

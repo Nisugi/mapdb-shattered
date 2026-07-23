@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 17630,
+    "title": [
+      "[Silken Mist, White Cabin]"
+    ],
+    "description": [
+      "A plush bed is resting upon a gleaming brass frame, and has a canopy of fine snow white silk above it.  All of the walls are adorned with spidersilk bunting, and the presence of several scented candles adds to the romantic setting of this room.  A small table and chair have been placed in the cabin as well."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "17629": "go door"
+    },
+    "timeto": {
+      "17629": 0.2
+    }
+  }
+}

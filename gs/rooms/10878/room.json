@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 10878,
+    "title": [
+      "[River's Rest, Sandy Path]"
+    ],
+    "description": [
+      "This quiet path approaches its end, opening onto a wide sandy beach to the north.  The bramble thicket shows no signs of thinning, seemingly running to the river's edge ahead, but the forest is slowly giving way to the sandy beach."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10866": "south",
+      "10879": "go pathway",
+      "10882": "northwest"
+    },
+    "timeto": {
+      "10866": 0.2,
+      "10879": 0.2,
+      "10882": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2687,
+      610,
+      2724,
+      649
+    ],
+    "tags": [
+      "flaming violet",
+      "handful of oats",
+      "luckbloom blossom",
+      "pepperthorn root",
+      "small violet",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wiregrass"
+    ],
+    "uid": [
+      2101101
+    ]
+  }
+}

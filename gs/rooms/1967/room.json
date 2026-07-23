@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 1967,
+    "title": [
+      "[Wizard Guild, Court]"
+    ],
+    "description": [
+      "Light dances along the sheer rock wall from torches set in roughly carved red-veined marble sconces that flank a pair of massive iron doors.  In the dark the ruddy glow coming from behind the doors is obvious.  The sharp scent of sulphur from somewhere beyond stings your nose.",
+      "A pair of massive iron doors are set in the sheer rock wall.  The sharp scent of sulphur from somewhere beyond stings your nose.  Torches in roughly carved red-veined marble sconces flank the entrance, their bright flames almost obscuring the ruddy glow showing from somewhere behind the doors."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1963": "north",
+      "1968": ";e move 'go doors'",
+      "12545": "go shop"
+    },
+    "timeto": {
+      "1963": 0.2,
+      "1968": 0.2,
+      "12545": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      1038,
+      1047,
+      1068,
+      1077
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "stalk of drakefern",
+      "wizardguild"
+    ],
+    "uid": [
+      682001
+    ]
+  }
+}

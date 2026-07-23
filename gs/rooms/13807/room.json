@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 13807,
+    "title": [
+      "[Lough Ne'halin, Fir Darig Bluff]"
+    ],
+    "description": [
+      "A misshapen boulder in the center of the clearing gives the place its name.  Wind and elements have chiseled the stone into a form that resembles a gnarled goblin.  To the west, the hillside rises, dotted with small stands of whitethorn trees.  They stand at an angle to the hillside, coaxed into a vertical stance by the light.  Homes huddle in a grove of pines back-lighted by the grey lake to the east."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13798": "south",
+      "13804": "northeast"
+    },
+    "timeto": {
+      "13798": 0.2,
+      "13804": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      564,
+      1000,
+      582,
+      1018
+    ],
+    "uid": [
+      702458
+    ]
+  }
+}

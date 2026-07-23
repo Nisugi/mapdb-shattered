@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19941,
+    "title": [
+      "[Sanctum Tower, First Floor]"
+    ],
+    "description": [
+      "Zigzagging serpent etchings coil their way down a pair of solid alabaster columns that ominously loom over the lofty room.  A vast expanse of pale sandstone squares repeats across the floor, leaving the section of the hallway completely void of any other notable ornamentation."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, out"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19940": "out",
+      "19947": "northwest",
+      "19948": "northeast"
+    },
+    "timeto": {
+      "19940": 0.2,
+      "19947": 0.2,
+      "19948": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      166,
+      416,
+      179,
+      430
+    ]
+  }
+}

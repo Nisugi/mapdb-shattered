@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20460,
+    "title": [
+      "[Caligos Isle, Black Sand Beach]"
+    ],
+    "description": [
+      "Crescent-shaped and sandwiched between two plateau headlands, this black sand beach sits slightly protected from strong winds and rough tides.  Waves are forced to merge as they enter the shallow bay and then spread outward in calm ripples normally, though high tides and extreme weather can make this a dangerous entrapment.  Several feet from the curving wall of basalt blocks jutting sharply, staked irons holding brightly burning torches run the crest of the berm."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20459": "northeast",
+      "20461": "northwest",
+      "21480": "south"
+    },
+    "timeto": {
+      "20459": 0.2,
+      "20461": 0.2,
+      "21480": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      575,
+      565,
+      587,
+      577
+    ]
+  }
+}

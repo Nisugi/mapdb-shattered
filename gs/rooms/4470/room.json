@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 4470,
+    "title": [
+      "[Zigiluk's Helms, Helms & Coifs]"
+    ],
+    "description": [
+      "The cavern widens out again as you enter the northernmost room.  An invar-banded polished steel table rests against the north wall, and a long ironwood shelf is suspended immediately above it."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "wayto": {
+      "4469": "southeast",
+      "4472": "go arch"
+    },
+    "timeto": {
+      "4469": 0.2,
+      "4472": 0.2
+    }
+  }
+}

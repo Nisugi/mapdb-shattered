@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 18722,
+    "title": [
+      "[Dark Shrine, Altar]"
+    ],
+    "description": [
+      "The low stone altar is covered with dark stains.  One corner of the altar has been broken off, and several of the hideous faces and figures carved into the stone walls have been smashed.  Large iron braziers, covered with rust and corrosion, stand at each end of the altar table.  A cracked brass gong hangs from a wooden brace along the north wall, facing an ancient tapestry which hangs directly opposite."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "18724": "west",
+      "23751": "go tapestry"
+    },
+    "timeto": {
+      "18724": 0.2,
+      "23751": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      1056,
+      249,
+      1064,
+      257
+    ],
+    "tags": [
+      "lesser vruul"
+    ],
+    "uid": [
+      94042
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24437,
+    "title": [
+      "[Stormpeak Base, Shimmer Valley]"
+    ],
+    "description": [
+      "Distant howls reverberate with an unexpected echo and break any enduring silence, reminding visitors that there are unseen dangers all around.  Footprints of all sizes riddle the ground, and scattered pieces of trash add an unsightly decor to the landscape.  Rising in elevation, the mountain ascent begins to the east, the trail visible all the way to the mountain face."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24436": "west",
+      "24438": "east",
+      "24434": "north"
+    },
+    "timeto": {
+      "24436": 0.2,
+      "24438": 0.2,
+      "24434": 0.2
+    },
+    "uid": [
+      13150011
+    ]
+  }
+}

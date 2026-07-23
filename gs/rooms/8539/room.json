@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 8539,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "Scores of small hillocks rise out of the black water in this area.  To the northwest, a trail rises out of the water and heads off over a small hill.  Further to the southeast, you notice that a similiar trail plunges deeper into the swamp."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8538": ";e move 'southeast'; waitrt?",
+      "8540": ";e move 'northwest'; waitrt?"
+    },
+    "timeto": {
+      "8538": 5.0,
+      "8540": 5.0
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      847,
+      599,
+      857,
+      609
+    ],
+    "tags": [
+      "black peppercorn",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some haphip root",
+      "some talneo root",
+      "some wingstem root",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      16006
+    ]
+  }
+}

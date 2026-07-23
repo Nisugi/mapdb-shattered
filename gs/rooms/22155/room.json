@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 22155,
+    "title": [
+      "[Kalivan's Caravans, Tent]"
+    ],
+    "description": [
+      "The interior of the tent is redolent with the musk of unwashed bodies and fire-warmed hide.  Two huge braziers of plain clay are positioned at the entrance, standing guard against the invading chill, but its shrill screams drown out the crackle of the roaring flames.  Behind a spindly modwir desk sits a perfunctory-looking halfling heavily swaddled in furs.  The logbook before him is splotched with snowmelt in places and the pages are warped by the damp, but it is mostly legible."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22154": "out",
+      "24643": ";e multifput 'inquire','order 2','order confirm';waitfor 'The wagon comes to a halt','The wagon draws to an abrupt halt','the caravan comes to a stop';UserVars.mapdb_hinterwilds_location = nil;",
+      "2487": ";e multifput 'inquire','order 1','order confirm';waitfor 'The wagon comes to a halt','The wagon draws to an abrupt halt','the caravan comes to a stop';UserVars.mapdb_hinterwilds_location = nil;"
+    },
+    "timeto": {
+      "22154": 0.2,
+      "24643": ";e UserVars.mapdb_hinterwilds_location == 'EN' ? 240 : nil;",
+      "2487": ";e UserVars.mapdb_hinterwilds_location == 'IM' ? 240 : nil;"
+    },
+    "tags": [
+      "silver-cost:2487:3000",
+      "silver-cost:24643:3000"
+    ],
+    "uid": [
+      7503002
+    ]
+  }
+}

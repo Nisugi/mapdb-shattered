@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20974,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Festively colored flowers sprout in wild profusion in a loose circle around a limestone statue of a grinning man.  Tall stalks of gladiolus and larkspur grow beside sprawling bushes of showy begonias, while sheaves of snapdragon stalks in a variety of brilliant colors battle for space.  An abandoned bottle pokes out of the flowers, partially obscured by the edge of the statue."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20973": "west",
+      "20975": "east"
+    },
+    "timeto": {
+      "20973": 0.2,
+      "20975": 0.2
+    }
+  }
+}

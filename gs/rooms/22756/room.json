@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22756,
+    "title": [
+      "[Evermore Hollow, Noble Guardian]"
+    ],
+    "description": [
+      "Transitioning from a well-trodden cobblestone pathway to a boardwalk that culminates in an elaborate iron gate, the small courtyard is part stone and part roughly hewn wood.  At its center is an ancient leafless tree strung with thousands of frosted glass bottles that sway and clink against one another, offering a counterpoint to its protesting groans as a gentle breeze moves through its limbs.  Encircling the arboreal colossus are worn circular benches connected by copper bands."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22750": "go arch",
+      "22752": "go pathway",
+      "22762": "northwest",
+      "22767": "southeast",
+      "22782": "go gate"
+    },
+    "timeto": {
+      "22750": 0.2,
+      "22752": 0.2,
+      "22762": 0.2,
+      "22767": 0.2,
+      "22782": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      663,
+      435,
+      686,
+      454
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083009
+    ]
+  }
+}

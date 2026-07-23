@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 3474,
+    "title": [
+      "[Deep Freeze, Cave of Ice]"
+    ],
+    "description": [
+      "You are dazzled by an explosion of dancing lights reflected by the occasional sunbeams venturing through the crack into this chamber of ice.  A multitude of gleaming stalactites and stalagmites makes passage through the area a grand feat.",
+      "You are dazzled by an explosion of dancing lights reflected by the occasional moonbeams venturing through the crack into this chamber of ice.  A multitude of gleaming stalactites and stalagmites makes passage through the area a grand feat."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "3464": "go crack",
+      "3475": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'south'"
+    },
+    "timeto": {
+      "3464": 0.2,
+      "3475": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      869,
+      669,
+      879,
+      679
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "creature:arctic titan",
+      "creature:cold guardian",
+      "creature:frost giant",
+      "ironfern root"
+    ],
+    "uid": [
+      4044139
+    ]
+  }
+}

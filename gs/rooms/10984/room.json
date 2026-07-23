@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 10984,
+    "title": [
+      "[Carousel Court, Roundabout Way]"
+    ],
+    "description": [
+      "A sparkling silver sign graces the southwestern entrance to Silver Park.  Brightly colored bunting spirals down the poles in a red, green, and blue braid.  An intricate wrought iron fence abuts the festive sign, continuing around the perimeter of the fields.  A few houses dot the opposite side of the road, affording them a panoramic view of the unusual landmark."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, northwest"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10971": "northeast",
+      "10973": "northwest",
+      "10985": "east"
+    },
+    "timeto": {
+      "10971": 0.2,
+      "10973": 0.2,
+      "10985": 0.2
+    },
+    "image": "ti-rr-homes-1264234799.png",
+    "image_coords": [
+      622,
+      1348,
+      642,
+      1368
+    ],
+    "tags": [
+      "cinnamon bark",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      706058
+    ]
+  }
+}

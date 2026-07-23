@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20337,
+    "title": [
+      "[Siren's Call Tavern, Entry]"
+    ],
+    "description": [
+      "In rustic display, water-darkened beams brace the ceiling, and a brass-framed lamp dangles at each joint.  A crossed pair of ancient eel spears are mounted overhead, anchored against a backdrop of fishing nets draped in shallow swathes from the beams.  Underfoot, golden oak planks, buffed and highly polished, traverse the length of the tavern and reflect the illumination of the lamps in a gilded haze."
+    ],
+    "paths": [
+      "Obvious exits: northeast, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20336": "out",
+      "20345": "northeast"
+    },
+    "timeto": {
+      "20336": 0.2,
+      "20345": 0.2
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20378,
+    "title": [
+      "[Caligos Isle, Western Slope]"
+    ],
+    "description": [
+      "Curving sharply like a hairpin, the path solidifies into a hazardous, rocky incline winding its way to higher ground, as opposed to the chaotic mass of scree below.  Scraggly weeds sprout from the dark spaces between rocks, drinking in the ample moisture from the humid air.",
+      "Mostly obscure in the dark, the path solidifes into a hazardous, rocky incline winding its way to higher ground, as opposed to the chaotic mass of scree below.  Beneath the starlight, the mica flecks that so pervade the nearby rocks glitter like a reflection of the night sky."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20272": "south",
+      "20373": "north",
+      "20379": "go wagon",
+      "20380": "go cottage",
+      "20493": "go stall"
+    },
+    "timeto": {
+      "20272": 0.2,
+      "20373": 0.2,
+      "20379": 0.2,
+      "20380": 0.2,
+      "20493": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      122,
+      535,
+      133,
+      548
+    ]
+  }
+}

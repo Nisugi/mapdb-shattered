@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 21952,
+    "title": [
+      "[Brindlestoat's, Gem Shop]"
+    ],
+    "description": [
+      "The low eaves of the shop are smoke-stained and adorned with hanging sashes in a variety of faded colors.  A few pieces of old jewelry glint sullenly from beds of threadbare black velvet near the windows, but they are of low quality and luster.  Behind the smooth wooden counter, protected from the rest of the room by an old steel grate, is a more impressive trove of baubles and trinkets in a variety of metals and jeweled hues."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21951": "out",
+      "21956": "east"
+    },
+    "timeto": {
+      "21951": 0.2,
+      "21956": 0.2
+    },
+    "tags": [
+      "gemshop"
+    ],
+    "uid": [
+      7503259
+    ]
+  }
+}

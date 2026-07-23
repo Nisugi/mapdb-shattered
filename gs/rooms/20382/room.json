@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20382,
+    "title": [
+      "[Caligos Isle, Couloir]"
+    ],
+    "description": [
+      "Hemmed in by sheer cliff walls, the couloir is quite narrow, and in conjuction with the steep gradient, passage is harrowing at best.  Unfortunately, sunlight has little reach into this gash in the mountain, casting the tight space completely in shadow.  The steady howl of rushing air from a windy vortex is punctuated by the occasional scream.",
+      "Hemmed in by sheer cliff walls, the couloir is quite narrow, and in conjuction with the steep gradient, passage is harrowing at best.  Unfortunately, the tight space is completely cast in darkness, adding unnecessary degrees of difficulty in navigation.  The only sound audible in this deep mountain gash is the steady howl of rushing air from a windy vortex, punctuated by the occasional scream."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20262": "south",
+      "20299": "go vortex",
+      "20422": "north",
+      "20425": "go opening"
+    },
+    "timeto": {
+      "20262": 0.2,
+      "20299": 0.2,
+      "20422": 0.2,
+      "20425": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      121,
+      413,
+      133,
+      427
+    ]
+  }
+}

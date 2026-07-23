@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20604,
+    "title": [
+      "[Bloodriven Village, Pewter Road]"
+    ],
+    "description": [
+      "Slipping between terraces, the narrow street is littered with uneven cobblestones and copper-banded rain barrels.  Balconies, draped with an assortment of drying clothes, crowd the air above and do little to lighten the prevailing gloom.  The cloying scent of flowers wages war with that of the pervading mildew and moss."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20603": "west",
+      "20640": "east"
+    },
+    "timeto": {
+      "20603": 0.2,
+      "20640": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1139,
+      913,
+      1169,
+      942
+    ],
+    "uid": [
+      8214531
+    ]
+  }
+}

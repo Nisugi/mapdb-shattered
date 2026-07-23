@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7371,
+    "title": [
+      "[Shadow Plain]"
+    ],
+    "description": [
+      "Low stone walls, battered smooth by blowing winds, cling to the ground.  Shattered rock from the fractures in the wall lies strewn about on the barren ground."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7350": "northeast"
+    },
+    "timeto": {
+      "7350": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1172,
+      941,
+      1182,
+      951
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "creature:night mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2160007
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 12586,
+    "title": [
+      "[Teras Isle, Grasslands]"
+    ],
+    "description": [
+      "The hills flatten into the earth and the wind whistles bitterly across the ground.  The grasses are thin here, and hang together in fitful clumps for shelter from the wind.  The very spirit of life seems to lose hope as it approaches the forlorn cliffs below.",
+      "The hills flatten into the earth and the wind whistles bitterly across the ground.  The grasses are yellow here, and hang together in fitful clumps for shelter from the wind.  The very spirit of life seems to lose hope as it approaches the forlorn cliffs below."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "12585": "west",
+      "12587": "east"
+    },
+    "timeto": {
+      "12585": 0.2,
+      "12587": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      652,
+      377,
+      662,
+      387
+    ],
+    "tags": [
+      "flathead mushroom",
+      "genkew mushroom",
+      "small daisy",
+      "small wild rose",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some wiregrass",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3009028
+    ]
+  }
+}

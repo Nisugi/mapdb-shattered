@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21825,
+    "title": [
+      "[Czeroth Labyrinth, Tunnel]"
+    ],
+    "description": [
+      "Signs of progress here stop at a large vein of vultite ore blocking any further access east.  The floor angles upward and over the vultite vein that slants through the rock.  The faintest glow of illumination and a whiff of something unpleasant can be detected coming from the area over the ore to the east."
+    ],
+    "paths": [
+      "Obvious exits: southwest, up"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21823": "southwest",
+      "21824": "up"
+    },
+    "timeto": {
+      "21823": 0.2,
+      "21824": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      617,
+      176,
+      639,
+      198
+    ],
+    "uid": [
+      13007210
+    ]
+  }
+}

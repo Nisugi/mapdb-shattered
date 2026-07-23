@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19034,
+    "title": [
+      "[Cavernhold, Store Room]"
+    ],
+    "description": [
+      "This large cavern appears to have been a mine at one time, but is now used for storage.  Wide bands of green copper ore create wavy patterns on the walls."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19020": "west"
+    },
+    "timeto": {
+      "19020": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      773,
+      998,
+      786,
+      1011
+    ]
+  }
+}

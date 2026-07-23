@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 14604,
+    "title": [
+      "[Manor House, Servants' Stairs]"
+    ],
+    "description": [
+      "Along the east wall a stairway descends to the ground floor of the house, while another stairway along the south wall leads up to the manor's attic.  Both sets of stairs look weak, and a few of the steps are actually missing."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5547": ";e move 'go #' + GameObj.room_desc.find { |obj| obj.noun == 'stairway' }.id.to_s",
+      "14607": "north",
+      "17079": ";e move 'climb #' + GameObj.room_desc.reverse.find { |obj| obj.noun == 'stairway' }.id.to_s"
+    },
+    "timeto": {
+      "5547": 0.2,
+      "14607": 0.2,
+      "17079": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      1154,
+      851,
+      1164,
+      861
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4215158
+    ]
+  }
+}

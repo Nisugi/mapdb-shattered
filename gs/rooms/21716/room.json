@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21716,
+    "title": [
+      "[Kraken's Fall, South Arm Road]"
+    ],
+    "description": [
+      "Cobblestones abruptly end as the road comes to its end as the finger of land slips always on the north, east, and south.  A tall bamboo torch, flickering in the breeze, are planted along an oak railing that prevents visitors from a drop onto the ragged rocks below.  A sturdy oak catwalk bridges the gap between a small island-bound lighthouse and an interrupted section of the railing, while a small crenellated structure flanked by large wrought iron cannons faces the open sea."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21584": "west",
+      "21717": "go structure",
+      "21718": "go catwalk"
+    },
+    "timeto": {
+      "21584": 0.2,
+      "21717": 0.2,
+      "21718": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      735,
+      374,
+      750,
+      386
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118226
+    ]
+  }
+}

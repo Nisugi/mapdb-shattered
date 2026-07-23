@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 10674,
+    "title": [
+      "[Glaise Cnoc, Mausoleum]"
+    ],
+    "description": [
+      "Barely visible in the dim light, a long granite table supports a sealed limestone sarcophagus.  No ornamentations decorate the room or the sarcophagus.  The air inside the mausoleum is cool and musty."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "5843": "out"
+    },
+    "timeto": {
+      "5843": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      661,
+      603,
+      673,
+      615
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14008070
+    ]
+  }
+}

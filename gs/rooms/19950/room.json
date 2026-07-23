@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19950,
+    "title": [
+      "[Sanctum Tower, First Floor]"
+    ],
+    "description": [
+      "Drastically unfurling from the narrow halls, the arc-shaped room expands into a sizeable foyer.  Iron-caged lanterns, each alight with a sickly green radiance, are hung strategically in the outer most corners of the area.  A pair of wall-mounted alabaster serpent heads with glinting bronzed fangs leap out from either side of a polished acacia archway."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest, up"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19949": "southwest",
+      "19951": "go archway",
+      "19952": "up",
+      "19954": "southeast"
+    },
+    "timeto": {
+      "19949": 0.2,
+      "19951": 0.2,
+      "19952": 0.2,
+      "19954": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      164,
+      152,
+      179,
+      164
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21166,
+    "title": [
+      "[Reim Castle, East Wing]"
+    ],
+    "description": [
+      "On either side of an iron-bound door are wide, gold-trimmed banners cut from heavy silk and bearing the emblem of Reim.  The ceiling rises at a steep pitch from each wall, creating a center point for a massive ethereal chandelier suspended overhead.  The carpet covering the floor is bright crimson edged with elaborate gold stitchwork that continues throughout the wing."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21165": "go door",
+      "21172": "east"
+    },
+    "timeto": {
+      "21165": 0.2,
+      "21172": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      340,
+      339,
+      352,
+      354
+    ]
+  }
+}

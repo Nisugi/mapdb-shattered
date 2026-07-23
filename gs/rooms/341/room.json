@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 341,
+    "title": [
+      "[East Row, Holly Road]"
+    ],
+    "description": [
+      "A massive monir tree to the southwest blocks any major construction of large shops, though some smaller ones managed to squeeze in.  The intersection is haphazardly lined with holly bushes, whose rich green leaves lack fruit and flower adornment."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "340": "south",
+      "342": "north",
+      "358": "east"
+    },
+    "timeto": {
+      "340": 0.2,
+      "342": 0.2,
+      "358": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1344,
+      118,
+      1354,
+      128
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731021
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11935,
+    "title": [
+      "[Old Ta'Faendryl, East Woods]"
+    ],
+    "description": [
+      "Tiny mushrooms show as a lighter splotch against the darkened roots of the trees.  The smell of decaying leaves and moist earth wafts in on a vagrant breeze slinking out from the depths of the wooded shadows surrounding the path.",
+      "Pale blades of grass struggle to find light beneath the leafy canopy spreading over the path.  The smell of decaying leaves and moist earth wafts in on a vagrant breeze slinking out from the depths of the wooded shadows surrounding the path."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "1769": "west",
+      "11908": "northwest",
+      "11919": "northeast"
+    },
+    "timeto": {
+      "1769": 0.2,
+      "11908": 0.2,
+      "11919": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1373,
+      567,
+      1383,
+      577
+    ],
+    "uid": [
+      17002220
+    ]
+  }
+}

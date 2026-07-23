@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 14643,
+    "title": [
+      "[Wehnimer's Museum, History Wing]"
+    ],
+    "description": [
+      "This is the wing housing the Historical Society of Elanthia and its artifacts.  A tall partition blocks off the area where an upcoming exhibit ins in the process of being installed.  Centered in this massive anteroom is a low onyx pedestal, upon which sits the Society's newest acquisition.  Next to an ornately-carved archway, there is a discolored area on the wall where a large sign or portrait was removed.",
+      "This is the wing housing the Historical Society of Elanthia and its artifacts.  A tall partition blocks off the area where an upcoming exhibit ins in the process of being installed.  Centered in this massive anteroom is a low onyx pedestal, upon which sits the Society's newest acquisition.  Next to an ornately carved archway, there is a discolored area on the wall where a large sign or portrait was removed."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14448": "east",
+      "14644": "go archway"
+    },
+    "timeto": {
+      "14448": 0.2,
+      "14644": 0.2
+    },
+    "uid": [
+      28005
+    ]
+  }
+}

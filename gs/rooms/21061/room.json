@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21061,
+    "title": [
+      "[Reim Settlement, Chain]"
+    ],
+    "description": [
+      "Massive chains stretch up into the sky at a steep angle, and disappear from sight in some thick, slowly moving clouds.  A bird trills loudly as it darts through the middle of one of the links before diving straight down towards the ground far below.  The air feels thin as the chains subtly sway like a pendulum before coming to a halt."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21062": "climb chains"
+    },
+    "timeto": {
+      "21062": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      702,
+      967,
+      716,
+      982
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 16694,
+    "title": [
+      "[Underground Tunnel]"
+    ],
+    "description": [
+      "The tunnel here is reinforced with heavy wooden boards that seem to be crawling with all sorts of vermin.  A foul-smelling pile of blankets and rags in the corner and a lingering scent of something unwashed gives the impression that someone may have been using the niche as a hideout."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16675": "west"
+    },
+    "timeto": {
+      "16675": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      297,
+      968,
+      332,
+      1001
+    ],
+    "uid": [
+      261054
+    ]
+  }
+}

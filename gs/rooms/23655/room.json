@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23655,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Basket fungus branches into massive round and oval balls, giant sculptures handcrafted by nature.  Tinting the bone white frames with delicate hues, pastel orbs of light weave in and out of the geometrical latticework.  Whisper-thin mycelium threads split into countless forks as they spread across the moisture-laden path, redolent of pulled cotton."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "23653": "north",
+      "23657": "south"
+    },
+    "timeto": {
+      "23653": 0.2,
+      "23657": 0.2
+    },
+    "uid": [
+      8086325
+    ]
+  }
+}

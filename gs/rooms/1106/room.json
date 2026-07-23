@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 1106,
+    "title": [
+      "[Dead Plateau, Cliff Side]"
+    ],
+    "description": [
+      "Above, the trail reaches the cliff's summit, while below it continues downward in a switchback to the low mountain range.  The cliff sides are hard and unyielding, as if this tower of rock had been thrust upward from the earth by some gigantic hand.  Sweat from the journey's exertion evaporates quickly in the dry conditions, making the climb more bearable in that respect, but the arid conditions counter this benefit by producing parched throats and rapid dehydration.  Nothing stirs along the trail."
+    ],
+    "paths": [
+      "Obvious paths: northeast, up"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1105": "up",
+      "1107": "northeast"
+    },
+    "timeto": {
+      "1105": 0.2,
+      "1107": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1091,
+      929,
+      1101,
+      939
+    ],
+    "tags": [
+      "blueberries",
+      "broken twig",
+      "cactacae spine",
+      "cactus flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "elderberries",
+      "handful of currants",
+      "Imaera's Lace",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "wild grapes",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13001004
+    ]
+  }
+}

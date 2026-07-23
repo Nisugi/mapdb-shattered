@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 23478,
+    "title": [
+      "[Sorcerer Guild, Cauldron Room]"
+    ],
+    "description": [
+      "Dominating this small chamber is an enormous blackened iron cauldron, occupying nearly half the space available.  Glowing red coals radiate oppressive heat from the pit situated below the cauldron.  A dark sepia-hued curtain has been draped across the large hole leading back into the main cavern."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23473": "out"
+    },
+    "timeto": {
+      "23473": 0.2
+    },
+    "tags": [
+      "sorcerer alchemy training cauldron"
+    ],
+    "uid": [
+      668201
+    ]
+  }
+}

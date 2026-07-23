@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22703,
+    "title": [
+      "[Rogue Guild, Sewers]"
+    ],
+    "description": [
+      "Several narrow tunnels, each lined with concrete storm basins, branch off from the main passage in multiple directions.  Curtains of water fall with audible splashes into the various basins, the sound of their draining creating a roar that echoes through the area.  Descended at a sharp dip, a grated and brick-lined tunnel leads towards a well-illuminated nexus on a lower level."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22699": "north",
+      "22704": "go tunnel",
+      "22705": "west",
+      "22708": "northeast"
+    },
+    "timeto": {
+      "22699": 0.2,
+      "22704": 0.2,
+      "22705": 0.2,
+      "22708": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      601,
+      603,
+      618,
+      618
+    ],
+    "tags": [
+      "rogue guild administrator",
+      "rogue guild dirt"
+    ],
+    "uid": [
+      265014
+    ]
+  }
+}

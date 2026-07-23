@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 3669,
+    "title": [
+      "[Gardenia Lane]"
+    ],
+    "description": [
+      "A pair of tall, beribboned stone columns flanks the entrance to the Four Winds National Bank.  The three-story building dwarfs the surrounding shops and remains the largest in the city proper.  Tiled in a rustic red shingle, the roof of the bank appears to be a cool silvery purple hue as the moonlight reflects off its surface.  A pair of armor-clad elven warriors guard the entrance, their gaze never wavering as they protect the city's treasure.",
+      "A pair of tall, beribboned stone columns flanks the entrance to the Mist Harbor National Bank.  The three-story building dwarfs the surrounding shops and remains the largest in the city proper.  Tiled in a rustic red shingle, the roof of the bank appears to be a cool silvery purple hue as the moonlight reflects off its surface.  A pair of armor-clad elven warriors guard the entrance, their gaze never wavering as they protect the city's treasure.",
+      "A pair of tall, beribboned stone columns flanks the entrance to the Four Winds National Bank.  The three-story building dwarfs the surrounding shops and remains the largest in the city proper.  Tiled in a rustic red shingle, the roof of the bank appears to be on fire, as sun glints off its surface.  A pair of armor-clad elven warriors guard the entrance, their gaze never wavering as they protect the city's treasure."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "3668": "west",
+      "3670": "go bank",
+      "3673": "east"
+    },
+    "timeto": {
+      "3668": 0.2,
+      "3670": 0.2,
+      "3673": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2910,
+      1320,
+      2951,
+      1361
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      3201030
+    ]
+  }
+}

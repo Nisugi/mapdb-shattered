@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21089,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Off the cobblestone lane, a meandering path cuts through a group of houses to a modest, grey stone chapel.  Winged gargoyles perched on the roof stare down at a scrubby cemetary in the rear surrounded by overgrown hedges.  The doors to the chapel are open wide, offering a glimpse of an overturned altar inside."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21087": "south"
+    },
+    "timeto": {
+      "21087": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      802,
+      802,
+      817,
+      815
+    ]
+  }
+}

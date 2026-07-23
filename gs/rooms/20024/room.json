@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20024,
+    "title": [
+      "[Aeia's Aromas]"
+    ],
+    "description": [
+      "The curving wagon walls have been painted a pale sage green, while overhead, dozens of tiny pastel candles flicker on a shelf along the soffit.  Next to the entrance, a quaint hand-written sign hangs over a small round table, and a stone wishing well stands in the center upon a daisy-shaped rug.  A knotted tree branch arches over the steps leading to the back garden."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20021": "out",
+      "20025": "go steps"
+    },
+    "timeto": {
+      "20021": 0.2,
+      "20025": 0.2
+    }
+  }
+}

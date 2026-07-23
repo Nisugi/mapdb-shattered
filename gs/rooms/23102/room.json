@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23102,
+    "title": [
+      "[The Witching Flower]"
+    ],
+    "description": [
+      "Thick, rope-like vines climb the walls of the cabin, obscuring them from view.  Large crystal vases full of flowers are gripped tight by the vegetation, covering the greenery with their colorful blossoms.  Dark green, leafy creepers cover the floor, almost engulfing a worn ivory carpet.  Pale beams of moonlight trickle through the verdant tangle growing over several opaque skylights.",
+      "Thick, rope-like vines climb the walls of the cabin, obscuring them from view.  Large crystal vases full of flowers are gripped tight by the vegetation, covering the greenery with their colorful blossoms.  Dark green, leafy creepers cover the floor, almost engulfing a worn ivory carpet.  Thin beams of sunlight trickle through the verdant tangle growing over several opaque skylights."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22798": "out",
+      "23103": "north"
+    },
+    "timeto": {
+      "22798": 0.2,
+      "23103": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084441
+    ]
+  }
+}

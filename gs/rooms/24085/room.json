@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 24085,
+    "title": [
+      "[Garden of Order, Fountain]"
+    ],
+    "description": [
+      "Crushed seashells scatter across the circular court before trailing away to various places in the garden, their pathways lined with frosted lanterns and bright white pebbles.   Constructed of white birch, an ornate pergola occupies the center and is encircled by a ring of gently burbling water, it's source unknown.  Wisteria vines fashioned of enameled copper trail across the structure and twine with faenor-leafed rose vines, beneath which an alluring copper statue stands."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, west, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24080": "northwest",
+      "24081": "northeast",
+      "24082": "southeast",
+      "24083": "southwest",
+      "24084": "west"
+    },
+    "timeto": {
+      "24080": 0.2,
+      "24081": 0.2,
+      "24082": 0.2,
+      "24083": 0.2,
+      "24084": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1079,
+      899,
+      1105,
+      927
+    ],
+    "tags": [
+      "supernode"
+    ],
+    "uid": [
+      7110233
+    ]
+  }
+}

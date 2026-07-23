@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 8705,
+    "title": [
+      "[Cothinar Gardens, Circle Bower]"
+    ],
+    "description": [
+      "Splashes of colorful blue and yellow blossoms cover the vine-covered white latticework bower that forms a circular fence along the inside of the lane.  A bed of roses and white lilies forms a border around the lawns of the cottages that line the road."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8704": "southeast",
+      "8706": "west"
+    },
+    "timeto": {
+      "8704": 0.2,
+      "8706": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      968,
+      492,
+      986,
+      510
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "small daisy",
+      "soft white mushroom",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some haphip root",
+      "some sovyn clove"
+    ],
+    "uid": [
+      701111
+    ]
+  }
+}

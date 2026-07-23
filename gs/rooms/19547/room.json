@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 19547,
+    "title": [
+      "[Empath Guild, Nexus]"
+    ],
+    "description": [
+      "Finished in crisp white monir paneling trimmed with mistwood, the walls of this chamber are set with a series of open doorways.  Miniature trees and petite flowering shrubs fill large red clay pots that are spaced evenly around the room.  Tall candles in golden sconces illuminate the area, casting long shifting shadows on the numerous plants below."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "17734": "go arch",
+      "19552": "northwest",
+      "19610": "west",
+      "19611": "southwest",
+      "19635": "south",
+      "19636": "southeast",
+      "19637": "east",
+      "19638": "northeast",
+      "19639": "north"
+    },
+    "timeto": {
+      "17734": 0.2,
+      "19552": 0.2,
+      "19610": 0.2,
+      "19611": 0.2,
+      "19635": 0.2,
+      "19636": 0.2,
+      "19637": 0.2,
+      "19638": 0.2,
+      "19639": 0.2
+    },
+    "image": "wl-empath_guild-1305919234.png",
+    "image_coords": [
+      150,
+      414,
+      188,
+      452
+    ]
+  }
+}

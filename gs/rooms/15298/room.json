@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 15298,
+    "title": [
+      "[River's Rest Hall, Courtyard]"
+    ],
+    "description": [
+      "A magnificent stone fountain dominates this small courtyard.  Marble planters display brilliantly colored flowering plants, and a few fruit trees provide cover.  Wooden benches carved to resemble whimsical crabs, fish, sharks and other marine animals surround the fountain.",
+      "A magnificent stone fountain dominates this small courtyard.  Marble planters display brilliantly colored flowering plants, and a few fruit trees provide shade.  Wooden benches carved to resemble whimsical crabs, fish, sharks and other marine animals surround the fountain."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "16231": "go old door",
+      "16233": "go weathered door"
+    },
+    "timeto": {
+      "16231": 0.2,
+      "16233": 0.2
+    },
+    "uid": [
+      854010
+    ]
+  }
+}

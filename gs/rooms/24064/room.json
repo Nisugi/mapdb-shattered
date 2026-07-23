@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24064,
+    "title": [
+      "[Garden of the Spirit, Tree]"
+    ],
+    "description": [
+      "Verdant green moss forms an organic carpet along the northeastern edge of the pathway, the fuzzy blend terminating at a granite ring of smooth stones that create a border to small pools that house koi fish and lily pads.  Rising from the standing water, and seeming to glow in the moonlight, a towering and ancient haon tree stretches its limbs towards the sky."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24063": "south",
+      "24065": "west",
+      "24067": "southwest"
+    },
+    "timeto": {
+      "24063": 0.2,
+      "24065": 0.2,
+      "24067": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      837,
+      497,
+      863,
+      523
+    ],
+    "uid": [
+      7110212
+    ]
+  }
+}

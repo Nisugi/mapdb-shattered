@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 14035,
+    "title": [
+      "[Castle Varunar, Inner Gate]"
+    ],
+    "description": [
+      "To the west a massive gate stands open.  The gate is a full four feet thick and fashioned from iron-banded fel wood.  Four hardwood locking bars lean against the wall, their tops forming a stable platform for a sparrow nest.  Oddly, no signs of forced entry are in evidence.  Just inside the gate you see a stone ramp leading up towards the inner walls."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14034": "south",
+      "14036": "west",
+      "14038": "north"
+    },
+    "timeto": {
+      "14034": 0.2,
+      "14036": 0.2,
+      "14038": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      845,
+      257,
+      855,
+      267
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:phantasma",
+      "creature:roa'ter",
+      "creature:rotting corpse",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750012
+    ]
+  }
+}

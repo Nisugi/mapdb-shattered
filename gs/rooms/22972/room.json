@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22972,
+    "title": [
+      "[Gleyminn Anni River, Cavern]"
+    ],
+    "description": [
+      "The cavern ceiling dips quite low, the icicle-like stalactites overhead almost skimming the surface of the river in some sections.  The air seems stale with no discernable breeze from any direction.  Spiders skitter to and fro on the rocky walls, their intricate webs glistening in the lackluster glow from the scattered lanterns."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest"
+    ],
+    "wayto": {
+      "22971": ";e dothistimeout 'push north',5,/you push|you can't push/i;waitrt?",
+      "22973": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "22975": ";e dothistimeout 'push east',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22971": 2.2,
+      "22973": 0.2,
+      "22975": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1136,
+      839,
+      1158,
+      860
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083403
+    ]
+  }
+}

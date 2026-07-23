@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24268,
+    "title": [
+      "[Crystalline Depths, Bridge]"
+    ],
+    "description": [
+      "Far below the length of the bridge, chitinous bodies crawl with inhuman grace over waxy cells, the uncapped ones holding pools of amber jelly in which kiramon larvae squirm and twitch.  Illumination from the gigantic spar of crystal near the center of the grotto melds with the pulsating light of smaller crystals, washing the bridge in harsh hues.  Noxious vapors surge up from thermal vents in stifling waves, hot enough to make the air warp and shimmer."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24269": "northwest",
+      "24267": "southeast"
+    },
+    "timeto": {
+      "24269": 0.2,
+      "24267": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      198,
+      627,
+      229,
+      656
+    ],
+    "uid": [
+      13041316
+    ]
+  }
+}

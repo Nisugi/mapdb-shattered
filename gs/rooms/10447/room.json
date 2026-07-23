@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 10447,
+    "title": [
+      "[Guardian Keep, Grassy Sward]"
+    ],
+    "description": [
+      "The tall vine-covered outer wall dominates the eastern section of this area and curves around to the south.  The trampled grass near the edges of the wall shows evidence of the frequent patrols of militia that protect this grassy sward.  Only a few tents have been set up in this area, the occasional shopper can be seen wandering in from both the west and north.",
+      "In the dark, the outer walls to the east and south appear as large black obstacles.  The trampled grass near the edges of the wall shows evidence of the frequent patrols of militia that protect this grassy sward.  Only a few tents have been set up in this area, the occasional shopper can be seen wandering in from both the west and north."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "wayto": {
+      "10446": "north",
+      "10448": "west",
+      "13641": "go pavilion",
+      "13643": "go brocade tent",
+      "13644": "go silk tent",
+      "18066": "go shop"
+    },
+    "timeto": {
+      "10446": 0.2,
+      "10448": 0.2,
+      "13641": 0.2,
+      "13643": 0.2,
+      "13644": 0.2,
+      "18066": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "luckbloom blossom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom",
+      "wild strawberry"
+    ]
+  }
+}

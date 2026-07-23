@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 1302,
+    "title": [
+      "[Zeltoph Switchbacks]"
+    ],
+    "description": [
+      "On a trailbed built from crushed rock and bone-aching labor, the caravan trail climbs the base of Zeltoph Mountain from northeast to southwest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1301": "northeast",
+      "1303": "southwest"
+    },
+    "timeto": {
+      "1301": 0.2,
+      "1303": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      337,
+      287,
+      347,
+      297
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some alder bark",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      2131001
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20462,
+    "title": [
+      "[Caligos Isle, Beach Scarp]"
+    ],
+    "description": [
+      "Here at the high water line of the berm crest, generally safe from any waves except the rogues pushed inward during severe storms, a line of torch-holds set with flaming torches mark off safety from danger.  Lighter, dry dark grey sand meets the edge of wet black sand just beyond here, indicating the height of the current tide."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20461": "southeast",
+      "20463": "west"
+    },
+    "timeto": {
+      "20461": 0.2,
+      "20463": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      514,
+      506,
+      528,
+      518
+    ]
+  }
+}

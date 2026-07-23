@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21730,
+    "title": [
+      "[Rocky Shoals, Pier Five]"
+    ],
+    "description": [
+      "The remnants of small campfires dot the cool, moist sand shadowed and shaded by the pier directly overhead.  Thin beams of golden sunlight dance across the pebbled soil, filtering through cracks in the boards above.  Massive weathered oak pilings support the walkway overhead and provide cover for hunters attempting to ambush unsuspecting prey."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21721": "west",
+      "21744": "southeast"
+    },
+    "timeto": {
+      "21721": 0.2,
+      "21744": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      770,
+      703,
+      780,
+      712
+    ],
+    "uid": [
+      7127005
+    ]
+  }
+}

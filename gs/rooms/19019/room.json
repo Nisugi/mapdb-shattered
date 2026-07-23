@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19019,
+    "title": [
+      "[Cavernhold, Dark Intersection]"
+    ],
+    "description": [
+      "This intersection of three passages is quite dark.  One small patch of the strange glowing fungus grows on the ceiling in the center of the room."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17103": "southwest",
+      "19018": "northeast",
+      "19020": "southeast"
+    },
+    "timeto": {
+      "17103": 0.2,
+      "19018": 0.2,
+      "19020": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      709,
+      966,
+      720,
+      978
+    ]
+  }
+}

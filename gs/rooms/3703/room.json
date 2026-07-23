@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3703,
+    "title": [
+      "[Darkstone, A Dark Tunnel]"
+    ],
+    "description": [
+      "Scattered debris covers the floor and you find yourself laboring to keep a steady foothold.  A draft of fetid air rolls in from some unseen direction."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3702": "west",
+      "3717": "east"
+    },
+    "timeto": {
+      "3702": 0.2,
+      "3717": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      569,
+      1214,
+      579,
+      1224
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:massive troll king",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      388006
+    ]
+  }
+}

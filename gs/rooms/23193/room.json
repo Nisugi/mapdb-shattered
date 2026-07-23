@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23193,
+    "title": [
+      "[East Docks, Walkway]"
+    ],
+    "description": [
+      "Thick planks of oak create a walkway that parallels the ocean.  Floating tigerwood docks are secured to the east along the shoreline.  Wandering off to the west, a narrow trail disappears into the forest.  Laughter flows out of an iron and mahogany building built across the path, away from the water.  A small stone shop is tucked between a pair of spindly trees with warped bark that has been damaged by the sea air."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Elven Nations Port",
+    "wayto": {
+      "23183": "east",
+      "23187": "go building",
+      "23194": "north",
+      "23235": "go trail"
+    },
+    "timeto": {
+      "23183": 0.2,
+      "23187": 0.2,
+      "23194": 0.2,
+      "23235": 0.2
+    },
+    "image": "en-ta_vaalor_port-1662946910.png",
+    "image_coords": [
+      767,
+      333,
+      785,
+      350
+    ],
+    "uid": [
+      7136090
+    ]
+  }
+}

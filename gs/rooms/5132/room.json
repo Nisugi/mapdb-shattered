@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 5132,
+    "title": [
+      "[Vornavian Coast, Caverns]"
+    ],
+    "description": [
+      "The floor slopes up to the northeast and down to the south here.  Stone replaces the sand at the bottom of the cavern.  The floor has been carved and smoothed with tools, but shows many cracks and crevices which could catch the boot of an unwary traveler."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5130": "south",
+      "5133": "northeast"
+    },
+    "timeto": {
+      "5130": 0.2,
+      "5133": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      212,
+      843,
+      222,
+      853
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red vornalite mushroom",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4202164
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18950,
+    "title": [
+      "[Shifting Sands]"
+    ],
+    "description": [
+      "Tightly woven goat-hair blocks all light from outside, leaving the room to be lit by one oil lantern hanging from the central tent pole.  The cloying scent of burning oil is punctuated by the sharp smell of burnt hair and wet camels.  Several tall, palm frond baskets, a low leather-sided trunk, and some saddle bags are arranged throughout the tent.  Opposite the tan flap that is the exit of the tent is a black curtain leading deeper inside."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "250": "go flap",
+      "18951": "go curtain"
+    },
+    "timeto": {
+      "250": 0.2,
+      "18951": 0.2
+    }
+  }
+}

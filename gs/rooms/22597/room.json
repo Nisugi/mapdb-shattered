@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22597,
+    "title": [
+      "[Ketain's Catwalk]"
+    ],
+    "description": [
+      "Polished teak has been intentionally scuffed to reduce the hazards of the perpetually drenched catwalk.  A dark fel and stone shop sits kitty-corner from a slate and haon building, both on sturdy ironwood supports sunk deep into the waters below, and a wide ramp leads away from the catwalk and docking structure.  A string of several bright blue sea slugs carved of coral wind their way along the teak railing, with a giant pink pearl sea star inlaid prominently in the center of the catwalk."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10843": "go wide ramp",
+      "22598": "go shop",
+      "22599": "go building",
+      "22600": "south"
+    },
+    "timeto": {
+      "10843": 0.2,
+      "22598": 0.2,
+      "22599": 0.2,
+      "22600": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1695,
+      1169,
+      1718,
+      1191
+    ],
+    "tags": [
+      "handler"
+    ],
+    "uid": [
+      7125101
+    ]
+  }
+}

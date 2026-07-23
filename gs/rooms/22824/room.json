@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22824,
+    "title": [
+      "[Vigil's End, Legion Lane]"
+    ],
+    "description": [
+      "Weatherbeaten fences section off pastures in the sage green fields, patchy with amorphous pockets of sanguine flowers slicked wet by dew.  A decaying, beaded pony harness hangs from a hitching post adjacent to the double doors leading into a dark red stable with low windows.  White beams cross the gapped facade, the paint chipped enough to reveal the natural wood grain.  Finely ground gravel, bursting with prickly weeds, lays a path to the small stone lodge set back from the road."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22823": "west",
+      "22825": "east"
+    },
+    "timeto": {
+      "22823": 0.2,
+      "22825": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1320,
+      333,
+      1345,
+      355
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083096
+    ]
+  }
+}

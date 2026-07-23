@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 1321,
+    "title": [
+      "[Plateau, Flynth River]"
+    ],
+    "description": [
+      "To the southwest, gravel lines the banks of the Flynth River where the trail crosses it.  A natural ford has been built up over time, widening the river, but making it shallow enough not to cause undue hardship for the caravans."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1320": "northeast",
+      "1322": "go ford"
+    },
+    "timeto": {
+      "1320": 0.2,
+      "1322": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      80,
+      688,
+      90,
+      698
+    ],
+    "tags": [
+      "acantha leaf",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:urgh",
+      "ephlox moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "realm-boundary",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "talneo root",
+      "white hook mushroom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      2131024
+    ]
+  }
+}

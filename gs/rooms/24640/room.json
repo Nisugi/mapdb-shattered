@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24640,
+    "title": [
+      "[Seethe Naedal, Rocky Trail]"
+    ],
+    "description": [
+      "Moving up away from the main trail, the path meanders back and forth between stony outcrops and large boulders.  The foliage begins to thin out, the ground covered with rocks and dirt layered with fallen needles from the sparce stands of fir trees.  Several piles of debris gather at the bottom of the eroding mountainside."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24641": "northwest",
+      "24639": "south"
+    },
+    "timeto": {
+      "24641": 0.2,
+      "24639": 0.2
+    },
+    "uid": [
+      13205002
+    ]
+  }
+}

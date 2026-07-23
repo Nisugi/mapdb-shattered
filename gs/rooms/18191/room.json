@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18191,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "As the pathway curves inward, you notice the sunflowers have grown tall as giantmen in the warm brilliant light of the sun.  Adding to the majestic scene, four brightly colored dragonflies hover just above the flowers, surveying their domain."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "wayto": {
+      "18190": "southwest",
+      "18192": "north"
+    },
+    "timeto": {
+      "18190": 0.2,
+      "18192": 0.2
+    },
+    "uid": [
+      312022
+    ]
+  }
+}

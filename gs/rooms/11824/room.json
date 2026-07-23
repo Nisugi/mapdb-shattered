@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11824,
+    "title": [
+      "[Old Ta'Faendryl, West]"
+    ],
+    "description": [
+      "The ground here is uneven, liberally littered with stones and blocks that have fallen from the surrounding building walls.  Flaked off bits and pieces of granite have been ground into the dirt by the long term pressure of passing hooves, feet and paws."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11823": "southeast",
+      "11825": "west",
+      "11834": "northeast"
+    },
+    "timeto": {
+      "11823": 0.2,
+      "11825": 0.2,
+      "11834": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      599,
+      866,
+      609,
+      876
+    ],
+    "uid": [
+      17004012
+    ]
+  }
+}

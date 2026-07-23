@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 13087,
+    "title": [
+      "[Forest, Snow Sprite Path]"
+    ],
+    "description": [
+      "A sculpture of a winged sprite, carved of pure glaes crystal that almost appears to be ice, stands atop a pillar at the end of the low stone wall that runs along the path to the northeast.  The air is filled with the scent of pine and burning wood from the fireplaces of the small homes scattered through the forest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "13085": "northeast",
+      "13088": "southeast",
+      "13089": "northwest"
+    },
+    "timeto": {
+      "13085": 0.2,
+      "13088": 0.2,
+      "13089": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      91,
+      1227,
+      111,
+      1247
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "meta:forage-sensed:night:2022-09",
+      "moonflowers",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      704164
+    ]
+  }
+}

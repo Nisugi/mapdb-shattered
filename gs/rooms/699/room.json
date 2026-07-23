@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 699,
+    "title": [
+      "[Ta'Illistim, Sylvar Wey]"
+    ],
+    "description": [
+      "At the eastern end of the wey, a round stone belltower is visible, its low sides covered with pale pink climbing roses.  Several cottages sit well back from the wey, their uniformly blue tiled roofs lending to the colorful serenity in this part of the city.  Several of the cottages' windows shine bright light into the darkness.",
+      "At the eastern end of the wey, a round stone belltower is visible, its low sides covered with pale pink climbing roses.  Several cottages sit well back from the wey, their uniformly blue tiled roofs lending to the colorful serenity in this part of the city."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "698": "south",
+      "700": "east"
+    },
+    "timeto": {
+      "698": 0.2,
+      "700": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1113,
+      298,
+      1137,
+      318
+    ],
+    "uid": [
+      13100059
+    ]
+  }
+}

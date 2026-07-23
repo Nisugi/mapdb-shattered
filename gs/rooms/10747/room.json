@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 10747,
+    "title": [
+      "[Plains of Bone, Mound Top]"
+    ],
+    "description": [
+      "Crowning the mound is the rubble of what once was a tower.  Now the black stone lies broken, with only the entrance and lowest portion of the tower still standing.  A doorway darker than the night leads into the tower.",
+      "Crowning the mound is the rubble of what once was a tower.  Now the black stone lies broken, with only the entrance and lowest portion of the tower still standing.  A dark doorway leads into the tower."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10746": "southwest",
+      "10748": "go doorway"
+    },
+    "timeto": {
+      "10746": 0.2,
+      "10748": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      539,
+      204,
+      550,
+      213
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011041
+    ]
+  }
+}

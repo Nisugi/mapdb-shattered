@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 4773,
+    "title": [
+      "[Outpost, Overgrown Trail]"
+    ],
+    "description": [
+      "A small clearing opens at the mouth of the overgrown trail, revealing a ramshackle hut squatting in its midst.  The dome-shaped structure, formed from stout birch trunks hammered into the hard earth and then bent upward to form a rounded roof, has been paneled with thick sheets of pliable wood to form exterior walls.  Although badly damaged and pocked with gaping holes, the hut appears stable.  An arched doorway leads within."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4772": "southwest",
+      "4774": "go doorway",
+      "10806": "north"
+    },
+    "timeto": {
+      "4772": 0.2,
+      "4774": 0.2,
+      "10806": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      941,
+      1337,
+      949,
+      1345
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "luckbloom blossom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some bolmara lichen",
+      "some tree bark",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13031046
+    ]
+  }
+}

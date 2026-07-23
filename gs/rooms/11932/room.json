@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 11932,
+    "title": [
+      "[Old Ta'Faendryl, East Woods]"
+    ],
+    "description": [
+      "A dense growth of high thorny bushes chokes even the roots of the sturdy young oak trees struggling to grow in this spot.  Travel in any direction except back up the trail to the northeast would be difficult and not likely worth the effort."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11931": "northeast"
+    },
+    "timeto": {
+      "11931": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1214,
+      655,
+      1224,
+      665
+    ],
+    "uid": [
+      17002216
+    ]
+  }
+}

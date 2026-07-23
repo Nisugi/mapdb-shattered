@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11833,
+    "title": [
+      "[Old Ta'Faendryl, West]"
+    ],
+    "description": [
+      "The road runs from east to west, coming to an end at a wide area of land that opens to the east.  Thick blades of grass, bristling at the tips with clinging seed heads, poke through the web of cracks and crevices that splinter the path."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11832": "west",
+      "11834": "east"
+    },
+    "timeto": {
+      "11832": 0.2,
+      "11834": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      595,
+      838,
+      605,
+      848
+    ],
+    "uid": [
+      17004016
+    ]
+  }
+}

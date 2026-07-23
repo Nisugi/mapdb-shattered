@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 1845,
+    "title": [
+      "[Ghorsa Isle, Plaza Southeast]"
+    ],
+    "description": [
+      "Stone benches flank a white marble fountain, and the pleasant burblings nearly drown out the sounds of the city.  A stand of modwir trees is home to a flock of pigeons, cooing softly to one another.  On the far eastern shore of the river, you see the bustling commercial center of Kharam-Dzu."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1840": "north",
+      "1841": "northwest",
+      "1843": "west"
+    },
+    "timeto": {
+      "1840": 0.2,
+      "1841": 0.2,
+      "1843": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      770,
+      746,
+      806,
+      782
+    ],
+    "tags": [
+      "ayana berry"
+    ],
+    "uid": [
+      3001005
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24641,
+    "title": [
+      "[Seethe Naedal, Rocky Trail]"
+    ],
+    "description": [
+      "Climbing up higher, the trail winds its way up the mountainous terrain.  The pine and fir trees scattered about the rocky pass sway slightly as the wind picks up noticeably, chilling the air.  Piles of stone and dirt are scattered about bits of rock and boulders that line the narrow path.   Here and there, bits of sparce greenery try to etch out a place in the harsh environment."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24640": "southeast",
+      "24642": "north"
+    },
+    "timeto": {
+      "24640": 0.2,
+      "24642": 0.2
+    },
+    "uid": [
+      13205003
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 515,
+    "title": [
+      "[Coastal Cliffs, Wrecked Village]"
+    ],
+    "description": [
+      "A few rotting boards propped against the one remaining rock wall of a pitiful stone hovel appear to have been a boat of some kind.  Broken bits of several rusted tools lay scattered about."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "514": "north",
+      "523": "south"
+    },
+    "timeto": {
+      "514": 0.2,
+      "523": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      510,
+      961,
+      520,
+      971
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:leaper",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      67025
+    ]
+  }
+}

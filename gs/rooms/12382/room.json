@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 12382,
+    "title": [
+      "[Aquamarine, Cul-de-sac]"
+    ],
+    "description": [
+      "A crooked path weaves through the maze of boxwood nooks, bringing you to the curved wall of stone, familiar for its fortress-like enclosure.  Dangling from a series of pulleys above, a thick rope hauls a large passenger basket up to a rocky ledge.",
+      "A crooked path weaves through the maze of boxwood nooks, bringing you to the curved wall of stone, familiar for its fortress-like enclosure.  Dangling from a series of pulleys above, a thick rope hauls a large passenger basket up to a rocky ledge.  Several flickering, wall-braced invar sconces run the length of the apparatus, lighting the way."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1988": "go path",
+      "12383": ";e empty_hands; move 'climb rope'; fill_hands"
+    },
+    "timeto": {
+      "1988": 0.2,
+      "12383": 0.6
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      203,
+      180,
+      239,
+      216
+    ],
+    "uid": [
+      3008010
+    ]
+  }
+}

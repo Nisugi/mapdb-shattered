@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 4983,
+    "title": [
+      "[Maernstrike Caverns, Tunnel]"
+    ],
+    "description": [
+      "The ceiling appears to be made of living black leather as a sudden gust of wind creates a ripple-like effect.  Suddenly, the flapping of many wings and the high-pitched screeching cries of thousands of bats fills your very soul.  From somewhere in the shadows comes the sound of something heavy crashing to the earth."
+    ],
+    "paths": [
+      "Obvious exits: northwest, up"
+    ],
+    "location": "the Maernstrike Caverns",
+    "wayto": {
+      "4982": "up",
+      "4984": "northwest"
+    },
+    "timeto": {
+      "4982": 0.2,
+      "4984": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1357,
+      389,
+      1365,
+      397
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom"
+    ],
+    "uid": [
+      13037015
+    ]
+  }
+}

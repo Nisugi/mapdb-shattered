@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 614,
+    "title": [
+      "[Ta'Illistim, Aerie Wey]"
+    ],
+    "description": [
+      "The airship dock, an open-aired, multi-platform construction of wood and stone, is nestled next to the city wall in a curved alcove.  At its lowest tier is the airship terminus, while above, connected by means of a wooden lift, is the cargo entrance and exit.  Placed in front of the structure is .",
+      "The Ta'Illistim Docks, a tremendous wooden platform used for anchoring the great elven airships, lie directly to the east.  Even at this late hour, the shouts and calls of sailors and travellers echoes down the wey.  Pallets of cargo are loaded onto ships by means of a wooden lift.  Large glowing lanterns ring the docks, providing sufficient light to work by.",
+      "The Ta'Illistim Docks, a tremendous wooden platform used for anchoring the great elven airships, lie directly to the east.  The shouts and calls of sailors and travellers echoes down the wey.  Pallets of cargo are loaded onto ships by means of a wooden lift.",
+      "The airship dock, an open-aired, multi-platform construction of wood and stone, is nestled next to the city wall in a curved alcove.  At its lowest tier is the , while above, connected by means of a wooden lift, is the cargo entrance and exit.  Placed in front of the structure is ."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "613": "south",
+      "615": "north"
+    },
+    "timeto": {
+      "613": 0.2,
+      "615": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1055,
+      155,
+      1075,
+      176
+    ],
+    "uid": [
+      13101047
+    ]
+  }
+}

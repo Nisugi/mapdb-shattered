@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20608,
+    "title": [
+      "[Duskruin Approach]"
+    ],
+    "description": [
+      "A well-traveled dirt path winds among the dense evergreens that grow tall despite the overbearing shadow of the Dragonspine Mountains.  Torches roar on either side of an enormous iron portcullis that ascends into the very mountainside.  A series of metal letters has been anchored to the rocky surface with metal spikes."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20607": "go path",
+      "20609": "go portcullis"
+    },
+    "timeto": {
+      "20607": 0.2,
+      "20609": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1322,
+      792,
+      1342,
+      812
+    ],
+    "uid": [
+      8214554
+    ]
+  }
+}

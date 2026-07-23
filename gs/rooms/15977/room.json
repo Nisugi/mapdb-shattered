@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 15977,
+    "title": [
+      "[Guttin' Goods]"
+    ],
+    "description": [
+      "Two circular windows provide an ample view of the dark wharf outside, with a handful of dockworkers laboring late into the evening.   Moonlight from the open doorway casts a sliver of silver light across the shop's floor, while dim lanterns supply a sufficient brightness to the area.  A scruffy half-krolvin shopkeeper leans upon a driftwood counter and seems to doze off more than once.  Nestled in the shadows of a corner is a stairwell.  The weak scent of sea salt lingers in the shop."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "248": "go doorway",
+      "16056": "go stairwell",
+      "16061": "northeast"
+    },
+    "timeto": {
+      "248": 0.2,
+      "16056": 0.2,
+      "16061": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      336100
+    ]
+  }
+}

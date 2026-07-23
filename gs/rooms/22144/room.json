@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22144,
+    "title": [
+      "[Angargreft, Spirit Walk]"
+    ],
+    "description": [
+      "The stone floor is tacky and red with the spillover from red fluid dripping down the eastern wall.  Due to the cant of the ground, the coagulating liquid has pooled at the feet of a carved figure recessed into the western wall.  The wild-haired female gigas statue looks little bothered by the flood."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22034": "south",
+      "22145": "north"
+    },
+    "timeto": {
+      "22034": 0.2,
+      "22145": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      740,
+      469,
+      755,
+      484
+    ],
+    "uid": [
+      7503425
+    ]
+  }
+}

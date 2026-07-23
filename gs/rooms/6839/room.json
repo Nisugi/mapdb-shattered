@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6839,
+    "title": [
+      "[Badlands, Ravine]"
+    ],
+    "description": [
+      "As the ravine reaches its widest, the protection of the steep walls lessens and wind tears through in intermittent blasts.  A gale howls one moment, and the next, the air is still as a tomb.  But always, a deep roar echoes down from the rocks above."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "6838": "southeast",
+      "6840": "north"
+    },
+    "timeto": {
+      "6838": 0.2,
+      "6840": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1045,
+      504,
+      1055,
+      514
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "creature:hill troll",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some strigae cactus",
+      "strigae cactus",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root"
+    ],
+    "uid": [
+      374004
+    ]
+  }
+}

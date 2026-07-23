@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 1611,
+    "title": [
+      "[Masked Hills, Eroded Spires]"
+    ],
+    "description": [
+      "Looking at the western spire from this angle, you notice how much it resembles a stooped old man raising his staff to the heavens.  A whirlwind of dust forms at the hem of his robe, then soundlessly dissipates."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "1610": "north",
+      "1612": "east"
+    },
+    "timeto": {
+      "1610": 0.2,
+      "1612": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      664,
+      844,
+      674,
+      854
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13301181
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 370,
+    "title": [
+      "[East Row, Fel Road]"
+    ],
+    "description": [
+      "Fel trees are planted widely apart, though their massive tops overlap to create natural cover from above.  Small white stones mark the edge of the road, distinguishing the dirt of the walkway from the entryway to the shops scattered throughout"
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "338": "west",
+      "371": "east"
+    },
+    "timeto": {
+      "338": 0.2,
+      "371": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1370,
+      197,
+      1380,
+      207
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731007
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19985,
+    "title": [
+      "[Monsoon Jungle, Hillside Path]"
+    ],
+    "description": [
+      "The hillside vegetation is mainly scrubby bushes and weedy thistles, with the occasional stand of isolated bamboo.  The path zigs and zags back and forth across the hillside, avoiding, with switchbacks, a steeper climb."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "19984": "down",
+      "19986": "climb rock"
+    },
+    "timeto": {
+      "19984": 0.2,
+      "19986": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      820,
+      419,
+      840,
+      439
+    ]
+  }
+}

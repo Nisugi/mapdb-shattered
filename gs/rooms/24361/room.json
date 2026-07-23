@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24361,
+    "title": [
+      "[A Dark Tunnel]"
+    ],
+    "description": [
+      "It is mostly dark in this tunnel.  Around the corner, a faint light helps to illuminate a few giant spiderwebs draping from the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24353": "west",
+      "24362": "east"
+    },
+    "timeto": {
+      "24353": 0.2,
+      "24362": 0.2
+    },
+    "uid": [
+      13018014
+    ]
+  }
+}

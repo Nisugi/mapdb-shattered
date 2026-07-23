@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 351,
+    "title": [
+      "[East Row, Tanik Road]"
+    ],
+    "description": [
+      "Some of the tanik in this area are decorated with small ornaments and colorful strings of yarn.  A few of the shops in the area are similarily adorned, giving the area a fancifully themed appearance."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "349": "east",
+      "350": "west"
+    },
+    "timeto": {
+      "349": 0.2,
+      "350": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1396,
+      65,
+      1406,
+      75
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      731033
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18850,
+    "title": [
+      "[Blargo's Blanks]"
+    ],
+    "description": [
+      "Intricate scrollwork adorns a large teakwood table placed in the center of this tiny cabin.  An unfinished shelf lines one wall at eye level to the average sized halfling.  Wood chips and shavings litter the floor, while an unused broom is propped against one wall.  A carved wooden sign is the only decoration."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18848": "out"
+    },
+    "timeto": {
+      "18848": 0.2
+    }
+  }
+}

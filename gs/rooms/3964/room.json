@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 3964,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "This tunnel has obviously been neglected for a number of years.  The mortar is falling out from around many of the bricks, some of which are broken.  Much of the floor is covered with various mosses and slimes, puddles of stagnant water, and many kinds of disgusting creepy-crawlies."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "3937": ";e move 'east' while checkpaths('east') and (checkpaths.length <= 2); move 'west' while checkpaths('west') and (checkpaths.length != 8)"
+    },
+    "timeto": {
+      "3937": 1.6
+    },
+    "tags": [
+      "no-auto-map"
+    ],
+    "uid": [
+      2135100
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20625,
+    "title": [
+      "[Bloodriven Village, Gloam Pike]"
+    ],
+    "description": [
+      "The sharply angled intersection comes to a point at a giant pine tree easily higher than any giantman that may happen by.  The cobblestones are dusted with its needles, providing a slippery yet quietly fragrant path.  An arrow-shaped wooden sign points southeast."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20620": "southeast",
+      "20627": "south",
+      "21258": "go tower"
+    },
+    "timeto": {
+      "20620": 0.2,
+      "20627": 0.2,
+      "21258": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      570,
+      190,
+      601,
+      220
+    ],
+    "uid": [
+      8214517
+    ]
+  }
+}

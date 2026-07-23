@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24653,
+    "title": [
+      "[Castle Mitch, Foyer]"
+    ],
+    "description": [
+      "Beneath a vaulted ceiling, this foyer features a patchwork of styles that defies ordinary design.  Staircases ascend only to vanish into the ceiling, while a few doorways stand bricked over, hinting at forgotten chambers.  Columns of mismatched shape and carving support half-finished landings, testifying to centuries of haphazard renovation and curious innovation.  Towering doors dominate one end, promising egress to the courtyard beyond."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "24649": "go doors",
+      "24654": "go unisex door",
+      "24655": "west"
+    },
+    "timeto": {
+      "24649": 0.2,
+      "24654": 0.2,
+      "24655": 0.2
+    },
+    "uid": [
+      13040102
+    ]
+  }
+}

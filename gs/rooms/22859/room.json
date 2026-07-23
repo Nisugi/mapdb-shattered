@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 22859,
+    "title": [
+      "[Fate's Holding]"
+    ],
+    "description": [
+      "Clustered shrubs cling to the steep, grassy walls of the hillock the twining path snakes around, their twisted limbs holding clusters of mustard yellow blossoms under the watchful gaze of tidy dwellings.  To the west, dark shadows play upon the grassy land as knotted trees threaten to choke passage into a small wood that stretches from the tower hillock to the neighborhood's encircling fence.  A small wooden sign post rests at the bend in the path, a small wicker basket of torches at its feet."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22858": "northeast",
+      "22860": "west",
+      "23097": "go cobblestone cottage",
+      "23115": "go festooned cottage",
+      "23524": "go little cottage"
+    },
+    "timeto": {
+      "22858": 0.2,
+      "22860": 0.2,
+      "23097": 0.2,
+      "23115": 0.2,
+      "23524": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      474,
+      873,
+      496,
+      894
+    ],
+    "tags": [
+      "deep plum direbloom",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "pearly green vine",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083131
+    ]
+  }
+}

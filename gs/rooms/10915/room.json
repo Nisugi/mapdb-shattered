@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10915,
+    "title": [
+      "[River's Rest, Purser's Office]"
+    ],
+    "description": [
+      "Off the main lobby of the bank, the River's Rest purser's office is tucked away in a corner, out of the way of traffic.  Securely ensconced behind an old scarred wooden counter, the purser peers at his ledgers, while discussing the matters of finance his customers bring his way.  Efficiently and precisely, he notes each transaction completed in his ledger before he glances up to welcome his next customer with a smile."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10911": "out"
+    },
+    "timeto": {
+      "10911": 0.2
+    },
+    "image_coords": [
+      761,
+      674,
+      787,
+      700
+    ],
+    "tags": [
+      "advguard",
+      "advguard2",
+      "clerk",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables",
+      "debt"
+    ],
+    "uid": [
+      2101906
+    ]
+  }
+}

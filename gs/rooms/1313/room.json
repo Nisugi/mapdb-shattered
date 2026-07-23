@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 1313,
+    "title": [
+      "[Plateau, Flynth River]"
+    ],
+    "description": [
+      "The peak of Zeltoph Mountain is directly to the north, while the plateau stretches southward.  In the distance, Flynth Lake shimmers, reflecting glistening moonlight in the crisp, clear air.",
+      "The peak of Zeltoph Mountain is directly to the north, while the plateau stretches southward.  In the distance, Flynth Lake shimmers, reflecting blinding glints of sunlight in the crisp, clear air."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1312": "northwest",
+      "1314": "south"
+    },
+    "timeto": {
+      "1312": 0.2,
+      "1314": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      416,
+      505,
+      426,
+      515
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:greater orc",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      2131013
+    ]
+  }
+}

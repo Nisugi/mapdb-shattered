@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19041,
+    "title": [
+      "[Cavernhold, Guard Post]"
+    ],
+    "description": [
+      "Scores of torches mounted in carved sconces line the top of a low stone wall the prevents any further travel to the west.  The muted conversations of Gnoll guards hang in the air like the smoke of the flickering light sources."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19040": "go bridge"
+    },
+    "timeto": {
+      "19040": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      255,
+      1188,
+      267,
+      1198
+    ]
+  }
+}

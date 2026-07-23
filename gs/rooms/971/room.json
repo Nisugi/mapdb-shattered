@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 971,
+    "title": [
+      "[Zhindel's Plateau, Trail]"
+    ],
+    "description": [
+      "Narrow streams of melting snow trickle down the hillside, coalescing into small pools around the rough trail.  A high cliff face rises from the rocky earth, its countenance impeding further progress into the valley below.  Near the center of the massive wall of rock, a jagged fissure scars the stony surface, revealing a narrow passage.",
+      "Narrow streams of melting snow trickle down the hillside, coalescing into small shimmering pools around the rough trail.  A high cliff face rises from the rocky earth, its countenance impeding further progress into the valley below.  Near the center of the massive wall of rock, a jagged fissure scars the stony surface, revealing a narrow passage enveloped in shadow."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "970": ";e move 'go fissure'; waitrt?",
+      "972": ";e move 'up'"
+    },
+    "timeto": {
+      "970": 0.2,
+      "972": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      1395,
+      997,
+      1405,
+      1007
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      13015002
+    ]
+  }
+}

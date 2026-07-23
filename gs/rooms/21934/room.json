@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21934,
+    "title": [
+      "[Hinterwilds, Issenflow Banks]"
+    ],
+    "description": [
+      "The woodland thins along the banks of the Issenflow.  Icy water gurgles along, driven by the river's sluggish currents.  In places, it has worn away the dark earth of the bank to reveal the spreading roots of the surrounding trees, and the blanched wood looks like exposed bone protruding from a wound."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21932": "go river",
+      "21935": "east",
+      "21959": "northwest"
+    },
+    "timeto": {
+      "21932": 0.2,
+      "21935": 0.2,
+      "21959": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      724,
+      1147,
+      739,
+      1163
+    ],
+    "tags": [
+      "arctic moss",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503104
+    ]
+  }
+}

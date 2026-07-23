@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21806,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "Multihued minerals paint the surrounding rock walls in shades of green, yellow, and white.  Colorful crystals, only a few inches high, cling to the stone floor and attempt the mighty climb toward the ceiling.  Skittering noises and the clacking of claws filter in from a deeper part of the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: northeast, out"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21805": "northeast",
+      "21807": "out"
+    },
+    "timeto": {
+      "21805": 0.2,
+      "21807": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      167,
+      186,
+      180,
+      199
+    ],
+    "uid": [
+      7131008
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17726,
+    "title": [
+      "[Relaxation Garden]"
+    ],
+    "description": [
+      "A large garden spreads out on a higher patch of land.  Randomly placed flowering bushes compete with blooming shade trees and organized flower beds to fill the area with color and scent.  Narrow, well-maintained paths wind through the serene landscape, occasionally passing by the metal rocking chairs set under each shade tree.  Bees busily harvest pollen, buzzing rapidly from flower to flower, and a small family of ducks noisily roots in the underbrush, searching for a next meal."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "unreachable",
+    "wayto": {
+      "17724": "go isthmus",
+      "17743": "go outbuilding",
+      "17744": "northwest",
+      "17745": "southwest"
+    },
+    "timeto": {
+      "17724": 0.2,
+      "17743": 0.2,
+      "17744": 0.2,
+      "17745": 0.2
+    },
+    "tags": [
+      "purple petunia"
+    ]
+  }
+}

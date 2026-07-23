@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 2688,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "A massive glacier decends the western mountain face, carving enormous canyons as it flows.  The path works its way around the head of the glacier, weaving through the avalanche scarred terrain."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2687": "north",
+      "2689": "southeast"
+    },
+    "timeto": {
+      "2687": 0.2,
+      "2689": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      694,
+      581,
+      704,
+      591
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some wyrmwood bark",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561120
+    ]
+  }
+}

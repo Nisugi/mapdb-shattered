@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19662,
+    "title": [
+      "[Solhaven Room]"
+    ],
+    "description": [
+      "Ocean blue walls surround this small alcove off the central nexus to the northeast.  The focal point of the space is a swirling seafoam white portal framed by an oval of wrought silver.  Seashells of many varieties have been etched into the metal, each one overlapping another to form a pattern reminiscent of the scales of a fish.  A warm breeze swirls around the area, scented of the flora of Solhaven and the salty fragrance of the sea."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19660": "northeast",
+      "19680": "go portal"
+    },
+    "timeto": {
+      "19660": 0.2,
+      "19680": 0.2
+    }
+  }
+}

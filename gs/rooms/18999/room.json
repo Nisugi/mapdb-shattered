@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18999,
+    "title": [
+      "[Cavernhold, Tight Passage]"
+    ],
+    "description": [
+      "The walls of this passage suddenly swing in towards each other.  The resulting crevice is so narrow, that you must turn sideways to pass through."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18987": "west",
+      "19001": "east"
+    },
+    "timeto": {
+      "18987": 0.2,
+      "19001": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      646,
+      675,
+      655,
+      687
+    ]
+  }
+}

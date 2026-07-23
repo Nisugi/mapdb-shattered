@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22854,
+    "title": [
+      "[Fate's Holding]"
+    ],
+    "description": [
+      "Rising like a sentinel over the high grasses beyond the curving track, the skeletal remains of a once towering tree hunkers to the north.  Though leafless and decrepit, the arboreal colossus still spreads a shadow upon the land, expanding and contracting like long fingers of inky blackness grabbing at the round wooden entrances to homes built directly into the barrow.  A series of smooth-featured stones carved in various forms of supplication encircle the tree."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22853": "southwest",
+      "22855": "east",
+      "23079": "go white-washed door",
+      "23107": "go mahogany door"
+    },
+    "timeto": {
+      "22853": 0.2,
+      "22855": 0.2,
+      "23079": 0.2,
+      "23107": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      435,
+      717,
+      457,
+      740
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083126
+    ]
+  }
+}

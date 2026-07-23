@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 2015,
+    "title": [
+      "[Basalt Flats, Bridge]"
+    ],
+    "description": [
+      "The trail branches to the east and to the southwest, feebly winding through rough outcrops of volcanic rock.  Moonlight bathes the dark stone with its soft illumination, casting all the crags and pocks in deep shadow.",
+      "The trail branches to the east and to the southwest, feebly winding through rough outcrops of volcanic rock.  Tiny flowers bloom in pockets in the boulders, their blooms jaunty in the severe terrain."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "2014": "go bridge",
+      "2016": "east",
+      "2018": "southwest"
+    },
+    "timeto": {
+      "2014": 0.2,
+      "2016": 0.2,
+      "2018": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      460,
+      152,
+      470,
+      162
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:ash hag",
+      "creature:fire giant",
+      "creature:fire ogre",
+      "creature:lava troll",
+      "golden hook mushroom",
+      "pothinir grass",
+      "some bolmara lichen",
+      "some pothinir grass",
+      "some wingstem root",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "wingstem root"
+    ],
+    "uid": [
+      3023005
+    ]
+  }
+}

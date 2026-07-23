@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20748,
+    "title": [
+      "[Windfellow's Retreat, Atrium]"
+    ],
+    "description": [
+      "The area just inside the wooden doors is grand, replete with large tapestries lining the walls, decorative columns topped with fearsome gargoyle statues, and brightly burning chandeliers dangling from the ceiling.  Every surface is formed of the same uniformly black stones which vary widely in size.  The resulting uneven texture produces an odd stillness as the normal reverberations of sound are greatly muffled."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20747": "go doors",
+      "20749": "go archway"
+    },
+    "timeto": {
+      "20747": 0.2,
+      "20749": 0.2
+    }
+  }
+}

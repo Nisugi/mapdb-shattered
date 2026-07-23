@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 14969,
+    "title": [
+      "[Melgorehn's Crossing, Riverbank]"
+    ],
+    "description": [
+      "The trees along the riverbank thin, forming a small glade ringed with cottages at the water's edge.  The grass is lush there, a deep green carpeting sprinkled with the occasional pastel blossom."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "3758": "go trail",
+      "14970": "go walkway",
+      "18350": "south",
+      "18361": "west",
+      "18363": "north"
+    },
+    "timeto": {
+      "3758": 0.2,
+      "14970": 0.2,
+      "18350": 0.2,
+      "18361": 0.2,
+      "18363": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      190,
+      623,
+      207,
+      641
+    ],
+    "tags": [
+      "some calamia fruit",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      702205
+    ]
+  }
+}

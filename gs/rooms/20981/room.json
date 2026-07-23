@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20981,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Chilling breezes pass through the area, rustling the piles of dead leaves that have formed drifts against the rampart wall to the east.  Tiny sprouts of spring green grass push their way through the leaves, a visible symbol of the renewal of life.  A small ebonwood plate stands in the center of the path, mounted on a stand shaped to resemble a double-arched black gate.  Enclosed within the gate-shaped stand is a brightly burning eternity lamp.",
+      "Chilling breezes pass through the area, rustling the piles of dead leaves that have formed drifts against the rampart wall to the east.  Tiny sprouts of spring green grass push their way through the leaves, a visible symbol of the renewal of life.  A small ebonwood plate stands in the center of the path, mounted on a stand shaped to resemble a double-arched black gate.  A single silver rattles in the bowl with every gust of wind."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20980": "south",
+      "20982": "northwest",
+      "24330": "northwest"
+    },
+    "timeto": {
+      "20980": 0.2,
+      "20982": 0.2,
+      "24330": 0.2
+    },
+    "uid": [
+      14116016
+    ]
+  }
+}

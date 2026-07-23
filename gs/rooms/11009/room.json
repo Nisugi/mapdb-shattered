@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11009,
+    "title": [
+      "[Bluff, Maelstrom Bay]"
+    ],
+    "description": [
+      "Scrub grasses cling tenaciously to this rocky bluff.  A constant wind blows off the bay and across the hilltop, scouring the ground and exposing numerous large, flat boulders."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11008": "go path",
+      "11010": "go courtyard",
+      "11011": "climb trail"
+    },
+    "timeto": {
+      "11008": 0.2,
+      "11010": 0.2,
+      "11011": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2140,
+      1667,
+      2162,
+      1687
+    ],
+    "tags": [
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      216001
+    ]
+  }
+}

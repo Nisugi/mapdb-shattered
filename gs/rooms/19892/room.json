@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 19892,
+    "title": [
+      "[Sorcerer's Isle, Outcrop]"
+    ],
+    "description": [
+      "Massive soil erosion has stripped away the gentle slope of earth along the elevated side along the path, exposing layers of shale, micaeous clay, and tree roots.  The stripes of nature provide a small palette of surprise amid the panoply of verdant sameness."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "19891": "northwest",
+      "23271": "southwest"
+    },
+    "timeto": {
+      "19891": 0.2,
+      "23271": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1200,
+      447,
+      1230,
+      476
+    ],
+    "tags": [
+      "blue passionflower",
+      "broken twig",
+      "cactus flower",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "meta:forage-sensed:night:2022-09",
+      "pepperthorn root",
+      "small wild rose",
+      "stalk of chicory",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "yellow passionflower",
+      "yellow primrose"
+    ],
+    "uid": [
+      14202005
+    ]
+  }
+}

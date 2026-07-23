@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 15789,
+    "title": [
+      "[Flashfeet's, Sacks and Satchels]"
+    ],
+    "description": [
+      "Dark, rich, wooden floors contrast the jewel-toned tiles adorning the walls, reflecting a myriad of colors.  Centered on each tile is a metal rod bearing all manner of satchels and sacks.  Spaced evenly throughout the room, dark wooden tables have been neatly stacked with assorted pouches, cases, and kits.  A jovial giantman clerk tends to a wide fieldstone fireplace along the back wall next to a basket of sticks."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3403": "go door"
+    },
+    "timeto": {
+      "3403": 0.2
+    },
+    "uid": [
+      4043860
+    ]
+  }
+}

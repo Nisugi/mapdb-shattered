@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 286,
+    "title": [
+      "[Wehnimer's, North Ring Rd.]"
+    ],
+    "description": [
+      "Night guards and militiamen pass by, moving between the barracks and the guard towers at either end of the north road.  The broad cobblestoned way proceeds east and west, hugging the inside of the northern wall.  A sparse mix of citizens and visitors, including trappers and traders returning home for the night or staying out to ply some late business, walk among the ever-vigilant guards.",
+      "Guards and militiamen pass by, moving between the barracks and the guard towers at either end of the north road.  The broad cobblestoned way proceeds east and west, hugging the inside of the northern wall.  A varied mix of citizens and visitors, including wealthy merchants and their wives, grizzled-looking trappers with freshly-cured pelts slung over their shoulders, and many others who have come to seek their fortunes in Wehnimer's Landing, walk among the ever-vigilant guardsmen."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "224": "west",
+      "287": "east",
+      "3823": "go pavilion",
+      "20241": "go warehouse",
+      "20856": "go path"
+    },
+    "timeto": {
+      "224": 0.2,
+      "287": 0.2,
+      "3823": 0.2,
+      "20241": 0.2,
+      "20856": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      356,
+      176,
+      392,
+      212
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7040
+    ]
+  }
+}

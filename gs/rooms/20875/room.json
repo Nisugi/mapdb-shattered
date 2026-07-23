@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20875,
+    "title": [
+      "[North Shore, Riverbank]"
+    ],
+    "description": [
+      "Rich green grass grows on both sides of the river.  Pleasure boats and merchant shipping pass by going up and down stream.  Tall reeds and cottontails have sprung up in the shallow waters by the river's edge.",
+      "Rich green grass grows on both sides of the river, its bright color evident even in the moonlight.  Pleasure boats and merchant ships pass now and then, going up and down stream.  Tall reeds and cottontails have sprung up in the shallow waters by the river's edge."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20869": "north",
+      "20874": "south"
+    },
+    "timeto": {
+      "20869": 0.2,
+      "20874": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      630,
+      805,
+      646,
+      821
+    ],
+    "uid": [
+      700313
+    ]
+  }
+}

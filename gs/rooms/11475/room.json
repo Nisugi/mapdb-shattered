@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11475,
+    "title": [
+      "[Maelstrom Bay, Under Water]"
+    ],
+    "description": [
+      "Light green water above, deep green water below, green water all around.  To the southwest is a reef covered with club-fingered coral.  A powerful current makes swimming to the west and north impossible."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, south, up, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11441": ";e move 'swim up'; waitrt?",
+      "11472": ";e move 'swim southeast'; waitrt?",
+      "11474": ";e move 'swim down'; waitrt?",
+      "11476": ";e move 'swim east'; waitrt?",
+      "11479": ";e move 'swim north'; waitrt?",
+      "16121": ";e move 'swim south'; waitrt?"
+    },
+    "timeto": {
+      "11441": 3.0,
+      "11472": 2.0,
+      "11474": 3.0,
+      "11476": 2.0,
+      "11479": 2.0,
+      "16121": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      760,
+      1180,
+      770,
+      1190
+    ],
+    "uid": [
+      304132
+    ]
+  }
+}

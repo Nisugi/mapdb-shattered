@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16510,
+    "title": [
+      "[Alexys' Magic Shoppe]"
+    ],
+    "description": [
+      "Enclosed by blue-speckled sea glass walls, the shop features a potted palm tree in the center of its bamboo floor.  A tiny sand bottle display hangs under the skylight-set ceiling.  Right near the front is a shell-lined bamboo counter and an oversized sea chest."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "wayto": {
+      "12264": "out",
+      "16526": "west",
+      "16527": "east"
+    },
+    "timeto": {
+      "12264": 0.2,
+      "16526": 0.2,
+      "16527": 0.2
+    }
+  }
+}

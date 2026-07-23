@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22710,
+    "title": [
+      "[Rogue Guild, Toolbench]"
+    ],
+    "description": [
+      "A long maple bench fills the center of the room, stretching nearly from wall to wall.  A single stool sits on the far side of the toolbench, which is covered with a mix of scrap metals and a variety of half-completed tools."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22709": "out"
+    },
+    "timeto": {
+      "22709": 0.2
+    },
+    "uid": [
+      265034
+    ]
+  }
+}

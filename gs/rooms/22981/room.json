@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22981,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "Flowing at a leisurely pace, the river courses through a somber landscape featuring steep, rocky hillsides and stubby trees.  The air is still, no breeze rustling the tree branches or sending ripples across the water.  A collection of lily pads float along, their burgundy blooms a stark contrast to the otherwise grey surroundings."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "wayto": {
+      "22980": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?",
+      "22982": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22980": 0.2,
+      "22982": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1407,
+      915,
+      1429,
+      937
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083412
+    ]
+  }
+}

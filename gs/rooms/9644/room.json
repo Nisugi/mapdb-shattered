@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 9644,
+    "title": [
+      "[Temple Courtyard]"
+    ],
+    "description": [
+      "A pair of curving stone pillars flank the candlelit archway to the inner reaches of the building that occupies the center of the courtyard.  The walkway leading to the arch is almost completely overgrown by a variety of vines and mosses.  Bells atop the squat building chime in the night breeze.",
+      "A pair of curving stone pillars flank the rounded archway to the inner reaches of the building that occupies the center of the courtyard.  The walkway leading to the arch is almost completely overgrown by a variety of vines and mosses.  Bells atop the squat building chime in the breeze."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "9643": "northwest",
+      "9645": "go arch",
+      "9646": "northeast"
+    },
+    "timeto": {
+      "9643": 0.2,
+      "9645": 0.2,
+      "9646": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      688,
+      717,
+      698,
+      727
+    ],
+    "tags": [
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "Imaera's Lace",
+      "luckbloom blossom",
+      "motherwort",
+      "pink passionflower",
+      "pothinir grass",
+      "purple passionflower",
+      "red passionflower",
+      "soft white mushroom",
+      "wavepetal blossom",
+      "white passionflower",
+      "withered black mushroom",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      2191017
+    ]
+  }
+}

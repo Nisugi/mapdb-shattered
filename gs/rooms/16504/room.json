@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 16504,
+    "title": [
+      "[Rogue Guild, Courtyard Center]"
+    ],
+    "description": [
+      "An old monir tree stands alone here in the center of the courtyard, its huge roots ringed by a circular low stone wall that also serves as a bench.  The tree's highest branches reach above the three-story buildings that surround the courtyard, illuminated starkly in the moonlight and thriving on the fresh air above.",
+      "An old monir tree stands alone here in the center of the courtyard, its huge roots ringed by a circular low stone wall that also serves as a bench.  The tree's highest branches reach above the three-story buildings that surround the courtyard, thriving on the sunlight and fresh air above the shadows."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16438": "south",
+      "16490": "southwest",
+      "16492": "southeast",
+      "16509": "northwest",
+      "16517": "west",
+      "16534": "east",
+      "16540": "northeast",
+      "16545": "north"
+    },
+    "timeto": {
+      "16438": 0.2,
+      "16490": 0.2,
+      "16492": 0.2,
+      "16509": 0.2,
+      "16517": 0.2,
+      "16534": 0.2,
+      "16540": 0.2,
+      "16545": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      733,
+      605,
+      769,
+      647
+    ],
+    "tags": [
+      "rogue guild administrator",
+      "rogue guild plant"
+    ],
+    "uid": [
+      261020
+    ]
+  }
+}

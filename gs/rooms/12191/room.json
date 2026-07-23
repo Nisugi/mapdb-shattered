@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 12191,
+    "title": [
+      "[The Rift]"
+    ],
+    "description": [
+      "A small, faded festival tent has been set up in a patch of grass here.  The tent covers several long tables with cakes and pastries arranged on them.  Behind and to the sides of the tent, couples dance together, completely oblivious to your presence.  The crowd of revelers moves stiffly, like puppets under the hand of a new master.  Slowly they all turn and look at you, lifeless eyes pleading for release from this grim masquerade, then return to their partners in resignation as the dance continues."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest",
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Rift",
+    "wayto": {
+      "2635": ";e start_room = [ 12093, 12174, 12175, 12176, 12177, 12178, 12179, 12180, 12181, 12182, 12183, 12184, 12185, 12186, 12187, 12188, 24028, 24027, 24026, 12189, 12190, 12191, 12192, 12193, 12194, 12195, 12196, 12197, 12198, 12199, 12200, 12201, 24025, 12202, 12203, 12204, 12205, 12212, 12213, 12214, 24024, 24023, 12216, 24022, 12094, 12218, 12091, 12092, 12221, 12222, 12223, 12224, 12225, 12226, 12227 ]; dirs = [ 'east', 'east', 'east', 'east', 'east', 'east', 'east', 'southeast', 'south', 'south', 'south', 'south', 'south', 'southwest', 'west', 'west', 'west', 'west', 'west', 'west', 'west', 'northwest', 'northwest', 'north', 'north', 'north', 'northeast', 'east', 'east', 'east', 'east', 'east', 'east', 'southeast', 'southeast', 'south', 'south', 'south', 'southwest', 'west', 'west', 'west', 'west', 'west', 'west', 'northwest', 'north', 'north', 'northeast', 'northeast', 'east', 'east', 'southeast', 'southeast', 'northwest', 'northwest', 'west', 'west', 'southwest', 'southwest', 'south', 'south', 'south', 'southeast', 'east', 'east', 'east', 'east', 'east', 'northeast', 'north', 'north', 'north', 'northwest', 'northwest', 'west', 'west', 'west', 'west', 'west', 'west', 'southwest', 'south', 'south', 'south', 'south', 'southeast', 'east', 'east', 'east', 'east', 'east', 'east', 'east', 'northeast', 'north', 'north', 'north', 'north', 'north', 'northwest', 'west', 'west', 'west', 'west', 'west', 'west', 'west' ]; if index = start_room.index(Room.current.id); until checkloot.include?('door') or checkloot.include?('mirror'); move dirs[index]; index += 1; index = 0 if index >= dirs.length; end; if checkloot.include?('door'); move 'go door'; elsif checkloot.include?('mirror'); move 'go mirror'; end; else; echo 'error: mini-script expected a different room'; end; $go2_restart = true",
+      "12089": ";e start_room = [ 12093, 12174, 12175, 12176, 12177, 12178, 12179, 12180, 12181, 12182, 12183, 12184, 12185, 12186, 12187, 12188, 24028, 24027, 24026, 12189, 12190, 12191, 12192, 12193, 12194, 12195, 12196, 12197, 12198, 12199, 12200, 12201, 24025, 12202, 12203, 12204, 12205, 12212, 12213, 12214, 24024, 24023, 12216, 24022, 12094, 12218, 12091, 12092, 12221, 12222, 12223, 12224, 12225, 12226, 12227 ]; dirs = [ 'east', 'east', 'east', 'east', 'east', 'east', 'east', 'southeast', 'south', 'south', 'south', 'south', 'south', 'southwest', 'west', 'west', 'west', 'west', 'west', 'west', 'west', 'northwest', 'northwest', 'north', 'north', 'north', 'northeast', 'east', 'east', 'east', 'east', 'east', 'east', 'southeast', 'southeast', 'south', 'south', 'south', 'southwest', 'west', 'west', 'west', 'west', 'west', 'west', 'northwest', 'north', 'north', 'northeast', 'northeast', 'east', 'east', 'southeast', 'southeast', 'northwest', 'northwest', 'west', 'west', 'southwest', 'southwest', 'south', 'south', 'south', 'southeast', 'east', 'east', 'east', 'east', 'east', 'northeast', 'north', 'north', 'north', 'northwest', 'northwest', 'west', 'west', 'west', 'west', 'west', 'west', 'southwest', 'south', 'south', 'south', 'south', 'southeast', 'east', 'east', 'east', 'east', 'east', 'east', 'east', 'northeast', 'north', 'north', 'north', 'north', 'north', 'northwest', 'west', 'west', 'west', 'west', 'west', 'west', 'west' ]; if index = start_room.index(Room.current.id); until checkloot.include?('staircase'); move dirs[index]; index += 1; index = 0 if index >= dirs.length; end; move 'climb staircase'; waitrt?; fput 'stand'; else; echo 'error: mini-script expected a different room'; end; $go2_restart = true",
+      "12152": ";e start_room = [ 12093, 12174, 12175, 12176, 12177, 12178, 12179, 12180, 12181, 12182, 12183, 12184, 12185, 12186, 12187, 12188, 24028, 24027, 24026, 12189, 12190, 12191, 12192, 12193, 12194, 12195, 12196, 12197, 12198, 12199, 12200, 12201, 24025, 12202, 12203, 12204, 12205, 12212, 12213, 12214, 24024, 24023, 12216, 24022, 12094, 12218, 12091, 12092, 12221, 12222, 12223, 12224, 12225, 12226, 12227 ]; dirs = [ 'east', 'east', 'east', 'east', 'east', 'east', 'east', 'southeast', 'south', 'south', 'south', 'south', 'south', 'southwest', 'west', 'west', 'west', 'west', 'west', 'west', 'west', 'northwest', 'northwest', 'north', 'north', 'north', 'northeast', 'east', 'east', 'east', 'east', 'east', 'east', 'southeast', 'southeast', 'south', 'south', 'south', 'southwest', 'west', 'west', 'west', 'west', 'west', 'west', 'northwest', 'north', 'north', 'northeast', 'northeast', 'east', 'east', 'southeast', 'southeast', 'northwest', 'northwest', 'west', 'west', 'southwest', 'southwest', 'south', 'south', 'south', 'southeast', 'east', 'east', 'east', 'east', 'east', 'northeast', 'north', 'north', 'north', 'northwest', 'northwest', 'west', 'west', 'west', 'west', 'west', 'west', 'southwest', 'south', 'south', 'south', 'south', 'southeast', 'east', 'east', 'east', 'east', 'east', 'east', 'east', 'northeast', 'north', 'north', 'north', 'north', 'north', 'northwest', 'west', 'west', 'west', 'west', 'west', 'west', 'west' ]; if index = start_room.index(Room.current.id); until checkloot.include?('thread'); move dirs[index]; index += 1; index = 0 if index >= dirs.length; end; move 'climb thread'; waitrt?; fput 'stand'; else; echo 'error: mini-script expected a different room'; end; $go2_restart = true",
+      "12190": "east",
+      "12192": "northwest"
+    },
+    "timeto": {
+      "2635": 21.6,
+      "12089": 21.6,
+      "12152": 21.6,
+      "12190": 0.2,
+      "12192": 0.2
+    },
+    "image": "imt-rift-1554575848.png",
+    "image_coords": [
+      118,
+      1248,
+      128,
+      1258
+    ],
+    "tags": [
+      "mass of congealed slime",
+      "slime-covered grave blossom",
+      "twisted black mawflower"
+    ],
+    "uid": [
+      4568022
+    ]
+  }
+}

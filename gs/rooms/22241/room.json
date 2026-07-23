@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22241,
+    "title": [
+      "[Intersection of Anvil and Equid]"
+    ],
+    "description": [
+      "The wide intersection is well-traveled by horses, wagons, and people alike, those on foot dodging metal-shod hooves and toe-crushing wheels.  Alongside the muddy thoroughfare, dandelions bloom beneath a shield-shaped sign tacked to a wooden pole.  Free of the detritus created by both four-footed and two-footed traffic, a grass-edged narrow dirt track winds a sinuous path up a hill covered in crystalline structures of snow and bristle-head black alpine sedge."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22242": "go track",
+      "22243": "northwest",
+      "22303": "southwest",
+      "22334": "southeast",
+      "22336": "northeast"
+    },
+    "timeto": {
+      "22242": 0.2,
+      "22243": 0.2,
+      "22303": 0.2,
+      "22334": 0.2,
+      "22336": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      948,
+      600,
+      992,
+      641
+    ],
+    "uid": [
+      8208743
+    ]
+  }
+}

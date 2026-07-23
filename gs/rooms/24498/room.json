@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24498,
+    "title": [
+      "[Titan's Crown, Tempest Isle]"
+    ],
+    "description": [
+      "White clouds of steam rise up from the lake where the water has been superheated by the violent strikes of the storm.  The result is a dense fog that carries the scent of ozone.  A softly glowing hemisphere of bright white zorchar rests on the ground, perfectly aligned with one of the obsidian spires of the large ring at the center of the island."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24491": "go ring"
+    },
+    "timeto": {
+      "24491": 0.2
+    },
+    "uid": [
+      13150416
+    ]
+  }
+}

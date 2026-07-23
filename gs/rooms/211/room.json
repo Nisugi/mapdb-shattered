@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 211,
+    "title": [
+      "[Ta'Illistim, Glimaer Wey]"
+    ],
+    "description": [
+      "A view of the imposing facade of the Ta'Illistim Bank is visible at the far north end of the wey where Aelis meets Erissian Var.  Birds sing merrily along the quiet tree-lined lane, as sunlight filters through the boughs above.",
+      "A view of the imposing facade of the Ta'Illistim Bank is visible at the far north end of the wey where Aelis meets Erissian Var.  Crickets chirp quietly along the quiet tree-lined lane, as moonlight filters through the boughs above."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "210": "southwest",
+      "212": "northwest",
+      "605": "east",
+      "635": "north",
+      "20222": "go pavilion"
+    },
+    "timeto": {
+      "210": 0.2,
+      "212": 0.2,
+      "605": 0.2,
+      "635": 0.2,
+      "20222": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      589,
+      678,
+      611,
+      699
+    ],
+    "uid": [
+      13100085
+    ]
+  }
+}

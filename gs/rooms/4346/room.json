@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 4346,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "On this rocky beach stands the northeast corner of Wehnimer's Landing.  Gazing off to the north you see the great rolling waters of the Darkstone Bay while to the east can be seen the rolling hills and high plateaus that skirt the icy waters."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "3604": "south",
+      "4347": "west"
+    },
+    "timeto": {
+      "3604": 0.2,
+      "4347": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1031,
+      40,
+      1041,
+      50
+    ],
+    "tags": [
+      "broken twig",
+      "meta:forage-sensed:day:2022-09",
+      "strand of seaweed"
+    ],
+    "uid": [
+      9046
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18289,
+    "title": [
+      "[Saewehna Jungle, Wilds]"
+    ],
+    "description": [
+      "The brilliant hues of hundreds of flowers are muted in the shadows of night, the closed blossoms lining thick liana vines wrapped around massive trees.  Delicate moonflowers, pale and glistening with mist in the dappled moonlight, compete for resources with scrubby dandelions.  Sprouting up amongst ferns and decaying logs, tall patches of blue, white, and purple larkspur sway in the cool night breeze.  Towards the south the jungle begins to thin along a rocky decline, and the faint sounds of waves can be heard."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "wayto": {
+      "18288": "climb decline",
+      "18291": "northeast",
+      "18297": "southeast"
+    },
+    "timeto": {
+      "18288": 0.2,
+      "18291": 0.2,
+      "18297": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      152,
+      267,
+      176,
+      291
+    ]
+  }
+}

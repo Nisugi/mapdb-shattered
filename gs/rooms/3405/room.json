@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 3405,
+    "title": [
+      "[Flashfeet's, Fine Footwear]"
+    ],
+    "description": [
+      "Pristine white walls accented with silvery swirls create the illusion of windblown snow.  Several clear glass tables displaying slippers and shoes sit upon luxurious white carpet.  Along the rear wall, two narrow glass shelves stand bearing several styles of boots.  Positioned between the shelves is a small sign, with a smug-looking elven clerk close by.  Off in one corner, a short stove filled with glowing embers offers limited amounts of warmth, making this room a bit colder than the rest."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3404": "east"
+    },
+    "timeto": {
+      "3404": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      759,
+      1319,
+      795,
+      1355
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4043859
+    ]
+  }
+}

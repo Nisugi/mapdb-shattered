@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3257,
+    "title": [
+      "[A Frozen Battlefield]"
+    ],
+    "description": [
+      "The ice and snow covering the ground fail to completely hide an overturned sled.  Its rails are bent and useless, the leather thongs holding the slats rotted, and the wood itself grotesquely warped.  The child's toy seems very out of place amidst the death and decay of this area."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "the Ice Plains",
+    "wayto": {
+      "3258": "southeast"
+    },
+    "timeto": {
+      "3258": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      70,
+      225,
+      80,
+      235
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      7502016
+    ]
+  }
+}

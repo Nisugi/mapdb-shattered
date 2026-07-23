@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 5073,
+    "title": [
+      "[Vornavis, West Road]"
+    ],
+    "description": [
+      "Hills that rise to the east fall away to the west, leaving a broken plain dotted with boulders and rock outcroppings.  The fields to the south of the path sport short brush and grasses.  To the north, trees stand side by side with the boulders littering the fields."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5072": "east",
+      "5074": "west"
+    },
+    "timeto": {
+      "5072": 0.2,
+      "5074": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      376,
+      359,
+      386,
+      369
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cactacae spine",
+      "elderberries",
+      "fire lily",
+      "golden buttercup",
+      "handful of currants",
+      "handful of elderberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some cactacae spine",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4212118
+    ]
+  }
+}

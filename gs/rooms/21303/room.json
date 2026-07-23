@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21303,
+    "title": [
+      "[The Librarium Annex, White]"
+    ],
+    "description": [
+      "Every surface of this chamber is cast in white and glass.  Against pale walls, bleached wooden bookcases and cabinets hold shelf after shelf of tidy white pages and manuscripts on glittering glass-crafted shelves.  A painted white staircase connects the chamber to the floor above, while a hint of purple indicates the way to the stairs leading back down."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "21287": "down",
+      "21304": "up"
+    },
+    "timeto": {
+      "21287": 0.2,
+      "21304": 0.2
+    }
+  }
+}

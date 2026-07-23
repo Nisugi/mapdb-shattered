@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22761,
+    "title": [
+      "[Evermore Hollow, Inner Ring]"
+    ],
+    "description": [
+      "A squat slate-shingled building with a silver coin-emblazoned sign over the entrance sits at precise angles to the cobblestone road, its face decidedly lacking windows which causes it to give off an air of sterility.  Even the manicured lawn is unremarkable and dull.  Unassuming spires hoist lackluster bulbs aloft as they line a simple path that connects the street to the structure.  Opposite, descending steps lead to a view of the canal while cooing blackbirds hover nearby."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22749": "northwest",
+      "22751": "southeast",
+      "22755": "southwest",
+      "23041": "go building"
+    },
+    "timeto": {
+      "22749": 0.2,
+      "22751": 0.2,
+      "22755": 0.2,
+      "23041": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      451,
+      405,
+      473,
+      426
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083014
+    ]
+  }
+}

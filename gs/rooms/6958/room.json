@@ -1,0 +1,66 @@
+{
+  "room": {
+    "id": 6958,
+    "title": [
+      "[Lower Dragonsclaw, Wooded Hills]"
+    ],
+    "description": [
+      "The forest thins nearer the top of the hill, and you find yourself bracing against the constant, nagging chill.  Old trees, gnarled by years of assault, shudder against the cold winds, cowering yet strong against the constant harassment of the elements."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the distant forest",
+    "wayto": {
+      "425": "go trees",
+      "6959": "up"
+    },
+    "timeto": {
+      "425": 0.2,
+      "6959": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      522,
+      388,
+      532,
+      398
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:velnalin",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      386030
+    ]
+  }
+}

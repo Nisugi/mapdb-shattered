@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18795,
+    "title": [
+      "[Spitfire, Mainmast Shrouds]"
+    ],
+    "description": [
+      "The Spitfire's rigging is anchored solidly with dead-eyes and screws sunk into the ship's sides.  Above, the shrouds angle towards the crow's nest, high above the deck.  Creaks and groans are audible as the yards move on the mast, shifted by the loll of the ship on the bay's gentle swells."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18782": "climb shrouds",
+      "18809": "up"
+    },
+    "timeto": {
+      "18782": 0.2,
+      "18809": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      270,
+      420,
+      306,
+      457
+    ]
+  }
+}

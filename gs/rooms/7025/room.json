@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 7025,
+    "title": [
+      "[Castle Darkstone, Outer Ward]"
+    ],
+    "description": [
+      "Two huge D-shaped towers here form a massive gatehouse which guards the entrance to the inner keep.  The walls here are much heavier in their construction than the outer curtain, and much higher.  To the north is the much smaller gatehouse."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7000": "north",
+      "7026": "south",
+      "7031": "go gatehouse"
+    },
+    "timeto": {
+      "7000": 0.2,
+      "7026": 0.2,
+      "7031": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      488,
+      509,
+      498,
+      519
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:lesser stone gargoyle",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some pennyroyal stem",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45115
+    ]
+  }
+}

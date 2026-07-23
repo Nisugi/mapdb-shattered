@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7374,
+    "title": [
+      "[Shadow Valley, Dark Pasture]"
+    ],
+    "description": [
+      "Like a wounded beast bleeding, a strange red mist oozes from the ground.  The stench is awful and you are forced to choke back your last meal."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7347": "northeast",
+      "7375": "southwest"
+    },
+    "timeto": {
+      "7347": 0.2,
+      "7375": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1015,
+      836,
+      1023,
+      844
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "creature:shadow mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2161015
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14970,
+    "title": [
+      "[Melgorehn's Crossing, Glade]"
+    ],
+    "description": [
+      "Grand cottages have been erected along the borders of the glade.  They quite obviously belong to the rich or noble, such is the quality of their construction.  People stroll along a cobblestone walkway that proceeds north and east.  Lining the walkway, split log benches offer a comfortable resting spot from which to enjoy the soothing drone of the river.  At the center of the clearing, a carved wooden statue of a water sprite stares back at you."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14969": "go walkway"
+    },
+    "timeto": {
+      "14969": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      278,
+      622,
+      296,
+      641
+    ],
+    "tags": [
+      "some pothinir grass"
+    ],
+    "uid": [
+      702219
+    ]
+  }
+}

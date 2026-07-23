@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19511,
+    "title": [
+      "[Feymist Cemetery, Mound]"
+    ],
+    "description": [
+      "The ground is completely barren, void of any vegetation.  Random bits of skulls and bones litter the mound, which is topped with a twisted iron gravemarker.  The smell of old blood wafts in the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19507": "southwest",
+      "19514": "northeast"
+    },
+    "timeto": {
+      "19507": 0.2,
+      "19514": 0.2
+    }
+  }
+}

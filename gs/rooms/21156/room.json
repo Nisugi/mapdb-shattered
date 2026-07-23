@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21156,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "The path lining the inner wall widens, and the evenly spaced parapets are all the same height.  Assorted ammunition is piled in oak crates situated between each low point in the sturdy, stone wall."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21155": "west",
+      "21164": "east"
+    },
+    "timeto": {
+      "21155": 0.2,
+      "21164": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      431,
+      703,
+      445,
+      717
+    ]
+  }
+}

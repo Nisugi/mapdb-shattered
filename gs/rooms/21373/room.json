@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 21373,
+    "title": [
+      "[Fangs of the Serpent, Gateway]"
+    ],
+    "description": [
+      "The small plateau rests amidst an immense cavern lit by the ghostly glow of moss clinging to huge limestone stalagtites bearing down from the ceiling.  Answering stalagmites, sharp as a serpent's fangs, sprout out from the cavern floor.  To either side of the plateau is a precipitous drop into the darkness below, the only occupant of which is the howling wind.  At the center of the stony slab is an immense stone serpent head with massive ivory fangs bared.  Five crystal pillars encircle the statue."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "21372": "touch tile",
+      "21374": "go portal"
+    },
+    "timeto": {
+      "21372": 0.2,
+      "21374": 0.2
+    },
+    "tags": [
+      "sanctum"
+    ],
+    "uid": [
+      4900340
+    ]
+  }
+}

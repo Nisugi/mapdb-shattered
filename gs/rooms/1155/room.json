@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 1155,
+    "title": [
+      "[Locksmehr River Trail, Swamp]"
+    ],
+    "description": [
+      "An ankle-deep swamp covers this low spot of the forest; the murky water ripples concentric circles away from every footstep.  Small gnats swarm through the heavy air, darting at anything that moves.  The soft buzzing of the bugs blends in with the constant singing of tree frogs in nature's ambient harmony."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1154": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'north'",
+      "1156": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'south'"
+    },
+    "timeto": {
+      "1154": 0.2,
+      "1156": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      656,
+      355,
+      666,
+      365
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "calamia fruit",
+      "creature:great boar",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13000037
+    ]
+  }
+}

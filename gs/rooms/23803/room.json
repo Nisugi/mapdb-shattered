@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23803,
+    "title": [
+      "[Frostmain Docks, Rimy Pier]"
+    ],
+    "description": [
+      "The thoroughfare of the starboard pier is wide and largely clear of debris.  Rotting barrels crowd to the sides of the dock, sprouting from heaps of netting, lines, and twine that have been similarly abandoned.  The cold has glazed all surfaces with a glistening coat of rime."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23802": "south",
+      "23804": "north"
+    },
+    "timeto": {
+      "23802": 0.2,
+      "23804": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2138,
+      858,
+      2220,
+      937
+    ],
+    "uid": [
+      7133021
+    ]
+  }
+}

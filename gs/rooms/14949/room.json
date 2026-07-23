@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 14949,
+    "title": [
+      "[Meadowlands, Shepherd's Way]"
+    ],
+    "description": [
+      "A quaint cobbled road is bordered by a fieldstone wall and cabins spaced along its way.  Generous poplar trees shade the thoroughfare, and lush yew bushes edge its perimeter.  On either side, the cabins are shingled with slate tiles.  The buildings are well-fashioned and tidy, and project a prosperous image."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14631": "north",
+      "14950": "west",
+      "14954": "south",
+      "14956": "east"
+    },
+    "timeto": {
+      "14631": 0.2,
+      "14950": 0.2,
+      "14954": 0.2,
+      "14956": 0.2
+    },
+    "uid": [
+      702113
+    ]
+  }
+}

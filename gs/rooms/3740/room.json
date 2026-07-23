@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 3740,
+    "title": [
+      "[Silvergate, Lion's Den Pub]"
+    ],
+    "description": [
+      "Bemused, your eyes wander around this well-occupied lounge.  Happy conversations drift on the air with only an occasional voice rising in heated argument.  A serving maid deftly weaves her way from the bar through the maze of tables arranged in the center of the room, serving platter expertly balanced in her hands.  Among the high-backed booths lining the walls, you see one that appears to be unoccupied."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "3736": "southeast",
+      "3739": "south",
+      "3743": "east"
+    },
+    "timeto": {
+      "3736": 0.2,
+      "3739": 0.2,
+      "3743": 0.2
+    },
+    "image": "wl-silvergate_inn-1487242763.png",
+    "image_coords": [
+      757,
+      236,
+      841,
+      291
+    ],
+    "uid": [
+      109011
+    ]
+  }
+}

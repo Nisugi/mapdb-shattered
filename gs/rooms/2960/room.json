@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 2960,
+    "title": [
+      "[Abbey Prioress' Garderobe]"
+    ],
+    "description": [
+      "The small laver beneath the window is still topped by a brass puma-shaped spout, green with age and corrosion.  A lead pipe leads from the drain of the laver through the wooden latrine covering.  On a small shelf above the laver are the remains of the small cistern."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "2959": "west"
+    },
+    "timeto": {
+      "2959": 0.2
+    }
+  }
+}

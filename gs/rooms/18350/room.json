@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 18350,
+    "title": [
+      "[South Crossing, Riverbank]"
+    ],
+    "description": [
+      "The breeze stirs intermittently, bringing with it the smell of roasted acorns from the kitchen of a nearby home.  Not far to the south, the grasslands begin to give way to a thick forest."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14969": "north",
+      "18351": "southwest",
+      "18357": "south"
+    },
+    "timeto": {
+      "14969": 0.2,
+      "18351": 0.2,
+      "18357": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      191,
+      693,
+      208,
+      712
+    ],
+    "tags": [
+      "stalk of goldenrod",
+      "wild gooseberry"
+    ],
+    "uid": [
+      702214
+    ]
+  }
+}

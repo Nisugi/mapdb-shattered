@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 12046,
+    "title": [
+      "[Old Ta' Faendryl, Foothill Base]"
+    ],
+    "description": [
+      "A narrow path leads up the side of a steep foothill to the south and winds down into a wide, shallow valley to the west. To the east, the landscape stretches out into a wide open meadow.  A series of ridges, crisscrossed into rectangles and squares, covers the ground.  The slender mounds of earth and stone mark the final remains of the structures that once huddled within the shadow of the city walls."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11989": "go path",
+      "12047": "west",
+      "12065": "northeast"
+    },
+    "timeto": {
+      "11989": 0.2,
+      "12047": 0.2,
+      "12065": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      564,
+      306,
+      574,
+      316
+    ],
+    "tags": [
+      "blaestonberry blossom",
+      "crimson dragonstalk",
+      "fennel bulb",
+      "handful of huckleberries",
+      "handful of mustard seeds",
+      "handful of raspberries",
+      "honeysuckle vine",
+      "juicy plum",
+      "large sunflower",
+      "nettle leaf",
+      "pepperthorn root",
+      "rose-marrow root",
+      "small apple",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some barley grass",
+      "some brostheras grass",
+      "some sovyn clove",
+      "some wild sage",
+      "some wiregrass",
+      "spearmint leaf",
+      "sprig of columbine",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of lavender",
+      "sprig of mournbloom",
+      "sprig of wild phlox",
+      "stalk of monkeyflower",
+      "tarweed plant",
+      "wild chokecherry",
+      "wild orchid",
+      "wild pansy blossom",
+      "wood violet"
+    ],
+    "uid": [
+      17004083
+    ]
+  }
+}

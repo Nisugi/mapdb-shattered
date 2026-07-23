@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22959,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "Rooftops appear behind high green reeds scattered along the gently sloping riverfront, the muddy strand trampled with myriad footprints.  Luminous white pebbles litter the shoreline creating a rough path away from the water's edge, through the reeds and disappearing over a grassy bank.  An assortment of abandoned luggage is piled high in a small white boat run aground on the eastern riverbank."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22886": "go bank",
+      "23488": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22886": 0.2,
+      "23488": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      982,
+      375,
+      1005,
+      394
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083384
+    ]
+  }
+}

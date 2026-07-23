@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19298,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Deep furrows through the grassy terrain wind past a line of small rectangular structures with wooden latches on the doors.  An old slash pine, its trunk gnarled and bent to the forces of time, grows almost horizontally due to its deformity."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19297": "southeast",
+      "19299": "go structure",
+      "19300": "go wagon",
+      "19301": "northwest"
+    },
+    "timeto": {
+      "19297": 0.2,
+      "19299": 0.2,
+      "19300": 0.2,
+      "19301": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      750,
+      214,
+      787,
+      251
+    ]
+  }
+}

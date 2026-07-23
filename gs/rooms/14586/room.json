@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 14586,
+    "title": [
+      "[Mercantylers' Hall, Registrar]"
+    ],
+    "description": [
+      "Shelves full of ledgers clutter this small office. The dust is extremely thick on some of the ledgers suggesting that they may not have been looked at in years, if not ages.  The working area of the office is separated from the rest by a blue silken curtain."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5611": "go door",
+      "14587": "go curtain"
+    },
+    "timeto": {
+      "5611": 0.2,
+      "14587": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      2120500
+    ]
+  }
+}

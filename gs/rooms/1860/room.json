@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 1860,
+    "title": [
+      "[Citrine Street, In the Hedge]"
+    ],
+    "description": [
+      "The boxwood surrounds a small clearing, making it seem protected even though a bit stuffy in the island heat.  Birdsong serenades the enclosure, its performers well hidden within the hedge."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "wayto": {
+      "1859": "out",
+      "12380": "go door"
+    },
+    "timeto": {
+      "1859": 0.2,
+      "12380": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      114,
+      303,
+      150,
+      339
+    ]
+  }
+}

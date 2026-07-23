@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14915,
+    "title": [
+      "[Contemplation Canyon, Trailhead]"
+    ],
+    "description": [
+      "A small clearing gives way to a narrow southeasterly trail that traces along a rushing creek.  Rounded stones in a myriad of hues line the bed of the waterway, some built up in spots to create small burbling fountains.  Moonlight drifting down through the leafy canopy overhead playfully sparkles on the glistening protrusions.",
+      "A small clearing gives way to a narrow southeasterly trail that traces along a rushing creek.  Rounded stones in a myriad of hues line the bed of the waterway, some built up in spots to create small burbling fountains.  Sunlight drifting down through the leafy canopy overhead playfully sparkles on the glistening protrusions."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14914": "north",
+      "14916": "southeast"
+    },
+    "timeto": {
+      "14914": 0.2,
+      "14916": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1235,
+      551,
+      1257,
+      575
+    ],
+    "uid": [
+      101109
+    ]
+  }
+}

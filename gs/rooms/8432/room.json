@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 8432,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This is the southern bank of a fast moving stream that runs roughly west to east.  Spanning the steep walled gully that holds the swiftly moving water is a large elm tree which serves as a makeshift bridge."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7160": ";e move 'go tree'; waitrt?",
+      "8433": "south"
+    },
+    "timeto": {
+      "7160": 10.0,
+      "8433": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      713,
+      544,
+      723,
+      554
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16003
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 735,
+    "title": [
+      "[Ta'Illistim, Mzaarine Bazaar]"
+    ],
+    "description": [
+      "In an attempt to draw customers, a quartet of musicians have set up in front of a row of storefronts.  Their effervescent music draws a small crowd and enthusiastic applause after every piece.  Several merchants watch appreciatively outside the doorways of their cozy shops.",
+      "A few patrons walk the cobblestones of the bazaar at night, their faces illuminated by glaesine-paned lanterns set before a row of storefronts.  Several of the shops have closed for the evening, thick curtains concealing the merchandise within.",
+      "In an attempt to draw customers, a quartet of musicians have set up in front of a row of storefronts.  Their effervescent music draws a small crowd and enthusiastic applause after every piece.  Several merchants watch appreciately outside the doorways of their cozy shops."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "734": "southeast",
+      "736": "northeast"
+    },
+    "timeto": {
+      "734": 0.2,
+      "736": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1373,
+      638,
+      1389,
+      654
+    ],
+    "uid": [
+      737008
+    ]
+  }
+}

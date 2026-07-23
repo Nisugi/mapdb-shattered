@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 3804,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "The only furnishings in this cold, barren cell are a rusted, iron bunk chained to one wall and a few wisps of rotted straw to cover the filthy, cracked floor.  Names, dates, even fragments of poetry and sentiments of despair are carved into the rough, stone wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3623": "out"
+    },
+    "timeto": {
+      "3623": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      56,
+      1063,
+      66,
+      1073
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:stone sentinel",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      42010
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20993,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Splitting the path in two, a massive oak tree provides shade and shelter during the day.  Squirrels chitter overhead, cavorting in the playground of dried leaves and acorns.  A cornucopia wraps around the tree's base, overflowing with offerings themed to the harvest and to the bounty of nature."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20992": "east",
+      "20994": "west"
+    },
+    "timeto": {
+      "20992": 0.2,
+      "20994": 0.2
+    }
+  }
+}

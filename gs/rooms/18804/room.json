@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18804,
+    "title": [
+      "[Spitfire, Forecastle Starboard]"
+    ],
+    "description": [
+      "The deck of the forecastle displays an intricate pattern of inlaid woods.  Deep mahogany contrasts with lighter-hued maoral wood and pine, crafted into an image of a mariner's compass.  Off the starboard rail, a shapely sloop tacks toward the mouth of the bay, needing no help in the brisk breeze.  The cries of seabirds overhead mingle with the bright melody of the minstrels strolling the wharf."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18781": "west",
+      "18802": "climb stairs",
+      "18807": "northwest"
+    },
+    "timeto": {
+      "18781": 0.2,
+      "18802": 0.2,
+      "18807": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      161,
+      166,
+      198,
+      205
+    ]
+  }
+}

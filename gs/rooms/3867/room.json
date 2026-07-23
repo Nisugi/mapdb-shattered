@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 3867,
+    "title": [
+      "[Boreas Ridge, Zephyr Lane]"
+    ],
+    "description": [
+      "The elevation here offers a spectacular view of the hills below cast in a pale glow of available moonlight, with beautiful well-groomed trees towering over the vista.  Recessed paths lit by small lanterns lead to elaborate estates carved into the mountainside, some nearly obscured by bushes.",
+      "The elevation here offers a spectacular view of the hills below, with beautiful well-groomed trees towering over the vista.  Recessed paths lead to elaborate estates carved into the mountainside, some nearly obscured by bushes."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "wayto": {
+      "16154": "northeast",
+      "16306": "go stairs"
+    },
+    "timeto": {
+      "16154": 0.2,
+      "16306": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1005,
+      155,
+      1015,
+      165
+    ]
+  }
+}

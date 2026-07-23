@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 2944,
+    "title": [
+      "[Abbey Courtyard]"
+    ],
+    "description": [
+      "Rising sharply, the granite stones of the abbey are dark with time and worn by the elements.  Broad stone steps lead to a wide, uncovered porch with a low balustrade.  Huge stone urns lie shattered in the courtyard, their thick shards piercing upwards through the light covering of snow."
+    ],
+    "paths": [
+      "Obvious paths: southwest, up"
+    ],
+    "wayto": {
+      "2940": "southwest",
+      "2945": "up"
+    },
+    "timeto": {
+      "2940": 0.2,
+      "2945": 0.2
+    },
+    "tags": [
+      "calmintha flower"
+    ]
+  }
+}

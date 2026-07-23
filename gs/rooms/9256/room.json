@@ -1,0 +1,113 @@
+{
+  "room": {
+    "id": 9256,
+    "title": [
+      "[Northern Caravansary, Green]"
+    ],
+    "description": [
+      "Four large dogwood trees stand at the northern, eastern, southern and western corners of this patch of grass, forming a refuge from the dust and odors of the pens to the west and the smoke from a campsite to the east.  A row of merchant wagons lines the southern wall of the palisade."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast, south, southwest, northwest"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9243": "north",
+      "9244": "northwest",
+      "9245": "go pens",
+      "9247": "southwest",
+      "9249": "south",
+      "9251": "southeast",
+      "9253": "go campsite",
+      "9255": "northeast"
+    },
+    "timeto": {
+      "9243": 0.2,
+      "9244": 0.2,
+      "9245": 0.2,
+      "9247": 0.2,
+      "9249": 0.2,
+      "9251": 0.2,
+      "9253": 0.2,
+      "9255": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      115,
+      357,
+      125,
+      367
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "angelica root",
+      "ayana leaf",
+      "ayana weed",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "brostheras grass",
+      "bunch of wild grapes",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "fire lily",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of huckleberries",
+      "handful of raspberries",
+      "heath aster",
+      "huckleberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:mapcategory:Vornavis",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Trail to Vornavis",
+      "motherwort",
+      "murdroot",
+      "nightbloom blossom",
+      "node",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "raspberries",
+      "red clover blossom",
+      "rose-marrow root",
+      "small apple",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small violet",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "trollfear mushroom",
+      "vermilion fire lily",
+      "wavepetal blossom",
+      "white clover blossom",
+      "white lily",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746003
+    ]
+  }
+}

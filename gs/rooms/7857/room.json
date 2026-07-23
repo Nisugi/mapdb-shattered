@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7857,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "The howling of the wind resounds through your head, lulling you into a half-trance as you stumble over the ice.  The flying ice and snow pelting you leave you as numb in body as the wind has left you in mind, leading your thoughts downward in a spiral of near hopelessness.  Night seems absolute here, and try as you might to recall it, the memory of the sun's warmth eludes you.",
+      "The howling of the wind resounds through your head, lulling you into a half-trance as you stumble over the ice.  The flying ice and snow pelting you leave you as numb in body as the wind has left you in mind, leading your thoughts downward in a spiral of near hopelessness."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "3682": "west",
+      "7858": "southeast"
+    },
+    "timeto": {
+      "3682": 0.2,
+      "7858": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      987,
+      714,
+      997,
+      724
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153026
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8104,
+    "title": [
+      "[Luinne Bheinn, Outer Watch]"
+    ],
+    "description": [
+      "A bit north of the trail lies a patch of arable land.  Poorly growing turnips and potatos show off their stunted greenery.  It also looks like there is some type of farm equipment on the far side of the fields.  A pathetic-looking scarecrow fails miserably at its task, a black bird resting contentedly on one of its shoulders."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8103": "west",
+      "8105": "east"
+    },
+    "timeto": {
+      "8103": 0.2,
+      "8105": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      939,
+      931,
+      949,
+      941
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251022
+    ]
+  }
+}

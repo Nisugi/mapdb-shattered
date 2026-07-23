@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 360,
+    "title": [
+      "[East Row, Holly Road]"
+    ],
+    "description": [
+      "As if trying to hide the log fortifications to the east, a thick patch of mature holly bushes grow unattended in wild and splaying directions.  Their scraggly branches reach the ground and almost over the wall, clearly accomplishing the intended purpose."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "357": "west"
+    },
+    "timeto": {
+      "357": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1450,
+      118,
+      1460,
+      128
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731025
+    ]
+  }
+}

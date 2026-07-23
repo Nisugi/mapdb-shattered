@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 14531,
+    "title": [
+      "[Tropics Trail, Stream]"
+    ],
+    "description": [
+      "The stone-lined path follows a narrow, crystal clear stream as it flows over dark, river-worn stones.  Birds of all varieties congregate on the sandy banks, bathing themselves in shallow pools.  Flying free overhead, the feathered creatures soar through the dense cover provided by groves of thickly planted rainforest trees."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "14518": "southeast",
+      "14532": "north"
+    },
+    "timeto": {
+      "14518": 0.2,
+      "14532": 0.2
+    },
+    "uid": [
+      411171
+    ]
+  }
+}

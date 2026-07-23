@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22049,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Streaked here and there with veins of citrine, the reddish stone walls are honeycombed with hollows holding huge coffins of precious metal.  Gold and silver and platinum glint in the murky darkness, shining here and there with adorning jewels.  Ravens are painted on the walls in a vast black flock that veers toward the northeast."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22047": "northwest",
+      "22050": "northeast"
+    },
+    "timeto": {
+      "22047": 0.2,
+      "22050": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      524,
+      558,
+      539,
+      572
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503454
+    ]
+  }
+}

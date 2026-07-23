@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21042,
+    "title": [
+      "[The F'Eyrie, Trail Split]"
+    ],
+    "description": [
+      "Along the crater rim the rocky path splits around a small peak covered with craggy rocks and blackened nests.  Ash covers the small spire, as well as a treacherous path that's dangerously close to a gaping crater of molten lava.  Clouds of noxious fumes drift from east to west overhead."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21041": "southeast",
+      "21043": "northwest",
+      "21052": "northeast"
+    },
+    "timeto": {
+      "21041": 0.2,
+      "21043": 0.2,
+      "21052": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      100,
+      197,
+      129,
+      225
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023111
+    ]
+  }
+}

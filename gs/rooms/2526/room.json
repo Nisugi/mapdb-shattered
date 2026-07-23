@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 2526,
+    "title": [
+      "[Icemule Trace, Snowy Plains]"
+    ],
+    "description": [
+      "Massive boulders and rocks lie to the sides of the rough trail as it winds its way up into the majestic mountains.  The whistling wind has increased and even though you had not thought it possible, it has become colder."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2525": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'east'",
+      "2527": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'west'"
+    },
+    "timeto": {
+      "2525": 0.2,
+      "2527": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      1012,
+      554,
+      1022,
+      564
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "broken twig",
+      "creature:ghost wolf",
+      "ironfern root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4044111
+    ]
+  }
+}

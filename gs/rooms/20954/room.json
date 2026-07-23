@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20954,
+    "title": [
+      "[Delirium Manor, Crawlspace]"
+    ],
+    "description": [
+      "Clouds of dust and dried rodent feces billow up with even the lightest passing footstep.  Nails protrude downward from the low, slanted roofline overhead, posing significant threat to the taller races.  Perched atop a decapitated rocking horse, a small eyeless troll doll holds on tightly to unattached remnants of reins."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20956": "east",
+      "20957": "west"
+    },
+    "timeto": {
+      "20956": 0.2,
+      "20957": 0.2
+    }
+  }
+}

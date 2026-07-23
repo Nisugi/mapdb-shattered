@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19492,
+    "title": [
+      "[Black Banyan, Northerly Limb]"
+    ],
+    "description": [
+      "The wide branch is pitted and scored along its top surface and is missing most of its bark.  Largely flat, a few natural knots in the wood have been sanded down, creating gentle, but not fall-inducing, rises in the otherwise flat walkway.  A natural pocket in the nearby tree trunk forms an arch, next to which is hung a lantern.  The light doesn't do much to penetrate the darkness beyond the edge of the bough."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19185": "go arch",
+      "19493": "north"
+    },
+    "timeto": {
+      "19185": 0.2,
+      "19493": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1243,
+      672,
+      1279,
+      707
+    ]
+  }
+}

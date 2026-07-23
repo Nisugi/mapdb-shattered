@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18269,
+    "title": [
+      "[Saewehna Lagoon]"
+    ],
+    "description": [
+      "The water expands all around in a blanket of rippling, near-black liquid that changes in hue as moonlight glistens upon it.  The sounds of nocturnal wildlife are accompanied by the rush of the waterfall, and foam collects on the surface of the water as the influx of liquid is fed into the pool from above.  Water laps at the shoreline constantly, wearing down the stones that cling to the edge of the soil stubbornly."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18267": "go shoreline",
+      "18320": "swim southeast",
+      "18329": "swim south"
+    },
+    "timeto": {
+      "18267": 0.2,
+      "18320": 0.2,
+      "18329": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      967,
+      385,
+      979,
+      397
+    ]
+  }
+}

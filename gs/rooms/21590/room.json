@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21590,
+    "title": [
+      "[Molskroen Hall, Entry]"
+    ],
+    "description": [
+      "Bright white stucco walls rise from the golden linden floor towards the exposed rafter ceiling, their stippled faces interrupted on the north by dark green shutters that flank glass-free windows.  Strings of frosted globes, each housing starflies and fireflies, attached to hooks on the rafters stretch in labyrinthine patterns throughout the room and provide a soft illumination.  Porcelain urns filled with flowers flank a pair of copper-bound benches along the southern wall."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21589": "out",
+      "21692": "west",
+      "21699": "east"
+    },
+    "timeto": {
+      "21589": 0.2,
+      "21692": 0.2,
+      "21699": 0.2
+    },
+    "uid": [
+      7118501
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22681,
+    "title": [
+      "[The Broken Stein, Backroom]"
+    ],
+    "description": [
+      "Barely larger than a closet, the small room uses a single candle set within a niche as its sole source of illumination.  Boxes and crates are arranged to create a makeshift desk against the bricks of the eastern wall, while the western side has been left free of any debris that would impede movement to the oaken door."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22680": "out",
+      "22682": ";e if UserVars.rogue_password.nil? or UserVars.rogue_password.empty?; echo 'No Rogue Guild password has been set.'; echo 'example:  ;set change rogue_password kick, slap, turn, scratch, kick, slap'; exit; end; fput 'lean door'; UserVars.rogue_password.split(/, */).each { |verb| fput \"#{verb} door\" }; fput 'go door'"
+    },
+    "timeto": {
+      "22680": 0.2,
+      "22682": ";e if Char.prof == 'Rogue'; 1.6; else; nil; end"
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      801,
+      340,
+      816,
+      353
+    ],
+    "tags": [
+      "meta:mapcategory:Guilds",
+      "meta:mapcategory:Isle of the Four Winds",
+      "meta:mapcategory:Premium",
+      "meta:mapname:Isle of the Four Winds - Rogue Guild",
+      "meta:mapshortname:Rogue Guild (FWI)"
+    ],
+    "uid": [
+      265303
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18931,
+    "title": [
+      "[Spitfire, Coach House Cabin]"
+    ],
+    "description": [
+      "Alternating light and dark woods panel the bulkheads of the cabin.  On the deck is a thick piled rug, woven with an intricate image of a battle -- an apropos setting for the weaponry and armor on display in front of a large mural painted directly on the wall.  The bunk and any furnishings that would accommodate lodging here have been removed, making room for the business of commerce."
+    ],
+    "paths": [
+      "Obvious exits: west",
+      "Obvious exits: east, west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18816": "west",
+      "19901": "east"
+    },
+    "timeto": {
+      "18816": 0.2,
+      "19901": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      975,
+      609,
+      1009,
+      643
+    ]
+  }
+}

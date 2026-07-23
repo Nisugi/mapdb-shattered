@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 14658,
+    "title": [
+      "[Museum Gallery, East Wing]"
+    ],
+    "description": [
+      "There is nothing in this room except dust and empty space."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14655": "west"
+    },
+    "timeto": {
+      "14655": 0.2
+    },
+    "uid": [
+      28031
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20253,
+    "title": [
+      "[Caligos Isle, Pier Terminus]"
+    ],
+    "description": [
+      "Unlit lanterns of brass and glass sway frenetically as the fierce winds whip across the exposed far end of the pier, where a three-masted sailing vessel tugs against its secure mooring lines.  Despite the occasional deluge of salty spray, the surface feels sturdy and safe with a coarse coating of black coral dust giving purchase to the footing.  Beyond the railing, the white-capped sea reaches out to touch the horizon in all directions.",
+      "Brilliantly glowing lanterns of brass and glass sway frenetically as the fierce nighttime winds whip across the exposed far end of the pier, where a three-masted sailing vessel tugs against its secure mooring lines.  Despite the occasional deluge of salty spray, the surface feels sturdy and safe with a coarse coating of black coral dust giving purchase to the footing.  Beyond the railing, a dark and restless sea stretches outward, melding at the horizon with a star-encrusted skyline."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Damsel of the Deep",
+    "wayto": {
+      "1933": "go gate",
+      "20251": "north",
+      "20540": "go gangplank"
+    },
+    "timeto": {
+      "1933": 0.2,
+      "20251": 0.2,
+      "20540": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      271,
+      747,
+      284,
+      760
+    ]
+  }
+}

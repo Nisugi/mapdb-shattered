@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 2302,
+    "title": [
+      "[Icemule Trace, South Road]"
+    ],
+    "description": [
+      "A silvery sheen from something up north catches your eye over the heads of the crowds.  No matter the time of day or night, this stretch of road always seems busy.  A young halfling girl, dressed in the livery of the Silvermule Gaming Hall, rushes past you to deliver a message."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2300": "north",
+      "2408": "west",
+      "2409": "south",
+      "20239": ";e move 'go rift'; UserVars.shattered_nexus_exit = '2302'",
+      "24032": ";e move('go doorframe');UserVars.mapdb_talondown_origin = 2302;"
+    },
+    "timeto": {
+      "2300": 0.2,
+      "2408": 0.2,
+      "2409": 0.2,
+      "20239": 0.2,
+      "24032": 0.4
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      583,
+      876,
+      619,
+      912
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042229
+    ]
+  }
+}

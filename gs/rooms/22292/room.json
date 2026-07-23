@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22292,
+    "title": [
+      "[Tourney, Entry of the Dragon]"
+    ],
+    "description": [
+      "A milieu of potential combatants set about their preparations in this large, open field - readying themselves for the challenge ahead.  Beside a plum-ribboned gate, an entry table accepts new registrants as they arrive.  Stableboys lead silvered and purple caparison-bedecked mounts from an enclosed paddock to each rider in turn.  Across the way, a large weapon rack and a display of shields provide selections for each rider to equip themselves before engaging in the contest that awaits."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": false,
+    "wayto": {
+      "22291": "out"
+    },
+    "timeto": {
+      "22291": 0.2
+    },
+    "uid": [
+      8208002
+    ]
+  }
+}

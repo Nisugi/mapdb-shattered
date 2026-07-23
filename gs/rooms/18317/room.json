@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18317,
+    "title": [
+      "[Saewehna Lagoon, Shore]"
+    ],
+    "description": [
+      "The melodic sound of the falls is easily heard from this location, the insurgence of water causing the lagoon to ripple with the ebb and flow of the current against the edges of the shore.  The constant dampness infused into the air from the water leaves the thick carpet of moss and plants glistening with dew, while the various flowers sparkle with reflected moonlight upon their own damp surfaces."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18267": "northeast",
+      "18318": "go lagoon",
+      "18332": "south"
+    },
+    "timeto": {
+      "18267": 0.2,
+      "18318": 0.2,
+      "18332": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      914,
+      374,
+      938,
+      398
+    ]
+  }
+}

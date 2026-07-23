@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20412,
+    "title": [
+      "[Bloodlet it Go, Triage]"
+    ],
+    "description": [
+      "A line of hard wooden chairs is set against one wall of this spacious tent, directly across from an embroidered tapestry.  One corner is occupied by a tall fireleaf cabinet, its battered fiery-hued doors open wide to display several items of hanging clothing.  The wind periodically causes the canvas walls of the tent to ripple, sending the coppery scent of blood flowing through the space."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20410": "out",
+      "20434": "north"
+    },
+    "timeto": {
+      "20410": 0.2,
+      "20434": 0.2
+    }
+  }
+}

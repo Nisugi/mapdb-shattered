@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 7254,
+    "title": [
+      "[Graveyard, Boggy Path]"
+    ],
+    "description": [
+      "The overgrown trail that winds through the scrawny trees to the east sinks deep into the bog here, barely forming patches of ground solid enough to walk on.  The darkness is deeper and the swamp gas thicker to the west, where thick patches of scrub and twisted yew trees stand amid pits of swirling muck and water.  Two somewhat drier paths wind along the edges of the bog to the northwest and southwest."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west, northwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7253": "east",
+      "7255": "northwest",
+      "7264": "southwest",
+      "7265": "west"
+    },
+    "timeto": {
+      "7253": 0.2,
+      "7255": 0.2,
+      "7264": 0.2,
+      "7265": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      134,
+      586,
+      144,
+      596
+    ],
+    "tags": [
+      "blue whortleberry",
+      "broken twig",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "creature:greater spider",
+      "golden hook mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murkweed",
+      "some wingstem root",
+      "spotted heart mushroom",
+      "sunburst blossom",
+      "wild chokecherry",
+      "wingstem root"
+    ],
+    "uid": [
+      2162001
+    ]
+  }
+}

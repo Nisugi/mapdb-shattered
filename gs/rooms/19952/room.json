@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19952,
+    "title": [
+      "[Sanctum Tower, Second Floor]"
+    ],
+    "description": [
+      "The second floor opens onto a parlor outfitted with burnished acacia moldings that frame the high ceilings and baseboards.  Untouched by the elements, a peridot green wool-covered divan is adorned with a pair of ruched bronze silk pillows.  A colossal, perfectly articulated yierka skull stares out vacantly from above some riveted black ora doors."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest, down"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19950": "down",
+      "19953": "go doors",
+      "19957": "southwest",
+      "19961": "southeast"
+    },
+    "timeto": {
+      "19950": 0.2,
+      "19953": 0.2,
+      "19957": 0.2,
+      "19961": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      167,
+      183,
+      179,
+      198
+    ]
+  }
+}

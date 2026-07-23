@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 17837,
+    "title": [
+      "[Entry]"
+    ],
+    "description": [
+      "This small entryway is scented with the aroma of fresh loam, no doubt from the muddy boots and gardening shoes lined up on a wooden rack against one wall.  Opposite the collection of shoes, a long, simply carved oak cloak rack supports a wide variety of brushed wool cloaks in all the colors of the autumn forest."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13350": "out",
+      "17838": ";e if UserVars.rogue_password.nil? or UserVars.rogue_password.empty?; echo 'No Rogue Guild password has been set.'; echo 'example:  ;set change rogue_password kick, slap, turn, scratch, kick, slap'; exit; end; fput 'lean door'; UserVars.rogue_password.split(/, */).each { |verb| fput \"#{verb} door\" }; fput 'go door'"
+    },
+    "timeto": {
+      "13350": 0.2,
+      "17838": ";e if Char.prof == 'Rogue'; 1.6; else; nil; end"
+    },
+    "image": "en-Illistim_rogue_guild-1267238976.jpg",
+    "image_coords": [
+      453,
+      382,
+      492,
+      420
+    ],
+    "tags": [
+      "rogue guild"
+    ],
+    "uid": [
+      266005
+    ]
+  }
+}

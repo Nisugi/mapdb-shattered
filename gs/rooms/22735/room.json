@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22735,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Thick iron rings are evenly spaced along the passage and hold aloft burning torches of straw and silk.  Four barred windows, positioned midway up the eastern wall, offer a view of other chambers in the sewer complex, though one seems to be darker than the others."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22734": "north",
+      "22736": "south"
+    },
+    "timeto": {
+      "22734": 0.2,
+      "22736": 0.2
+    },
+    "uid": [
+      265427
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 1064,
+    "title": [
+      "[Glo'antern Moor]"
+    ],
+    "description": [
+      "Small tunnels no larger than a human's thigh lead underneath the massive boulder to the west.  The tunnels are certainly much too small for any person to use, as if one would really want to clamber down into the cold, moist earth here.  Occasionally a pointed, whiskered snout protrudes out from one of the tunnels, followed by a pair of squinting green eyes.  The animal pauses, surveying the area, then retreats into the tunnel again accompanied by a loud chittering."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1063": "northwest",
+      "1065": "south"
+    },
+    "timeto": {
+      "1063": 0.2,
+      "1065": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      896,
+      704,
+      906,
+      714
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:centaur",
+      "cuctucae berry",
+      "fairy primrose",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13001048
+    ]
+  }
+}

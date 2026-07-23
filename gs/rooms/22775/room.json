@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22775,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Transitioning from cobbled stones to rough-slatted wooden boardwalks, the road becomes a wide bridgelike structure that traverses the boggy ground in this section of the town.   Perched at the junction of stone and wood, a glittering golden stone-strewn footpath darts between thick bushes and staghorn sumacs.  Hovels and huts rise above the muddy road on stilts, their entrances accessible via twisting ramps."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22766": "northeast",
+      "22767": "southwest",
+      "22905": "go footpath",
+      "23101": "go dusky house",
+      "23132": "go tile-roofed hovel"
+    },
+    "timeto": {
+      "22766": 0.2,
+      "22767": 0.2,
+      "22905": 0.2,
+      "23101": 0.2,
+      "23132": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      723,
+      435,
+      745,
+      456
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083028
+    ]
+  }
+}

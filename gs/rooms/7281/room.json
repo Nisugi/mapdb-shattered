@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 7281,
+    "title": [
+      "[Slither Creek, South Bank]"
+    ],
+    "description": [
+      "A breeze moves through the area, rippling the surface of the creek.  You can hear it whisper through the forest in the distance, and it seems the trees may be trying to tell you something, if only you could understand what.  The bank slopes easily into the creek, providing you with an easy way to the water."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7280": "southwest",
+      "7282": "northeast",
+      "7296": "go creek"
+    },
+    "timeto": {
+      "7280": 0.2,
+      "7282": 0.2,
+      "7296": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      319,
+      224,
+      327,
+      232
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:cobra",
+      "creature:death dirge",
+      "ephlox moss",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pearly green vine",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some ephlox moss",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2156009
+    ]
+  }
+}

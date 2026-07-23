@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20175,
+    "title": [
+      "[Cor'rah, Jungle Thicket]"
+    ],
+    "description": [
+      "Though immersed in the darkness of night, the air retains a dense, moist heat.  No hint of the sky can be seen through the compact leafy canopy, and what little light sneaks through is barely enough to illuminate the slick vegetation and moist loamy ground.  Massive tree roots crisscross the jungle floor, their length mirroring the crosshatching of abundant, leaf-laden branches high above.  Soft dripping sounds echo eerily in the otherwise still air."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20173": "northeast",
+      "20176": "northwest",
+      "20177": "north"
+    },
+    "timeto": {
+      "20173": 0.2,
+      "20176": 0.2,
+      "20177": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1760,
+      1099,
+      1779,
+      1120
+    ]
+  }
+}

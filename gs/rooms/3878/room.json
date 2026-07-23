@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3878,
+    "title": [
+      "[East Row, Ebonwood Way]"
+    ],
+    "description": [
+      "Empty spaces to the north and south beyond the ebonwood trees allow for further construction.  Townsfolk amble by, casually chatting between moments of shopping."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west",
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "373": "east",
+      "375": "west"
+    },
+    "timeto": {
+      "373": 0.2,
+      "375": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1396,
+      221,
+      1406,
+      231
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731003
+    ]
+  }
+}

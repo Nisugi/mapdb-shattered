@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21569,
+    "title": [
+      "[Kraken's Fall, Middle Arm Ave]"
+    ],
+    "description": [
+      "Starlight silvers the avenue as it stretches away from the open-air market towards the eastern edges of town.  Clapboard bungalows with thatched rooves are surrounded by wild thistle and scraggly beach grasses that sway in the persistent seaborne breeze.  A tall signpost dangling a pristine white sign sits at the top of a pathway lined with wild blueberry bushes that leads to a small single-story building."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21545": "west",
+      "21567": "south",
+      "21570": "go building",
+      "21579": "east"
+    },
+    "timeto": {
+      "21545": 0.2,
+      "21567": 0.2,
+      "21570": 0.2,
+      "21579": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      537,
+      308,
+      551,
+      321
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118214
+    ]
+  }
+}

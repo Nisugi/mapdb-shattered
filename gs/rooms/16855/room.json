@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16855,
+    "title": [
+      "[Gooseberry Room Locker]"
+    ],
+    "description": [
+      "The grey stone walls are bare, except for brass wall sconces with candles burning cheerfully.  A woolly, rolton fur rug stretches out on the floor of this small room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "16851": "go curtain"
+    },
+    "timeto": {
+      "16851": 0.2
+    }
+  }
+}

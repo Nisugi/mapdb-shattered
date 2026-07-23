@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22407,
+    "title": [
+      "[Quit Stallin', The Shell Game]"
+    ],
+    "description": [
+      "Low to the ground fixtures are placed throughout the space, nestled within some shredded cypress mulch bedding.  A claw-footed umber oak hay rack rests upon the corner floorboards, beside a porcelain produce pail.  A display table resting in the fragrant mulch shows off the appearance of a virescent steel watering trough.  Prominently nailed near the entrance is a large parchment notice."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": false,
+    "wayto": {
+      "22406": "west",
+      "22408": "go door"
+    },
+    "timeto": {
+      "22406": 0.2,
+      "22408": 0.2
+    },
+    "uid": [
+      8209117
+    ]
+  }
+}

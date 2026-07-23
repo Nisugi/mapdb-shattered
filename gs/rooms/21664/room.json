@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21664,
+    "title": [
+      "[Cliffwalk, Verdant Pass]"
+    ],
+    "description": [
+      "A wide outcropping of flattened stones has accumulated enough sandy soil to support the growth of vegetation.  The verdant ground cover and emerald-leafed saplings stand in stark contrast to the white, vertical face of the bordering cliff.  A heavy mist rides the air currents drifting up from the ocean surface below."
+    ],
+    "paths": [
+      "Obvious paths: east, west, up"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21663": "up",
+      "21665": "west",
+      "21666": "east"
+    },
+    "timeto": {
+      "21663": 0.2,
+      "21665": 0.2,
+      "21666": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      436,
+      444,
+      449,
+      457
+    ],
+    "uid": [
+      7129010
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22697,
+    "title": [
+      "[Bathing Annex, Catwalk]"
+    ],
+    "description": [
+      "Pewter framework creates the narrow outline of the stained glass window, which depicts the image of a smiling nymph as she paddles towards a distant island.  Tight corners and cramped spacing allows for very little movement along the redwood and teak catwalk, though narrow bands of light to the east offer the hope that the space opens up closer to the light."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22693": "northeast",
+      "22696": "northwest"
+    },
+    "timeto": {
+      "22693": 0.2,
+      "22696": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      339,
+      538,
+      354,
+      552
+    ],
+    "tags": [
+      "rogue guild plant",
+      "rogue guild window"
+    ],
+    "uid": [
+      265047
+    ]
+  }
+}

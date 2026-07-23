@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19913,
+    "title": [
+      "[Sea of Fire, Lost Outpost]"
+    ],
+    "description": [
+      "A crumbling watchtower breaches up through the night-darkened expanse of the desert like a black and broken finger.  Unremitting onslaughts from the sands and wind have dwindled the stone building down to a nubby silhouette, and transformed its windows to dark and haunted eyes overlooking an insatiable and all-consuming landscape.  A doorway, little more than a gaping chasm, yawns from the base of the ruin.",
+      "A crumbling watchtower breaches up through the red-orange expanse of the desert like a broken finger.  Unremitting onslaughts from the sands and wind have dwindled the stone building down to a grey and pockmarked nub, and transformed its windows to dark and haunted eyes overlooking an insatiable and all-consuming landscape.  A doorway, little more than a gaping chasm, yawns from the base of the ruin."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19912": "north",
+      "19914": "go doorway",
+      "19916": "northeast"
+    },
+    "timeto": {
+      "19912": 0.2,
+      "19914": 0.2,
+      "19916": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      660,
+      580,
+      674,
+      593
+    ]
+  }
+}

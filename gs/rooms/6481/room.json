@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 6481,
+    "title": [
+      "[Underground Lake, In The Water]"
+    ],
+    "description": [
+      "The splashing sounds that you make as you wade through the still water of the underground lake echo off the walls of this huge cavern."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6480": "north",
+      "6482": "east",
+      "6483": "northeast",
+      "6484": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nempty_hands\nwhile Room.current == Room[6481]\nput 'swim opening'\nsleep 1\nwaitrt?\nend\nfill_hands"
+    },
+    "timeto": {
+      "6480": 0.2,
+      "6482": 0.2,
+      "6483": 0.2,
+      "6484": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      640,
+      1005,
+      650,
+      1015
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      92105
+    ]
+  }
+}

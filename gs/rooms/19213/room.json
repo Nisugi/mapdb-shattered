@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19213,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "A half-buried carcass of a large, wild pig protrudes from beneath the leaf litter.  Deep, reptilian, claw-tipped prints leading away, with the drag marks of a heavy tail between them, leave little doubt as to what sealed this porcine's fate."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19208": "south",
+      "19214": "go barn",
+      "19216": "north"
+    },
+    "timeto": {
+      "19208": 0.2,
+      "19214": 0.2,
+      "19216": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      918,
+      455,
+      956,
+      492
+    ]
+  }
+}

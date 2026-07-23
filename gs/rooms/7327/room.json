@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7327,
+    "title": [
+      "[Shadow Valley]"
+    ],
+    "description": [
+      "Dead trees reach out of the mist towards the sky, seeking to grasp some remnant of hope.  A few large white rocks break the surface of the charcoal vapors, marking the surroundings."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7326": "west",
+      "7328": "southeast",
+      "7329": "south",
+      "7330": "southwest"
+    },
+    "timeto": {
+      "7326": 0.2,
+      "7328": 0.2,
+      "7329": 0.2,
+      "7330": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1372,
+      594,
+      1382,
+      604
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "creature:shadow mare",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      389033
+    ]
+  }
+}

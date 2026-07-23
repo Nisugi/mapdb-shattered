@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18307,
+    "title": [
+      "[Saewehna Jungle, Swamp]"
+    ],
+    "description": [
+      "The jungle terrain surrenders to a swampy environment, moonlight dappling the mist with light as the thick, musty decay of leaves and rotting logs grows strong.  Vegetation is sparse, and what few shrubs and spindly trees remain frame a shadowy, narrow trail to the west.  The sounds of nocturnal life are subtle, and only a few husks of snake skins and the occasional chirp of a cricket are evidence that any creature occupies the area."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18306": "go trail",
+      "18308": "northeast"
+    },
+    "timeto": {
+      "18306": 0.2,
+      "18308": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      533,
+      362,
+      557,
+      386
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21660,
+    "title": [
+      "[Cliffwalk, Narrow Trail]"
+    ],
+    "description": [
+      "Silvery bands of moonlight reflect off of the red clay roof tiles atop several buildings in the town below the cliff side trail.  A few tavern-goers and late night revelers wander the cobblestone streets, though from this height, most look to be halflings.  The darkened trail, though narrow, is at least more level here than on the craggier faces directly above.",
+      "Sunlight reflects off of the red clay roof tiles atop several buildings in the town below the cliff side trail.  Shoppers scurry through the cobblestone streets, though from this height, most look to be halflings.  The trail, though narrow, is at least more level here than on the craggier faces directly above."
+    ],
+    "paths": [
+      "Obvious paths: east, up"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21659": "up",
+      "21667": "east"
+    },
+    "timeto": {
+      "21659": 0.2,
+      "21667": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      368,
+      512,
+      382,
+      524
+    ],
+    "uid": [
+      7129015
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19259,
+    "title": [
+      "[Abandoned Church, Pulpit]"
+    ],
+    "description": [
+      "Once able to overlook the entire church, sections of the roof have since collapsed and block the view.  Through the holes in the roof, the darkness from outside pours into the church.  Several old crates are scattered across the floor nearby a short flight of steps that lead back down to the nave."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19258": "climb steps"
+    },
+    "timeto": {
+      "19258": 0.2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 2856,
+    "title": [
+      "[Northern Mountains, Dark Caves]"
+    ],
+    "description": [
+      "The stench of decay and old blood comes from further down, adding to the distinctive foul odor only found in the lairs of large animals. Scraping can be heard from all directions, the unmistakable sound of sharp claws on stone."
+    ],
+    "paths": [
+      "Obvious exits: west, up, down"
+    ],
+    "location": "the Sleeping Lady Mountains",
+    "wayto": {
+      "2857": "up",
+      "2858": "down",
+      "2859": "west"
+    },
+    "timeto": {
+      "2857": 0.2,
+      "2858": 0.2,
+      "2859": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      221,
+      1350,
+      231,
+      1360
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4565036
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3702,
+    "title": [
+      "[Darkstone, A Dark Tunnel]"
+    ],
+    "description": [
+      "Rough outcroppings of hardened clay protrude from the walls taking on a dark green incandescence, slowly shifting in intensity as you approach them.  You feel a steady flow of air at your feet but its source is hidden in the darkness."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3701": "west",
+      "3703": "east"
+    },
+    "timeto": {
+      "3701": 0.2,
+      "3703": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      542,
+      1215,
+      552,
+      1225
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:massive troll king",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      388005
+    ]
+  }
+}

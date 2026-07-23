@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 3374,
+    "title": [
+      "[Icemule Sheriff's Office]"
+    ],
+    "description": [
+      "This office is strangely opulent in a stark contrast to the sparse outer rooms of the jailhouse.  Blue velvet drapes cover the barred windows, and a large polished glaes desk dominates the center of the room.  On the wall behind the desk hangs a small portrait."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2458": "go door"
+    },
+    "timeto": {
+      "2458": 0.2
+    },
+    "uid": [
+      4043355
+    ]
+  }
+}

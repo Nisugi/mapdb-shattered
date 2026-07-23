@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19970,
+    "title": [
+      "[Sanctum Tower, Third Floor]"
+    ],
+    "description": [
+      "Charcoal fingers of ash paint a black graffiti over the sandstone walls.  It mars a mural in once-vivid ahmdir blue, a stark depiction of a humanoid with a bronze serpent head towering over a slithering sea of selshis bodies.  Broken lanterns litter the tiled floor, their shattered glass sparking with glacial radiance in the moonlight blazing through a narrow window above.",
+      "Charcoal fingers of ash paint a black graffiti over the sandstone walls.  It mars a mural in once-vivid ahmdir blue, a stark depiction of a humanoid with a bronze serpent head towering over a slithering sea of selshis bodies.  Broken lanterns litter the tiled floor, their shattered glass sparking with angry rainbows in the daylight blazing through a narrow window above."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19968": "south",
+      "19971": "northeast"
+    },
+    "timeto": {
+      "19968": 0.2,
+      "19971": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      131,
+      251,
+      145,
+      263
+    ]
+  }
+}

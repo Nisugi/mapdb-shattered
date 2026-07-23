@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 12976,
+    "title": [
+      "[Labyrinth, The Dark Altar]"
+    ],
+    "description": [
+      "Stained and torn murals and tapestries line the wall as the path ascends upward, and the strong scent of blood and rot reaches down from above."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "The Hidden Plateau",
+    "wayto": {
+      "6245": "southwest"
+    },
+    "timeto": {
+      "6245": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1194,
+      460,
+      1212,
+      478
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:minotaur magi",
+      "creature:minotaur warrior",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2167100
+    ]
+  }
+}

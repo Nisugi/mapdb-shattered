@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18771,
+    "title": [
+      "[Spitfire, Main Deck Portside]"
+    ],
+    "description": [
+      "A brisk breeze blows across the port rail, carrying with it the smells of the bay.  A couple of burly halflings elbow -- or some might say 'knee' -- by, muttering something that sounds like \"don't much like tha cut 'a his sail, tha bloomin'...\"  They soon pass out of hearing and disappear down the companionway to the 'tween deck.  Next to the rail, narrow stairs lead up to the poop deck, where sailors are busy checking lines and swabbing the deck dry."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18768": "north",
+      "18772": "climb stairs",
+      "18774": "go hatch",
+      "18775": "east"
+    },
+    "timeto": {
+      "18768": 0.2,
+      "18772": 0.2,
+      "18774": 0.2,
+      "18775": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      16,
+      384,
+      54,
+      423
+    ]
+  }
+}

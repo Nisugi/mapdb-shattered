@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 367,
+    "title": [
+      "[East Row, Modwir Way]"
+    ],
+    "description": [
+      "High above, the clumpy foliage of scarcely planted modwirs only partially blots out view of the sky.  Heading east and west, the roadway is marked by a curb of plain cobblestone."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "365": "east",
+      "366": "west"
+    },
+    "timeto": {
+      "365": 0.2,
+      "366": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1397,
+      172,
+      1407,
+      182
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731013
+    ]
+  }
+}

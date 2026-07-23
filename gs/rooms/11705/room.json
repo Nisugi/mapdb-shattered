@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 11705,
+    "title": [
+      "[Marsh Keep, Northeast Corner]"
+    ],
+    "description": [
+      "Dead branches of a sycamore brush against the corner where the east and north walls meet.  Unlikely to have been allowed to grow so close to the walls of the keep, the tree appears to have begun and ended its life years after the occupation of the fortification ceased.  Placed throughout and upon its branches are the abandoned twig nests of unknown birds who made their home in the tree and have since departed."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11704": "west",
+      "11706": "south"
+    },
+    "timeto": {
+      "11704": 0.2,
+      "11706": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      1135,
+      334,
+      1145,
+      344
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "bright red cranberry",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      376025
+    ]
+  }
+}

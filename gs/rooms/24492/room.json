@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24492,
+    "title": [
+      "[Titan's Crown, Tempest Isle]"
+    ],
+    "description": [
+      "Jagged peaks of the crater, barely visible through the downpour, rise like teeth that would consume the sky.  The storm screams with ferocious thunder, but the roar is echoed back by the mountain's maw with equal strength.  A softly glowing hemisphere of bright white zorchar rests on the ground, perfectly aligned with one of the obsidian spires of the large ring at the center of the island."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24491": "go ring",
+      "24493": "south",
+      "24490": "north"
+    },
+    "timeto": {
+      "24491": 0.2,
+      "24493": 0.2,
+      "24490": 0.2
+    },
+    "uid": [
+      13150419
+    ]
+  }
+}

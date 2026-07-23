@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21869,
+    "title": [
+      "[Eastern Harbor, Alley]"
+    ],
+    "description": [
+      "Short and wide, the cobblestoned alley rests between several large buildings and stretches between Pelican and Cormorant Lane.  Doors leading to the backrooms of shops pockmark the structures to either side and have tightly lidded barrels next to them.  Painted in bright colors, a nearby brick wall depicts blocks of cheese, fresh breads, wine bottles, and glasses, while a pair of brass lanterns illuminates a low gate that leads into a small cafe."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21867": "north",
+      "21870": "go gate",
+      "21873": "go door",
+      "21874": "south"
+    },
+    "timeto": {
+      "21867": 0.2,
+      "21870": 0.2,
+      "21873": 0.2,
+      "21874": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3893,
+      1882,
+      3917,
+      1912
+    ],
+    "uid": [
+      3223022
+    ]
+  }
+}

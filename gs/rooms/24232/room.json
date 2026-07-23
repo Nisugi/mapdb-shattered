@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24232,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Fist-sized nodules of quartz emerging from within the rocky floor break up the prevailing pattern of parallel grooves that extends up the tunnel walls.  The passage slopes unevenly from one side to the other as it winds through the earth.  An occasional hiss sounds from further down the tunnel to the southeast, punctuated by percussive dripping."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24233": "west",
+      "24231": "southeast"
+    },
+    "timeto": {
+      "24233": 0.2,
+      "24231": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1296,
+      362,
+      1323,
+      392
+    ],
+    "uid": [
+      13041104
+    ]
+  }
+}

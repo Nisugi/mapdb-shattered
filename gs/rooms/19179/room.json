@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19179,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "A mixture of ferns and wisteria vines make travel difficult for both the tallest and the shortest of those passing by.  The moist ground is home to a prolific and nearly impenetrable stand of ferns, some of the fronds reaching four feet at their apex.  Hanging from above, the hardy wisteria clamber upward, with their thick stems holding fast to every available trunk.  The pendulous racemes drape down across the pathways like living green curtains."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19177": "southeast",
+      "19337": "north"
+    },
+    "timeto": {
+      "19177": 0.2,
+      "19337": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      343,
+      526,
+      379,
+      563
+    ]
+  }
+}

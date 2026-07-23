@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19921,
+    "title": [
+      "[Sanctum of Scales, Stone Garden]"
+    ],
+    "description": [
+      "The sandstone landscape breaks abruptly, yielding to a small, sparse garden of sculptural stones.   The statuesque rocks display a striking tonal array, ranging from fiery copper to dark bronze and rich sanguine to clay red.  A few sparse wisps of cultivated greenery trail from earthenware planters set beneath a trio of arched stained glass windows."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19920": "east",
+      "19922": "west",
+      "19923": "south"
+    },
+    "timeto": {
+      "19920": 0.2,
+      "19922": 0.2,
+      "19923": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      561,
+      218,
+      575,
+      231
+    ]
+  }
+}

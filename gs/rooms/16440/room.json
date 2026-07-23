@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16440,
+    "title": [
+      "[Firefly Villa, South Balcony]"
+    ],
+    "description": [
+      "Polished rails of golden linden ring the balcony and follow the length of the catwalk as it traverses the open air towards a large tree.  Trailing wisteria vines, their delicate purple blooms perfuming the air, decorate the walls of the inn and create delicate wreaths over the mahogany and glass-paned doors."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "wayto": {
+      "12327": "north",
+      "12328": "go glass-paned doors",
+      "16441": "go mahogany doors"
+    },
+    "timeto": {
+      "12327": 0.2,
+      "12328": 0.2,
+      "16441": 0.2
+    }
+  }
+}

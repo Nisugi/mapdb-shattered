@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 15786,
+    "title": [
+      "[Spitfire Alley, Gunner's Lane]"
+    ],
+    "description": [
+      "A billboard proudly proclaims the grand opening of a now-closed treasure shop, its owner driven out of business by the numerous false maps sold to him, resulting in some really unhappy customers.  One of those fake maps is tacked to the sign, with some comments questioning the merchant's ancestry written in red across the face."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8958": "southeast",
+      "8960": "southwest"
+    },
+    "timeto": {
+      "8958": 0.2,
+      "8960": 0.2
+    },
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      705204
+    ]
+  }
+}

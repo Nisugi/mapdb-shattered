@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 2572,
+    "title": [
+      "[Upper Trollfang, Glatoph]"
+    ],
+    "description": [
+      "A layer of frost covers everything, making the rocks slick and treacherous.  A lonely hawk glides through the clear sky, searching vainly for prey.",
+      "A layer of frost covers everything, making the rocks you can see in the faint light slick and treacherous.  A lonely owl glides through the clear sky, searching vainly for prey."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2571": "northeast",
+      "2573": "southwest"
+    },
+    "timeto": {
+      "2571": 0.2,
+      "2573": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      640,
+      708,
+      650,
+      718
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:ice troll",
+      "creature:snow crone",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      35027
+    ]
+  }
+}

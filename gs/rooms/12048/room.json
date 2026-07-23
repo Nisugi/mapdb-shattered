@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 12048,
+    "title": [
+      "[Old Ta'Faendryl, North Valley]"
+    ],
+    "description": [
+      "A massive oak tree grows across the rock-strewn path, branches spreading out in regal glory in all directions, acorns dispersed in profuse abundance about its base.  Scattered up the side of the hill are a few oak saplings, twisted and bent, like the unnourished offspring of a prolific, but uncaring despot."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12047": "east",
+      "12049": "west",
+      "12054": "climb tree"
+    },
+    "timeto": {
+      "12047": 0.2,
+      "12049": 0.2,
+      "12054": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      510,
+      309,
+      520,
+      319
+    ],
+    "tags": [
+      "blaestonberry blossom",
+      "crimson dragonstalk",
+      "fennel bulb",
+      "handful of huckleberries",
+      "handful of mustard seeds",
+      "handful of raspberries",
+      "honeysuckle vine",
+      "juicy plum",
+      "large sunflower",
+      "nettle leaf",
+      "pepperthorn root",
+      "rose-marrow root",
+      "small apple",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some barley grass",
+      "some brostheras grass",
+      "some sovyn clove",
+      "some wild sage",
+      "some wiregrass",
+      "spearmint leaf",
+      "sprig of columbine",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of lavender",
+      "sprig of mournbloom",
+      "sprig of wild phlox",
+      "stalk of monkeyflower",
+      "tarweed plant",
+      "wild chokecherry",
+      "wild orchid",
+      "wild pansy blossom",
+      "wood violet"
+    ],
+    "uid": [
+      17004081
+    ]
+  }
+}

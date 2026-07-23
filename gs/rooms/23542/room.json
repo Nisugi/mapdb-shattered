@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23542,
+    "title": [
+      "[Quinton Manse, Corridor]"
+    ],
+    "description": [
+      "Heavy drapes, thick and voluminous, trail from polished brass poles in blended shades of dark green and black, each drawn back to provide a view of the street below through whorled glass-paned windows.  Thin-striped grey-on-plum bourde fabric dominates the walls where decorative glass sconces are supported by polished faceplates.  Glass-fronted trophy cases decorate the southern walls of the corridor, their spindled legs resting upon a thick carpet of woven ebon and scarlet wool."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23149": "southwest",
+      "23543": "southeast"
+    },
+    "timeto": {
+      "23149": 0.2,
+      "23543": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084679
+    ]
+  }
+}

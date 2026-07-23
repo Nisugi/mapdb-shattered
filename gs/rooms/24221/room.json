@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24221,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Thin veins of pink granite break up the darker surrounding stone, stuttering across channels carved deep into the tunnel walls.  A pulsing amber glow beckons from the west where the tunnel empties into a larger chamber.  Broken crystal fragments litter the inclined floor, their milky facets dull in the humid darkness."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24212": "west",
+      "24233": "northeast"
+    },
+    "timeto": {
+      "24212": 0.2,
+      "24233": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1187,
+      413,
+      1222,
+      441
+    ],
+    "uid": [
+      13041102
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 24061,
+    "title": [
+      "[Garden of the Planes, Fountain]"
+    ],
+    "description": [
+      "Concentric bands of alternating cobalt, alabaster, and crimson-hued bricks spread outward from a shallow broad-basined fountain, the carefully crafted rings artistically blending with the various pathways that wend their way through the gardens.  Golden mirrors fitted with fitfully burning votives are positioned at various intervals within the foliage, the moonlight playing off of the prisms positioned before them.  Two wrought iron tables provide refreshments, while red geode benches offer space for repose."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, southwest, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24056": "northeast",
+      "24057": "east",
+      "24058": "southeast",
+      "24059": "southwest",
+      "24060": "northwest"
+    },
+    "timeto": {
+      "24056": 0.2,
+      "24057": 0.2,
+      "24058": 0.2,
+      "24059": 0.2,
+      "24060": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      755,
+      900,
+      783,
+      925
+    ],
+    "tags": [
+      "supernode"
+    ],
+    "uid": [
+      7110206
+    ]
+  }
+}

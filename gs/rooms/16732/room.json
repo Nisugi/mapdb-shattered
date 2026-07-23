@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16732,
+    "title": [
+      "[Wall of the Ravine]"
+    ],
+    "description": [
+      "Wind, strong enough to tug at clothing, whistles as it gusts through the deep ravine.  Apart from the small ledge upon which you perch, the stone wall offers little purchase to all but the hardiest plants.  A thick hemp rope leading upward disappears over the ledge above, while a thin hemp rope leading downward stretches towards the ravine floor.  Not far below, birds of prey float serenely on the rising winds, framed against the further depths of the gorge and the flowing river at its bottom."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16731": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'climb thin rope'; waitrt?",
+      "16733": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'climb thick rope'; waitrt?"
+    },
+    "timeto": {
+      "16731": 10.2,
+      "16733": 10.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      424,
+      605,
+      452,
+      629
+    ]
+  }
+}

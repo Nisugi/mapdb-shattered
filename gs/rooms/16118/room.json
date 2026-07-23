@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16118,
+    "title": [
+      "[Boreas Hills, Etesian Terrace]"
+    ],
+    "description": [
+      "Tidy cottages and homes line the road, each with a small garden in front.  Various birch trees dot the ground around and behind the cottages, while a wooden gate leads through a stone wall behind a line of magnolias.",
+      "Tidy cottages and homes line the road, their lit windows illuminating the small garden in front of each.  Various birch trees dot the ground around and behind the cottages, while a wooden gate with a lantern on each side leads through a stone wall behind a line of magnolias."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "wayto": {
+      "14994": "go gate",
+      "16141": "northwest"
+    },
+    "timeto": {
+      "14994": 0.2,
+      "16141": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1065,
+      234,
+      1075,
+      244
+    ],
+    "tags": [
+      "luckbloom blossom"
+    ]
+  }
+}

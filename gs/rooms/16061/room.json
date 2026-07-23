@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 16061,
+    "title": [
+      "[Guttin' Goods, Stock Room]"
+    ],
+    "description": [
+      "A number of featureless and weathered mannequins clutter two corners of the backroom, their bodies sporting an array of fishing attire and accessories.  A few empty ale mugs and some grimy dice rest on top of a stack of unmarked crates."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "15977": "southwest"
+    },
+    "timeto": {
+      "15977": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root"
+    ],
+    "uid": [
+      336101
+    ]
+  }
+}

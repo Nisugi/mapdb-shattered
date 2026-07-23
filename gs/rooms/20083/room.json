@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20083,
+    "title": [
+      "[Monsoon Jungle, Stepped Valley]"
+    ],
+    "description": [
+      "The hot, humid air hangs heavy over the fields of grasses and ferns.  The enclosed nature of the valley, bounded on one side by jungle highlands and on the other by foothills, results in a noticeable thickening of the island mist.  Combined, these factors create a wavy unreality atop the stepped terrain."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20013": "up",
+      "20084": "down"
+    },
+    "timeto": {
+      "20013": 0.2,
+      "20084": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      980,
+      741,
+      999,
+      760
+    ]
+  }
+}

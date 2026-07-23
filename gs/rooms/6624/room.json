@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 6624,
+    "title": [
+      "[Broken Lands, East Hall]"
+    ],
+    "description": [
+      "Several of the tall columns that support the ceiling of this vast hall have crumbled, leaving the eastern wall completely covered by rubble.  The remains of a large table juts out from the rubble, completely crushed by the collapse of the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "6622": "west"
+    },
+    "timeto": {
+      "6622": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      528,
+      817,
+      538,
+      827
+    ],
+    "tags": [
+      "creature:hooded figure"
+    ],
+    "uid": [
+      487008
+    ]
+  }
+}

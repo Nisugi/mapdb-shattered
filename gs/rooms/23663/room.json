@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23663,
+    "title": [
+      "[Evermore Hotel, Foyer]"
+    ],
+    "description": [
+      "A brass bell gleams atop a polished ebony desk across from a set of paned-glass doors, the streaming sunlight illuminating the dust motes dancing above merlot-hued carpets running the length of the dark-stained wooden floors.  Behind the desk, numerous keys hang in a wooden rack labeled with numbered brass plates above slots filled with addressed envelopes.  An arrangement of velvet-tufted sofas in assorted jewel tones fill the space in front of a walk-in fireplace of grey riverstone."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Naidem",
+    "wayto": {
+      "22758": "go doors",
+      "23664": "north",
+      "23665": "go archway",
+      "23690": "go mahogany door"
+    },
+    "timeto": {
+      "22758": 0.2,
+      "23664": 0.2,
+      "23665": 0.2,
+      "23690": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8087101
+    ]
+  }
+}

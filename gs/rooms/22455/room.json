@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22455,
+    "title": [
+      "[Ostwicke Hall, Dressing Room]"
+    ],
+    "description": [
+      "Several wooden tables stand along the western wall.  Before each table are several chairs, with a mirror hanging above the table before each seat.  Luminescent orbs glow brightly around each mirror.  A rack in the corner holds several cloaks and coats, ranging in size from halfling to human, while a single giant-sized cloak lies heaped on the floor."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22454": "east"
+    },
+    "timeto": {
+      "22454": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      674,
+      265,
+      722,
+      314
+    ],
+    "uid": [
+      8211392
+    ]
+  }
+}

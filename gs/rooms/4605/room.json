@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 4605,
+    "title": [
+      "[Griffin's Keen, Ruby Point]"
+    ],
+    "description": [
+      "Above, a jagged red peak looks close enough to touch.  Fierce wind streaming down the mountainside makes it difficult to stay on the trail, and the climb from here is very steep."
+    ],
+    "paths": [
+      "Obvious paths: northeast, down"
+    ],
+    "wayto": {
+      "4604": "down",
+      "4606": "northeast"
+    },
+    "timeto": {
+      "4604": 0.2,
+      "4606": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      691,
+      168,
+      701,
+      178
+    ]
+  }
+}

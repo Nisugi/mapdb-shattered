@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 6478,
+    "title": [
+      "[Lysierian Hills, Lake]"
+    ],
+    "description": [
+      "The water is shallow, but churns and bubbles with many currents that tug you in all directions.  The bottom of the lake here is solid rock and the footing seems to be fairly even."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6477": "go rocks",
+      "6479": "go waterfall"
+    },
+    "timeto": {
+      "6477": 0.2,
+      "6479": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      640,
+      843,
+      650,
+      853
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      92101
+    ]
+  }
+}

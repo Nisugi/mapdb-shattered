@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24281,
+    "title": [
+      "[Seething Crescent, Tunnel Mouth]"
+    ],
+    "description": [
+      "An uneven gash heralds a tunnel mouth in the eastern wall of the cavern, its descending spiral quickly winding out of sight.  Strands of thick, glutinous fiber cling to the entrance, fluttering like incongruous ribbons in the shifting air currents of the subterrane.  The spongy ground before the maw is scored with scratches, some darkened with blood, marking clear signs of a desperate struggle."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24280": "northwest",
+      "24284": "southwest",
+      "24287": "east"
+    },
+    "timeto": {
+      "24280": 0.2,
+      "24284": 0.2,
+      "24287": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      938,
+      623,
+      965,
+      648
+    ],
+    "uid": [
+      13041215
+    ]
+  }
+}

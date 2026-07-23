@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19501,
+    "title": [
+      "[Black Banyan, Southerly Limb]"
+    ],
+    "description": [
+      "The bark of the tree is crazed in a pattern of black patches and scorched white wood.  Newer unburnt rope nets surround the limb, affixed in sections over older, still sooty sisal mesh."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19500": "north",
+      "19502": "southwest"
+    },
+    "timeto": {
+      "19500": 0.2,
+      "19502": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1098,
+      892,
+      1135,
+      930
+    ]
+  }
+}

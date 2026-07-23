@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 11641,
+    "title": [
+      "[Miasmal Forest, Creek]"
+    ],
+    "description": [
+      "To the north the creek devolves into a foul-smelling quagmire.  The creek banks have collapsed, creating a mucky drift of mud and stones that crosses the slow-moving channel of the creek.  The fog swirls in chaotic, mesmerizing patterns.  Footprints lead up through the muck."
+    ],
+    "paths": [
+      "Obvious paths: south, up"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11639": "up",
+      "11642": "south"
+    },
+    "timeto": {
+      "11639": 0.2,
+      "11642": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      635,
+      433,
+      645,
+      443
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ephlox moss",
+      "some mistweed",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003054
+    ]
+  }
+}

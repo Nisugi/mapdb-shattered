@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8731,
+    "title": [
+      "[West Bank, Dock Street]"
+    ],
+    "description": [
+      "Tall wooden poles hung with colorful banners are set along the street, fluttering splashes of color in the river breeze.  A trimmed hedgerow separates the road from the pier below, where locals and visitors alike relax and enjoy the waterfront."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8730": "south",
+      "8732": "north"
+    },
+    "timeto": {
+      "8730": 0.2,
+      "8732": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      946,
+      766,
+      964,
+      784
+    ],
+    "uid": [
+      701405
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7405,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "A cool chill permeates the tunnel, feeling as if you just walked into the midst of a ghostly presence.  Faint, unidentified echoes and strange sounds enhance the uneasy feeling here."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7403": "southeast",
+      "7406": "north"
+    },
+    "timeto": {
+      "7403": 0.2,
+      "7406": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1231,
+      165,
+      1241,
+      175
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158014
+    ]
+  }
+}

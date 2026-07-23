@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23882,
+    "title": [
+      "[Moonsedge, Nimbus Bridge]"
+    ],
+    "description": [
+      "Near the zenith of the bridge, a black covered coach stands abandoned, the leads cut and one of its wheels badly bent.  The vehicle's windows are shattered, and the doors are savaged with claw marks.  One of the coach's doors is open toward the bridge's safety wall, where a pile of moldy luggage lies."
+    ],
+    "paths": [
+      "Obvious paths: north, up"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23881": "north",
+      "23883": "up"
+    },
+    "timeto": {
+      "23881": 0.2,
+      "23883": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      439,
+      647,
+      463,
+      665
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577103
+    ]
+  }
+}

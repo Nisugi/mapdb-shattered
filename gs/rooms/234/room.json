@@ -1,0 +1,84 @@
+{
+  "room": {
+    "id": 234,
+    "title": [
+      "[Wehnimer's, Erebor Square]"
+    ],
+    "description": [
+      "The dome of a large temple rises above this peaceful square, silhouetted against the starlit sky.  The circular building is surrounded by marble porticos and teak columns, and a promenade leads to two pillars, through which the inner sanctum can be glimpsed.  Priests and worshippers wander here and there, engaged in various rituals of devotion or study.  A locked almsbox is securely bolted to an iron pole alongside the pillars.",
+      "The dome of a large temple rises above this peaceful square.  The circular building is surrounded by marble porticos and teak columns, and a promenade leads to two pillars, through which the inner sanctum can be glimpsed.  Priests, acolytes, monks and worshippers move here and there, engaged in various rituals of devotion or study.  A locked almsbox is securely bolted to an iron pole alongside the pillars."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "233": "west",
+      "235": "east",
+      "258": "south",
+      "4041": "go temple",
+      "8689": "go gate",
+      "8694": "go pillars",
+      "18676": ";e fput 'put 1 silver in almsbox'; move 'go pillars'"
+    },
+    "timeto": {
+      "233": 0.2,
+      "235": 0.2,
+      "258": 0.2,
+      "4041": 0.2,
+      "8689": 0.2,
+      "8694": 0.2,
+      "18676": 0.4
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      586,
+      876,
+      620,
+      912
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "silver-cost:18676:1",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprit-guide-landing",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7085
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8215,
+    "title": [
+      "[Sea Caverns, Garbage Chamber]"
+    ],
+    "description": [
+      "Massive piles of garbage reach nearly to the ceiling.  Bones, scraps and unrecognizables mix together in a rotten morass of greys, browns and black.  Much of it is piled about a fissure in the floor.  The stench is so bad it's almost visible."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8216": "go fissure"
+    },
+    "timeto": {
+      "8216": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      434,
+      157,
+      444,
+      167
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391010
+    ]
+  }
+}

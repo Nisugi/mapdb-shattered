@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12675,
+    "title": [
+      "[Ruined Temple, Antechamber]"
+    ],
+    "description": [
+      "Porous coral has grown between the fallen pilasters that block the vaulted archway leading into the atrium to the immediate north.  Buried under a pair of fallen statues is a large, tarnished gong and punctured metal brazier.  The colonnade sweeps out to both sides, leading further into the temple."
+    ],
+    "wayto": {
+      "12662": ";e Room[12677].wayto['12662'].call",
+      "12677": ";e Room[12662].wayto['12677'].call",
+      "22465": ";e Room[12662].wayto['22465'].call"
+    },
+    "timeto": {
+      "12662": 0.2,
+      "12677": 0.2,
+      "22465": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      674,
+      993,
+      712,
+      1031
+    ],
+    "uid": [
+      3031022
+    ]
+  }
+}

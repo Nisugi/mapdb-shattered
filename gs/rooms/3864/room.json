@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3864,
+    "title": [
+      "[Kristalis' Outfitting]"
+    ],
+    "description": [
+      "A tattered merchant permit hangs on one of the painted black oak walls, and an oak beam ceiling rises overhead.  A worn rug sits in one corner of a stained oak floor.  There is a low wrought iron table on one side of the shop."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3778": "go guild"
+    },
+    "timeto": {
+      "3778": 0.2
+    }
+  }
+}

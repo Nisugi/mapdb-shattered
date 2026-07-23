@@ -1,0 +1,98 @@
+{
+  "room": {
+    "id": 9034,
+    "title": [
+      "[Vornavis, Wooded Plains]"
+    ],
+    "description": [
+      "To the northeast, the path works through a wooded area sparsely populated with small trees and heavy underbrush.  To the northwest, the woods are older and denser, blocking out more of the moonlight and creating an eerie darkness.",
+      "To the northeast, the path works through a wooded area sparsely populated with small trees and heavy underbrush.  To the northwest, the woods are older and denser, blocking out more of the sunlight and creating an eerie green glow."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "9033": "south",
+      "9035": "northeast",
+      "9052": "northwest"
+    },
+    "timeto": {
+      "9033": 0.2,
+      "9035": 0.2,
+      "9052": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      614,
+      220,
+      624,
+      230
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of blueberries",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some alder bark",
+      "some angelica root",
+      "some basal moss",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4212202
+    ]
+  }
+}

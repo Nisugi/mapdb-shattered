@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 9919,
+    "title": [
+      "[Wraithenmist, Hollow Tree]"
+    ],
+    "description": [
+      "The interior of the tree, cavernous by any standard, shows no signs of what caused the massive hollow's creation.  Small patches of glowing lichen cling to the tree's ancient woody pulp, casting a dim phosphorescent glow across the darkened space."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1787": ";e fput 'search'\nmove 'go opening'",
+      "1791": "south"
+    },
+    "timeto": {
+      "1787": 0.2,
+      "1791": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      543,
+      122,
+      553,
+      132
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13027060
+    ]
+  }
+}

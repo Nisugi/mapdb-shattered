@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 1464,
+    "title": [
+      "[Solhaven, Nerite and Cowrie]"
+    ],
+    "description": [
+      "The two-story facade of Solhaven's Town Hall looms above you.  Clad in elegantly carved limestone, the building stands out from other local architecture.  Townspeople scurry into and out of the structure at a fast clip."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1458": "north",
+      "1467": "west",
+      "1468": "east",
+      "1469": "south",
+      "12819": "go hall"
+    },
+    "timeto": {
+      "1458": 0.2,
+      "1467": 0.2,
+      "1468": 0.2,
+      "1469": 0.2,
+      "12819": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      1247,
+      702,
+      1271,
+      726
+    ],
+    "uid": [
+      4209054
+    ]
+  }
+}

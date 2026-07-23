@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 21949,
+    "title": [
+      "[Cold River, Bend]"
+    ],
+    "description": [
+      "A gloomy shrine of hewn river stone stands aside from a bend in the frozen dirt roadway.  Tokens and trinkets litter the ground before the facade, and some have rested there long enough to meld with the dingy ice mass at the building's base.  Charms of scrimshawed bone hang from its low eaves, clacking incessantly in the gelid wind.  From within, candlelight flickers."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21942": "southwest",
+      "21950": "go shrine",
+      "21951": "west",
+      "21957": "northeast"
+    },
+    "timeto": {
+      "21942": 0.2,
+      "21950": 0.2,
+      "21951": 0.2,
+      "21957": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      545,
+      1025,
+      561,
+      1041
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "frostweed",
+      "gok nut",
+      "ironfern root",
+      "manroot stalk",
+      "murdroot",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "red lichen",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wingstem root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503204
+    ]
+  }
+}

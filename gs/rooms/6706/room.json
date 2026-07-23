@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 6706,
+    "title": [
+      "[Underground Lake, Shallows]"
+    ],
+    "description": [
+      "You stand in the shallow waters of an underground lake.  You can feel a slight current flowing around your legs.  A few cave fish float about in the water around you.  Along the cave walls here you see more of the lightly glowing lichen.  The light from the lichen gives the water an unusual hue, that plays tricks on your eyes.  Every now and then, you see something dart past you, underwater. This is as deep as you'd like to go."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6696": "swim out"
+    },
+    "timeto": {
+      "6696": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      108,
+      1252,
+      118,
+      1262
+    ],
+    "tags": [
+      "creature:cave gnoll",
+      "creature:cave gnome",
+      "creature:troglodyte",
+      "no forageables"
+    ],
+    "uid": [
+      2121026
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 22955,
+    "title": [
+      "[Graveyard Temporalis, Outer Rim]"
+    ],
+    "description": [
+      "Trickles of fog seep down from the graveyard, which sits at a higher elevation than the ground nearer the river.  From here, the sounds of flowing water are apparent, accented by the occasional large splash as if some massive creature disturbed the river's otherwise peaceful progression."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22954": "west",
+      "22956": "east"
+    },
+    "timeto": {
+      "22954": 0.2,
+      "22956": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      695,
+      953,
+      717,
+      975
+    ],
+    "tags": [
+      "auroral starflowers",
+      "cerulean starflowers",
+      "gold-cored ruby starflowers",
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "red-black amaranth",
+      "saffron alpestris",
+      "sapphire blue rose",
+      "velvet martagon lily",
+      "velvety onyx rose",
+      "violet-tipped starflowers",
+      "wraith's hand dianthus"
+    ],
+    "uid": [
+      8083360
+    ]
+  }
+}

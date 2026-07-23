@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 3717,
+    "title": [
+      "[Darkstone, Winding Tunnel]"
+    ],
+    "description": [
+      "A subtle change in the atmosphere brings an eerie silence to your ears.  The tunnel begins to slope downward and splits off into two directions.  Traces of blood mark the path to the southeast."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3703": "west",
+      "3718": "northeast",
+      "3819": "southeast"
+    },
+    "timeto": {
+      "3703": 0.2,
+      "3718": 0.2,
+      "3819": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      596,
+      1215,
+      606,
+      1225
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:massive troll king",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      388007
+    ]
+  }
+}

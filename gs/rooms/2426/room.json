@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 2426,
+    "title": [
+      "[Icemule Trace, East Road]"
+    ],
+    "description": [
+      "A pair of guards lean back against the the archway of the bright blue building housing the Icemule Trace branch of the First Elanith Bank.  One guard seems to be dozing on his stool, while the other keeps a close and wary eye on the traffic flowing past.",
+      "A pair of guards lean back against the archway of the bright blue building housing the Icemule Trace branch of the First Elanith Bank.  One guard seems to be dozing on his stool, while the other keeps a close and wary eye on the traffic flowing past."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2300": "west",
+      "2423": "south",
+      "2427": "east",
+      "3370": "go archway"
+    },
+    "timeto": {
+      "2300": 0.2,
+      "2423": 0.2,
+      "2427": 0.2,
+      "3370": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      672,
+      786,
+      708,
+      822
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09",
+      "trash"
+    ],
+    "uid": [
+      4042301
+    ]
+  }
+}

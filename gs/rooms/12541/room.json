@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 12541,
+    "title": [
+      "[Meeting Hall, Clerk's Office]"
+    ],
+    "description": [
+      "A heavy stone desk dominates the room.  A lantern hanging above it does little to illuminate the desk surface; at best the lantern holds back the darkness from completing its conquest of the room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1925": "go door"
+    },
+    "timeto": {
+      "1925": 0.2
+    },
+    "uid": [
+      3006008
+    ]
+  }
+}

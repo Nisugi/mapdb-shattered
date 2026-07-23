@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 20416,
+    "title": [
+      "[Caligos Isle, Harborview]"
+    ],
+    "description": [
+      "The view of the western sea appears somewhat calm from this vantage point, with a small protected harbor just below.  Upon its deep blue, glassy surface, small fishing vessels come into view with each lifting of the indigo fog.  Bobbing up and down with the incoming waves, they are swallowed back into obscurity as the fog descends yet again.",
+      "The view of the night sea appears somewhat calm from this vantage point, with a small protected harbor just below.  Upon its dark and glassy surface, tiny lights come into view with each lifting of the indigo fog.  Bobbing up and down with the incoming waves, they are swallowed back into obscurity as the fog descends yet again."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20414": "north",
+      "20417": "go gate",
+      "20418": "go hut",
+      "20419": "go tanik wagon",
+      "20420": "go pavilion",
+      "20421": "go ramshackle wagon",
+      "20422": "south"
+    },
+    "timeto": {
+      "20414": 0.2,
+      "20417": 0.2,
+      "20418": 0.2,
+      "20419": 0.2,
+      "20420": 0.2,
+      "20421": 0.2,
+      "20422": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      120,
+      352,
+      133,
+      364
+    ]
+  }
+}

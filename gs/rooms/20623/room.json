@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20623,
+    "title": [
+      "[Spellbound]"
+    ],
+    "description": [
+      "With barely enough room to move around, this cramped space between the two buildings seems more like a trap than anything else.  A small pile of crumbled cement has gathered on the floor beneath a brick that protrudes slightly from the wall.  Trails of fresh rat droppings lead between a sigil-incised display case and a rune-covered wooden crate."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20620": "out",
+      "20624": "go door",
+      "20662": "south"
+    },
+    "timeto": {
+      "20620": 0.2,
+      "20624": 0.2,
+      "20662": 0.2
+    },
+    "uid": [
+      8212545
+    ]
+  }
+}

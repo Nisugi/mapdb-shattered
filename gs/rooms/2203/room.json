@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 2203,
+    "title": [
+      "[Eye of V'Tull, Inner Circle]"
+    ],
+    "description": [
+      "Huge stalactites and stalagmites choke the passage slightly here, and steam is forced from some small fissures in the floor, carrying dust and ash with it as it rises into the air."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2202": "northeast",
+      "2204": "southwest"
+    },
+    "timeto": {
+      "2202": 0.2,
+      "2204": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      821,
+      761,
+      831,
+      771
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3061011
+    ]
+  }
+}

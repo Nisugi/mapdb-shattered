@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 11533,
+    "title": [
+      "[Shattered Moors]"
+    ],
+    "description": [
+      "The ground is soft and marshy.  Tiny rivulets of dark, brackish water trickle musically through the peaty soil.  Heather shrubs, thin and spindly, dot the landscape.  The ground rises steeply to the north.  To the southwest can be seen a large boulder."
+    ],
+    "paths": [
+      "Obvious paths: southwest, up"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11532": "southwest",
+      "11534": "up"
+    },
+    "timeto": {
+      "11532": 0.2,
+      "11534": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      567,
+      843,
+      577,
+      853
+    ],
+    "tags": [
+      "alligator lily",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:moor eagle",
+      "creature:moor hound",
+      "creature:moor witch",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "white alligator lily",
+      "white spider lily",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      420016
+    ]
+  }
+}

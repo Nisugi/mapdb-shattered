@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 5312,
+    "title": [
+      "[Deep Woods, Ruined Temple]"
+    ],
+    "description": [
+      "An enruned thanot door opens to the outside, giving a view of the deep forest.  Ruined splendors fill this area, likely once the foyer of the temple, telling a story of destruction and neglect.  Yellow topaz eyes surround the portal, each looking at you and eerily seeming to track your movements."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the deep woods",
+    "wayto": {
+      "5311": "north",
+      "5313": "go door"
+    },
+    "timeto": {
+      "5311": 0.2,
+      "5313": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1207,
+      303,
+      1217,
+      313
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "brostheras grass",
+      "creature:vesperti",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "red vornalite mushroom",
+      "slender twig",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4007025
+    ]
+  }
+}

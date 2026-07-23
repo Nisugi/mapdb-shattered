@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19100,
+    "title": [
+      "[Axe Me a Question]"
+    ],
+    "description": [
+      "Large and small planks of wood haphazardly make up the floor of this small shop.  In the middle of the room sits an overturned ale keg that serves as a makeshift table. Thickly woven netting, acting as walls, hang down from ropes tied to posts in each corner of the room, with the fourth set of netting pushed back to lead outwards."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19096": "go netting",
+      "19101": "southwest"
+    },
+    "timeto": {
+      "19096": 0.2,
+      "19101": 0.2
+    }
+  }
+}

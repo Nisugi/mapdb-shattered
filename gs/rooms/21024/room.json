@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21024,
+    "title": [
+      "[The Keep Rooftop, Northwest]"
+    ],
+    "description": [
+      "From the great height afforded by this vantage point, the blue expanse of the Lake of Fear can be seen over the parapet.  The strong basalt ramparts below provide ample protection from whatever might emerge from the wilds.  A long forked pole rests across two hooks on the parapet."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21021": "east",
+      "21025": "south",
+      "21026": "southeast"
+    },
+    "timeto": {
+      "21021": 0.2,
+      "21025": 0.2,
+      "21026": 0.2
+    }
+  }
+}

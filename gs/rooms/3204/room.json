@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 3204,
+    "title": [
+      "[Snowflake Vale, Forest]"
+    ],
+    "description": [
+      "Occasionally, a clump of snow falls from somewhere above you, cascading down the branches and snapping twigs as it gathers momentum.  Several trails converge here, but only two of them seem well-used."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3203": ";e move 'southeast'; move 'southwest'",
+      "3205": ";e move 'northwest'; move 'east'"
+    },
+    "timeto": {
+      "3203": 0.4,
+      "3205": 0.4
+    },
+    "tags": [
+      "no-auto-map",
+      "orange rowanberry",
+      "tkaro root"
+    ]
+  }
+}

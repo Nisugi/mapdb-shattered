@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21269,
+    "title": [
+      "[On the Other Hand]"
+    ],
+    "description": [
+      "The oaken floorboards of the airship's decks slope sharply, making navigation difficult.  Most of the furniture is in a pile at the hull, except for a few trunks and chests that remain lashed to the bulkheads on either side of a narrow ladder leading below deck.  A large cabinet lies on its side, the doors smashed open, revealing a small cache of weapons inside."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20638": "out",
+      "21270": "go ladder"
+    },
+    "timeto": {
+      "20638": 0.2,
+      "21270": 0.2
+    },
+    "uid": [
+      8212429
+    ]
+  }
+}

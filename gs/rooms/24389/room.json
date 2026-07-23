@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24389,
+    "title": [
+      "[Talon Isle, Rock Wall]"
+    ],
+    "description": [
+      "Just beyond the end of a towering blue stone arch, the stone and dirt path dead-ends into a blood-red stone wall.  Though the surface of the rocky rise is replete with crags, so too is it slicked with the downpour and the foliage of exotic plants that sprout from the multitudinous crannies."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Talon Isle",
+    "wayto": {
+      "24390": "climb wall",
+      "24388": "go arch"
+    },
+    "timeto": {
+      "24390": 0.2,
+      "24388": 0.2
+    },
+    "uid": [
+      4903014
+    ]
+  }
+}

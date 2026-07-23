@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23644,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Narrow and meandering, a stream slips through the profusely floriated landscape, its surface obscured by a faintly glowing haze.  Tangled flowering ivy clings to a deteriorating bridge arched over the water, burrowing deep into the cracks of the worn stone.  Strangled by errant vines, verdigris lanterns adorn the crumbling end posts, lightless and long forgotten by time."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "23642": "north",
+      "23643": "west",
+      "23645": "east",
+      "23647": "south"
+    },
+    "timeto": {
+      "23642": 0.2,
+      "23643": 0.2,
+      "23645": 0.2,
+      "23647": 0.2
+    },
+    "uid": [
+      8086314
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3947,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "A faint light trickles in through the cracks in the ceiling, as the tunnel continues to drop.  In the distance, you can hear the faint scratching sounds of vermin being about their business."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "3937": ";e move 'south' while checkpaths('south') and (checkpaths.length <= 2); move 'north' while checkpaths('north') and (checkpaths.length != 8)"
+    },
+    "timeto": {
+      "3937": 1.6
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      584,
+      357,
+      595,
+      367
+    ],
+    "tags": [
+      "black hook mushroom",
+      "no-auto-map",
+      "red trafel mushroom",
+      "set desc on; peer north =~ /^The openings of small pipes are visible/"
+    ]
+  }
+}

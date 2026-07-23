@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19240,
+    "title": [
+      "[The Secluded Smith, Entryway]"
+    ],
+    "description": [
+      "Sunlight shines down through the circular opening in the top of the tent, casting bright illumination upon a massive portable anvil resting in the center of the area.  Pulled back at the edge, the flap to the east is secured by a dagger, while the one to the west features a flamberge."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19237": "go flap",
+      "19421": "west",
+      "19422": "east"
+    },
+    "timeto": {
+      "19237": 0.2,
+      "19421": 0.2,
+      "19422": 0.2
+    }
+  }
+}

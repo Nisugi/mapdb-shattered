@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 11660,
+    "title": [
+      "[Ghastly Swamp]"
+    ],
+    "description": [
+      "The valley of tall reeds and rushes crowd in on the soft turf of the pathway.  A slick, oily residue coats the base of the reeds.  Wisps of fog snake along low overhead, coiling around the fuzzy heads of the reeds.  The foul smell of swamp gas hangs over the area like a pall."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11659": "north",
+      "11661": "southwest"
+    },
+    "timeto": {
+      "11659": 0.2,
+      "11661": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      819,
+      339,
+      829,
+      349
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "white alligator lily",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      5004027
+    ]
+  }
+}

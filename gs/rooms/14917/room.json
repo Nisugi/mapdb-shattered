@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14917,
+    "title": [
+      "[Archer Falls, Basin]"
+    ],
+    "description": [
+      "Relentless pounding fury fills this pool at the basin of Archer Falls.  Cooling spray can be felt even at the farthest reach this close to the trail, the direct result of the arching white cascade.  A jutting ledge at the top of the falls forces the roaring water to fan out, extending like a well-tuned bow for which it has been named.  A small rock shelf from a parallel cliff wall can be reached in a short climb, promising a magnificent view."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14916": "go stones",
+      "14926": "up"
+    },
+    "timeto": {
+      "14916": 0.2,
+      "14926": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1312,
+      533,
+      1336,
+      557
+    ],
+    "uid": [
+      101112
+    ]
+  }
+}

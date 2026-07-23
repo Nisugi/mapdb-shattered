@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11238,
+    "title": [
+      "[Infirmary, Patient Room]"
+    ],
+    "description": [
+      "This spartan room is furnished only with a narrow bed, a small nightstand, and stiff-backed wooden chair.  The mattress has been flipped onto the floor.  Moonlight streams through a small, round window set high on the wall, casting the room in a blue glow.",
+      "This spartan room has been half-heartedly ransacked.  The narrow bed has been turned on its side, the small nightstand lies in pieces, and the cushion of the stiff-backed wooden chair has been ripped open.  The wind whistles through the cracked pane of the small, round window set high on the wall."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11237": "north"
+    },
+    "timeto": {
+      "11237": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      191,
+      547,
+      201,
+      557
+    ],
+    "tags": [
+      "creature:rotting krolvin pirate"
+    ],
+    "uid": [
+      377213
+    ]
+  }
+}

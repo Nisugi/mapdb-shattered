@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 10325,
+    "title": [
+      "[United Bank of City-States]"
+    ],
+    "description": [
+      "Thick aubergine carpeting and heavy dark green velvet drapes help to muffle sound inside the bank, but the faint *clink* of coins can still be heard filtering from behind the bank's teller, who sits patiently waiting to help the next patron.  A small but elegant wrought iron chandelier hangs from the ceiling above, its amber glaesine globes casting a warm hue across the room."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "10324": "out"
+    },
+    "timeto": {
+      "10324": 0.2
+    },
+    "tags": [
+      "bank",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      14106002
+    ]
+  }
+}

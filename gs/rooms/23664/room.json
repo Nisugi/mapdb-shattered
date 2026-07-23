@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23664,
+    "title": [
+      "[Evermore Hotel, Hallway]"
+    ],
+    "description": [
+      "A series of dripping candle-laden chandeliers illuminate a variety of oil paintings lining a long walnut-paneled hallway.  Plush carpet runners in wine-dark hues muffle footsteps on the gleaming hardwood floors outside of closed doors, some with notices hanging on the burnished brass handles.   A brass trolley cart stacked with luggage waits in an alcove at the end of the hall."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, south, southwest"
+    ],
+    "location": "Naidem",
+    "wayto": {
+      "23663": "south",
+      "23686": "southwest",
+      "23688": "go gate",
+      "23711": "southeast",
+      "23725": "north"
+    },
+    "timeto": {
+      "23663": 0.2,
+      "23686": 0.2,
+      "23688": 0.2,
+      "23711": 0.2,
+      "23725": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8087102
+    ]
+  }
+}

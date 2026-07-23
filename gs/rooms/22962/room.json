@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22962,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "A series of tiny eyots capped with tufts of silvery, hair-like grass rise from the dappled river in a haphazard fashion.  Magnificent, knotted trees lean out over the water from either bank, their contorted grey branches reaching towards each other through the thick fog.  The sweet smell of wet earth and rotten wood pervades the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "wayto": {
+      "22961": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?",
+      "22963": ";e dothistimeout 'push southeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22961": 0.2,
+      "22963": 4.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      827,
+      721,
+      851,
+      743
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083393
+    ]
+  }
+}

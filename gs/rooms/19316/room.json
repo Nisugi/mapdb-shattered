@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19316,
+    "title": [
+      "[Dollhouse, Entry]"
+    ],
+    "description": [
+      "The varnished mahogany walls enclosing the area are accentuated by the elegant ebonwood chairs set about the wagon.  A single chandelier casts illumination upon the center, highlighting the soft lamb's wool area rug occupying the floor.  A claw-footed table of mahogany rests on the rug, a tall-backed upholstered chair on either side."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19314": "go stairs",
+      "19391": "north"
+    },
+    "timeto": {
+      "19314": 0.2,
+      "19391": 0.2
+    }
+  }
+}

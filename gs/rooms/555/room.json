@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 555,
+    "title": [
+      "[Whistler's Pass, Falls]"
+    ],
+    "description": [
+      "Beautifully weathered grey granite channels the creek water over a ledge to the north.  Looking out over the ledge, the base of the waterfall can be seen twenty feet below.  A series of stone steps wind their way down the falls, illuminated by moonlight.",
+      "Beautifully weathered grey granite channels the creek water over a ledge to the north.  Looking out over the ledge, the base of the waterfall can be seen twenty feet below.  A series of stone steps wind their way down the falls."
+    ],
+    "paths": [
+      "Obvious paths: south, down"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "554": "down",
+      "556": "south"
+    },
+    "timeto": {
+      "554": 0.2,
+      "556": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      596,
+      722,
+      606,
+      732
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13017027
+    ]
+  }
+}

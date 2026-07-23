@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 17956,
+    "title": [
+      "[Rogue Guild, Master's Office]"
+    ],
+    "description": [
+      "A dozen overgrown green plants hang from the walls of this small chamber, their spidery vines draping themselves over a tall bookcase and trailing down the faded walls.  The only other furniture is a simple desk and chair standing in the center of the chamber.  A large potted palm partially conceals the boarded window."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17955": "out"
+    },
+    "timeto": {
+      "17955": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      957,
+      1079,
+      993,
+      1117
+    ],
+    "tags": [
+      "rogue guild guildmaster",
+      "rogue guild master"
+    ],
+    "uid": [
+      264006
+    ]
+  }
+}

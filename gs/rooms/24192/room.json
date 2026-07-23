@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24192,
+    "title": [
+      "[Czeroth Subterrane, Bridge]"
+    ],
+    "description": [
+      "The floor of the bridge of black granite is largely free of debris larger than a stray stone, but cracks and crevices lurk in the unleavened darkness.  Glowing fungus drapes the near walls, climbing in shimmering veils toward crumbling passages hidden in the darkness above, but the rock is slick and treacherous, offering no sure handholds.  The fungus's natural light is feeble and extends less than a finger's breadth from its surface, as if the oppressive darkness were conspiring to hold back its radiance."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24193": "southwest",
+      "24191": "northeast"
+    },
+    "timeto": {
+      "24193": 0.2,
+      "24191": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1547,
+      115,
+      1573,
+      139
+    ],
+    "uid": [
+      13041002
+    ]
+  }
+}

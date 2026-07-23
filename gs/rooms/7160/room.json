@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 7160,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "You are standing on the north bank of a fast moving stream that has cut a deep gully through this part of the forest.  A dense growth of thick underbrush surrounds you, the leaves of which sparkle with tiny drops of water that have been cast into the air by the rushing water.  A tremendous elm tree has been felled and placed across the gully and appears to provide you with a way to bridge the chasm."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7159": "up",
+      "8432": ";e move 'go tree'; waitrt?"
+    },
+    "timeto": {
+      "7159": 0.2,
+      "8432": 10.0
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      714,
+      482,
+      724,
+      492
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:cockatrice",
+      "creature:lesser orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some bolmara lichen",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16002
+    ]
+  }
+}

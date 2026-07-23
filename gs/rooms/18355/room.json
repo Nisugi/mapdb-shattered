@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 18355,
+    "title": [
+      "[South Crossing, Forest]"
+    ],
+    "description": [
+      "A small ridge rises against the edge of the path.  Its rocky surface provides a foothold for the multi-colored lichens and moss that grow upon it.  Amplified by the forest, the sound of rushing water can be heard from somewhere nearby."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18353": "north",
+      "18356": "east"
+    },
+    "timeto": {
+      "18353": 0.2,
+      "18356": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      119,
+      767,
+      136,
+      784
+    ],
+    "uid": [
+      702211
+    ]
+  }
+}

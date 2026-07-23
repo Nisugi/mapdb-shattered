@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14845,
+    "title": [
+      "[A Peaceful Garden]"
+    ],
+    "description": [
+      "The grass thickens here in the southernmost part of the garden.  The dark green blades rise almost knee-high, and are interspersed with golden dandelions and several small crimson and violet wildflowers.  The cool breeze blowing off the lake makes the tiny flowers' petals seem to dance."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14844": "west",
+      "14850": "east"
+    },
+    "timeto": {
+      "14844": 0.2,
+      "14850": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      580,
+      616,
+      603,
+      640
+    ],
+    "uid": [
+      101018
+    ]
+  }
+}

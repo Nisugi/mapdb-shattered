@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19565,
+    "title": [
+      "[Albatross, Upper Hallway]"
+    ],
+    "description": [
+      "Dark chestnut marble veined with alabaster and gold stretches the length of the hallway, and dark mahogany walls are elaborately carved in relief with aristocratic scenes of gambling, drinking, and hunting."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19564": "climb staircase",
+      "19568": "go archway",
+      "19569": "go door",
+      "19570": "west"
+    },
+    "timeto": {
+      "19564": 0.2,
+      "19568": 0.2,
+      "19569": 0.2,
+      "19570": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      561,
+      441,
+      581,
+      460
+    ]
+  }
+}

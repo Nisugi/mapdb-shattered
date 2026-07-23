@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 11604,
+    "title": [
+      "[Smuggler's Tunnel]"
+    ],
+    "description": [
+      "Widely spaced planks, rotting from age and exposure to moisture, make the floor of the cavern somewhat less treacherous.  The small room is dimly lit by a pale, glowing orb hanging in a moldy rope net.  Plank steps lead down."
+    ],
+    "paths": [
+      "Obvious exits: south, down"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11603": "south",
+      "11605": "down"
+    },
+    "timeto": {
+      "11603": 0.2,
+      "11605": 0.2
+    },
+    "tags": [
+      "creature:moor hound",
+      "creature:moor witch",
+      "some cave moss"
+    ],
+    "uid": [
+      420041
+    ]
+  }
+}

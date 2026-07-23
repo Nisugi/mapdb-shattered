@@ -1,0 +1,81 @@
+{
+  "room": {
+    "id": 10207,
+    "title": [
+      "[Grassland]"
+    ],
+    "description": [
+      "A wooden bridge leads south across the stream that cuts across this grassy field.  A narrow path parallels the stream to the west, then skirts around a large boulder to travel up the side of a hill to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, west"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "10184": "northeast",
+      "10205": "west",
+      "10206": "north",
+      "10208": "go bridge"
+    },
+    "timeto": {
+      "10184": 0.2,
+      "10205": 0.2,
+      "10206": 0.2,
+      "10208": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      227,
+      489,
+      237,
+      499
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "bunch of wild grapes",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wood violet",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      14012103
+    ]
+  }
+}

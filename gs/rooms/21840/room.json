@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21840,
+    "title": [
+      "[Stryos Home, Smithy]"
+    ],
+    "description": [
+      "The ground floor of the smithy is one large room with an open back wall.  Hammers and tongs hang from the walls while chisels and other tools lay arranged neatly on wooden benches around the room.  Four grinding wheels of differing coarseness, two sturdy anvils, and three quenching barrels are spread around the stone floor.  Unlit braziers stand in each corner of the room.  A cobblestone path leads back to the front of the house."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21839": "go path"
+    },
+    "timeto": {
+      "21839": 0.2
+    },
+    "uid": [
+      3217243
+    ]
+  }
+}

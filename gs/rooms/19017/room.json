@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19017,
+    "title": [
+      "[Cavernhold, Wide Passage]"
+    ],
+    "description": [
+      "This passage is very wide and the compacted condition of the floor seems to indicate to you that it is well travelled."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19016": "north",
+      "19018": "southwest"
+    },
+    "timeto": {
+      "19016": 0.2,
+      "19018": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      870,
+      803,
+      882,
+      817
+    ]
+  }
+}

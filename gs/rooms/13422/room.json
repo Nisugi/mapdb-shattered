@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 13422,
+    "title": [
+      "[Veythorne Manor, Gardens]"
+    ],
+    "description": [
+      "Pale stargazer lilies are arranged in a circular swirling pattern upon a small hill, their soft hue shot with dark streaks of violet.  The arched windows of the manor's upper floors look down from high above, amber light playing across the windowpanes in rippling waves.  Silver accents race across the walls of the building, the lustrous designs twining about one another in an intricate dance."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13419": "west",
+      "13423": "north",
+      "13426": "east"
+    },
+    "timeto": {
+      "13419": 0.2,
+      "13423": 0.2,
+      "13426": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      240,
+      235,
+      256,
+      250
+    ],
+    "uid": [
+      13111021
+    ]
+  }
+}

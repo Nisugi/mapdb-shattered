@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22685,
+    "title": [
+      "[Rogue Guild, Sewers]"
+    ],
+    "description": [
+      "Stretching in either direction, the wide and tall tunnel echoes noisily with every rustle or movement.  Every surface seeps with water which pools shallowly on the ground.  The walls are featureless except for a subtle crescent on the northern wall.  A slightly raised spot on the southern wall reveals the tips of a ladder peaking out of it."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22684": "east",
+      "22686": "go ladder",
+      "22687": "west"
+    },
+    "timeto": {
+      "22684": 0.2,
+      "22686": 0.2,
+      "22687": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      603,
+      274,
+      617,
+      288
+    ],
+    "uid": [
+      265002
+    ]
+  }
+}

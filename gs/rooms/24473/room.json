@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24473,
+    "title": [
+      "[Thunder Plateau, Ascent]"
+    ],
+    "description": [
+      "Clearly visible from this vantage point, a breach in the mountain's precipice provides a much needed egress for the overabundant storm water that escapes with fierce urgency as it plummets to the base.  Ascending to the topmost point of the area is a precipitous acclivity, taunting all who dare to conquer its challenge."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24472": "down",
+      "24474": "climb acclivity"
+    },
+    "timeto": {
+      "24472": 0.2,
+      "24474": 0.2
+    },
+    "uid": [
+      13150317
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20115,
+    "title": [
+      "[Alhan'aht River, Hilly Pass]"
+    ],
+    "description": [
+      "Slipping in and out of the gently curving landscape, the river picks up a bit of speed as it leaves the dark hills of the south and heads towards the northern jungle.  The western bank is comprised of a sheer cliff of dark granite, while the eastern bank has been fitted with a small landing dock.  Arching over the water course is an aerial bridge crafted of rough granite and pebbles."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20102": "go bank",
+      "20126": "push nw",
+      "20197": "push s"
+    },
+    "timeto": {
+      "20102": 0.2,
+      "20126": 3,
+      "20197": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1579,
+      1920,
+      1600,
+      1940
+    ]
+  }
+}

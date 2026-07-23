@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20937,
+    "title": [
+      "[Delirium Manor, Upstairs]"
+    ],
+    "description": [
+      "A large, rectangular oil painting, framed in gold-leafed dried noodles, dominates the wall space at the top of the stairs.  Creaky floorboards sound an alert with the passing of each resident or guest.  A long, carpeted hallway extends off to the north and a shorter one leads to the south."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20936": "south",
+      "20938": "go staircase",
+      "20939": "north"
+    },
+    "timeto": {
+      "20936": 0.2,
+      "20938": 0.2,
+      "20939": 0.2
+    }
+  }
+}

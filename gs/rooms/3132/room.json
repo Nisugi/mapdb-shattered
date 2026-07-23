@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 3132,
+    "title": [
+      "[Abandoned Farm, Field]"
+    ],
+    "description": [
+      "Runoff from numerous spring thaws has formed a small carpet of hardened ice.  Within the dark, slick ice, you can see hazy, nebulous shapes frozen in time, no longer recognizable, but well-preserved in their icy stasis."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3131": "north",
+      "3133": "west",
+      "3147": "southeast"
+    },
+    "timeto": {
+      "3131": 0.2,
+      "3133": 0.2,
+      "3147": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      1002,
+      786,
+      1012,
+      796
+    ],
+    "tags": [
+      "angelica root",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "snow pansy",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4124124
+    ]
+  }
+}

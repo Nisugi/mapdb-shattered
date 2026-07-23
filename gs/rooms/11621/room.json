@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 11621,
+    "title": [
+      "[Miasmal Forest, Old Road]"
+    ],
+    "description": [
+      "Weeds grow tall between the tracks of the ancient, rutted road.  A few scattered pieces of bone and some rusted chain mail can be seen in the middle of a thicket of thorns.  The moonlight gives the fog a bluish tint, the color of a dead man's skin.  Both the eastern and western ends of the road disappear into the eddying fog.",
+      "Weeds grow tall between the tracks of the ancient, rutted road.  A few scattered pieces of bone and some rusted chain mail can be seen in the middle of a thicket of thorns.  The feeble sunlight gives the fog a diseased tint.  Both the eastern and western ends of the road disappear into the eddying fog."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11620": "west",
+      "11622": "east"
+    },
+    "timeto": {
+      "11620": 0.2,
+      "11622": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      715,
+      614,
+      725,
+      624
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003007
+    ]
+  }
+}

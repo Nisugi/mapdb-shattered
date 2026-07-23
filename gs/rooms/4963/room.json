@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 4963,
+    "title": [
+      "[Seethe Naedal, Rocky Ridge]"
+    ],
+    "description": [
+      "You pause to take a deep breath and look at the beauty of the land around you.  A sea of mountain peaks fills your vision, rising and falling like storm waves tossed about in a titanic gale, but silent and unmoving.  The precarious path hugs the ridgeline closely.",
+      "A sea of mountain peaks fill the view from this ridge.  The mist-shrouded peaks glow in the moonlight, while the valleys below are lost in the deep darkness.  The treacherous path follows the ridgeline closely."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Seethe Naedal",
+    "wayto": {
+      "4962": "south",
+      "4964": "north"
+    },
+    "timeto": {
+      "4962": 0.2,
+      "4964": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1312,
+      494,
+      1322,
+      504
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "some wingstem root",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13025017
+    ]
+  }
+}

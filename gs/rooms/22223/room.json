@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22223,
+    "title": [
+      "[Ruins, Statues]"
+    ],
+    "description": [
+      "Situated precisely at the center of the platform, a spacious structure of pristine stonework serves as the primary focal point for the area.  Guarding the structure's entrance are two humanoid stone statues, each brandishing an imposing naginata.  The stones centered between the statues are stained a deep crimson, creating a perfect triangle."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast, south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22218": "northeast",
+      "22219": "north",
+      "22224": "south",
+      "22225": "southeast"
+    },
+    "timeto": {
+      "22218": 0.2,
+      "22219": 0.2,
+      "22224": 0.2,
+      "22225": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      613,
+      438,
+      644,
+      466
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138216
+    ]
+  }
+}

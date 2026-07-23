@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 9468,
+    "title": [
+      "[Mraent Cavern, Schist Tunnel]"
+    ],
+    "description": [
+      "It appears likely that the tunnel once proceeded further, until the ceiling was deliberately collapsed here.  A tiny block of black marble lies in the fallen schist."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "9467": "east"
+    },
+    "timeto": {
+      "9467": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen"
+    ]
+  }
+}

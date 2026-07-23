@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14934,
+    "title": [
+      "[Forest, Wooden Bridge]"
+    ],
+    "description": [
+      "An arched wooden bridge has been constructed to provide safe and dry passage over the rushing creek that winds through the center of this forest.  A footpath starts at the base of the bridge and meanders through the forest heading north."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14872": "southeast",
+      "14935": "go bridge"
+    },
+    "timeto": {
+      "14872": 0.2,
+      "14935": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      496,
+      256,
+      519,
+      280
+    ],
+    "uid": [
+      101163
+    ]
+  }
+}

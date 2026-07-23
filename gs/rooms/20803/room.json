@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20803,
+    "title": [
+      "[Windfellow Tower, First Floor]"
+    ],
+    "description": [
+      "This area has been converted into a storeroom of sorts and contains row upon row of wooden shelves lashed to stone walls.  The strong mineral odor of the surrounding walls and floor does not quite overpower the persistent scent of herbs and spices that emanate from a wall-mounted drying rack.  A few burlap bags half-filled with grain remain on one of the shelves.  Empty barrels dot each corner of the room."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20755": "southwest",
+      "20804": "go archway",
+      "20805": "go door",
+      "20806": "go passage"
+    },
+    "timeto": {
+      "20755": 0.2,
+      "20804": 0.2,
+      "20805": 0.2,
+      "20806": 0.2
+    }
+  }
+}

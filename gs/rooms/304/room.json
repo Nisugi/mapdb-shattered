@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 304,
+    "title": [
+      "[Wehnimer's, South Ring Rd.]"
+    ],
+    "description": [
+      "The rough-hewn, pointed logs forming the palisade of the town's defensive wall are a constant companion along this route linking sections of Wehnimer's Landing to the bazaar, the square, and the waterfront via the southernmost road."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "303": "west",
+      "305": "east"
+    },
+    "timeto": {
+      "303": 0.2,
+      "305": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      738,
+      1053,
+      774,
+      1089
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7014
+    ]
+  }
+}

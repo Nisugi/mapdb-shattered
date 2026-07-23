@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 14119,
+    "title": [
+      "[Warehouse, First Floor]"
+    ],
+    "description": [
+      "Boxes bearing stamps from virtually everywhere are stacked to dangerous heights in a seemingly haphazard manner.  The boxes have been pushed aside here, making room to proceed both north and south.  To the east, a curtained opening occludes a small alcove."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "14113": "south"
+    },
+    "timeto": {
+      "14113": 0.2
+    },
+    "image": "vo-warehouse_lockers-1485119080.png",
+    "image_coords": [
+      452,
+      1333,
+      553,
+      1387
+    ],
+    "uid": [
+      4219322
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 2636,
+    "title": [
+      "[Breach, Cavern of Ages]"
+    ],
+    "description": [
+      "The chamber's walls are modulated with the same large recesses that pocket the walls of the chamber to the north.  Inside each, the red stone is polished to an indulgent surface that highlights the striations in the rock.  On the cavern's eastern wall however, something went horribly wrong.  The undulating niches are blasted into shambles around a central oval just behind a golden pedestal with a nebulous sphere hovering above it.  There, the rock appears to have melted, running down the cavern wall in eddies of molten stone."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Koar's Shrine",
+    "wayto": {
+      "2579": ";e fput 'go sphere';put 'north';put 'north';put 'north';put 'north';line = get until line =~ /^You open your eyes and blink twice/;fput 'stand' unless standing?",
+      "2635": "north",
+      "12093": ";e fput 'go sphere';put 'east';put 'east';put 'east';put 'east';line = get until line =~ /^You open your eyes and blink twice/;fput 'stand' unless standing?",
+      "12099": "go sphere",
+      "12118": ";e fput 'go sphere';put 'west';put 'west';put 'west';put 'west';line = get until line =~ /^You open your eyes and blink twice/;fput 'stand' unless standing?"
+    },
+    "timeto": {
+      "2579": 30,
+      "2635": 0.2,
+      "12093": 30,
+      "12099": 120,
+      "12118": 30
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      139,
+      173,
+      149,
+      183
+    ],
+    "tags": [
+      "bur-clover root",
+      "murdroot"
+    ],
+    "uid": [
+      4562036
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 1422,
+    "title": [
+      "[Vornavis Caravansary, Exterior]"
+    ],
+    "description": [
+      "The bustle and noise inside the caravansary can barely be heard outside the rear wall.  The tumbling song of the Cairnfang echoes in the scrubby trees growing along the riverbank."
+    ],
+    "paths": [
+      "Obvious paths: east, west, northwest"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "1421": "east",
+      "1423": "west",
+      "4618": "northwest"
+    },
+    "timeto": {
+      "1421": 0.2,
+      "1423": 0.2,
+      "4618": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      1042,
+      596,
+      1052,
+      606
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2130202
+    ]
+  }
+}

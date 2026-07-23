@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 3598,
+    "title": [
+      "[Stronghold, Southwest Skew]"
+    ],
+    "description": [
+      "The tunnel narrows as the floor begins to exhibit deep fissures.  Across the walls, the cracks reach up from the floor and spread their splayed fingers in long, running fractures.  Deep piles of dust occupy corners produced by the ruptures, and a fine cloud of the stuff hangs in the air as if suspended in time."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3588": "northeast",
+      "3599": "southwest"
+    },
+    "timeto": {
+      "3588": 0.2,
+      "3599": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      491,
+      576,
+      501,
+      586
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4292005
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20592,
+    "title": [
+      "[Bloodriven Village, Bailey Park]"
+    ],
+    "description": [
+      "The scent of pine is strong here, and the wall bordering the street is tacky with sap.  A gnarled tree trunk has pushed partly through the stone wall, its branches hugging the stones in an insistent embrace.  Beneath the canopy of needles stands the Bloodriven bank."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "3993": "east",
+      "20589": "west"
+    },
+    "timeto": {
+      "3993": 0.2,
+      "20589": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      982,
+      983,
+      1013,
+      1014
+    ],
+    "uid": [
+      8214508
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20331,
+    "title": [
+      "[Petti Little Knitpicker]"
+    ],
+    "description": [
+      "The walls of the tent feel slightly more enclosed than to the south, where a larger collective of customers discusses the wares amongst one another.  Here, a handful of witch-balls provide lighting for the room, but from moment to moment cast what could be a montage of prophetic shadows with their flickering lights against the tent's silk walls."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20301": "south"
+    },
+    "timeto": {
+      "20301": 0.2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21852,
+    "title": [
+      "[Shear Delight, Lobby]"
+    ],
+    "description": [
+      "Plank driftwood flooring extends out in a wide expanse, broken only by several standing aquaria filled with blue water and several saltwater fish in varying hues, from vivid orange to deep violet.  Several exits reside in the white wood-paneled walls, an ovular black metal doorway to the east, a curved brown arch to the north, a pale tan-striped curtain to the west, and a pale driftwood hallway leading back to the salon.   An oversized window allows in the natural light from outside, illuminating the room with golden sunshine."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21851": "go hallway",
+      "21910": "go curtain",
+      "21911": "go arch",
+      "21912": "go doorway"
+    },
+    "timeto": {
+      "21851": 0.2,
+      "21910": 0.2,
+      "21911": 0.2,
+      "21912": 0.2
+    },
+    "uid": [
+      3223108
+    ]
+  }
+}

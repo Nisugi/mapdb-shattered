@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19973,
+    "title": [
+      "[Kanchoco Cave, Entry]"
+    ],
+    "description": [
+      "Patterns of phosphorescent white moss climb the arched walls of the cave, dangling down from the ceiling in ragged, glowing curtains just beyond a ragged cleft that serves as a cave mouth.  Golden radiance, brighter but less steady, beckons in a tireless dance from a hairpin bend leading further down into the earth.  The drip of water is faint but ever-present, echoing off of the slick walls in a whispering pattersong."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19974": "go cleft",
+      "19975": "northeast"
+    },
+    "timeto": {
+      "19974": 0.2,
+      "19975": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      793,
+      416,
+      806,
+      429
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 16296,
+    "title": [
+      "[Hummingbird Pond, Bridgeover]"
+    ],
+    "description": [
+      "Cobblestones begin at the bridge's foot, escorting the avenue along its path, which winds between a dense cluster of immaculate cottages.  Grouting the stones, green moss grows, adding the contrast of its verdant color to the stones' grey palette.  At various points along the road sit carved statuary, depicting rabbits, toads and other small woodland creatures."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8162": "go bridge",
+      "16297": "south"
+    },
+    "timeto": {
+      "8162": 0.2,
+      "16297": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1109,
+      584,
+      1127,
+      602
+    ],
+    "tags": [
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701315
+    ]
+  }
+}

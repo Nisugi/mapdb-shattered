@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19560,
+    "title": [
+      "[Albatross, Cashier]"
+    ],
+    "description": [
+      "Darkly paneled walls are adorned with silver dice and gold playing cards, while alabaster floors are visible beneath runners of plush, purple carpeting.  Sitting inside a cage-like booth, a young well-groomed cashier awaits the patrons of the riverboat.  Stacks of silvers, vouchers, and promissory notes can be seen within a slightly opened vault within the booth."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19548": "south"
+    },
+    "timeto": {
+      "19548": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      281,
+      231,
+      300,
+      251
+    ]
+  }
+}

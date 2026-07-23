@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 6101,
+    "title": [
+      "[Fearling Pass, Cobbled Road]"
+    ],
+    "description": [
+      "The surrounding wold is dotted with plenty of trees, mostly in clusters or small stands no where near as thick as the dark forest to the northwest.  Gently rolling hills are divided by a wide winding road, making it difficult to glimpse much of a view.  From time to time as the pass shifts, a bridge and what appears to be an island can be seen towards the south."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Fearling Pass",
+    "wayto": {
+      "3557": "southeast",
+      "6100": "go trail",
+      "10270": "northwest"
+    },
+    "timeto": {
+      "3557": 0.2,
+      "6100": 0.2,
+      "10270": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      878,
+      767,
+      888,
+      777
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "bunch of wild grapes",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "shallot",
+      "sky-blue delphinuris",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14002018
+    ]
+  }
+}

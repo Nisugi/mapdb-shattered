@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 18666,
+    "title": [
+      "[Cleric Guild, Master's Hall]"
+    ],
+    "description": [
+      "Clouds of misty air roll out of the corner of the passageway, their presence caused by the existence of water warmed to the point that it flows freely over the wall of ice, in a steady, gentle sheet.  The water disappears through a narrow gap between the floor and the wall, with no sound betraying how far the water might fall once below the walkway.  Several brightly blooming flowers are planted in clay pots that hang from the ceiling, enjoying the benefit of the mist-warmed air."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "18656": "east",
+      "18759": "north"
+    },
+    "timeto": {
+      "18656": 0.2,
+      "18759": 0.2
+    },
+    "image": "vo-cleric_guild-1275418702.png",
+    "image_coords": [
+      55,
+      200,
+      99,
+      241
+    ],
+    "tags": [
+      "cleric alchemy masters"
+    ]
+  }
+}

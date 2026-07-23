@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20096,
+    "title": [
+      "[Forbidden Hills, Rainforest]"
+    ],
+    "description": [
+      "The rushing water of the nearby stream is rhythmic and soothing as the water navigates through the forest.  Poking up through the water are several large stepping stones that can be used to pass across the stream.  Overhead, the foliage is thick and lush, the vibrant green leaves interspersed with dangling vines and branches."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20095": "go stones",
+      "20099": "east"
+    },
+    "timeto": {
+      "20095": 0.2,
+      "20099": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1120,
+      1839,
+      1139,
+      1859
+    ]
+  }
+}

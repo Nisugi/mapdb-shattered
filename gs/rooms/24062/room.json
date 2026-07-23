@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 24062,
+    "title": [
+      "[Garden of the Spirit, Entry]"
+    ],
+    "description": [
+      "Moonlight reflects off of the cobalt blue tiles of the garden pathway, its soft and luminous light lending the incredibly smooth, glass-like travertine walls of the Needle of Pentas a frosted appearance.  An arched awning of haon and glass provides the rounded entry with protection from the elements, while small white statues cupping brightly glowing orbs in their hands line the pathway.  Bushes of indigo butterflyweed occupy every bit of untiled ground and house tiny bowls of nectar in their depths."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24044": "southeast",
+      "24063": "north",
+      "24066": "west",
+      "24067": "northwest"
+    },
+    "timeto": {
+      "24044": 0.2,
+      "24063": 0.2,
+      "24066": 0.2,
+      "24067": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      837,
+      658,
+      864,
+      685
+    ],
+    "uid": [
+      7110210
+    ]
+  }
+}

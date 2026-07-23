@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11306,
+    "title": [
+      "[Alchemist, Secret Tunnel]"
+    ],
+    "description": [
+      "The tunnel widens slightly as it detours around a deep shaft carved into the ground.  Judging by the malodorous fumes drifting up from its depths, the shaft has been routinely used as a garbage pit in the not-so-distant past.  An iron grate has been set across the shaft to prevent any accidental falls, but the bars are orange with rust, and surely will not endure the humid climate much longer."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11305": "west",
+      "11307": "east"
+    },
+    "timeto": {
+      "11305": 0.2,
+      "11307": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      874,
+      1057,
+      884,
+      1067
+    ],
+    "tags": [
+      "creature:mongrel kobold"
+    ],
+    "uid": [
+      377126
+    ]
+  }
+}

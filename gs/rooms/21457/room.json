@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21457,
+    "title": [
+      "[Temple of Rot, Nave]"
+    ],
+    "description": [
+      "Beyond the arch separating narthex from nave, the ceilings slope upward.  Far above, they glisten with ostentatious displays of copper leaf and inlaid jade, creating the illusion of swirls of green smoke against a reddish background.  A musky odor mingles with the cloying smoke leaking from countless censers along the walls."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21456": "go arch",
+      "21459": "north"
+    },
+    "timeto": {
+      "21456": 0.2,
+      "21459": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      582,
+      350,
+      627,
+      393
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132243
+    ]
+  }
+}

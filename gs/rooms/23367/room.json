@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23367,
+    "title": [
+      "[Abbey Stables, Stalls]"
+    ],
+    "description": [
+      "A solitary stall toward the rear of the stables is occupied by a braying, white-muzzled mule.  The creature makes more noise than the half-dozen horses quartered next to it.  Hanging from the rafters above is an arrangement of wild roses and garlic, swaying slightly in the still air."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "23366": "south"
+    },
+    "timeto": {
+      "23366": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      379,
+      849,
+      433,
+      904
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      4132018
+    ]
+  }
+}

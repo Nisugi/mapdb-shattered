@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 8740,
+    "title": [
+      "[West Bank, Dock Street]"
+    ],
+    "description": [
+      "A merchant barge, hung with colorful banners and weighed down with crates of goods, passes slowly down the river below.  Locals and residents stroll along the cobblestones past the rows of neat townhouses, some waving to the sailors as they go by."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8736": "north",
+      "8739": "southwest",
+      "8741": "south"
+    },
+    "timeto": {
+      "8736": 0.2,
+      "8739": 0.2,
+      "8741": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      946,
+      910,
+      964,
+      928
+    ],
+    "uid": [
+      701414
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23168,
+    "title": [
+      "[East Docks, Roaring Wyvern Pier]"
+    ],
+    "description": [
+      "Thick pine supports draped with fishing net outline the pier that stretches out away from the main walkway.  Wide, padded slips are built along the wooden dock, with painted, crimson numbers marking each.  A large cedar sign, hanging from a sturdy post, sways in the ocean breeze."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Elven Nations Port",
+    "wayto": {
+      "23163": "north",
+      "23169": "east",
+      "23173": "south"
+    },
+    "timeto": {
+      "23163": 0.2,
+      "23169": 0.2,
+      "23173": 0.2
+    },
+    "image": "en-ta_vaalor_port-1662946910.png",
+    "image_coords": [
+      807,
+      211,
+      824,
+      229
+    ],
+    "uid": [
+      7136012
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "room": {
+    "id": 1209,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "Gaps in the trees allow the prevailing winds to blow briskly through this area, carrying with them a sound that can best be described as a frenzied drumbeat.  If it is indeed the sound of a drum, the player is obviously agitated."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1208": "southeast",
+      "1210": "go trees",
+      "2578": "northeast",
+      "4117": "northwest"
+    },
+    "timeto": {
+      "1208": 0.2,
+      "1210": 0.2,
+      "2578": 0.2,
+      "4117": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      545,
+      978,
+      555,
+      988
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ginger root",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some brostheras grass",
+      "some pine needles",
+      "some tree bark",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      17118
+    ]
+  }
+}

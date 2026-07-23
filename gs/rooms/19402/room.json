@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19402,
+    "title": [
+      "[A Game Of Throwns, Blue Range]"
+    ],
+    "description": [
+      "Creating a narrow corridor, large bales of hay line both sides of the hurling range.  A pair of modwir poles flying deep, cerulean silk streamers flanks a rounded blue target.  Even from this distance, a cute skunk can be seen in the center, with rings radiating out from its body."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19401": "east",
+      "19403": "west"
+    },
+    "timeto": {
+      "19401": 0.2,
+      "19403": 0.2
+    }
+  }
+}

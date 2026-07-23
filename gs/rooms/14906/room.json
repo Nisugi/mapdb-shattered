@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14906,
+    "title": [
+      "[Hidden Canyon, Switchback]"
+    ],
+    "description": [
+      "A sharp switchback turns here as the path negotiates a steep climb, the earthy banks along the inner side slowing eroding and exposing gnarled roots from ancient tree growth towering above.  Tiny pebbles on the narrow path make walking along the incline a bit of a challenge."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14891": "up",
+      "14907": "down"
+    },
+    "timeto": {
+      "14891": 0.2,
+      "14907": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1155,
+      347,
+      1180,
+      369
+    ],
+    "uid": [
+      101103
+    ]
+  }
+}

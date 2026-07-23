@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21117,
+    "title": [
+      "[Reim Settlement, Guard Camp]"
+    ],
+    "description": [
+      "Several circular targets hang from the fire-tinged remnants of a trio of oak trees, their bloodied ropes swinging the pieces in pendulum-like motions.  Set just along the higher branches are a pair of hemp nooses, the skeletal targets filled with arrows stuck within their ribcages and skulls.  Some muddy leather boots stand a few feet away from the trees, the owner's tibia bones still firmly set within them."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21116": "north",
+      "21118": "east"
+    },
+    "timeto": {
+      "21116": 0.2,
+      "21118": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      274,
+      935,
+      288,
+      947
+    ]
+  }
+}

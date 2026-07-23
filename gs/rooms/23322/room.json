@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23322,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "The water here is turbulent, its deep blue-green suffused with the pale radiance of thousands of bubbles as the river tumbles through the rocky course.  Tiny freshwater crabs scuttle about on the sand below, while glossy fish slip effortlessly upstream."
+    ],
+    "paths": [
+      "Obvious exits: northwest, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23311": "swim up",
+      "23321": "swim northwest"
+    },
+    "timeto": {
+      "23311": 0.2,
+      "23321": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1282,
+      1170,
+      1302,
+      1189
+    ],
+    "uid": [
+      14117124
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22366,
+    "title": [
+      "[Caravan Trail]"
+    ],
+    "description": [
+      "Echoing the vibrant coloration patterning the cliffside it dislodged from, an enormous chunk of granite blocks the winding trail, mottled with elegant sunburst lichen.  A freshly trampled path detours around the boulder, blanketed by bristly grass laid flat over earth pocked with cloven hoofprints.  Incongruous to the frost-dusted landscape, camels rest nearby in the silver posie flourishing around an assortment of wagons covered with selshis skin tarps."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22362": "southwest",
+      "22369": "northeast"
+    },
+    "timeto": {
+      "22362": 0.2,
+      "22369": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1095,
+      380,
+      1136,
+      423
+    ],
+    "uid": [
+      8208755
+    ]
+  }
+}

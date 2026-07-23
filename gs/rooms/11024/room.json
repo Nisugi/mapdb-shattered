@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 11024,
+    "title": [
+      "[South River Road]"
+    ],
+    "description": [
+      "The river branches here at the edge of a stone breakwater surrounding the riverfront of this part of town.  As a result, the river is slowed down considerably as it flows around the north and south sides of town.  You also see a watchtower overlooking the road and the eastern half of town, its guards wary of any mischievous travelers."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "11023": "southwest",
+      "11025": "east"
+    },
+    "timeto": {
+      "11023": 0.2,
+      "11025": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2453,
+      1566,
+      2477,
+      1588
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "banana leaf",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "creature:blood eagle",
+      "creature:rolton",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some talneo root",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2104013
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 17704,
+    "title": [
+      "[Citadel, Study]"
+    ],
+    "description": [
+      "Hot drafts of air flowing underneath the door of the study create a soft whistling sound that grows and diminishes in intensity with the arrival and departure of every warm breeze.  A dust-laden crystal chalice sits on top of a desk covered with papers and a small bronze astrolabe.  Behind the desk is a narrow stone door."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "17703": "out",
+      "17705": "go door"
+    },
+    "timeto": {
+      "17703": 0.2,
+      "17705": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      437,
+      1165,
+      447,
+      1175
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377327
+    ]
+  }
+}

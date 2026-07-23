@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 6321,
+    "title": [
+      "[Cleric Guild, Courtyard]"
+    ],
+    "description": [
+      "Flanked by several lush trees, a large and elaborate building stands to the north, its golden dome glinting in the sunlight.  Small benches are placed throughout the thriving courtyard, and small colonies of flowers have sprouted around them.  A narrow pathway of pure white cobblestones leads toward the structure and stretches back to a smaller building to the south.",
+      "Flanked by several lush trees, a large and elaborate building stands to the north, its pale golden dome glinting in the soft moonlight.  Small benches are placed throughout the thriving courtyard, and small colonies of flowers have sprouted around them.  A narrow pathway of pure white cobblestones leads toward the structure and stretches back to a smaller building to the south."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "220": "go gate",
+      "17104": "go building",
+      "17192": "south"
+    },
+    "timeto": {
+      "220": 0.2,
+      "17104": 0.2,
+      "17192": 0.2
+    },
+    "image": "wl-cleric_guild-1275417297.png",
+    "image_coords": [
+      579,
+      319,
+      625,
+      365
+    ],
+    "tags": [
+      "clericguild",
+      "meta:mapcategory:Guilds",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Cleric Guild",
+      "meta:mapshortname:Cleric Guild (Wehnimer's)"
+    ],
+    "uid": [
+      671011
+    ]
+  }
+}

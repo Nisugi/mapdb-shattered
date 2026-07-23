@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 10692,
+    "title": [
+      "[Catacomb, Chapel]"
+    ],
+    "description": [
+      "Several long benches face a marble altar on the western wall.  Brass wall sconces support flickering candles, which illuminate this chapel.  Richly embroidered tapestries line the walls with their silken artwork."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "10685": "east"
+    },
+    "timeto": {
+      "10685": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      722,
+      583,
+      734,
+      593
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14008079
+    ]
+  }
+}

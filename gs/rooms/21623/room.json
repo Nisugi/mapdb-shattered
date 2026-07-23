@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21623,
+    "title": [
+      "[Cliffwalk, Craggy Descent]"
+    ],
+    "description": [
+      "A series of wrought iron grips, affixed to irregular boulders, provide the only assurance of safety for those brave enough to traverse the steep and rocky terrain.  Fierce ocean winds whip across the exposed cliff face, threatening to send both rocks and travelers into the frothing waves far below.  Flecks of mica imbedded within the white wall of rock reflect specks of soft, silvery light as the moons pass across the sky."
+    ],
+    "paths": [
+      "Obvious paths: southeast, down"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21622": "go boulders",
+      "21653": "down",
+      "21654": "southeast"
+    },
+    "timeto": {
+      "21622": 0.2,
+      "21653": 0.2,
+      "21654": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      535,
+      412,
+      550,
+      425
+    ],
+    "uid": [
+      7129001
+    ]
+  }
+}

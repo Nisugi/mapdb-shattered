@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4372,
+    "title": [
+      "[Emerald Level, Southeast Shaft]"
+    ],
+    "description": [
+      "Thick wooden beams bar further passage down the tunnel.  The barrier is cracked outwardly in several places, as if something was trying to gain access from the opposite side.  A few more solid strikes, and the wall will likely collapse."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "wayto": {
+      "4370": "northwest"
+    },
+    "timeto": {
+      "4370": 0.2
+    }
+  }
+}

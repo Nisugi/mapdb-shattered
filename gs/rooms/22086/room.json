@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22086,
+    "title": [
+      "[Eldurhaart, Wicker Guardian]"
+    ],
+    "description": [
+      "A rudimentary figure of wicker stands watch over the village's tall houses.  Flowers woven into its joints sway on the breeze in a soft susurrus, lending their perfume to the frigid air.  Earthenware jugs of rendered whale oil sit in formation by the guardian, hinting at the guardian's eventual fate."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22085": "south",
+      "22087": "north"
+    },
+    "timeto": {
+      "22085": 0.2,
+      "22087": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1225,
+      761,
+      1241,
+      776
+    ],
+    "uid": [
+      7503342
+    ]
+  }
+}

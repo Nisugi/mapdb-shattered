@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20869,
+    "title": [
+      "[North Shore, Riverbank]"
+    ],
+    "description": [
+      "Two tall towers guard the river opening, standing ready to repel sea-raiders.  Shipping passes under the watch posts.  Fishing boats troll their nets off in the distance, and heavily laden cargo boats make their way up and down the river.",
+      "Two tall towers guard the river opening, standing ready to repel sea-raiders.  Shipping passes under the watch posts.  A few fishing boats, their lanterns bobbing in the distance, troll their nets near the river's mouth."
+    ],
+    "paths": [
+      "Obvious paths: south, up"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20868": "up",
+      "20875": "south"
+    },
+    "timeto": {
+      "20868": 0.2,
+      "20875": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      628,
+      769,
+      646,
+      785
+    ],
+    "uid": [
+      700312
+    ]
+  }
+}

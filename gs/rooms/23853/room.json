@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23853,
+    "title": [
+      "[Moonsedge, Wildrose Court]"
+    ],
+    "description": [
+      "Banks of wild rose framing the court have gone neglected long enough for them to overgrow their beds.  Their petals are a crimson flood on the dark cobblestones.  Beyond the boundaries of the courtyard, down long paths that wind beneath thornwood trees, are spacious homes of shadowy stone.  They look abandoned and their yards have fallen into ruin and overgrowth."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23851": "northeast",
+      "23854": "east"
+    },
+    "timeto": {
+      "23851": 0.2,
+      "23854": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      198,
+      223,
+      217,
+      244
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577010
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19812,
+    "title": [
+      "[Courtyard]"
+    ],
+    "description": [
+      "Structures of stone and glass spread out to the north and east.  Grey granite walls support arching glass domes that pass flickering torchlight upwards through the panes.  Several chimneys belch steam into the frosty air to create an eerie, torchlit fog over the entire area.  A silver-framed glass door beckons from the first granite building to the west while a small iron door in the marble wall to the east allows exit to the streets of Icemule Trace.  Save for a small sign on the wall, this area is barren."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3362": "go iron door",
+      "19813": "go glass door"
+    },
+    "timeto": {
+      "3362": 0.2,
+      "19813": 0.2
+    }
+  }
+}

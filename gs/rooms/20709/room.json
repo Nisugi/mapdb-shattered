@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20709,
+    "title": [
+      "[Duskruin Arena, Dungeon]"
+    ],
+    "description": [
+      "Expanded in a large circle, the room is filled with stalls and cells with thick steel bars.  Chains and shackles hang from the walls in large quantities, while straw coats much of the floor.  At the center of the room is a large platform secured at the corners with massive chains, the device able to be lifted to the arena above."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20675": "south"
+    },
+    "timeto": {
+      "20675": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1554,
+      429,
+      1564,
+      440
+    ],
+    "uid": [
+      8213019
+    ]
+  }
+}

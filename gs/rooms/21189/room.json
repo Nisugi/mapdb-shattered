@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21189,
+    "title": [
+      "[Reim Settlement, Prison Cell]"
+    ],
+    "description": [
+      "The cell is small with a simple cot that hangs from thin leather strips on the far wall.  A bucket collects the errant drops of water from a skylight overhead.  Braced with iron, a cell door leads back out of the cell."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21188": "go door"
+    },
+    "timeto": {
+      "21188": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      174,
+      705,
+      189,
+      716
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21025,
+    "title": [
+      "[The Keep Rooftop, Southwest]"
+    ],
+    "description": [
+      "Large grasslands, broken by a road that passes through rocky ravine, spread below, easily visible through the key-shaped openings in the tall parapet.  Sentries atop the outer walls of the keep look tiny from this vantage.  A rope rests on a hook pounded into the parapet."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21021": "northeast",
+      "21024": "north",
+      "21026": "east"
+    },
+    "timeto": {
+      "21021": 0.2,
+      "21024": 0.2,
+      "21026": 0.2
+    }
+  }
+}

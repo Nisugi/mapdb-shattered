@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24469,
+    "title": [
+      "[Thunder Plateau, Krag Tunnel]"
+    ],
+    "description": [
+      "While somewhat protected from the harsh conditions outside, this tunnel has dangers of its own that necessitate heedfulness.  Resting at the base of an arduous rise is a pile of aged bones, a collective grave that remains largely untouched save the addition of recent casualties."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24470": "climb rise",
+      "24468": "east"
+    },
+    "timeto": {
+      "24470": 0.2,
+      "24468": 0.2
+    },
+    "uid": [
+      13150313
+    ]
+  }
+}

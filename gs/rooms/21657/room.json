@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21657,
+    "title": [
+      "[Cliffwalk, Angled Loop]"
+    ],
+    "description": [
+      "About midway between the full height of the steep cliff above and the barely visible flatlands below, the trail is reasonably flat and wide through these surroundings.  Openings and outcroppings along the cliff wall provide secure spots where those who are prey can hide and predators can await their chance to ambush.  Relentless winds off the ocean howl loudly across the flat and rock-strewn terrain."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21655": "northeast",
+      "21658": "west"
+    },
+    "timeto": {
+      "21655": 0.2,
+      "21658": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      435,
+      479,
+      447,
+      490
+    ],
+    "uid": [
+      7129012
+    ]
+  }
+}

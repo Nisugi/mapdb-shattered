@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8223,
+    "title": [
+      "[Sea Caverns, Hidden Chamber]"
+    ],
+    "description": [
+      "Crawling over the rocks, you find yourself in yet another chamber.  This one is smaller, with its corners cloaked in shadow.  Looking up elicits a gasp of surprise...cave paintings!  Roltons, velnalins, horses and wolves race across walls and ceilings in wild profusion.  Some are simply outlined in black while others are filled in with bright earth colors, but all show the same uncanny sense of life.  This is obviously not the work of goblins!"
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8222": "climb rocks"
+    },
+    "timeto": {
+      "8222": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      528,
+      349,
+      538,
+      359
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391024
+    ]
+  }
+}

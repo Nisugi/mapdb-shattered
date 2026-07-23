@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 1124,
+    "title": [
+      "[Overland Trail]"
+    ],
+    "description": [
+      "Hills rise to the south with only a few pockets of yellow grass indicating any life on them at all.  A ridge begins at this point and runs northward, separating the land into a lower forest on the west side and a higher forest on the east side.  Dust rises easily from the parched trail, and the hills certainly look like they could use a good rain.  Erosion appears to be more the work of a steady wind that blows across this area than the result of rainfall."
+    ],
+    "paths": [
+      "Obvious paths: northeast, down"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1123": "northeast",
+      "1125": "down"
+    },
+    "timeto": {
+      "1123": 0.2,
+      "1125": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      916,
+      913,
+      926,
+      923
+    ],
+    "tags": [
+      "blueberries",
+      "broken twig",
+      "cactacae spine",
+      "cactus flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "elderberries",
+      "handful of currants",
+      "Imaera's Lace",
+      "moonlight cactus-bloom",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "wild grapes",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13000071
+    ]
+  }
+}

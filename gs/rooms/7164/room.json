@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 7164,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "Weeds striving to grow between the gravel, and the thorn bushes and milk-white trumpet shrubs obscuring the foundation of the crypt provide the only clues that life goes on amid the desolation.  Wisps of tattered cloth and stray tufts of fur are caught upon the thorns.  Several intact gravesites lie to the east."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7163": "south",
+      "7165": "north",
+      "7166": "east"
+    },
+    "timeto": {
+      "7163": 0.2,
+      "7165": 0.2,
+      "7166": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      263,
+      832,
+      273,
+      842
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:goblin",
+      "creature:lesser ghoul",
+      "creature:phantom",
+      "creature:skeleton",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "small wild rose",
+      "some cothinar flower",
+      "some wingstem root",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      18005
+    ]
+  }
+}

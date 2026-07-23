@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 22213,
+    "title": [
+      "[Atoll, Azure Grotto]"
+    ],
+    "description": [
+      "Cramped and damp, the grotto offers very little space for activities.  Inlets of water trickle in smaller pathways to the centermost point, forming a pool.  A blue crystal reflects blue light into its surroundings, the air around it humming with energy."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22212": "out",
+      "24523": "north"
+    },
+    "timeto": {
+      "22212": 0.2,
+      "24523": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      146,
+      190,
+      177,
+      219
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blackened moss",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "green lichen",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "sponge mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      7138116
+    ]
+  }
+}

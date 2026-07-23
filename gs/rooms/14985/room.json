@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 14985,
+    "title": [
+      "[Ravenswood, Forest]"
+    ],
+    "description": [
+      "An ancient pile of moss-covered stones, stacked in a pyramid as tall as a halfling, stands in a hollow by the side of the path.  Leafy branches form a thick canopy overhead, and a forest bird cries somewhere in the distance."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14975": "north",
+      "14986": "southeast"
+    },
+    "timeto": {
+      "14975": 0.2,
+      "14986": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      877,
+      282,
+      897,
+      303
+    ],
+    "tags": [
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      701202
+    ]
+  }
+}

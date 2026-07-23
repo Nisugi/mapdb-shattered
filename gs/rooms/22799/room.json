@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22799,
+    "title": [
+      "[Winterbriar Way]"
+    ],
+    "description": [
+      "Snow lightly dusts the cobblestone path winding between bare-branched fruit trees and a smattering of fragrant cedars.  Down a twisting pathway are several buildings, small icicles glittering off their eaves.  To the south rests a large lake surrounded by buildings, a trellis of ice-veiled roses arching over the southwesterly path leading to it."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22798": "northeast",
+      "22801": "southwest"
+    },
+    "timeto": {
+      "22798": 0.2,
+      "22801": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1165,
+      126,
+      1189,
+      147
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083071
+    ]
+  }
+}

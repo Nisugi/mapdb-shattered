@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23036,
+    "title": [
+      "[Wrencrest Rookery, Garden]"
+    ],
+    "description": [
+      "A small glass-paned door faces an elongated row of unkempt hedges, their broken twigs bent at abnormal upward angles toward the weeping willow trees obscuring the sky above.  The uneven sound of water gurgles out of a statue-flanked fountain, the liquid barely reaching the rotted wood planter perched above the irrigation, filled with a variety of sickly white and green flowers.  A variety of hempen ropes hang from the wood-planked awning, their knotted lengths suspending doll-like figures made from rose stems."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23014": "go glass-paned door"
+    },
+    "timeto": {
+      "23014": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084048
+    ]
+  }
+}

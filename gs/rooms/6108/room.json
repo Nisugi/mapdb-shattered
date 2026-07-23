@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 6108,
+    "title": [
+      "[Upper Dragonsclaw, Slopes]"
+    ],
+    "description": [
+      "The mountain pass here is narrow and the slope becomes more and more difficult to climb.  The way south is completely blocked by stones, boulders, and loose dirt, the rubble from an avalanche.  Just past the rubble you can barely see the beginnings of a rough trail."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6107": "northwest",
+      "6109": "go trail"
+    },
+    "timeto": {
+      "6107": 0.2,
+      "6109": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      167,
+      1057,
+      177,
+      1067
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      8009
+    ]
+  }
+}

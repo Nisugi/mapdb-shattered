@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 18726,
+    "title": [
+      "[Dark Shrine, Wide Passageway]"
+    ],
+    "description": [
+      "A plain stone passageway has been cleanly carved from the solid rock, and leads to the east and west.  The featureless stone is grey, and the surface is abrasive."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "18728": "south",
+      "19642": "east",
+      "19643": "west"
+    },
+    "timeto": {
+      "18728": 0.2,
+      "19642": 0.2,
+      "19643": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      866,
+      249,
+      876,
+      259
+    ],
+    "tags": [
+      "lesser vruul"
+    ],
+    "uid": [
+      94047
+    ]
+  }
+}

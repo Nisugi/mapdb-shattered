@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21060,
+    "title": [
+      "[A Cavernous Approach]"
+    ],
+    "description": [
+      "The path ends on a small platform, where hanging just out of reach over the crater are some massive chains, swaying back and forth.  The ceiling of the cavern is carved out in a circular shape surrounding the chains as they continue skyward.  Dense banks of clouds cling to the opening in the ceiling, blotting out any light from above."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Thurfel's Island",
+    "wayto": {
+      "21059": "o",
+      "21061": "climb chains"
+    },
+    "timeto": {
+      "21059": 0.2,
+      "21061": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      736,
+      968,
+      749,
+      981
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      7530037
+    ]
+  }
+}

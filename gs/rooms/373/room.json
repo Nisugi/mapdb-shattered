@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 373,
+    "title": [
+      "[East Row, Ebonwood Way]"
+    ],
+    "description": [
+      "Dwarfed by fel trees to the north, small and scraggly ebonwood trees stand guard at each corner of the intersection.  The wide pathway cuts directly through the melee of shops, ending far to the east at the town's fortified walls."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "369": "north",
+      "374": "east",
+      "3878": "west"
+    },
+    "timeto": {
+      "369": 0.2,
+      "374": 0.2,
+      "3878": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1423,
+      224,
+      1433,
+      234
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731004
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 3985,
+    "title": [
+      "[Griffin's Keen, Switchbacks]"
+    ],
+    "description": [
+      "Grey snow gives way to black, ice-covered rock as the trail curves around a large ridge and starts to snake its way up the bleak, steep mountainside.  Hollow sounding cries pierce the air from time to time, punctuating the almost constant wind.",
+      "The trail ends here in a wide ledge, part of which is sheltered under a shallow overhang of snow-covered rock.  Back from the edge and obscured by the black and greys of ice and stone, a dark blotch marks the entrance to a wide-mouthed cave."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest",
+      "Obvious paths: northwest"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "3984": "west",
+      "3989": "northwest",
+      "3991": ";e empty_hands\nmove 'climb depressions'\nwaitrt?\nfill_hands"
+    },
+    "timeto": {
+      "3984": 0.2,
+      "3989": 0.2,
+      "3991": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      827,
+      412,
+      837,
+      422
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302169
+    ]
+  }
+}

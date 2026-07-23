@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3872,
+    "title": [
+      "[Cobblestone Path]"
+    ],
+    "description": [
+      "Scrub grasses push up here and there from the sandy pathway, giving it an almost mottled look.  More torches have been set out here to light the path.  Small palm trees grow unchecked in various places along the walkway, their fronds not much higher than the heads of passersby.  Through the trees on one side you see a large sandstone building.",
+      "Scrub grasses push up here and there from the sandy pathway, giving it an almost mottled look.  More torches have been set out here to light the path.  Small palm trees grow unchecked in various places along the walkway, their fronds not much higher than the heads of passersby."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "3869": "south",
+      "12269": "north",
+      "12276": "go cabana",
+      "16501": "go shop",
+      "16502": "go limestone store",
+      "16503": "go mirror store"
+    },
+    "timeto": {
+      "3869": 0.2,
+      "12269": 0.2,
+      "12276": 0.2,
+      "16501": 0.2,
+      "16502": 0.2,
+      "16503": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1160,
+      580,
+      1170,
+      590
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22289,
+    "title": [
+      "[Roughened Path]"
+    ],
+    "description": [
+      "Forming a wall to the southeast, rows of trees protect the pathways of Summit Academy from the brisk breeze that filters in off the surrounding mountains.  Dark brown mud creates a thin track that leads away from the traditional grounds and marches in a northeasterly direction towards a city of brightly colored tents and painted wooden structures.  A wall of thuja hugs the northwestern edge of the muddy pathway, the tall trees sculpted to resemble horses rearing up."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22285": "northeast",
+      "22290": "southwest"
+    },
+    "timeto": {
+      "22285": 0.2,
+      "22290": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      222,
+      819,
+      265,
+      858
+    ],
+    "uid": [
+      8208701
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20729,
+    "title": [
+      "[Tykus' Armory]",
+      "[Tykus' General Store]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: north, east, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "337": "out",
+      "20733": "east",
+      "20734": "north"
+    },
+    "timeto": {
+      "337": 0.2,
+      "20733": 0.2,
+      "20734": 0.2
+    },
+    "tags": [
+      "tykus"
+    ],
+    "uid": [
+      631241
+    ]
+  }
+}

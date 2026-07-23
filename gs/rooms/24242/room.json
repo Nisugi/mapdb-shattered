@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24242,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "Niches in the stone large honeycomb the cavern walls high overhead as the natural gallery approaches a jutting overhang that cradles most of the stony crescent.  Many are empty, but several are sealed shut with a resinous ochre substance that has mostly hardened.  The cold air of the upper cavern revolts against hot air belching up from below, which is laden with a sharply pungent odor reminiscent of vinegar."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24239": "southwest",
+      "24243": "east",
+      "24245": "northeast"
+    },
+    "timeto": {
+      "24239": 0.2,
+      "24243": 0.2,
+      "24245": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      631,
+      474,
+      665,
+      499
+    ],
+    "uid": [
+      13041228
+    ]
+  }
+}

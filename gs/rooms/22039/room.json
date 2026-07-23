@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22039,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Within niches along the walls slumber dozens of gigas corpses, clad still in the decaying remains of ancient burial attire: horned helms mottled with rust and armors that are more mold than leather.  Roots from above have grown down into the bodies in their blind search for sustenance, and some niches are choked entirely with the questing tendrils of the vast trees far above the subterranean catacomb.  A shattered drinking horn lies at the base of one rough wall, its shards aglisten in the moist air."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22038": "southeast",
+      "22040": "southwest"
+    },
+    "timeto": {
+      "22038": 0.2,
+      "22040": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      362,
+      477,
+      377,
+      493
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503437
+    ]
+  }
+}

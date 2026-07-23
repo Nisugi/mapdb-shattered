@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21765,
+    "title": [
+      "[Kraken's Fall, Third Pier]"
+    ],
+    "description": [
+      "Blue and red arrows painted upon the smooth planks of the dock point to the northeast, while a solid green arrow points to the southeast.  A pair of sturdy steps leads down to a finger pier with five docking slips, a small sign next to them proclaiming \"Slips 1-5,\" while heavy rope woven through holes in the support posts creates a flimsy railing.  Unseen in the dark sky, circling gulls lend their squabbling voice to the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21529": "west",
+      "21766": "southeast",
+      "21767": "northeast"
+    },
+    "timeto": {
+      "21529": 0.2,
+      "21766": 0.2,
+      "21767": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      438,
+      605,
+      451,
+      618
+    ],
+    "uid": [
+      7118245
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8395,
+    "title": [
+      "[Thanatoph Bowels, South Lobe]"
+    ],
+    "description": [
+      "A faint hum and increasing light appear to the north, making the strange glyphs carved into the walls more readable.  A charge fills the air, adding to the eeriness coming from the center of this hub."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8394": "northeast",
+      "8396": "southwest"
+    },
+    "timeto": {
+      "8394": 0.2,
+      "8396": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1311,
+      748,
+      1321,
+      758
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293033
+    ]
+  }
+}

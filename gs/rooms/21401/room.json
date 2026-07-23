@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 21401,
+    "title": [
+      "[Abbey Kitchen Garden]"
+    ],
+    "description": [
+      "Round stone pavers wind their way between lush sections of fertile earth decorated with aged brass placards describing the herbs grown in each.  Eaves made of thick timbers shelter a heavy spruce door in the abbey's facade, conspicuously coated with resin at the sides to create a better seal when it is closed.  At the far end of the garden, along the cliff's edge, a loud droning emanates from a large apiary swarming with countless bees."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "2972": "go door",
+      "21396": "south",
+      "21402": "east"
+    },
+    "timeto": {
+      "2972": 0.2,
+      "21396": 0.2,
+      "21402": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      603,
+      531,
+      656,
+      581
+    ],
+    "tags": [
+      "angelica root",
+      "bright red cranberry",
+      "frostflower",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-10",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "winter rose",
+      "yew twig"
+    ],
+    "uid": [
+      4132050
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 11967,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "The natural canopy parts in this small clearing, just wide enough to see a sprinkling of stars in the sky above.  A plume of smoke, faintly illuminated by the fire that gave it birth, rises from the chimney of a tiny stone cottage that rests within a high wall at the edge of the clearing.",
+      "The natural canopy parts in this small clearing, just wide enough to see the sky above.  The faint smell of wood smoke lingers in the air, mingling pleasantly with the light fragrance of grass and wildflowers rising up from the earth.  At the edge of the clearing, surrounded on three sides by a high wall, is a tiny stone cottage."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11966": "north",
+      "11968": "go door"
+    },
+    "timeto": {
+      "11966": 0.2,
+      "11968": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      37,
+      547,
+      47,
+      557
+    ],
+    "tags": [
+      "blaestonberry blossom",
+      "crimson dragonstalk",
+      "fennel bulb",
+      "handful of mustard seeds",
+      "handful of raspberries",
+      "nettle leaf",
+      "rose-marrow root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some barley grass",
+      "some brostheras grass",
+      "some haphip root",
+      "some sovyn clove",
+      "some wild sage",
+      "some wiregrass",
+      "sprig of columbine",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of lavender",
+      "sprig of wild phlox",
+      "tarweed plant",
+      "wild chokecherry",
+      "wild orchid",
+      "wood violet"
+    ],
+    "uid": [
+      17002327
+    ]
+  }
+}

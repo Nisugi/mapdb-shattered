@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20156,
+    "title": [
+      "[Cloud Forest, Cliffside]"
+    ],
+    "description": [
+      "The high sandstone cliffs, which bar direct access to the western ocean, are just visible here amid the abundant flora.  Small shrubs and ferns tenuously hold on by shallow roots up the side of those bluffs, but elsewhere the greenery runs rampant.  Covered with decaying matter dropped by the plants that rise upward from the earth, the forest floor is dark and lacking in intense color.  Insects, however, thrive here, including many varieties of ants."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20155": "northeast",
+      "20157": "southeast"
+    },
+    "timeto": {
+      "20155": 0.2,
+      "20157": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      520,
+      1759,
+      539,
+      1777
+    ]
+  }
+}

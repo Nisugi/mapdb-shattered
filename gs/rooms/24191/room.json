@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24191,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "The cold and lightless delve into the earth reaches a series of wider, less claustrophobic tunnels beneath a series of jagged cracks in the ceiling that offer access to a nexus above.  Signs of intentional excavation exist in the jagged stone jutting from the ground and walls.  The air cold and still, but there is a faint odor on the air reminiscent of stale vinegar.  Fungus grows thick on the walls, but its faint blue-green phosphorescence does little to hold back the dark."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "21832": "go cracks",
+      "24192": "southwest"
+    },
+    "timeto": {
+      "21832": 0.2,
+      "24192": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1598,
+      65,
+      1622,
+      89
+    ],
+    "uid": [
+      13041001
+    ]
+  }
+}

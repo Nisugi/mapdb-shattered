@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20909,
+    "title": [
+      "[Delirium Manor, Front Porch]"
+    ],
+    "description": [
+      "Welcoming chairs, both large and small, provide an inviting spot for houseguests to relax and enjoy pleasant conversation.  Small tables of children's books and colored wax sticks keep younger visitors busy while adults enjoy a cool beverage.  Some torn pages are tucked beneath the cushions of one of the larger chairs."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest, out"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20908": "out",
+      "20918": "northwest",
+      "20919": "northeast"
+    },
+    "timeto": {
+      "20908": 0.2,
+      "20918": 0.2,
+      "20919": 0.2
+    }
+  }
+}

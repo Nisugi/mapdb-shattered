@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 1058,
+    "title": [
+      "[Glo'antern Moor, Singing Woods]"
+    ],
+    "description": [
+      "A large pile of white bones stands between the trail and the forest.  The bones are devoid of any flesh, and most appear to be from animals such as boar, urgh and rolton.  The forest is impenetrable, but through the screen of vegetation numerous lights of varying colors flash, spin, and appear to advance and recede accompanied by raucous laughter and loud singing in an undecipherable tongue.  The trail continues to run between the forest and the moor."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1057": "northeast",
+      "1059": "southwest"
+    },
+    "timeto": {
+      "1057": 0.2,
+      "1059": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      930,
+      599,
+      940,
+      609
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "creature:centaur",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13001054
+    ]
+  }
+}

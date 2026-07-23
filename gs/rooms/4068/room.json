@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 4068,
+    "title": [
+      "[Shanty Town, Riverfront]"
+    ],
+    "description": [
+      "The network of paths winds down the riverbank, crossing the half-submerged bulk of a huge rusted pipe that runs northeast to the water's edge.  Ramshackle huts and unpainted shacks stand close together, clustered around the muddy byways."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4055": "northwest",
+      "4067": "southeast",
+      "8727": "northeast"
+    },
+    "timeto": {
+      "4055": 0.2,
+      "4067": 0.2,
+      "8727": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      580,
+      537,
+      598,
+      555
+    ],
+    "uid": [
+      702308
+    ]
+  }
+}

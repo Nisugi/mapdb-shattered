@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 23005,
+    "title": [
+      "[Gavelsdown Hall, Entry]"
+    ],
+    "description": [
+      "Brightly illuminated by polished brass sconces that are evenly spaced upon the crimson and ebon bourde walls, the entry is carpeted with a deep burgundy rug that muffles all sound.  Flanked on the eastern wall by a lacquered ebonwood archway and the western by glass-paned doors, a flight of broad mahogany stairs ascends to the second floor and is decorated with carved balusters."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22749": "out",
+      "23006": "go doors",
+      "23007": "go stairs",
+      "23495": "go ebonwood archway"
+    },
+    "timeto": {
+      "22749": 0.2,
+      "23006": 0.2,
+      "23007": 0.2,
+      "23495": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084012
+    ]
+  }
+}

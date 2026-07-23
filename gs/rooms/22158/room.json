@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22158,
+    "title": [
+      "[The Long Snow, Expanse]"
+    ],
+    "description": [
+      "To the north, a thin ribbon of silver winks at the edges of eyesight.  The river stretches wide enough that its far shore is lost in the mist and sleet that drapes heavily upon the world.  Through the racing clouds overhead, an aurora ripples across the sky, gold and green and royal blue, and its colors shimmer off of the distant water's surface invitingly."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22157": "southeast",
+      "22159": "north"
+    },
+    "timeto": {
+      "22157": 0.2,
+      "22159": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      701,
+      1378,
+      716,
+      1392
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503005
+    ]
+  }
+}

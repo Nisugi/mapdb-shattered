@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 2119,
+    "title": [
+      "[Teras Isle, High Road]"
+    ],
+    "description": [
+      "The way narrows along the ocean face of V'tull.  It winds across the great curve of the burning mountain in a spindly ribbon, disappearing into a sulfurous mist that even the harsh winds of the eastern shore cannot disperse.  A thick river of lava pours across the road, overflowing one of its many channels.  It will cool soon, no doubt, but for the time being the road ends here."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2116": "southwest"
+    },
+    "timeto": {
+      "2116": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      525,
+      242,
+      535,
+      252
+    ],
+    "uid": [
+      3009026
+    ]
+  }
+}

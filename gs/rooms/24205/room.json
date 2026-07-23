@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24205,
+    "title": [
+      "[Czeroth Subterrane, Labyrinth]"
+    ],
+    "description": [
+      "A deep crevice bisects the walkway near an intersection of three tunnels.  Though no wider than a handspan at its broadest point, the crack plummets down into shadow, its walls shot through with veins of pale grey mithril ore.  From somewhere deep below, the sound of rushing water echoes, but the distance has muted its mighty roar to a meek whisper easily lost in the sound of pattering water that fills the darkness."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24206": "northwest",
+      "24214": "west",
+      "24204": "southeast"
+    },
+    "timeto": {
+      "24206": 0.2,
+      "24214": 0.2,
+      "24204": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1496,
+      114,
+      1522,
+      141
+    ],
+    "uid": [
+      13041018
+    ]
+  }
+}

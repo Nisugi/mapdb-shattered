@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23907,
+    "title": [
+      "[Moonsedge Castle, Antechamber]"
+    ],
+    "description": [
+      "Forbidding pillars of charcoal grey marble support a cathedral ceiling that is limned with an elaborate mural of a night sky alive with a fall of bright crimson petals.  From the support arches are strung banners bearing the rising moon and briar sprig of the house.  Two suits of full plate armor, far too tall and broad to be other than display pieces, stand guard over the grey stone doors leading out into the castle yard."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23905": "north",
+      "23908": "go doors"
+    },
+    "timeto": {
+      "23905": 0.2,
+      "23908": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      1107,
+      765,
+      1131,
+      789
+    ],
+    "uid": [
+      4577201
+    ]
+  }
+}

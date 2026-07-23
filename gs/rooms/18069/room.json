@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 18069,
+    "title": [
+      "[Wizard Guild, Essence Chamber]"
+    ],
+    "description": [
+      "Dazzlingly bright, this room is suffused with moonlight focused through hundreds of prisms in the narrow windows around the perimeter.  The light is focused on a dazzling, multi-faceted crystal poised on a twining vaalorn pedestal at the exact center of the space.  Inlaid in the polished alabaster floor, an eahnor circle connects four large feystone cabochons set at the cardinal points.  A polished faenor door leads out."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "18068": "go door"
+    },
+    "timeto": {
+      "18068": 0.2
+    }
+  }
+}

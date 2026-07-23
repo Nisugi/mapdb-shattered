@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 9992,
+    "title": [
+      "[Yegharren Valley, Ravine]"
+    ],
+    "description": [
+      "The floor of the ravine is soft and muddy here, the runoff of soil from the moors high above piled twenty feet deep under your feet.  Jagged shards of stone protrude from the dirt, along with a few shards of weatherworn bone.  A narrow ledge extends from the rock wall a few feet above the present level of the ground, and the ground descends a dangerously slippery slope to the west."
+    ],
+    "paths": [
+      "Obvious paths: southeast, up"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9991": "climb slope",
+      "9993": "up",
+      "9996": "southeast"
+    },
+    "timeto": {
+      "9991": 0.2,
+      "9993": 0.2,
+      "9996": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1208,
+      665,
+      1218,
+      675
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue whortleberry",
+      "calamia fruit",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pothinir grass",
+      "small wild rose",
+      "some acantha leaf",
+      "some pothinir grass",
+      "some wingstem root",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13036106
+    ]
+  }
+}

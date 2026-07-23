@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 8529,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The path twists and turns as it covers this area of transition between a deep forest to the southwest and a bright and sunny plain to the north.",
+      "The path twists and turns as it covers this area of transition between a dark forest to the southwest and a flat, moonlit plain to the north."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8528": "southwest",
+      "8530": "north"
+    },
+    "timeto": {
+      "8528": 0.2,
+      "8530": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1060,
+      705,
+      1070,
+      715
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16028
+    ]
+  }
+}

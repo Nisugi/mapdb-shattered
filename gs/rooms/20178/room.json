@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20178,
+    "title": [
+      "[Shimmering Mists, Fallen Tree]"
+    ],
+    "description": [
+      "A muddy path snakes its way through the thick growth of brush and trees, providing barely enough walking room.  Any vision beyond ten paces is obscured by a dense wall of haze and fog.  Some vines hang lazily from trees, appearing as snakes in the mist.  To the southeast, a monstrous tree has been violently uprooted by some unknown force.  The resulting devastation of the fallen tree has opened up a narrow but treacherous trail that leads deeper into the misty jungle."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20164": "north",
+      "20179": "west",
+      "20185": "southeast"
+    },
+    "timeto": {
+      "20164": 0.2,
+      "20179": 0.2,
+      "20185": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1920,
+      1740,
+      1940,
+      1759
+    ]
+  }
+}

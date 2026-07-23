@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 15570,
+    "title": [
+      "[East Woods, Tunnel]"
+    ],
+    "description": [
+      "A steady whisper, like the muffled sound of running water, can be heard in this area of the tunnel.  Damp lines of moisture drip from the earthen ceiling and streaks of luminous lichen creep down the mud-covered walls."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "wayto": {
+      "13447": "northwest",
+      "15588": "southeast"
+    },
+    "timeto": {
+      "13447": 0.2,
+      "15588": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1427,
+      754,
+      1435,
+      762
+    ],
+    "tags": [
+      "some cave moss"
+    ]
+  }
+}

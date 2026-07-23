@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16148,
+    "title": [
+      "[Zul Logoth, Justice Cavern]"
+    ],
+    "description": [
+      "A raised granite dais near the back of this cavern allows three magistrates to look out over the room from behind a long, carved marble desk.  The magistrates dispense justice quickly, with the center magistrate carrying the burden of addressing the defendants.  The cavern appears to have been adapted, rather than built, for this purpose.  The ceiling is rounded but roughly cut, and the sides do not display the usual shoring timbers."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "9503": "out"
+    },
+    "timeto": {
+      "9503": 0.2
+    }
+  }
+}

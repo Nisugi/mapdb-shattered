@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20860,
+    "title": [
+      "[North Shore, Beach]"
+    ],
+    "description": [
+      "Moonlit sandy beach stretches out towards the ocean.  Powerful eddies swirl along the shore, churning silt and seashells before rolling back to sea.  Schools of fish roil the surface of the dark water, feeding in the shallows.",
+      "White sandy beach stretches out towards the ocean.  Powerful eddies swirl along the shore churning silt and seashells before rolling back to sea.  Playful seabirds flit through the sky."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20859": "west",
+      "20861": "east"
+    },
+    "timeto": {
+      "20859": 0.2,
+      "20861": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      486,
+      697,
+      502,
+      714
+    ],
+    "uid": [
+      700304
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 3771,
+    "title": [
+      "[Upper Dragonsclaw, Slopes]"
+    ],
+    "description": [
+      "A towering boulder stands in the middle of the path, blocking it to the south, where it splits into two forks around the southeastern and southwestern sides of the rock.  To the north, the slope descends slightly, leading you back towards the forests of the lowlands."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "3770": "north",
+      "3772": "southwest",
+      "3775": "southeast"
+    },
+    "timeto": {
+      "3770": 0.2,
+      "3772": 0.2,
+      "3775": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      90,
+      847,
+      100,
+      857
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:hobgoblin",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      8002
+    ]
+  }
+}

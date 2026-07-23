@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12012,
+    "title": [
+      "[Old Ta'Faendryl, Basilica Plaza]"
+    ],
+    "description": [
+      "Branches from the trees growing at street level reach across the raised platform of a plaza and drip leaves along its surface.  Twigs, leaves and bits of bark have piled up against the southern face of the pyramid at the center of the plaza."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11850": "west",
+      "12013": "east"
+    },
+    "timeto": {
+      "11850": 0.2,
+      "12013": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      685,
+      641,
+      695,
+      651
+    ],
+    "uid": [
+      17004062
+    ]
+  }
+}

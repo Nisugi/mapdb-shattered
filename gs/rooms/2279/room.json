@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2279,
+    "title": [
+      "[Abandoned Mine]"
+    ],
+    "description": [
+      "A rock lizard sits atop a shelf in the northern wall in the northern wall, its softly kindled eyes blinking in the gloomy dark.  Iron railings descend from a slope to the west, only to be buried under a blockade of rubble that nearly seals the eastern passage completely."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Abandoned Mine",
+    "wayto": {
+      "2278": "climb rubble",
+      "2280": "west"
+    },
+    "timeto": {
+      "2278": 0.2,
+      "2280": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      746,
+      1027,
+      756,
+      1037
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "genkew mushroom",
+      "some cave moss"
+    ],
+    "uid": [
+      3005020
+    ]
+  }
+}

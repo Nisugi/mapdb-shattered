@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 4280,
+    "title": [
+      "[Wooded Path]"
+    ],
+    "description": [
+      "At the verdant feet of an incredibly large growth of the ferns, the dwindling path abruptly ends.  The pines have withdrawn a few paces, growing in a symmetrical ring that creates an intimate glade.  Rich mosses and clover provide a soft carpet dotted here and there with tiny white blossoms."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the distant forest",
+    "wayto": {
+      "4279": "west",
+      "8142": ";e fput 'search'\nmove 'climb path'"
+    },
+    "timeto": {
+      "4279": 0.2,
+      "8142": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1253,
+      139,
+      1263,
+      149
+    ],
+    "tags": [
+      "acantha leaf",
+      "blackberries",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "creature:black bear",
+      "creature:great boar",
+      "creature:hill troll",
+      "creature:manticore",
+      "creature:war troll",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "slender twig",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "stalk of bluebells",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "walnuts",
+      "white passionflower",
+      "wild chokecherry",
+      "wild orchid",
+      "willow twig",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      386063
+    ]
+  }
+}

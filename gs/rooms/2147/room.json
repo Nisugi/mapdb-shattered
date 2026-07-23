@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 2147,
+    "title": [
+      "[Lava Flows, Lava Feeds]"
+    ],
+    "description": [
+      "Fed by nearby outpourings from the lava fountains along the southern ridge, the stream of lava from the southwest widens into a river of flame as it flows to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west, northwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2146": "northeast",
+      "2148": "west",
+      "2152": "northwest"
+    },
+    "timeto": {
+      "2146": 0.2,
+      "2148": 0.2,
+      "2152": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1317,
+      597,
+      1327,
+      607
+    ],
+    "tags": [
+      "blue poppy",
+      "pepperthorn root",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050032
+    ]
+  }
+}

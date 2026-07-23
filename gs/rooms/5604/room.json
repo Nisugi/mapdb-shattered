@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 5604,
+    "title": [
+      "[Storage Warehouse, Hallway]"
+    ],
+    "description": [
+      "Lit only by what light manages to leak around the corner to the east, this short length of hallway turns north at its eastern end, but otherwise runs west.  A curtained opening is set into the north wall."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5602": "west",
+      "5603": "north"
+    },
+    "timeto": {
+      "5602": 0.2,
+      "5603": 0.2
+    },
+    "tags": [
+      "locker",
+      "meta:forage-sensed:day:2022-09",
+      "solhaven locker",
+      "publiclockers"
+    ],
+    "uid": [
+      2120205
+    ]
+  }
+}

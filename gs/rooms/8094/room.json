@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 8094,
+    "title": [
+      "[Luinne Bheinn, Outer Watch]"
+    ],
+    "description": [
+      "The trail snakes around a cracked boulder.  Apt, since a small family of black adders seem to have made their home in this area."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8092": "northeast",
+      "8108": "south"
+    },
+    "timeto": {
+      "8092": 0.2,
+      "8108": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1105,
+      867,
+      1115,
+      877
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251027
+    ]
+  }
+}

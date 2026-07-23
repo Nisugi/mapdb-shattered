@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22115,
+    "title": [
+      "[Angargreft, Hanging Gardens]"
+    ],
+    "description": [
+      "A splash of incongruous greenery beckons from one of the planters in the form of a single fruit tree.  The sapling is heavily encased in ice, and appears to have been frozen swiftly enough to preserve a semblance of life to its graceful branches and spade-like leaves.  Spindly fruits with skins that glitter like spun gold hang from the branches, tantalizing but trapped in their frosty shell."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22114": "south",
+      "22116": "north"
+    },
+    "timeto": {
+      "22114": 0.2,
+      "22116": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      941,
+      187,
+      957,
+      202
+    ],
+    "uid": [
+      7503473
+    ]
+  }
+}

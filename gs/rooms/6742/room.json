@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 6742,
+    "title": [
+      "[Graendlor Pasture]"
+    ],
+    "description": [
+      "The stony ground is hard to walk on, threatening to turn an ankle with every step.  As with most of the pasture here, the grass has been trimmed down to the ground by the grazing of the herds.  In the forest to the northeast, a thrush sings out its three-note call."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest"
+    ],
+    "location": "Graendlor Pasture",
+    "wayto": {
+      "6741": "southeast",
+      "6743": "northwest",
+      "6755": "southwest"
+    },
+    "timeto": {
+      "6741": 0.2,
+      "6743": 0.2,
+      "6755": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      549,
+      732,
+      559,
+      742
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:kobold shepard",
+      "creature:rolton",
+      "creature:spotted gak",
+      "creature:striped gak",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of blueberries",
+      "handful of currants",
+      "heath aster",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4301020
+    ]
+  }
+}

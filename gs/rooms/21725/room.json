@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21725,
+    "title": [
+      "[Rocky Shoals, Pier Two]"
+    ],
+    "description": [
+      "Charred rocks arranged in a circle form a makeshift firepit in the cool sand beneath the busy pier.  Clawprints are clearly visible in the moist brown sand, documenting the ravaging of a pile of discarded food by various crabs, reptiles, and rodents.  Sounds filter down from above, the squeak and screech of ships rubbing against the deep water end of the pier rising and falling in rhythm with the waves."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21721": "east",
+      "21726": "southwest"
+    },
+    "timeto": {
+      "21721": 0.2,
+      "21726": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      720,
+      703,
+      729,
+      712
+    ],
+    "uid": [
+      7127013
+    ]
+  }
+}

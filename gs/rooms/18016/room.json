@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 18016,
+    "title": [
+      "[A Ransacked Shed]"
+    ],
+    "description": [
+      "Moonlight sneaks through various cracks in the ancient wood of this shed, allowing you to see the wreckage within.  Loose grain covers the floor, perhaps reason for the strong stench within this small enclosure.  One huge scratch mars the inside of the door here, deeply splintering the wood.",
+      "Sunlight sneaks through various cracks in the ancient wood of this shed, allowing you to see the wreckage within.  Loose grain covers the floor, perhaps reason for the strong stench within this small enclosure.  One huge scratch mars the inside of the door here, deeply splintering the wood."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3130": "out"
+    },
+    "timeto": {
+      "3130": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      1064,
+      731,
+      1074,
+      741
+    ],
+    "tags": [
+      "ironfern root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4124113
+    ]
+  }
+}

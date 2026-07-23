@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20698,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "Tanned bear and wolf hides line the walls, the plaques below them declaring them as trophies slain by valiant combatants within the arena.  Otherwise the narrow corridor is unadorned as it arches about the exterior of the arena."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20693": "south",
+      "20697": "northeast"
+    },
+    "timeto": {
+      "20693": 0.2,
+      "20697": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1203,
+      250,
+      1232,
+      280
+    ],
+    "uid": [
+      8213006
+    ]
+  }
+}

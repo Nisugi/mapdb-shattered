@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18181,
+    "title": [
+      "[Melgorehn's Reach, Lift]"
+    ],
+    "description": [
+      "This is an open-air, wooden box which is suspended on a beam trellis that is precariously attached to the side of the mountain.  There are plenty of openings which afford a great view, but the cab itself is covered (probably to guard against falling rocks)."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Melgorehn's Reach",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "18180": "out",
+      "18182": ";e \n  sleep(0.2);\n  _respond \"#{monsterbold_start}Waiting for 'ledge comes into view'.  This may take around four minutes.#{monsterbold_end}  #{Time.now}\";\n  waitfor \"ledge comes into view and the cab grinds to a clunky halt\";\n  move(\"out\");\n"
+    },
+    "timeto": {
+      "18180": 0.2,
+      "18182": 240.0
+    },
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      52013
+    ]
+  }
+}

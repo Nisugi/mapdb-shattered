@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3477,
+    "title": [
+      "[Deep Freeze, Cave of Ice]"
+    ],
+    "description": [
+      "There is scarcely enough room to move about in this frightfully cold recess.  Yet, it is evident that something ventures into this tiny area.  Your breath forms a frosty mist as you shudder violently at the thought of being trapped in this confining space."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "3476": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'south'"
+    },
+    "timeto": {
+      "3476": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      852,
+      669,
+      862,
+      679
+    ],
+    "tags": [
+      "arctic moss",
+      "creature:arctic titan",
+      "creature:cold guardian",
+      "creature:frost giant",
+      "ironfern root"
+    ],
+    "uid": [
+      4044132
+    ]
+  }
+}

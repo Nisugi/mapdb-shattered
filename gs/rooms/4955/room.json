@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 4955,
+    "title": [
+      "[Seethe Naedal, Winding Path]"
+    ],
+    "description": [
+      "Situated a short distance off the path is an enormous pile of stone chips.  Tall grasses have pushed their way up from pockets of soil in the pile.  Above here, a range of rocky crags begin.",
+      "Situated a short distance off the path is an enormous pile of stone chips.  Tall grasses have pushed their way up from pockets of soil in the pile.  Moonlight illuminates a range of rocky crags above."
+    ],
+    "paths": [
+      "Obvious paths: southeast, up"
+    ],
+    "location": "Seethe Naedal",
+    "wayto": {
+      "4954": "southeast",
+      "4956": "go trail",
+      "4957": "up"
+    },
+    "timeto": {
+      "4954": 0.2,
+      "4956": 0.2,
+      "4957": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1313,
+      655,
+      1323,
+      665
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "some wingstem root",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13025009
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3408,
+    "title": [
+      "[Tartifacts, Balcony]"
+    ],
+    "description": [
+      "Silver tables and chairs line this balcony, resting on a floor covered with a fine layer of tart crumbs.  A group of dwarves sits at an end table, grumbling about the lack of good ale in Icemule Trace."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2419": "climb staircase",
+      "3610": "go flying table",
+      "3611": "go frosted table",
+      "3829": "go burnt table",
+      "3851": "go half-eaten table",
+      "17083": "go crispy table",
+      "17084": "go frozen table",
+      "17085": "go mushy table",
+      "17086": "go glazed table",
+      "17087": "go blueberry table"
+    },
+    "timeto": {
+      "2419": 0.2,
+      "3610": 0.2,
+      "3611": 0.2,
+      "3829": 0.2,
+      "3851": 0.2,
+      "17083": 0.2,
+      "17084": 0.2,
+      "17085": 0.2,
+      "17086": 0.2,
+      "17087": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      672,
+      1230,
+      708,
+      1266
+    ],
+    "uid": [
+      4043306
+    ]
+  }
+}

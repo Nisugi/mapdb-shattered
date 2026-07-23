@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 3913,
+    "title": [
+      "[Stronghold, Stone Grove]"
+    ],
+    "description": [
+      "The crevice threads its way through a series of rock columns.  Each is carved in the image of a tree trunk, with finely rendered bark, branches and an impossibly complex pattern of leaves overhead.  To the south, the boles grow dense and close, their carved boles almost menacing in their frozen stance."
+    ],
+    "paths": [
+      "Obvious exits: north, west, northwest"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3912": "north",
+      "3914": ";e fput 'search'\nmove 'go crevice'",
+      "3915": "northwest",
+      "3916": "west"
+    },
+    "timeto": {
+      "3912": 0.2,
+      "3914": 0.2,
+      "3915": 0.2,
+      "3916": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      747,
+      568,
+      757,
+      578
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ],
+    "uid": [
+      4292060
+    ]
+  }
+}

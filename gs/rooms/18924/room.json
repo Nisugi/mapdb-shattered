@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18924,
+    "title": [
+      "[Spitfire, 'Tween Deck]"
+    ],
+    "description": [
+      "A crusty old halfling huddles on a low stool, industriously mending a bright red sock.  His face is so deeply creased and lined, it brings a prune to mind.  Behind him hangs a modwir door adorned with a masterful carving depicting a halfling with a spyglass in hand, perusing the far horizon.  A curling feather on his hat sweeps down and circles the shiny brass doorknob."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18822": "south",
+      "18925": "go door",
+      "18926": "go hatchway",
+      "18927": "west"
+    },
+    "timeto": {
+      "18822": 0.2,
+      "18925": 0.2,
+      "18926": 0.2,
+      "18927": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      903,
+      96,
+      941,
+      132
+    ]
+  }
+}

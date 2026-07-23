@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22696,
+    "title": [
+      "[Bathing Annex, Catwalk]"
+    ],
+    "description": [
+      "Beads of sweat, their plump bodies occasionally condensing into larger drops that slide down the wall and pool upon the teak floor, cling to the rectangular panes of glass that are fitted into the pewter-wrapped window.  Redwood boards rise upon the eastern edge and form the supports of the narrow crawlspace, which curves north and southward."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22695": "northeast",
+      "22697": "southeast"
+    },
+    "timeto": {
+      "22695": 0.2,
+      "22697": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      273,
+      471,
+      288,
+      486
+    ],
+    "tags": [
+      "rogue guild window"
+    ],
+    "uid": [
+      265048
+    ]
+  }
+}

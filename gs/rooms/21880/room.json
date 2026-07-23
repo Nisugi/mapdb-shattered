@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21880,
+    "title": [
+      "[Cobbling Warehouse, Foyer]"
+    ],
+    "description": [
+      "Golden orbs hang from the ceiling, providing ample lighting for the foyer that is surrounded by white stucco walls.  Teak floorboards stretch to the north, northeast, and northwest, their smooth surfaces glistening beneath a polished patina.  Tacked to one wall is a painted sign."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, west, northwest, out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21879": "out",
+      "21889": "northwest",
+      "21892": "west",
+      "21893": "northeast",
+      "21894": "north"
+    },
+    "timeto": {
+      "21879": 0.2,
+      "21889": 0.2,
+      "21892": 0.2,
+      "21893": 0.2,
+      "21894": 0.2
+    },
+    "uid": [
+      4058001
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20503,
+    "title": [
+      "[Caligos Isle, Abandoned Pier]"
+    ],
+    "description": [
+      "The small rivulets of water leading from the hole join dozens of thin streams in a steep drop-off, the area barely lit by a single torch flickering with gusts of cold wind.  Across the spray-enshrouded divide is a wood-planked pier, its supports slowly swaying as the water beneath it flows into the blackness below."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20502": "go hole",
+      "21484": "jump pier"
+    },
+    "timeto": {
+      "20502": 0.2,
+      "21484": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      668,
+      234,
+      678,
+      244
+    ]
+  }
+}

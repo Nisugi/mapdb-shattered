@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19677,
+    "title": [
+      "[Mistral Hall, Office]"
+    ],
+    "description": [
+      "Light breezes waft in through an open window, occasionally ruffling papers on a dark driftwood desk that stands, along with its matching chair, beside the curved pale ivory wall.  Oak-framed paintings of local flora and fauna are scattered on the opposite wall, their contents depicted in vivid hues that add sporadic splashes of color to the off-white room.  A rounded oak arch in the flat wall offers entrance into the other half of this circular level of the lighthouse, while a set of spiral stairs leads down."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "19676": "go stairs",
+      "19678": "go arch"
+    },
+    "timeto": {
+      "19676": 0.2,
+      "19678": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      4070,
+      717,
+      4195,
+      770
+    ],
+    "uid": [
+      4002310
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23020,
+    "title": [
+      "[Wrencrest Rookery, Nursery]"
+    ],
+    "description": [
+      "A wire-bound mobile tilts above a green-lacquered crib of sturdy wood, the device suspending decapitated wool avians and mammals above a flora-stitched pillow stained in ichor.  Nestled between twin beds curtained in fine linen is a faded dollhouse, the ebonwood table below it strewn with minute pieces of broken furniture and porcelain body parts, some crushed into the wood.  Various toys are scattered across the sigil-woven rug, some emanating a dull red glow which changes in the ambient light."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23029": "go doors"
+    },
+    "timeto": {
+      "23029": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084032
+    ]
+  }
+}

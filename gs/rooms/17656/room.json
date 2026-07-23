@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 17656,
+    "title": [
+      "[Smuggler's Tunnels, Vault]"
+    ],
+    "description": [
+      "The tunnel dead-ends into a vaulted chamber constructed of enormous blocks of granite and thick oak timbers.  Across the stone floor is a light layer of grit tracked in from the tunnel to the northeast, which leads to a large iron-bound door set into the west wall of the vaulted room.  Two torches flank either side of the door, burning brightly, while their smoke stains the ceiling above them a sooty black."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "17655": "northeast",
+      "17657": "go door"
+    },
+    "timeto": {
+      "17655": 0.2,
+      "17657": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      520,
+      531,
+      558,
+      569
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "murdroot",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5009003
+    ]
+  }
+}

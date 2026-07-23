@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22154,
+    "title": [
+      "[The Long Snow, Encampment]"
+    ],
+    "description": [
+      "Beneath a dark sky lit only by the ripples of a vast, shifting aurora, the small encampment huddles on a hill of windswept ice.  Sharp icicles drip from a long hitching post, around which cold-bitten reindeer, mules, and yaks congregate in shared misery.  Higher up on the hill, a vast bonfire holds the unrelenting frost at bay, but only barely.  It blazes, whipped to a wild fury by the screaming winds, in a pit dug before an oiled hide ger mounted at the hill's flat summit."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22155": "go ger",
+      "22156": "down"
+    },
+    "timeto": {
+      "22155": 0.2,
+      "22156": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      741,
+      1499,
+      756,
+      1514
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root",
+      "meta:mapcategory:Icemule Trace",
+      "meta:mapname:Icemule Trace - Hinterwilds",
+      "meta:mapshortname:Hinterwilds",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503001
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14908,
+    "title": [
+      "[Hidden Canyon, Switchback]"
+    ],
+    "description": [
+      "Slender aspens and birches stand sentry to the taller haon and monir trees, marking the change from meadow to forest at this juncture with the switchback path.  Varying lengths of moonbeams glow softly like pale candles, lighting the way as the dirt road climbs up from the valley floor.",
+      "Slender aspens and birches stand sentry to the taller haon and monir trees, marking the change from meadow to forest at this juncture with the switchback path.  Varying lengths of sunbeams light the way as the dirt road climbs up from the valley floor."
+    ],
+    "paths": [
+      "Obvious paths: south, up"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14907": "up",
+      "14909": "south"
+    },
+    "timeto": {
+      "14907": 0.2,
+      "14909": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1156,
+      431,
+      1180,
+      454
+    ],
+    "uid": [
+      101105
+    ]
+  }
+}

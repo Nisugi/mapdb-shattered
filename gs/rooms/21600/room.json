@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21600,
+    "title": [
+      "[Guard Tower, Office]"
+    ],
+    "description": [
+      "Hanging from wrought iron wall anchors, pot-bellied glass and blued steel lanterns maintain a comfortable brightness throughout the tidy office during all times of the day and night.  Various papers, signs, notes, and maps are tacked to a large bulletin board that is hung over a simple wooden desk and its matching chair.  A cast iron stove, its chimney piped out of the southern wall, occupies one corner of the space, while a rough oak ladder leads to the second floor."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Widowmaker's Road",
+    "wayto": {
+      "21598": "out",
+      "21601": "go ladder"
+    },
+    "timeto": {
+      "21598": 0.2,
+      "21601": 0.2
+    },
+    "uid": [
+      7119076
+    ]
+  }
+}

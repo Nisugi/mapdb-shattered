@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 12340,
+    "title": [
+      "[Boreas Meadows, Levantera Road]"
+    ],
+    "description": [
+      "A large well rests in the middle of this cobblestone square, a raised thatched roof sitting lopsidedly atop it.  Grasses and flowers poke up through the cobbles around the well, a few butterflies flitting lazily around them.  A few small trees have been planted on two sides of the square, long meadow grasses rising up around them.",
+      "A large well rests in the middle of this cobblestone square, a raised thatched roof sitting lopsidedly atop it.  Lanterns hang from poles circle the square, providing enough light to make it quite bright here.  A few small trees have been planted on two sides of the square, long meadow grasses rising up around them."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "12308": "east",
+      "12342": "west"
+    },
+    "timeto": {
+      "12308": 0.2,
+      "12342": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1125,
+      194,
+      1135,
+      204
+    ],
+    "tags": [
+      "ayana weed",
+      "luckbloom blossom",
+      "pepperthorn root",
+      "some acantha leaf"
+    ]
+  }
+}

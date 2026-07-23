@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 22758,
+    "title": [
+      "[Evermore Hollow, The Hotel]"
+    ],
+    "description": [
+      "Surrounded by verdant foliage, cobbled pavers, and wrought iron railings, the small island sits within the inky waters of a becalmed canal.  Ferrymen in gondolas offer passage off the island to parts unknown, while looping bridges lined in lanterns provide terrestrial access to the inner ring of Evermore Hollow.  Rising high into the twilight sky, a grand ebon-hued hotel is the focus of all nearby."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south, southwest, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22748": "north",
+      "22749": "west",
+      "22750": "east",
+      "22751": "southwest",
+      "22752": "southeast",
+      "22763": "south",
+      "23663": "go hotel"
+    },
+    "timeto": {
+      "22748": 0.2,
+      "22749": 0.2,
+      "22750": 0.2,
+      "22751": 0.2,
+      "22752": 0.2,
+      "22763": 0.2,
+      "23663": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      541,
+      375,
+      565,
+      395
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083011
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5620,
+    "title": [
+      "[Vornavis, The Bog]"
+    ],
+    "description": [
+      "Standing water on either side of the path here forms oddly shaped pools around the plants and trees of the bog.  Swells move through the puddles, possibly from snakes swimming just under the surface.  Leaves and small branches float serenely in the still water."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5619": "southwest",
+      "5621": "northeast"
+    },
+    "timeto": {
+      "5619": 0.2,
+      "5621": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      518,
+      529,
+      528,
+      539
+    ],
+    "tags": [
+      "bolmara lichen",
+      "broken twig",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "sticks",
+      "wild gooseberry",
+      "yew twig"
+    ],
+    "uid": [
+      4212310
+    ]
+  }
+}

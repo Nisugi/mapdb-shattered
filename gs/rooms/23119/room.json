@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23119,
+    "title": [
+      "[The Vamped Vault, Arch]"
+    ],
+    "description": [
+      "The serene nook of smooth, uncolored stone surrounds a rune-etched shelf of the same material.  Delicately leaded windows lend their brilliant colorations to the otherwise unadorned area.  Dried herbs and blossoms litter the corners of the floor, scenting the area with their memories."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23118": "south",
+      "23529": "go trefoil archway"
+    },
+    "timeto": {
+      "23118": 0.2,
+      "23529": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084526
+    ]
+  }
+}

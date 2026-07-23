@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 4566,
+    "title": [
+      "[Griffin's Keen, Emerald Point]"
+    ],
+    "description": [
+      "On the highest point of this peak, an uneven half ring of ice-coated stone spires makes a sheltered spot.  To the south, the elongated green rectangle of the Emerald Forest stretches out from the bottom of the foothills into the purple haze of distance.  At your feet, almost hidden by the overlapping of two spires, a large hole leads back into a darkened recess."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4565": "southeast",
+      "4567": "southwest",
+      "9879": "go hole"
+    },
+    "timeto": {
+      "4565": 0.2,
+      "4567": 0.2,
+      "9879": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      637,
+      144,
+      647,
+      154
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302102
+    ]
+  }
+}

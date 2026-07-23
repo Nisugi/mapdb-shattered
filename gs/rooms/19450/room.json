@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19450,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Nutrient starved trees arc toward the dismal sky, their leafless and spindled limbs spreading outward in all directions and clogging the pathway.  Wild cords of thorn-edge vines weave between the rotting woods to create a fence that blocks passage between the towering giants.  Several animal corpses litter the ground beneath the laden brambles, their skulls and ribs pierced through by thorns that are as long as a rapier."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, southwest, west"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19446": "northeast",
+      "19451": "west",
+      "19453": "southwest",
+      "19456": "southeast",
+      "19457": "east"
+    },
+    "timeto": {
+      "19446": 0.2,
+      "19451": 0.2,
+      "19453": 0.2,
+      "19456": 0.2,
+      "19457": 0.2
+    }
+  }
+}

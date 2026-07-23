@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 3940,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "The tunnel slopes gently downward, and much of the floor is shattered and broken.  You could easily do without the slight movement of the air, as it only brings ever more appalling scents to your attention."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "wayto": {
+      "3939": "southeast",
+      "3941": "northwest"
+    },
+    "timeto": {
+      "3939": 0.2,
+      "3941": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      580,
+      485,
+      600,
+      505
+    ]
+  }
+}

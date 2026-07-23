@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20802,
+    "title": [
+      "[A Dank Room]"
+    ],
+    "description": [
+      "Dark stone walls crowd the open space in this dank room.  The air is cold and damp, the room lit by a single candelabra that rests on a rickety table by the door.  A dusty set of shelves is the only other furniture, its contents shrouded in shadow."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20798": "out"
+    },
+    "timeto": {
+      "20798": 0.2
+    }
+  }
+}

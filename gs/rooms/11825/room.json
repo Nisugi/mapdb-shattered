@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11825,
+    "title": [
+      "[Old Ta'Faendryl, West]"
+    ],
+    "description": [
+      "A high mound of earth has accumulated here in a corner of the outer wall, burying all remains of the structures that once occupied this section of the city.  The ground is lumpy and uneven, dips and valleys in the surface hinting at structures buried deep beneath the soil."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11824": "east",
+      "11826": "northwest"
+    },
+    "timeto": {
+      "11824": 0.2,
+      "11826": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      568,
+      866,
+      578,
+      876
+    ],
+    "uid": [
+      17004011
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 18773,
+    "title": [
+      "[New Look, Hair Coloration]"
+    ],
+    "description": [
+      "The canvas walls of this small pavilion are hung with carefully tied bundles of hair in a variety of colors.  A vat of lye sits next to the pinned-back tent flap, but even that extra ventilation isn't enough to keep the harsh vapors from stinging your eyes.  Casually stacked on a low counter are bowls of henna paste, vinegar, sodden ashes, and dark ink."
+    ],
+    "paths": [
+      "Obvious exits: north, east, northwest"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "3490": "go flap",
+      "18783": "northwest",
+      "18784": "east",
+      "18785": "north"
+    },
+    "timeto": {
+      "3490": 0.2,
+      "18783": 0.2,
+      "18784": 0.2,
+      "18785": 0.2
+    },
+    "image_coords": [
+      570,
+      537,
+      586,
+      553
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      9006441
+    ]
+  }
+}

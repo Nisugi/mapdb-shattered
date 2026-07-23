@@ -1,0 +1,96 @@
+{
+  "room": {
+    "id": 217,
+    "title": [
+      "[Lower Dragonsclaw, Forest]"
+    ],
+    "description": [
+      "The light dims as you pass beneath the eaves of the forest, with little sun filtering through the canopy formed by the branches of the surrounding fir and pine.  There is no discernible path between the closely grown trees and shrubs.",
+      "The darkness closes around you as you pass beneath the eaves of the forest, with little moonlight filtering through the canopy formed by the branches of the surrounding fir and pine.  There is no discernible path between the closely grown trees and shrubs."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "216": "south",
+      "218": "east"
+    },
+    "timeto": {
+      "216": 0.2,
+      "218": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      576,
+      303,
+      586,
+      313
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bent stick",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:kobold",
+      "creature:rolton",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ginger root",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "sassafras leaf",
+      "short stick",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some ephlox moss",
+      "some haphip root",
+      "some pine needles",
+      "some torban leaf",
+      "some tree bark",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      9028
+    ]
+  }
+}

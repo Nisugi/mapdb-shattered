@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19656,
+    "title": [
+      "[Welkin Hall, Landing]"
+    ],
+    "description": [
+      "Stone walls give way to dark oak panels on the upper half, amber-paned oil lanterns lighting the narrow landing with a soft, golden glow.  Two doors stand at opposite ends, each one intricately carved.  The deep golden linden door to the left bears the image of an erupting volcano inlaid with ruby, while the mahogany door to the right presents a hulking pyrothag outlined in black deathstone inlay.  Opposite the doors, a stone staircase leads down into the belly of the building."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19655": "go staircase",
+      "19658": "go mahogany door",
+      "19659": "go linden door"
+    },
+    "timeto": {
+      "19655": 0.2,
+      "19658": 0.2,
+      "19659": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      4085,
+      1577,
+      4209,
+      1632
+    ],
+    "uid": [
+      4002207
+    ]
+  }
+}

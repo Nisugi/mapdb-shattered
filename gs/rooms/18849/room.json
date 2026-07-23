@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18849,
+    "title": [
+      "[Garthlan's Wares, Entry]"
+    ],
+    "description": [
+      "Plain wooden planks form the bulkheads of this room.  Several crates are piled up in the corners with any stray markings scratched or burned off hastily.  Oily smoke from a pair of lanterns provides dim lighting and more than a few shadows.  To the east and west small cramped corridors lined with boxes and bales lead away."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18848": "go hatch",
+      "18885": "west",
+      "18888": "east"
+    },
+    "timeto": {
+      "18848": 0.2,
+      "18885": 0.2,
+      "18888": 0.2
+    }
+  }
+}

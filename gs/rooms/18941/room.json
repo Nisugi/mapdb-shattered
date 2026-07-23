@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18941,
+    "title": [
+      "[Baker's Good Baked Goods]"
+    ],
+    "description": [
+      "Dozens of pots, pans, trays, and cooling racks hang from the paneled oak walls, and the scent of freshly baked pastries becomes even stronger.  A wide jam-stained counter rests against the far wall."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18937": "west",
+      "18939": "southwest",
+      "18940": "south"
+    },
+    "timeto": {
+      "18937": 0.2,
+      "18939": 0.2,
+      "18940": 0.2
+    }
+  }
+}

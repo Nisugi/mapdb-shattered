@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4471,
+    "title": [
+      "[Bloodriven Village, Bailey Park]"
+    ],
+    "description": [
+      "The stone wall angles sharply as the road turns to the northwest.  Nestled in the corner, a neat brick building is shaded by the towering cedars and pines."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "4402": "west",
+      "20640": "northwest"
+    },
+    "timeto": {
+      "4402": 0.2,
+      "20640": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1364,
+      983,
+      1394,
+      1012
+    ],
+    "uid": [
+      8214511
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21442,
+    "title": [
+      "[Den of Rot, Village]"
+    ],
+    "description": [
+      "Small, sloping huts with roofing of mossy thatch dot either side of the stone roadway.  Light from unevenly spaced torches between them reveals decadent architecture, as if workers with an image of a home but no experience building one cobbled together a crude facsimile.  Incongruously, the doorless entrances of the huts reveal silken bedding strewn across the plank floors within, the colors riotous but the make uniformly fine."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21441": "north",
+      "21443": "southeast"
+    },
+    "timeto": {
+      "21441": 0.2,
+      "21443": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      75,
+      728,
+      121,
+      773
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132225
+    ]
+  }
+}

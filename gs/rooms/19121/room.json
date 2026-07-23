@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19121,
+    "title": [
+      "[Albatross, Staff Quarters]"
+    ],
+    "description": [
+      "Narrow and spare, this hallway has several doors on either side for the crew.  An unusually heavy, stone door sits at the far end, while a plain door that has a detailed schedule listing tacked onto it rests on the opposite end of the hallway."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19120": "go plain door",
+      "19132": "go stone door"
+    },
+    "timeto": {
+      "19120": 0.2,
+      "19132": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      150,
+      214,
+      183,
+      247
+    ]
+  }
+}

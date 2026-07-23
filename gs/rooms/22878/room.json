@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22878,
+    "title": [
+      "[Ember Ridge Orchard, Entrance]"
+    ],
+    "description": [
+      "Trees border the path beyond the lantern-flanked arbor thickly and with brilliant crowns of leaves in jewel tones of ruby, amber, and orange spessartine garnet.  A split rail fence borders the path northward, hemming in the lush groves and serving as backdrop for the swags of autumnal ribbons that adorn their lengths."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22764": "go arbor",
+      "22874": "north"
+    },
+    "timeto": {
+      "22764": 0.2,
+      "22874": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      408,
+      227,
+      431,
+      247
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "meta:mapcategory:Events and Festivals",
+      "meta:mapname:Ebon Gate - Naidem 2022 - Part 2",
+      "meta:mapshortname:Ebon Gate - Naidem 2022 - Part 2",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083171
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11034,
+    "title": [
+      "[Tempest Falls, Landing]"
+    ],
+    "description": [
+      "The steps pause at a landing of sorts behind the waterfall.  Only inches from the edge of the landing, the water falls rather noisily from above.  Any further progress up the steps is impossible, as the rushing water blocks your way."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "11033": "down",
+      "11035": "go crevice"
+    },
+    "timeto": {
+      "11033": 0.2,
+      "11035": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2713,
+      1416,
+      2737,
+      1437
+    ],
+    "tags": [
+      "bolmara lichen",
+      "meta:forage-sensed:day:2022-09",
+      "sunburst blossom",
+      "wingstem root"
+    ],
+    "uid": [
+      2104023
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2323,
+    "title": [
+      "[Temple Burrow, Lumnis Street]"
+    ],
+    "description": [
+      "You duck just in time to avoid a flying ball of snow.  A large battle is in progress here, with halflings of all ages flinging wet snowballs in all directions, occasionally managing to hit each other.  Several forts have been erected in nearby yards, where the combatants can briefly escape the war.  One entrepreneurial halfling seems to be selling towels for each side to dry off with, although his wares seem to be only marginally dry.",
+      "Remnants of snowballs and other weapons of icy 'warfare' litter the area, hinting at a truly epic snow battle confined to daylight hours.  Several snow forts have been erected in nearby yards, and fresh ice glints off of their slumping rooftops in the moonlight.  A spill of damp towels, muddy and crusted in grit, marks the battle lines of the halted conflict."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2322": "west"
+    },
+    "timeto": {
+      "2322": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      1026,
+      430,
+      1062,
+      466
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      4042018
+    ]
+  }
+}

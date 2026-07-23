@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18878,
+    "title": [
+      "[The Workery]"
+    ],
+    "description": [
+      "The mildly sweet scents of water lily and jasmine suffuse the air with their freshly laundered scents.  Intricately embroidered wall hangings cover the polished bulkheads, and star-cut brass oil lamps hang from the beams above, swaying lightly with the movements of the ship.  Halfling clerks in sunny-colored aprons flit around the trunks of merchandise, ready to assist customers."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18877": "out",
+      "18913": "west",
+      "18915": "east"
+    },
+    "timeto": {
+      "18877": 0.2,
+      "18913": 0.2,
+      "18915": 0.2
+    }
+  }
+}

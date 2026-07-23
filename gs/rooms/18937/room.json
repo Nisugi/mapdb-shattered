@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 18937,
+    "title": [
+      "[Baker's Good Baked Goods]"
+    ],
+    "description": [
+      "The scents of oven-baked bread and fresh chocolate fill the air inside this large shop.  A low, brick stove, located directly in the room's center, lights the area with a ruddy crimson glow.  Opposite the stove, a large table displays a fine selection of recently."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18817": "go opening",
+      "18939": "south",
+      "18940": "southeast",
+      "18941": "east"
+    },
+    "timeto": {
+      "18817": 0.2,
+      "18939": 0.2,
+      "18940": 0.2,
+      "18941": 0.2
+    }
+  }
+}

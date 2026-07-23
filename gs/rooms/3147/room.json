@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3147,
+    "title": [
+      "[Abandoned Farm, Orchard]"
+    ],
+    "description": [
+      "Broken wooden slats and rotting crates are scattered about the area, a few spoiled apples still decaying within the boxes.  Several trees grow in defiance of the harsh wind and numbing cold."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west, northwest"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3132": "northwest",
+      "3146": "north",
+      "3148": "southeast",
+      "3150": "west"
+    },
+    "timeto": {
+      "3132": 0.2,
+      "3146": 0.2,
+      "3148": 0.2,
+      "3150": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      1062,
+      849,
+      1072,
+      859
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124109
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4056,
+    "title": [
+      "[Shanty Town, Riverfront]"
+    ],
+    "description": [
+      "The muddy path rises into a patch of relatively dry ground, populated by numerous shacks clustered out of range of the mud and quite a few tufts of grass and weeds.  A makeshift flowerbed flourishes between two shanties, filled with scrawny rosebushes that are probably stolen."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4055": "southwest",
+      "4057": "north"
+    },
+    "timeto": {
+      "4055": 0.2,
+      "4057": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      580,
+      465,
+      598,
+      483
+    ],
+    "uid": [
+      702306
+    ]
+  }
+}

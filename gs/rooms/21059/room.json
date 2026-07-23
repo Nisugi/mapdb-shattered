@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21059,
+    "title": [
+      "[A Cavernous Approach]"
+    ],
+    "description": [
+      "A tunnel opens up into an awe-inspiring gallery.  Stretching as far as the eye can see is a massive crater with a narrow path running along the edge.  The crater is filled with a dense bank of fog, its depth unknown.  In the distance, a bunch of tangled iron chains dangle."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Thurfel's Island",
+    "wayto": {
+      "21058": "down",
+      "21060": "go path"
+    },
+    "timeto": {
+      "21058": 0.2,
+      "21060": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      769,
+      969,
+      782,
+      982
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      7530036
+    ]
+  }
+}

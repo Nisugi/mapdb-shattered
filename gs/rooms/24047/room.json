@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24047,
+    "title": [
+      "[Needle of Pentas, Elemental]"
+    ],
+    "description": [
+      "Verdant green tiles are fitted with moss-green stones in an alternating pattern that grows darker and more solid as it ascends to the chamber's ceiling.  Blown glass orbs, five in total, encircle a simple, spiral staircase, while a viridian and agate bench pays homage to a round southeast-facing window."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24046": "down",
+      "24048": "go staircase"
+    },
+    "timeto": {
+      "24046": 0.2,
+      "24048": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1412,
+      582,
+      1429,
+      600
+    ],
+    "uid": [
+      7110104
+    ]
+  }
+}

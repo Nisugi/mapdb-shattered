@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 1217,
+    "title": [
+      "[A Dark Forest Path]"
+    ],
+    "description": [
+      "Dense foliage moves into the small path as it disappears into the trees to the south.  With little light and plenty of places to hide, you suspect this could be an excellent spot for an ambush.",
+      "Dense foliage moves into the small path as it disappears into the trees to the south.  Shadows crisscross the ground making you feel uneasy.  With little light and plenty of places to hide, you suspect this could be an excellent spot for an ambush."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1216": "go footpath",
+      "1218": "south"
+    },
+    "timeto": {
+      "1216": 0.2,
+      "1218": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      999,
+      1208,
+      1009,
+      1218
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some ephlox moss",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      2123020
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 7207,
+    "title": [
+      "[Top of Mound, Depression]"
+    ],
+    "description": [
+      "A saucer-shaped depression here encroaches into the summit of the burial mound.  Dark, rich earth forms a concave hollow, as though the wrathful fist of some angered deity had just left its mark of utter contempt upon the land."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7206": "up",
+      "7208": "go path"
+    },
+    "timeto": {
+      "7206": 0.2,
+      "7208": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      424,
+      79,
+      434,
+      89
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18070
+    ]
+  }
+}

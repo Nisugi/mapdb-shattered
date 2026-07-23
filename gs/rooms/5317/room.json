@@ -1,0 +1,86 @@
+{
+  "room": {
+    "id": 5317,
+    "title": [
+      "[Deep Woods, Hillock]"
+    ],
+    "description": [
+      "A small patch of feathers lays on the ground, scattered as if by violent force.  The rest of the avian that once wore them is nowhere to be found, and a bit of dried blood speaks a silent testimony to the savage nature of the attack."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "the deep woods",
+    "wayto": {
+      "5316": "northeast",
+      "5318": "southeast",
+      "5319": "west"
+    },
+    "timeto": {
+      "5316": 0.2,
+      "5318": 0.2,
+      "5319": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1062,
+      396,
+      1070,
+      404
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al berry",
+      "ayana'al leaf",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:vesperti",
+      "daggerstalk mushroom",
+      "dark pink rain lily",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "no magic",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      4007009
+    ]
+  }
+}

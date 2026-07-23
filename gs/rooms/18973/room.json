@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18973,
+    "title": [
+      "[Oceanic Emporium]"
+    ],
+    "description": [
+      "Mahogany paneling surrounds the room, introducing warmth to the overall staleness of a ship's cabin.  A glass display case stands off to the side and a long wooden shelf has been bolted to the wall.  A carved mahogany door is inset into one of the walls, providing exit from the shop, while fishing nets and other well-worn nautical items have been strewn about the room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18874": "go door"
+    },
+    "timeto": {
+      "18874": 0.2
+    }
+  }
+}

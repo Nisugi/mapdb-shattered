@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23336,
+    "title": [
+      "[Narrow Tunnel]"
+    ],
+    "description": [
+      "The ceiling of this section of the tunnel is covered with an oily smudge, the consequence of the flickering, ceramic oil lamp hanging from the cross beam.  To the northeast is a small alcove."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, northwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23335": "northwest",
+      "23337": "northeast",
+      "23338": "southeast"
+    },
+    "timeto": {
+      "23335": 0.2,
+      "23337": 0.2,
+      "23338": 0.2
+    },
+    "image": "rr-rogue_guild-1305438533.png",
+    "image_coords": [
+      191,
+      513,
+      220,
+      539
+    ],
+    "uid": [
+      263053
+    ]
+  }
+}

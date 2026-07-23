@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 6825,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The path is difficult to follow here.  It has become very faint as it follows along the top of the ridge.  Obviously, little traffic passes this way."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "6824": "northwest",
+      "6826": "south"
+    },
+    "timeto": {
+      "6824": 0.2,
+      "6826": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      871,
+      677,
+      881,
+      687
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:forest troll",
+      "creature:lesser orc",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      15024
+    ]
+  }
+}

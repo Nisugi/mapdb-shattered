@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 19548,
+    "title": [
+      "[Albatross, Gambler's Rest]"
+    ],
+    "description": [
+      "The casino floor begins here and branches off in all directions.  Rosewood and mahogany doors are barely visible along the tapestry-covered walls, which are lined with some dark leather couches and serving trays.  In the center of the room is an elaborately carved mistwood staircase that climbs up to the next level of the riverboat, and a silver-inlaid mahogany archway leads toward the bar, ballroom, and buffet."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19115": "go exit",
+      "19549": "go archway",
+      "19550": "climb staircase",
+      "19555": "northwest",
+      "19556": "west",
+      "19558": "east",
+      "19559": "northeast",
+      "19560": "north"
+    },
+    "timeto": {
+      "19115": 0.2,
+      "19549": 0.2,
+      "19550": 0.2,
+      "19555": 0.2,
+      "19556": 0.2,
+      "19558": 0.2,
+      "19559": 0.2,
+      "19560": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      281,
+      301,
+      300,
+      321
+    ]
+  }
+}

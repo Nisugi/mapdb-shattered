@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11755,
+    "title": [
+      "[Old Ta'Faendryl, East Woods]"
+    ],
+    "description": [
+      "The trail meanders through a copse of trees, at the center of which is an ancient oak.  It remains standing, yet it no longer lives, its trunk is blackened and burned from a devastating strike of lightning.  Its limbs are devoid of leaves and the jagged branches reach toward the traitorous sky in a final futile gesture of defiance."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "6409": "north",
+      "11934": "south"
+    },
+    "timeto": {
+      "6409": 0.2,
+      "11934": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1321,
+      631,
+      1331,
+      641
+    ],
+    "uid": [
+      17002218
+    ]
+  }
+}

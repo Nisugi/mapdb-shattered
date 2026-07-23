@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24076,
+    "title": [
+      "[Garden of Chaos, Tree]"
+    ],
+    "description": [
+      "Surrounded by a boulder garden of rough stones, an ancient dragon blood tree dominates the garden and provides shelter from the heavy, arid heat produced by the drakar rafters above.  Dozens of blue-flame agave plants grow just beyond the tree's shadow and under the bright glow of a decorative copper sun that is suspended high in the air.  Protected by a triangular glass enclosure, several thorny lizards bask in the heat from their perch upon various smooth stones."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, south"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24075": "south",
+      "24077": "east",
+      "24079": "southeast"
+    },
+    "timeto": {
+      "24075": 0.2,
+      "24077": 0.2,
+      "24079": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      997,
+      498,
+      1025,
+      523
+    ],
+    "uid": [
+      7110224
+    ]
+  }
+}

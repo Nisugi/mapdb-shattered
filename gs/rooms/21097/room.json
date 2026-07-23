@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21097,
+    "title": [
+      "[Reim Settlement, Outpost]"
+    ],
+    "description": [
+      "Dozens of arrows litter the western side of the wooden tower, the crooked line of broken shafts and fletchings continuing down a dirt trail.  Coils of hempen rope dangle down from the open windows, hanging slightly above a shallow trench of jaw-filled traps intermixed with bones and dirt.  A single skeletal arm hangs out from the eastern window, a steel-barbed arrow still firmly clenched in its flesh-robbed fingers."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21096": "east",
+      "21098": "go trail",
+      "21099": "north"
+    },
+    "timeto": {
+      "21096": 0.2,
+      "21098": 0.2,
+      "21099": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      142,
+      936,
+      157,
+      950
+    ]
+  }
+}

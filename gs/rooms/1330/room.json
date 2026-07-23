@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1330,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "A flock of birds flies overhead in a V-shaped formation heading northwest.  A couple of stragglers strive to catch up with the main group, casting their shadows on the dried grass beneath you."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1329": "northeast",
+      "1331": "south"
+    },
+    "timeto": {
+      "1329": 0.2,
+      "1331": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      180,
+      846,
+      190,
+      856
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024008
+    ]
+  }
+}

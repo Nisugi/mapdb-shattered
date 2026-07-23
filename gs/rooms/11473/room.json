@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11473,
+    "title": [
+      "[Maelstrom Bay, Bottom]"
+    ],
+    "description": [
+      "A coral reef blocks the way west.  A colony of spiral gilled tube worms has attached itself to the dead coral of the reef.  Kelp and seaweed undulate sinuously in the current.  A few small silvery fish, thin as stiletto blades, slice through the water among the seaweed."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, up"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11464": ";e move 'swim south'; waitrt?",
+      "11467": ";e move 'swim southeast'; waitrt?",
+      "11471": ";e move 'swim east'; waitrt?",
+      "11474": ";e move 'swim north'; waitrt?",
+      "11477": ";e move 'swim northeast'; waitrt?",
+      "16121": ";e move 'swim up'; waitrt?"
+    },
+    "timeto": {
+      "11464": 2.0,
+      "11467": 2.0,
+      "11471": 2.0,
+      "11474": 2.0,
+      "11477": 2.0,
+      "16121": 3.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      922,
+      1207,
+      932,
+      1217
+    ],
+    "uid": [
+      304228
+    ]
+  }
+}

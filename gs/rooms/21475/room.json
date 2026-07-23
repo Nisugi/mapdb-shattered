@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21475,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "The smell of sulphur fills the air, and seems to be coming from the northwest.  The water that drips down the walls is warm enough to create steam as it touches the cool granite.  Patches of fungus bathe the scene in a dim, greenish light."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "21474": "south",
+      "21479": "northwest"
+    },
+    "timeto": {
+      "21474": 0.2,
+      "21479": 0.2
+    }
+  }
+}

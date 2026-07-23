@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23797,
+    "title": [
+      "[Frostmain Docks, Highland Pier]"
+    ],
+    "description": [
+      "A tiny scratched image of two figures fighting with swords decorates one of the pilings, a crooked timber that looks ready to fall at any moment.  The piling is somehow more intact than most of the planks, which are cracked, broken, or rotted depending on their proximity to the crashing surf.  Icy waves throw up spray like cold needles as they crash mercilessly against the pier.  In the battle between water and wood, there can be only one victor."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23796": "south",
+      "23798": "north"
+    },
+    "timeto": {
+      "23796": 0.2,
+      "23798": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2017,
+      605,
+      2092,
+      683
+    ],
+    "uid": [
+      7133006
+    ]
+  }
+}

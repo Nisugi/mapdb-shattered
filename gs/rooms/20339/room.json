@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 20339,
+    "title": [
+      "[Caligos Isle, High Plateau]"
+    ],
+    "description": [
+      "Built into the dark shale face, the corner of a building juts out from the mountain wall causing the cobbled pathway to circumvent its chipped steps.  Cage lanterns are anchored to either side of a pair of teak double doors that allow entry into the dark edifice, while the brown thatching above shows signs of new molds and lichens growing in their depths.  Goose barnacles cling in clusters to the manmade walls, the constant drip of their wriggling bodies filling the air."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20336": "north",
+      "20340": "go doors",
+      "20341": "go small shack",
+      "20342": "go vine-covered shack",
+      "20343": "south"
+    },
+    "timeto": {
+      "20336": 0.2,
+      "20340": 0.2,
+      "20341": 0.2,
+      "20342": 0.2,
+      "20343": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      242,
+      444,
+      253,
+      456
+    ]
+  }
+}

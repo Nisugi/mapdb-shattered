@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2377,
+    "title": [
+      "[Icemule, Incantation Alley]"
+    ],
+    "description": [
+      "Magical workshops, amulet shops, wand stores, and other businesses catering to the magical professions fill this narrow alley, which snakes behind an old abandoned workshop at the end of Wraith Road.  A few tendrils of fog work their way into the alley, leaving the rest of Magical Burrow obscured behind the mist."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2376": "north",
+      "2378": "south"
+    },
+    "timeto": {
+      "2376": 0.2,
+      "2378": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      49,
+      565,
+      69,
+      585
+    ],
+    "uid": [
+      735034
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 272,
+    "title": [
+      "[Wehnimer's, Stormarm St.]"
+    ],
+    "description": [
+      "A few warehouses, small shops and businesses, and unmarked buildings with weathered modwir siding predominate along this part of the road.  The street is less crowded than those near the docks or the square, and the irregular cobblestones are slick and unyielding underfoot."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "271": "north",
+      "320": "south",
+      "321": "east",
+      "8862": "go entrance"
+    },
+    "timeto": {
+      "271": 0.2,
+      "320": 0.2,
+      "321": 0.2,
+      "8862": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      738,
+      438,
+      774,
+      474
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7059
+    ]
+  }
+}

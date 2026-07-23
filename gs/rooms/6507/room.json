@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 6507,
+    "title": [
+      "[Old Noralgar Road]"
+    ],
+    "description": [
+      "The old road is more evident here, although its double tracks are overgrown with tufts of grass and wildflowers.  Overhead, conifers make a patchy canopy that allows the ground cover to spread.  A stream cuts across the way, its banks defined by stones and large boulders which are carpeted green with moss.  The stream appears to be shallow, and on its opposite bank, the road climbs out of the water and continues on.  To the southwest, a trail, little more than a game path, winds into deeper forest."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6506": "north",
+      "6508": "southwest",
+      "6509": "go stream"
+    },
+    "timeto": {
+      "6506": 0.2,
+      "6508": 0.2,
+      "6509": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      780,
+      909,
+      790,
+      919
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "ephlox moss",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some pine needles",
+      "some tree bark",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      4286003
+    ]
+  }
+}

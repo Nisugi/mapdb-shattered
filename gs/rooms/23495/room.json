@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23495,
+    "title": [
+      "[Gavelsdown Hall, Parlor]"
+    ],
+    "description": [
+      "Golden linden frames surround floor-to-ceiling windows upon the southern and western walls, the glass within whorled and opaque, causing only a dim impression of the natural light to filter through.  Curios and cupboards are scattered about the parlor, their lacquered faces glinting in the light of the room's sconces, while an elaborately carved cabinet is deliberately placed beneath a spotlight.  Offering egress, a lacquered ebonwood archway opens up the eastern wall."
+    ],
+    "paths": [
+      "Obvious exits: north",
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23005": "go archway",
+      "23496": "north"
+    },
+    "timeto": {
+      "23005": 0.2,
+      "23496": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables",
+      "trove"
+    ],
+    "uid": [
+      8084013
+    ]
+  }
+}

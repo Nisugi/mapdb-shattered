@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22300,
+    "title": [
+      "[Fanfare, Stall Front]"
+    ],
+    "description": [
+      "A hastily constructed open-air stall is draped with a sunbleached canvas awning, providing a small swath of protection from the elements.  Along the front of the stall, open wooden crates are turned facing toward the road to give passersby a preview of the merchandise on offer.  An old wine barrel sits at the end of a long counter along the back wall, upon which a fuzzy white kitten has taken up residence in a woven reed basket filled with scraps of cloth."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": false,
+    "wayto": {
+      "22298": "out",
+      "22301": "go counter"
+    },
+    "timeto": {
+      "22298": 0.2,
+      "22301": 0.2
+    },
+    "uid": [
+      8209152
+    ]
+  }
+}

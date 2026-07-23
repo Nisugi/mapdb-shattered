@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2167,
+    "title": [
+      "[Basalt Plateau, Second Tier]"
+    ],
+    "description": [
+      "The flat tier mirrors its sister above, dotted with bubbling pools of liquid death, like some malevolent garden made by the god of brimstone and fire.  Stark basalt fingers jut out of the landscape, casting crooked shadows.  The odor of sulfur is near to overpowering, hemmed in by the cliff walls on the eastern side of the plateau."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2166": "climb trail",
+      "2168": "southwest",
+      "2170": "north"
+    },
+    "timeto": {
+      "2166": 0.2,
+      "2168": 0.2,
+      "2170": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1237,
+      219,
+      1247,
+      229
+    ],
+    "tags": [
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3052014
+    ]
+  }
+}

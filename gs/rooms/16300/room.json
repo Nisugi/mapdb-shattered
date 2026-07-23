@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16300,
+    "title": [
+      "[Boreas Hills, Mistral Court]"
+    ],
+    "description": [
+      "Homes line the street here, each sitting on its own small plot of land.  Tidy wooden fences surround several of them, ivy growing up and around the slats, giving the whole area a very picturesque look.",
+      "Homes line the street here, each sitting on its own small plot of land.  Tidy wooden fences surround several of them, ivy growing up and around the slats.  In addition to the illumination from the moon, several lanterns sit on fence posts here and there."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "16141": "south",
+      "16337": "north"
+    },
+    "timeto": {
+      "16141": 0.2,
+      "16337": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1045,
+      195,
+      1055,
+      205
+    ],
+    "tags": [
+      "luckbloom blossom"
+    ]
+  }
+}

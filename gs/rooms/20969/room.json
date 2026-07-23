@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20969,
+    "title": [
+      "[Keep Entryway]"
+    ],
+    "description": [
+      "Massive ironwood doors guard the entrance to the keep, which could provide a defensible position for a last stand if the outer walls were breached.  Stands of amaranth and dragonstalk have been planted along the walls of the keep, softening the look of the building.  An arched gateway stands on the east, guarding a curving path that follows the inside boundary of the rampart wall."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20968": "south",
+      "20970": "go gateway",
+      "20971": "go doors"
+    },
+    "timeto": {
+      "20968": 0.2,
+      "20970": 0.2,
+      "20971": 0.2
+    }
+  }
+}

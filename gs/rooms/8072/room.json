@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 8072,
+    "title": [
+      "[Luinne Bheinn, Pass]"
+    ],
+    "description": [
+      "A bluish-grey mountain spire dominates the terrain.  The top of the spire is hidden by clinging clouds.  Around the base of the mountain pillar are strewn rocks of a variety of shapes and sizes."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8069": "northwest",
+      "14456": "climb spire"
+    },
+    "timeto": {
+      "8069": 0.2,
+      "14456": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      720,
+      866,
+      730,
+      876
+    ],
+    "tags": [
+      "angelica root",
+      "ayana leaf",
+      "bolmara lichen",
+      "creature:mountain rolton",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251013
+    ]
+  }
+}

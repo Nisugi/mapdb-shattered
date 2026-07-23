@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23865,
+    "title": [
+      "[Moonsedge, Bridge Approach]"
+    ],
+    "description": [
+      "A vast, deep ravine severs the highlands on which the city sits from the high hills dominated by the castle.  Joining them is a sinuous bridge of pale stone, a masterwork of architecture and stonecraft.  Flecks of mica in the stonework glint sharply in the moonlight, twinkling like stars against the dark silhouette of the bridge."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23863": "north",
+      "23866": "go bridge"
+    },
+    "timeto": {
+      "23863": 0.2,
+      "23866": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      382,
+      469,
+      402,
+      487
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577028
+    ]
+  }
+}

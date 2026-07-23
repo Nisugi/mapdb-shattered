@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 15545,
+    "title": [
+      "[Rone Academy, Alumni Hall]"
+    ],
+    "description": [
+      "The sound of footsteps echoes off the stone floor of the main thoroughfare of the Academy, mixing with the soft voices of passing students.  Portraits of graduates crowd the walls beneath the vaulted ceilings.  A studious white-robed novice stands out from those passing as he stands before an intricately carved arch to the west."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Rone Academy",
+    "wayto": {
+      "14621": "go doors",
+      "15546": "east"
+    },
+    "timeto": {
+      "14621": 0.2,
+      "15546": 0.2
+    },
+    "image": "wl-rone_academy-1619899949.png",
+    "image_coords": [
+      785,
+      265,
+      810,
+      289
+    ],
+    "uid": [
+      217004
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 1218,
+    "title": [
+      "[Hidden Settlement]"
+    ],
+    "description": [
+      "The path suddenly opens up to reveal a small settlement set in the middle of a forest clearing.  You see an occasional elf dart in and out of the tents.  A strange quiet surrounds the area and you wonder why the elves would choose to hide this deep into the forest."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1217": "north",
+      "1219": "northeast",
+      "7895": "south"
+    },
+    "timeto": {
+      "1217": 0.2,
+      "1219": 0.2,
+      "7895": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1001,
+      1235,
+      1011,
+      1245
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2123021
+    ]
+  }
+}

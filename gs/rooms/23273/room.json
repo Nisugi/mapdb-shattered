@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 23273,
+    "title": [
+      "[Sorcerer's Isle, Cliff]"
+    ],
+    "description": [
+      "A tamped dirt path leads out to the cliff, emerging from the woodland and stretching along the narrow edge.  Not overly high given the scale of this mid-river island, it's still quite a drop to the water lapping below.  Only subtle differences in dark hues provide any perception of depth and distance between the rushing current, the night sky, and the shadowy banks that parallel this finger of land.",
+      "A tamped dirt path leads out to the cliff, emerging from the woodland and stretching along the narrow edge.  Not overly high given the scale of this mid-river island, it's still quite a drop to the water lapping below.  Skeletal roots emerge from the raw clay soil exposed by the erosion, their limb-like protrusions suspended in the air."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest, up"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "23272": "east",
+      "23274": "northwest",
+      "23277": "up"
+    },
+    "timeto": {
+      "23272": 0.2,
+      "23274": 0.2,
+      "23277": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1081,
+      447,
+      1105,
+      473
+    ],
+    "tags": [
+      "blue passionflower",
+      "broken twig",
+      "cactus flower",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "meta:forage-sensed:night:2022-09",
+      "pepperthorn root",
+      "small wild rose",
+      "stalk of chicory",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "yellow passionflower",
+      "yellow primrose"
+    ],
+    "uid": [
+      14202008
+    ]
+  }
+}

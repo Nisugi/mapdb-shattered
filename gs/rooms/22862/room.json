@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22862,
+    "title": [
+      "[Fate's Holding, The Cell]"
+    ],
+    "description": [
+      "Twining close to a grass-covered wall, the path slips in and out of pools of twilight as it meanders through the dark forest.  Sprawling across the entire length of moss-covered ground on the western side of the path, a heavily corded hornbeam creates a yawning canopy with its curving branches, the shade of which keeps all other growth from sprouting within its shelter.  Opposite, an oil-soaked torch sits in an iron bracket bound to the wall and illuminates a wrought iron cell door."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22861": "southeast",
+      "22863": "northwest"
+    },
+    "timeto": {
+      "22861": 0.2,
+      "22863": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      357,
+      834,
+      379,
+      855
+    ],
+    "tags": [
+      "dark cyan mistbloom",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "pale peach mistbloom"
+    ],
+    "uid": [
+      8083134
+    ]
+  }
+}

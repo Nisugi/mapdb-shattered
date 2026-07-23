@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 19216,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "A looming cypress holds dominion over the converging pathways, with knobby knees encircling the buttressed base.  Like a matriach from ages past, the graceful giant is draped in a centuries-old gown of grey-green moss."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19213": "south",
+      "19217": "go illustrated tent",
+      "19218": "go wagon",
+      "19219": "go blue tent",
+      "19220": "climb slope",
+      "19222": "go pavilion",
+      "19224": "west",
+      "19242": "north"
+    },
+    "timeto": {
+      "19213": 0.2,
+      "19217": 0.2,
+      "19218": 0.2,
+      "19219": 0.2,
+      "19220": 0.2,
+      "19222": 0.2,
+      "19224": 0.2,
+      "19242": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      919,
+      384,
+      956,
+      419
+    ]
+  }
+}

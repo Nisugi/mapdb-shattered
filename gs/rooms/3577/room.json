@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 3577,
+    "title": [
+      "[Thanatoph, Lower Landing]"
+    ],
+    "description": [
+      "The mountain levels off here, opening into an enormous landing.  Worn smooth by the passage of many years and many feet, the landing spreads out far enough to hold hundreds of people.  Dominating the landing, enormous ancient stone stairs carved into the mountain form a jagged, meandering spine winding up the side of Thanatoph.  Rough-hewn and oversized, the stairs appear hard to climb."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, northwest"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3576": "northwest",
+      "3578": ";e group_members = nil; clear.reverse.each { |line| if line =~ /^Obvious (paths|exits)/; break; elsif line =~ /^([A-Za-z ,]+) followed\\.$/; group_members = $1.split(/, | and /); group_members.delete_if { |m| m =~ /^[Yy]our / }; group_members = nil if group_members.empty?; break; end }; move 'climb stair'; if group_members; echo \"Waiting for your group... \"; begin; if get =~ /^(You reach out and hold )?([A-z][a-z]+)('s hand| joins your group)\\.$/; group_members.delete $2; end; end while group_members.length > 0; end; waitrt?",
+      "3729": "southeast",
+      "3730": "east"
+    },
+    "timeto": {
+      "3576": 0.2,
+      "3578": 0.2,
+      "3729": 0.2,
+      "3730": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      405,
+      912,
+      415,
+      922
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:mountain lion",
+      "creature:red bear",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291028
+    ]
+  }
+}

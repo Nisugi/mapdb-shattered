@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24468,
+    "title": [
+      "[Thunder Plateau, Krag Tunnel]"
+    ],
+    "description": [
+      "Substantial cracks in the southern wall allow adequate natural light to spill in and assist with visibility for travel through the excavated east-west tunnel.  Ground rubble is disturbed with each step and scatters rock flour mixed with dark hair fibers into the air, while ominous howls echo back and forth through the halls like bantering and conspiring predators."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24469": "west",
+      "24466": "east"
+    },
+    "timeto": {
+      "24469": 0.2,
+      "24466": 0.2
+    },
+    "uid": [
+      13150312
+    ]
+  }
+}

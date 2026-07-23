@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24378,
+    "title": [
+      "[Dragonspine, Mountainside]"
+    ],
+    "description": [
+      "A few towering trees cling to life on this windy mountainside, standing apart from the dense forest to the east and serving as a recognizable landmark for an elusive crevice that disappears with each powdery gust.  Snow flurries dance through the air and the ground is uneven, making every step precarious."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24381": "go crevice",
+      "24379": "go forest",
+      "24377": "west"
+    },
+    "timeto": {
+      "24381": 0.2,
+      "24379": 0.2,
+      "24377": 0.2
+    },
+    "uid": [
+      13018038
+    ]
+  }
+}

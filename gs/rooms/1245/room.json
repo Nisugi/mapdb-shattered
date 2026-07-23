@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 1245,
+    "title": [
+      "[Elaraeyn's Boutique]"
+    ],
+    "description": [
+      "Illumination from smoky oil lamps reflects off polished glaes walls etched with delicate runes, making pale shadows appear to dance in the flickering light.  To one side of the room sits an oak clothes rack with some stuff hanging on it."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "305": "out",
+      "4047": "northeast",
+      "4050": "northwest",
+      "4052": "south"
+    },
+    "timeto": {
+      "305": 0.2,
+      "4047": 0.2,
+      "4050": 0.2,
+      "4052": 0.2
+    },
+    "uid": [
+      4321001
+    ]
+  }
+}

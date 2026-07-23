@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8128,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "High above, dark shadows flutter and odd sounds echo softly.  A great number of bats have made this portion of the cave their home.  Clustered like rotten fruit on a tree, it may seem strange that they simply don't fall."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8127": "northwest",
+      "8129": "southeast"
+    },
+    "timeto": {
+      "8127": 0.2,
+      "8129": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1149,
+      694,
+      1159,
+      704
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003023
+    ]
+  }
+}

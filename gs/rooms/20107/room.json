@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20107,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Though still very far away, the rolling hills appear to end abruptly where a large mountain juts up from the center of the island.  The contrast between the rugged rock and trees covering the mountain and the lush green grass of the foothills is quite stark."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20106": "southeast",
+      "20108": "west"
+    },
+    "timeto": {
+      "20106": 0.2,
+      "20108": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      879,
+      2320,
+      899,
+      2339
+    ]
+  }
+}

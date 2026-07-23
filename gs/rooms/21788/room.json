@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21788,
+    "title": [
+      "[The Peaceful Porpoise, Narthex]"
+    ],
+    "description": [
+      "Piles of unwashed robes and soiled linens crowd around a chipped granite sarcophagus.  Mildewed tapestries, hung at irregular angles and emanating a musky stench, muffle the sound of dripping water.  Worn into the stone floors is an uneven path, made from footprints in various shapes and sizes, that terminates behind a tattered azure curtain embroidered with a faded dolphin."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21505": "up",
+      "21789": "go curtain"
+    },
+    "timeto": {
+      "21505": 0.2,
+      "21789": 0.2
+    },
+    "uid": [
+      7118391
+    ]
+  }
+}

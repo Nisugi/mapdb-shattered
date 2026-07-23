@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 325,
+    "title": [
+      "[Herbalist's, Dispensary]"
+    ],
+    "description": [
+      "Redolent with a sweet, almost cinnamony fragrance, the herbalist's shop is dominated by a glass counter.  It contains small pouches of bark, leaves, berries and stems.  Syiah Kintaru, master herbalist, stands behind it, grinding herbs with a porcelain mortar and pestle."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "321": "out",
+      "8866": "go curtain"
+    },
+    "timeto": {
+      "321": 0.2,
+      "8866": 0.2
+    },
+    "tags": [
+      "herbalist",
+      "Wehnimer's Landing herbalist"
+    ],
+    "uid": [
+      1028
+    ]
+  }
+}

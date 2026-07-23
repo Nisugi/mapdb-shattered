@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7742,
+    "title": [
+      "[Mossy Caverns, Tunnel]"
+    ],
+    "description": [
+      "A soft breeze flows gently past you, carrying a slight scent of sulfur.  Patches of glowing lichen and mushrooms grow from the tunnel floor casting a dim light on your surroundings.  You notice the tunnel brighten towards the northeast."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7736": "northeast",
+      "7743": "southwest"
+    },
+    "timeto": {
+      "7736": 0.2,
+      "7743": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      920,
+      1128,
+      930,
+      1138
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "cave moss",
+      "creature:dark vysan",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "some bur-clover root",
+      "some cave moss",
+      "some pothinir grass",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4381004
+    ]
+  }
+}

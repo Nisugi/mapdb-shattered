@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20212,
+    "title": [
+      "[Alhan'naht River, Landing]"
+    ],
+    "description": [
+      "Tethered to the dock, the surrounding river rafts rock gently back and forth as the water course ripples on its way to the southeast.  Smooth stones line the damp banks of the river on the western side, where they create a small decorative barrier between the jungle and the docks."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "18311": "west",
+      "20211": "go rafts"
+    },
+    "timeto": {
+      "18311": 0.2,
+      "20211": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1440,
+      2800,
+      1459,
+      2819
+    ]
+  }
+}

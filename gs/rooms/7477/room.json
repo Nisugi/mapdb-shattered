@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 7477,
+    "title": [
+      "[Dark Grotto, Cavern]"
+    ],
+    "description": [
+      "Every sound that you make is amplified by the high domed ceiling of this oblong cavern.  One end of the cavern has  been hollowed out, forming a kind of amphitheater with four broad, terraced ledges forming a semicircle around a stone platform.  The cavern could not be a natural formation, but there are no tool marks from where the stone might have been carved or worked by hand, no telltale joints where stones have been fitted together.  Deep niches line the walls of the cavern."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7461": ";e fput 'kneel' unless kneeling? or (Char.race =~ /Dwarf|Halfling|Gnome/); move 'southwest'",
+      "7476": ";e if not kneeling?;\tfput 'kneel' if Char.race !~ /dwarf|halfling|gnome/i;end;fput 'southeast'",
+      "7478": ";e if celerity = Spell[506] and celerity.known? and celerity.affordable? and not celerity.active?; celerity.cast; end; fput 'search'; waitrt?; move 'go crack'; waitrt?"
+    },
+    "timeto": {
+      "7461": 0.2,
+      "7476": 0.2,
+      "7478": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      862,
+      827,
+      872,
+      837
+    ],
+    "tags": [
+      "bone mushroom",
+      "magru",
+      "some blackened moss",
+      "some cave moss",
+      "some glowing green lichen",
+      "sponge mushroom"
+    ],
+    "uid": [
+      94019
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 18699,
+    "title": [
+      "[Cavern Home, Ventilation]"
+    ],
+    "description": [
+      "Huge bellows and a tangle of ductwork hang from the ceiling, suspended by twisted wires and strapping made from some animal part.  It is not clear just how the bellows manage to open and close, but they do so with some regularity, although complaining loudly with each movement.  Heavy gusts of warm air flow out of the room with each compression, but the air does not reverse itself, as if the bellows are gathering their wind from somewhere else."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, northwest"
+    ],
+    "wayto": {
+      "18697": ";e move 'northeast'; move 'northeast'; move 'northwest'"
+    },
+    "timeto": {
+      "18697": 0.6
+    },
+    "image": "otf-test.png",
+    "image_coords": [
+      193,
+      111,
+      203,
+      121
+    ]
+  }
+}

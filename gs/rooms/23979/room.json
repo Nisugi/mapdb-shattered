@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 23979,
+    "title": [
+      "[Flotilla, Kraken's Corner]"
+    ],
+    "description": [
+      "Elaborate systems of colorful sails and powerful weaponry line the outer edge of the flotilla's deck, making it hard to see the ocean from here.  The stern of an incongruous river boat has been permanently lashed to the flotilla, its once bright paint faded and chipped and its paddle wheel nailed solidly to the deck."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23978": "east",
+      "23982": "north"
+    },
+    "timeto": {
+      "23978": 0.2,
+      "23982": 0.2
+    },
+    "uid": [
+      7134055
+    ]
+  }
+}

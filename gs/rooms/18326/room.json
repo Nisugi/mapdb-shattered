@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18326,
+    "title": [
+      "[Saewehna Lagoon]"
+    ],
+    "description": [
+      "The pale forms of clouds and the pinpoint lights of a myriad of stars are mirrored in the night-darkened water, drawing attention to the sheer black hue of the liquid in comparison.  Flitting across the water, the occasional firefly flashes a brilliant spark of light to break the shadows near the shoreline, before disappearing once more into the darkness of night."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18325": "go shoreline",
+      "18328": "swim northwest",
+      "18333": "swim north"
+    },
+    "timeto": {
+      "18325": 0.2,
+      "18328": 0.2,
+      "18333": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      967,
+      471,
+      979,
+      483
+    ]
+  }
+}

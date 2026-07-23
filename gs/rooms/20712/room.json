@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20712,
+    "title": [
+      "[Bloodforge, Smelter]"
+    ],
+    "description": [
+      "Flickering shadows dance rigidly across the stone walls of this room where a small forge houses bright red coals wreathed in licking flames.  A wooden structure sits next to a trough of murky water and houses all manner of useful tools, including some ceramic crucibles.  Several mining apprentices wander in and out of the area."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20711": "out"
+    },
+    "timeto": {
+      "20711": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1274,
+      529,
+      1282,
+      537
+    ]
+  }
+}

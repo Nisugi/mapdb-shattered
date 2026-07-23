@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19431,
+    "title": [
+      "[The Skeptic]"
+    ],
+    "description": [
+      "Overhead, spiderwebs cling to the ceiling, which is hung with two tarnished, three-piece chandeliers.  Several platinum, free-standing racks take up the center of the wagon's space, their metal as shiny and bright as the vividness of the carmine flooring they stand on.  On every side, the walls of the wagon appear old and unkempt, including a door framed by a gooey black substance."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19276": "south",
+      "19432": "go door",
+      "19433": "go archway"
+    },
+    "timeto": {
+      "19276": 0.2,
+      "19432": 0.2,
+      "19433": 0.2
+    }
+  }
+}

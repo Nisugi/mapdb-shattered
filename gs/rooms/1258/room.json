@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 1258,
+    "title": [
+      "[Lower Dragonsclaw, Hollow Tree]"
+    ],
+    "description": [
+      "This is a dark crook of the rotted log, just high enough for you to stand upright.  You hear ominous grunts and whines, but you cannot venture any farther down the narrow, hollow branches."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "1257": "south"
+    },
+    "timeto": {
+      "1257": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      577,
+      627,
+      587,
+      637
+    ],
+    "tags": [
+      "cave moss",
+      "creature:coyote",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      9061
+    ]
+  }
+}

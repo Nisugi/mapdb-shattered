@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 10699,
+    "title": [
+      "[Plains of Bone, Plank]"
+    ],
+    "description": [
+      "Looking downward, only blackness and bones can be seen.  Cobwebs dangle from the bottom of the plank, glistening with moisture in the moonlight, along with decaying leaves that have been caught up in the webs.  The plank ends not far to the north.",
+      "Looking downward, only blackness and bones can be seen.  Cobwebs dangle from the bottom of the plank, along with decaying leaves that have been caught up in the webs.  The plank ends not far to the north."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10698": "south",
+      "10700": "north"
+    },
+    "timeto": {
+      "10698": 0.2,
+      "10700": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      357,
+      231,
+      366,
+      241
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011019
+    ]
+  }
+}

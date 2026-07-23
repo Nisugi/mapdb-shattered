@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24255,
+    "title": [
+      "[Crystalline Depths, Bridge]"
+    ],
+    "description": [
+      "Huge mushrooms sprout to either side of the bridge as it stretches between two terraces of spongiform stone.  Their caps and fleshy stalks are imbued with exotic colors that range from iridescent blues to wild oranges, but their pale gills hold hints of unsettling hues without names.  Taller than trees, the fungi fill the air with a loamy scent that softens the acidic bite of vinegar roiling through the subterranean basin."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24244": "northwest",
+      "24256": "southeast"
+    },
+    "timeto": {
+      "24244": 0.2,
+      "24256": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      299,
+      226,
+      330,
+      256
+    ],
+    "uid": [
+      13041302
+    ]
+  }
+}

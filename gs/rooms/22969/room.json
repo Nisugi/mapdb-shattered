@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22969,
+    "title": [
+      "[Gleyminn Anni River, Temple]"
+    ],
+    "description": [
+      "An eerie pall of silence settles over the area, the burbling of the slow-moving waters nearly muted.  Beyond the confines of the river embankments, the trees have given way to rocky ground covered in tall grasses.  The remains of an ancient stone temple lay in ruins on the eastern shore.  To the south, a dark cloud bank swallows up the landscape."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "wayto": {
+      "22968": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?",
+      "22970": ";e dothistimeout 'push south',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22968": 4.2,
+      "22970": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1098,
+      723,
+      1121,
+      744
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083400
+    ]
+  }
+}

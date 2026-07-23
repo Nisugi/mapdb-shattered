@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21088,
+    "title": [
+      "[Reim Settlement, Armor Shop]"
+    ],
+    "description": [
+      "Suits of armor line the walls around the shop, each with a magnificent winged helm in the shape of a predatory bird.  A wrought iron rack displays aventails, greaves, and gauntlets that are tarnished and dull.  A woodstove sits to one side of a narrow staircase along the far wall, leading up to a loft with sparse furnishings."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21087": "out"
+    },
+    "timeto": {
+      "21087": 0.2
+    }
+  }
+}

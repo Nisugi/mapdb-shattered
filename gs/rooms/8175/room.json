@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 8175,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "A pick axe is embedded in a large rock of hard stone.  It is difficult to comprehend the strength needed to bury the shaft of that tool so deeply into the rock.  Another vein of ore has been worked on the northern edge of this room."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest, west"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "8174": "west",
+      "8176": "south",
+      "8177": "southwest"
+    },
+    "timeto": {
+      "8174": 0.2,
+      "8176": 0.2,
+      "8177": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      860,
+      497,
+      870,
+      507
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24039
+    ]
+  }
+}

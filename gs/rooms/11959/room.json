@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 11959,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "Thick-trunked trees stand too closely together in this part of the woods, branches tangling like the arms of wrestlers administering a choking hold.  One tree is indistinguishable from another, one patch of overgrowth appears to be a replica of what was passed a few moments ago."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11958": "south",
+      "11960": "north"
+    },
+    "timeto": {
+      "11958": 0.2,
+      "11960": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      143,
+      467,
+      153,
+      477
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some acantha leaf",
+      "some basal moss",
+      "some bolmara lichen",
+      "some calamia fruit",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root",
+      "wild chokecherry",
+      "wood violet"
+    ],
+    "uid": [
+      17002320
+    ]
+  }
+}

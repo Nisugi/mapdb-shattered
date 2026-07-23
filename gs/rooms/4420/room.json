@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4420,
+    "title": [
+      "[Aagor's Armory, Chain Room]"
+    ],
+    "description": [
+      "Light pine panels line the walls to protect the wares on display from damage.  Lanterns hanging from brass hooks illuminate the area so that shoppers can get a good look at the armors arranged on racks and stands."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "wayto": {
+      "4419": "southeast"
+    },
+    "timeto": {
+      "4419": 0.2
+    }
+  }
+}

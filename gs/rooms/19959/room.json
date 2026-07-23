@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19959,
+    "title": [
+      "[Sanctum Tower, Second Floor]"
+    ],
+    "description": [
+      "Looking out over the columned walk below, the tower's second floor balcony provides a view of the antechamber's regal decay in its grim totality.  Before the overlook sits a heavy striking cobra statue.  A length of black cord is knotted about its neck, trailing over the railing's edge and pulled tight by a weight from below.  The walkway curves past the statue toward the next level, its sandstone tiles blanketed by a gold and green runner of raw silk."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, up"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19958": "northwest",
+      "19960": "up",
+      "19965": "northeast"
+    },
+    "timeto": {
+      "19958": 0.2,
+      "19960": 0.2,
+      "19965": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      166,
+      383,
+      179,
+      392
+    ]
+  }
+}

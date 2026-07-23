@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 606,
+    "title": [
+      "[Ta'Illistim, Glamesine Var]"
+    ],
+    "description": [
+      "The low garden wall of a nearby home abuts the cobbled var, clematis and ivy trailing over the top of the stacked fieldstone barrier to nearly tumble across the walkway.  Moonlight splashes silvery light across the home and its garden.",
+      "The low garden wall of a nearby home abuts the cobbled var, clematis and ivy trailing over the top of the stacked fieldstone barrier to nearly tumble across the walkway."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20": "southwest",
+      "607": "go arch",
+      "706": "northeast"
+    },
+    "timeto": {
+      "20": 0.2,
+      "607": 0.2,
+      "706": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      995,
+      499,
+      1017,
+      519
+    ],
+    "uid": [
+      13100052
+    ]
+  }
+}

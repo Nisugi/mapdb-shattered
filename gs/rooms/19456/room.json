@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19456,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Rivulets trickle across the sloping ground of the swamp in a crosshatch pattern that leads from the higher tree-line toward the sludge-filled watercourse.  Gelatinous globs of bright orange mold spores spread in the thick mud between the faintly running water, which is pockmarked with globs of clear slime.  Several clusters of hardy swamp grass rise up from the landscape, their dark roots preventing them from being carried downstream."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west, northwest"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19450": "northwest",
+      "19452": "west",
+      "19458": "northeast",
+      "19462": "southeast"
+    },
+    "timeto": {
+      "19450": 0.2,
+      "19452": 0.2,
+      "19458": 0.2,
+      "19462": 0.2
+    }
+  }
+}

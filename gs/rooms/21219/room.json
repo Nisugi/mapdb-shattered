@@ -1,0 +1,91 @@
+{
+  "room": {
+    "id": 21219,
+    "title": [
+      "[Red Forest, Ring of Mist]"
+    ],
+    "description": [
+      "Serpentine coils of thick grey mist bend and twist through the lush forest, obscuring entire swathes of the crowded forest in a hazy shroud.  The distant call of a songbird echoes somewhere within the heavy canopies above."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "7892": "go fog",
+      "21308": "southeast",
+      "21309": "northeast"
+    },
+    "timeto": {
+      "7892": 0.2,
+      "21308": 0.2,
+      "21309": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      104,
+      143,
+      118,
+      156
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "meta:mapcategory:Elven Nations",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Red Forest, The",
+      "meta:mapshortname:Red Forest",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some mistweed",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480201
+    ]
+  }
+}

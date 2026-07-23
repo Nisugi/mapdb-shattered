@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20800,
+    "title": [
+      "[A Gneiss Gal, Showroom]"
+    ],
+    "description": [
+      "Black stone gives way to earthen walls as the surroundings shift from structured dwelling to natural grotto.  Near the edge of a large crystal-clear pool, a stone outcrop rises slightly above the water's surface.  A notice board hangs behind an old and pitted anvil in a darkened curve of the cavern.  A gentle moan is caused as air enters the shop via a stone-lined opening and through a yawning hole in the wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20798": "go opening",
+      "20801": "go hole"
+    },
+    "timeto": {
+      "20798": 0.2,
+      "20801": 0.2
+    }
+  }
+}

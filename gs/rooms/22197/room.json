@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22197,
+    "title": [
+      "[Atoll, Stone Platform]"
+    ],
+    "description": [
+      "Dark waters pool against the edges of the atoll and a stone platform, churning against the crystal blue sea further out.  The once white sands are now dark and stained with striations of burn marks.  The air shimmers in rainbow hues toward the center of the atoll."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22195": "south",
+      "22198": "west",
+      "22202": "east"
+    },
+    "timeto": {
+      "22195": 0.2,
+      "22198": 0.2,
+      "22202": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      290,
+      366,
+      320,
+      396
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138101
+    ]
+  }
+}

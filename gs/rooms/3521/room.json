@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 3521,
+    "title": [
+      "[Ta'Vaalor, Victory Court]",
+      "[Ta'Vaalor, Tyrnian Court]"
+    ],
+    "description": [
+      "Thick grey stone walls clad a large structure that dominates this part of the court.  Red and gold House Vaalor pennants flutter atop the crenellated walls, adding the only bit of color the building possesses.  A plain faenor sign is posted beside the entrance to the imposing hall."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the city of Ta'Vaalor",
+    "wayto": {
+      "3519": "west",
+      "3522": "east",
+      "17215": ";e move 'go entrance'"
+    },
+    "timeto": {
+      "3519": 0.2,
+      "3522": 0.2,
+      "17215": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      1001,
+      854,
+      1037,
+      890
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables",
+      "warriorguild"
+    ],
+    "uid": [
+      14100043
+    ]
+  }
+}

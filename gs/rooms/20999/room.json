@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20999,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Ancient lilac bushes crowd the pathway, their scent overwhelming and their height enough to close off the sky from view.  Small dreamstone cabochons have been hung by silver threads from the lilac branches, providing a restful, meditative atmosphere."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20998": "northeast",
+      "21000": "south"
+    },
+    "timeto": {
+      "20998": 0.2,
+      "21000": 0.2
+    }
+  }
+}

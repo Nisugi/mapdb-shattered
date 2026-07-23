@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 5513,
+    "title": [
+      "[Ruined Village]"
+    ],
+    "description": [
+      "Two worm-ridden fruit bins have fallen across the empty doorframe of the general store.  The building has only two standing walls, and the once-bright sign has split and cracked into kindling."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south, west"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5511": "north",
+      "5512": "northeast",
+      "5540": "south",
+      "5541": "west"
+    },
+    "timeto": {
+      "5511": 0.2,
+      "5512": 0.2,
+      "5540": 0.2,
+      "5541": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      781,
+      469,
+      791,
+      479
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al leaf",
+      "ayana'al root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2152020
+    ]
+  }
+}

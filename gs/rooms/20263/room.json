@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20263,
+    "title": [
+      "[Three's a Crowd, Labels]"
+    ],
+    "description": [
+      "The large space is broken by a curtain that separates the front area from the rest of the tent.  Gold thread swirls through the forest green canvas, creating a marbling effect that catches the light from the torches stuck in the dirt floor at the corners of the space.  In the center of the area, a circular wooden display holds three sections of wares for sale.  A gap in the curtain leads deeper into the tent."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20262": "out",
+      "20264": "go gap"
+    },
+    "timeto": {
+      "20262": 0.2,
+      "20264": 0.2
+    }
+  }
+}

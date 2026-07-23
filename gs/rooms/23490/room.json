@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23490,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "The murky waters of the river reflect no ambient light as they flow along smoothly, the exact depth unknown.  On the eastern bank, a wooden boat bobs forgotten, tethered by rotting ropes to a dead tree trunk.  On the opposite shore, a fairy ring of reddish brown mushrooms springs up from the verdant ground."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "wayto": {
+      "23489": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?",
+      "23491": ";e dothistimeout 'push south',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "23489": 0.2,
+      "23491": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      944,
+      489,
+      967,
+      511
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083387
+    ]
+  }
+}

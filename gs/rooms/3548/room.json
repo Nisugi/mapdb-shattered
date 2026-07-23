@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 3548,
+    "title": [
+      "[Swimming Hole, Rocks]"
+    ],
+    "description": [
+      "Several rocks jut up above the water's surface.  Most are topped with sharp points.  Turtles and lizards lie on the more secluded rocks."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "3762": "swim east",
+      "14729": "swim west"
+    },
+    "timeto": {
+      "3762": 0.2,
+      "14729": 0.2
+    },
+    "uid": [
+      3011004
+    ]
+  }
+}

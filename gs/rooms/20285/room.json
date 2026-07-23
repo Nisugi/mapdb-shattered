@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20285,
+    "title": [
+      "[Some Wear Under The Rainbow]"
+    ],
+    "description": [
+      "Brilliant blues, iridescent indigoes, and vivacious violets seem to be the common themes in this compartment.  Colorful garments are stored on a low plum-colored counter while others are visible inside a short lilac-painted armoire.  Clashing with the rest of the room's theme, a painted black and white door leads towards the back of the wagon, and a green paint-chipped archway leads back towards the front of the wagon."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20284": "go archway"
+    },
+    "timeto": {
+      "20284": 0.2
+    }
+  }
+}

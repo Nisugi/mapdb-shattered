@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12729,
+    "title": [
+      "[Ruined Temple]"
+    ],
+    "description": [
+      "A massive stone pillar from the upper level has crashed into the staircase, rendering it an unusable pile of rubble.  Glints of silver flash through the water as fish dart by."
+    ],
+    "wayto": {
+      "12662": ";e Room[12677].wayto['12662'].call",
+      "12677": ";e Room[12662].wayto['12677'].call",
+      "22465": ";e Room[12662].wayto['22465'].call"
+    },
+    "timeto": {
+      "12662": 0.2,
+      "12677": 0.2,
+      "22465": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      607,
+      926,
+      645,
+      964
+    ],
+    "uid": [
+      3031023
+    ]
+  }
+}

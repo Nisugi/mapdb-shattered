@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 12589,
+    "title": [
+      "[Dark Palisade, Lovers' Leap]"
+    ],
+    "description": [
+      "The desolate moor gives up life to a jagged cliff of jet black volcanic rock and the grey sea beyond.  Cold wind carries the spray of the waves below against the rocks and howls up the face of the cliff below.  It draws a mournful wail from the dark stone as it hurtles onto the moor, blowing the tenacious shrubs into drawn and flat shadows of their normal shapes."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Dark Palisade",
+    "wayto": {
+      "12588": "west",
+      "12590": "north",
+      "12591": "south",
+      "12593": ";e fput 'jump'\nwaitfor 'You feel the presence of cold hard stone underneath you.'\nsleep 0.1\nfput 'stand' unless standing?\nmove 'west' until Room.current.id == 12593"
+    },
+    "timeto": {
+      "12588": 0.2,
+      "12590": 0.2,
+      "12591": 0.2,
+      "12593": 20.0
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      777,
+      377,
+      787,
+      387
+    ],
+    "tags": [
+      "blue passionflower",
+      "bright red teaberry",
+      "fiddlehead fern",
+      "handful of currants",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      3040002
+    ]
+  }
+}

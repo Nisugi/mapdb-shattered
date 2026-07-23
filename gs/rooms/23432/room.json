@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23432,
+    "title": [
+      "[Sorcerer Guild, Lower Landing]"
+    ],
+    "description": [
+      "Torches set in simple iron sconces cast their flickering light across this small chamber.  Although its construction of heavy timbers and stone appears solid, its builders wasted no effort on ornamentation.  The top of a domed cistern is visible in one corner, its granite top pierced by a narrow opening."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23431": "go staircase",
+      "23433": "north"
+    },
+    "timeto": {
+      "23431": 0.2,
+      "23433": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      626,
+      888,
+      663,
+      923
+    ],
+    "uid": [
+      667002
+    ]
+  }
+}

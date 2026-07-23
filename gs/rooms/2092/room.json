@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 2092,
+    "title": [
+      "[Teras Isle, Fhorian Village]"
+    ],
+    "description": [
+      "The trees at the edge of the forest are singed, but still living.  Though their limbs were blackened by the fire, tiny shoots lend a sense of rejuvenation to these otherwise dreary surroundings.  Peering further into the woods, you can see that the swath of destruction cut by the flames was mercifully stopped just south of here, leaving vast numbers of trees unharmed.",
+      "The trees at the edge of the forest are singed, but still living.  Though their limbs were blackened by the fire, tiny bursts of bright green shoots lend a sense of rejuvenation to these otherwise dreary surroundings.  Peering further into the woods, you can see that the swath of destruction cut by the flames was mercifully stopped just south of here, leaving vast numbers of trees unharmed."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2091": "north",
+      "2093": "west",
+      "2105": "go warehouse"
+    },
+    "timeto": {
+      "2091": 0.2,
+      "2093": 0.2,
+      "2105": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      1050,
+      1331,
+      1060,
+      1341
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some pothinir grass",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3030233
+    ]
+  }
+}

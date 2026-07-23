@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24208,
+    "title": [
+      "[Czeroth Subterrane, Tunnels]"
+    ],
+    "description": [
+      "Flowstones pour down the western wall of the tunnel, nearly obscuring the black granite with formations that have the color of turmeric.  The constant dripping of water down the stones echoes down the nearby tunnels, the sound a maddening patter in the cold darkness.  Tiny mushrooms flourish in puddles along either side of the traversable path."
+    ],
+    "paths": [
+      "Obvious exits: north, south, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24209": "southwest",
+      "24211": "south",
+      "24207": "north"
+    },
+    "timeto": {
+      "24209": 0.2,
+      "24211": 0.2,
+      "24207": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1394,
+      113,
+      1422,
+      142
+    ],
+    "uid": [
+      13041022
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23110,
+    "title": [
+      "[Covert Creatures]"
+    ],
+    "description": [
+      "Numerous glass-encased bug displays hang from the polished stone walls of the cottage, interspersed with fishing nets holding aquatic specimens.  Arathiel-inset lanterns cast bright light across a silver rack and a copper and velvet mannequin, and a pair of quartz moth statues flank a fuzzy yellow-striped black velvet curtain.  Hiding in the shadows of one corner, a jade butterfly-inset case perches on a tentacle-legged stone table next to a silver-framed parchment."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23109": "out",
+      "23527": "go black curtain"
+    },
+    "timeto": {
+      "23109": 0.2,
+      "23527": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084502
+    ]
+  }
+}

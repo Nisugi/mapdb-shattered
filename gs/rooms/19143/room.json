@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19143,
+    "title": [
+      "[Aradhul Road, Bridge]"
+    ],
+    "description": [
+      "Thick limestone blocks form the middle section of a bridge that once stretched across the ravine below.  Wide, deep cracks, as well as numerous gaps where the stone has completely disintegrated, mar its surface.  Though still sturdy, large sections of the support columns have broken off and now litter the ravine floor below.  Each end of the bridge is completely missing, leaving jumping to either the north side or the south side of the ravine as your only option."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16723": ";e resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'jump north side';waitrt?",
+      "16733": ";e resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'jump south side';waitrt?"
+    },
+    "timeto": {
+      "16723": 10.2,
+      "16733": 10.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      377,
+      557,
+      403,
+      581
+    ]
+  }
+}

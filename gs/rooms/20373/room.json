@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 20373,
+    "title": [
+      "[Caligos Isle, Western Slope]"
+    ],
+    "description": [
+      "Muted grey veins of quartz snake through the sloping gabbro path.  Emerging from jagged cracks in the uneven ground, plumes of acrid steam obscure much of the surrounding area, creating only a single path for reasonably safe passage.  The cries of sea birds overhead and the crashing of waves upon the rocks below add an eerie musical score to the steam-enveloped slope.",
+      "Pale moonlight highlights the abundance of muted grey veins of quartz that snake through the sloping gabbro path.  Emerging from jagged cracks in the uneven ground, plumes of acrid steam obscure much of the surrounding area, creating only a single path for reasonably safe passage.  The rhythmic sound of waves crashing on rocks below is broken only by the occassional shriek from somewhere in the encompassing darkness."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20262": "north",
+      "20374": "go tent",
+      "20375": "go ragged crack",
+      "20376": "go monir wagon",
+      "20377": "go ink-stained wagon",
+      "20378": "south"
+    },
+    "timeto": {
+      "20262": 0.2,
+      "20374": 0.2,
+      "20375": 0.2,
+      "20376": 0.2,
+      "20377": 0.2,
+      "20378": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      121,
+      507,
+      133,
+      517
+    ]
+  }
+}

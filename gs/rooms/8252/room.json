@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 8252,
+    "title": [
+      "[Wolves' Den, Bedchamber]"
+    ],
+    "description": [
+      "There's a large, unmade bed in here and a small wood table.  An empty wine bottle sits on the table, covered with a blanket of dust."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Wolves' Den",
+    "wayto": {
+      "8235": "out"
+    },
+    "timeto": {
+      "8235": 0.2
+    },
+    "uid": [
+      390034
+    ]
+  }
+}

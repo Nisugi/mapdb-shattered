@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4558,
+    "title": [
+      "[Dark Shaft]"
+    ],
+    "description": [
+      "Silvery cobwebs swirl along the walls in a most unusual spiral pattern.  You almost feel dizzy examining the detail of the spidery remnants."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "4556": "east",
+      "4559": "south",
+      "4560": "west"
+    },
+    "timeto": {
+      "4556": 0.2,
+      "4559": 0.2,
+      "4560": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1013,
+      540,
+      1023,
+      550
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389002
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11344,
+    "title": [
+      "[Citadel, Walkway]"
+    ],
+    "description": [
+      "The rock-lined path beneath your feet seems to be made of chips of ebony stone left over from the construction of the Citadel.  The rose bushes that once formed neat columns along the path now grow wildly."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11339": "go path",
+      "11345": "south"
+    },
+    "timeto": {
+      "11339": 0.2,
+      "11345": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      601,
+      1307,
+      611,
+      1317
+    ],
+    "tags": [
+      "creature:firephantom",
+      "some wingstem root"
+    ],
+    "uid": [
+      2102059
+    ]
+  }
+}

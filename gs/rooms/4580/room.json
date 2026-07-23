@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 4580,
+    "title": [
+      "[Griffin's Keen, Snow Scramble]"
+    ],
+    "description": [
+      "Lack of handholds on the ice covered rock and piles of shifting snow on the trail make progress slow and painful.  A loud, shrill sound echoes down the wall of the mountainside.  One can only hope that it is the shriek of the wind."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4579": "up",
+      "4581": "down",
+      "4600": "go entrance"
+    },
+    "timeto": {
+      "4579": 0.2,
+      "4581": 0.2,
+      "4600": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      529,
+      210,
+      539,
+      220
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302121
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11688,
+    "title": [
+      "[Millah's Fen, Cold Stream]"
+    ],
+    "description": [
+      "A ruined cobbled road rises from the waters of the cold stream and ascends a nearby stream bank.  The tall reeds give way to smaller reeds and grasses that overwhelm the stream and prevent any further passage north.  A gnarled sycamore bends over the stream with pale white limbs draped in hanging moss."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11687": ";e if checkspell(112); move 'south'; else; empty_hands; move 'swim south'; fill_hands; end; waitrt?",
+      "11689": "go bank"
+    },
+    "timeto": {
+      "11687": 0.2,
+      "11689": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      278,
+      967,
+      288,
+      977
+    ],
+    "tags": [
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera"
+    ]
+  }
+}

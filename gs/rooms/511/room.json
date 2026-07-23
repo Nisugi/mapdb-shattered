@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 511,
+    "title": [
+      "[Coastal Cliffs, Overgrown Path]"
+    ],
+    "description": [
+      "Stringy, twisted vines underfoot conspire to trip you.  A few young trees have shot up through the ground ahead in search of light, but a footpath is still discernable here."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "510": "northwest",
+      "512": "southeast"
+    },
+    "timeto": {
+      "510": 0.2,
+      "512": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      430,
+      879,
+      440,
+      889
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:leaper",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ephlox moss",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      67029
+    ]
+  }
+}

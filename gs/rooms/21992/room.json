@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21992,
+    "title": [
+      "[Hinterwilds, Geistwalk]"
+    ],
+    "description": [
+      "The road climbs gently to match the rise and fall of the land, flanked on either side by stands of starkly yellow tamarack that ceases to grow several paces from the road's edge.  Off to the side of the road, a leather pack sized for a halfling is stuck in a snow bank that has frozen solid.  The pack seems undamaged and undisturbed, but it is firmly lodged where it fell, the leather twined with fingers of rime."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21991": "southeast",
+      "21993": "northeast"
+    },
+    "timeto": {
+      "21991": 0.2,
+      "21993": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1063,
+      920,
+      1078,
+      935
+    ],
+    "uid": [
+      7503123
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19158,
+    "title": [
+      "[A Spring In Your Step, Backroom]"
+    ],
+    "description": [
+      "More a maze than a workshop, surely a hundred or more vines hang from the ceiling, many of them reaching to the floor and coiling about.  The only clear area is a small opening among the vines in the middle of the workshop, where a number of chairs and a table have been setup."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19157": "go partition"
+    },
+    "timeto": {
+      "19157": 0.2
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22045,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "The porous stone to either side of the pathway has fallen away, leaving but a narrow ribbon of stone to bridge a fathomless abyss.  Along the distant walls are stationed the toppling remnants of a veritable army of stone statues, their eroded eyes watching and vigilant.  Above them, barely visible in the dimness, grim pigments depict scenes of battle and bloodshed."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22044": "east",
+      "22046": "southeast"
+    },
+    "timeto": {
+      "22044": 0.2,
+      "22046": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      402,
+      558,
+      417,
+      572
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503446
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 7948,
+    "title": [
+      "[Valley, Base of the Mountain]"
+    ],
+    "description": [
+      "You have reached the base of Melgorehn's Reach.  The face before you is rugged, as if violently heaved from the earth below.  As you stand before the immense mountain, you can hear the soft sound of water running, perhaps from one of the crevices in the rock."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "7947": "southeast",
+      "7949": "go crevice"
+    },
+    "timeto": {
+      "7947": 0.2,
+      "7949": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      844,
+      306,
+      854,
+      316
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue whortleberry",
+      "calamia fruit",
+      "creature:lesser burrow orc",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some murkweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2148024
+    ]
+  }
+}

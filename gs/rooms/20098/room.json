@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20098,
+    "title": [
+      "[Forbidden Hills, Rainforest]"
+    ],
+    "description": [
+      "A thick vine hangs from a tall tree nearby, its circumference larger than a giantman's arm.  Roots from the trees appear to have grown around the vine, entangling it forever in their tight grasp.  Closer inspection reveals a trail of ants traveling down the length of the vine into an intricate anthill they have built near the base of the tree."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20097": "west",
+      "20101": "east"
+    },
+    "timeto": {
+      "20097": 0.2,
+      "20101": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1119,
+      1920,
+      1138,
+      1940
+    ]
+  }
+}

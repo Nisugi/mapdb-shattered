@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 7973,
+    "title": [
+      "[Wehnimer's Real Estate]"
+    ],
+    "description": [
+      "Variegated maps of mixed depth, detail and scale plaster the walls of this office.  Pins with little scraps of paper are affixed to the maps, identifying properties for sale or lease.  Not surprisingly, the musty smell of old parchment perfumes the place.  Behind the clerk's desk is a large cabinet honeycombed with tiny compartments, each stuffed with dozens of scrolls, most likely deeds for homes and property."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "wayto": {
+      "395": "out",
+      "7974": "east"
+    },
+    "timeto": {
+      "395": 0.2,
+      "7974": 0.2
+    }
+  }
+}

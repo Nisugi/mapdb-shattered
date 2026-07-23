@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20578,
+    "title": [
+      "[Bloodriven Village, Mark Alley]"
+    ],
+    "description": [
+      "Tall, dented poles hold iron lanterns at the alley's entrance, though the narrow passage is by far more shadow than light.  The building on the south side bears only one balcony, upon which several pigeons roost.  A pile of rubble beneath the balcony is spattered with weeks' worth of bird droppings."
+    ],
+    "paths": [
+      "Obvious paths: east, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20577": "out",
+      "20599": "east",
+      "20714": "climb ladder",
+      "21220": "go shop"
+    },
+    "timeto": {
+      "20577": 0.2,
+      "20599": 0.2,
+      "20714": 0.2,
+      "21220": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      953,
+      813,
+      982,
+      842
+    ],
+    "uid": [
+      8214524
+    ]
+  }
+}

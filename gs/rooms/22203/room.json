@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22203,
+    "title": [
+      "[Atoll, Obsidian Pathway]"
+    ],
+    "description": [
+      "Dark trees continue along the inward edge of the large atoll.  The terrain shifts upward with a path leading to a grotto cresting the shoreline.  A makeshift wall is built in front of the grotto, its damp surface beaded with fresh droplets of seawater."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22202": "southwest",
+      "22204": "go grotto",
+      "22205": "northeast"
+    },
+    "timeto": {
+      "22202": 0.2,
+      "22204": 0.2,
+      "22205": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      380,
+      327,
+      410,
+      357
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138103
+    ]
+  }
+}

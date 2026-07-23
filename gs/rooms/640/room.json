@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 640,
+    "title": [
+      "[Valina's Herbs and Tinctures]"
+    ],
+    "description": [
+      "Row upon row of tiny glaesine bottles line wooden shelves, which in turn crowd every bit of wall space in this tiny shop.  Baskets of herbs rest at the foot of a large thanot worktable.  An open doorway leads further into the building's interior, the occasional murmur of conversation drifting from within."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "166": "out",
+      "13241": "go doorway"
+    },
+    "timeto": {
+      "166": 0.2,
+      "13241": 0.2
+    },
+    "tags": [
+      "herbalist"
+    ],
+    "uid": [
+      13104200
+    ]
+  }
+}

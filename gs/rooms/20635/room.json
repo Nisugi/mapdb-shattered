@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20635,
+    "title": [
+      "[Bloodriven Village, Gloam Pike]"
+    ],
+    "description": [
+      "This section of road is almost entirely hard-packed dirt, although pits the size of small stones hold their shape here and there.  A nondescript building stands on the eastern side, its front porch leaning to one side, while an unstable pyramid of cobblestones stands adjacent."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20584": "south",
+      "20631": "north",
+      "20638": "east"
+    },
+    "timeto": {
+      "20584": 0.2,
+      "20631": 0.2,
+      "20638": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      572,
+      622,
+      602,
+      650
+    ],
+    "uid": [
+      8214520
+    ]
+  }
+}

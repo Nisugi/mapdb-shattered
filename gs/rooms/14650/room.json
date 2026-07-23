@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 14650,
+    "title": [
+      "[Museum Member's Suite]"
+    ],
+    "description": [
+      "This reception area is restricted to use by members, patrons, donors and the elite of Wehnimer's Landing, to gather and entertain like-minded culture mavens.  The marble floors and walls are highly polished, reflecting the limpid light that filters through the stained glass skylight overhead."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14649": "go doors",
+      "15567": "climb rope"
+    },
+    "timeto": {
+      "14649": 0.2,
+      "15567": 0.2
+    },
+    "uid": [
+      28008
+    ]
+  }
+}

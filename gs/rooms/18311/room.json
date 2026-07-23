@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18311,
+    "title": [
+      "[Saewehna Jungle, River]"
+    ],
+    "description": [
+      "Choked by the broken pieces of floating grass meadows pushed downstream, the murky river narrows considerably and begins a gradual path to the southeast.  Moonlight glistens off of the river as it ripples with the current, providing brief illumination through the hazy mist permeating the air.  The shadowy forms of grass flowers, their spindly stems twisting and turning in the slight evening breeze, flutter about the area as they are carried downstream."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18310": "west",
+      "18312": "south",
+      "18334": "north",
+      "20212": "go path"
+    },
+    "timeto": {
+      "18310": 0.2,
+      "18312": 0.2,
+      "18334": 0.2,
+      "20212": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      723,
+      314,
+      747,
+      338
+    ]
+  }
+}

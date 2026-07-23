@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 14077,
+    "title": [
+      "[Castle Varunar, Stables]"
+    ],
+    "description": [
+      "Charred bales of straw lay stacked in a far corner.  Soot has covered the ceiling with a smoky blackness and the walls have been horribly scorched.  The shoulder high stall doors along the northern wall all seem to have been broken open with great force.  The wood around the door latches has been splintered and huge shod hoofprints mar the surface."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14076": "southwest",
+      "14078": "southeast"
+    },
+    "timeto": {
+      "14076": 0.2,
+      "14078": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      734,
+      51,
+      744,
+      61
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some angelica root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750074
+    ]
+  }
+}

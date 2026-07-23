@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19403,
+    "title": [
+      "[A Game Of Throwns, Gold Range]"
+    ],
+    "description": [
+      "Creating a narrow corridor, large bales of hay line both sides of the hurling range.  A pair of modwir poles flying brilliant, golden silk streamers flanks a rounded bright yellow target.  Even from this distance, a curled snake can be seen in the center, with rings radiating out from its body."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19402": "east",
+      "19404": "west"
+    },
+    "timeto": {
+      "19402": 0.2,
+      "19404": 0.2
+    }
+  }
+}

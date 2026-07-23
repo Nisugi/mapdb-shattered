@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23791,
+    "title": [
+      "[Frostmain Docks, Decaying Pier]"
+    ],
+    "description": [
+      "The dusty odor of decaying wood commingles with the bitterness of brine on the cruel gale.  Pilings breach up from the water like rotting teeth in a crooked grin, broken and blackened.  A nearby pile heaped on the planks is more mildew than canvas."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23790": "south",
+      "23792": "north"
+    },
+    "timeto": {
+      "23790": 0.2,
+      "23792": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      1884,
+      607,
+      1962,
+      679
+    ],
+    "uid": [
+      7133015
+    ]
+  }
+}

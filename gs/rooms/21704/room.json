@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21704,
+    "title": [
+      "[Converted Weather Station]"
+    ],
+    "description": [
+      "Wide windows dominate the southern wall, their yawning expanses nearly touching the polished mahogany boards of the ceiling and the smooth stone blocks of the floor.  Shielded lanterns are anchored to flagstone pillars that mark the turning points of the corridors that stretch to the north.  Rough oak doors reinforced with blackened, wrought iron fixtures stand open and are filled with the dark of night, as well as the heady fragrance of wild dog roses."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, west, northwest, out"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21703": "out",
+      "21705": "northwest",
+      "21706": "west",
+      "21708": "east",
+      "21709": "northeast",
+      "21710": "north"
+    },
+    "timeto": {
+      "21703": 0.2,
+      "21705": 0.2,
+      "21706": 0.2,
+      "21708": 0.2,
+      "21709": 0.2,
+      "21710": 0.2
+    },
+    "uid": [
+      4940001
+    ]
+  }
+}

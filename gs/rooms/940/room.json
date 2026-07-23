@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 940,
+    "title": [
+      "[Whistler's Pass, Rope Bridge]"
+    ],
+    "description": [
+      "Worn smooth by the passage of many grasping hands, the heavily-bound ropes of the bridge have withstood the rigors of time.  A low vibration moves through the woven cords, lending them the illusion of life.  However, it is the dull hum of the rushing water below and quick gusts of inconstant wind which truly send a shudder through the stretched and fraying twine."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "939": "north",
+      "941": "south"
+    },
+    "timeto": {
+      "939": 0.2,
+      "941": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      345,
+      900,
+      355,
+      910
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "mountain dryad",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      13015033
+    ]
+  }
+}

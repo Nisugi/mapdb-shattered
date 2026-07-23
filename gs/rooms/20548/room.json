@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20548,
+    "title": [
+      "[Caligos Isle, Spider's Delight]"
+    ],
+    "description": [
+      "The blackened floor is covered in empty hulls of webbing, a variety of carcasses deteriorating into piles of sludge from the hot, muggy air.  The occasional rock tumbles down from high above the caverns, echoing off the narrow walls before being entangled in a thick, complex web."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20547": "up"
+    },
+    "timeto": {
+      "20547": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      545,
+      171,
+      557,
+      184
+    ]
+  }
+}

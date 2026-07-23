@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22259,
+    "title": [
+      "[Rumor Woods, Anvil Strip]"
+    ],
+    "description": [
+      "Straw has been scattered over the worst of the muddy road, and a few planks tossed down to provide footing through the deepest puddles.  Behind the viewing stands, merchants hawk their wares from haphazardly constructed stalls, their shouts barely heard over the ringing anvil to the northeast.  An overturned wagon filled with cooking supplies sits abandoned at the roadside."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22254": "northeast",
+      "22260": "go pavilion",
+      "22262": "go awning",
+      "22263": "southwest",
+      "22294": "east"
+    },
+    "timeto": {
+      "22254": 0.2,
+      "22260": 0.2,
+      "22262": 0.2,
+      "22263": 0.2,
+      "22294": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      585,
+      453,
+      630,
+      498
+    ],
+    "uid": [
+      8208739
+    ]
+  }
+}

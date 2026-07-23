@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8045,
+    "title": [
+      "[Liath Bheinn, Crevice]"
+    ],
+    "description": [
+      "Loose rocks and soil make it hard to hike this crevice.  Small, thorny bushes cling desperately to the sandy soil, not making movement any easier at all."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Liath Bheinn and Aillidh Brae",
+    "wayto": {
+      "8044": "climb crevice",
+      "8046": "up"
+    },
+    "timeto": {
+      "8044": 0.2,
+      "8046": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1063,
+      1085,
+      1073,
+      1095
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:humpbacked puma",
+      "creature:mountain ogre",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4250049
+    ]
+  }
+}

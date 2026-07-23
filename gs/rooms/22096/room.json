@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22096,
+    "title": [
+      "[Eldurhaart, Bridge]"
+    ],
+    "description": [
+      "A wide stone bridge spans a distributary of the Issenflow.  Curved wooden posts arc over the span from either side, and lanterns hang from them to hold back the oppressive twilight.  Below the bridge, the water's flow is sluggish and laden with chunks of glinting ice."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22089": "south",
+      "22098": "north"
+    },
+    "timeto": {
+      "22089": 0.2,
+      "22098": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1225,
+      600,
+      1240,
+      614
+    ],
+    "uid": [
+      7503346
+    ]
+  }
+}

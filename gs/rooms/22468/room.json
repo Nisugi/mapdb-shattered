@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22468,
+    "title": [
+      "[Backstage]"
+    ],
+    "description": [
+      "Dusty stacks of boards, crates, and piled tapestries fill the corners of the cramped, dark room.  A cracked mirror resting against one wall reflects the dim light through a layer of sooty grime."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "16551": "out",
+      "23348": "go panel"
+    },
+    "timeto": {
+      "16551": 0.2,
+      "23348": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      942,
+      1216,
+      982,
+      1255
+    ],
+    "uid": [
+      261101
+    ]
+  }
+}

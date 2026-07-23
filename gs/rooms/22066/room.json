@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 22066,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Atop a series of timeworn steps, a disintegrating altar of ruddy stone rests in shadow.  Above it, the cavern's ceiling is oppressively low, and sharp stalactites sprouting from the raw rock seem to bear down on the steps like serpent's teeth.  Handprints and accompanying smears of tacky, dark liquid mar the ground and walls."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22064": "north"
+    },
+    "timeto": {
+      "22064": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      443,
+      799,
+      459,
+      814
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503452
+    ]
+  }
+}

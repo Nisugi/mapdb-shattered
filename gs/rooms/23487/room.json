@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23487,
+    "title": [
+      "[The Sorrowwood Crypt, Tombs]"
+    ],
+    "description": [
+      "Cobweb-curtained niches honeycomb the eastern and western walls of this sepulchre, their only occupants spindly, wax-mantled candelabras that illumine the tomb with a warm glow hardly befitting the surroundings.  An imposing limestone sarcophagus rests beside an ithaenil-set runed mistwood cabinet, partially obscuring a series of damaged frescoes.  A very important RULES sign sits just inside the entrance to a darkened passageway."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "23486": "go darkened passageway"
+    },
+    "timeto": {
+      "23486": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083365
+    ]
+  }
+}

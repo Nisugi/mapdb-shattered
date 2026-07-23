@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 10893,
+    "title": [
+      "[River's Rest, Fens]"
+    ],
+    "description": [
+      "The pathway follows the contours of a sluggish, reed-lined creek.  To the southeast is the tall, whitewashed stucco wall of the River's Rest Hoosegow.  To the north boats are scattered in a wide, grassy yard."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10891": "southeast",
+      "10894": "north"
+    },
+    "timeto": {
+      "10891": 0.2,
+      "10894": 0.2
+    },
+    "image_coords": [
+      396,
+      677,
+      412,
+      693
+    ]
+  }
+}

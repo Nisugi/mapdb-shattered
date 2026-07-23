@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11943,
+    "title": [
+      "[Old Ta'Faendryl, West]"
+    ],
+    "description": [
+      "Jumbled piles of cracked stone and slumping arches leading into emptiness line both sides of the street.  The sound of water to the south explains the spongy feel of the ground underfoot, and the thick moss that creeps like stealthy green fingers over the shattered bones of ancient Elven homes."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11942": "east",
+      "11944": "southwest"
+    },
+    "timeto": {
+      "11942": 0.2,
+      "11944": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      410,
+      625,
+      418,
+      633
+    ],
+    "tags": [
+      "some bur-clover root",
+      "some wingstem root"
+    ],
+    "uid": [
+      17004059
+    ]
+  }
+}

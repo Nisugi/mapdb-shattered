@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2117,
+    "title": [
+      "[Teras Isle, Volcanic Slope]"
+    ],
+    "description": [
+      "No plant grows on the windy face of V'tull.  If ever there was soil here, wind, rain, and fire cast it down to the rich loam of the grasslands long ago.  A few lizards scuttle about the rocks.",
+      "No plant grows on the windy face of V'tull.  If ever there was soil here, wind, rain, and fire cast it down to the rich loam of the grasslands long ago.  A few red lizards alternate between sunning themselves and scuttling about wildly."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2116": "down",
+      "2118": "up"
+    },
+    "timeto": {
+      "2116": 0.2,
+      "2118": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      500,
+      243,
+      510,
+      253
+    ],
+    "tags": [
+      "white clover blossom",
+      "wild gooseberry"
+    ],
+    "uid": [
+      3009011
+    ]
+  }
+}

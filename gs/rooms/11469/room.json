@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11469,
+    "title": [
+      "[Maelstrom Bay, Underwater]"
+    ],
+    "description": [
+      "Light green water above, deep green water below, green water all around.  Bladder rockweed grows in crowded clumps on the rocky wall to the east.  The shimmering surface of the bay rolls sinuously overhead."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest, west, northwest, up, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11452": ";e move 'swim up'; waitrt?",
+      "11466": ";e move 'swim southwest'; waitrt?",
+      "11470": ";e move 'swim down'; waitrt?",
+      "11472": ";e move 'swim west'; waitrt?",
+      "11476": ";e move 'swim northwest'; waitrt?",
+      "16060": ";e move 'swim south'; waitrt?"
+    },
+    "timeto": {
+      "11452": 3.0,
+      "11466": 2.0,
+      "11470": 3.0,
+      "11472": 2.0,
+      "11476": 2.0,
+      "16060": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      815,
+      1207,
+      825,
+      1217
+    ],
+    "uid": [
+      304126
+    ]
+  }
+}

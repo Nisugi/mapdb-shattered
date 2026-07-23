@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 10698,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "A deep pit has been dug between the two walls.  Dozens of skeletons lie in the bottom of the pit.  Snakes curl their way through the forest of bones, their scales glinting in the moonlight.  A plank spans the pit.",
+      "A deep pit has been dug between the two walls.  Dozens of skeletons lie in the bottom of the pit.  Snakes curl their way through the forest of bones.  A plank spans the pit."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10697": "southeast",
+      "10699": "go plank"
+    },
+    "timeto": {
+      "10697": 0.2,
+      "10699": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      355,
+      297,
+      366,
+      307
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011018
+    ]
+  }
+}

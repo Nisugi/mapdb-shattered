@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 703,
+    "title": [
+      "[Ta'Illistim, Sylvar Wey]"
+    ],
+    "description": [
+      "The wey is much less occupied here, its only tenant being a small stone cottage set far back from the street.  The cottage's diamond-paned glaesine windows glow with a warm amber hue in the dark night.  Columbine covers the ironwork fence surrounding the cottage, its blooms barely visible in the quicksilver moonlight.",
+      "The wey is much less occupied here, its only tenant being a small stone cottage set far back from the street.  Columbine covers the ironwork fence surrounding the cottage, its deep pink blooms nodding drowsily in the sunlight."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "702": "southwest",
+      "704": "north",
+      "13323": "go walk"
+    },
+    "timeto": {
+      "702": 0.2,
+      "704": 0.2,
+      "13323": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1258,
+      191,
+      1281,
+      212
+    ],
+    "uid": [
+      13100063
+    ]
+  }
+}

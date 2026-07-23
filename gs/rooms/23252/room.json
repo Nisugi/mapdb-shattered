@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 23252,
+    "title": [
+      "[Clovertooth Hall, Lockers]"
+    ],
+    "description": [
+      "A stark black curtain covers the entrance to a locker booth on the north wall of the walk.  The hallway branches off to the northwest and southwest, with more locker booths visible in both directions.  An aged hoarbeam bookcase sits flush against the wall at the intersection."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23251": "northwest",
+      "23253": "southwest",
+      "23268": "pull volume"
+    },
+    "timeto": {
+      "23251": 0.2,
+      "23253": 0.2,
+      "23268": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      1548,
+      1376,
+      1634,
+      1466
+    ],
+    "tags": [
+      "publiclockers"
+    ],
+    "uid": [
+      4043036
+    ]
+  }
+}

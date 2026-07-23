@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21859,
+    "title": [
+      "[Harbor Library, Courtyard]"
+    ],
+    "description": [
+      "Encircled by a white picket fence, the small courtyard is lined in bright white cobblestones that converge upon a decorative white marble fountain.  Bright tropical blossoms and potted palm trees create a pleasant backdrop on the outer edges, while white benches are arranged at various angles to allow readers their choice of places to recline.  A double-wide entry leads into the library, which is decorated with large windows framed by bright white shutters."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21858": "out",
+      "21860": "go entry"
+    },
+    "timeto": {
+      "21858": 0.2,
+      "21860": 0.2
+    },
+    "image": "ifw-library-1626378415.png",
+    "image_coords": [
+      169,
+      593,
+      574,
+      939
+    ],
+    "uid": [
+      3223127
+    ]
+  }
+}

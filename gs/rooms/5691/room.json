@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 5691,
+    "title": [
+      "[Warehouse, First Floor]"
+    ],
+    "description": [
+      "Several small boxes have been turned on end here and placed around a slightly taller box.  This appears to be where some warehouse workers take their lunch, or maybe play an occasional game of cards.  The boxes have been pushed aside clearing paths east and south."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5692": "go stairs"
+    },
+    "timeto": {
+      "5692": 0.2
+    }
+  }
+}

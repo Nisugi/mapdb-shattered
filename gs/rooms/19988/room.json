@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19988,
+    "title": [
+      "[Monsoon Jungle, Hillside Path]"
+    ],
+    "description": [
+      "Bamboo grows in heavy stands, all but obliterating a view up or down the hillside.  The path, narrow and washed with gravel, meanders through the woody growth.  The only sight above is a slit of sky and around, a sea of impenetrable bamboo."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "19987": "down",
+      "19989": "go path"
+    },
+    "timeto": {
+      "19987": 0.2,
+      "19989": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      900,
+      261,
+      921,
+      279
+    ]
+  }
+}

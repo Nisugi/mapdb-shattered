@@ -1,0 +1,83 @@
+{
+  "room": {
+    "id": 5321,
+    "title": [
+      "[Deep Woods, Hillock]"
+    ],
+    "description": [
+      "Fog rolls over the hillock, flowing like a waterfall into the valley to the west.  Pine trees reach toward the sky and fill the moist air with their crisp aroma.  Both new and dried needles cover the ground, making it slick and slightly dangerous."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the deep woods",
+    "wayto": {
+      "5297": "northwest",
+      "5319": "south"
+    },
+    "timeto": {
+      "5297": 0.2,
+      "5319": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1035,
+      369,
+      1045,
+      379
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:vesperti",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "haphip root",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "oxblood lily",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "soft white mushroom",
+      "some brostheras grass",
+      "some pine needles",
+      "some torban leaf",
+      "some tree bark",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      4007004
+    ]
+  }
+}

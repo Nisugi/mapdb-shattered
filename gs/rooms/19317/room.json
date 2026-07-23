@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19317,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "An outdoor forge adds unwelcomed heat to the already oppressive humidity.  A rack of iron tools sits between two black gum trees, and some long-handled bellows hang suspended beside the stone forge.  Rounded wooden casks are topped off with water, and a small shed rests beneath the boughs of the trees."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19191": "south",
+      "19314": "northeast",
+      "19318": "go tents",
+      "19319": "go wagon"
+    },
+    "timeto": {
+      "19191": 0.2,
+      "19314": 0.2,
+      "19318": 0.2,
+      "19319": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      415,
+      310,
+      452,
+      347
+    ]
+  }
+}

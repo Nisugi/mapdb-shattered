@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19401,
+    "title": [
+      "[A Game Of Throwns, Red Range]"
+    ],
+    "description": [
+      "Creating a narrow corridor, large bales of hay line both sides of the hurling range.  A pair of modwir poles flying deep, crimson silk streamers flanks a rounded red target.  Even from this distance, a whimsical alligator can be seen in the center, with rings radiating out from its body."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19202": "east",
+      "19402": "west"
+    },
+    "timeto": {
+      "19202": 0.2,
+      "19402": 0.2
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 4672,
+    "title": [
+      "[Cysaegir, Pebble Pathway]"
+    ],
+    "description": [
+      "Shadowed by fiddlehead ferns, a pathway of soft white pebbles follows the gentle curve of a bubbling brook as it slips past clusters of glossy-leafed holly trees.  A quaint bungalow can be glimpsed over the edge of the ferns at one end of the pathway, while a large tanik tree stands at the other side across an arched footbridge.  Cross-hatched beams support platforms that are wrapped in railings and silken banners, which create a colorful dwelling."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Cysaegir",
+    "wayto": {
+      "4651": "go trail",
+      "4673": "go pathway",
+      "4674": "climb footbridge"
+    },
+    "timeto": {
+      "4651": 0.2,
+      "4673": 0.2,
+      "4674": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      662,
+      749,
+      686,
+      773
+    ],
+    "uid": [
+      34276
+    ]
+  }
+}

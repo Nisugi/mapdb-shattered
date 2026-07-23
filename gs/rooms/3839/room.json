@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3839,
+    "title": [
+      "[Thanatoph, Hot Springs]"
+    ],
+    "description": [
+      "Surrounded by the warm soothing water you sit back and relax, letting the dust of the day wash away.  Many small springs gently splash water into the pool you sit in, sending a light steam into the air.  The steam lingers over your head forming a gentle fog that slowly wafts out."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3838": "out",
+      "8429": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nempty_hands\nmove 'swim nook'\nwaitrt?\nfill_hands"
+    },
+    "timeto": {
+      "3838": 0.2,
+      "8429": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      455,
+      1043,
+      465,
+      1053
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot"
+    ],
+    "uid": [
+      4291052
+    ]
+  }
+}

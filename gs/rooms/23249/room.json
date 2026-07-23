@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23249,
+    "title": [
+      "[Clovertooth Hall, Registrar]"
+    ],
+    "description": [
+      "A pale blue rug softens the cold stone floor of the small room, spreading before a blond spruce desk with a parchment sign atop it.  Behind the desk sits a halfling clerk, her hands heavily stained with ink.  A door of Olbin spruce opens onto a well-trafficked colonnade."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "15787": "go curtain",
+      "23247": "go door"
+    },
+    "timeto": {
+      "15787": 0.2,
+      "23247": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      968,
+      1178,
+      1056,
+      1274
+    ],
+    "uid": [
+      4043033
+    ]
+  }
+}

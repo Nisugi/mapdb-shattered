@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11474,
+    "title": [
+      "[Maelstrom Bay, Bottom]"
+    ],
+    "description": [
+      "A strong current prevents swimming to the west.  The current makes the long strands of broad-leafed kelp undulate like underwater belly-dancers.  Crabs and lobsters have scuttled along the sandy floor of the bay, leaving tiny dimple-like tracks."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, south, up"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11470": ";e move 'swim southeast'; waitrt?",
+      "11471": ";e move 'swim south'; waitrt?",
+      "11473": ";e move 'swim south'; waitrt?",
+      "11475": ";e move 'swim up'; waitrt?",
+      "11477": ";e move 'swim east'; waitrt?",
+      "11478": ";e move 'swim north'; waitrt?"
+    },
+    "timeto": {
+      "11470": 2.0,
+      "11471": 2.0,
+      "11473": 2.0,
+      "11475": 3.0,
+      "11477": 2.0,
+      "11478": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      922,
+      1180,
+      932,
+      1190
+    ],
+    "uid": [
+      304232
+    ]
+  }
+}

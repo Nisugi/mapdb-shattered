@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6919,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "The tunnel has long since fallen into disrepair and neglect.  The wooden shoring is rotting and cracked, only adding to the danger it is supposed to eliminate, and the nearly total lack of light makes movement difficult.  Only a single fitful candle stuck onto a fallen beam provides anything to see by."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, southwest, west"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6918": "northeast",
+      "6920": "north",
+      "6921": "west",
+      "6922": "southwest"
+    },
+    "timeto": {
+      "6918": 0.2,
+      "6920": 0.2,
+      "6921": 0.2,
+      "6922": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      961,
+      1436,
+      971,
+      1446
+    ],
+    "tags": [
+      "cave moss",
+      "creature:dark orc",
+      "creature:giant marmot",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37018
+    ]
+  }
+}

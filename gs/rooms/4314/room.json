@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 4314,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "The guano is deep here and you see a deep crevice nearby, but the maze of stalagmites is confusing your excellent sense of direction."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4315": "northeast",
+      "4316": "northwest",
+      "4317": "southwest"
+    },
+    "timeto": {
+      "4315": 0.2,
+      "4316": 0.2,
+      "4317": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      807,
+      253,
+      817,
+      263
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24055
+    ]
+  }
+}

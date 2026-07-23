@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11459,
+    "title": [
+      "[Maelstrom Bay, Bottom]"
+    ],
+    "description": [
+      "The uneven floor of the bay is dotted with clumps of seaweed and tall, tree-like clusters of elkhorn coral.  The floor of the bay rises sharply to the south.  A rocky wall, covered with bladder rockweed, emerges abruptly from the sandy bay floor to the east."
+    ],
+    "paths": [
+      "Obvious exits: north, west, northwest, up"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11458": ";e move 'swim up'; waitrt?",
+      "11460": ";e move 'swim west'; waitrt?",
+      "11467": ";e move 'swim northwest'; waitrt?",
+      "11468": ";e move 'swim north'; waitrt?"
+    },
+    "timeto": {
+      "11458": 3.0,
+      "11460": 2.0,
+      "11467": 2.0,
+      "11468": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      976,
+      1260,
+      986,
+      1270
+    ],
+    "uid": [
+      304218
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20031,
+    "title": [
+      "[Circle of Trees, Platform Level]"
+    ],
+    "description": [
+      "A massive circular platform surrounds the giant cedar tree in the center of the room.  Branches support the plank from below and also create a dome overhead of leafy green.  The scent of cedar is strong, emanating both from the tree and the platform itself.  Curtains of vines hamper travel in both directions, though rope bridges lie behind it, heading off to other platforms to the east and northwest."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20004": "east",
+      "20020": "northwest",
+      "20032": "go opening",
+      "20033": "go gash"
+    },
+    "timeto": {
+      "20004": 0.2,
+      "20020": 0.2,
+      "20032": 0.2,
+      "20033": 0.2
+    }
+  }
+}

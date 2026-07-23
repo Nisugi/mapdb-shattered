@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 1005,
+    "title": [
+      "[Zul Logoth, Crystalline Cavern]"
+    ],
+    "description": [
+      "A huge monument dominates the center of this donut-shaped confluence of avenues.  Several dwarven warriors, rendered in gleaming white marble, battle a dozen orcs, depicted in black obsidian.  Several stone benches rest around the monument, facing outward in a circular pattern, while other benches sit on the outer edges of the circle, facing the monument.  Wide streets lead in from the north, south, east and west, and each thoroughfare is lined with luminescent toadstools in wide stone large stone pots."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the tunnels and caverns of Zul Logoth",
+    "wayto": {
+      "1004": "east",
+      "1006": "west",
+      "3668": ";e UserVars.mapdb_fwi_return_room = Room.current.id;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end;pause 0.5;$go2_restart=true;",
+      "9407": "north",
+      "9412": "south"
+    },
+    "timeto": {
+      "1004": 0.2,
+      "1006": 0.2,
+      "3668": ";e if (!UserVars.mapdb_fwi_trinket.nil? and !UserVars.mapdb_fwi_trinket.empty?); 10.0;else;nil;end;",
+      "9407": 0.2,
+      "9412": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      601,
+      527,
+      621,
+      547
+    ],
+    "tags": [
+      "advpickup",
+      "ayana leaf",
+      "ayana lichen",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:mapcategory:Towns",
+      "meta:mapcategory:Zul Logoth",
+      "meta:mapname:Zul Logoth - Town Map",
+      "meta:mapshortname:Zul Logoth",
+      "murdroot",
+      "node",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some wingstem root",
+      "town",
+      "trash",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13006016
+    ]
+  }
+}

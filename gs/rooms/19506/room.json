@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19506,
+    "title": [
+      "[Feymist Cemetery, Approach]"
+    ],
+    "description": [
+      "Standing before the tall iron fencing is an old boarded-up hut.  Some dried-out bramble sits in a heap, covering a pile of old shovels.  A rusted-out iron gate leads north farther into the cemetery, and on the eastern side of the trail is a passage heading toward the Feywrot Mire."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19151": "go passage",
+      "19507": "go gate",
+      "19508": "go hut"
+    },
+    "timeto": {
+      "19151": 0.2,
+      "19507": 0.2,
+      "19508": 0.2
+    }
+  }
+}

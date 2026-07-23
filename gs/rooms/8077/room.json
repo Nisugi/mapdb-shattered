@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8077,
+    "title": [
+      "[Luinne Bheinn, Outer Watch]"
+    ],
+    "description": [
+      "Large cracks cut across the speckled granite, making walking precarious.  Rocks along the cracks occasionally rive free and tumble into dark oblivion."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8076": "southwest",
+      "8078": "northeast"
+    },
+    "timeto": {
+      "8076": 0.2,
+      "8078": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      885,
+      708,
+      895,
+      718
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251037
+    ]
+  }
+}

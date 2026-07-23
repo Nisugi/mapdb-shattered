@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18089,
+    "title": [
+      "[Ta'Vaalor, Gem Sales]"
+    ],
+    "description": [
+      "Several velvet-draped tables rest solidly upon a gleaming wooden floor.  Elven guards, strategically placed near them, watch over the tables' precious contents, suspiciously eyeing every patron who enters.  A pair of guards flanks the sole exit, an arched opening leading south."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "10328": "south"
+    },
+    "timeto": {
+      "10328": 0.2
+    }
+  }
+}

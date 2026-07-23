@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19098,
+    "title": [
+      "[The Barged Inn, Nook]"
+    ],
+    "description": [
+      "Two casks and a trio of upside down buckets serve as chairs around an otherwise nondescript crate.  The walls are little more than broken oars and the remnants of shipwrecks, lashed together with vines and rope.  Weathered modwir plank flooring is covered by a thin layer of green straw."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19097": "out"
+    },
+    "timeto": {
+      "19097": 0.2
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19345,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "The heavy scent from a cluster of swamp magnolias is reminiscent of vanilla and spice.  Tiny dried berry clusters litter the ground beneath the smooth, grey, multi-lobed trunks.  Fallen, creamy white flowers, now brown and shriveled at the edges, lay among a bed of dried, scattered petals."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19267": "east",
+      "19346": "go wagon",
+      "19348": "go hole",
+      "19351": "west"
+    },
+    "timeto": {
+      "19267": 0.2,
+      "19346": 0.2,
+      "19348": 0.2,
+      "19351": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      557,
+      95,
+      595,
+      132
+    ]
+  }
+}

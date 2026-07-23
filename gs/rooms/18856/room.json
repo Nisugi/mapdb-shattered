@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 18856,
+    "title": [
+      "[The S. S. Saulty's Ship Shop]"
+    ],
+    "description": [
+      "Gruff-looking sailors greet customers as they step in.  To the northwest, rapscallions pick over weapons, armor, and shields, and, to the west, scallywags admire some trinkets.  Through a barnacle-covered arch, there seems to be some sort of bar."
+    ],
+    "paths": [
+      "Obvious exits: west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18854": "go door",
+      "18857": "go arch",
+      "18894": "northwest",
+      "18895": "west"
+    },
+    "timeto": {
+      "18854": 0.2,
+      "18857": 0.2,
+      "18894": 0.2,
+      "18895": 0.2
+    }
+  }
+}

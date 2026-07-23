@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 2968,
+    "title": [
+      "[Abbey Choir Loft]"
+    ],
+    "description": [
+      "The thick beam balustrade, hewn from a single tree, is supported by thick wooden columns carved with vines of roses.  Three shallow risers stand beneath the traceried lancet window that runs the length of the loft."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "wayto": {
+      "2967": "down"
+    },
+    "timeto": {
+      "2967": 0.2
+    }
+  }
+}

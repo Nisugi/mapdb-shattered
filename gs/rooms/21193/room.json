@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21193,
+    "title": [
+      "[Reim Settlement, Prison Cell]"
+    ],
+    "description": [
+      "A collection of book spines have been tethered together to create a noose which hangs from a candelabra high overhead.  A narrow and bleached skeleton hangs from it, a gold ring still around the figure's ring finger.  The cell is barren except for a small cot in the corner, and the cell door leading out."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21192": "go door"
+    },
+    "timeto": {
+      "21192": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      241,
+      702,
+      254,
+      716
+    ]
+  }
+}

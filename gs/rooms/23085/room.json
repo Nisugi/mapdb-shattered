@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23085,
+    "title": [
+      "[Illusory Dreams, Southwest]"
+    ],
+    "description": [
+      "Bundles of dried herbs hang from a wall next to patinated copper pots and above a soot-covered fire stove.  The musky aroma of dried rosemary and day-old baked bread lingers in the air."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23083": "northeast",
+      "23084": "east"
+    },
+    "timeto": {
+      "23083": 0.2,
+      "23084": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084343
+    ]
+  }
+}

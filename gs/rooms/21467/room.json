@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21467,
+    "title": [
+      "[Abbey, Grand Stair Landing]"
+    ],
+    "description": [
+      "The broad landing of the grand stair is oval, with its wooden floor painted dark green.  A semi-circular railing surrounds the landing and continues up the final five steps to the upper gallery."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest, down"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21397": "down",
+      "21468": "go steps",
+      "21469": "southwest",
+      "22237": "southeast"
+    },
+    "timeto": {
+      "21397": 0.2,
+      "21468": 0.2,
+      "21469": 0.2,
+      "22237": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      268,
+      531,
+      322,
+      582
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4132035
+    ]
+  }
+}

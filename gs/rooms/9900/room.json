@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 9900,
+    "title": [
+      "[Wraithenmist, Hilltop]"
+    ],
+    "description": [
+      "A dead thanot tree stands sentinel atop the hill.  Its gnarled and twisted limbs reach skyward, draped here and there with thin tendrils of silvery moss as a lady would wear a fine strand of pearls."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "9899": "northwest",
+      "9901": "southeast"
+    },
+    "timeto": {
+      "9899": 0.2,
+      "9901": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      637,
+      53,
+      645,
+      61
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13027068
+    ]
+  }
+}

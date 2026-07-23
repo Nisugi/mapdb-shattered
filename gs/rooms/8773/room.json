@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8773,
+    "title": [
+      "[Rone Academy, Yard]"
+    ],
+    "description": [
+      "The grounds outside the Academy proper are filled with small groups of students clustered around instructors.  The buzz of animated discussion drifts through the air at all hours of the day.  An imposing set of marble steps rises up to the Academy entrance, polished smooth by the constant footsteps of journeymen and visitors."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Rone Academy",
+    "wayto": {
+      "8772": "go walkway",
+      "14621": "go steps"
+    },
+    "timeto": {
+      "8772": 0.2,
+      "14621": 0.2
+    },
+    "image": "wl-rone_academy-1619899949.png",
+    "image_coords": [
+      785,
+      375,
+      810,
+      399
+    ],
+    "tags": [
+      "meta:mapcategory:CHE",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Rone Academy - Wehnimer's Landing",
+      "meta:mapshortname:Rone Academy"
+    ],
+    "uid": [
+      217002
+    ]
+  }
+}

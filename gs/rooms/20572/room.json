@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20572,
+    "title": [
+      "[Bloodriven Village, Exterior]"
+    ],
+    "description": [
+      "A tall black iron gate stands as a lone entry beyond an uneven cobblestone wall that marks the border of the town, with a darkened bronze plaque set into the uneven mortar.  Sharpened tree trunks jut out of the top of the wall, providing some defense along an otherwise underwhelming line of protection.  Visible beyond the gate are rows of tall buildings with a mix of stone and metallic roofing, while the road itself is made up of uneven cobblestones."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20538": "south",
+      "20573": "go gate"
+    },
+    "timeto": {
+      "20538": 0.2,
+      "20573": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      691,
+      893,
+      721,
+      922
+    ],
+    "uid": [
+      8214504
+    ]
+  }
+}

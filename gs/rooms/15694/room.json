@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 15694,
+    "title": [
+      "[Silvermule, Private Library]"
+    ],
+    "description": [
+      "This low-ceilinged chamber is furnished with several small reading tables and a few elaborate, latched bookcases that contain a variety of fine and ancient tomes.  A dark-robed, bespectacled halfling studies at a lectern, his suspicious gaze glancing about the room as he guards his literary treasures."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the town of Icemule Trace",
+    "wayto": {
+      "3430": "go tapestry",
+      "17964": ";e if UserVars.rogue_password.nil? or UserVars.rogue_password.empty?; echo 'No Rogue Guild password has been set.'; echo 'example:  ;set change rogue_password kick, slap, turn, scratch, kick, slap'; exit; end; fput 'lean door'; UserVars.rogue_password.split(/, */).each { |verb| fput \"#{verb} door\" }; fput 'go door'"
+    },
+    "timeto": {
+      "3430": 0.2,
+      "17964": ";e if Char.prof == 'Rogue'; 1.6; else; nil; end"
+    },
+    "image": "imt-rogue_guild-1305438533.png",
+    "image_coords": [
+      499,
+      399,
+      528,
+      424
+    ],
+    "tags": [
+      "meta:mapcategory:Guilds",
+      "meta:mapcategory:Icemule Trace",
+      "meta:mapname:Icemule Trace - Rogue Guild",
+      "meta:mapshortname:Rogue Guild (Icemule)",
+      "restricted:17964:prof:Rogue",
+      "rogue guild"
+    ],
+    "uid": [
+      260001
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22961,
+    "title": [
+      "[Gleyminn Anni River, Dock]"
+    ],
+    "description": [
+      "Shapes emerge from the unraveling mists as a dim light begins to creep through the overhanging trees, their branches weighted with thick, heavy moss.  In the distance, a crumbling mausoleum comes into view behind a tall, wrought iron fence.  A rocky path leads away from a wooden dock at the water's edge."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "wayto": {
+      "22962": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "22998": "go dock"
+    },
+    "timeto": {
+      "22962": 4.2,
+      "22998": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      868,
+      684,
+      889,
+      707
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083392
+    ]
+  }
+}

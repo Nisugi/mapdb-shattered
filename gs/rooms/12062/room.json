@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 12062,
+    "title": [
+      "[Old Ta'Faendryl, North]"
+    ],
+    "description": [
+      "Trampled grass creates a crisscross pattern of narrow trails across the lush meadow.  Here and there can be seen a bare spot of disturbed ground, small mounds of dirt piled next to narrow holes dug deep into the rich moist soil."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south, west, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12057": "northwest",
+      "12058": "north",
+      "12061": "west",
+      "12063": "east",
+      "12064": "southeast",
+      "12065": "south"
+    },
+    "timeto": {
+      "12057": 0.2,
+      "12058": 0.2,
+      "12061": 0.2,
+      "12063": 0.2,
+      "12064": 0.2,
+      "12065": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      592,
+      253,
+      602,
+      263
+    ],
+    "tags": [
+      "crimson dragonstalk",
+      "handful of huckleberries",
+      "handful of raspberries",
+      "large sunflower",
+      "nettle leaf",
+      "small flower",
+      "small rose",
+      "some barley grass",
+      "some sovyn clove",
+      "some wild sage",
+      "sprig of jasmine",
+      "stalk of monkeyflower",
+      "tarweed plant",
+      "wild chokecherry"
+    ],
+    "uid": [
+      17004099
+    ]
+  }
+}

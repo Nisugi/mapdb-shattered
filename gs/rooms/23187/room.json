@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 23187,
+    "title": [
+      "[Airmen's Rest, Gathering]"
+    ],
+    "description": [
+      "Several leather-covered chairs are placed around a thick, woven reed carpet that is centered in front of a large grey stone fireplace.  Rich, spicy aromas from cooking food drift about the tavern, mixing with the scent of fresh ale.  Dark walls of lacquered wood glisten as the light from several black iron chandeliers illuminate the tavern.  A row of padded stools are lined up in front of a polished driftwood and glaes counter.  A narrow wooden staircase in the back leads up to an open hallway above."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Elven Nations Port",
+    "wayto": {
+      "23188": "north",
+      "23189": "go ladder",
+      "23190": "go staircase",
+      "23193": "out"
+    },
+    "timeto": {
+      "23188": 0.2,
+      "23189": 0.2,
+      "23190": 0.2,
+      "23193": 0.2
+    },
+    "tags": [
+      "barkeep",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      7136051
+    ]
+  }
+}

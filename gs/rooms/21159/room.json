@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21159,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "Wooden lattices are framed overhead to offer a small amount of shelter from the elements.  The barbican curves outward into a circular shape here, a lone wooden table with two straight-backed chairs arranged nearby.  Atop the table is the remains of a game,  the playing cards and jet-pipped ivory dice stacked alongside a half empty bottle of liquor."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21158": "west",
+      "21160": "south"
+    },
+    "timeto": {
+      "21158": 0.2,
+      "21160": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      505,
+      605,
+      520,
+      618
+    ]
+  }
+}

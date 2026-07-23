@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 8528,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "You stand at the entrance to a deep forest which rises out of the plain to the west and south.  The quiet of the meadow gives way to the ruckus of the forest here.  Birds, beasts and insects are all vying for attention as they raise their voices in an attempt to be heard."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8524": "southwest",
+      "8529": "northeast"
+    },
+    "timeto": {
+      "8524": 0.2,
+      "8529": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1034,
+      732,
+      1044,
+      742
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16029
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 23870,
+    "title": [
+      "[Moonsedge, Ash and Dirge]"
+    ],
+    "description": [
+      "A retaining wall along the intersection holds back the earthen beds of several overgrown mountain ash trees that loom over the road.  The trees' branches are denuded of leaves but heavy with snow and clusters of berries, each as rich a red as a droplet of freshly spilled blood.  Graven into the retaining wall is a bas-relief of robed figures leading a procession.  The sign of a nearby inn creaks in the breeze."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23848": "west",
+      "23869": "south",
+      "23871": "go inn",
+      "23875": "east"
+    },
+    "timeto": {
+      "23848": 0.2,
+      "23869": 0.2,
+      "23871": 0.2,
+      "23875": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      441,
+      162,
+      464,
+      187
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577008
+    ]
+  }
+}

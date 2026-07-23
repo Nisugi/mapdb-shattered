@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19836,
+    "title": [
+      "[Sorcerer Guild, Meeting Cavern]"
+    ],
+    "description": [
+      "Sharp stalactites hang menacingly from above in this enormous basalt cavern, and twisted nooks and recesses in the walls form mysterious dark passages.  Large pipes extend from floor to ceiling in four areas of the cavern.  A raised white marble dais occupies the north wall beneath a huge banner, and torches burn brightly along the smoother portions of the surrounding walls.  Covered by white polar bear fur, the floor supports rows of benches in tiers rising from the dais to the back of the cavern."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the town of Icemule Trace",
+    "wayto": {
+      "19835": "go east staircase",
+      "19837": "go west staircase",
+      "23405": ";e loop { wait_until { Spell[704].affordable? }; result = cast(704, 'banner'); break unless result =~ /Spell Hindrance/ } "
+    },
+    "timeto": {
+      "19835": 0.2,
+      "19837": 0.2,
+      "23405": 5.0
+    },
+    "image": "imt-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      642,
+      605,
+      680,
+      642
+    ],
+    "uid": [
+      660004
+    ]
+  }
+}

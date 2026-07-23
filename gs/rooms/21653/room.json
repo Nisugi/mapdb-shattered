@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21653,
+    "title": [
+      "[Cliffwalk, Hairpin Turn]"
+    ],
+    "description": [
+      "Deep furrows in the loose gravel underfoot tell the tale of travelers who nearly missed the sharp turnaround.  Just beyond the edge, atop craggy outcroppings below, scattered backpacks and clothing lay among broken shards of shelfae scales and a few sun-bleached bones.  Half-sized pines struggle to maintain a grip in the loose soil of the crevices nearby."
+    ],
+    "paths": [
+      "Obvious paths: northwest, up"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21623": "up",
+      "21655": "northwest"
+    },
+    "timeto": {
+      "21623": 0.2,
+      "21655": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      534,
+      446,
+      548,
+      456
+    ],
+    "uid": [
+      7129003
+    ]
+  }
+}

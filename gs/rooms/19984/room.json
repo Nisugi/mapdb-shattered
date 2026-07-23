@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19984,
+    "title": [
+      "[Monsoon Jungle, Hillside Path]"
+    ],
+    "description": [
+      "Above the planks of a swollen and broken fence, a swarm of black flies hover in the air.  A small cleared space develops into a muddy path leading upward, its track washed with pebbled gravel and littered with large green leaves.  The fence itself stretches on towards the south."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "17578": "go fence",
+      "19985": "up"
+    },
+    "timeto": {
+      "17578": 0.2,
+      "19985": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      821,
+      501,
+      840,
+      519
+    ],
+    "tags": [
+      "meta:mapcategory:Isle of the Four Winds",
+      "meta:mapcategory:Premium",
+      "meta:mapname:Isle of the Four Winds - Wilds",
+      "meta:mapshortname:Wilds"
+    ]
+  }
+}

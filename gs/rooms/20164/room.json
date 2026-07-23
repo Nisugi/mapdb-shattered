@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20164,
+    "title": [
+      "[Shimmering Mists, Muddy Bank]"
+    ],
+    "description": [
+      "The river rages to the north of this small semicircular clearing, frothy water occasionally splashing against the muddy bank.  The shore is littered with various pieces of flotsam that have been rendered into unrecognizable lumps of wood.  A thick wall of tall trees stands imposingly to the south, seemingly barring any further passage into the dense jungle, save for two narrow muddy paths.  A blanket of mist and steam rising from the river obscures the tree canopy, giving the world an ethereal appearance."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20141": "go fallen tree",
+      "20178": "south",
+      "20181": "southeast"
+    },
+    "timeto": {
+      "20141": 0.2,
+      "20178": 0.2,
+      "20181": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1922,
+      1661,
+      1941,
+      1679
+    ]
+  }
+}

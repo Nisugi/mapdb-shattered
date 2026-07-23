@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 23282,
+    "title": [
+      "[Sorcerer's Isle, Scrub]"
+    ],
+    "description": [
+      "A gentle slope, barely noticeable, leads down to a swale ridged with a bower of small bushes and scrubby plants fighting to survive near the water's edge.  Some of the roots are exposed and blackened from past floods and the retreating waterline, providing a stark contrast for thick green foliage.  Chaparral broom and coastal sage add their spicy fragrance to the dank odor of the river."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, down"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "23281": "southwest",
+      "23283": "northeast",
+      "23286": "down"
+    },
+    "timeto": {
+      "23281": 0.2,
+      "23283": 0.2,
+      "23286": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1078,
+      86,
+      1106,
+      113
+    ],
+    "tags": [
+      "broken twig",
+      "cactus flower",
+      "golden hook mushroom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "pepperthorn root",
+      "pothinir grass",
+      "small wild rose",
+      "spotted heart mushroom",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "wild chokecherry",
+      "yellow primrose"
+    ],
+    "uid": [
+      14202017
+    ]
+  }
+}

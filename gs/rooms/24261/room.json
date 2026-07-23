@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24261,
+    "title": [
+      "[Crystalline Depths, Monolith]"
+    ],
+    "description": [
+      "Rounded tiers of stone that resemble natural deposits of sediment rise from the floor of the cavern toward a pellucid obelisk of gemstone.  Pentagonal at its wide base, its faces warp into a lopsided spiral as they twist together near its spindly peak.  Though dwarfed by the multifaceted crystal at the center of the alien plaza, the monolith casts a long, sharp shadow in the flickering radiance bathing the surroundings."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24260": "northwest",
+      "24262": "southwest"
+    },
+    "timeto": {
+      "24260": 0.2,
+      "24262": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      503,
+      428,
+      534,
+      453
+    ],
+    "uid": [
+      13041308
+    ]
+  }
+}

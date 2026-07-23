@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22059,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "A flat plane of stone breaches out of the earthen wall to the north.  Its surface is unusually smooth, as if painstakingly worked by huge hands.  Archaic limnings on its surface stretch many times the height of a man, depicting a glowing woman of gold standing amidst a swarm of black ravens.  The artwork is marred by smears of drying red fluid that appear sourced from a blood-filled sinkhole dominating the cavern floor."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22056": "southwest",
+      "22060": "west"
+    },
+    "timeto": {
+      "22056": 0.2,
+      "22060": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      524,
+      316,
+      540,
+      332
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503464
+    ]
+  }
+}

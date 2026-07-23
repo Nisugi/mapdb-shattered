@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 7963,
+    "title": [
+      "[Burrows, Corridor]"
+    ],
+    "description": [
+      "The corridor is freshly dug.  Dirt sifts down onto your head, increasing the feeling of claustrophobia.  Strangely, there are large holes in the ceiling, as if something was ripped out from the ground above.  Fresh air moves through the tunnel, stirring up the dust and making you sneeze."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "7962": "northeast",
+      "7964": "west"
+    },
+    "timeto": {
+      "7962": 0.2,
+      "7964": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      709,
+      539,
+      719,
+      549
+    ],
+    "tags": [
+      "cave moss",
+      "creature:greater burrow orc",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2148039
+    ]
+  }
+}

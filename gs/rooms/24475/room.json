@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24475,
+    "title": [
+      "[Titan's Deluge, East Bank]"
+    ],
+    "description": [
+      "Stretching over the water from the fall's west bank, a massive stone bridge seamlessly connects to a narrow strip of craggy rocks that broadens into a wider patch of land further down the lake shore.  Almost entirely unnoticeable, a series of crude steps carved into the mountain's face has been cleverly hidden behind a rough outcropping of stone near where the water spills over the edge and plummets below."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24474": "go steps",
+      "24476": "go bridge",
+      "24478": "northeast"
+    },
+    "timeto": {
+      "24474": 0.2,
+      "24476": 0.2,
+      "24478": 0.2
+    },
+    "uid": [
+      13150402
+    ]
+  }
+}

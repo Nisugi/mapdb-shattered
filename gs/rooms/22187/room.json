@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 22187,
+    "title": [
+      "[Widow's Beach, Sandbar]"
+    ],
+    "description": [
+      "The sandbar branches off in multiple directions, each path twisting and changing with the tide, the water no longer able to reach the centermost point of the sand.  Positioned in the center is a large ivory white boulder, its surface partially reflecting light."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, southwest, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22186": "southwest",
+      "22188": "northwest",
+      "22189": "south",
+      "22191": "northeast"
+    },
+    "timeto": {
+      "22186": 0.2,
+      "22188": 0.2,
+      "22189": 0.2,
+      "22191": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      243,
+      583,
+      272,
+      610
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138006
+    ]
+  }
+}

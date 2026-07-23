@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8411,
+    "title": [
+      "[Thanatoph Bowels, West Lobe]"
+    ],
+    "description": [
+      "Luminescent veins of calcite glow eerily in the subdued light of flickering torches, striping the walls with their fiery essence.  Rubble along the passage creates obstacles for the less than surefooted traversing the area."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8404": "northwest",
+      "8412": "southeast"
+    },
+    "timeto": {
+      "8404": 0.2,
+      "8412": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1205,
+      590,
+      1215,
+      600
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293053
+    ]
+  }
+}

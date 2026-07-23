@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 8666,
+    "title": [
+      "[Town Well]"
+    ],
+    "description": [
+      "The rough flagstone court winds around the old stone well, shaded by the overhanging branches of the nearby oak.  Tufts of grass sprout between the stones, fed by the moisture from below."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "7562": "southwest",
+      "8667": "northwest"
+    },
+    "timeto": {
+      "7562": 0.2,
+      "8667": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      334,
+      421,
+      343,
+      430
+    ],
+    "tags": [
+      "cinnamon bark",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      7351
+    ]
+  }
+}

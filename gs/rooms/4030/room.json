@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4030,
+    "title": [
+      "[Ta'Illistim Keep, Hallway]"
+    ],
+    "description": [
+      "Golden monir panelling lines this relatively featureless hallway.  Dark green marble clads the floor, lined in the center with a narrow strip of amber-hued carpeting.  Amber lamps, mounted to the monir panelling, march onward down the hallway."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "wayto": {
+      "4029": "north"
+    },
+    "timeto": {
+      "4029": 0.2
+    }
+  }
+}

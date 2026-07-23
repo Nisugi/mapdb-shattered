@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20422,
+    "title": [
+      "[Caligos Isle, Western Slope]"
+    ],
+    "description": [
+      "Perched roughly fifty feet above the water's surface and twenty feet out from the main path, this slender outcropping provides access to one of the few sections of the surrounding sea that is not hampered by hazardous rocks.  With no security barriers to prevent a fall, the precarious perch offers no protection from high winds or walking mishaps and is not for the faint of heart.",
+      "As steep as it is dark, this rocky slope is difficult to traverse without sending loose debris skittering off into the darkness.   The occasional distant *plop* is the only way to tell which steep side leads down to the black sea below.  Waves battering themselves against the rocky coastline drown out the rest of the area's prevalent nocturnal noises."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20382": "south",
+      "20416": "north",
+      "20423": "go tent",
+      "20424": "go outcropping"
+    },
+    "timeto": {
+      "20382": 0.2,
+      "20416": 0.2,
+      "20423": 0.2,
+      "20424": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      121,
+      383,
+      131,
+      396
+    ]
+  }
+}

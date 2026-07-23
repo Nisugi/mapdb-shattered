@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 12585,
+    "title": [
+      "[Teras Isle, Grasslands]"
+    ],
+    "description": [
+      "Shallow rolling hills and lush, tall meadows occupy this wide stretch of land.  The wind blows quietly, causing the tall grass to wave about you, dipping and swaying as in a carefully choreographed dance.  The dancers crowd down the hills toward the sea.",
+      "Shallow rolling hills and lush, tall meadows occupy this wide stretch of land.  The wind blows quietly, causing the tall grass to wave about you, dipping and swaying as in a carefully choreographed dance.  The dancers crowd down the hills toward the sea, turning from green to yellow to grey as they pass away, as if wiping off grease paint at the end of a long night."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2056": "west",
+      "12586": "east"
+    },
+    "timeto": {
+      "2056": 0.2,
+      "12586": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      624,
+      377,
+      634,
+      387
+    ],
+    "tags": [
+      "genkew mushroom",
+      "small daisy",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some wiregrass",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3009027
+    ]
+  }
+}

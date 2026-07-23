@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19528,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Enormous banyan roots rise out of the sucking ground, their wide arches creating tunnels through the swamp.  Several of the arching monstrosities are draped with heavy layers of half-rotted kudzu, which are tangled into knots around bird carcasses, rodent tails, and vacant bird's nests.  A blanket of heavy shadows spreads across the area from the massive trees and block all but a thin skein of ambient sunlight from reaching the dark soil."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, west, northwest"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19529": "northwest"
+    },
+    "timeto": {
+      "19529": 0.2
+    }
+  }
+}

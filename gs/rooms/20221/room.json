@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20221,
+    "title": [
+      "[Ta'Illistim, Erissian Var]"
+    ],
+    "description": [
+      "The var passes between two large buildings, the Ta'Illistim Theatre to the south and the Library Aies to the northwest.  To either side of the grand structures are a number of small but comfortable domiciles that seem to be home to a community of scholars and artists, if the piles of books and the random bits of unfinished sculpture on the doorsteps are any kind of indication.  A small shop, converted from an older home, fits right in on the street."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "17": "west",
+      "19": "northeast"
+    },
+    "timeto": {
+      "17": 0.2,
+      "19": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      852,
+      546,
+      874,
+      570
+    ],
+    "uid": [
+      13100075
+    ]
+  }
+}

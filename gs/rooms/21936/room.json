@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 21936,
+    "title": [
+      "[Hinterwilds, Issenflow Banks]"
+    ],
+    "description": [
+      "Trapped in the thin skin of ice clinging to the river's edge, a small wooden boat has been abandoned by its occupants.  Without sunlight to silver the wood, it is difficult to tell how long the boat has been locked in place, but a carpet of snowfall now resides within."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21932": "go river",
+      "21935": "west",
+      "21962": "southeast",
+      "21963": "northeast"
+    },
+    "timeto": {
+      "21932": 0.2,
+      "21935": 0.2,
+      "21962": 0.2,
+      "21963": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      807,
+      1147,
+      823,
+      1163
+    ],
+    "tags": [
+      "arctic moss",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503106
+    ]
+  }
+}

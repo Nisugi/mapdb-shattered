@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 17827,
+    "title": [
+      "[Workshop]"
+    ],
+    "description": [
+      "The interior of this sizeable workshop is tidy and organized, mostly due to the pair of guild apprentices cleaning up the place.  A row of cluttered toolbenches awaits those wishing to get a bit of work done."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "17826": "go door",
+      "17828": "north"
+    },
+    "timeto": {
+      "17826": 0.2,
+      "17828": 0.2
+    },
+    "image": "en-vaalor-rogue-guild.png",
+    "image_coords": [
+      1120,
+      529,
+      1159,
+      567
+    ],
+    "tags": [
+      "rogue guild workshop"
+    ],
+    "uid": [
+      267150
+    ]
+  }
+}

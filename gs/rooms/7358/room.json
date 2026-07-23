@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 7358,
+    "title": [
+      "[Shadow Plain, Black Hills]"
+    ],
+    "description": [
+      "From atop one of the tallest hill in the area, you can see the remnants of a building far to the west.  The wind howls mournfully as it blows across the rise."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7357": "northwest",
+      "7359": "southwest"
+    },
+    "timeto": {
+      "7357": 0.2,
+      "7359": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1412,
+      1021,
+      1420,
+      1029
+    ],
+    "tags": [
+      "bloodthorn stem",
+      "creature:night mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2160014
+    ]
+  }
+}

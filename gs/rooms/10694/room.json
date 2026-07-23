@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 10694,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "A breach in the outer wall opens up onto a small trail that heads towards a thick stand of trees.  Rubble is strewn throughout the area, most of it inside the walls, now a hazard to those walking through the area.  A rusted iron chain spans the breach in the wall, its purpose not readily apparent.",
+      "A breach in the outer wall opens up onto a small trail that heads towards a thick stand of trees.  Rubble is strewn throughout the area, most of it inside the walls.  A rusted iron chain spans the breach in the wall, its purpose not readily apparent."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "5851": "go breach",
+      "10695": "west",
+      "10715": "east"
+    },
+    "timeto": {
+      "5851": 0.2,
+      "10695": 0.2,
+      "10715": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      479,
+      328,
+      488,
+      338
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some motherwort",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011014
+    ]
+  }
+}

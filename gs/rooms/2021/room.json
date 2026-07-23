@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 2021,
+    "title": [
+      "[Greymist Wood]"
+    ],
+    "description": [
+      "Several thin saplings quiver in the shadows, thrilling to some breeze too faint for any but their papery leaves, and their whisper creeps between the roots of their ancestors.  There are no words to this mysterious language, only hope and promise.  From the north, the sound of running water echoes in reply.",
+      "Several thin saplings quiver in the murky green light, thrilling to some breeze too faint for any but their papery leaves, and their whisper creeps between the roots of their ancestors.  There are no words to this mysterious language, only hope and promise.  From the north, the sound of running water echoes in reply."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Greymist Woods",
+    "wayto": {
+      "2004": "south",
+      "2005": "east",
+      "2006": "west",
+      "2008": "north"
+    },
+    "timeto": {
+      "2004": 0.2,
+      "2005": 0.2,
+      "2006": 0.2,
+      "2008": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      285,
+      287,
+      295,
+      297
+    ],
+    "tags": [
+      "blue passionflower",
+      "luckbloom blossom",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some pothinir grass",
+      "some talneo root",
+      "some tree bark",
+      "some woth flower",
+      "stick",
+      "white passionflower",
+      "wild gooseberry",
+      "yellow heliconia"
+    ],
+    "uid": [
+      3021002
+    ]
+  }
+}

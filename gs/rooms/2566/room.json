@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 2566,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "The howling wind drives snow and ice into your face and clothing.  You can barely see three feet in front of you, and are forced to blink rapidly to clear your eyelashes of frost.  You can see vague shapes that look like hills about you, but it is hard to make anything out for certain.  The hill to the southwest might provide a bit of cover from the gale."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, southwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2565": "northeast",
+      "2567": "southwest",
+      "3617": "south"
+    },
+    "timeto": {
+      "2565": 0.2,
+      "2567": 0.2,
+      "3617": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      839,
+      511,
+      849,
+      521
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153002
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 16200,
+    "title": [
+      "[Beacon Hall, Kitchen]"
+    ],
+    "description": [
+      "A small army of halfling chefs bustles about this large kitchen, oblivious to anything not concerning cookery.  Clinging to the highest rung of a ladder, one of the small cooks hangs precariously over the open door of a huge brick oven.  A white-aproned chef diligently kneads a large mound of dough on a rectangular butcher block counter standing in the center of the ceramic tile floor.  The tiny cooks proudly hand over their delicious fare to the elven pages steadily arriving from the dining hall."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "16187": "south",
+      "16198": "north",
+      "16201": "go door"
+    },
+    "timeto": {
+      "16187": 0.2,
+      "16198": 0.2,
+      "16201": 0.2
+    }
+  }
+}

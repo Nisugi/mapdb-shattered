@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23321,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "The Mistydeep seems particularly dark and deep at this point, its clear, cold waters flowing quickly by a few large boulders.  The shadowy forms of a few large fish making their way upstream are outlined against the sand below."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, northwest, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23308": "swim up",
+      "23319": "swim northwest",
+      "23320": "swim north",
+      "23322": "swim southeast"
+    },
+    "timeto": {
+      "23308": 0.2,
+      "23319": 0.2,
+      "23320": 0.2,
+      "23322": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1242,
+      1131,
+      1261,
+      1148
+    ],
+    "uid": [
+      14117121
+    ]
+  }
+}

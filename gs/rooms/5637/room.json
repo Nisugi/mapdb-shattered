@@ -1,0 +1,66 @@
+{
+  "room": {
+    "id": 5637,
+    "title": [
+      "[Vornavian Coast, Foggy Valley]"
+    ],
+    "description": [
+      "Rocks about the size of pumpkins litter the path here, which appears to have once been a stream bed.  The rocks, unseen beneath the fog, make walking painful and treacherous.  The swirling fog pours downward into a large hole in the ground."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5636": "northeast",
+      "5638": "south",
+      "5644": ";e empty_hands\nmove 'climb hole'\nwaitrt?\nfill_hands"
+    },
+    "timeto": {
+      "5636": 0.2,
+      "5638": 0.2,
+      "5644": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      849,
+      634,
+      859,
+      644
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4214320
+    ]
+  }
+}

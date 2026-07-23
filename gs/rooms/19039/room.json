@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19039,
+    "title": [
+      "[Cavernhold, Deep Canyon Room]"
+    ],
+    "description": [
+      "The thundering roar of crashing water pounds through the blackness of a deep canyon that cuts through this room.  Spanning the chasm and the unseen river below is a narrow natural bridge of grey and red rock."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19038": "northeast",
+      "19040": "go bridge"
+    },
+    "timeto": {
+      "19038": 0.2,
+      "19040": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      449,
+      1187,
+      462,
+      1198
+    ]
+  }
+}

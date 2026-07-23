@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 10460,
+    "title": [
+      "[Guardian Keep, Grassy Sward]"
+    ],
+    "description": [
+      "Only a few dried patches of grass mar this bustling area.  Tents of various shapes and sizes have been scattered around the area, allowing enough room for carts of supplies and the occasional buyer to get to his or her destination.",
+      "Only a few dried patches of grass mar this bustling moonlit area.  Tents of various shapes and sizes have been scattered around the area, allowing enough room for carts of supplies and the occasional buyer to get to his or her destination."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "10457": "east",
+      "10461": "north",
+      "10462": "south",
+      "10463": "west",
+      "13562": "go simple shop",
+      "13563": "go cabana",
+      "13564": "go pavilion",
+      "17300": "go tent"
+    },
+    "timeto": {
+      "10457": 0.2,
+      "10461": 0.2,
+      "10462": 0.2,
+      "10463": 0.2,
+      "13562": 0.2,
+      "13563": 0.2,
+      "13564": 0.2,
+      "17300": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "nightbloom blossom",
+      "small daisy",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sprig of larkspur",
+      "sunburst blossom"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 5974,
+    "title": [
+      "[Rambling Meadows, Gate]"
+    ],
+    "description": [
+      "A large wooden gate, its iron hinges broken and rusted so that it hangs at an uneven tilt, stands across the remaining roadway."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest"
+    ],
+    "wayto": {
+      "5972": "northwest",
+      "5975": "go gate"
+    },
+    "timeto": {
+      "5972": 0.2,
+      "5975": 0.2
+    }
+  }
+}

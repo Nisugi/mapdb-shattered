@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 17307,
+    "title": [
+      "[Vilhra's Outfitting]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A plain wooden table sits in one corner while a worn rug rests on the wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "wayto": {
+      "10448": "out",
+      "17311": "west",
+      "17312": "east"
+    },
+    "timeto": {
+      "10448": 0.2,
+      "17311": 0.2,
+      "17312": 0.2
+    }
+  }
+}

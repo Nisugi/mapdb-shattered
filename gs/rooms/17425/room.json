@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 17425,
+    "title": [
+      "[Redwing Spire, Anteroom]"
+    ],
+    "description": [
+      "Glistening stained crystal windows ring the room, casting small pools of crimson-tinged moonlight amidst larger, brighter ones unsullied by intruding hues.  Walls of alabaster are polished to a white-golden shine, their surfaces nigh as smooth as the slabs of mirror-finished marble that comprise the floor.  Beneath a tall red-lacquered arch, the sinuous rise of a long stairway begins, sprouting as if something organic from the curved walls as it rises."
+    ],
+    "paths": [
+      "Obvious exits: up, out"
+    ],
+    "location": "the town of Solhaven",
+    "wayto": {
+      "17424": "out",
+      "17426": "up",
+      "24032": ";e move('go doorframe');UserVars.mapdb_talondown_origin = 17425;"
+    },
+    "timeto": {
+      "17424": 0.2,
+      "17426": 0.2,
+      "24032": 0.4
+    },
+    "uid": [
+      4749821
+    ]
+  }
+}

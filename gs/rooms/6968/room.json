@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 6968,
+    "title": [
+      "[Gorge, South Rim]"
+    ],
+    "description": [
+      "A recent collapse on the other side of the gorge from here brings your attention to the severe undercutting of the edge.  Spotting the dented breastplate hanging from a jutting rock far below makes you shy away from the edge, in dismay.  The path you travel continues both southwest and northeast, along the edge of the gorge."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6967": "northeast",
+      "6969": "southwest"
+    },
+    "timeto": {
+      "6967": 0.2,
+      "6969": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      213,
+      406,
+      223,
+      416
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:centaur",
+      "creature:roater",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some pennyroyal stem",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      43050
+    ]
+  }
+}

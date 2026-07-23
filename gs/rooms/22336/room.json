@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22336,
+    "title": [
+      "[Caravan Trail]"
+    ],
+    "description": [
+      "Cold emanates from the looming eastern cliffs, the pale grey granite marbled with sparkling spirals of frosty rhimar.  Glacial ice is wedged in the sparse cracks fracturing the craggy rock face.  Their tapered tips drip slowly, pooling into a shallow puddle over the lightly trodden path.  Ringed by plushly folded goat hides, a fire blazes in a circular clearing surrounded by mountain brome, offering a contrasting respite from the persistent chill."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22241": "southwest",
+      "22337": "go tent",
+      "22338": "go pavilion",
+      "22362": "north"
+    },
+    "timeto": {
+      "22241": 0.2,
+      "22337": 0.2,
+      "22338": 0.2,
+      "22362": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1021,
+      525,
+      1068,
+      568
+    ],
+    "uid": [
+      8208753
+    ]
+  }
+}

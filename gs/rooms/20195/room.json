@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20195,
+    "title": [
+      "[Alhan'aht River, Rooted Bank]"
+    ],
+    "description": [
+      "Firewheel trees and jambu spread their limbs, their foliage covered in colorful flora, their roots firmly planted near the edge of the river that tumbles by.  In one direction, moonlit sandstone cliffs rise up above the forest, their light color contrasting sharply with the darker shades of the night jungle.  To the other side, only ferns and trees are visible as they block out a full view of the sky."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "20194": "push e",
+      "20196": "push sw"
+    },
+    "timeto": {
+      "20194": 5,
+      "20196": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      780,
+      1381,
+      798,
+      1399
+    ]
+  }
+}

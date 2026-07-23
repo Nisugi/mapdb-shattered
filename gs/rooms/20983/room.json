@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20983,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Small tables and chairs are scattered about a quaint portico area that shelters beneath the rampart wall.  Lamps are set on each of the tables, wicks carefully trimmed and water baths surrounding them to prevent accidental fire.  A long counter resting near the wall is stocked with rolls of parchment, ink sticks and other sundries, indicating that this area is frequently used by the studious.",
+      "Small tables and chairs are scattered about a quaint portico area that shelters in the shade of the rampart wall.  Several scholars sit around the tables arguing in a friendly manner, while some sit by themselves with papers spread before them.  A long counter resting near the wall is stocked with rolls of parchment, ink sticks and other sundries, indicating that this area is frequently used by the studious."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20982": "southeast",
+      "20984": "northwest",
+      "24330": "southeast"
+    },
+    "timeto": {
+      "20982": 0.2,
+      "20984": 0.2,
+      "24330": 0.2
+    },
+    "uid": [
+      14116018
+    ]
+  }
+}

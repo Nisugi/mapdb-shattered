@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22772,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Holding court amid carefully arranged moss-covered stones, an enormous twisted beech grows along the western curve of the road.  Ropy roots disturb the cobblestones, creating a textured pathway that can be treacherous if not carefully trod upon.  As the road transitions to the smoother footing to the north, it inclines slightly to become part of an arching bridge."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22764": "northeast",
+      "22771": "southwest"
+    },
+    "timeto": {
+      "22764": 0.2,
+      "22771": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      481,
+      193,
+      505,
+      216
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083025
+    ]
+  }
+}

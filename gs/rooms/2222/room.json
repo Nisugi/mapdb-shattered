@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 2222,
+    "title": [
+      "[Depths of V'Tull, Lower Eye]"
+    ],
+    "description": [
+      "Thickening volcanic debris litters the ground here.  Translucent shards of natural glass jut out from the rubble.  The walls and topside are flecked with spiny horn-like projections of hardened basalt."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2221": "south",
+      "2223": "northeast"
+    },
+    "timeto": {
+      "2221": 0.2,
+      "2223": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      314,
+      814,
+      322,
+      822
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom"
+    ],
+    "uid": [
+      3061032
+    ]
+  }
+}

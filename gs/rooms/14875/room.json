@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14875,
+    "title": [
+      "[Arboretum, Memory Boulder]"
+    ],
+    "description": [
+      "Statuesque deciduous trees of several varieties are scattered to either side of the wide dirt path, while lush green grass carpets the ground in between the leafy giants, creating an inviting park-like setting.  The silvery glow of moonlight filters through branches overhead, illuminating a small granite boulder with a green marble plaque set into it.",
+      "Statuesque deciduous trees of several varieties are scattered to either side of the wide dirt path, while lush green grass carpets the ground in between the leafy giants, creating an inviting park-like setting.  The golden glow of sunlight filters through branches overhead, illuminating a small granite boulder with a green marble plaque set into it."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14874": "northwest",
+      "14878": "northeast",
+      "14884": "south"
+    },
+    "timeto": {
+      "14874": 0.2,
+      "14878": 0.2,
+      "14884": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      699,
+      520,
+      724,
+      544
+    ],
+    "uid": [
+      101083
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 4769,
+    "title": [
+      "[Outpost, Grassy Clearing]"
+    ],
+    "description": [
+      "A cluster of misshapen figures stands in the clearing, their ragged clothing hanging loosely from their thin twisted limbs.  Motionless, their torsos bent at odd angles, the trio of slowly decaying scarecrows seem far less menacing than sad as they endure their limitless vigil over the grassy field."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4764": "northeast",
+      "4771": "east",
+      "4775": "southeast"
+    },
+    "timeto": {
+      "4764": 0.2,
+      "4771": 0.2,
+      "4775": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      807,
+      1395,
+      817,
+      1405
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13031052
+    ]
+  }
+}

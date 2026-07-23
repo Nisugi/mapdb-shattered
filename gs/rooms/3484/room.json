@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 3484,
+    "title": [
+      "[Ta'Vaalor, Amaranth Wey]"
+    ],
+    "description": [
+      "The wey branches off in several directions, the crowd thinning somewhat as they pursue their various courses.  Thickly-trunked haon bushes line the edges of the limestone cobbles, preventing passersby from wandering too far into the yards of the neatly-kept stonework cottages set back from the wey.",
+      "The wey branches off in several directions, the sparse population hurrying along as they pursue their various courses.  Thickly-trunked haon bushes line the edges of the limestone cobbles, preventing passersby from wandering too far into the yards of the neatly-kept stonework cottages set back from the wey.",
+      "The wey branches off in several directions, each of them tracked with filth and scorch marks.  Workers wander in and out, clearing away the charred remains of several small cottages.",
+      "The wey branches off in several directions, the sparse crowd splitting as they pursue their various courses.  Haon bushes line the edges of the limestone cobbles, their neatly trimmed branches forming a tight phalanx to keep passersby on the road.  A large limestone building stands off to the side, with a constant flow of travelers heading in and out.  Two city guardsman stand next to a mithril gate, eyeing everyone suspiciously.",
+      "The wey branches off in several directions, the bustling crowd splitting as they pursue their various courses.  Haon bushes line the edges of the limestone cobbles, their neatly trimmed branches forming a tight phalanx to keep passersby on the road.  A large limestone building stands off to the side, with a constant flow of travelers heading in and out.  Two city guardsman stand next to a mithril gate, eyeing everyone suspiciously."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "location": "the city of Ta'Vaalor",
+    "wayto": {
+      "3483": "west",
+      "3485": "northeast",
+      "3494": "east",
+      "10302": "go building"
+    },
+    "timeto": {
+      "3483": 0.2,
+      "3485": 0.2,
+      "3494": 0.2,
+      "10302": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      776,
+      255,
+      811,
+      291
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14100005
+    ]
+  }
+}

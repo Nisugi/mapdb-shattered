@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22033,
+    "title": [
+      "[Angargreft, Spirit Walk]"
+    ],
+    "description": [
+      "As the high-walled corridor curves toward the northwest, the statues give way to painted effigies along the walls.  Flaking and faded with time, the pigments mimic the colors of the aurora, unearthly greens and dazzling blues picking out scenes of death and battle.  A smear of brighter, newer red bisects the ancient paintings, marring their flow."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22025": "east",
+      "22034": "northwest"
+    },
+    "timeto": {
+      "22025": 0.2,
+      "22034": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      779,
+      550,
+      794,
+      564
+    ],
+    "uid": [
+      7503423
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22875,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "Towering stacks of crates near the rear door of a porch-fronted wooden cabin are more or less neatly arranged, as are a small collection of empty fruit barrels that sit off to one side.  The scent of apples, both fresh and fermenting, is heavy in the air, lending a not entirely unpleasant scent to the area.  Off to the southeast, the land begins to slope gently downward and is marked by a well-trod footpath."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22871": "northwest",
+      "22872": "northeast",
+      "22879": "southeast"
+    },
+    "timeto": {
+      "22871": 0.2,
+      "22872": 0.2,
+      "22879": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      523,
+      189,
+      546,
+      210
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083168
+    ]
+  }
+}

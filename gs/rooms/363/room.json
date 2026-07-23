@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 363,
+    "title": [
+      "[East Row, Monir Road]"
+    ],
+    "description": [
+      "A massive monir tree makes a roundabout of the roadway, slicing the avenue of perfectly placed paving stones in two.  Small clumps of grass grow about the hulking tree trunk, but just like everything else on this road, the grass is neatly trimmed."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "361": "east",
+      "362": "west"
+    },
+    "timeto": {
+      "361": 0.2,
+      "362": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1398,
+      145,
+      1408,
+      155
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731018
+    ]
+  }
+}

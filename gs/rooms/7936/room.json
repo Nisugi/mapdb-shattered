@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7936,
+    "title": [
+      "[Melgorehn's Valley, Waterfall]"
+    ],
+    "description": [
+      "The river tumbles over a small slope of rocks, creating a miniature waterfall.  Continuing off to the southeast, it leaves the grasslands for the forest.  Water spiders play on the surface of the river, occasionally disappearing to a hungry fish below."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "7935": "southwest"
+    },
+    "timeto": {
+      "7935": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1005,
+      255,
+      1015,
+      265
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue water lily",
+      "creature:lesser burrow orc",
+      "murdroot",
+      "some aloeas stem",
+      "stalk of cattail",
+      "water chestnut",
+      "wavepetal blossom",
+      "white water lily",
+      "wild gooseberry",
+      "yellow water lily"
+    ],
+    "uid": [
+      2148012
+    ]
+  }
+}

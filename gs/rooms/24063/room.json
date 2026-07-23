@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24063,
+    "title": [
+      "[Garden of the Spirit, Shelter]"
+    ],
+    "description": [
+      "Fashioned of haon, an arched tunnel trellis creates a connective corridor between the northern and southern ends of the garden.  Cobalt blue tiles surrounded by a thick, golden moss fill the pathway, while tiny statues fashioned of marble hold brightly glowing orbs aloft in their intricately carved hands.  Bands of amethyst, indigo, and niveous wisteria blossoms dangle between the slats like floral icicles that release their gentle, sweet fragrance in the air."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24062": "south",
+      "24064": "north",
+      "24067": "west"
+    },
+    "timeto": {
+      "24062": 0.2,
+      "24064": 0.2,
+      "24067": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      837,
+      579,
+      865,
+      605
+    ],
+    "uid": [
+      7110211
+    ]
+  }
+}

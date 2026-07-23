@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6119,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "Poised on the very edge of a canyon wall, you look upon the brink of a seemingly bottomless pit, your feet threatening to slip out from beneath you and plunge you into the dark depths below.  The distance across the chasm is not too great, and you ponder the wisdom of trying to cross it."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6110": "climb wall",
+      "6120": ";e move 'jump chasm'; waitrt?"
+    },
+    "timeto": {
+      "6110": 0.2,
+      "6120": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1577,
+      26,
+      1613,
+      62
+    ],
+    "tags": [
+      "cuctucae berry",
+      "golden aster",
+      "marallis berry",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Wehntoph",
+      "meta:mapshortname:Wehntoph",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "wild pink geranium"
+    ]
+  }
+}

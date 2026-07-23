@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21896,
+    "title": [
+      "[Cobbling Warehouse, Corridor]"
+    ],
+    "description": [
+      "Blue stucco walls are interrupted by wide windows along the northern stretch of the corridor.  Devoid of glass, the windows provide a constant flow of air through the area."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21893": "southwest",
+      "21897": "northeast"
+    },
+    "timeto": {
+      "21893": 0.2,
+      "21897": 0.2
+    },
+    "uid": [
+      4058003
+    ]
+  }
+}

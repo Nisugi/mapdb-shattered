@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 212,
+    "title": [
+      "[Ta'Illistim, Greyar Wey]"
+    ],
+    "description": [
+      "Several small but elegant manor homes are set far back from the cobblestoned street and surrounded by lush landscaping.  Slender maoral trees line each side of the wey, lending their leafy canopies as a shade to passersby.",
+      "Several small but elegant manor homes are set far back from the cobblestoned street and surrounded by lush landscaping.  Slender maoral trees line each side of the wey, the night breeze setting their leafy canopies rustling gently."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "172": "north",
+      "211": "southeast"
+    },
+    "timeto": {
+      "172": 0.2,
+      "211": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      528,
+      618,
+      550,
+      638
+    ],
+    "uid": [
+      13100092
+    ]
+  }
+}

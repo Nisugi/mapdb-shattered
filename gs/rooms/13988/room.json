@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 13988,
+    "title": [
+      "[Castle Varunar, Outer Ward]"
+    ],
+    "description": [
+      "A large killing field opens up before you.  The castle builders must have had defense on their minds when they created this area between the inner and outer castle walls.  Tattered bits of armor and scores of broken arrows litter the large dirt yard."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "13987": "south",
+      "13989": "west",
+      "13998": "east"
+    },
+    "timeto": {
+      "13987": 0.2,
+      "13989": 0.2,
+      "13998": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      657,
+      392,
+      667,
+      402
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:roa'ter",
+      "creature:rotting corpse",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750006
+    ]
+  }
+}

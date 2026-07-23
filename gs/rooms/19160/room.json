@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19160,
+    "title": [
+      "[Feywrot Mire, Duckweed Haven]"
+    ],
+    "description": [
+      "Slime-ridden plant life, duckweed, and fallen trees cover the water here, creating navigational barriers in almost every direction.  The result is brackish, standing water laced with a repugnant odor that smells like a cross between sulphur and a well-used animal's burrow.  Glistening in thin, feeble shafts of moonlight, the water appears to be as thick as grease, its waxy texture leaving a gooey residue on the nearby shore."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19154": "east",
+      "19161": "west"
+    },
+    "timeto": {
+      "19154": 0.2,
+      "19161": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      559,
+      744,
+      596,
+      778
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24481,
+    "title": [
+      "[Titan's Crown, Tempest Shore]"
+    ],
+    "description": [
+      "The only plants that seem to be able to live in this hostile environment are moss and lichen.  Some sharp stones blanketed with a layer of dark green are treacherously slick underfoot and beckon you to trip and fall."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24480": "south",
+      "24482": "northeast"
+    },
+    "timeto": {
+      "24480": 0.2,
+      "24482": 0.2
+    },
+    "uid": [
+      13150406
+    ]
+  }
+}

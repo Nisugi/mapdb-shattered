@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 1795,
+    "title": [
+      "[Wraithenmist, Ghost Town]"
+    ],
+    "description": [
+      "The remains of a dock jut over the lake to the north, most of the boards long since gone.  Bits of broken pottery dot the landscape, some lying flat and others protruding from the sodden ground at odd angles."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1794": "east",
+      "1796": "south",
+      "1798": "north"
+    },
+    "timeto": {
+      "1794": 0.2,
+      "1796": 0.2,
+      "1798": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      385,
+      106,
+      393,
+      114
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13027049
+    ]
+  }
+}

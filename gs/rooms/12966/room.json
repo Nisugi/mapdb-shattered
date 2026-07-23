@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12966,
+    "title": [
+      "[Base of Tower Hill]"
+    ],
+    "description": [
+      "A tumble of rough granite boulders forms a craggy cliff along the north face of the hill.  Deep shadows fill the crevices between boulders and outcroppings.  A worn track follows the curve of the hill to the southwest, spiraling steeply upward.  High above, the top of a round stone tower can just be glimpsed at the crest of the hill."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "wayto": {
+      "12950": "north",
+      "12965": "southwest"
+    },
+    "timeto": {
+      "12950": 0.2,
+      "12965": 0.2
+    }
+  }
+}

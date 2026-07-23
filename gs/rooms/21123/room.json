@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21123,
+    "title": [
+      "[Reim Settlement, Gypsy Camp]"
+    ],
+    "description": [
+      "The ashes blowing away from the smoldering cooking fire collect along the blood-soaked stones encircling the center of the camp, covering the rocks in layers of dark soot.  Plates and cups sit untouched against heavily notched logs, the food rotted away or dragged off into the unknown.  Several instruments sit ruined amongst the cutlery, crushed beneath both hoof and foot."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21121": "north",
+      "21124": "west",
+      "21125": "south",
+      "21126": "east"
+    },
+    "timeto": {
+      "21121": 0.2,
+      "21124": 0.2,
+      "21125": 0.2,
+      "21126": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      374,
+      1000,
+      387,
+      1013
+    ]
+  }
+}

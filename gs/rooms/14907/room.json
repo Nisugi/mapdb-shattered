@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14907,
+    "title": [
+      "[Hidden Canyon, Switchback]"
+    ],
+    "description": [
+      "Breaks in the surrounding forest canopy offer glimpses of solid dark expanses above and below, with only the occasional soft moonbeam to guide a steady foot along the twisting path.",
+      "Breaks in the surrounding forest canopy offer glimpses of the canyon floor below and the sky above, lightening the dark cover created by the trees that guard this twisting path."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14906": "up",
+      "14908": "down"
+    },
+    "timeto": {
+      "14906": 0.2,
+      "14908": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1155,
+      389,
+      1179,
+      411
+    ],
+    "uid": [
+      101104
+    ]
+  }
+}

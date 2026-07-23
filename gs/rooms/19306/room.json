@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 19306,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Small pathways, not much wider than a bootprint, wind their brown and muddy scars through the stubbled grasses.  A low screened-in gazebo is surrounded by patches of varicolored bromeliads.  Tucked beneath the boughs of a sprawling runner oak, the structure provides respite from the buzzing of nighttime insects.  A deeper and more trodden set of bootmarks head south toward an enormous ancient banyan."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19184": "go banyan",
+      "19267": "north",
+      "19301": "east",
+      "19307": "go gazebo",
+      "19308": "go granary",
+      "19309": "west"
+    },
+    "timeto": {
+      "19184": 0.2,
+      "19267": 0.2,
+      "19301": 0.2,
+      "19307": 0.2,
+      "19308": 0.2,
+      "19309": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      631,
+      168,
+      667,
+      203
+    ]
+  }
+}

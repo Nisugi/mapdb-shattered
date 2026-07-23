@@ -1,0 +1,84 @@
+{
+  "room": {
+    "id": 23402,
+    "title": [
+      "[Derelict Vineyard, Casks]"
+    ],
+    "description": [
+      "All through this area, the remains of dozens upon dozens of wine casks litter the ground.  Through the brush to either side of the trail, evidence of more casks can be seen, themselves badly splintered and broken.  A great many footprints can be seen in the soft earth, but the sheer number of them makes it impossible to glean any details."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Forgotten Vineyard",
+    "wayto": {
+      "23401": "south",
+      "23403": "northeast"
+    },
+    "timeto": {
+      "23401": 0.2,
+      "23403": 0.2
+    },
+    "image": "vo-forgotten_vineyard-1653511567.png",
+    "image_coords": [
+      201,
+      400,
+      251,
+      452
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4225035
+    ]
+  }
+}

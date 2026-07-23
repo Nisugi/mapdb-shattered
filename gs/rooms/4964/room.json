@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 4964,
+    "title": [
+      "[Seethe Naedal, Observatory]"
+    ],
+    "description": [
+      "The trail turns here, widening to show a magnificent structure.  A tall round building looms above you, seemingly carved from the very rocks of the mountain peak itself.  The building is smooth and there are no visible seams to mar the fine craftsmanship.  On top of the large building is a curious slitted dome."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Seethe Naedal",
+    "wayto": {
+      "4963": "south",
+      "4965": "go door"
+    },
+    "timeto": {
+      "4963": 0.2,
+      "4965": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1313,
+      469,
+      1323,
+      479
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13025018
+    ]
+  }
+}

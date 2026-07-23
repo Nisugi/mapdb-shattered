@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23578,
+    "title": [
+      "[Endeltime Estates, The Crossing]"
+    ],
+    "description": [
+      "Twin rows of skeletal trees line each side of the crossroads, their gnarled branches perched with dozens of crows, each one gazing down at the sigil-covered ground.  The faint cry high above reveals a duo of vultures, the predators circling lower with each flap of their wings above a circle of empty buildings."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "23573": "north",
+      "23577": "west",
+      "23579": "east",
+      "23583": "south"
+    },
+    "timeto": {
+      "23573": 0.2,
+      "23577": 0.2,
+      "23579": 0.2,
+      "23583": 0.2
+    },
+    "uid": [
+      8086007
+    ]
+  }
+}

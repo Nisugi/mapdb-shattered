@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 4008,
+    "title": [
+      "[Griffin's Keen, Inner Trail]"
+    ],
+    "description": [
+      "Slick with ice and almost vertical, the trail leading up the south face of this peak is all too direct.  The craggy rock face, though covered in white ice, provides adequate, if chilly, handholds."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "wayto": {
+      "4002": "up",
+      "4007": "down"
+    },
+    "timeto": {
+      "4002": 0.2,
+      "4007": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      771,
+      249,
+      781,
+      259
+    ]
+  }
+}

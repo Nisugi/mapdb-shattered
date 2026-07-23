@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20871,
+    "title": [
+      "[North Shore, Sandspit]"
+    ],
+    "description": [
+      "At Lands End, a long narrow strip of sand curves out providing a natural breakwater for the bay.  Merchant ships pass by in either direction on their way to offload and barter precious cargoes.  Their sails whip in the constant wind blowing in from sea."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20863": "west",
+      "20864": "southwest",
+      "20870": "south"
+    },
+    "timeto": {
+      "20863": 0.2,
+      "20864": 0.2,
+      "20870": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      627,
+      661,
+      645,
+      679
+    ],
+    "uid": [
+      700308
+    ]
+  }
+}

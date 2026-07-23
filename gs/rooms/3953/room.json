@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 3953,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "The trickle of sludge begins to move a bit faster, as the slope steepens.  The small pipes in the walls grow fewer, but no less filthy.  You can feel a touch of moving air, perhaps a bit fresher than that which you've grown used to breathing."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "3937": ";e move 'south' while checkpaths('south') and (checkpaths.length <= 2); move 'north' while checkpaths('north') and (checkpaths.length != 8)"
+    },
+    "timeto": {
+      "3937": 1.6
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      585,
+      250,
+      595,
+      259
+    ],
+    "tags": [
+      "peer north =~ /^Obvious exits: south$/"
+    ]
+  }
+}

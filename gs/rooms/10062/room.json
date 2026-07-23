@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 10062,
+    "title": [
+      "[North Barrow, Tunnels]"
+    ],
+    "description": [
+      "The walls of the tunnel are marked with deep mars and scratches, as if someone had once tried to extend the passage in a hurried and disorganized manner.  Narrow crevices break the hard-packed soil of the floor, emitting wisps of the same unnaturally glowing mist that drifts over the moors above.  Bones of various types lie scattered across the floor, in a random fashion which suggests that they were not buried here but died here."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "10061": "northeast"
+    },
+    "timeto": {
+      "10061": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1203,
+      194,
+      1213,
+      204
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13036514
+    ]
+  }
+}

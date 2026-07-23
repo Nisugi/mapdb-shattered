@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22243,
+    "title": [
+      "[The Lists, Unicorn Entry]"
+    ],
+    "description": [
+      "The road from the southeast widens and is scattered with straw, the soft ground trampled with countless hooves and boots.  Squires laden with lances stand ready at an opening in a pennant-festooned, wooden barrier separating the viewing stands from the competition.  Hanging from a badly painted sign, a mangled silver spur glints in the moonlight."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22241": "southeast",
+      "22244": "go stands",
+      "22245": "go opening",
+      "22246": "northwest"
+    },
+    "timeto": {
+      "22241": 0.2,
+      "22244": 0.2,
+      "22245": 0.2,
+      "22246": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      877,
+      526,
+      919,
+      568
+    ],
+    "uid": [
+      8208735
+    ]
+  }
+}

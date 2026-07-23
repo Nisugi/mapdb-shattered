@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 13237,
+    "title": [
+      "[A Twist of Roses, Antechamber]"
+    ],
+    "description": [
+      "White marble floors and walls veined with pale pinks create an immaculate antechamber of stark simplicity, and three jewel-inset arches provide the only break in the walls.  Centered with precision, an ebon marble rose caught in full bloom is inlaid into the floor, its thorny green marble stem pointing towards the exit."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "14": "go door",
+      "18678": "go amethyst-set arch",
+      "20223": "go sapphire-set arch",
+      "21036": "go emerald-set arch"
+    },
+    "timeto": {
+      "14": 0.2,
+      "18678": 0.2,
+      "20223": 0.2,
+      "21036": 0.2
+    },
+    "uid": [
+      13115101
+    ]
+  }
+}

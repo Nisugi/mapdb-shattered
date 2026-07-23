@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8889,
+    "title": [
+      "[Wehnimer's, Middle Dock]"
+    ],
+    "description": [
+      "Laboring dockworkers and strolling seamen mingle here on the weathered planks of the dock, between the hulls of large seafaring merchantmen.  The groan of ships pulling at hawsers, the clatter of feet upon gangplanks, and the swearing of the dockworkers mix with the cries of seabirds and the cadence of waves against the pilings."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "247": "west",
+      "18768": "go gangplank",
+      "19115": "go riverboat"
+    },
+    "timeto": {
+      "247": 0.2,
+      "18768": 0.2,
+      "19115": ";e if $go2_albatross; 0.2; else; nil; end"
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1133,
+      446,
+      1169,
+      482
+    ],
+    "tags": [
+      "cinnamon bark",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      7112
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 7386,
+    "title": [
+      "[Shadow Plain]"
+    ],
+    "description": [
+      "A narrow ravine leads off to the southeast, providing a brief windbreak."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7381": "northeast",
+      "7387": "southeast"
+    },
+    "timeto": {
+      "7381": 0.2,
+      "7387": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1199,
+      1074,
+      1209,
+      1084
+    ],
+    "tags": [
+      "creature:night mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2160034
+    ]
+  }
+}

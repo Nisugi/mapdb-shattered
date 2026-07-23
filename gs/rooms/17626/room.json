@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 17626,
+    "title": [
+      "[Silken Mist, Map Room]"
+    ],
+    "description": [
+      "A huge map of the ocean has been pinned to one wall, and while most of it makes sense, there is a considerable amount of undecipherable numbers and symbols scribbled upon it as well."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "wayto": {
+      "17625": "north"
+    },
+    "timeto": {
+      "17625": 0.2
+    }
+  }
+}

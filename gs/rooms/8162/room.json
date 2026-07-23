@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 8162,
+    "title": [
+      "[Hummingbird Pond, Bridgeover]"
+    ],
+    "description": [
+      "The avenue halts at the foot of a bridge, which lifts over the road in an exaggerated arch.  The span is painted in a rainbow of color, each curl and turn of wood calling for its own unique pigment.  Blossoms and vines are carved into the wooden handrails, rivaling the authentic lace of vines clinging to the bridge in detail and beauty.  The cottages below add color to the scene with the flowers blooming on their sod roofs."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8161": "southwest",
+      "16296": "go bridge"
+    },
+    "timeto": {
+      "8161": 0.2,
+      "16296": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1037,
+      584,
+      1055,
+      602
+    ],
+    "tags": [
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701314
+    ]
+  }
+}

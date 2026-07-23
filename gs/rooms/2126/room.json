@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2126,
+    "title": [
+      "[Lava Flows, Molten Stream]"
+    ],
+    "description": [
+      "A constant stream of lava, shades of infernal red and orange glowing beneath a shifting crust of black, flows downslope from the south.  Cutting through this area, where sheer basalt formations try to hide beneath cinders and ash, the stream of lava blocks any further progress to the west."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2125": "east"
+    },
+    "timeto": {
+      "2125": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1104,
+      625,
+      1114,
+      635
+    ],
+    "tags": [
+      "blue poppy",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050010
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 6022,
+    "title": [
+      "[Yander's Farm, Chaff Dump]"
+    ],
+    "description": [
+      "A huge mound of wheat chaff towers over the weeds that surround it like a huge golden altar before a crowd of worshipping green acolytes.",
+      "A huge mound of wheat chaff towers over the weeds that surround it like a huge golden altar before a crowd of worshipping green acolytes.  Thick, tall and prickly, the weeds attempt to prevent approach to the mound.  Mice skitter through the weeds, searching for any remaining wheat, however slight.  The mound's purity is contaminated by the remains of moldy feed corn, wheat stalks, barley plants and decomposing turnip greens."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Yander's Farm",
+    "wayto": {
+      "6090": "go weeds",
+      "10489": "west"
+    },
+    "timeto": {
+      "6090": 0.2,
+      "10489": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      725,
+      400,
+      735,
+      410
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14005012
+    ]
+  }
+}

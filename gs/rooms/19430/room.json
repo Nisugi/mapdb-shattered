@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19430,
+    "title": [
+      "[Rods Springs N' Blades - Blunt]"
+    ],
+    "description": [
+      "A variety of crates are stacked to the side of the room, taking up the majority of the space to walk.  Several display racks are pushed to the side, displaying a variety of weapons."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19428": "southwest",
+      "19429": "southeast"
+    },
+    "timeto": {
+      "19428": 0.2,
+      "19429": 0.2
+    }
+  }
+}

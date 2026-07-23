@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20235,
+    "title": [
+      "[New Look, Nasal Sculpting]"
+    ],
+    "description": [
+      "This small corner has been festively decorated with sketches of noses, illustrating a wide variety of shapes and sizes.  The cheeriness is broken, however, by the display of instruments used to achieve these many effects.  A chest full of neatly-rolled bandages and a basket of brown eggs sit at the ready."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20230": "southwest",
+      "20231": "west"
+    },
+    "timeto": {
+      "20230": 0.2,
+      "20231": 0.2
+    },
+    "uid": [
+      9006431
+    ]
+  }
+}

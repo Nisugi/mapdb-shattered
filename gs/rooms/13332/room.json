@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 13332,
+    "title": [
+      "[Highpark, Terraced Garden]"
+    ],
+    "description": [
+      "A terraced garden stretches away from the lane, its central nave covered with gravel and bordered on each side by a perfectly groomed lawn.  At the far point of the promenade is a circular garden guarded by the slender figure of a marble nymph.  The alluring fragrance of lilies growing at her feet reaches out to the lane.",
+      "A terraced garden stretches away from the lane, its central nave covered with gravel and bordered on each side by a perfectly groomed lawn.  At the far point of the promenade is a circular garden guarded by the moonlit figure of a marble nymph.  The alluring fragrance of lilies growing at her feet reaches out to the lane."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13331": "west",
+      "13333": "northeast"
+    },
+    "timeto": {
+      "13331": 0.2,
+      "13333": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1467,
+      388,
+      1483,
+      403
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "some sovyn clove",
+      "stargazer lily"
+    ],
+    "uid": [
+      710110
+    ]
+  }
+}

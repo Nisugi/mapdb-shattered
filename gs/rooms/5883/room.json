@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 5883,
+    "title": [
+      "[Stone Turret, Ground Floor]"
+    ],
+    "description": [
+      "The cool, stony darkness of this circular room is pierced by a shaft of sunlight coming through the open doorway.  A thick carpet softens the footsteps of the well-heeled gentry who stop to chat with the staff seated at a long table before ascending a twisting stone staircase.",
+      "A dozen tiny lamps, flickering in the draft coming through the open doorway, light this stone-walled, circular room.  A thick carpet softens the footsteps of the well-heeled gentry who stop to chat with the staff seated at a long table before ascending a twisting stone staircase."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Victory Road",
+    "wayto": {
+      "10477": "out",
+      "13779": "go staircase"
+    },
+    "timeto": {
+      "10477": 0.2,
+      "13779": 0.2
+    },
+    "tags": [
+      "chronomage"
+    ],
+    "uid": [
+      14004100
+    ]
+  }
+}

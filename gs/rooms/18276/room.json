@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18276,
+    "title": [
+      "[Saewehna Jungle, River]"
+    ],
+    "description": [
+      "Continuing its journey through the congested trees and vegetation of the jungle, the natural stream of the moonlit river cuts through the rich soil with ease.  Giant water lilies float passively within the current, and the muted amethyst blooms of water hyacinths rest within the shadowed protection of the ribbed water lettuce leaves.  The chorus of crickets calling to each other escapes from large stands of bamboo that cluster along the banks on either side in thick clumps of grassy reeds."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "wayto": {
+      "18275": "southeast",
+      "18277": "southwest",
+      "18339": "north"
+    },
+    "timeto": {
+      "18275": 0.2,
+      "18277": 0.2,
+      "18339": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      723,
+      172,
+      747,
+      196
+    ]
+  }
+}

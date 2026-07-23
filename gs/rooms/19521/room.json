@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19521,
+    "title": [
+      "[Haunted Pass, Under the Willow]"
+    ],
+    "description": [
+      "A thin path of packed soil offers some support while traveling under the tree.  The dirt walls surrounding the undergrowth are quite moist, and the ground below is difficult to traverse due to the swampy mud.  A series of tangled roots look as though they can be climbed to lead back outside the weeping willow tree."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19513": "east",
+      "19522": "climb roots"
+    },
+    "timeto": {
+      "19513": 0.2,
+      "19522": 0.2
+    }
+  }
+}

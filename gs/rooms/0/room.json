@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 0,
+    "title": [
+      "[Moonglae Inn, Atrium]"
+    ],
+    "description": [
+      "A skylight two stories above allows the moons' glow to flood this room, giving it the feel of an outdoor cafe.  Set into the grey marble pillars surrounding the atrium are metal planters filled with a variety of flowers, plants, and hanging vines.  A burbling fountain in the center of the room makes the illusion complete.",
+      "A skylight two stories above allows natural light to flood this room, giving it the feel of an outdoor cafe.  Set into the grey marble pillars surrounding the atrium are metal planters filled with a variety of flowers, plants, and hanging vines.  A burbling fountain in the center of the room makes the illusion complete.  Overhead, a row of black granite pillars surrounds the upper cloister, with a gallery of stained glass windows hanging between them."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the Moonglae Inn",
+    "wayto": {
+      "5": ";e move \"south\"; move \"go arch\"",
+      "1628": "west",
+      "1629": "northwest",
+      "1630": "northeast",
+      "1631": "southeast",
+      "1632": "southwest",
+      "13353": "east",
+      "15652": "south",
+      "15653": "north"
+    },
+    "timeto": {
+      "5": 0.2,
+      "1628": 0.2,
+      "1629": 0.2,
+      "1630": 0.2,
+      "1631": 0.2,
+      "1632": 0.2,
+      "13353": 0.2,
+      "15652": 0.2,
+      "15653": 0.2
+    },
+    "uid": [
+      13107012
+    ]
+  }
+}

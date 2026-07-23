@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 3338,
+    "title": [
+      "[Magical Burrow, Shaman Road]"
+    ],
+    "description": [
+      "An imposing iron fence dissuades the overly inquisitive from climbing into an overgrown garden.  A series of sharpened spikes crowns the fence, further fending off those that would trespass.  Behind an immense tangle of vines, a small workshed struggles to remain standing."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3337": "east",
+      "3339": "southwest"
+    },
+    "timeto": {
+      "3337": 0.2,
+      "3339": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      162,
+      429,
+      182,
+      449
+    ],
+    "uid": [
+      705159
+    ]
+  }
+}

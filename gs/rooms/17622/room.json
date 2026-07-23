@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 17622,
+    "title": [
+      "[Silken Mist, Deck]"
+    ],
+    "description": [
+      "Thick braided cords that have been threaded through loops of brass are holding the lifeboat secure but also serve as a very elegant decoration atop the schooner's railing.  Giant knots hold the rope in place, but could be untied in a moments notice in case of an emergency."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, down"
+    ],
+    "wayto": {
+      "17609": "south",
+      "17621": "northeast",
+      "17623": "down"
+    },
+    "timeto": {
+      "17609": 0.2,
+      "17621": 0.2,
+      "17623": 0.2
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24651,
+    "title": [
+      "[Mitch's Dumpster]"
+    ],
+    "description": [
+      "Beneath a closed metal lid lies a cramped, makeshift space.  Its walls, somewhere between green and black, bear large patches of peeled paint that reveal raw steel underneath.  A single, long circular table dominates the center, its surface marked by rust and grime.  Perched upon it is a filthy mirror, smeared and streaked with unidentifiable stains.  A faint echo sounds off the scuffed metal, underscoring the odd stillness in this curious dumpster hideaway."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "24650": "go lid"
+    },
+    "timeto": {
+      "24650": 0.2
+    },
+    "uid": [
+      13040104
+    ]
+  }
+}

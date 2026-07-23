@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 12544,
+    "title": [
+      "[Cleric Guild, Courtyard]"
+    ],
+    "description": [
+      "A small shrine is set between a gap in the neatly-ordered rows of tanik trees planted along the walls.  The building is somewhat squat compared to its counterpart to the west, but has obviously been well-crafted.  A square arch of solid iron connects the door of the same metal to the highly polished granite walls, and the domed roof is coated with a finish of gleaming gold.  Two statues of dwarves holding crossed axes flank the entryway into the building."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "12543": "west",
+      "14732": "go entryway",
+      "19575": "go shop"
+    },
+    "timeto": {
+      "12543": 0.2,
+      "14732": 0.2,
+      "19575": 0.2
+    },
+    "image": "ti-Cleric_Guild-1267238976.jpg",
+    "image_coords": [
+      515,
+      465,
+      549,
+      500
+    ],
+    "uid": [
+      672017
+    ]
+  }
+}

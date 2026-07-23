@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23740,
+    "title": [
+      "[Arena of the Abyss, Pestilence]"
+    ],
+    "description": [
+      "Arranged among the travertine risers, spectators are seated, a scattering of fleshless skeletons that sit, heads lolled back or forward or to the side, while some are missing entirely.  The tattered remains of clothing cling to their bony forms, whipped at by errant winds that for brief moments breathe some measure of life into the long-dead corpses.  They, like the arena itself, remain, persisting against the tumultuous elements that rule this place, weathering the chaos and disarray with perseverance."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest, up"
+    ],
+    "location": "the Realm of Naidem",
+    "wayto": {
+      "23737": "up",
+      "23738": "southwest",
+      "23741": "north"
+    },
+    "timeto": {
+      "23737": 0.2,
+      "23738": 0.2,
+      "23741": 0.2
+    },
+    "uid": [
+      8225008
+    ]
+  }
+}

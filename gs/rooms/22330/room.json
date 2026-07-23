@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 22330,
+    "title": [
+      "[Grand Stable, East Wing]"
+    ],
+    "description": [
+      "On the northern side of the wide cobblestone alley, an area has been reserved for feed storage.  The space is filled with barrels of various grains, canvas bags of apples and carrots, and numerous leather feed bags awaiting deployment to the stable's residents.  On the south side of the alley, two stalls reside together, their lower doors latched with blued-steel hardware."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": false,
+    "wayto": {
+      "22329": "go door",
+      "22389": "go east stall",
+      "22390": "go west stall",
+      "22391": "west"
+    },
+    "timeto": {
+      "22329": 0.2,
+      "22389": 0.2,
+      "22390": 0.2,
+      "22391": 0.2
+    },
+    "uid": [
+      8209136
+    ]
+  }
+}

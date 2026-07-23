@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2430,
+    "title": [
+      "[Clovertooth, West Colonnade]"
+    ],
+    "description": [
+      "Extending from the east, the wide hallway is framed by high columns of white granite.  A carved grey stone bench covered with blackworked cushions sits low to the floor by the door to the town bondsman's office.  An old oil painting hangs on the south wall near a riverstone-framed arch that leads into the surveyor's suite."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2429": "east",
+      "2438": "go door",
+      "23255": "go arch"
+    },
+    "timeto": {
+      "2429": 0.2,
+      "2438": 0.2,
+      "23255": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      394,
+      1370,
+      480,
+      1462
+    ],
+    "uid": [
+      4043038
+    ]
+  }
+}

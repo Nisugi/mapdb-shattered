@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 7712,
+    "title": [
+      "[Caverns, Tunnel]"
+    ],
+    "description": [
+      "The low, crudely dug tunnel to the east opens into a series of natural caves to the west, the dividing point a pale arch of solid limestone where the diggers broke through the cavern's wall.  Faint sounds of trickling water echo endlessly through the tunnels from the west and southwest, where the uneven tunnel floors slope downward."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest, west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7707": "east",
+      "7713": "southwest",
+      "7714": "west"
+    },
+    "timeto": {
+      "7707": 0.2,
+      "7713": 0.2,
+      "7714": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      354,
+      1336,
+      364,
+      1346
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:lesser shade",
+      "creature:pale crab",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2163607
+    ]
+  }
+}

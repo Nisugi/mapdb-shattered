@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20710,
+    "title": [
+      "[Underground Temple, Hall]"
+    ],
+    "description": [
+      "No more than two-feet high, a wide wooden board carved with straight lines and curved shapes encircles the room.  At each corner, a crystalline moon hangs from the ceiling and spins with abandon.  An unadorned staircase spirals downward into a chamber illuminated by a deep amber glow.  Sculpted from heavily crimson-laced slabs of ur-barath, a pulpit stands in solitude in the center of the room."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20707": "north",
+      "20711": "go staircase"
+    },
+    "timeto": {
+      "20707": 0.2,
+      "20711": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1334,
+      478,
+      1342,
+      488
+    ]
+  }
+}

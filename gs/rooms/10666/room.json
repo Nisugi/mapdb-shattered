@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 10666,
+    "title": [
+      "[Neartofar Forest, Stockade]"
+    ],
+    "description": [
+      "The view over the parapet shows the western approach to the stockade.  The stumps in the grassy field appear at regular distances, as if to mark the range from the outer wall.  A low inner wall looks out over the courtyard below, its crenelated top allowing defenders to resist an attack from within the compound."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Neartofar Forest",
+    "wayto": {
+      "10665": "down"
+    },
+    "timeto": {
+      "10665": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      794,
+      889,
+      806,
+      899
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14015212
+    ]
+  }
+}

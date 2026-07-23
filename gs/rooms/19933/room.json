@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19933,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "Narrow paneled windows provide an ample view of the courtyard's remnants and the vast desert beyond.  The chill moonlight bathes the black dunes in swathes of silver, the same light piercing through to halo the pallid columns in an eerie luminosity.  The tiled ground is chipped, resembling run-down cobblestones.",
+      "Narrow paneled windows provide an ample view of the courtyard's remnants and the vast desert beyond.  The sun's rays bathe the large dunes in a warm amber glow, the same light piercing through to halo the pallid columns in an eerie luminosity.  The tiled ground is chipped, resembling run down cobblestones."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19932": "east",
+      "19938": "north"
+    },
+    "timeto": {
+      "19932": 0.2,
+      "19938": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      562,
+      152,
+      575,
+      165
+    ]
+  }
+}

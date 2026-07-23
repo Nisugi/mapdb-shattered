@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23860,
+    "title": [
+      "[Moonsedge, Blade Court]"
+    ],
+    "description": [
+      "Empty weapon racks outside of an old stone smithy have begun to warp and splinter, the nails holding them together rusted to the point of uselessness.  Char rims the open windows, making them look like sunken sockets that stare out at the court.  Beds of briars once meant to decorate the court's landscape are overgrown, thorny heaps that stretch threateningly out onto the roadside, snatching thorns aggressively displayed."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23856": "north",
+      "23861": "go smithy",
+      "23862": "east"
+    },
+    "timeto": {
+      "23856": 0.2,
+      "23861": 0.2,
+      "23862": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      319,
+      347,
+      338,
+      362
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577021
+    ]
+  }
+}

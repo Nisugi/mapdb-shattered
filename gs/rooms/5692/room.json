@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 5692,
+    "title": [
+      "[Warehouse, Second Floor Hall]"
+    ],
+    "description": [
+      "Tight and cramped, the second floor of the warehouse is new construction.  Underfoot, unfinished wooden floors sport frequent bent nails, and whitewashed panels of unsanded pine make up the walls.  Narrow, low hallways lead off to the south and east."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5691": "go stairs"
+    },
+    "timeto": {
+      "5691": 0.2
+    }
+  }
+}

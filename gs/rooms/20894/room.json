@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 20894,
+    "title": [
+      "[Covenants Kept, White Room]"
+    ],
+    "description": [
+      "A tremendous mural dominates the bulkheads, portraying a silvery white moon at its gibbous zenith.  Two smaller moons, one dark and the other as red as flame, stand out against its pocked and riven surface.  Before the painting is spread a wide bed of white velvet, where neatly arranged wares have been laid out."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20888": "south"
+    },
+    "timeto": {
+      "20888": 0.2
+    },
+    "uid": [
+      4903457
+    ]
+  }
+}

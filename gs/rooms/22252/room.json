@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22252,
+    "title": [
+      "[The Knight Way, Lance Stall]"
+    ],
+    "description": [
+      "Cloth banners cut into uneven panels line the sides and front of the stall, their range of colorful sigils and symbols representing a mixed montage of heraldry.  Merchants pace in front of and around the stall, a constant stream of yelling about the fine quality of their wares spouting from their lips.  Well-made, traditionally styled accoutrements of a knight adorn a mannequin in the center of the stall, with spare accessories and surcoats spread across a display."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22249": "out"
+    },
+    "timeto": {
+      "22249": 0.2
+    },
+    "uid": [
+      8209171
+    ]
+  }
+}

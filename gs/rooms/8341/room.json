@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 8341,
+    "title": [
+      "[Spider Temple, Leg of Acolytes]"
+    ],
+    "description": [
+      "You are in a very narrow hallway. An ebony cell door lies to the south."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Spider Temple",
+    "wayto": {
+      "8340": "east",
+      "8342": "go door",
+      "8343": "west"
+    },
+    "timeto": {
+      "8340": 0.2,
+      "8342": 0.2,
+      "8343": 0.2
+    },
+    "image": "wl-spider_temple-1264234799.png",
+    "image_coords": [
+      434,
+      797,
+      444,
+      807
+    ],
+    "tags": [
+      "creature:arachne acoloyte",
+      "creature:arachne priest",
+      "creature:arachne priestess",
+      "creature:mammoth arachnid",
+      "no forageables"
+    ],
+    "uid": [
+      13012
+    ]
+  }
+}

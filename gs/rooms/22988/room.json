@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22988,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "The river washes up on a muddy shore beneath a pair of colossal banyan trees, their vine-draped branches creating a thick canopy overhead.  A lone firefly flits along the treeline, its rhythmic blinking illuminating the gnarled limbs and casting eerie shadows.  A deep, black moss carpets the soft ground beyond the river."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "wayto": {
+      "22989": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?",
+      "23001": "go shore"
+    },
+    "timeto": {
+      "22989": 2.2,
+      "23001": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1640,
+      761,
+      1661,
+      782
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083419
+    ]
+  }
+}

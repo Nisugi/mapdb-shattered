@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 706,
+    "title": [
+      "[Ta'Illistim, Glamesine Var]"
+    ],
+    "description": [
+      "A dozen white granite planters line a low greystone wall that runs along each side of the var.  Each home or shop owner in this neighborhood competes with the neighbors to cultivate a more exotic selection of orchids.  A gentle fragrance rises from the floral display, mingling with the heterogeneous odor of the city."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "606": "southwest",
+      "705": "northeast",
+      "13262": "go bridge"
+    },
+    "timeto": {
+      "606": 0.2,
+      "705": 0.2,
+      "13262": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1053,
+      440,
+      1078,
+      461
+    ],
+    "uid": [
+      13100053
+    ]
+  }
+}

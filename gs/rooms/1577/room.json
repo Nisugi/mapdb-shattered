@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 1577,
+    "title": [
+      "[Solhaven, Fishmarket Pier]"
+    ],
+    "description": [
+      "A folded canvas umbrella leans against the side of this small seafood stand.  A large wooden table supports several ice trays, filled with a variety of specialty seafood.",
+      "A colorful canvas umbrella provides shade for a gaily painted seafood stand.  A large wooden table supports several ice trays, filled with a variety of specialty seafood."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "1551": "east",
+      "1578": "west"
+    },
+    "timeto": {
+      "1551": 0.2,
+      "1578": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      515,
+      1333,
+      537,
+      1355
+    ],
+    "uid": [
+      4902078
+    ]
+  }
+}

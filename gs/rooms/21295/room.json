@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21295,
+    "title": [
+      "[Sigil Shop, Armory]"
+    ],
+    "description": [
+      "Fog from the north continues to permeate every available space in the room, leaving no corner unobscured.  Small and large sigils of bright colors fade in and out of view along each wall, briefly illuminating previously unseen armor stands."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20621": "north"
+    },
+    "timeto": {
+      "20621": 0.2
+    },
+    "uid": [
+      8212638
+    ]
+  }
+}

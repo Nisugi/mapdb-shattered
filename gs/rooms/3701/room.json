@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3701,
+    "title": [
+      "[Darkstone, A Dark Tunnel]"
+    ],
+    "description": [
+      "As your eyes begin to adjust to the change of light you cannot help but notice the damp clay walls of this forgotten tunnel.  Smooth swirling patterns cover its surface."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3700": "northwest",
+      "3702": "east"
+    },
+    "timeto": {
+      "3700": 0.2,
+      "3702": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      515,
+      1215,
+      525,
+      1225
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:massive troll king",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      388004
+    ]
+  }
+}

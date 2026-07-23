@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22003,
+    "title": [
+      "[Hinterwilds, Boreal Forest]"
+    ],
+    "description": [
+      "A wide rift disturbs the ground.  It is surrounded by a fringe of broken, icy earth that points angrily at the sky.  No trees grow over the area of the disturbance, leaving the area unprotected from the raging elements.  Heavy snowfall has almost filled the chasm, leaving nary a hint as to its depth or scope, but it appears easily traversible."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22002": "southeast",
+      "22004": "west"
+    },
+    "timeto": {
+      "22002": 0.2,
+      "22004": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      700,
+      880,
+      715,
+      895
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root"
+    ],
+    "uid": [
+      7503134
+    ]
+  }
+}

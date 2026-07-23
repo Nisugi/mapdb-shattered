@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21495,
+    "title": [
+      "[The Sea Hag's Roost, Tavern]"
+    ],
+    "description": [
+      "Guests dine and carouse in close company at a single long table in this airy, well-appointed tavern.  Towards the corner, a collection of smaller tables allow guests to share a drink or word with a greater measure of privacy, and a small archway leads to a busy kitchen.  Large open windows dominate the tavern's southern wall, filling the space with the sights and sounds of the nearby sea."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21494": "go doors",
+      "21496": "go archway"
+    },
+    "timeto": {
+      "21494": 0.2,
+      "21496": 0.2
+    },
+    "uid": [
+      7118319
+    ]
+  }
+}

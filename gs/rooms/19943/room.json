@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19943,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "The ground here is uneven, the patterned floor smashed in various places, each cavity appearing in the shape of a massive footprint.  The bright desert sun sheens across the domed ceiling and bathes the area in a warm bronze glow.  Weak, unnatural moaning drifts in from further down the chamber."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19934": "south",
+      "19940": "west",
+      "19945": "east"
+    },
+    "timeto": {
+      "19934": 0.2,
+      "19940": 0.2,
+      "19945": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      694,
+      118,
+      706,
+      131
+    ]
+  }
+}

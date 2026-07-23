@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19266,
+    "title": [
+      "[Feywrot Mire, Limestone Strand]"
+    ],
+    "description": [
+      "At the bottom of the slightly sloped land, a narrow path leading inland converges on to the stretch of mud-embraced shore.  Black ash trees, their trunks as thin and spindly as spider legs, congregate in the shallow water with several pond cypress, where swamp ferns claw their long fingers at anything within reach."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19263": "east",
+      "19267": "climb path",
+      "19269": "go cave",
+      "19272": "go ladder",
+      "19274": "west"
+    },
+    "timeto": {
+      "19263": 0.2,
+      "19267": 0.2,
+      "19269": 0.2,
+      "19272": 0.2,
+      "19274": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      630,
+      24,
+      669,
+      59
+    ]
+  }
+}

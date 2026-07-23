@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14121,
+    "title": [
+      "[Warehouse, Second Floor Hall]"
+    ],
+    "description": [
+      "This tight, north-south hallway is dark and dank.  Musty smells from the warehouse below waft up though obvious gaps in the floorboards.  Sawdust and discarded bent nails litter the floors."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "14116": ";e move 'south' while checkpaths('south'); move 'east' while checkpaths('east')"
+    },
+    "timeto": {
+      "14116": 0.2
+    },
+    "image": "vo-warehouse_lockers-1485119080.png",
+    "image_coords": [
+      333,
+      618,
+      433,
+      669
+    ],
+    "tags": [
+      "no-auto-map"
+    ],
+    "uid": [
+      4219361
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21091,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "Remnants of dried grass and various fauna crumble on either side of a towering gate, the once green foliage buried beneath piles of grey-tinged rubble.  Worn stone blocks form a makeshift wall to frame the entrance, the pieces chipped and caked with what appears to be dried sanguine-mixed mud.  A heavily dented greathelm leans against the right wall, a flash of yellowed bone hidden beneath the spear-pierced visor."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21090": "go gate",
+      "21092": "north"
+    },
+    "timeto": {
+      "21090": 0.2,
+      "21092": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      240,
+      1066,
+      256,
+      1078
+    ]
+  }
+}

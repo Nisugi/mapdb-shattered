@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 7278,
+    "title": [
+      "[Slither Creek, South Bank]"
+    ],
+    "description": [
+      "The woods end at a marshy creek.  Cattails line the gently sloping banks, moving with the flow of the water, although an occasional rustle and splash from the plants lead you to believe there may be something more than water there.  Given the gentle slope of the ground, it looks like you could enter the creek anywhere along the bank."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7277": "southeast",
+      "7279": "east",
+      "7283": "west",
+      "7293": "go creek"
+    },
+    "timeto": {
+      "7277": 0.2,
+      "7279": 0.2,
+      "7283": 0.2,
+      "7293": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      214,
+      251,
+      222,
+      259
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:cobra",
+      "creature:death dirge",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pearly green vine",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some ephlox moss",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2156006
+    ]
+  }
+}

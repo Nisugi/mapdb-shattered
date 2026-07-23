@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 11620,
+    "title": [
+      "[Miasmal Forest, Old Road]"
+    ],
+    "description": [
+      "A gloomy layer of fog envelops the road.  Strands of mold-blackened moss hang from the branches of the trees lining the road.  The older trees are badly scarred and show evidence of ancient magical damage.  A rusted blade is imbedded in one of the trees.",
+      "A gloomy layer of fog envelopes the road.  Strands of mold-blackened moss hang from the branches of the trees lining the road.  The older trees are badly scarred and show evidence of ancient magical damage.  A rusted blade is imbedded in one of the trees."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11619": "southwest",
+      "11621": "east",
+      "11625": "south",
+      "16124": ";e fput 'search'; move 'go trail'"
+    },
+    "timeto": {
+      "11619": 0.2,
+      "11621": 0.2,
+      "11625": 0.2,
+      "16124": 0.4
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      689,
+      613,
+      699,
+      623
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some talneo root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003006
+    ]
+  }
+}

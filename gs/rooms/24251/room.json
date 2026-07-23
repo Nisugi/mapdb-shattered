@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24251,
+    "title": [
+      "[Crystalline Depths, Bridge]"
+    ],
+    "description": [
+      "Hot, stinking spray lingers on the muggy breeze of the subterrane, shot high into the air by geysers in the uneven ground below.  The distinctive rotten egg stench of sulphur lingers, thickest over the pools of multicolored water stagnating at the geysers' bases.  Moisture has slicked the stone of the bridge and collected in its gaping pores, leaving pallid yellow crustings of dust where it has dried."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24252": "southwest",
+      "24250": "northeast"
+    },
+    "timeto": {
+      "24252": 0.2,
+      "24250": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      48,
+      380,
+      75,
+      407
+    ],
+    "uid": [
+      13041323
+    ]
+  }
+}

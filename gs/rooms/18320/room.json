@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 18320,
+    "title": [
+      "[Saewehna Lagoon]"
+    ],
+    "description": [
+      "The branches of nearby trees on the shoreline extend over the lagoon, breaking apart pallid shafts of moonlight with their leaf-laden forms.  Though the humidity of the jungle is still prominent, the coolness of the lagoon at night provides respite as the water laps back and forth gently.  The calls of nocturnal birds and the distant twinkle of fireflies flitting in and out of the jungle nearby join the moonlight glistening from the black surface of the water, creating a beautiful nighttime escape."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west, northwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18269": "swim northwest",
+      "18319": "go shoreline",
+      "18322": "swim south",
+      "18329": "swim west",
+      "18330": "swim southwest"
+    },
+    "timeto": {
+      "18269": 0.2,
+      "18319": 0.2,
+      "18322": 0.2,
+      "18329": 0.2,
+      "18330": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      988,
+      407,
+      1000,
+      419
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "room": {
+    "id": 4844,
+    "title": [
+      "[Gyldemar Green, Waterfall]"
+    ],
+    "description": [
+      "Atop the ridge is a magnificent view of the pool below and the forest to the south.  High above the spray of the falls, the air is crisp and clean.  To the west a stand of yews rises tall.  Rocks form a natural stair that appears to head down and behind the falls."
+    ],
+    "paths": [
+      "Obvious paths: northeast, down"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4842": "down",
+      "4845": "northeast",
+      "10780": "climb rocks"
+    },
+    "timeto": {
+      "4842": 0.2,
+      "4845": 0.2,
+      "10780": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      329,
+      202,
+      339,
+      212
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of sky-blue delphinuris",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13028086
+    ]
+  }
+}

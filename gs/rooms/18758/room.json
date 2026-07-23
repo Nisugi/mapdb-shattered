@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 18758,
+    "title": [
+      "[Deep Passageway]"
+    ],
+    "description": [
+      "A passage widens slightly here, exposing blocks of undressed foundation stones on one side.  Passages branch off into darkness, with no apparent pattern or direction."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west, northwest"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "5930": ";e loop { result = dothistimeout 'look behind ' + GameObj.loot.last.noun.to_s, 3, /^There is nothing behind there.|^Behind the .*? you see .*? wide crevice/; break if result =~ /wide crevice/; move checkpaths[rand(checkpaths.length)] }; move 'go wide crevice'",
+      "18755": "west",
+      "18761": "northwest",
+      "18763": "southeast"
+    },
+    "timeto": {
+      "5930": 3.0,
+      "18755": 0.2,
+      "18761": 0.2,
+      "18763": 0.2
+    }
+  }
+}

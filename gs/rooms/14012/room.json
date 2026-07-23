@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 14012,
+    "title": [
+      "[West Wing Corridor]"
+    ],
+    "description": [
+      "This corridor is quiet, and the decorations here are minimal.  A soft carpet woven with several hues of complementary springtime shades matches the sage green silk covering the walls.  An oak door stands between a pair of triple-pronged candelabrum affixed to the walls, and opposite is a pale yellow glaes door."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14008": "east"
+    },
+    "timeto": {
+      "14008": 0.2
+    },
+    "image": "silverwood_manor-1378538823.png",
+    "image_coords": [
+      131,
+      663,
+      199,
+      729
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 5517,
+    "title": [
+      "[Ruined Village]"
+    ],
+    "description": [
+      "A door of iron bars lies rusting in the narrow street, making footing a concern.  The door appears to have come from the pile of rubble on the south side of the street, presumably the constabulary.  The building is nothing more than a pile of bricks at this point."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, west"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5515": "west",
+      "5516": "north",
+      "5518": "northeast"
+    },
+    "timeto": {
+      "5515": 0.2,
+      "5516": 0.2,
+      "5518": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      834,
+      495,
+      844,
+      505
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana'al leaf",
+      "ayana'al root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2152026
+    ]
+  }
+}

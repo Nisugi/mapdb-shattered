@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22242,
+    "title": [
+      "[Cysaelotar, Ingress of Welcome]"
+    ],
+    "description": [
+      "Elevated above the bustle and noise of the Tourney Grounds, the grassy mound acts as a portal between the alpine world and that of the subalpine forests.  Bristle-headed sedge rushes north and westward towards the granite faces of nearby cliffs, while hemlock, juniper, and alder casually dot the lower elevation to the east and south amid colorful forbs and rushes.  A grass-edged narrow dirt track slithers down the hill, dodging clumps of snow and the odd boulder in its effort to reach the bottom."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": false,
+    "wayto": {
+      "22241": "go track",
+      "22339": "go pavilion",
+      "22340": "southeast",
+      "22343": "northeast"
+    },
+    "timeto": {
+      "22241": 0.2,
+      "22339": 0.2,
+      "22340": 0.2,
+      "22343": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1095,
+      600,
+      1138,
+      641
+    ],
+    "uid": [
+      8208744
+    ]
+  }
+}

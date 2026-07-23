@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12917,
+    "title": [
+      "[Velathae, South Sunset Street]"
+    ],
+    "description": [
+      "Black iron gates bar entry into some of the more respectable buildings to the south, serving as a barrier between road and lawn.  A produce stand sits between two small shops to the north, but is void of any fruits or vegetables."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "12918": "west"
+    },
+    "timeto": {
+      "12918": 0.2
+    }
+  }
+}

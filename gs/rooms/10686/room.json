@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 10686,
+    "title": [
+      "[Catacomb, Hall]"
+    ],
+    "description": [
+      "This small hall is merely the nexus leading to the adjacent rooms.  Void of all furnishings, the smallest sound is magnified and echoes hollowly through the room.  Dim candlelight from a pair of wall sconces illuminates the hall."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "10685": "south",
+      "10687": "north",
+      "10690": "west",
+      "10691": "east"
+    },
+    "timeto": {
+      "10685": 0.2,
+      "10687": 0.2,
+      "10690": 0.2,
+      "10691": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      753,
+      552,
+      764,
+      564
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14008074
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 23309,
+    "title": [
+      "[Mistydeep, Northern Strand]"
+    ],
+    "description": [
+      "While wider and slower to the north, here the Mistydeep River gathers itself to squeeze between steep, narrowing banks.  Gaining speed in its southward passage, the water surges over hundreds of rocky cascades.  Small pools eddy deceptively before overflowing into churning rapids.  Safe on the trunk of a fallen tree, a pudgy raccoon grasps some unknown morsel in its paws, dunking it daintily in the water between bites."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest, west, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23306": "swim northwest",
+      "23307": "swim north",
+      "23308": "swim west",
+      "23310": "swim southwest",
+      "23311": "swim south"
+    },
+    "timeto": {
+      "23306": 0.2,
+      "23307": 0.2,
+      "23308": 0.2,
+      "23310": 0.2,
+      "23311": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1279,
+      888,
+      1306,
+      914
+    ],
+    "uid": [
+      14117022
+    ]
+  }
+}

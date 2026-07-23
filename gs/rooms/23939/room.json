@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23939,
+    "title": [
+      "[Moonsedge Castle, Training Yard]"
+    ],
+    "description": [
+      "Stuffed opponents are driven onto stakes in the training yard.  Mildew spots the burlap figures, and the hay stuffing them has grown damp and fetid, lending them an ugly lumpiness.  A veranda extends out from the castle walls, lending cover to racks of weapons, armor, and shields, but from the deteriorating state of the arms, the effort to keep the elements at bay appears to have been in vain."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23935": "south",
+      "23940": "west"
+    },
+    "timeto": {
+      "23935": 0.2,
+      "23940": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      925,
+      765,
+      949,
+      789
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577120
+    ]
+  }
+}

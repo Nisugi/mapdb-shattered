@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 4544,
+    "title": [
+      "[Dark Tunnel]"
+    ],
+    "description": [
+      "Silvery dust blankets the walls of the tunnel, the faintest glimmer of light revealing its presence.  Hand-sized holes are evidence of mining tests in this area but only cobwebs fill them now."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "4543": "southeast",
+      "4545": "northwest"
+    },
+    "timeto": {
+      "4543": 0.2,
+      "4545": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1172,
+      513,
+      1182,
+      523
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389013
+    ]
+  }
+}

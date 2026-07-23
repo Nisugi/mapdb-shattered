@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20851,
+    "title": [
+      "[Stone Baths, Entry]"
+    ],
+    "description": [
+      "The room opens up into a large antechamber surrounded by walls of pale limestone, brightened from silver moonlight streaming in through glass windows.  A long navy blue rug stretches from a brass-trimmed door to a circular front desk where a female elven clerk smiles warmly.  The sound of clanking glasses is heard coming from a brass archway and glowing candles illuminate a broad hallway."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "226": "out",
+      "20852": "go hallway",
+      "20854": "go archway",
+      "20855": "go door"
+    },
+    "timeto": {
+      "226": 0.2,
+      "20852": 0.2,
+      "20854": 0.2,
+      "20855": 0.2
+    }
+  }
+}

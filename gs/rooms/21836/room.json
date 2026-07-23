@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21836,
+    "title": [
+      "[Kraken's Fall Room]"
+    ],
+    "description": [
+      "Painted blue walls surround this small alcove off the central nexus above.  The focal point of the space is a swirling seafoam green portal framed by an intricately carved albino kraken.  A collection of ships of all shapes and sizes have been etched between the tentacles that drape around the portal.  A tropical breeze swirls around the area, scented like oranges and coconuts."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19660": "up",
+      "21696": "go portal"
+    },
+    "timeto": {
+      "19660": 0.2,
+      "21696": 0.2
+    }
+  }
+}

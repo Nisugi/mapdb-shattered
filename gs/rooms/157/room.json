@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 157,
+    "title": [
+      "[Ta'Illistim, BriarStone Court]"
+    ],
+    "description": [
+      "Deep blue slate clads the nearby shop, a dull contrast to the brighter blue tiles that form the building's sturdy roof.  Windowboxes planted with bright red begonias bring cheer to the stately structure.  A brass plaque is mounted to the shop's front door."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "156": "north",
+      "158": "southwest",
+      "208": "northeast"
+    },
+    "timeto": {
+      "156": 0.2,
+      "158": 0.2,
+      "208": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      444,
+      459,
+      455,
+      472
+    ],
+    "tags": [
+      "node"
+    ],
+    "uid": [
+      13101015
+    ]
+  }
+}

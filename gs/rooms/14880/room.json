@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 14880,
+    "title": [
+      "[Garden, Statue]"
+    ],
+    "description": [
+      "Not as lush and colorful as the rest, this part of the garden is dominated by a larger-than-life statue of two female warriors with their arms wrapped around each other's shoulders in easy camaraderie.  A green lawn, sprinkled with small white daisies and bright yellow buttercups, surrounds the base of the statue."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14879": "northwest",
+      "14881": "north",
+      "14882": "south",
+      "14883": "northeast"
+    },
+    "timeto": {
+      "14879": 0.2,
+      "14881": 0.2,
+      "14882": 0.2,
+      "14883": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      627,
+      401,
+      652,
+      423
+    ],
+    "tags": [
+      "golden buttercup",
+      "small daisy"
+    ],
+    "uid": [
+      101092
+    ]
+  }
+}

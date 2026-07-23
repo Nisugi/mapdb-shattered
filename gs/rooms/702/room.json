@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 702,
+    "title": [
+      "[Ta'Illistim, Sylvar Wey]"
+    ],
+    "description": [
+      "The wey rounds a sharp bend, the smooth-worn cobbled stones gleaming in hues of grey and steely blue.  Neatly kept cottages, each surrounded by hydrangea bushes in pale shades of blue and rose, line the edge of the wey in tidy rows.  Here and there, a window glows yellow in the darkness.",
+      "The wey rounds a sharp bend, the smooth-worn cobbled stones gleaming in hues of grey and steely blue.  Neatly kept cottages, each surrounded by hydrangea bushes in pale shades of blue and rose, line the edge of the wey in tidy rows."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "701": "southwest",
+      "703": "northeast"
+    },
+    "timeto": {
+      "701": 0.2,
+      "703": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1221,
+      224,
+      1245,
+      248
+    ],
+    "uid": [
+      13100062
+    ]
+  }
+}

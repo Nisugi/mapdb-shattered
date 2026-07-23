@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21616,
+    "title": [
+      "[Sunfist Tower, Bunk Room]"
+    ],
+    "description": [
+      "Devoid of windows, the room is small and austere.  Hooded lanterns rest over a small writing desk in one cramped corner, while a large clothes press mounted in opposition sits partially ajar.  Bunk beds covered with lusterless grey wool blankets clutter the remainder of the space."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21612": "go stairs"
+    },
+    "timeto": {
+      "21612": 0.2
+    },
+    "uid": [
+      589012
+    ]
+  }
+}

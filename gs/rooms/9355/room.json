@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 9355,
+    "title": [
+      "[Ravine]"
+    ],
+    "description": [
+      "The ravine comes to a dead end here at a high rock wall which is pocked with holes, some openings even large enough for a giantman to walk through.  Sound seems to echo strangely in these openings, as though they are deeper than they first appear.  The stream flows from inside one of the larger ones."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "9354": "southeast",
+      "9356": "go opening"
+    },
+    "timeto": {
+      "9354": 0.2,
+      "9356": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1009,
+      168,
+      1019,
+      178
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "calamia fruit",
+      "creature:mist wraith",
+      "creature:revanant",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      630014
+    ]
+  }
+}

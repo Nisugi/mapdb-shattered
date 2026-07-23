@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19377,
+    "title": [
+      "[Hang'em High]"
+    ],
+    "description": [
+      "A three-legged stool has been placed at the base of a tall aspen tree along with a gnarled walking stick.  The aroma of peat mingles with a distinct mustiness of rotting wood.  Insects flit about, seeking suitable sustenance in this swamp, whether it be animal or adventurer."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19243": "west",
+      "19376": "south",
+      "19378": "north"
+    },
+    "timeto": {
+      "19243": 0.2,
+      "19376": 0.2,
+      "19378": 0.2
+    }
+  }
+}

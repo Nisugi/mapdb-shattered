@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22393,
+    "title": [
+      "[East Wing, West Stall]"
+    ],
+    "description": [
+      "Multiple horseshoes decorate the sycamore walls of the stall, their ends pointed towards the ceiling.  A small trough houses chilled water for the occupants to sip on, while an empty bucket lays on its side in the nearby hay."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": false,
+    "wayto": {
+      "22391": "out"
+    },
+    "timeto": {
+      "22391": 0.2
+    },
+    "uid": [
+      8209226
+    ]
+  }
+}

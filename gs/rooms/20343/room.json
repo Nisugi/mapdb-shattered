@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20343,
+    "title": [
+      "[Caligos Isle, High Plateau]"
+    ],
+    "description": [
+      "Tendrils of chilly mist slip through the area and twine their way about the colonies of staghorn coral that stretch from varying heights in the shale wall and cast long shadows upon the pathway.  Dim lights attempt to part the gloom as they slip free of windows carved into the very face of the mountain."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20329": "southwest",
+      "20339": "north"
+    },
+    "timeto": {
+      "20329": 0.2,
+      "20339": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      242,
+      506,
+      254,
+      516
+    ]
+  }
+}

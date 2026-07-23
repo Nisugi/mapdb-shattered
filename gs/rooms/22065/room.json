@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22065,
+    "title": [
+      "[Secret Tunnel, Dead End]"
+    ],
+    "description": [
+      "Grit swirls in the air, tossed by a whistling breeze that howls shrilly through a breach in the red stone wall to the east.  Flaking and ancient, paintings on the walls depict warlike figures in once-bright colors.  The wind is not quite enough to dispel the tang stale mead lingering in the area."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22064": "go wall",
+      "22067": "west"
+    },
+    "timeto": {
+      "22064": 0.2,
+      "22067": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      402,
+      759,
+      417,
+      773
+    ],
+    "uid": [
+      7503373
+    ]
+  }
+}

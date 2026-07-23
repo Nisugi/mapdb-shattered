@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 2756,
+    "title": [
+      "[Arctic Tundra]"
+    ],
+    "description": [
+      "The mountain range extends from a pass to the southeast, curling up to the northwest before fading out of sight.  Across the vast tundra stretching north and east, wind whips up flurries of snow that shimmer in the half-light like strange portals leading into a white maw."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2755": "northwest",
+      "2757": "northeast",
+      "2760": "southeast"
+    },
+    "timeto": {
+      "2755": 0.2,
+      "2757": 0.2,
+      "2760": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      651,
+      970,
+      661,
+      980
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "some arctic moss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4563050
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16675,
+    "title": [
+      "[Underground Tunnel]"
+    ],
+    "description": [
+      "A solid wall of dirt-encrusted stone blocks the south end of the tunnel, diverting the passage into darkness to the east.  The roof is reinforced with heavy wooden boards from which cobwebs--and their arachnid inhabitants--dangle here and there."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16650": "north",
+      "16694": "east"
+    },
+    "timeto": {
+      "16650": 0.2,
+      "16694": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      297,
+      968,
+      332,
+      1001
+    ],
+    "uid": [
+      261053
+    ]
+  }
+}

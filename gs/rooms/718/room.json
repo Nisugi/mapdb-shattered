@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 718,
+    "title": [
+      "[Ta'Illistim, Aaendarein Var]"
+    ],
+    "description": [
+      "The bustle of the court diminishes somewhat as the var meanders off to the northeast.  Eastward, the belltower rises above, its beautiful lapis-tiled spire shimmering slightly in the moonlight.",
+      "The bustle of the court diminishes somewhat as the var meanders off to the northeast.  Eastward, the belltower rises above, its beautiful lapis-tiled spire glittering in the day's brightness."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "529": "southwest",
+      "719": "northeast",
+      "1771": "go cottage"
+    },
+    "timeto": {
+      "529": 0.2,
+      "719": 0.2,
+      "1771": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1383,
+      540,
+      1406,
+      562
+    ],
+    "uid": [
+      13100033
+    ]
+  }
+}

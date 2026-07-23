@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 7232,
+    "title": [
+      "[Under Crypt, Tunnels]"
+    ],
+    "description": [
+      "These tunnels are dank and chill, your breath forms clouds of steam in front of you as you walk along."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7231": "north",
+      "7233": "east",
+      "7235": "south"
+    },
+    "timeto": {
+      "7231": 0.2,
+      "7233": 0.2,
+      "7235": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      743,
+      561,
+      753,
+      571
+    ],
+    "tags": [
+      "cave moss",
+      "creature:arch wight",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some cave moss",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18200
+    ]
+  }
+}

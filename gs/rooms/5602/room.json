@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 5602,
+    "title": [
+      "[Storage Warehouse, Hallway]"
+    ],
+    "description": [
+      "To the north the hallway joins the warehouse's central chamber, and beyond a curtained opening in the east wall the hallway turns east."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5599": "north",
+      "5604": "east"
+    },
+    "timeto": {
+      "5599": 0.2,
+      "5604": 0.2
+    },
+    "tags": [
+      "locker",
+      "meta:forage-sensed:day:2022-09",
+      "solhaven locker",
+      "publiclockers"
+    ],
+    "uid": [
+      2120206
+    ]
+  }
+}

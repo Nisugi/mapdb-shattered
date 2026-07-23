@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19281,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "There is no apparent way forward through the fern shrouded trees here.  Clusters of swamp milkweed threaten to further choke the waterway.  Floating entanglements of moss carry debris and detritus with them as they journey northward from a raised hummock."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19280": "north",
+      "19282": "south"
+    },
+    "timeto": {
+      "19280": 0.2,
+      "19282": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      270,
+      312,
+      308,
+      348
+    ]
+  }
+}

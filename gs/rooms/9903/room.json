@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 9903,
+    "title": [
+      "[Wraithenmist, Sloping Trail]"
+    ],
+    "description": [
+      "The trail winds its way down a gently rolling hillside.  Thickly gathered haon trees crowd the path, their thin leafless branches reaching forth spindly arms as if to grab and hold passersby."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "9902": "go trail",
+      "9904": "southwest"
+    },
+    "timeto": {
+      "9902": 0.2,
+      "9904": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      662,
+      153,
+      672,
+      163
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13027071
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 1936,
+    "title": [
+      "[Adventurers' Rest, Long Hall]"
+    ],
+    "description": [
+      "The crystallized walls sparkle in the moonlight filtering into this part of the passage.",
+      "The crystallized walls sparkle in the light filtering into this part of the passage."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1935": "west",
+      "1937": "east"
+    },
+    "timeto": {
+      "1935": 0.2,
+      "1937": 0.2
+    },
+    "image": "ti-adventurers_rest-1486448911.png",
+    "image_coords": [
+      762,
+      668,
+      908,
+      736
+    ],
+    "uid": [
+      3003250
+    ]
+  }
+}

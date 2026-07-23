@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23621,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "Sparks of lit ash float from within a circle of dwellings, the motes stark against the charred walls and smoldering rooftops.  The front doors lay broken across the blackened dirt, covered in deep scratch marks from corner to corner."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23620": "west",
+      "23622": "east"
+    },
+    "timeto": {
+      "23620": 0.2,
+      "23622": 0.2
+    },
+    "uid": [
+      8086050
+    ]
+  }
+}

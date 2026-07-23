@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22810,
+    "title": [
+      "[Darkbriar Woods, Umbral Wilds]"
+    ],
+    "description": [
+      "Several structures lurk between towering trees, snowbanks, and dense thorny bushes.  Briared vines twist between the tree tops, helping pull them together in a wide arch over the pathway, virtually blocking the sky from view.  The faint burbling of water drifts in from the east, and tiny, magically lit baubles are strung along the main path and icy offshoots into the woods beyond."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22809": "west",
+      "22811": "east",
+      "23136": "go two-story storefront"
+    },
+    "timeto": {
+      "22809": 0.2,
+      "22811": 0.2,
+      "23136": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1129,
+      244,
+      1149,
+      264
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083082
+    ]
+  }
+}

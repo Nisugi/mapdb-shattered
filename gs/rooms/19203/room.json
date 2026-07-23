@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19203,
+    "title": [
+      "[Feywrot Mire, Spirit Way]"
+    ],
+    "description": [
+      "The path here grows narrow, nearly imperceptable in spots, waging a loosing battle with the prolific encroachment of skunk cabbage from all sides.  The dense, and not so fragrant, ground cover seems determined to renounce the right of passage from those who seek egress here."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19180": "west",
+      "19204": "northeast"
+    },
+    "timeto": {
+      "19180": 0.2,
+      "19204": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      777,
+      671,
+      811,
+      707
+    ]
+  }
+}

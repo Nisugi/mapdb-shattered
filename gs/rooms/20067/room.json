@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20067,
+    "title": [
+      "[Monsoon Jungle, Shack]"
+    ],
+    "description": [
+      "Constructed of twigs lashed together with braided strands of seaweed, the hut offers little protection from any harsh weather.  Mud-spattered tarpaulins, likely used to protect the goods during rainstorms, are thrown back over fishing tackle and other sundries set out on one wobbly table, a somewhat lopsided open crate, and a much weathered oversized chest.  Simple sand serves as the floor, while a hodgepodge of roughly planed timbers interspersed with dried grass make up the roof."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20054": "out"
+    },
+    "timeto": {
+      "20054": 0.2
+    }
+  }
+}

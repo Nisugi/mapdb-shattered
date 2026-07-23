@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 23029,
+    "title": [
+      "[Wrencrest Rookery, Landing]"
+    ],
+    "description": [
+      "Tall shelves are adorned in preserved blooms of rich burgundy flora, the ribbon-tied bouquets interspersed with small trinkets and knickknacks covered in a pale coat of dust.  A myriad of leaf-framed animals and aquatic life are depicted across a pair of carved double doors, the fauna covered in lacerations extending from floor to ceiling, stained with splatters of an unknown black substance.  Twin newels of iron twist to form spherical cages on either side of the wide stairs, each pillar entrapping a glass-eyed wren."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23020": "go doors",
+      "23028": "east",
+      "23030": "west",
+      "23031": "go stairs"
+    },
+    "timeto": {
+      "23020": 0.2,
+      "23028": 0.2,
+      "23030": 0.2,
+      "23031": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084041
+    ]
+  }
+}

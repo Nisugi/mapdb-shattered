@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23583,
+    "title": [
+      "[Endeltime Estates, Brass Lane]"
+    ],
+    "description": [
+      "Wrinkled vines of blackened foliage snake through the fence encircling a group of empty homes, consuming the spaces as they cling to the crumbling walls.  The vein-like appendages creep up through the holes in the thatch roofing, grasping upwards into the empty air, the vines casting undulating shadows into the dwellings below."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "23578": "north",
+      "23587": "south"
+    },
+    "timeto": {
+      "23578": 0.2,
+      "23587": 0.2
+    },
+    "uid": [
+      8086012
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 17825,
+    "title": [
+      "[Alley]"
+    ],
+    "description": [
+      "A few shattered crates and empty barrels are the only thing of note here, all of them empty and discarded.  A horrible attempt to mimic a birdcall can be heard coming from above."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "10434": ";e fput 'look barrel' ; move 'go chute'",
+      "17811": "west",
+      "17826": "east"
+    },
+    "timeto": {
+      "10434": 0.4,
+      "17811": 0.2,
+      "17826": 0.2
+    },
+    "image": "en-vaalor-rogue-guild.png",
+    "image_coords": [
+      1015,
+      633,
+      1055,
+      673
+    ],
+    "tags": [
+      "rogue guild window"
+    ],
+    "uid": [
+      267112
+    ]
+  }
+}

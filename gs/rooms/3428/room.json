@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3428,
+    "title": [
+      "[Thirsty Penguin, Parlour]"
+    ],
+    "description": [
+      "Thin muslin curtains are pulled back with twisted burgundy and gold silk cords.  Chairs and small tables cluttered with bric-a-brac make maneuvering difficult.  A small, tiled woodstove warms the room from its place in the corner."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3426": "west"
+    },
+    "timeto": {
+      "3426": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      407,
+      875,
+      443,
+      911
+    ],
+    "tags": [
+      "node"
+    ],
+    "uid": [
+      4043222
+    ]
+  }
+}

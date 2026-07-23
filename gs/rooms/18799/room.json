@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18799,
+    "title": [
+      "[Spitfire, Poopdeck Starboard]"
+    ],
+    "description": [
+      "Open sea stretches into the distance from the mouth of the bay.  The aroma of hemp from the backstays competes with the smell of tar from the rigging and the ocean's brine.  Just 'fore the poopdeck is the quarter boat, hanging from its arched white support arms.  Off the starboard rail, a small fishing boat tacks toward open sea, leaving the echo of a sea chantey drifting across the waves.  There is a group of halflings lounging on a raised platform in front of the ship's wheel."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18796": "climb stairs",
+      "18800": "climb rail",
+      "18810": "west",
+      "18815": "southwest"
+    },
+    "timeto": {
+      "18796": 0.2,
+      "18800": 0.2,
+      "18810": 0.2,
+      "18815": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      161,
+      529,
+      198,
+      566
+    ]
+  }
+}

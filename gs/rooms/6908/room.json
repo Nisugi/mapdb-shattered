@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 6908,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "A large pile of bones caps off the tunnel.  They are stacked against the wall of rubble blocking further travel to the south, stacked as high as a human's shoulders.  No rodents or other life scurry through them, and the bones are surprisingly intact."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6904": "northeast",
+      "6907": "east"
+    },
+    "timeto": {
+      "6904": 0.2,
+      "6907": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1103,
+      1463,
+      1113,
+      1473
+    ],
+    "tags": [
+      "cave moss",
+      "creature:giant marmot",
+      "creature:wraith",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37040
+    ]
+  }
+}

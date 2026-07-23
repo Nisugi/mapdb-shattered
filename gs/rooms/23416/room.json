@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23416,
+    "title": [
+      "[Unknown]"
+    ],
+    "description": [
+      "Thousands of undead move past, slowly advancing toward an outnumbered band of elven defenders perched atop a far off rise.  A lone figure in black behind the undead horde stands with arms upraised, urging the army forward relentlessly.  Streaks of lightning flash constantly among the roiling dark clouds above, leaving slowly fading crimson trails.  The land is parched and dead with innumerable cracks running through the barren ground and around the boulders.  No senses other than sight seem to function."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23415": "go crack",
+      "23417": "go boulder"
+    },
+    "timeto": {
+      "23415": 0.2,
+      "23417": 0.2
+    },
+    "image": "rr-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      500,
+      182,
+      540,
+      218
+    ],
+    "uid": [
+      663010
+    ]
+  }
+}

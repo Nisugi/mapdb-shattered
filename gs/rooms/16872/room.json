@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 16872,
+    "title": [
+      "[Cort's Emporium, Permits]"
+    ],
+    "description": [
+      "A few smooth stalagmites are carved with a spiraling pattern of small niches.  Tiny potted toadstools rest within the little shelters crafted for them, lending their pale blue luminescence to the overall ambience of the cavern.  Neatly lined up against the eastern wall is a carved stone desk, complete with inkwell and quills."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "16871": "north",
+      "16873": "south"
+    },
+    "timeto": {
+      "16871": 0.2,
+      "16873": 0.2
+    }
+  }
+}

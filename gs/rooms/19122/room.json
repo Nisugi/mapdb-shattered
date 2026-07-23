@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19122,
+    "title": [
+      "[Albatross, Foredeck]"
+    ],
+    "description": [
+      "Moonbeams and starlight cast a luminous glow across the sweeping foredeck of the riverboat.  Mahogany decking lined with brass railings has been inlaid with a giant rosewood albatross and is large enough for dancing or even for a pavilion to be erected on its expanse.  An open arch leads into main cabin, and the deck wraps about it to the starboard and port.",
+      "Sunlight dapples the sweeping foredeck of the riverboat.  Mahogany decking lined with brass railings has been inlaid with a giant rosewood albatross and is large enough for dancing or even for a pavilion to be erected on its expanse.  An open arch leads into main cabin, and the deck wraps about it to the starboard and port.",
+      "Sunlight dapples the sweeping foredeck of the riverboat.  Mahogany decking, which is lined with brass railings, is inlaid with a giant rosewood albatross, and is large enough for a pavilion to be erected on its expanse."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19115": "southeast",
+      "19119": "go arch"
+    },
+    "timeto": {
+      "19115": 0.2,
+      "19119": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      211,
+      91,
+      231,
+      110
+    ]
+  }
+}

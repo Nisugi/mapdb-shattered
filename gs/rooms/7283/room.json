@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 7283,
+    "title": [
+      "[Slither Creek, South Bank]"
+    ],
+    "description": [
+      "Several bushes covered with berries cling to the bank of the creek.  The berries are plump and dark, and very tempting, but as you reach for some you notice the corpse of a small animal beneath the bush.  Several half-eaten berries sit near the body, and you wonder if eating anything from these bushes would be a good idea.  The bank seems solid enough for you to walk into the creek without difficulty."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7278": "east",
+      "7284": "west",
+      "7292": "go creek"
+    },
+    "timeto": {
+      "7278": 0.2,
+      "7284": 0.2,
+      "7292": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      177,
+      250,
+      187,
+      260
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:cobra",
+      "creature:death dirge",
+      "ephlox moss",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pearly green vine",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some ephlox moss",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2156011
+    ]
+  }
+}

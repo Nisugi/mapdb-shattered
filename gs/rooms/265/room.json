@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 265,
+    "title": [
+      "[Wehnimer's, North Ring Rd.]"
+    ],
+    "description": [
+      "Here along the main north road, the roughhewn logs of the modwir wood palisade echo passing footsteps on the bumpy cobbled path.  The cold, briny night breeze from the nearby bay fills the air in spite of the sturdy barricade.",
+      "Here along the main north road, the roughhewn logs of the modwir wood palisade echo passing footsteps on the bumpy cobbled path.  The clammy, briny breeze from the nearby bay fills the air in spite of the sturdy barricade."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "264": "south",
+      "266": "east",
+      "281": "west",
+      "6951": "go fortress"
+    },
+    "timeto": {
+      "264": 0.2,
+      "266": 0.2,
+      "281": 0.2,
+      "6951": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      659,
+      175,
+      695,
+      211
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7036
+    ]
+  }
+}

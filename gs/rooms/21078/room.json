@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21078,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "The lane ends at the entrance to the mill, the grand water-wheel motionless and the stream bed dry and rocky.  Behind it, a screen of grey willow trees loom over a pond, their gnarled branches reaching out to claim the small pools of muddy water scattered across the bottom.  A piece of tattered canvas lies beside a small toy sailboat, run aground near the shore."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21076": "south"
+    },
+    "timeto": {
+      "21076": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      605,
+      803,
+      616,
+      815
+    ]
+  }
+}

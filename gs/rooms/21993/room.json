@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21993,
+    "title": [
+      "[Hinterwilds, Geistwalk]"
+    ],
+    "description": [
+      "A wide pathway of packed river stones branches eastward off of the road.  Despite the scope of the path, which is easily wide enough for several wagons to travel side by side, it looks primitive and unimpressive next to the precise march of the road it crosses.  Needles of spruce and pine carpet the east-bearing way, not providing it the apparent deference they show the stark white stones."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21992": "southwest",
+      "21994": "northwest",
+      "22018": "east"
+    },
+    "timeto": {
+      "21992": 0.2,
+      "21994": 0.2,
+      "22018": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1103,
+      880,
+      1119,
+      895
+    ],
+    "uid": [
+      7503124
+    ]
+  }
+}

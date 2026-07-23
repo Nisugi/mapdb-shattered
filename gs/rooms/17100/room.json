@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 17100,
+    "title": [
+      "[Cavernhold, Main Hall]"
+    ],
+    "description": [
+      "A low rampart of earth arcs gracefully along the walls of this, the northern, end of the Main Hall.  Several spheres of clay and mud rest in ceramic cups along the top of the low mound of dirt."
+    ],
+    "paths": [
+      "Obvious exits: southeast, south, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17099": "go opening",
+      "19035": "southwest",
+      "19043": "south",
+      "19048": "southeast"
+    },
+    "timeto": {
+      "17099": 0.2,
+      "19035": 0.2,
+      "19043": 0.2,
+      "19048": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      580,
+      1090,
+      590,
+      1102
+    ]
+  }
+}

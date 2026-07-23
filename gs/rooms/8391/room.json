@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8391,
+    "title": [
+      "[Thanatoph Bowels, East Lobe]"
+    ],
+    "description": [
+      "Spattered walls streaked with clumps of clay seem to indicate a massive struggle, reflected by the pitted and scored clay floor strewn with piles of broken stone.  The atmosphere is rank and damp."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8390": "northwest",
+      "8392": "southeast"
+    },
+    "timeto": {
+      "8390": 0.2,
+      "8392": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1377,
+      603,
+      1387,
+      613
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293022
+    ]
+  }
+}

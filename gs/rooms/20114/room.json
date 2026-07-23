@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20114,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Looming in the distance is a large mountain that stands in the center of the island.  A cloud of mist surrounds the upper portion of the mountain, hiding it from view, while thick jungles ring it in a skirt of verdant hues.  Winding its way through rolling foothills is a twisting passage that leads to the distant peaks."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20113": "east",
+      "20120": "northeast"
+    },
+    "timeto": {
+      "20113": 0.2,
+      "20120": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      319,
+      2320,
+      339,
+      2340
+    ]
+  }
+}

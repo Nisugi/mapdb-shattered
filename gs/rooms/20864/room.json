@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20864,
+    "title": [
+      "[North Shore, Tide Pool]"
+    ],
+    "description": [
+      "The pounding surf has cut deeper inland forming a tidal pool.  Starfish, scurrying crabs and tiny silvery fish can be found swimming in these clear swirling waters.  The water here looks deep enough for swimming."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20863": "north",
+      "20865": "southwest",
+      "20870": "east",
+      "20871": "northeast"
+    },
+    "timeto": {
+      "20863": 0.2,
+      "20865": 0.2,
+      "20870": 0.2,
+      "20871": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      593,
+      699,
+      609,
+      715
+    ],
+    "uid": [
+      700310
+    ]
+  }
+}

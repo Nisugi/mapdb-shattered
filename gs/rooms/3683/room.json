@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 3683,
+    "title": [
+      "[Entry Hall]"
+    ],
+    "description": [
+      "A massive arched ceiling lifts up from a circular floor splitting from four arches to eight as they curve into the wide dome.  Each section is dominated by a spectacular stained glass depiction of a Lord of Liabo.  At the ceiling's apex a huge transparent crystal forms the capstone.  Along with windows of transparent crystal encircling the room, it emits a soft relaxing light which seems to caress everything with a holy peace."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "3600": "go gate",
+      "3684": "east"
+    },
+    "timeto": {
+      "3600": 0.2,
+      "3684": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1160,
+      67,
+      1170,
+      77
+    ],
+    "uid": [
+      312030
+    ]
+  }
+}

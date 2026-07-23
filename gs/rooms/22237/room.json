@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22237,
+    "title": [
+      "[Abbey, Landing]"
+    ],
+    "description": [
+      "Framed by artwork in gilded frames, a rose gold and marble arch opens out of the stony eastern wall.  Occasional flashes of greenish-gold light flicker within, and the air on the landing carries a bitter and unnatural cold."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21467": "northwest",
+      "22235": "go arch"
+    },
+    "timeto": {
+      "21467": 0.2,
+      "22235": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      382,
+      643,
+      431,
+      694
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "meta:mapcategory:Icemule Trace",
+      "meta:mapname:Abbey",
+      "meta:mapshortname:Abbey",
+      "no forageables"
+    ],
+    "uid": [
+      4132053
+    ]
+  }
+}

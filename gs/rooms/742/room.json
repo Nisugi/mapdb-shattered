@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 742,
+    "title": [
+      "[Ta'Illistim, Caear Var]"
+    ],
+    "description": [
+      "The var bends around the small park outside the Ta'Illistim Keep.  Kidney-shaped flower beds filled with deep purple iris line a crushed gravel walkway that leads up to the building.  Wide slate steps rise to the carved oak doors that open into the eastern entry tower.",
+      "The var bends around the small park outside of Ta'Illistim Keep.  Kidney-shaped flowerbeds, filled with white irises, line the stony sides of a staircase leading into the building.  High above, the reflective surface of one of the Keep's famously mosaicked domes bristles with sapphire and silver pennons."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "741": "northeast",
+      "743": "southeast",
+      "18136": "go staircase"
+    },
+    "timeto": {
+      "741": 0.2,
+      "743": 0.2,
+      "18136": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      792,
+      296,
+      813,
+      320
+    ],
+    "uid": [
+      13101053
+    ]
+  }
+}

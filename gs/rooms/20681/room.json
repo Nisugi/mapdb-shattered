@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20681,
+    "title": [
+      "[Duskruin Arena, Countinghouse]"
+    ],
+    "description": [
+      "Shadows dart in and out of this corner nook, and hushed whispers mix with the distinctive sound of clinking coins.  Raucous cheers from the arena make it nearly impossible to understand the mutterings.  A pair of black-gloved hands poke out from beneath a stone ledge, ready to accept your coins."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20672": "north"
+    },
+    "timeto": {
+      "20672": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1483,
+      752,
+      1514,
+      782
+    ],
+    "tags": [
+      "bank"
+    ],
+    "uid": [
+      8213023
+    ]
+  }
+}

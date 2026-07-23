@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 7027,
+    "title": [
+      "[Castle Darkstone, Outer Ward]"
+    ],
+    "description": [
+      "Rubble from the broken inner tower here makes you wonder what could have so damaged such a structure.  The tower is fully fifty feet shorter than the one to the north, and large cracks continue from the broken top almost to the ground."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7026": "north",
+      "7028": "go guardtower",
+      "7029": "east"
+    },
+    "timeto": {
+      "7026": 0.2,
+      "7028": 0.2,
+      "7029": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      488,
+      563,
+      498,
+      573
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:lesser stone gargoyle",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45117
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 13466,
+    "title": [
+      "[Tyramia Hollow, Copse]"
+    ],
+    "description": [
+      "A stand of aspens surrounds a fork in the trail, the trees making a soft murmur as breezes pass through their silvery-green leaves.  A cluster of dwellings can be seen to the south, grouped around the edge of a bluff.  To the northeast stands another steep cliff, its face marked by stone steps and its crevices and cracks filled with wild orchids and ferns.  The crisp smell of wood smoke fills the air, curling up from the stone chimneys of nearby homes."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, west, northwest"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13464": "west",
+      "13467": "northwest",
+      "13468": "south",
+      "13469": "northeast"
+    },
+    "timeto": {
+      "13464": 0.2,
+      "13467": 0.2,
+      "13468": 0.2,
+      "13469": 0.2
+    },
+    "image": "en-vo-homes-1264234799.png",
+    "image_coords": [
+      371,
+      570,
+      389,
+      588
+    ],
+    "tags": [
+      "stargazer lily"
+    ],
+    "uid": [
+      710016
+    ]
+  }
+}

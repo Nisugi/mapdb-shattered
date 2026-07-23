@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 3365,
+    "title": [
+      "[Icemule Trace, Ice Garden]"
+    ],
+    "description": [
+      "Alpine flowerbeds ring this tucked-away courtyard, their bright colors a feast for the eyes in comparison to the white of all the snow that lies beyond the gate.  Tamped snow paths keep footsteps soft in this small haven as travellers make their way to and from the chambers north of here.  Centered in a bed of white edelweiss and aromatic purple-flowered calamintha is an ice fountain, its watery spray frozen in a sparkling plume."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2304": "go gate",
+      "2635": ";e fput 'unhide' if invisible?; 7.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Birthing Sands, Cavern of Ages|Nightmare Gorge|Abbey, Cellar|A Frozen Garden|Frozen Bramble Patch|Den of Rot, Portal)/; if result == '[Birthing Sands, Cavern of Ages]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "2808": ";e fput 'unhide' if invisible?; 7.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Birthing Sands, Cavern of Ages|Nightmare Gorge|Abbey, Cellar|A Frozen Garden|Frozen Bramble Patch|Den of Rot, Portal)/; if result == '[Nightmare Gorge]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "2972": ";e fput 'unhide' if invisible?; 7.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Birthing Sands, Cavern of Ages|Nightmare Gorge|Abbey, Cellar|A Frozen Garden|Frozen Bramble Patch|Den of Rot, Portal)/; if result == '[Abbey, Cellar]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "3140": ";e fput 'unhide' if invisible?; 7.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Birthing Sands, Cavern of Ages|Nightmare Gorge|Abbey, Cellar|A Frozen Garden|Frozen Bramble Patch|Den of Rot, Portal)/; if result == '[A Frozen Garden]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "3369": "north"
+    },
+    "timeto": {
+      "2304": 0.2,
+      "2635": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "2808": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "2972": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "3140": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.0; else; nil; end",
+      "3369": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      760,
+      611,
+      796,
+      647
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "frostflower",
+      "ironfern root",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some arctic moss",
+      "sweetfern stalk",
+      "valerian root",
+      "voln",
+      "winter rose"
+    ],
+    "uid": [
+      4043800
+    ]
+  }
+}

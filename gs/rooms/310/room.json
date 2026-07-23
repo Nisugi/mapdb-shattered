@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 310,
+    "title": [
+      "[Wehnimer's, Locksmehr Way]"
+    ],
+    "description": [
+      "Dockworkers, sailors, fishermen and tradesmen stream by, coming and going even at this hour of night between the docks and the inns and taverns of the Landing.  A group of rough-looking sailors weave drunkenly through the street, chortling over some bawdy joke.",
+      "Dockworkers, sailors, fishermen and tradesmen stream by, coming and going in the course of tending the ships that ferry goods and people between the Landing and the far-flung reaches of Elanthia.  A group of rough-looking sailors lead a captive Ice Krolvin sea captain and his crew through the street, glaring disdainfully at anyone in their path."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "254": "north",
+      "309": "south",
+      "311": "east"
+    },
+    "timeto": {
+      "254": 0.2,
+      "309": 0.2,
+      "311": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1049,
+      968,
+      1085,
+      1004
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7024
+    ]
+  }
+}

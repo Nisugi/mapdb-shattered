@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16355,
+    "title": [
+      "[The Lighthouse, Lounge]"
+    ],
+    "description": [
+      "The living quarters for the keeper of the lighthouse now is transformed into a comfy den for weary fishermen to rest their sea legs and grab a bite to eat.  Bulky fishing nets with glaes floaters hang from the wall.  A faint odor of sea salt and fish invade your senses as fishermen and merchants walk by.  A large oaken table rests along the north side of the lounge.  An arched opening in the east wall serves as the entrance to the stairwell."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "16361": "go archway",
+      "16403": "west",
+      "16703": "go door"
+    },
+    "timeto": {
+      "16361": 0.2,
+      "16403": 0.2,
+      "16703": 0.2
+    }
+  }
+}

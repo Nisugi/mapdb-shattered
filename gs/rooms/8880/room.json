@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 8880,
+    "title": [
+      "[Cobblestone Court, Square]"
+    ],
+    "description": [
+      "A few park benches sit around a small square, taking advantage of the shade trees stretching out over the plaza.  The central focus of the clearing is an elegant wishing well, complete with decorative roof.  Children beg their parents for coins to flip into its inky blackness, hoping for their planned extravagance to come true."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8868": "east",
+      "8881": "north",
+      "8882": "south"
+    },
+    "timeto": {
+      "8868": 0.2,
+      "8881": 0.2,
+      "8882": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      199,
+      456,
+      217,
+      474
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana leaf",
+      "ayana root",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      701270
+    ]
+  }
+}

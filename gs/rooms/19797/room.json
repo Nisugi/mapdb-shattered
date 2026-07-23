@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19797,
+    "title": [
+      "[Empath Guild, Training Foyer]"
+    ],
+    "description": [
+      "Intricate marquetry of naturally hued woods, incorporating palest pine, purple-grey haon, vivid red cedar, and dusky ebonwood, forms the walls of this grandly proportioned foyer.  Assorted training rooms and their attendant equipment can be glimpsed further inside the training annex.  The dry, herbal scents of cedar and sandalwood fill the air, the aroma more intense near the lamps set along each wall."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19796": "out",
+      "19798": "go corridor",
+      "19803": "west"
+    },
+    "timeto": {
+      "19796": 0.2,
+      "19798": 0.2,
+      "19803": 0.2
+    },
+    "tags": [
+      "empath alchemy administrator"
+    ]
+  }
+}

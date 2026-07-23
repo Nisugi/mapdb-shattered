@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 1039,
+    "title": [
+      "[Glo'antern Moor]"
+    ],
+    "description": [
+      "A single white light slowly appears in front of you several yards into the thick fog accompanied by a barely audible buzzing.  It stays consistently just ahead of you, partially hidden by the mists.  The light moves up and down rhythmically, always keeping the same distance, stopping when you stop, moving faster away when you accelerate.  After a few minutes it suddenly winks out, the buzzing stops, and the area returns to its quiet solitude."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1038": "east",
+      "1040": "northwest"
+    },
+    "timeto": {
+      "1038": 0.2,
+      "1040": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1225,
+      494,
+      1235,
+      504
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:centaur",
+      "cuctucae berry",
+      "fairy primrose",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13001073
+    ]
+  }
+}

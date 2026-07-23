@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8820,
+    "title": [
+      "[Beldrin's Game Hall, Office]"
+    ],
+    "description": [
+      "This is Beldrin's office.  Though alone, the uneasy feeling that your movements do not go undetected persists.  A portrait of Beldrin hangs over a desk, depicting him flatteringly in the style of the Elanith masters.  A decanter of traesharm berry liqueur and two accounting ledgers, both labeled with identical dates, are atop the desk."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8817": "go door",
+      "16393": "go panel"
+    },
+    "timeto": {
+      "8817": 0.2,
+      "16393": ";e Char.prof == 'Rogue' ? 0.2 : nil"
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      609,
+      1215,
+      647,
+      1254
+    ],
+    "uid": [
+      5059
+    ]
+  }
+}

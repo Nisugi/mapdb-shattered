@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 8985,
+    "title": [
+      "[Windmill Burrow, Granary Lane]"
+    ],
+    "description": [
+      "Stout wooden buildings, most with small, round doors, line the street.  Bundled-up halflings wander about their daily routine.  One pauses to catch a snowflake on his tongue."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3452": "south",
+      "8986": "northeast"
+    },
+    "timeto": {
+      "3452": 0.2,
+      "8986": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      505,
+      498,
+      525,
+      518
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      705101
+    ]
+  }
+}

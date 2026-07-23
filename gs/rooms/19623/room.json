@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 19623,
+    "title": [
+      "[Sorcerer Guild, Alchemic Nexus]"
+    ],
+    "description": [
+      "This octagonal stone chamber is lit by eight flickering torches, one positioned at each corner.  Hovering only a few inches above the striated marble floor, a pale grey mist carries the faint scent of blended herbs."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, south, west, northwest, down, out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19612": "out",
+      "19624": "west",
+      "19625": "northwest",
+      "19626": "north",
+      "19627": "northeast",
+      "19628": "east",
+      "19629": "south",
+      "19630": "down"
+    },
+    "timeto": {
+      "19612": 0.2,
+      "19624": 0.2,
+      "19625": 0.2,
+      "19626": 0.2,
+      "19627": 0.2,
+      "19628": 0.2,
+      "19629": 0.2,
+      "19630": 0.2
+    },
+    "image": "ti-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      636,
+      652,
+      674,
+      690
+    ],
+    "uid": [
+      662023
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 7187,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "The mound comes to a point just to the northeast, resembling the prow of a mighty ship.  To the south is an open, level field containing nondescript graves of common and humble folk.  The mound before you is the main source of interest and curiosity."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7186": "west",
+      "7188": "northeast"
+    },
+    "timeto": {
+      "7186": 0.2,
+      "7188": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      447,
+      480,
+      457,
+      490
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:hobgoblin",
+      "creature:lesser mummy",
+      "creature:phantom",
+      "creature:revanent",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18028
+    ]
+  }
+}

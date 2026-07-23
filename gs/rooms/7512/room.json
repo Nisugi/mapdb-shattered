@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 7512,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "This tunnel has obviously been neglected for a number of years.  The mortar is falling out from around many of the bricks, some of which are broken.  Much of the floor is covered with various mosses and slimes, puddles of stagnant water, and many kinds of disgusting creepy-crawlies."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "3955": "southwest",
+      "3956": "northeast"
+    },
+    "timeto": {
+      "3955": 0.2,
+      "3956": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      532,
+      543,
+      541,
+      552
+    ],
+    "uid": [
+      2134201
+    ]
+  }
+}

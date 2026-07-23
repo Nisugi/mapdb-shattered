@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 21071,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Empty wooden crates and upside down barrels litter the yard of a whitewashed stone tavern with shuttered windows.  At the edge of the lane, long, withered vines cling to an arched trellis over a walkway leading to a bakeshop.  To the east, a plaza spreads out in the middle of the square."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21068": "south",
+      "21070": "go plaza",
+      "21074": "go tavern",
+      "21075": "west",
+      "21079": "north"
+    },
+    "timeto": {
+      "21068": 0.2,
+      "21070": 0.2,
+      "21074": 0.2,
+      "21075": 0.2,
+      "21079": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      669,
+      834,
+      684,
+      847
+    ]
+  }
+}

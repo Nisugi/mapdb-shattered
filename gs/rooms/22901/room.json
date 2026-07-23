@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 22901,
+    "title": [
+      "[Bittermere Woods]"
+    ],
+    "description": [
+      "Few trees border the path, but those that do are caked in tangles of rust scorpidium moss, obscuring most of the underlying bark.  Half-rotted tree trunks, their branches long devoured by the environs lie scattered deeper in the wood, becoming little more than shadowy forms lurking in the darkness."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22900": "northeast",
+      "22903": "southwest"
+    },
+    "timeto": {
+      "22900": 0.2,
+      "22903": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1343,
+      248,
+      1365,
+      270
+    ],
+    "tags": [
+      "amber-hued mushroom",
+      "auroral starflowers",
+      "cerulean starflowers",
+      "dark cyan mistbloom",
+      "deep plum direbloom",
+      "fairy's skirt mushroom",
+      "gold-cored ruby starflowers",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "misty pink dreamphlox",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "pearly green vine",
+      "pink and violet mushroom",
+      "rainbow-striped mushroom",
+      "red pincushion moss",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "spectral violet dreamphlox",
+      "tangerine mushroom",
+      "teal pincushion moss",
+      "turquoise vine",
+      "violet-tipped starflowers",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083267
+    ]
+  }
+}

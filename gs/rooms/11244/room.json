@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11244,
+    "title": [
+      "[Infirmary, Patient Ward]"
+    ],
+    "description": [
+      "Eight beds with straw tick mattresses line the walls of this ward room.  The tattered shreds of the linen curtains used to separate the beds hang limply from their hooks.  The air, stuffy and still, smells of mold and dust."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11240": "south"
+    },
+    "timeto": {
+      "11240": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      219,
+      493,
+      229,
+      503
+    ],
+    "tags": [
+      "creature:rotting krolvin pirate"
+    ],
+    "uid": [
+      377215
+    ]
+  }
+}

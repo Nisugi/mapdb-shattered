@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 10105,
+    "title": [
+      "[Sylvarraend Road]"
+    ],
+    "description": [
+      "A long fence runs perpendicular to the path as it separates the properties of two neighboring farms.  The smooth grey cobblestones of the road are worn by years of travel."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Sylvarraend Road",
+    "wayto": {
+      "1433": "northwest",
+      "10106": "southeast"
+    },
+    "timeto": {
+      "1433": 0.2,
+      "10106": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      786,
+      1001,
+      796,
+      1011
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13049039
+    ]
+  }
+}

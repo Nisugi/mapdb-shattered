@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18839,
+    "title": [
+      "[Swords 'n Boards]"
+    ],
+    "description": [
+      "Cramped quarters only allow for sparse furniture.  A narrow wooden table stands near a solid black wooden door, its surface covered with small weaponry.  Near the back, a rickety ladder leads through a rectangular hole in the ceiling.  Partially falling apart with rot, a long water-damaged rack encompasses one full wall and houses shields of various sizes and styles."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18838": "go door",
+      "18840": "climb ladder"
+    },
+    "timeto": {
+      "18838": 0.2,
+      "18840": 0.2
+    }
+  }
+}

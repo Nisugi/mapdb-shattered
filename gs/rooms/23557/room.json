@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23557,
+    "title": [
+      "[Misty Waters]"
+    ],
+    "description": [
+      "Clinging mist hangs low in the air, slowly shifting with any movement in the water beneath it.  A dilapidated rickety fishing dock bends sharply underfoot with each step across its remaining rust-stained wooden planks.  Tightly packed mangroves on the opposite side are overshadowed by massive petrified trees, their branches entangled against a dull grey, lifeless sky."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "wayto": {
+      "23556": "southwest",
+      "23558": "southeast"
+    },
+    "timeto": {
+      "23556": 0.2,
+      "23558": 0.2
+    },
+    "uid": [
+      8085003
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22226,
+    "title": [
+      "[Ruins, Feasting Terrace]"
+    ],
+    "description": [
+      "Stone tables flanked by low benches are engraved with intricate runes.  An iron trough runs down the length of every table, all devoid of any contents but bearing dark stains.  The atoll waters below shine a vibrant crystal blue accented with darker blue swirls."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22218": "northwest",
+      "22225": "southwest",
+      "22227": "north",
+      "22228": "south"
+    },
+    "timeto": {
+      "22218": 0.2,
+      "22225": 0.2,
+      "22227": 0.2,
+      "22228": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      718,
+      437,
+      747,
+      465
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138218
+    ]
+  }
+}

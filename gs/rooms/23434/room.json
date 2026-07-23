@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23434,
+    "title": [
+      "[Sorcerer Guild, Deep Alcove]"
+    ],
+    "description": [
+      "Carved from the soft sandstone by an eddy in an ancient underground river, this alcove has been adapted for use as an office.  The sparse but luxurious fittings look out of place among the unfinished rock; the exquisite parquetry desk of mahogany and ivory could be in a museum or palace, as could the hand-knotted tufted silk carpet on which it sits."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23433": "out"
+    },
+    "timeto": {
+      "23433": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      765,
+      749,
+      804,
+      786
+    ],
+    "tags": [
+      "sorcerer alchemy guildmaster",
+      "sorcerer guild guildmaster"
+    ],
+    "uid": [
+      667004
+    ]
+  }
+}

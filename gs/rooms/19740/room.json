@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19740,
+    "title": [
+      "[Seamist Hall, Back Lawn]"
+    ],
+    "description": [
+      "Meandering through the lawn and a meticulously manicured flower bed, the flagstone path moves about a grey marble reflecting pool filled with large goldfish.  Flowering bushes and bright blossoms grow about, their color reflecting off the stone.  Nestled in a secluded verdant nook, a colorful woven hammock hangs between two giant twin oak trees.  The lawn drops away at the western edge, where a set of stone steps lead down toward the beach."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19738": "east",
+      "19741": "go steps"
+    },
+    "timeto": {
+      "19738": 0.2,
+      "19741": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1608,
+      1592,
+      1730,
+      1644
+    ],
+    "tags": [
+      "small green olive"
+    ],
+    "uid": [
+      4002512
+    ]
+  }
+}

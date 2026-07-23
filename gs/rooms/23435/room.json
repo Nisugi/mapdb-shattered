@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23435,
+    "title": [
+      "[Sorcerer Guild, Winding Passage]"
+    ],
+    "description": [
+      "Nearly spherical gouges in the sandstone walls mark where strong eddies in an ancient, underground stream carved around a massive granite intrusion along the eastern face before descending further to the northeast.  A flickering light shines through a roughly triangular opening at the back of one of the gouges."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23433": "southeast",
+      "23436": "northeast",
+      "23444": "go opening"
+    },
+    "timeto": {
+      "23433": 0.2,
+      "23436": 0.2,
+      "23444": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      486,
+      609,
+      522,
+      644
+    ],
+    "uid": [
+      667005
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20398,
+    "title": [
+      "[Caligos Isle, Northern Passage]"
+    ],
+    "description": [
+      "Lying along the edge of the plateau is the spine of some enormous sea creature, its monstrous ribcage resting on the debris-strewn path like an eerie ossified arcade.  Giant petrels occasionally perch atop the ribs as a vantage point on opportunities to feed.  A winding sandy trail descends into a jungle of new growth, disappearing as it passes a felled tree darkened with necrosis.",
+      "Lying along the edge of the plateau is the spine of some enormous sea creature, its monstrous ribcage resting on the debris-strewn path like an eerie ossified arcade.  The bones gleam a ghostly white in the moonlight, a faint echo of the life they once held.  A winding sandy trail descends into a jungle of new growth, disappearing as it passes a felled tree darkened with necrosis."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20395": "east",
+      "20399": "go wagon",
+      "20400": "go pavilion",
+      "20401": "west",
+      "20519": "go trail"
+    },
+    "timeto": {
+      "20395": 0.2,
+      "20399": 0.2,
+      "20400": 0.2,
+      "20401": 0.2,
+      "20519": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      364,
+      294,
+      376,
+      305
+    ]
+  }
+}

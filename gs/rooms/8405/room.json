@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8405,
+    "title": [
+      "[Thanatoph Bowels, North Lobe]"
+    ],
+    "description": [
+      "Churned clay floors pitted with holes and tiny puddles make for a hazardous obstacle course while traversing the north to south corridor.  Cracked stone walls seep with moisture, feeding the lichen crawling along the walls."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8404": "southwest",
+      "8406": "northeast"
+    },
+    "timeto": {
+      "8404": 0.2,
+      "8406": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1205,
+      537,
+      1215,
+      547
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293019
+    ]
+  }
+}

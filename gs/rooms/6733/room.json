@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 6733,
+    "title": [
+      "[Upper Dragonsclaw, Barren Hill]"
+    ],
+    "description": [
+      "The sweat from your exhaustive climbing turns to chill as you reach the crest of this barren hilltop.  A slight fog swirls about the ground, wisping up from the clouds below.  A narrow ravine leads down the mountainside, disappearing behind the rocks."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6732": "northwest",
+      "6734": "down"
+    },
+    "timeto": {
+      "6732": 0.2,
+      "6734": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      335,
+      901,
+      345,
+      911
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some angelica root",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      4121017
+    ]
+  }
+}

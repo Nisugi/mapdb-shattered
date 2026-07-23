@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 13231,
+    "title": [
+      "[Library Aies, Courtyard]"
+    ],
+    "description": [
+      "The intricate ironwork gates open upon a large formal courtyard, filled with regimentally neat beds of flowers.  Several gardeners toil in various areas of the vast garden, weeding and mulching around the plantings.  The wide paved stone walkway parts to pass on either side of a large octagonal granite fountain.  A pair of mithril doors, framed by intricate carvings, stand sentinel in the massive granite facade of the library.",
+      "The intricate ironwork gates open upon a large formal courtyard, filled with regimentally neat beds of flowers.  The wide paved stone walkway parts to pass on either side of a large octagonal granite fountain.  Shuttered lanterns posted at the points of the octagon illuminate the path.  A pair of mithril doors, framed by intricate carvings, stand sentinel in the massive granite facade of the library.",
+      "The intricate ironwork gates open upon a large formal courtyard, filled with regimentally neat beds of flowers.  Several gardeners toil in various areas of the vast garden, weeding and mulching around the plantings.  The wide paved stone walkway parts to pass on either side of a large octagonal granite fountain, while an offshoot path meanders around the side of the building.  A pair of mithril doors, framed by intricate carvings, stand sentinel in the massive granite facade of the library.",
+      "The intricate ironwork gates open upon a large formal courtyard, filled with regimentally neat beds of flowers.  The wide paved stone walkway parts to pass on either side of a large octagonal granite fountain, while an offshoot path meanders around the side of the building.  Shuttered lanterns posted at the points of the octagon illuminate the paths.  A pair of mithril doors, framed by intricate carvings, stand sentinel in the massive granite facade of the library."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "16": "out",
+      "13232": "go doors",
+      "17842": "go path"
+    },
+    "timeto": {
+      "16": 0.2,
+      "13232": 0.2,
+      "17842": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      731,
+      478,
+      754,
+      499
+    ],
+    "uid": [
+      13106100
+    ]
+  }
+}

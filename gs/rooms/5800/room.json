@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 5800,
+    "title": [
+      "[Zaerthu Tunnels, Abandoned Mine]"
+    ],
+    "description": [
+      "Between the beams, the walls of the passage are riddled with holes.  Even the lichen doesn't grow too near the smooth rims of the holes, and the still air holds an acrid tang that stings the nose.  Although it's hard to tell in the gloom, the tunnel seems to widen to the northeast."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "the Zaerthu Tunnels",
+    "wayto": {
+      "5799": "northeast",
+      "5801": "west"
+    },
+    "timeto": {
+      "5799": 0.2,
+      "5801": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      205,
+      927,
+      215,
+      937
+    ],
+    "tags": [
+      "ironfern root",
+      "some wolifrew lichen",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13009024
+    ]
+  }
+}

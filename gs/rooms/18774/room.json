@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 18774,
+    "title": [
+      "[Stars of the Sea]"
+    ],
+    "description": [
+      "Sunlight streams through several port holes and the elongated aquarium placed before them, casting watery waves upon the plank floor.  Squat glass cases have been festooned with brightly colored shells, augmenting the ambience of an underwater cove.",
+      "An elongated aquarium runs along the entire length of the eastern wall, its dark waters highlighted by flitting phosphorescent flecks.  Above squat glass cases, flickering nacreous sconces illuminate the displays."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18771": "go hatch",
+      "18818": "north"
+    },
+    "timeto": {
+      "18771": 0.2,
+      "18818": 0.2
+    }
+  }
+}

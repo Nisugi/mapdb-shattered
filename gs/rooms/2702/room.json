@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 2702,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "A wide split in the glacier is spanned by a bridge of rock and ice that shakes and shudders wildly whenever the frozen river shifts.  In the chasm far below the expanse, a slick floor strangely resembles an alpine toboggan run.  Towering cliffs to the south encourage travelers to find another way up the mountain."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2701": "east",
+      "2703": "southwest"
+    },
+    "timeto": {
+      "2701": 0.2,
+      "2703": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      748,
+      364,
+      758,
+      374
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some arctic moss",
+      "some red lichen",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561108
+    ]
+  }
+}

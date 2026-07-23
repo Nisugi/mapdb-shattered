@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 21392,
+    "title": [
+      "[Abbey, Porch]"
+    ],
+    "description": [
+      "From its vantage atop a spiraling rise of stone steps, the porch provides a sweeping view of the bordering valley, which stretches in a sea of white and grey and green to the misty horizon.  The stonehold below is built into the mountainside, blocking views of the trail leading away from the abbey.  Polished parquet doors of spruce and maple are flung open like outstretched, welcoming arms.  The lintel above is intricately carved."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21391": "go steps",
+      "21393": "go doors",
+      "21395": "north"
+    },
+    "timeto": {
+      "21391": 0.2,
+      "21393": 0.2,
+      "21395": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      715,
+      756,
+      767,
+      811
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:day:2022-10"
+    ],
+    "uid": [
+      4132020
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 676,
+    "title": [
+      "[Sylvarraend, Small Glade]"
+    ],
+    "description": [
+      "A small cottage lies to one side of the widening trail, surrounded by a wooden fence and spacious yard.  The glaes-paned windows glow pale amber in the dark night, reflecting warmth from the firelight inside.  The heady scent of geraniums thickens the night air.  Off to one side of the yard is a large wooden shed.  Uncut logs are piled about an old stump.",
+      "A small cottage lies to one side of the widening trail, surrounded by a wooden fence and spacious yard.  The glaes-paned windows glow pale amber in the dark night, reflecting warmth from the firelight inside.  The heady scent of geraniums thickens the night air.",
+      "A small cottage lies to one side of the widening trail.  From its neatly thatched roof to the impeccably stacked stone walls, the cottage appears to be well loved.  Bright red geraniums flower in small wooden boxes beneath each glaes-paned window."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the town of Sylvarraend",
+    "wayto": {
+      "675": "east",
+      "677": "northwest"
+    },
+    "timeto": {
+      "675": 0.2,
+      "677": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      525,
+      869,
+      561,
+      905
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13050004
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20718,
+    "title": [
+      "[Island Boutique, Male Attire]"
+    ],
+    "description": [
+      "Silvery moonlight spills across the polished white birch planks as it trickles through the open driftwood window.  Painted a deep green that mimics the jungle canopy, the walls that surround the room are uninterrupted save for various oak brown mounted shelves that house a variety of folded clothing, while an open carved oak wardrobe occupies one corner and is filled with hanging garments."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20716": "southeast",
+      "20719": "east"
+    },
+    "timeto": {
+      "20716": 0.2,
+      "20719": 0.2
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 1386,
+    "title": [
+      "[Cairnfang Falls]"
+    ],
+    "description": [
+      "Clouds of mist rise to the edge of the trail, the bottom of the falls being lost amid the rocks below.  Close to the cliff face the trail turns sharply west, beginning a series of switchbacks to reach the top of the cliff."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "1385": "up",
+      "1387": "down",
+      "9374": "climb rocks"
+    },
+    "timeto": {
+      "1385": 0.2,
+      "1387": 0.2,
+      "9374": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1415,
+      387,
+      1425,
+      397
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:greater orc",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4745030
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 20844,
+    "title": [
+      "[The Firebird, Gangway]"
+    ],
+    "description": [
+      "Beneath a low ceiling of mosaic jeweled tiles, the gangway is an expansive chamber with a wood-paneled floor adorned with flourishes of red brass and brighter scarlet lacquer.  A gold-threaded rug proceeds from a portal in the eastern hull of the ship, a wide arch framed in gilded fireleaf.  Glimaerstones set in heavy, spiraled sconces cast steady light upon the ostentatious chamber."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20876": "west"
+    },
+    "timeto": {
+      "20876": 0.2
+    },
+    "uid": [
+      4903415
+    ]
+  }
+}

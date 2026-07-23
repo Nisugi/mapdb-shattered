@@ -1,0 +1,82 @@
+{
+  "room": {
+    "id": 2811,
+    "title": [
+      "[Northern Slopes, Rocky Incline]"
+    ],
+    "description": [
+      "The precarious path down the steep face of the bluff levels off briefly, forming a small ledge with dangerously unstable edges.  Wind whips by, buffeting the precipice with sleet and snow.  Lodged pitifully in a pile of boulders next to the sheer rock face lies the carcass of an antelope.  Its limbs are broken across the granite, and little more than a pile of hide and protruding bones remains of the graceful creature, mute testament to the brutality of the region."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2810": ";e move 'climb rocks'",
+      "2812": "up"
+    },
+    "timeto": {
+      "2810": 0.2,
+      "2812": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      431,
+      1184,
+      441,
+      1194
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "azure iceblossom",
+      "bolmara lichen",
+      "bright blue iceblossom",
+      "bright green iceblossom",
+      "bright red iceblossom",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "fiery red iceblossom",
+      "golden aster",
+      "handful of snowberries",
+      "ice blue iceblossom",
+      "iceblossoms",
+      "ironfern root",
+      "lavender iceblossom",
+      "light red iceblossom",
+      "lingonberry",
+      "orange rowanberry",
+      "pale green iceblossom",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "peach iceblossom",
+      "pennyroyal stem",
+      "pink iceblossom",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "silver iceblossom",
+      "small loganberry",
+      "snow lily",
+      "snow white iceblossom",
+      "snowberries",
+      "soft orange iceblossom",
+      "soft yellow iceblossom",
+      "some angelica root",
+      "some arctic moss",
+      "some bolmara lichen",
+      "some tundra grass",
+      "some valerian root",
+      "some wingstem root",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "winter rose",
+      "yellow iceblossom"
+    ],
+    "uid": [
+      4563026
+    ]
+  }
+}

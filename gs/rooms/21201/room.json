@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21201,
+    "title": [
+      "[Reim Castle, Laundry Room]"
+    ],
+    "description": [
+      "A large cubby is carved into the side of the whitewashed wall, stacked high with crates of crisp linens.  Next to the crates, a large hamper is filled with soiled sheets and blankets.  A single clothesline is strung from wall to wall, a collection of towels hanging from it."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21174": "north",
+      "21202": "southeast"
+    },
+    "timeto": {
+      "21174": 0.2,
+      "21202": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      374,
+      419,
+      387
+    ]
+  }
+}

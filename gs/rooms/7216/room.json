@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7216,
+    "title": [
+      "[Underbarrow, Tunnels]"
+    ],
+    "description": [
+      "A deep chill laces the air, clammy against your skin.  Bones litter the floor of the tunnel, glossed with frost and covered with small bits of flesh and tendon.  Spiderwebs curtain the stone walls and glisten with crystals of ice in the low light.  A fine layer of dust lies over the tunnel like a blanket, disturbed only by scuffed footprints and other disturbing signs of movement."
+    ],
+    "paths": [
+      "Obvious exits: east, west, northwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7215": "northwest",
+      "7217": "east",
+      "7222": "west"
+    },
+    "timeto": {
+      "7215": 0.2,
+      "7217": 0.2,
+      "7222": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      624,
+      213,
+      634,
+      223
+    ],
+    "tags": [
+      "cave moss",
+      "creature:albino tomb spider",
+      "creature:arch wight",
+      "creature:giant albino tomb spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some cave moss",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2162114
+    ]
+  }
+}

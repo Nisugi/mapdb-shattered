@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22264,
+    "title": [
+      "[Jousting Fields, Viewing Stands]"
+    ],
+    "description": [
+      "Crowded with wooden benches painted cobalt, the viewing stands look out over the lists and hopeful champions on their mounts.  Tavern wenches circulate through the seating area, each carrying wooden trays weighted with ale-filled tankards, skillfully dodging pinching hands.  A forgotten pennant lies draped over a straw bale near a short row of steps leading down to the road."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": false,
+    "wayto": {
+      "22263": "down"
+    },
+    "timeto": {
+      "22263": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      587,
+      527,
+      629,
+      567
+    ],
+    "uid": [
+      8208731
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 9643,
+    "title": [
+      "[Temple Courtyard]"
+    ],
+    "description": [
+      "The sound of trickling water from a recent rain should be relaxing, yet in time the monotony of the noise begins to wear at the nerves as the water itself has worn the stone wall of the courtyard."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "9642": "northeast",
+      "9644": "southeast"
+    },
+    "timeto": {
+      "9642": 0.2,
+      "9644": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      661,
+      689,
+      671,
+      699
+    ],
+    "tags": [
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "Imaera's Lace",
+      "luckbloom blossom",
+      "motherwort",
+      "pink passionflower",
+      "pothinir grass",
+      "purple passionflower",
+      "red passionflower",
+      "soft white mushroom",
+      "wavepetal blossom",
+      "white passionflower",
+      "withered black mushroom",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      2191016
+    ]
+  }
+}

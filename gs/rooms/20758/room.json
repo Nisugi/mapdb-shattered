@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20758,
+    "title": [
+      "[Windfellow Tower, Second Floor]"
+    ],
+    "description": [
+      "Once again, the staircase ceases its rise and forms another flat platform.  Doors of various shapes and sizes litter the walls, and the floor in this area is heavily scratched, in direct contrast to the relatively smooth surfaces of the rest of the visible stone.  A blood red orb is perched on a metal stand against one wall, glowing just brightly enough to bathe the area in a sanguine hue."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20755": "go steps",
+      "20759": "go alcove",
+      "20760": "go dingy door",
+      "20809": "go staircase",
+      "20811": "go fel door",
+      "20813": "northeast"
+    },
+    "timeto": {
+      "20755": 0.2,
+      "20759": 0.2,
+      "20760": 0.2,
+      "20809": 0.2,
+      "20811": 0.2,
+      "20813": 0.2
+    }
+  }
+}

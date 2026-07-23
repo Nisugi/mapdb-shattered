@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21693,
+    "title": [
+      "[Molskroen Hall, Terrace Entry]"
+    ],
+    "description": [
+      "Starlight trickles in through a set of double glass doors, the silvery light pooling on the polished linden floor and illuminating the narrow hallway with its pale radiance.  White stucco walls stand opposite the entry, their dimpled faces pristine and unmarred by decoration or design.  The sound of laughter and general merriment trickles in from the northwest."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21692": "northeast",
+      "21694": "go doors",
+      "21695": "southwest"
+    },
+    "timeto": {
+      "21692": 0.2,
+      "21694": 0.2,
+      "21695": 0.2
+    },
+    "uid": [
+      7118509
+    ]
+  }
+}

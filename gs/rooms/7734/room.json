@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7734,
+    "title": [
+      "[Mossy Caverns, Small Room]"
+    ],
+    "description": [
+      "You find yourself in a small roughly hewn room.  There are signs of recent excavation; however, the room appears to have been abandoned in a hurry.  To the south, the digging has revealed a natural tunnel.  A faint luminescence emanates from the tunnel opening."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7694": "go hole",
+      "7735": "go opening"
+    },
+    "timeto": {
+      "7694": 0.2,
+      "7735": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      947,
+      1002,
+      957,
+      1012
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "cave moss",
+      "creature:dark vysan",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "some bur-clover root",
+      "some cave moss",
+      "some pothinir grass",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4381001
+    ]
+  }
+}

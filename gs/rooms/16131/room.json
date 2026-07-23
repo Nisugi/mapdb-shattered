@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 16131,
+    "title": [
+      "[Timor's, House Annex Hallway]"
+    ],
+    "description": [
+      "The hallway floor is warped and uneven.  Ceramic oil lamps hang from the ceiling, bathing the hallway in a flickering light."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "16129": ";e move 'south' while checkpaths('south')",
+      "16133": ";e move 'north' while checkpaths('north')",
+      "17682": ";e fput 'search'; waitrt?; fput 'search'; move 'go trapdoor'"
+    },
+    "timeto": {
+      "16129": 1.0,
+      "16133": 1.0,
+      "17682": 3.4
+    },
+    "image": "rr-warrens-1266380776.png",
+    "image_coords": [
+      853,
+      1025,
+      891,
+      1063
+    ],
+    "tags": [
+      "meta:mapcategory:River's Rest",
+      "meta:mapname:River's Rest - Warrens",
+      "meta:mapshortname:Warrens",
+      "no forageables"
+    ],
+    "uid": [
+      5001052
+    ]
+  }
+}

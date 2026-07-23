@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19244,
+    "title": [
+      "[Feywrot Mire, Bald Cypress Arc]"
+    ],
+    "description": [
+      "Several discarded, broken mining tools lay in a heap near the edge of a steeply graded slope, a rust-colored circle of mud, devoid of plants, splaying out around them.  The remainder of the shoreline is crowded with black gum, which spill into the water to mix with larger stands of bald cypress trees draped with gray-green moss."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19220": "north",
+      "19245": "south"
+    },
+    "timeto": {
+      "19220": 0.2,
+      "19245": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      990,
+      454,
+      1029,
+      491
+    ]
+  }
+}

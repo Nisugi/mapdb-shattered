@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19357,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "Water ash ranging from small shrubs to grown specimens twenty feet tall dominate this stretch of ground.  Small sections of bark have been cleanly incised from the trunks, in too calculated a pattern to have been done by area creatures.  A small muddy canvas tent stands open beneath the trees.  Kettles of boiled potions rest beside a rock-lined firepit, wisps of steam occasionally escaping from beneath their heavy lids."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19356": "northeast",
+      "19358": "go tent",
+      "19359": "southwest"
+    },
+    "timeto": {
+      "19356": 0.2,
+      "19358": 0.2,
+      "19359": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      392,
+      190,
+      428,
+      226
+    ]
+  }
+}

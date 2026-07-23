@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20753,
+    "title": [
+      "[Windfellow's Retreat, Dungeon]"
+    ],
+    "description": [
+      "This space is completely flooded and the water is a few feet deep in every direction, though there is no apparent source for the water.  The light is sparse and appears to be emanating from luminescent fungi in the cracks of the stone walls.  Littering the walls are a variety of shackles, all of which are in various states of disrepair."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20752": "go metal door",
+      "20754": "go splintered door",
+      "20791": "go black door",
+      "20792": "go gate",
+      "20794": "south"
+    },
+    "timeto": {
+      "20752": 0.2,
+      "20754": 0.2,
+      "20791": 0.2,
+      "20792": 0.2,
+      "20794": 0.2
+    }
+  }
+}

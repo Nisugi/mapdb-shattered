@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 11976,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "A lone apple tree sits by the edge of the path, looking quite out of place amongst the oak and modwir that surround it on every side, like a family hound plopped unexpectedly in the center of a pack of wolves.  The path twists back to the southeast, toward a huge wall of stone and ivy."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11949": "southeast",
+      "11977": "north"
+    },
+    "timeto": {
+      "11949": 0.2,
+      "11977": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      277,
+      572,
+      287,
+      582
+    ],
+    "tags": [
+      "some basal moss",
+      "some bolmara lichen",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root"
+    ],
+    "uid": [
+      17002302
+    ]
+  }
+}

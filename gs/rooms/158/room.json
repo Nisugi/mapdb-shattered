@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 158,
+    "title": [
+      "[Ta'Illistim, BriarStone Wey]"
+    ],
+    "description": [
+      "The cobblestone wey passes between identical rows of town homes.  Built of sturdy greystone, they feature tall staircases with cast iron railings leading up to grey-pillared entryways.  On the ground floor, tall windows draped with turquoise and silver curtains reach from floor to ceiling, while the upper stories feature smaller windows, many of which are open to catch the gentle breeze that wanders through the city."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "157": "northeast",
+      "159": "southwest"
+    },
+    "timeto": {
+      "157": 0.2,
+      "159": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      386,
+      500,
+      407,
+      520
+    ],
+    "uid": [
+      13101014
+    ]
+  }
+}

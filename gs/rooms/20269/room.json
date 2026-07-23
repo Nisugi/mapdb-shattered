@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20269,
+    "title": [
+      "[Caligos Isle, Leviathans' Rest]"
+    ],
+    "description": [
+      "Three sun-bleached skeletal orcas, likely a mama, papa, and baby, rest together in shallow pools between jagged peaks.  Bits of leathery, black and white hide cling in scattered patches across each creature's bony structures, as if refusing to surrender its former identity.  The smallest skeleton is missing its head and much of its ribcage, and trails of bone shards litter the treacherous slope below."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20266": "east",
+      "20270": "go tent",
+      "20271": "go archway",
+      "20272": "west"
+    },
+    "timeto": {
+      "20266": 0.2,
+      "20270": 0.2,
+      "20271": 0.2,
+      "20272": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      182,
+      594,
+      194,
+      609
+    ]
+  }
+}

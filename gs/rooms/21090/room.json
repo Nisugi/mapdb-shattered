@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21090,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Spanning the gap between two standing stones on either side of a narrow pass, a towering gate cuts off the road leading out of the village.  A heap of rusty spears are piled next to an empty guard post stationed in the shadow of a steep hillside bestrewn with brushwood and boulders."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21073": "south",
+      "21091": "go gate"
+    },
+    "timeto": {
+      "21073": 0.2,
+      "21091": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      702,
+      770,
+      716,
+      783
+    ]
+  }
+}

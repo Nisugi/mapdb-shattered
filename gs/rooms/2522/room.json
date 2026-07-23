@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 2522,
+    "title": [
+      "[Blue Glacier, Mountain Pass]"
+    ],
+    "description": [
+      "All the climbing up and down over the icy rocks of this pass has exhausted you -- the bitter cold has taken its toll as well.  The ever-present wind with all its whistling and howling has come close to driving you mad.  What you wouldn't give for a hot bath, a good meal, and a tankard of mulled wine!"
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2521": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'northeast'",
+      "2523": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'west'"
+    },
+    "timeto": {
+      "2521": 0.2,
+      "2523": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      1066,
+      554,
+      1076,
+      564
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "calamintha blossom",
+      "creature:ghost wolf",
+      "ironfern root",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snowberries",
+      "some arctic moss",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4044115
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 1103,
+    "title": [
+      "[Dead Plateau]"
+    ],
+    "description": [
+      "A narrow causeway of basalt rock leads between the edge of the plateau to the southwest and a wide, parallel crevice to the northeast.  The fierce wind, whirling and gusting, threatens to push you off the plateau's edge should your balance fail.  The fall would not be pleasant.  Several hundred feet straight down from the edge, piles of jagged rocks gleam dully in the moonlight, grinning rows of sharp stone teeth that eagerly await a plummeting body.",
+      "A narrow causeway of basalt rock leads between the edge of the plateau to the southwest and a wide, parallel crevice to the northeast.  The fierce wind, whirling and gusting, threatens to push you off the plateau's edge should your balance fail.  The fall would not be pleasant.  Several hundred feet straight down from the edge, piles of jagged rocks gleam brightly in the sunlight, grinning rows of sharp stone teeth that eagerly await a plummeting body."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1102": "southeast",
+      "1104": "northwest"
+    },
+    "timeto": {
+      "1102": 0.2,
+      "1104": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1090,
+      947,
+      1100,
+      957
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ephlox moss",
+      "luckbloom blossom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13001007
+    ]
+  }
+}

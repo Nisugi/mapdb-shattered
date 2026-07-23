@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 14719,
+    "title": [
+      "[Geyser Flats, Mud Pots]"
+    ],
+    "description": [
+      "The flats slope downward to the south with gentle eddies of rock that grew from erupting underground furnaces.  A few pits cluster beside the trail to the west, full of steaming muck.  Every so often a trapped bubble of steam escapes the clutches of the mud, making a loud plopping sound as it bursts, and spraying the pit's perimeter with a shower of mud."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "14695": "southeast",
+      "18076": "north"
+    },
+    "timeto": {
+      "14695": 0.2,
+      "18076": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      602,
+      242,
+      612,
+      251
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:ash hag",
+      "creature:fire giant",
+      "creature:fire ogre",
+      "creature:lava troll",
+      "golden hook mushroom",
+      "pothinir grass",
+      "some bolmara lichen",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "wingstem root"
+    ],
+    "uid": [
+      3023023
+    ]
+  }
+}

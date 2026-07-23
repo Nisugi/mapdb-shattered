@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 24655,
+    "title": [
+      "[Castle Mitch, Hallway]"
+    ],
+    "description": [
+      "Illuminated from the light that spills forth from the plastic dome above, the corridor is painted in a variety of strange hues.  A blood red door stands opposite some huge wooden doors, each a contrast to the other.  Culminating in a workshop, the corridor induces a vertigo-like effect when gazing down for too long."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "24656": ";e fput 'stow all';fput 'get my kroderine key';fput 'unlock wooden doors with kroderine key'; fput 'open wooden doors';move 'go wooden doors';fput 'stow all'",
+      "24657": "go blood door",
+      "24658": "go workshop",
+      "24659": "go maintenance door",
+      "24660": "go dome",
+      "24653": "east"
+    },
+    "timeto": {
+      "24656": 0.2,
+      "24657": 0.2,
+      "24658": 0.2,
+      "24659": 0.2,
+      "24660": 0.2,
+      "24653": 0.2
+    },
+    "uid": [
+      13040105
+    ]
+  }
+}

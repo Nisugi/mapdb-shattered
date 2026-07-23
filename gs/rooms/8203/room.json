@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 8203,
+    "title": [
+      "[Sea Caverns, Crawl Space]"
+    ],
+    "description": [
+      "The rough-hewn stone walls have narrowed, becoming nothing more than a crawl space.  The darkness here is almost a palpable thing, making the thought of fresh air and sunlight difficult to imagine."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8202": "northwest",
+      "8204": "south"
+    },
+    "timeto": {
+      "8202": 0.2,
+      "8204": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      553,
+      156,
+      563,
+      166
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391014
+    ]
+  }
+}

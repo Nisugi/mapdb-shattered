@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 12067,
+    "title": [
+      "[Old Ta'Faendryl, North]"
+    ],
+    "description": [
+      "An oak tree divides the animal trail running along the perimeter of the wall into two narrow paths that circle its trunk then merge once more on the other side.  A thick carpet of leaves and a sprinkling of acorns cover the ground beneath its branches.  Young saplings sprout near the edge of the path, but are nearly unnoticeable amongst the underbrush."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12060": "west",
+      "12073": "northeast",
+      "22466": "climb tree"
+    },
+    "timeto": {
+      "12060": 0.2,
+      "12073": 0.2,
+      "22466": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      670,
+      227,
+      680,
+      237
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some acantha leaf",
+      "some basal moss",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root",
+      "wild orchid",
+      "wood violet"
+    ],
+    "uid": [
+      17004117
+    ]
+  }
+}

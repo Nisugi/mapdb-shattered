@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 627,
+    "title": [
+      "[East Woods, Tunnel]"
+    ],
+    "description": [
+      "The scent of damp earth, dark and musty, fills the hole.  Broken tree roots protrude from the dirt walls and there are signs of claw marks scored deep within the packed soil.  Near the bottom of the hole is a large, rounded burrow extending deeper into the ground."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "628": ";e fput 'kneel'; move 'go burrow'; fput 'stand'",
+      "11906": "up"
+    },
+    "timeto": {
+      "628": 0.4,
+      "11906": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1295,
+      604,
+      1303,
+      612
+    ],
+    "tags": [
+      "meta:mapcategory:Elven Nations",
+      "meta:mapname:Elven Nations - Old Ta'Faendryl",
+      "meta:mapshortname:Old Ta'Faendryl"
+    ],
+    "uid": [
+      17002236
+    ]
+  }
+}

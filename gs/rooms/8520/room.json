@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 8520,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This part of the forest bears the scars of a recent fire.  Though none of the bigger trees were killed, they were badly damaged and blackened."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8519": "southwest",
+      "8521": "east"
+    },
+    "timeto": {
+      "8519": 0.2,
+      "8521": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      848,
+      759,
+      858,
+      769
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16017
+    ]
+  }
+}

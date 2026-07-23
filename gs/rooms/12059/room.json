@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12059,
+    "title": [
+      "[Old Ta'Faendryl, North Gate]"
+    ],
+    "description": [
+      "Age and the steady seepage of water have conquered the northern wall of the city, undermining the foundations until the entire structure has slumped into a position more horizontal than vertical.  However, the collapsed structure still serves as a barrier, blocking even the gateway that once opened out to the surrounding forest."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12058": "west",
+      "12060": "east",
+      "12063": "south",
+      "12066": "southeast"
+    },
+    "timeto": {
+      "12058": 0.2,
+      "12060": 0.2,
+      "12063": 0.2,
+      "12066": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      617,
+      225,
+      627,
+      235
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      17004115
+    ]
+  }
+}

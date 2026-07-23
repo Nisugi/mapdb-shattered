@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 13450,
+    "title": [
+      "[Highpark, Nob Hill]"
+    ],
+    "description": [
+      "Where the cobblestone lane turns a corner, an imposing marble statue guards the curve.  High above on its pedestal, the muscular figure of a man battles a rearing steed, its mane, tail and curled forelegs creating lyrical harmonies of curve and balance.  Houses watch the frozen tableau, their facades as timeless as the eternal struggle they observe."
+    ],
+    "paths": [
+      "Obvious paths: east, down"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13336": "down",
+      "13451": "east"
+    },
+    "timeto": {
+      "13336": 0.2,
+      "13451": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1454,
+      160,
+      1471,
+      179
+    ],
+    "tags": [
+      "small daisy",
+      "some sovyn clove",
+      "stargazer lily"
+    ],
+    "uid": [
+      710118
+    ]
+  }
+}

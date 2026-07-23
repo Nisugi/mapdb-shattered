@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 1063,
+    "title": [
+      "[Glo'antern Moor]"
+    ],
+    "description": [
+      "A tall grey boulder stands to the south, blocking passage in the direction.  The bulk of its mass extends to the west, while the trail skirts around it to the southeast.  Fat white grubs as large as a giantman's finger feed along the edge of the boulder, underneath its sheltering side in the thick rich loam of decomposing grasses.  Their bodies ooze and pulsate as they move along in search of more digestible matter."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1062": "north",
+      "1064": "southeast"
+    },
+    "timeto": {
+      "1062": 0.2,
+      "1064": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      877,
+      685,
+      887,
+      695
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:centaur",
+      "cuctucae berry",
+      "fairy primrose",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13001049
+    ]
+  }
+}

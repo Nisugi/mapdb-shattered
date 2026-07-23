@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 1091,
+    "title": [
+      "[Dead Plateau, River Chasm]"
+    ],
+    "description": [
+      "A torrent erupts from the face of the plateau several hundred feet below.  Clear, sparkling water pours out of a chasm and cascades to the low mountain range below, drifting off to the southeast as a silver ribbon.  Though the river appears to provide ample water, no trees dot the river's edge as far as the eye can see.  The chasm itself yawns before you a hundred feet wide, effectively blocking progress along the plateau's edge to the west.",
+      "A torrent erupts from the face of the plateau several hundred feet below.  Clear, sparkling water pours out of a chasm and cascades to the low mountain range below, drifting off to the southeast as a blue ribbon.  Though the river appears to provide ample water, no trees dot the river's edge as far as the eye can see.  The chasm itself yawns before you a hundred feet wide, effectively blocking progress along the plateau's edge to the west."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1090": "east",
+      "1092": "northwest"
+    },
+    "timeto": {
+      "1090": 0.2,
+      "1092": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1246,
+      980,
+      1256,
+      990
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ironfern root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001020
+    ]
+  }
+}

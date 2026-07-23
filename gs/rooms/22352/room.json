@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22352,
+    "title": [
+      "[Cysaelotar, Garden Descent]"
+    ],
+    "description": [
+      "Mist hugs the ground, creating tiny clouds that skip across mingling snow-dappled alpine grass and bristle-headed sedge that spreads throughout the area.  Granite walls are barely visible to the north, where the air thickens to a veritable fog of chilly, rolling and tumbling in the air in front of a set of descending natural rock steps.  Opposite, white rock cress climbs the grassy mound amid clumps of half-melted snow, the duo bringing a bit of brightness under the shadow of the nearby mountain peaks."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22343": "southwest",
+      "22353": "go enclosure",
+      "22354": "go pavilion",
+      "22355": "go tent",
+      "22361": "southeast"
+    },
+    "timeto": {
+      "22343": 0.2,
+      "22353": 0.2,
+      "22354": 0.2,
+      "22355": 0.2,
+      "22361": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1239,
+      453,
+      1282,
+      496
+    ],
+    "uid": [
+      8208746
+    ]
+  }
+}

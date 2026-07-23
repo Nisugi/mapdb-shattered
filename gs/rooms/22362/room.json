@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22362,
+    "title": [
+      "[Caravan Trail]"
+    ],
+    "description": [
+      "The terrain is rough with pockets of rimy rocks, alpine clubmoss sprouting from between the cracks like verdant, clustered fingers.  Ground cedar grows in abundance on scattered patches of flat land, creating an ideal cushion for selectively placed morduska hide tents.  Tan camel furs, extra protection against the brisk air, drape over the peaked shelters.  A trail wends by the pyramidal saxifrage lining the base of a towering granite escarpment."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": false,
+    "wayto": {
+      "22336": "south",
+      "22363": "go verdigris tent",
+      "22364": "go linen tent",
+      "22366": "northeast"
+    },
+    "timeto": {
+      "22336": 0.2,
+      "22363": 0.2,
+      "22364": 0.2,
+      "22366": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1021,
+      452,
+      1064,
+      494
+    ],
+    "uid": [
+      8208754
+    ]
+  }
+}

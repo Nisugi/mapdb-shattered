@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 14619,
+    "title": [
+      "[Woodlands, Forest Path]"
+    ],
+    "description": [
+      "Branches cross overhead, shading the path as the forest becomes thicker.  Despite the heavy growth of trees, the path seems well-kept and the underbrush has been trimmed back, revealing occasional small houses set among the trunks. Looking through the trees, you see the edge of a rocky ravine falling off just to the north, and the path continues to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "219": "go trail",
+      "14620": "go glade",
+      "20903": "southwest"
+    },
+    "timeto": {
+      "219": 0.2,
+      "14620": 0.2,
+      "20903": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      557,
+      489,
+      577,
+      509
+    ],
+    "tags": [
+      "bloodwood twig",
+      "some acantha leaf",
+      "some basal moss",
+      "some haphip root",
+      "stick",
+      "wild pink geranium"
+    ],
+    "uid": [
+      700361
+    ]
+  }
+}

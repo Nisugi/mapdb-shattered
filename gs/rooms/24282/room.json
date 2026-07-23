@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24282,
+    "title": [
+      "[Seething Crescent, Excavation]"
+    ],
+    "description": [
+      "Luminous clusters of crystal pulse from the ground and walls, illuminating colossal geodes studding the walls.  The gems reflect the glow in a symphony of prismatic hues, illuminating the pathway in surges of light that reveal a fine blanket of crystalline dust.  It leads toward a great mineral column sprouting from the craggy ground at the chamber's center, chips and chunks hacked out of its bulk suggesting recent efforts to harvest the formation."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24283": "northwest",
+      "24279": "south"
+    },
+    "timeto": {
+      "24283": 0.2,
+      "24279": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      887,
+      468,
+      916,
+      502
+    ],
+    "uid": [
+      13041221
+    ]
+  }
+}

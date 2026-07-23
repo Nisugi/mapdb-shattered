@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 6041,
+    "title": [
+      "[Yander's Farm, Farmland Road]"
+    ],
+    "description": [
+      "The farmland road bends west and northeast on its way between the fields.",
+      "The farmland road bends west and northeast on its way between the fields.  The culvert on the northern side of the road turns and crosses the road to join with the culvert on the southern side of the road, and together they meander off to the southwest.  Wide cedar planks form a flat bridge spanning the northern culvert's change of course.  A spacious wheat field waves in the wind to the north, while a wide, rocky patch of ground harbors a turnip patch to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Yander's Farm",
+    "wayto": {
+      "6024": "northeast",
+      "6042": "west"
+    },
+    "timeto": {
+      "6024": 0.2,
+      "6042": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      618,
+      428,
+      628,
+      438
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some calamia fruit",
+      "some mistweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14005018
+    ]
+  }
+}

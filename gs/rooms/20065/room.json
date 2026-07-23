@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20065,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Large mango trees grow along the sides of the slow moving river, their branches hanging heavily toward the water below.  Leafy green ferns crowd around the trees, thick and abundant along the banks.  Several flowering plants add color to the waterway, each blossom a bright spot.  A faint scent of salt air drifts from the east, giving hint to the unseen ocean."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, southwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20059": "southwest",
+      "20066": "north",
+      "20071": "south",
+      "20074": "east"
+    },
+    "timeto": {
+      "20059": 0.2,
+      "20066": 0.2,
+      "20071": 0.2,
+      "20074": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1461,
+      660,
+      1480,
+      679
+    ]
+  }
+}

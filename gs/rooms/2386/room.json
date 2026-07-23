@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 2386,
+    "title": [
+      "[Icemule Trace, West Road]"
+    ],
+    "description": [
+      "The cobblestone road ends at the large western gate here.  Through the gate you see vast plains of grass about as tall as a halfling, with very few trees for cover."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2380": "north",
+      "2387": "south",
+      "3229": "go gate",
+      "3230": "east"
+    },
+    "timeto": {
+      "2380": 0.2,
+      "2387": 0.2,
+      "3229": 0.2,
+      "3230": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      138,
+      786,
+      174,
+      822
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042101
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 500,
+    "title": [
+      "[Coastal Cliffs]"
+    ],
+    "description": [
+      "A low, flat rock rests beside the path.  A seedy patch of fragrant wildflowers grows beside it.  The wind seems gentler, and it is slightly warmer here.  Moonlight illuminates the area with a soft glow.",
+      "A low, flat rock rests beside the path.  A seedy patch of fragrant wildflowers grows beside it.  The wind seems gentler, and it is slightly warmer here, perhaps because there are no trees nearby to lend their shade."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "499": "east",
+      "501": "west"
+    },
+    "timeto": {
+      "499": 0.2,
+      "501": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      74,
+      799,
+      84,
+      809
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:carrion worm",
+      "creature:sea nymph",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "some brostheras grass",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      67019
+    ]
+  }
+}

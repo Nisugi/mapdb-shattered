@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 20574,
+    "title": [
+      "[Dunh's Lab, Front Room]"
+    ],
+    "description": [
+      "Freshly painted white walls surround this stark room.  A strangely designed lantern at the center of the ceiling washes the room in a bright and remarkably steady light.  No dirt or other debris can be spotted anywhere.  A workbench, a sales table and a display stand have been crammed into one corner of the room, somewhat haphazardly."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20573": "out"
+    },
+    "timeto": {
+      "20573": 0.2
+    },
+    "uid": [
+      8212412
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 5490,
+    "title": [
+      "[Vornavis, Outlands Road]"
+    ],
+    "description": [
+      "A broad, barren mound of earth punctuated with dozens of slit-shaped holes, and littered with the clean-picked bones of small animals, marks this area as a prairie earwig warren.  The mound appears to have grown recently and is beginning to encroach upon the road."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5489": "west",
+      "5491": "east"
+    },
+    "timeto": {
+      "5489": 0.2,
+      "5491": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      763,
+      920,
+      773,
+      930
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4215720
+    ]
+  }
+}

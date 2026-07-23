@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19163,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "An algal mat covers the stretch of water just next to the shore, and further out, the water moves quickly, shifting and swirling, as the barely-there current carries it in a southwesterly direction.  Although clusters of cypress are visible further north, few trees are present here, the foliage instead dominated by wild brush."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19162": "southeast",
+      "19164": "northwest"
+    },
+    "timeto": {
+      "19162": 0.2,
+      "19164": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      343,
+      598,
+      377,
+      634
+    ]
+  }
+}

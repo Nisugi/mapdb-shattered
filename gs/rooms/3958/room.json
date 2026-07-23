@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3958,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "You carefully pick your way around the bits and pieces of debris.  Just thinking about the nature of this debris makes you a bit nauseous.  The smell of the place is revolting, making matters even worse."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "wayto": {
+      "3937": ";e move 'southwest' while checkpaths('southwest') and (checkpaths.length <= 2); move 'northeast' while checkpaths('northeast') and (checkpaths.length != 8)"
+    },
+    "timeto": {
+      "3937": 1.6
+    }
+  }
+}

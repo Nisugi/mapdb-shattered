@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 2558,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "The way to the east ends in an icy abyss.  The chasm's bottom cannot be seen, and you move carefully away from the edge, hoping the wind will not shove you over and to your death.",
+      "The way to the east ends in an icy abyss.  Stinging snow and darkness make it impossible to see to the chasm's bottom, and you move carefully away from the edge, hoping the wind will not shove you over and to your death."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west, northwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2557": "go chasm",
+      "2559": "northwest",
+      "3550": "southwest",
+      "3559": "west"
+    },
+    "timeto": {
+      "2557": 0.2,
+      "2559": 0.2,
+      "3550": 0.2,
+      "3559": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1082,
+      538,
+      1092,
+      548
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153020
+    ]
+  }
+}

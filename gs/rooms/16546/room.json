@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16546,
+    "title": [
+      "[The Garnet Moth]"
+    ],
+    "description": [
+      "Enclosed by glazed bamboo walls, the shop features a potted palm tree in the center of its bamboo floor.  A painted native mask hangs under the skylight-set ceiling.  Right near the front is a long mistwood counter and an aqua-hued seaglass display."
+    ],
+    "paths": [
+      "Obvious exits: north, south, out"
+    ],
+    "wayto": {
+      "12269": "out",
+      "16604": "south",
+      "16605": "north"
+    },
+    "timeto": {
+      "12269": 0.2,
+      "16604": 0.2,
+      "16605": 0.2
+    }
+  }
+}

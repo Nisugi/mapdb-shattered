@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 17732,
+    "title": [
+      "[Empath Guild, Storage Room]"
+    ],
+    "description": [
+      "Four torches set into stands in the four corners of the room illuminate the narrow rectangular chamber and its dirt floor.  A strong smell of mildew fills the room and several mushrooms sprout downwards from the ceiling.  The room is empty but for a large wood closet and dust bin."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "wayto": {
+      "17731": "climb stairs",
+      "17740": "south"
+    },
+    "timeto": {
+      "17731": 0.2,
+      "17740": 0.2
+    },
+    "tags": [
+      "empath alchemy cleaning supplies"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 2441,
+    "title": [
+      "[Clovertooth Hall, Lockers]"
+    ],
+    "description": [
+      "A shiny orange curtain covers the north wall, marking the entrance to a locker booth.  The hallway branches off here, with more locker booths visible to the southeast and northeast."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2440": "west",
+      "2442": "northeast",
+      "2450": "southeast"
+    },
+    "timeto": {
+      "2440": 0.2,
+      "2442": 0.2,
+      "2450": 0.2
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 13701,
+    "title": [
+      "[Malwith Inn, Casu's Coffee]"
+    ],
+    "description": [
+      "Warmly lit, the shop is cozy and smells of fresh coffee.  Several mugs sit atop a wood stove, that fills one corner, its metal black as night.  A mistwood counter is filled with a wide assortment of flavorings and accessories.  A shelf, fitted with small bins, holds several packets of coffee."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor Inns",
+    "wayto": {
+      "13700": "go door",
+      "23269": "go stairway"
+    },
+    "timeto": {
+      "13700": 0.2,
+      "23269": 0.2
+    },
+    "uid": [
+      14102008
+    ]
+  }
+}

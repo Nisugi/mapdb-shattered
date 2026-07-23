@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14857,
+    "title": [
+      "[Halcyon Hills, Forest Trail]"
+    ],
+    "description": [
+      "Meandering through the shadows of the imposing trees, the path takes a skip over a small stream gurgling across its path.  The rill's banks are cloaked in shadow, and its song graces the night.  It has the transient appearance of being short-lived, but, at the same time, an ageless, ancient quality.  The songs of frogs can be heard, their authors hidden in the moss and ferns standing guard over the water.",
+      "Meandering through the imposing trees, the path takes a skip over a small stream gurgling across its path.  The rill's banks are rich with green moss, and the stones of its bed are mottled.  It has the transient appearance of being short-lived, but, at the same time, an ageless, ancient quality.  The songs of frogs can be heard, their authors hidden in the moss and ferns standing guard over the water."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14856": "east",
+      "14858": "southwest"
+    },
+    "timeto": {
+      "14856": 0.2,
+      "14858": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      208,
+      281,
+      231,
+      305
+    ],
+    "uid": [
+      101029
+    ]
+  }
+}

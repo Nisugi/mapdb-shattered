@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 2640,
+    "title": [
+      "[Lake of Tears]"
+    ],
+    "description": [
+      "Currents roil the tepid water, with bits of debris and sand caught in a hectic dance.  Overhead, light filters down in shifting beams, which flicker at the mercy of the water's movement.  A shadowy opening creates a fissure in the rock walls, and below that, the lake descends into darkness."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "wayto": {
+      "2639": ";e move 'swim up'; sleep 1; waitrt?",
+      "2641": ";e move 'swim down'; sleep 1; waitrt?",
+      "2642": ";e move 'swim opening'; sleep 1; waitrt?"
+    },
+    "timeto": {
+      "2639": 5.0,
+      "2641": 5.0,
+      "2642": 5.0
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      37,
+      246,
+      45,
+      254
+    ]
+  }
+}

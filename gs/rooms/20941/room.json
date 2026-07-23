@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20941,
+    "title": [
+      "[Delirium Manor, Attic Landing]"
+    ],
+    "description": [
+      "Only this tiny square of floor space beside the trapdoor is suitable for standing.  The roof pitches steeply downwards from this point in all directions, and moving further would seem a hazardous venture."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20940": "go trapdoor",
+      "20953": "go crawlspace"
+    },
+    "timeto": {
+      "20940": 0.2,
+      "20953": 0.2
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6840,
+    "title": [
+      "[Badlands, Ravine]"
+    ],
+    "description": [
+      "A pair of hills crowds in, and to the north the ground rises swiftly.  The path, if you want to call it that, narrows as it climbs toward the summit of the northernmost of the two hills."
+    ],
+    "paths": [
+      "Obvious paths: south, up"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "6839": "south",
+      "6841": "up"
+    },
+    "timeto": {
+      "6839": 0.2,
+      "6841": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1045,
+      478,
+      1055,
+      488
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "creature:hill troll",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some strigae cactus",
+      "strigae cactus",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root"
+    ],
+    "uid": [
+      374005
+    ]
+  }
+}

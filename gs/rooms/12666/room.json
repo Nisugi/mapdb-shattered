@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12666,
+    "title": [
+      "[Teras Isle, Underwater]"
+    ],
+    "description": [
+      "The total lack of light combined with the increasing cold indicates that the violent vortex of water continues to spiral downward."
+    ],
+    "wayto": {
+      "12662": ";e Room[12677].wayto['12662'].call",
+      "12677": ";e Room[12662].wayto['12677'].call",
+      "22465": ";e Room[12662].wayto['22465'].call"
+    },
+    "timeto": {
+      "12662": 0.2,
+      "12677": 0.2,
+      "22465": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      1046,
+      859,
+      1066,
+      879
+    ],
+    "uid": [
+      3031008
+    ]
+  }
+}

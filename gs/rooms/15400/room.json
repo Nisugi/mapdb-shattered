@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 15400,
+    "title": [
+      "[River's Rest, Minaret]"
+    ],
+    "description": [
+      "A tall minaret, silhouetted against the moonlight, rises out of the thick brambles.  Only the arched entrance of the structure has been cleared of the twisting, impenetrable mass of brambles.  Although the base of the building is obscured, it's obvious from the upper aspects that it's shaped like an eight-sided star.",
+      "A tall minaret rises out of the thick brambles.  Only the arched entrance of the structure has been cleared of the twisting, impenetrable mass of brambles.  Although the base of the building is obscured, it's obvious from the upper aspects that it's shaped like an eight-sided star."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "16024": "southwest",
+      "16064": "go minaret"
+    },
+    "timeto": {
+      "16024": 0.2,
+      "16064": 0.2
+    }
+  }
+}

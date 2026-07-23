@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23442,
+    "title": [
+      "[Alchemical Supplies]"
+    ],
+    "description": [
+      "An archway from the main chamber opens into this side passage, fitted out as a small shop.  Sealed boxes are stacked along the walls and fitted into natural ledges along the sandstone rock face, barely allowing passage around a large oak table that dominates the center of the room.  A pitted steel shelf is fastened along one wall, its rusting surface bending perceptibly under the weight of the various jars stored there."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23440": "out"
+    },
+    "timeto": {
+      "23440": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      767,
+      329,
+      803,
+      365
+    ],
+    "tags": [
+      "sorcerer alchemy shop",
+      "Ta'Vaalor sorcerer alchemy shop"
+    ],
+    "uid": [
+      667017
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24382,
+    "title": [
+      "[Dragonspine, Snowy Trail]"
+    ],
+    "description": [
+      "Creamy white blankets of freshly fallen snow combined with the shadowing effects of the moonlight greatly interfere with one's ability to locate the existing trail versus the edge of the mountain.  Pine needles and other lightweight vegetation, deposited by ceaseless wind gusts, lay atop the frosty bed for a momentary rest until the next blustery relocation."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24383": "down",
+      "24381": "up"
+    },
+    "timeto": {
+      "24383": 0.2,
+      "24381": 0.2
+    },
+    "uid": [
+      13150002
+    ]
+  }
+}

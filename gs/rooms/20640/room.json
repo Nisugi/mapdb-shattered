@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20640,
+    "title": [
+      "[Bloodriven Village, Faida Lane]"
+    ],
+    "description": [
+      "The canted balconies of the buildings that line the street are in permanent shadow from the towering Dragonspine to the east.  A dented wind chime hangs from one such terrace, offering discordant clanking with every breeze."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west, northwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "4471": "southeast",
+      "20600": "northwest",
+      "20604": "west",
+      "20641": "go building"
+    },
+    "timeto": {
+      "4471": 0.2,
+      "20600": 0.2,
+      "20604": 0.2,
+      "20641": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1294,
+      914,
+      1324,
+      939
+    ],
+    "uid": [
+      8214512
+    ]
+  }
+}

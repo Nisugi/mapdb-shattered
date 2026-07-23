@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 529,
+    "title": [
+      "[Ta'Illistim, Shimmarglin Court]"
+    ],
+    "description": [
+      "The imposing facade of the Shimmarglin Inn dominates this corner of the court.  Flanking the inn's doorposts and hanging above each glaesine-paned window, grinning gargoyles stand in stony defense of the lair within.  A trickle of patrons flows through the inn's wide front doors, allowing a short-lived flood of light into the court with each swing of the doors.",
+      "The imposing facade of the Shimmarglin Inn dominates this corner of the court.  Flanking the inn's doorposts and hanging above each glaesine-paned window, grinning gargoyles stand in stony defense of the lair within.  A steady stream of patrons flows through the inn's wide front doors."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "28": "southwest",
+      "188": "go dais",
+      "528": "northwest",
+      "596": "go inn",
+      "718": "northeast"
+    },
+    "timeto": {
+      "28": 0.2,
+      "188": 0.2,
+      "528": 0.2,
+      "596": 0.2,
+      "718": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1342,
+      584,
+      1363,
+      605
+    ],
+    "uid": [
+      13100032
+    ]
+  }
+}

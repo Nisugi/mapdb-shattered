@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20166,
+    "title": [
+      "[Cor'rah, Dark Jungle]"
+    ],
+    "description": [
+      "Darkness blankets the jungle floor, far from the moonlight's reach.  Insects swarm over a fallen log, the smell of fresh, damp soil mingling with the earthy scent of rotting wood.  Both high above and on the ground, all manner of creatures battle for any space not already occupied by greenery.  Knobby, blossom-laden trumpetvines spread over the thick trunks of towering trees, creating a symbiotic relationship between tree, vine, and the insects that the heavily perfumed vines attract."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20142": "southwest",
+      "20165": "south"
+    },
+    "timeto": {
+      "20142": 0.2,
+      "20165": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2122,
+      1380,
+      2139,
+      1400
+    ]
+  }
+}

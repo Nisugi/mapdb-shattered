@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 19115,
+    "title": [
+      "[Albatross, Main Deck]"
+    ],
+    "description": [
+      "Starlight glints off the polished rosewood and mahogany decks.  A heavy dark mahogany door banded with ornate gold filigree leads inside the riverboat, while the deck wraps about it all.  To the northwest, a large foredeck is visible, and to the aft, the large paddlewheel can be seen.  Carefully piled silk rope sits next to a gaily beribboned mahogany gangplank leading off the boat, an iron ring peeking through the layers.",
+      "Sunlight glints off the polished rosewood and mahogany decks.  A heavy dark mahogany door banded with ornate gold filigree leads inside the riverboat, while the deck wraps about it all.  To the northwest, a large foredeck is visible, and to the aft, the large paddlewheel can be seen.  Carefully piled silk rope sits next to a gaily beribboned mahogany gangplank leading off the boat, an iron ring peeking through the layers.",
+      "Sunlight glints off the polished rosewood and mahogany decks.  A mahogany-framed entry inlaid with ornate gold filigree leads inside the riverboat, while the deck wraps about it all.  Carefully piled silk rope sits next to a gaily beribboned mahogany gangplank leading off the boat, which is adorned with carved mistwood albatross perched along the railings."
+    ],
+    "paths": [
+      "Obvious paths: northwest",
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8889": "go gangplank",
+      "19119": "go door",
+      "19122": "northwest",
+      "19138": ";e fput 'search'; move 'go trapdoor'",
+      "19548": "go entry",
+      "19553": "northeast"
+    },
+    "timeto": {
+      "8889": 0.2,
+      "19119": 0.2,
+      "19122": 0.2,
+      "19138": 0.4,
+      "19548": 0.2,
+      "19553": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      233,
+      546,
+      266,
+      580
+    ]
+  }
+}

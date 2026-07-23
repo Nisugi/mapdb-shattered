@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 7131,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "A large amount of rubble lies here, apparently having fallen out of the bottom of the well shaft above you.  Faint trickling noises catch your attention and you look down to notice a fair amount of water running in a streamlet at your feet."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7130": "west"
+    },
+    "timeto": {
+      "7130": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      1136,
+      362,
+      1146,
+      372
+    ],
+    "tags": [
+      "creature:kiramon defender",
+      "creature:kiramon worker",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      41034
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18958,
+    "title": [
+      "[Wine for Two]"
+    ],
+    "description": [
+      "Candles light this part of the pavilion, dispelling the gloom that might otherwise be cast by the heavy velvet curtains that prevent light from falling through the pavilion's scarlet silk walls.  Warm radiance sparkles off an array of wine bottles arranged on an elegant ebony wine rack and the delicately formed glasses atop a maoral shelf."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18957": "south"
+    },
+    "timeto": {
+      "18957": 0.2
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24330,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Fel posts and lintels form a pergola over the path, blending with the darkness of the night.  Benches made of the same wood are shaded within the structure by the draping vines of jasmine covering the columns and top, allowing only the barest trace of starlight to reach the path.  The heady, thick scent of poppies rise from the flowers at the corners of the pergola."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20983": "northwest",
+      "20981": "southeast"
+    },
+    "timeto": {
+      "20983": 0.2,
+      "20981": 0.2
+    },
+    "uid": [
+      14116017
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11277,
+    "title": [
+      "[Zoo, Cage Area]"
+    ],
+    "description": [
+      "The path ends here between two cages, one of them barren of vegetation.  The other has a thick growth of grass and a small stream running through the center."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11276": "north",
+      "11278": "go door"
+    },
+    "timeto": {
+      "11276": 0.2,
+      "11278": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      590,
+      843,
+      600,
+      853
+    ],
+    "tags": [
+      "creature:crocodile",
+      "creature:monkey"
+    ],
+    "uid": [
+      377066
+    ]
+  }
+}

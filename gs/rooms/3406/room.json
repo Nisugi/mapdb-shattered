@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3406,
+    "title": [
+      "[Flashfeet's, Original Outfits]"
+    ],
+    "description": [
+      "Along the back wall of this room, an elegant gold-trimmed glass case bears several unique clothing designs, a small sign positioned neatly above it.  On each adjacent wall, several wide shelves stand evenly spaced, their contents folded in neat stacks.  Dancing light emanating from candelabras placed throughout the room illuminates the wares for sale.  A stately oak desk rests atop an ornate rug in the center of the room.  An older dwarven shopkeeper stands next to the desk, a welcoming smile on his face."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3403": "west",
+      "3407": "east"
+    },
+    "timeto": {
+      "3403": 0.2,
+      "3407": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      760,
+      1320,
+      796,
+      1356
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4043858
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19986,
+    "title": [
+      "[Monsoon Jungle, Hillside Path]"
+    ],
+    "description": [
+      "Along the muddy path, which is littered with small, pebbled gravel, are several flourishing stands of bamboo.  The woody stalks crowd close together, their clustered leaves forming brief fountaining spots of green on the otherwise rock-strewn slope of brown and grey hillside."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "19985": "climb rock",
+      "19987": "up"
+    },
+    "timeto": {
+      "19985": 0.2,
+      "19987": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      901,
+      421,
+      921,
+      439
+    ]
+  }
+}

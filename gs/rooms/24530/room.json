@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24530,
+    "title": [
+      "[Timor's Storage, Hallway]"
+    ],
+    "description": [
+      "You are in a dimly lit hallway.  The torches on the walls flicker and fade casting all manner of shadows about the hallway."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "24531": "go opening",
+      "24528": "west",
+      "24532": "east"
+    },
+    "timeto": {
+      "24531": 0.2,
+      "24528": 0.2,
+      "24532": 0.2
+    },
+    "tags": [
+      "publiclockers"
+    ],
+    "uid": [
+      5001004
+    ]
+  }
+}

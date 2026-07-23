@@ -1,0 +1,80 @@
+{
+  "room": {
+    "id": 11685,
+    "title": [
+      "[Millah's Fens, Tall Reeds]"
+    ],
+    "description": [
+      "Walls of thin reeds tower and surround, giving way only to narrow, winding animal paths.  The once omnipresent fog is reduced to ground crawling white spectral tendrils that slowly slip over the earth.  From the northeast comes the sound of moving water, while from all other directions is nothing but the stillness of the fens broken intermittenly by the angry screams of local animal residents."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11684": "northwest",
+      "11686": "northeast",
+      "11691": "southeast"
+    },
+    "timeto": {
+      "11684": 0.2,
+      "11686": 0.2,
+      "11691": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      241,
+      1198,
+      251,
+      1208
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some talneo root",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "white alligator lily",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      376008
+    ]
+  }
+}

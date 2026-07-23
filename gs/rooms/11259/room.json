@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11259,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "Moss and vines fill in the holes blasted in the wall that runs along the path here.  The path itself is littered with stones and other parts of the crumbling buildings and wall, forcing you to pick your way through them slowly."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11258": "north",
+      "11260": "southeast"
+    },
+    "timeto": {
+      "11258": 0.2,
+      "11260": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      332,
+      661,
+      342,
+      671
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102043
+    ]
+  }
+}

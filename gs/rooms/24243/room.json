@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24243,
+    "title": [
+      "[Seething Crescent, Descent]"
+    ],
+    "description": [
+      "Two crudely shaped pillars of ochre crystal flank the zenith of a porous stone ramp that descends into the depths of the grotto.  Light throbs within the towering formations, its rhythm too regular to be completely random.  At the bottom of the ramp spreads a sweeping edifice of the same unusual material, its twisting spires and strange geometries alien and offensively unnatural.  Moisture in the air beads along the descent, droplets of water trickling inexorably downward into the depths of the earth."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24244": "go ramp",
+      "24242": "west",
+      "24246": "northeast"
+    },
+    "timeto": {
+      "24244": 0.2,
+      "24242": 0.2,
+      "24246": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      686,
+      475,
+      714,
+      503
+    ],
+    "uid": [
+      13041229
+    ]
+  }
+}

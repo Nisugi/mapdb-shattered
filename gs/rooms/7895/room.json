@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 7895,
+    "title": [
+      "[Hidden Settlement]"
+    ],
+    "description": [
+      "Two small tents flank the path as it splits to the southeast and southwest and you note a pair of eyes watching you quietly from inside one of them.  Silence prevails here as even the wind blowing lightly through the trees is a barely audible whisper."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1218": "north",
+      "7896": "southeast",
+      "7901": "southwest"
+    },
+    "timeto": {
+      "1218": 0.2,
+      "7896": 0.2,
+      "7901": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1000,
+      1263,
+      1010,
+      1273
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana leaf",
+      "ayana weed",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2123022
+    ]
+  }
+}

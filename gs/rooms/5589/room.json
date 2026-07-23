@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 5589,
+    "title": [
+      "[Vornavis Caravansary, The Row]"
+    ],
+    "description": [
+      "A large skin-covered wagon stands here with a short set of wooden stairs leading up to its door.  It appears that the wagon has been here for some time, since morning-glories completely hide the wheels beneath a shroud of blossoms and greenery."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5586": "west",
+      "5592": "climb stairs",
+      "5593": "east"
+    },
+    "timeto": {
+      "5586": 0.2,
+      "5592": 0.2,
+      "5593": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      486,
+      1052,
+      496,
+      1062
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2120053
+    ]
+  }
+}

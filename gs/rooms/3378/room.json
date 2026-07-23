@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 3378,
+    "title": [
+      "[Theislan's Tables]"
+    ],
+    "description": [
+      "This tiny but elegant shop houses a number of small tables, each one more elegant than the last.  Light filters through a skylight above, casting soft shadows across the myriad surfaces.  The proprietor, his pockets bulging with tarts, looks anxiously about."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3376": "south"
+    },
+    "timeto": {
+      "3376": 0.2
+    }
+  }
+}

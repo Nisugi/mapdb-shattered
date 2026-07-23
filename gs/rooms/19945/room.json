@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19945,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "A chunk has been torn or blasted from an alabaster column, its once polished surface now marred with cracks and jagged bits.  Dried blood smears the ground along the tiled stone floor, tiny dark red flakes scattered about like crimson dust.  A terra cotta bowl resides in a corner of the hall, the depths filled with shreds of discarded selshis skin."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19942": "south",
+      "19943": "west",
+      "19946": "east"
+    },
+    "timeto": {
+      "19942": 0.2,
+      "19943": 0.2,
+      "19946": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      725,
+      119,
+      741,
+      133
+    ]
+  }
+}

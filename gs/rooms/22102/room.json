@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22102,
+    "title": [
+      "[Angargreft, Sanguine Grove]"
+    ],
+    "description": [
+      "Some deep-graven etchings decorate the edifice's wall, depicting scenes of strife and violence in a primitive technique.  Near to the wall, something has breached through the hard earth, leaving behind a collapsed tunnel that has sunk the surrounding ground.  As of yet, it has not challenged the integrity of the structure's facade."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22032": "southwest",
+      "22103": "east"
+    },
+    "timeto": {
+      "22032": 0.2,
+      "22103": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      902,
+      590,
+      916,
+      604
+    ],
+    "uid": [
+      7503416
+    ]
+  }
+}

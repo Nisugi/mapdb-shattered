@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 1448,
+    "title": [
+      "[Solhaven, North Market NE]"
+    ],
+    "description": [
+      "The northeast corner of the market is somewhat quieter than the bustling center.  A steady stream of customers flows through the door of an elegant stone building.  Windowboxes burst with bright red begonias.  A gleaming brass plaque is affixed to the bright blue front door."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, southwest, west"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1436": "north",
+      "1437": "west",
+      "1438": "southwest",
+      "1449": "east",
+      "1453": "south",
+      "5719": "go door"
+    },
+    "timeto": {
+      "1436": 0.2,
+      "1437": 0.2,
+      "1438": 0.2,
+      "1449": 0.2,
+      "1453": 0.2,
+      "5719": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      1002,
+      513,
+      1026,
+      537
+    ],
+    "uid": [
+      4209023
+    ]
+  }
+}

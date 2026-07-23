@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 6021,
+    "title": [
+      "[Yander's Farm, Barn]"
+    ],
+    "description": [
+      "Paths extend through the weeds in different directions."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, southwest, west"
+    ],
+    "wayto": {
+      "6022": "east",
+      "6023": "west"
+    },
+    "timeto": {
+      "6022": 0.2,
+      "6023": 0.2
+    }
+  }
+}

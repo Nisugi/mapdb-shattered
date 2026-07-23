@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18319,
+    "title": [
+      "[Saewehna Lagoon, Shore]"
+    ],
+    "description": [
+      "Thick grass and flourishing plant life provides a lush retreat from the murky water, the shoreline easily transforming from the water-smoothed stones of the lagoon bed to the rich soil of the jungle floor.  The night breeze circulating through the area is refreshing, and the canopy of trees contributes to the shadows inundating the jungle."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18267": "northwest",
+      "18320": "go lagoon",
+      "18321": "south"
+    },
+    "timeto": {
+      "18267": 0.2,
+      "18320": 0.2,
+      "18321": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      1008,
+      374,
+      1032,
+      398
+    ]
+  }
+}

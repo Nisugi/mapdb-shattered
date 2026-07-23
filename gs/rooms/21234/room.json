@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21234,
+    "title": [
+      "[The First Rule]"
+    ],
+    "description": [
+      "Eclectic and cluttered, the dust-free shop has shelves filled with bric-a-brac and knickknacks that range in color, shapes, and sizes.  Frosted globes hover scant inches from the ceiling, their soft white glow casting eerie shadows that dance and flicker.  Short and tall armor mannequins create a maze of interestingly posed bodies throughout the center of the floor."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "21214": "southwest"
+    },
+    "timeto": {
+      "21214": 0.2
+    },
+    "uid": [
+      8212711
+    ]
+  }
+}

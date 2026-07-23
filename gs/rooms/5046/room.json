@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 5046,
+    "title": [
+      "[Marshtown, Jag Hill]"
+    ],
+    "description": [
+      "The muddy path is treacherous and lined to either side by sharp-leafed plants that cut and slice at exposed skin.  Rolling mud and loose rocks make the climb very difficult, and the lack of any railing provides a frustrating ascent to the top of the hill."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the lowlands of Marshtown",
+    "wayto": {
+      "5045": "climb path",
+      "5047": "up",
+      "11773": "go gate"
+    },
+    "timeto": {
+      "5045": 0.2,
+      "5047": 0.2,
+      "11773": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      734,
+      524,
+      770,
+      560
+    ],
+    "tags": [
+      "acantha leaf",
+      "calamia fruit",
+      "motherwort",
+      "murdroot",
+      "pothinir grass",
+      "small wild rose",
+      "some pothinir grass",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4744022
+    ]
+  }
+}

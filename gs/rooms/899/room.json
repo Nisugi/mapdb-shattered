@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 899,
+    "title": [
+      "[Whistler's Pass, Tunnel]"
+    ],
+    "description": [
+      "This narrow section of tunnel appears to dead-end at a large crevasse in the rock wall.  The crevasse extends from floor to ceiling, its width no greater than three feet at its widest area.  To the north, the system of tunnels continues onward into darkness."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "898": "north",
+      "900": ";e move 'go crevasse'; waitrt?"
+    },
+    "timeto": {
+      "898": 0.2,
+      "900": 3.0
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      581,
+      201,
+      591,
+      211
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "white hook mushroom",
+      "wingstem root"
+    ],
+    "uid": [
+      13015074
+    ]
+  }
+}

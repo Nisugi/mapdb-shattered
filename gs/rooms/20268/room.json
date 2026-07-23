@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20268,
+    "title": [
+      "[Island Finery, Boutique]"
+    ],
+    "description": [
+      "Silk in a variety of colorful hues wraps about thick tigerwood poles that form the frame for the large, elegant tent.  A tall driftwood mirror rests to the side of the shop against a wall of pale grey material.  Three mannequins occupy the center of the room, their forms resting atop a soft, brightly patterned carpet."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20266": "out",
+      "20451": "east"
+    },
+    "timeto": {
+      "20266": 0.2,
+      "20451": 0.2
+    }
+  }
+}

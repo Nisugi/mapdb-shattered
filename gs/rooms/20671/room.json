@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 20671,
+    "title": [
+      "[Duskruin Arena, Foyer]"
+    ],
+    "description": [
+      "Branching in either direction, the long stone corridor arches outward in a slow curve about the area that is visible up a set of stone steps, a large steel suit of armor standing to either side.  Carved into the stone overhead is the word, \"DUSKRUIN\".  Another smaller dark passageway angles downward toward the bowels of the arena."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west, down"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20609": "south",
+      "20672": "go steps",
+      "20673": "down",
+      "20676": "west",
+      "20678": "east"
+    },
+    "timeto": {
+      "20609": 0.2,
+      "20672": 0.2,
+      "20673": 0.2,
+      "20676": 0.2,
+      "20678": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1418,
+      590,
+      1447,
+      621
+    ],
+    "uid": [
+      8213002
+    ]
+  }
+}

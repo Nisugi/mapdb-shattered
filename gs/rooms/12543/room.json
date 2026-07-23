@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 12543,
+    "title": [
+      "[Cleric Guild, Courtyard]"
+    ],
+    "description": [
+      "Neat rows of tanik trees obscure the high walls of this roomy courtyard, their leaves draped across the rather rocky and otherwise bare earthen ground.  Squat monolithic stones sit to either side of the winding pathway that leads to the doors of a rough rock-hewn temple, their surfaces engraved with bold symbols.  A smaller structure of stone and iron stands to the east, partially obscured by the trees."
+    ],
+    "paths": [
+      "Obvious paths: east, out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "12388": "out",
+      "12544": "east",
+      "19574": "go temple"
+    },
+    "timeto": {
+      "12388": 0.2,
+      "12544": 0.2,
+      "19574": 0.2
+    },
+    "image": "ti-Cleric_Guild-1267238976.jpg",
+    "image_coords": [
+      422,
+      464,
+      454,
+      498
+    ],
+    "tags": [
+      "clericguild",
+      "meta:mapcategory:Guilds",
+      "meta:mapcategory:Teras Isle",
+      "meta:mapname:Teras Isle - Cleric Guild",
+      "meta:mapshortname:Cleric Guild (Teras)"
+    ],
+    "uid": [
+      672016
+    ]
+  }
+}

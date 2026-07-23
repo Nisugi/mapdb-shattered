@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18964,
+    "title": [
+      "[Tiruz's Caravans, Conductor]"
+    ],
+    "description": [
+      "Multitudinous yierkas fret and hiss from stalls along the walls of the open-air caravansary, a wide enclosure formed by loose trellises of silvered wood and shielded from above by aged canvas.  Standing beside a small fel sign, a tall blond man with a neatly trimmed goatee oversees the chaos, shouting over the cries of animals and customers alike."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19902": "go arch"
+    },
+    "timeto": {
+      "19902": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      760,
+      482,
+      774,
+      495
+    ],
+    "tags": [
+      "meta:mapcategory:Other",
+      "meta:mapname:Sanctum of Scales"
+    ]
+  }
+}

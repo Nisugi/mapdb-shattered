@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20012,
+    "title": [
+      "[Monsoon Jungle, Shallows]"
+    ],
+    "description": [
+      "Beds of aquatic grasses contribute to the lush surroundings of these saltwater shallows.  Creatures adapted to the watery habitat pursue the natural order of their lives, resulting in an environment not without hazards for land-based interlopers, even at water's ebb line.  A steep drop-off in terrain marks a descent into the depths of a separate freshwater river.  Crossing this second watercourse is only possible via a climb up some snarled banyan roots to access higher ground on the opposite shore."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20011": "go water",
+      "20013": "go roots"
+    },
+    "timeto": {
+      "20011": 0.2,
+      "20013": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1140,
+      660,
+      1160,
+      679
+    ]
+  }
+}

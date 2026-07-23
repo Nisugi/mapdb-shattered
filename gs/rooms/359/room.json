@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 359,
+    "title": [
+      "[East Row, Holly Road]"
+    ],
+    "description": [
+      "Indicating a portion of the area less frequenty traveled, spotty grass dots the roadway.  A pair of crooked pine trees bow over the area, creating a natural canopy overhead, while newly-trimmed holly bushes and whitewashed shops invite visitors off the beaten path."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "357": "east",
+      "358": "west"
+    },
+    "timeto": {
+      "357": 0.2,
+      "358": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1397,
+      118,
+      1407,
+      128
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731023
+    ]
+  }
+}

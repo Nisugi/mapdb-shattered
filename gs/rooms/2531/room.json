@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 2531,
+    "title": [
+      "[Snowy Plains, White Ice Lake]"
+    ],
+    "description": [
+      "The driving snow has almost filled the animal tracks leading down the bank and out onto the ice.  A blur of movement far out on the frozen lake catches your eye but is just as quickly lost from view in the swirling snow."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2530": "east",
+      "2532": "west"
+    },
+    "timeto": {
+      "2530": 0.2,
+      "2532": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      924,
+      591,
+      934,
+      601
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "creature:ghost wolf",
+      "frostweed",
+      "ironfern root",
+      "murdroot",
+      "some arctic moss",
+      "some frostweed",
+      "some talneo root",
+      "talneo root",
+      "wavepetal blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4044106
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22439,
+    "title": [
+      "[Summit Academy, Ellipse]"
+    ],
+    "description": [
+      "Snow-topped firs stand guardian over much smaller junipers, their dark green boughs and dark blue berries providing colorful interest to the northeastern landscape.  Rounded stones of grey and brown peek through the snow-dusted grounds and lead a winding path through the dark foliage."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22436": "southeast",
+      "22440": "go path",
+      "22441": "northwest"
+    },
+    "timeto": {
+      "22436": 0.2,
+      "22440": 0.2,
+      "22441": 0.2
+    },
+    "uid": [
+      8211340
+    ]
+  }
+}

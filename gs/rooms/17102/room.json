@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17102,
+    "title": [
+      "[Cavernhold, Corridor]"
+    ],
+    "description": [
+      "Of all the passages that you've travelled thus far, this is the only one that appears to have been created by hand.  It is masterfully crafted and every attempt has been made to make it appear as natural as possible."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17101": "southeast",
+      "18998": "north"
+    },
+    "timeto": {
+      "17101": 0.2,
+      "18998": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      515,
+      933,
+      525,
+      945
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11340,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The ground is littered with bits of black rubble, apparently fallen from the Citadel's heights.  The path you are walking on appears to be circular, rolling around to the northeast and southeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11339": "west",
+      "11341": "northeast",
+      "11343": "southeast"
+    },
+    "timeto": {
+      "11339": 0.2,
+      "11341": 0.2,
+      "11343": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      628,
+      1253,
+      638,
+      1263
+    ],
+    "tags": [
+      "creature:bone golem",
+      "creature:firephantom"
+    ],
+    "uid": [
+      2102003
+    ]
+  }
+}

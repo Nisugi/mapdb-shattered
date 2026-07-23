@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 15991,
+    "title": [
+      "[Hidden Tunnel]"
+    ],
+    "description": [
+      "You find yourself in a small roughly hewn stone room.  Moss and lichen carpet the walls and floor, giving the area a musty scent.  In the south corner of the room you see some moss covered stairs heading down into the gloom, the sound of dripping water echoing up to you.  A rusty iron ladder leads up through the ceiling into darkness."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "13099": "climb ladder",
+      "14070": ";e fput 'search'; move 'go passage'",
+      "16807": "go stairs"
+    },
+    "timeto": {
+      "13099": 0.2,
+      "14070": 0.4,
+      "16807": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      512,
+      225,
+      522,
+      235
+    ],
+    "tags": [
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk"
+    ]
+  }
+}

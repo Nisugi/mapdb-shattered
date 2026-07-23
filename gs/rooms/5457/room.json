@@ -1,0 +1,100 @@
+{
+  "room": {
+    "id": 5457,
+    "title": [
+      "[Vornavis, Peasant Holdings]"
+    ],
+    "description": [
+      "A faint breeze rustles the hundreds of apple branches populating the orchard.  Dark shadows dart in and out of the trees, hiding in the gloom before you catch a glimpse of what they might be.  A strange leathery flapping sound seems to emanate from all around."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "5451": "northeast",
+      "5452": "northwest",
+      "5454": "west",
+      "5455": "north",
+      "5456": "east",
+      "5461": "south",
+      "5462": "southwest",
+      "5463": "southeast"
+    },
+    "timeto": {
+      "5451": 0.2,
+      "5452": 0.2,
+      "5454": 0.2,
+      "5455": 0.2,
+      "5456": 0.2,
+      "5461": 0.2,
+      "5462": 0.2,
+      "5463": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      1280,
+      674,
+      1290,
+      684
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "heath aster",
+      "huckleberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "luckbloom blossom",
+      "motherwort",
+      "murdroot",
+      "nightbloom blossom",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "raspberries",
+      "red clover blossom",
+      "rose-marrow root",
+      "small apple",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small violet",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "wavepetal blossom",
+      "white clover blossom",
+      "white lily",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2130117
+    ]
+  }
+}

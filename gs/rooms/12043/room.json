@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 12043,
+    "title": [
+      "[Old Ta'Faendryl, Alley]"
+    ],
+    "description": [
+      "Animal tracks stamped into the damp ground lead north toward a river, then back south down a narrow alley.  Bramble bushes springing up amidst tumbles of bricks and mud crowd in on both sides of the passage.  Their thorny branches reach out toward each other like grasping hands striving to touch and close the remaining space between them."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12042": "south",
+      "12044": "north"
+    },
+    "timeto": {
+      "12042": 0.2,
+      "12044": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1121,
+      546,
+      1131,
+      556
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      17004028
+    ]
+  }
+}

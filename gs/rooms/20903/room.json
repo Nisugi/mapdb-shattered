@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20903,
+    "title": [
+      "[Woodlands, Shady Trail]"
+    ],
+    "description": [
+      "The forest grows deeper to the south, and the thick canopy of branches overhead allows only a filtered golden light that streams through the trees in scattered places, catching dust-motes and flitting insects in its beams.  Small paths have been cleared to houses set back among the trees.  A twig snaps nearby as some forest creature makes its way through the brush."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20904": "south"
+    },
+    "timeto": {
+      "20904": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      520,
+      524,
+      538,
+      538
+    ],
+    "tags": [
+      "bloodwood twig",
+      "broken twig",
+      "some haphip root",
+      "stick"
+    ],
+    "uid": [
+      700356
+    ]
+  }
+}

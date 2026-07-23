@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23892,
+    "title": [
+      "[Moonsedge Castle, Ward]"
+    ],
+    "description": [
+      "To the northwest, the flagstones grow scarcer before giving way entirely to a narrow dirt trail that proceeds under an arch of sweetbriar into the gardens.  The paved walkway continues eastward, bending closer to the castle.  A wagon nearby is unattended, its bed full of grey and decomposing vegetation, though whether the refuse began as weeds or flesh plants for the garden is unclear."
+    ],
+    "paths": [
+      "Obvious paths: east, west, northwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23891": "west",
+      "23893": "northwest",
+      "23894": "east"
+    },
+    "timeto": {
+      "23891": 0.2,
+      "23893": 0.2,
+      "23894": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      743,
+      585,
+      767,
+      607
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577112
+    ]
+  }
+}

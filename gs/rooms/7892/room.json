@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 7892,
+    "title": [
+      "[Upper Trollfang, Winding Trees]"
+    ],
+    "description": [
+      "A dense wall of thick fog covers the path to the southeast making it impossible to venture further in that direction.  You feel an odd stirring of mana within it that makes you uneasy, as if it were somehow alive and aware of your presence."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7891": "northwest",
+      "21219": "go fog"
+    },
+    "timeto": {
+      "7891": 0.2,
+      "21219": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1083,
+      1032,
+      1093,
+      1042
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:tree spirit",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      2123010
+    ]
+  }
+}

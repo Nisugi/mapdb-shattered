@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 5816,
+    "title": [
+      "[Zaerthu Tunnels, Switchback]"
+    ],
+    "description": [
+      "Patches of phosphorescent fungi growing along the walls provide dim illumination, the light barely sufficient to reveal the slope of the tunnel floor.  Scars on the surrounding beams mark places where lanterns once hung.  The walls are riddled with shallow holes the size of small wagon wheels, though there is no sign of who or what created them."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "the Zaerthu Tunnels",
+    "wayto": {
+      "5815": "southwest",
+      "5817": "northwest"
+    },
+    "timeto": {
+      "5815": 0.2,
+      "5817": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      371,
+      974,
+      381,
+      984
+    ],
+    "tags": [
+      "ironfern root",
+      "some wolifrew lichen",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13009007
+    ]
+  }
+}

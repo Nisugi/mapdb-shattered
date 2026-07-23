@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22106,
+    "title": [
+      "[Angargreft, Sanguine Grove]"
+    ],
+    "description": [
+      "Collapsed burrows honeycomb the surrounding earth.  Piles of disturbed dirt and stone are heaped around their clogged entrances, oddly pitted as if eaten by acid.  Small swathes of land have collapsed in places, giving the ground a jigsawed appearance and unforgiving terrain."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22105": "southwest",
+      "22107": "northwest"
+    },
+    "timeto": {
+      "22105": 0.2,
+      "22107": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1024,
+      469,
+      1039,
+      484
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root"
+    ],
+    "uid": [
+      7503420
+    ]
+  }
+}

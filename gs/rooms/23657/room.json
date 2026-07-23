@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 23657,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Bulging, magenta pustules dot the rounded purple caps of tree-sized toadstools draped with sickly green, tentacular vines.  Their cores have a faint, deep amber glow, adding to the garishness of the multicolored scenery.  Large enough to devour a halfling, carnivorous plants stand with their cilia-fringed mouths agape, waiting to snap shut around unsuspecting prey."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "wayto": {
+      "23655": "north",
+      "23656": "west",
+      "23658": "east"
+    },
+    "timeto": {
+      "23655": 0.2,
+      "23656": 0.2,
+      "23658": 0.2
+    },
+    "uid": [
+      8086327
+    ]
+  }
+}

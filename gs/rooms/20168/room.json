@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20168,
+    "title": [
+      "[Cor'rah, Creeping Jungle]"
+    ],
+    "description": [
+      "Fallen leaves dot the rich soil in piles of no certain pattern, their wet, decaying presence adding a musty smell to the stale and humid air.  Flowers bloom from creeping vines wrapped around the trunks of various trees, their exotic hues providing a splash of striking color against the lush, verdant surroundings.  An occasional butterfly or hummingbird flutters near them, partaking of the sweet nectar they provide, before moving on to the next."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, south, southwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20143": "south",
+      "20144": "southwest",
+      "20167": "southeast",
+      "20173": "north"
+    },
+    "timeto": {
+      "20143": 0.2,
+      "20144": 0.2,
+      "20167": 0.2,
+      "20173": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1920,
+      1241,
+      1941,
+      1260
+    ]
+  }
+}

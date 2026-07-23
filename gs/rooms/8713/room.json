@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8713,
+    "title": [
+      "[Cothinar Gardens, Gardenia Lane]"
+    ],
+    "description": [
+      "A dwarven gardener bends over the brick wall that bounds the lane, reaching into his grass-stained apron for his tools as he tends the cultivated flowers.  The heady fragrance of gardenias and fainter floral scents fill the air."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8697": "west",
+      "8712": "east",
+      "8714": "south"
+    },
+    "timeto": {
+      "8697": 0.2,
+      "8712": 0.2,
+      "8714": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      933,
+      383,
+      951,
+      401
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "layer of onion skin",
+      "pale yellow daffodil",
+      "purple crocus",
+      "rose-marrow root",
+      "small pumpkin",
+      "soft white mushroom",
+      "some angelica root",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some rose-marrow root",
+      "some sovyn clove",
+      "sprig of holly",
+      "sprig of lavender",
+      "striped tomato",
+      "wavepetal blossom",
+      "yellow tomato"
+    ],
+    "uid": [
+      701104
+    ]
+  }
+}

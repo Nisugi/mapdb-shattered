@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 16180,
+    "title": [
+      "[The Warren, Bramble Clearing]"
+    ],
+    "description": [
+      "The scent of blackberries is thick in the air as the wall of brambles recedes to the southwest, revealing a well lit crowded neighborhood of rough, ramshackle buildings.  Moonlight reflects from the Tempest River to the northwest, giving sight to the sound of the swift-moving north fork of the river.  Several goats curled up next to stacked packages, sleep quietly by the path, resting from a day's work.",
+      "The scent of blackberries is thick in the air even as the wall of brambles recedes to the southwest, revealing a crowded neighborhood of rough, ramshackle buildings.  Light reflects from the Tempest to the northwest, giving sight to the sound of the swift-moving north fork of the river.  Small boys traverse the path leading goats laden with bulging sacks toward the neighborhood."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "16174": "east",
+      "17660": "southwest"
+    },
+    "timeto": {
+      "16174": 0.2,
+      "17660": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      520,
+      132,
+      558,
+      170
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "cactacae spine",
+      "murdroot",
+      "sagebrush root",
+      "tiger lily",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      5009031
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 5868,
+    "title": [
+      "[Glaise Cnoc, Cemetery]"
+    ],
+    "description": [
+      "Headstones flank both sides of the gravel path here.  Weatherworn, the headstones in this area are obviously older than those which follow the fence enclosing the cemetery.  The gravel path crunches underfoot, but provides an easy route to follow."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "5867": ";e move 'south' until Room.current.id == 5867",
+      "5869": ";e move 'north'; unless Room.current.id == 5869 then move 'south'; move 'south'; move 'south'; end",
+      "5892": ";e move 'north' until Room.current.id == 5892",
+      "5893": ";e move 'south'; unless Room.current.id == 5893 then move 'north'; move 'north'; move 'north'; end"
+    },
+    "timeto": {
+      "5867": 1.0,
+      "5869": 0.8,
+      "5892": 1.0,
+      "5893": 0.8
+    },
+    "tags": [
+      "blaestonberry blossom",
+      "fennel bulb",
+      "honeysuckle vine",
+      "large white gardenia",
+      "small flower",
+      "small green olive",
+      "small rose",
+      "small turnip",
+      "some angelica root",
+      "some cactacae spine",
+      "some haphip root",
+      "some motherwort",
+      "some thyme",
+      "sprig of foxglove",
+      "sprig of holly",
+      "sprig of wild phlox",
+      "stalk of tuberose",
+      "stargazer lily",
+      "stem of freesia flowers",
+      "trollfear mushroom"
+    ]
+  }
+}

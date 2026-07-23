@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 9899,
+    "title": [
+      "[Wraithenmist, Hilltop]"
+    ],
+    "description": [
+      "The eerily glowing mist swirls and eddies across the hilltop, obscuring any view of the Wraithenmist that might have been found here.  Small patches of lichen and moss dot the landscape."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "9898": "southwest",
+      "9900": "southeast"
+    },
+    "timeto": {
+      "9898": 0.2,
+      "9900": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      609,
+      26,
+      619,
+      36
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13027067
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20534,
+    "title": [
+      "[Caligos Isle, Strangled Base]"
+    ],
+    "description": [
+      "Tunnels formed of strangler figs provide egress from this section of the slope towards the upper reaches, the plants' intertwining pale brown limbs bright in the darkened jungle.  Pools of stagnant water collect where the ground becomes level, while curtains of moss cling to splintered arboreal giants that are dark with decay and reek of dead fish.  Creepers wend their way over the black sand and through the puddles as they crisscross back and forth before disappearing deeper into the verdant landscape."
+    ],
+    "paths": [
+      "Obvious paths: north, up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20520": "north",
+      "20533": "up"
+    },
+    "timeto": {
+      "20520": 0.2,
+      "20533": 0.2
+    }
+  }
+}

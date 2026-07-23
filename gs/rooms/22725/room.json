@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22725,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Rising from beyond a set of grates, the sound of rushing water fills the area and echoes off the cobblestones that form the ceiling, floor, and walls.  Putrid aromas fill the air and make the darkness of the tunnel seem all the more ominous."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22724": "east",
+      "22726": "west"
+    },
+    "timeto": {
+      "22724": 0.2,
+      "22726": 0.2
+    },
+    "uid": [
+      265413
+    ]
+  }
+}

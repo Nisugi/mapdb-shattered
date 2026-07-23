@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 24074,
+    "title": [
+      "[Garden of Chaos, Entry]"
+    ],
+    "description": [
+      "High travertine walls converge upon an enormous dome that completely seals the garden off from the outside elements.  Waves of hot, arid air radiate outward from the russet terracotta tiles that form the ambling pathways, while dimly glowing lights lend the area a feeling of perpetual twilight.  Two large, blackened stone boulders flank the entry like silent sentinels."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24044": "southwest",
+      "24075": "north",
+      "24078": "east",
+      "24079": "northeast"
+    },
+    "timeto": {
+      "24044": 0.2,
+      "24075": 0.2,
+      "24078": 0.2,
+      "24079": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      997,
+      658,
+      1025,
+      686
+    ],
+    "uid": [
+      7110222
+    ]
+  }
+}

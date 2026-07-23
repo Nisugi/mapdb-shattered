@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 18872,
+    "title": [
+      "[Taninky's Treasures, Toast]"
+    ],
+    "description": [
+      "A single porthole, crusted with salt and lime scale on the outside, allows a bit of weak sunlight to filter into this cramped space.  An overstuffed blue and yellow sofa is pushed against the far wall, and a large spread of refreshments covers the top of a peeling white table.  Odd assortments of feathers, ribbons, and dried flowers hang from the low ceiling.",
+      "A single porthole, crusted with salt and lime scale on the outside, allows a bit of weak moonlight to filter into this cramped space.  An overstuffed blue and yellow sofa is pushed against the far wall, and a large spread of refreshments covers the top of a peeling white table.  Odd assortments of feathers, ribbons, and dried flowers hang from the low ceiling."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18868": "out",
+      "18908": "west",
+      "18909": "east",
+      "18910": "north"
+    },
+    "timeto": {
+      "18868": 0.2,
+      "18908": 0.2,
+      "18909": 0.2,
+      "18910": 0.2
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19325,
+    "title": [
+      "[The Bearded Dome]"
+    ],
+    "description": [
+      "An assortment of small trees in boulder-shaped planters have been placed in this section of the tent; their branches strewn with vines, among other things.  The path curves along a water-filled stone basin to the north.  Upon the artificial pond are lily pads that serve as perches for a few tiny frogs.  Soft croaks punctuate the overall serenity of the area."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19324": "northwest",
+      "19326": "northeast"
+    },
+    "timeto": {
+      "19324": 0.2,
+      "19326": 0.2
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24246,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "The eye-watering pungence of ammonia trickles from craggy vents along the ground, joining with a noxious fog that crawls over the floor of the natural stone gallery.  Thick lengths of ropy, mud-colored silk droop from the ceiling, but they have been eaten away by the corrosive gases and hang in ragged clots that ooze fat droplets onto the ground.  Only the rushing air currents of the cavern offer any relief from the toxic onslaught.  To the west, a gash in the wall offers access to a narrow tunnel."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24245": "west",
+      "24243": "southwest",
+      "24276": "southeast"
+    },
+    "timeto": {
+      "24245": 0.2,
+      "24243": 0.2,
+      "24276": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      732,
+      421,
+      765,
+      450
+    ],
+    "uid": [
+      13041226
+    ]
+  }
+}

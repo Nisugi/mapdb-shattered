@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8132,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "The walls narrow a bit, making this section a tight squeeze.  The dark rock is flecked with silvery glitter, beckoning hypnotically like a star-filled night."
+    ],
+    "paths": [
+      "Obvious exits: southwest, down"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8131": "southwest",
+      "8133": "down"
+    },
+    "timeto": {
+      "8131": 0.2,
+      "8133": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1253,
+      695,
+      1263,
+      705
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003019
+    ]
+  }
+}

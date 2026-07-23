@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 4758,
+    "title": [
+      "[Gyldemar Forest, Outpost]"
+    ],
+    "description": [
+      "A woven net hangs limply between two oaks, its web-like material tattered and broken.  Resembling a hammock, the net is cluttered with dead leaves and the broken ends of branches, its frayed ends hanging low enough to touch the leaf-covered earth.  A faint overgrown trail breaks off from the crumbling cobbled path, heading off into the deeper shadows of the woods."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4751": "southeast",
+      "4759": "go trail",
+      "4760": "west"
+    },
+    "timeto": {
+      "4751": 0.2,
+      "4759": 0.2,
+      "4760": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      940,
+      1221,
+      950,
+      1231
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "luckbloom blossom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some ephlox moss",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13031043
+    ]
+  }
+}

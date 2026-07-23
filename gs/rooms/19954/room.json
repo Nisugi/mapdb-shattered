@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19954,
+    "title": [
+      "[Sanctum Tower, First Floor]"
+    ],
+    "description": [
+      "Mimicking the coloring of a sidewinder's skin, the gold-tinged stony floors are chiseled with an overlapping pattern of oblong keeled scales, occasionally punctuated with a gleaming ebonwood accent.  The rest of the corridor is empty, accentuating the dizzying effect of the precisely rendered design."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19948": "south",
+      "19950": "northwest"
+    },
+    "timeto": {
+      "19948": 0.2,
+      "19950": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      264,
+      251,
+      279,
+      263
+    ]
+  }
+}

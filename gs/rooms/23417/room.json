@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 23417,
+    "title": [
+      "[Summoning Chamber]"
+    ],
+    "description": [
+      "Thick, woody, dark green vines make up the walls, floor and ceiling of this misshapen chamber.  Weak shafts of sunlight squeeze their way between the vines to dimly illuminate the area.  Blackened tendrils pulse and writhe on the floor as sparkling discharges of crimson energy keep time to a distant heartbeat, racing along the tendrils to converge in the center of the living floor.  The chamber sways and groans back and forth, as if it was high in a tree somewhere being buffeted by a brisk wind."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23416": "go wall"
+    },
+    "timeto": {
+      "23416": 0.2
+    },
+    "image": "rr-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      502,
+      42,
+      540,
+      78
+    ],
+    "tags": [
+      "summoning chamber"
+    ],
+    "uid": [
+      663011
+    ]
+  }
+}

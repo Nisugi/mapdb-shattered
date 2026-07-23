@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11987,
+    "title": [
+      "[Old Ta'Faendryl, Foothill]"
+    ],
+    "description": [
+      "Gnarled trees jutting from the side of the hill spread a canopy of branches above the narrow path that leads between the city wall and the side of the hill.  Opportunistic vines dangling from the heights of the western wall weave their way across the leafy bridge of limbs and branches, forming a dark tunnel of damp vegetation.",
+      "Gnarled trees jutting up from the ground spread a canopy of branches above the narrow path that leads between the city wall and the side of the hill.  Opportunistic vines dangling from the heights of the western wall weave their way across the leafy bridge of limbs and branches, forming an impenetrable tunnel of green."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11986": "south",
+      "11988": "northeast"
+    },
+    "timeto": {
+      "11986": 0.2,
+      "11988": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      381,
+      494,
+      391,
+      504
+    ],
+    "uid": [
+      17004032
+    ]
+  }
+}

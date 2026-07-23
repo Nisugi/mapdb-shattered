@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22563,
+    "title": [
+      "[North Dock, Briny Dakris Pier]"
+    ],
+    "description": [
+      "Buoys emblazoned with the image of Spike the War Rat are strung along the water-roughened teak and oak pier, and cork and canvas bumpers pad each docking slip.  The soft sound of waves slapping against wooden support posts fills the air, and the pervasive scent of salt water and rotting seaweed drifts upon the wind.  A carved driftwood sign reads, \"Briny Dakris Pier - Slips 21-25.\""
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "22562": "west"
+    },
+    "timeto": {
+      "22562": 0.2
+    },
+    "image": "wl-docks and tavern-1642366998.jpg",
+    "image_coords": [
+      566,
+      833,
+      595,
+      863
+    ],
+    "uid": [
+      7122020
+    ]
+  }
+}

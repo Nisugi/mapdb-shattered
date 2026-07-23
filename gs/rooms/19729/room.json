@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 19729,
+    "title": [
+      "[Seamist Hall, Foyer]"
+    ],
+    "description": [
+      "Centered in the light oak floor is an exquisite circular mosaic of colorful sea glass.  A large ship's wheel hangs from the ceiling, illuminating the foyer with frosted glass globes suspended from copper chains.  To one side of the stained glass doors stands a hall tree displaying several hats of various styles.  The model of a large sailing ship rests on the floor between a velvet-draped archway and a curved ocean blue doorway that lead deeper into the manor."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19680": "go doorway",
+      "19728": "go doors",
+      "19731": "go archway",
+      "19733": "northwest",
+      "19734": "northeast"
+    },
+    "timeto": {
+      "19680": 0.2,
+      "19728": 0.2,
+      "19731": 0.2,
+      "19733": 0.2,
+      "19734": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1768,
+      2132,
+      1892,
+      2183
+    ],
+    "uid": [
+      4002503
+    ]
+  }
+}

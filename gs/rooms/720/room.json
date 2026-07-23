@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 720,
+    "title": [
+      "[Ta'Illistim, Aaendarein Var]"
+    ],
+    "description": [
+      "A lone cottage sits well back from the edge of the var, its generous yard planted full of various fruit trees and flowering bushes whose fragrance deepens upon the night air.  A wooden swing, barely visible in the gloom of night, sways from the branches of one nearby tree.",
+      "A lone cottage sits well back from the edge of the var, its generous yard planted full of various fruit trees and flowering bushes whose fragrance floats on the breeze.  A wooden swing sways from the branches of one nearby tree."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "719": "southwest",
+      "721": "northeast",
+      "722": "east"
+    },
+    "timeto": {
+      "719": 0.2,
+      "721": 0.2,
+      "722": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1459,
+      463,
+      1483,
+      486
+    ],
+    "uid": [
+      13100035
+    ]
+  }
+}

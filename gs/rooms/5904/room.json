@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 5904,
+    "title": [
+      "[Ta'Vaalor, Amaranth Wey]"
+    ],
+    "description": [
+      "The wey branches off in several directions.  Thickly-trunked haon bushes line the edges of the limestone cobbles."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "wayto": {
+      "3494": "east",
+      "5894": "northeast"
+    },
+    "timeto": {
+      "3494": 0.2,
+      "5894": 0.2
+    }
+  }
+}

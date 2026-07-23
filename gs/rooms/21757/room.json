@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21757,
+    "title": [
+      "[Kraken's Fall, First Pier]"
+    ],
+    "description": [
+      "Coils of rope and discarded buoys spill out of a large oak barrel that rests upon the smooth boards of the pier, the container positioned beneath a large white sign that reads \"Pier 1 - Slips 6-10.\"  Several steps lead down to a finger pier that has docking slips in it, each lined with cork buffer pads.  A gentle breeze filters through the air and carries with it the salty scent of the sea."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21756": "northeast",
+      "21758": "southwest"
+    },
+    "timeto": {
+      "21756": 0.2,
+      "21758": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      339,
+      637,
+      353,
+      650
+    ],
+    "uid": [
+      7118256
+    ]
+  }
+}

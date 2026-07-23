@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21473,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "There's a little more room to stretch here, as the cave's ceiling vanishes into darkness overhead.  The air is humid and stale, and the damp rocks are slippery to the touch.  In one corner is a jumbled pile of bones and fur."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "21472": "south",
+      "21474": "northeast",
+      "21476": "northwest"
+    },
+    "timeto": {
+      "21472": 0.2,
+      "21474": 0.2,
+      "21476": 0.2
+    }
+  }
+}

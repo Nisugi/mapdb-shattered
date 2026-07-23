@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12887,
+    "title": [
+      "[Apple Orchard, Matriarch]"
+    ],
+    "description": [
+      "Here in the center of the orchard, a massive apple tree, perhaps the genetic parent to the rest of the orchard, stands regally amid the moonlight.  A rope ladder disappears into the leafy branches overhead."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "12886": "north",
+      "12888": "south"
+    },
+    "timeto": {
+      "12886": 0.2,
+      "12888": 0.2
+    }
+  }
+}

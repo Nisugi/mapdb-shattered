@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12262,
+    "title": [
+      "[Cattleya Street]"
+    ],
+    "description": [
+      "To the north, the path begins a slow climb up a hill toward a small hut with a thatched roof.  A banana tree laden with immature green fruit sits just off the pathway, next to a small pool of stagnant water.  Tall island grass and reeds have grown up around the tiny pond, taking advantage of the moist conditions.  A colorful yellow water bug propels itself across the surface of the murky water.",
+      "To the north, the path begins a slow climb up a hill.  While torches have been placed here to light the darkness, it is hard to see much of the pathway.  A banana tree laden with fruit sits just off to the side, next to a small pool of stagnant water.  Tall island grass and reeds have grown up around the water, taking advantage of the moist conditions."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "12263": "south",
+      "12267": "north",
+      "16529": "go bungalow",
+      "16530": "go storefront",
+      "16531": "go emporium",
+      "16532": "go shed",
+      "16533": "go cabana"
+    },
+    "timeto": {
+      "12263": 0.2,
+      "12267": 0.2,
+      "16529": 0.2,
+      "16530": 0.2,
+      "16531": 0.2,
+      "16532": 0.2,
+      "16533": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1219,
+      570,
+      1229,
+      580
+    ]
+  }
+}

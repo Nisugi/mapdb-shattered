@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24306,
+    "title": [
+      "[Kresh Warrens, Azulene Cataract]"
+    ],
+    "description": [
+      "Nearly overwhelming the narrow, natural chamber, a monolith of blue labradorite surges up from the rocky floor to crest against the ceiling, its presence deflecting the adjoining hewn tunnels at an acute angle.  Frothy formations of silvery galena cling to the iridescent pillar at its apex and spill outward, further reinforcing the impression of a waterfall in reverse.  Bands of phosphorescence ringing the stalactites above cast a wan illumination that refracts through the crystalline structures and ignites their inner fire."
+    ],
+    "paths": [
+      "Obvious exits: west, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24219": "northwest",
+      "24302": "west"
+    },
+    "timeto": {
+      "24219": 0.2,
+      "24302": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1191,
+      564,
+      1219,
+      594
+    ],
+    "uid": [
+      13041113
+    ]
+  }
+}

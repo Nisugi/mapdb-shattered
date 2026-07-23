@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11916,
+    "title": [
+      "[East Woods, River Bank]"
+    ],
+    "description": [
+      "A thick blanket of reeds and marshy vegetation meanders alongside the river bank.  A thin pathway stamped out among the reeds climbs over a small rise to the east.  The high-pitched chirp of a frog echoes from within a stand of cattails that waves mockingly from the edge of the darkened water.",
+      "A thick blanket of reeds and marshy vegetation meanders alongside the river bank.  A thin pathway stamped out among the reeds climbs over a small rise to the east.  The sounds of small creatures, apparently making their homes inside the safety of the reeds, fill the air."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11915": "southwest",
+      "11917": "east"
+    },
+    "timeto": {
+      "11915": 0.2,
+      "11917": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1427,
+      434,
+      1437,
+      444
+    ],
+    "uid": [
+      17002233
+    ]
+  }
+}

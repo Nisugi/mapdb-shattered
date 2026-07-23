@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 8823,
+    "title": [
+      "[Mreeth's Quality Walls]"
+    ],
+    "description": [
+      "The walls and floor of this salesroom are covered with a mismatched patchwork of polished woods in a variety of finishes and hues.  Each gleaming piece of wood fits precisely against its neighbor, an impressive demonstration of the skill of the craftsman who decorated the shop."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8821": "go door",
+      "8824": "east"
+    },
+    "timeto": {
+      "8821": 0.2,
+      "8824": 0.2
+    },
+    "uid": [
+      3206
+    ]
+  }
+}

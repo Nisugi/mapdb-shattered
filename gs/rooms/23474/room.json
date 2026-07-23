@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23474,
+    "title": [
+      "[Sorcerer Guild, South Rise]"
+    ],
+    "description": [
+      "Visible in the darkness, numerous small chambers have been carved into the walls to create private training areas.  Some of the cavern's glowing moss dangles over several of the curtains draped over the man-made openings."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23472": "north"
+    },
+    "timeto": {
+      "23472": 0.2
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      481,
+      880,
+      521,
+      921
+    ],
+    "tags": [
+      "sorcerer alchemy masters",
+      "sorcerer guild masters"
+    ],
+    "uid": [
+      668016
+    ]
+  }
+}

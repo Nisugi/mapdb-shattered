@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22753,
+    "title": [
+      "[Evermore Hollow, Jester's Court]"
+    ],
+    "description": [
+      "Crescent-shaped cobblestone pavers form concentric bands around a cracked fountain, the contents of which spill across the ground, creating tiny rivulets that cascade down declining stone steps to the north.  Rising out of the broken fountain bowl is a verdigris copper jester statue that pirouettes within vaalin ribbons, the matching sculpted design echoed by those that wrap around the nearby stained glass gate.  Verdant rose vines create shadows upon a twining pathway at one corner of the courtyard, while a dull green moss-covered stone arch slips southeast into darkness."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22748": "go twining pathway",
+      "22749": "go arch",
+      "22759": "southeast",
+      "22771": "northwest",
+      "22851": "go stained gate"
+    },
+    "timeto": {
+      "22748": 0.2,
+      "22749": 0.2,
+      "22759": 0.2,
+      "22771": 0.2,
+      "22851": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      451,
+      285,
+      473,
+      305
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083006
+    ]
+  }
+}

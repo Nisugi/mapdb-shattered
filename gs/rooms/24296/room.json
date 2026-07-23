@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24296,
+    "title": [
+      "[Seething Crescent, Chute]"
+    ],
+    "description": [
+      "Viscous fluid oozes slowly down a slick stone chute with walls too even to be entirely natural in make, the slippery stone ascending into the rock of the ceiling.  Nearby, alcoves within the walls are sealed with clouded resin reminiscent of amber, though its predominant ochre hue is tinged with mauve occlusions.  A murky form is trapped in each, recognizably humanoid despite the poor visibility.  The air is warm and damp, and it seethes by in sluggish breaths."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24297": "go chute",
+      "24298": "northwest",
+      "24295": "northeast"
+    },
+    "timeto": {
+      "24297": 0.2,
+      "24298": 0.2,
+      "24295": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      631,
+      974,
+      665,
+      1000
+    ],
+    "uid": [
+      13041202
+    ]
+  }
+}

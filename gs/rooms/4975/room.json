@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 4975,
+    "title": [
+      "[Maernstrike Caverns, Tunnel]"
+    ],
+    "description": [
+      "More of the unknown pear-shaped objects are all around.  Oddly enough, a scratching sound seems to be coming from inside several of them.  The unmistakable sound of an insect-like chittering fills the air."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the Maernstrike Caverns",
+    "wayto": {
+      "4974": "south",
+      "4976": "northwest"
+    },
+    "timeto": {
+      "4974": 0.2,
+      "4976": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1437,
+      362,
+      1445,
+      370
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom"
+    ],
+    "uid": [
+      13037007
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19194,
+    "title": [
+      "[Whatever Will Be, Show Room]"
+    ],
+    "description": [
+      "Silvery moonlight filters through the three portal windows which dot one side of this long, narrow space, falling on the crystal balls displayed on a shallow velvet-lined shelf running the length of the wagon below the windows.  A dimly lit chandelier hangs overhead, casting flickering light and long shadows over the area.  A glass-fronted dark wood wardrobe takes up most of the back wall, save for the space occupied by a crimson velvet drape."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19192": "out",
+      "19195": "go drape"
+    },
+    "timeto": {
+      "19192": 0.2,
+      "19195": 0.2
+    }
+  }
+}

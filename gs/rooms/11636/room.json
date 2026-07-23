@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 11636,
+    "title": [
+      "[Miasmal Forest]"
+    ],
+    "description": [
+      "This small rise in the surrounding swampland allows a fog-hindered view to the south, where a low mound arises from the mist.  A fringe of tall, spiky-leafed plants surround the rise, blocking any passage to the north and west.  The stink of stagnant water filters in from the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11635": "south",
+      "11637": "northeast"
+    },
+    "timeto": {
+      "11635": 0.2,
+      "11637": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      500,
+      362,
+      510,
+      372
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003047
+    ]
+  }
+}

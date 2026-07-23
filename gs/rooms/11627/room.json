@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 11627,
+    "title": [
+      "[Miasmal Forest, Slough]"
+    ],
+    "description": [
+      "Just off the pathway the smoke-blackened stump of a once-magnificent monir tree points up into the odd-smelling fog.  The trunk of the tree lies nearly submerged in the mire a few feet away.  Each pathway disappears quickly into the murky haze."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11622": "north",
+      "11626": "southwest",
+      "11628": "southeast"
+    },
+    "timeto": {
+      "11622": 0.2,
+      "11626": 0.2,
+      "11628": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      742,
+      640,
+      752,
+      650
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some wingstem root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003017
+    ]
+  }
+}

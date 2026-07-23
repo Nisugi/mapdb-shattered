@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 20006,
+    "title": [
+      "[Monsoon Jungle, Banyan Base]"
+    ],
+    "description": [
+      "Clusters of bright fungus dot the soft ground surrounding an enormous banyan.  The huge lattice-work trunk creates numerous hollows and nooks.  Sparse clumps of vegetation creep about the base of the tree in a feeble attempt to thrive.  To the north, a group of lichen covered boulders rise from the earth in a pyramid-like shape."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20005": "go boulders",
+      "20007": "northwest",
+      "20008": "go tree",
+      "20011": "go vegetation",
+      "20060": "southeast",
+      "20061": "south",
+      "20079": "northeast"
+    },
+    "timeto": {
+      "20005": 0.2,
+      "20007": 0.2,
+      "20008": 0.2,
+      "20011": 0.2,
+      "20060": 0.2,
+      "20061": 0.2,
+      "20079": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1220,
+      579,
+      1240,
+      600
+    ]
+  }
+}

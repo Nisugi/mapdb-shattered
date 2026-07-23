@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 13018,
+    "title": [
+      "[Bonespear Tower, Small Library]"
+    ],
+    "description": [
+      "What must have been a library is now only a mass of shredded paper, tattered scrolls and aged books.  The ancient wooden bookcases that line the walls from floor to ceiling are empty save for a few ruined texts, and most of their shelves have collapsed from rot and decay."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Bonespear Tower",
+    "wayto": {
+      "13017": "go doorway"
+    },
+    "timeto": {
+      "13017": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      805,
+      1017,
+      815,
+      1027
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      319105
+    ]
+  }
+}

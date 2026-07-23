@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19002,
+    "title": [
+      "[Cavernhold, Long Passage]"
+    ],
+    "description": [
+      "The echo of your footsteps is a sure indication that this is indeed a long tunnel.  The dim light cast by the glowing fungus is quickly swallowed by a thick curtain of darkness to the south.  To the northwest, however, can be seen a brighter room."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19001": "northwest",
+      "19004": "south"
+    },
+    "timeto": {
+      "19001": 0.2,
+      "19004": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      740,
+      706,
+      753,
+      717
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20118,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "There is no noticeable trail through the foothills, though occasionally, there are evident patches of flattened grass or footprints that are smaller than a halfling would make.  Every once in awhile, an oversized cricket jumps from the grass, chirping as it quickly hides again amongst the wildflowers."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20117": "northeast",
+      "20119": "southwest"
+    },
+    "timeto": {
+      "20117": 0.2,
+      "20119": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      560,
+      2159,
+      580,
+      2178
+    ]
+  }
+}

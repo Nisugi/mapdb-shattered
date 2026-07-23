@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 5751,
+    "title": [
+      "[Zul Logoth, Emerald Tunnel]"
+    ],
+    "description": [
+      "A tunnel looms to the north, dark and foreboding.  The approach to the tunnel does not make it any less foreboding.  From the dust outlines in the floor, it seems that many of the pots and toadstools have been removed from this area.  The reason is unclear, but the section is quite dim, with the majority of the light located to the southeast.  Even under the low light conditions, it is apparent that stains the color of dried blood mar the floor just this side of the tunnel's entrance."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the tunnels and caverns of Zul Logoth",
+    "wayto": {
+      "5750": "southeast",
+      "5752": "go tunnel"
+    },
+    "timeto": {
+      "5750": 0.2,
+      "5752": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      407,
+      403,
+      427,
+      423
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "locksmith pool",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13006012
+    ]
+  }
+}

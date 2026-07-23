@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 23063,
+    "title": [
+      "[Adorned Endearment, The Point]"
+    ],
+    "description": [
+      "Forged metal candelabra adorn the ebonwood-planked walls of the shop, the dancing flames illuminating a vase-adorned glass display framed in dried florals and bundles of herbs.  A velvet-lined blackthorn box sits nestled between rich lengths of jewel-toned velvet, the fabric wrapping around the marble pedestal before spilling to the wooden floor.  The faint lingering scent of incense pervades between the walls, the thin tendrils of smoke dissipating across the framed sketches interspersed between the candles."
+    ],
+    "paths": [
+      "Obvious exits: north, northwest, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22857": "out",
+      "23064": "northwest",
+      "23065": "north"
+    },
+    "timeto": {
+      "22857": 0.2,
+      "23064": 0.2,
+      "23065": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084164
+    ]
+  }
+}

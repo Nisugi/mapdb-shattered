@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 5583,
+    "title": [
+      "[Vornavis Caravansary, Back Wall]"
+    ],
+    "description": [
+      "A small shrine stands here, built of stone and easily predating the towering city walls.  The caravansary's low wall passes close behind the shrine, bending westward as if a special effort was made to include it in the grounds."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5582": "northeast",
+      "5584": "go shrine",
+      "5585": "south",
+      "5586": "southeast"
+    },
+    "timeto": {
+      "5582": 0.2,
+      "5584": 0.2,
+      "5585": 0.2,
+      "5586": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      345,
+      999,
+      355,
+      1009
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2120056
+    ]
+  }
+}

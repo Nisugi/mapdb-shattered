@@ -1,0 +1,66 @@
+{
+  "room": {
+    "id": 8463,
+    "title": [
+      "[Twisted Trail]"
+    ],
+    "description": [
+      "Mountains tower to either side.  At irregular intervals rocks slide down the slopes, but how they were dislodged you cannot be certain.  The trail is obstructed by several small boulders, obviously from the mountainsides, and you fervently hope that another does not choose this moment to fall."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Temple of Love",
+    "wayto": {
+      "8462": "southeast",
+      "8464": "northwest"
+    },
+    "timeto": {
+      "8462": 0.2,
+      "8464": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      439,
+      986,
+      449,
+      996
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:wolfshade",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some brostheras grass",
+      "some tree bark",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      2155004
+    ]
+  }
+}

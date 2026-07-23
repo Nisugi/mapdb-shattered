@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23786,
+    "title": [
+      "[Frostmain Docks, Starboard Pier]"
+    ],
+    "description": [
+      "The easternmost of the trio of piers is a mess of creaky planks spotted heavily with the droppings of seafowl.  Waters to either side are deep, black, and cold.  Stinging salt is so thick on the air as to have left cakes of gleaming grit on the nearby pylons."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23784": "west",
+      "23802": "north"
+    },
+    "timeto": {
+      "23784": 0.2,
+      "23802": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2139,
+      1109,
+      2220,
+      1196
+    ],
+    "uid": [
+      7133019
+    ]
+  }
+}

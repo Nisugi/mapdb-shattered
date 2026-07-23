@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 6723,
+    "title": [
+      "[Upper Dragonsclaw, Village NW]"
+    ],
+    "description": [
+      "The path winds its way past several scrappy tents and hovels.  The burnt shell of a tent blocks part of the path, causing you to step cautiously around it."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6722": "southeast",
+      "6724": "go tent"
+    },
+    "timeto": {
+      "6722": 0.2,
+      "6724": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      160,
+      822,
+      170,
+      832
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4121007
+    ]
+  }
+}

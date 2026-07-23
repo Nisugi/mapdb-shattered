@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 8998,
+    "title": [
+      "[Windmill Burrow, Granary Lane]"
+    ],
+    "description": [
+      "Snug wooden houses crowd either side of this narrow lane.  Snow covers their sloped roofs and smoke puffs from the chimneys.  The faint aroma of hot cocoa indicates that someone is enjoying the cold."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8997": "northeast",
+      "8999": "west"
+    },
+    "timeto": {
+      "8997": 0.2,
+      "8999": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      613,
+      641,
+      633,
+      661
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      705105
+    ]
+  }
+}

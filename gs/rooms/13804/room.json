@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 13804,
+    "title": [
+      "[Lough Ne'halin, Creekbank]"
+    ],
+    "description": [
+      "A lush bank of ferns crowds the edge of the stream, their fronds fanned out in elegant green arcs.  Overhead, pine boughs are thick with aromatic needles, and cottages beneath them are roofed in both needles and tiles.  The creek burbles and sings, sending sprays of white glistening in the air about the boulders that serve as a walkway across the water."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13802": "go stones",
+      "13807": "southwest",
+      "13808": "northeast",
+      "13809": "north"
+    },
+    "timeto": {
+      "13802": 0.2,
+      "13807": 0.2,
+      "13808": 0.2,
+      "13809": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      599,
+      964,
+      617,
+      982
+    ],
+    "uid": [
+      702460
+    ]
+  }
+}

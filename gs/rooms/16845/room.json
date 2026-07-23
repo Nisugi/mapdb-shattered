@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 16845,
+    "title": [
+      "[Clan Leader Rodverg's Office]"
+    ],
+    "description": [
+      "Centered on the wall above and behind a large ironwood desk, facing the steel door that allows entry to this office, is the pick-and-shovel insignia of Zul Logoth.  On the wall to one side of the desk is a detailed map of Elanthia, while on the other is the chiseled bust of a proud dwarf surveys the proceedings from a simple shelf.  Behind the desk is a comfortable padded chair with an armor stand and a weapon rack standing dutifully nearby.  Potted toadstools illuminate the room from all corners."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "16844": "go door"
+    },
+    "timeto": {
+      "16844": 0.2
+    }
+  }
+}

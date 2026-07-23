@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6918,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "The bony hand of some poor unfortunate sticks out of the wall.  His arm bones have been shattered in the forearm, leaving little more than the appendage to remind the world of his existence.  An unknown culprit with a sense of humor has put a guttering torch in the hand, seeing a convenient place to hang an inexpensive light."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, southwest, west"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6917": "north",
+      "6919": "southwest",
+      "6920": "west",
+      "6927": "northeast"
+    },
+    "timeto": {
+      "6917": 0.2,
+      "6919": 0.2,
+      "6920": 0.2,
+      "6927": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      987,
+      1410,
+      997,
+      1420
+    ],
+    "tags": [
+      "cave moss",
+      "creature:dark orc",
+      "creature:giant marmot",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37016
+    ]
+  }
+}

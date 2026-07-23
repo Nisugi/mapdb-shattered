@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21115,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "Dozens of rectangular banners stand on either side of a guard encampment, the once colorful standards left in bloodied shreds flapping erratically in the breeze.  A spike-filled trench encircles the entrance, the fortification filled with a variety of charred remains."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21114": "north",
+      "21116": "go encampment"
+    },
+    "timeto": {
+      "21114": 0.2,
+      "21116": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      274,
+      869,
+      288,
+      883
+    ]
+  }
+}

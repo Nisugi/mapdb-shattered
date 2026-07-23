@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7104,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "A harsh draft blows through this intersection, a chill wind that sears to your very bones.  It carries the scent of evil, and of death, and your soul trembles at the feel of its icy caress."
+    ],
+    "paths": [
+      "Obvious exits: north, south, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7091": "west",
+      "7099": "north",
+      "7105": "south"
+    },
+    "timeto": {
+      "7091": 0.2,
+      "7099": 0.2,
+      "7105": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      1002,
+      1050,
+      1012,
+      1060
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:huge mein golem",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      44033
+    ]
+  }
+}

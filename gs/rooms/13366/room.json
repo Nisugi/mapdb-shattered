@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 13366,
+    "title": [
+      "[Veythorne Manor, Gates]"
+    ],
+    "description": [
+      "Pale crimson magnolia trees flank the ivory cobblestones, their long, tapered leaves shivering with a multitude of shadowed hues with every faint breeze.  A massive manor towers above the landscape a short distance to the north, while pleasant floral scents ride on the air.  Through the veritable forest of trees stretching out toward the east and west, one can glimpse the peaked roofs of other buildings."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest, out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "694": "out",
+      "13368": "northwest",
+      "13370": "northeast"
+    },
+    "timeto": {
+      "694": 0.2,
+      "13368": 0.2,
+      "13370": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      208,
+      332,
+      225,
+      347
+    ],
+    "tags": [
+      "juicy plum",
+      "small rose"
+    ],
+    "uid": [
+      13111001
+    ]
+  }
+}

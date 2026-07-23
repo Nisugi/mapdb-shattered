@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 17384,
+    "title": [
+      "[Mikare's Magic Shoppe]"
+    ],
+    "description": [
+      "Beneath a dark and light oak ceiling, a tattered merchant permit hangs on one of the refined oak-paneled walls.  A Vornavian silk-covered table and a plain wooden table sit in opposite corners while a miniature wooden gallows rests on a varnished dark oak floor."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "wayto": {
+      "17383": "southeast"
+    },
+    "timeto": {
+      "17383": 0.2
+    }
+  }
+}

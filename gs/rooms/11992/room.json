@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11992,
+    "title": [
+      "[Observatory Entrance]"
+    ],
+    "description": [
+      "The interior walls of the tower are composed of the same roughly hewn granite blocks as the exterior of the structure.  A star chart, partially obscured by dust and debris blown in from the outside, has been carved across the polished marble floor.  Stone steps circle around the perimeter of the circular room, one flight leading up and a second flight descending to the floor below."
+    ],
+    "paths": [
+      "Obvious exits: up, down, out"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11991": "out",
+      "11993": "up",
+      "11994": "down"
+    },
+    "timeto": {
+      "11991": 0.2,
+      "11993": 0.2,
+      "11994": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      334,
+      62,
+      344,
+      72
+    ],
+    "uid": [
+      17001201
+    ]
+  }
+}

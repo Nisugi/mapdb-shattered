@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24526,
+    "title": [
+      "[Atoll, Obsidian Crevice]"
+    ],
+    "description": [
+      "Narrow and cramped, the dark grey walls of this crevice are painted with various unidentifiable symbols and markings.  An oddly dark glow can be seen to the north."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22200": "north"
+    },
+    "timeto": {
+      "22200": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      152,
+      381,
+      177,
+      404
+    ],
+    "uid": [
+      7138122
+    ]
+  }
+}

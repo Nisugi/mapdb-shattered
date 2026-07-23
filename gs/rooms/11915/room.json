@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11915,
+    "title": [
+      "[East Woods, River Bank]"
+    ],
+    "description": [
+      "A muddy brown river flows shallow and wide over a multitude of rounded stones.  The rippled water flows smoothly past the stones underfoot, adding its whispers to those of the winds blowing up the river canyon which stretches off to the east.  A wide path of hard-packed soil climbs its way uphill along the edge of the river."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11910": "southwest",
+      "11911": "west",
+      "11916": "northeast",
+      "11918": "southeast"
+    },
+    "timeto": {
+      "11910": 0.2,
+      "11911": 0.2,
+      "11916": 0.2,
+      "11918": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1398,
+      459,
+      1408,
+      469
+    ],
+    "uid": [
+      17002232
+    ]
+  }
+}

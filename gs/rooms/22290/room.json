@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22290,
+    "title": [
+      "[Summit Academy, Sylinar's Way]"
+    ],
+    "description": [
+      "The paved walkway winds its way between rows of trees, pleached to form an arched canopy over the path.  The air is warmer than in the commons area, and the dim glow of candlelight shines to the south."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22289": "go path",
+      "22446": "north",
+      "22448": "south"
+    },
+    "timeto": {
+      "22289": 0.2,
+      "22446": 0.2,
+      "22448": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      409,
+      541,
+      460,
+      588
+    ],
+    "uid": [
+      8211331
+    ]
+  }
+}

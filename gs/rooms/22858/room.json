@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 22858,
+    "title": [
+      "[Fate's Holding]"
+    ],
+    "description": [
+      "Sprawling down the southwestern slope, wavy grasslands provide home to small dwellings with thatched rooves that are sporadically spaced throughout the neighborhood.  Beyond the homes, high wrought iron fences are a reminder that this burrow resides within town -- though space seems to do odd things beneath the twilight-touched sky.  Fomorian chokeberry shrubs grow in russet clusters along the steep incline that supports the hill's summit barrow, the berry laden plants continuing southwest where the dense woods darken."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22857": "north",
+      "22859": "southwest",
+      "23066": "go ashen cottage",
+      "23067": "go cream cottage"
+    },
+    "timeto": {
+      "22857": 0.2,
+      "22859": 0.2,
+      "23066": 0.2,
+      "23067": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      511,
+      833,
+      534,
+      854
+    ],
+    "tags": [
+      "deep plum direbloom",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "pearly green vine",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083130
+    ]
+  }
+}

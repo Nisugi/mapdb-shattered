@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19701,
+    "title": [
+      "[Meazernis Villa, Garden]"
+    ],
+    "description": [
+      "Dwarf evergreens lend their shade to the delicate twists and turns of the garden.  Large boulders draped with pink-budded fetterbushes stand out amid white-striped lily turf and crimson monkey grass along the northern edges of the pebble path, while a narrow streambed trickles into a koi pond lined with tufts of dwarf bamboo.  Flanking a series of smooth stone steps, bright azaleas and crimson ginger blossoms bloom on one side, while a stone-lined bed of colorful flowers dominates the other.  Resting on the edge of one pale step is a small earthenware bowl."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "18679": "go path",
+      "19702": "go steps"
+    },
+    "timeto": {
+      "18679": 0.2,
+      "19702": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      2521,
+      2250,
+      2648,
+      2305
+    ],
+    "uid": [
+      4002702
+    ]
+  }
+}

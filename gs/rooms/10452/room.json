@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 10452,
+    "title": [
+      "[Guardian Keep, Outer Wall]"
+    ],
+    "description": [
+      "The tall vine-covered stone wall to the south stretches to the east and west, providing a protected area for the tents and stands of various merchants.  A few brightly dressed elves can be heard haggling with a merchant over his assorted goods.",
+      "The tall shadowed stone wall to the south stretches to the east and west, providing a protected area for the tents and stands of various merchants.  A couple of hooded shapes can be seen moving quietly on various shopping errands."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "wayto": {
+      "10449": "north",
+      "10451": "east",
+      "10453": "west",
+      "13616": "go tent",
+      "17305": "go pavilion",
+      "18060": "go simple shop"
+    },
+    "timeto": {
+      "10449": 0.2,
+      "10451": 0.2,
+      "10453": 0.2,
+      "13616": 0.2,
+      "17305": 0.2,
+      "18060": 0.2
+    },
+    "tags": [
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "red clover blossom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some mistweed",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom"
+    ]
+  }
+}

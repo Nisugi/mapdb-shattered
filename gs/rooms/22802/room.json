@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22802,
+    "title": [
+      "[Icebriar Lake, Lake's Edge]"
+    ],
+    "description": [
+      "Several lake houses cluster near the snow-covered banks of Icebriar Lake, while others nestle between clusters of trees set to the other side of the cobblestone path that winds along the length of the lake.  Several snowmen loom atop large drifts of snow, many wielding weapons where stick hands would normally be found.  While most of the lake's shore is inaccessible, a single icy bank appears relatively safe, albeit guarded by a squat snowman with a claidhmore."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22801": "west",
+      "22803": "go bank",
+      "22804": "east",
+      "23111": "go veranda"
+    },
+    "timeto": {
+      "22801": 0.2,
+      "22803": 0.2,
+      "22804": 0.2,
+      "23111": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1166,
+      165,
+      1189,
+      187
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083074
+    ]
+  }
+}

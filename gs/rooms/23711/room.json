@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 23711,
+    "title": [
+      "[Evermore Hotel, Lounge]"
+    ],
+    "description": [
+      "A haze of cigar smoke lingers above tuft-backed leather sofas that invite lounging in front of a stone fireplace with a silver-framed oil painting hanging above its blackened mantel.  Scattered along the dark wood-paneled walls, panes of stained glass separate tables into cozy booths.  A nacre-tiled clockface mosaic set into the polished floor seems to indicate that the time is perpetually midnight."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, northwest"
+    ],
+    "location": "Naidem",
+    "wayto": {
+      "23664": "northwest",
+      "23690": "southeast",
+      "23712": ";e table = \"Emerald\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23713": ";e table = \"Sapphire\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23714": ";e table = \"Ruby\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23715": ";e table = \"Diamond\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23716": ";e table = \"Garnet\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23717": ";e table = \"Quartz\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23718": ";e table = \"Pearl\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23719": ";e table = \"Opal\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23720": ";e table = \"Onyx\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23721": ";e table = \"Amethyst\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "23722": "go door",
+      "23724": "northeast"
+    },
+    "timeto": {
+      "23664": 0.2,
+      "23690": 0.2,
+      "23712": 0.2,
+      "23713": 0.2,
+      "23714": 0.2,
+      "23715": 0.2,
+      "23716": 0.2,
+      "23717": 0.2,
+      "23718": 0.2,
+      "23719": 0.2,
+      "23720": 0.2,
+      "23721": 0.2,
+      "23722": 0.2,
+      "23724": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables",
+      "table",
+      "tables",
+      "tables3"
+    ],
+    "uid": [
+      8087149
+    ]
+  }
+}

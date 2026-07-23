@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22732,
+    "title": [
+      "[Sewers, The Unside of Locks]"
+    ],
+    "description": [
+      "Flickering light from the north spills into this section of the tunnel, though its licking fingers do not invade the deep shadows to the south.  Rising along the eastern wall, and bolted into place by large iron brackets, is a blackened ladder that leads from the cobblestone floor and disappears into the wooden ceiling."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "12282": "go ladder",
+      "22721": "north",
+      "22734": "south"
+    },
+    "timeto": {
+      "12282": 0.2,
+      "22721": 0.2,
+      "22734": 0.2
+    },
+    "uid": [
+      265411
+    ]
+  }
+}

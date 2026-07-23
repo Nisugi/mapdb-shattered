@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23289,
+    "title": [
+      "[Mistydeep, Waterfall]"
+    ],
+    "description": [
+      "A constant roar drowns out all other ambient sound as the Mistydeep River cascades over a lofty, wide precipice into this rocky gorge.  Near the base of the massive falls, a fine spray fills the air above the roil.  Buoyant mist paints shimmering rainbows above the expansive basin that fills this horseshoe-shaped cleft in the forest.  Moving away from the falling torrent, the water settles into a smoothly rippled pool."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23290": "swim southwest",
+      "23291": "swim south",
+      "23292": "swim southeast"
+    },
+    "timeto": {
+      "23290": 0.2,
+      "23291": 0.2,
+      "23292": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1122,
+      531,
+      1141,
+      548
+    ],
+    "uid": [
+      14117001
+    ]
+  }
+}

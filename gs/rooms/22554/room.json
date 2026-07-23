@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22554,
+    "title": [
+      "[North Dock, Knotty Beldrin Pier]"
+    ],
+    "description": [
+      "The oak and teak pier is punctuated with rope-wrapped posts at regular intervals, and cork and canvas bumpers pad each docking slip.  The soft sound of waves slapping against wooden support posts fills the air, and the pervasive scent of salt water and rotting seaweed drifts upon the wind.  A carved driftwood sign reads, \"Knotty Beldrin Pier - Slips 1-5.\""
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "22549": "north",
+      "22555": "east",
+      "22559": "south"
+    },
+    "timeto": {
+      "22549": 0.2,
+      "22555": 0.2,
+      "22559": 0.2
+    },
+    "image": "wl-docks and tavern-1642366998.jpg",
+    "image_coords": [
+      241,
+      672,
+      271,
+      702
+    ],
+    "uid": [
+      7122011
+    ]
+  }
+}

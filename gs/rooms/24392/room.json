@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24392,
+    "title": [
+      "[The Dragonspine, Plateau]"
+    ],
+    "description": [
+      "The small and barren plateau is constantly scoured by winds and swept with stinging snow.  It is nestled between two great peaks, both swathed in white, like diamond talons snatching at the black expanse of sky.  Nearby, the smooth-worn mountainside is split by a deep chasm that delves down into the stone toward fathomless depths below."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the tunnels and caverns of Zul Logoth",
+    "wayto": {
+      "1009": "climb chasm"
+    },
+    "timeto": {
+      "1009": 0.2
+    },
+    "uid": [
+      13006071
+    ]
+  }
+}

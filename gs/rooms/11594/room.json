@@ -1,0 +1,106 @@
+{
+  "room": {
+    "id": 11594,
+    "title": [
+      "[Headland Boulder, Doorway]"
+    ],
+    "description": [
+      "Tall grasses surround the area, concealing it from view of the headlands path.  Like a giant fist, the huge boulder thrusts itself out of a small hillock.  The distant, repetitive sound of waves is like an insistent whisper."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11543": "out",
+      "11595": ";e fput 'search'\nmove 'go doorway'"
+    },
+    "timeto": {
+      "11543": 0.2,
+      "11595": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      334,
+      761,
+      344,
+      771
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "dill",
+      "ear of corn",
+      "fire lily",
+      "flaeshorn berry",
+      "flaming violet",
+      "flathead mushroom",
+      "fresh broccoli",
+      "fresh lemongrass",
+      "garlic",
+      "genkew mushroom",
+      "golden buttercup",
+      "golden flaeshorn berry",
+      "green cabbage",
+      "handful of oats",
+      "heath aster",
+      "huckleberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple cabbage",
+      "purple clover blossom",
+      "purple eggplant",
+      "raspberries",
+      "red clover blossom",
+      "rose-marrow root",
+      "round white eggplant",
+      "small daisy",
+      "small dandelion",
+      "small flower",
+      "small rose",
+      "small violet",
+      "small wild rose",
+      "soft white mushroom",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of Imaera's Lace",
+      "sprig of larkspur",
+      "sprig of thanot",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "tobacco leaves",
+      "trollfear mushroom",
+      "wavepetal blossom",
+      "white clover blossom",
+      "white lily",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "yellow clover blossom",
+      "yellow primrose",
+      "yellow squash",
+      "zucchini"
+    ],
+    "uid": [
+      420027
+    ]
+  }
+}

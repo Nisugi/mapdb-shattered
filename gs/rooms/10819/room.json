@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 10819,
+    "title": [
+      "[Gyldemar Road]"
+    ],
+    "description": [
+      "The road takes a brief northern jog, rising slightly as it does so.  The reeds, cattails and bulrushes still press in against the road, but the ground seems parched and dry, as if there hasn't been a rain in a good while.  The surrounding vegetation is stiff and colorless, easily breaking off at the touch of a hand.  The sheer thickness of it, though, prevents any digression from the road.  An errant spark would quickly turn this area into a raging inferno.",
+      "The road takes a brief northern jog, rising slightly as it does so.  The reeds, cattails and bulrushes still press in against the road, but the ground seems parched and dry, as if there hasn't been a rain in a good while.  The surrounding vegetation is stiff and brown, easily breaking off at the touch of a hand.  The sheer thickness of it, though, prevents any digression from the road.  An errant spark would quickly turn this area into a raging inferno."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Gyldemar Road",
+    "wayto": {
+      "10818": "southwest",
+      "10820": "southeast"
+    },
+    "timeto": {
+      "10818": 0.2,
+      "10820": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      914,
+      633,
+      924,
+      643
+    ],
+    "uid": [
+      13032045
+    ]
+  }
+}

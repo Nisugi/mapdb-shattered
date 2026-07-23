@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 10708,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "Orc skulls dangle from chains hanging from rusted bars protruding from the outer wall.  One of the bars has come loose and now tilts downward.  Dried wax from now dormant candles drips from the skulls like the drool that did when the creature was alive, while fresh wax drips from now burning candles.",
+      "Orc skulls dangle from chains hanging from rusted bars protruding from the outer wall.  One of the bars has come loose and now tilts downward.  Dried wax from now dormant candles drips from the skulls like the drool that did when the creature was alive."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10707": "northwest",
+      "10709": "south"
+    },
+    "timeto": {
+      "10707": 0.2,
+      "10709": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      602,
+      63,
+      612,
+      72
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "some mistweed",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011006
+    ]
+  }
+}

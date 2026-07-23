@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 3753,
+    "title": [
+      "[Thanatoph, Eastern Slope]"
+    ],
+    "description": [
+      "Carefully stepping through the loose rubble of a recent rockslide, you take care not to make too much noise.  A wide ledge sits just out of reach above you, beckoning you with the promise of shelter."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3731": "down",
+      "3752": "north",
+      "3754": "southwest",
+      "3838": ";e group_members = nil; clear.reverse.each { |line| if line =~ /^Obvious (paths|exits)/; break; elsif line =~ /^([A-Za-z ,]+) followed\\.$/; group_members = $1.split(/, | and /); group_members.delete_if { |m| m =~ /^[Yy]our / }; group_members = nil if group_members.empty?; break; end }; move 'climb ledge'; if group_members; echo \"Waiting for your group... \"; begin; if get =~ /^(You reach out and hold )?([A-z][a-z]+)('s hand| joins your group)\\.$/; group_members.delete $2; end; end while group_members.length > 0; end; waitrt?"
+    },
+    "timeto": {
+      "3731": 0.2,
+      "3752": 0.2,
+      "3754": 0.2,
+      "3838": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      545,
+      973,
+      555,
+      983
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:mountain lion",
+      "creature:red bear",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291040
+    ]
+  }
+}

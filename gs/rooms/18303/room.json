@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18303,
+    "title": [
+      "[Saewehna Jungle, Wilds]"
+    ],
+    "description": [
+      "Moisture infuses the air, adding a glistening aspect to the plant-life.  Even the ground becomes over-saturated, creating swampy conditions that contrast with the rest of the rainforest.  Thin bands of moonlight caress the shadowy ground as if pointing out where the jungle terrain begins to change.  Further east, the muck becomes more pronounced and unpleasant."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "wayto": {
+      "18279": "northwest",
+      "18295": "southwest",
+      "18305": "east"
+    },
+    "timeto": {
+      "18279": 0.2,
+      "18295": 0.2,
+      "18305": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      391,
+      219,
+      415,
+      243
+    ]
+  }
+}

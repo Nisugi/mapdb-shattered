@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21093,
+    "title": [
+      "[Reim Settlement, Outpost]"
+    ],
+    "description": [
+      "The silence of road is broken by the occasional creaking of the dilapidated guard tower standing watch to the north and east paths.  The structure sways slightly in the wind, the once-reinforced wooden supports splintered across the beams, dried stripes of stygian and crimson trailing downwards towards piles of rusted armor."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21092": "east",
+      "21094": "north"
+    },
+    "timeto": {
+      "21092": 0.2,
+      "21094": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      209,
+      1002,
+      221,
+      1014
+    ]
+  }
+}

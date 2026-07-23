@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19219,
+    "title": [
+      "[Talisman Tent]"
+    ],
+    "description": [
+      "Billowy blue fabric forms a loose tent structure, with a small opening at the top to allow both fresh air and moonlight to stream in.  A single long, steel table is topped with compartments, each holding a different set of items, arranged in a maze-like fashion."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19216": "out"
+    },
+    "timeto": {
+      "19216": 0.2
+    }
+  }
+}

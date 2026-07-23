@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 8552,
+    "title": [
+      "[Mountain Path]"
+    ],
+    "description": [
+      "A huge pile of rubble has tumbled down from the surrounding cliff face and appears to effectively block further travel to the north.  To the southeast, a narrow road leads up and then twists out of sight around a large boulder."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "8551": ";e move 'climb rubble'",
+      "8553": "southeast"
+    },
+    "timeto": {
+      "8551": 5.2,
+      "8553": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1265,
+      732,
+      1275,
+      742
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some alder bark",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      10104
+    ]
+  }
+}

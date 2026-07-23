@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 23242,
+    "title": [
+      "[Abandoned Asylum]"
+    ],
+    "description": [
+      "A single, flickering lantern provides a gloomy light that dances off the rusty iron cell-doors lining the dark stone walls.  The air is warm, and uncomfortably moist in this cramped chamber.  A fetid stink of rotting garbage, unwashed bodies and worse assaults you like a slap in the face.  Rustlings, babblings, gibberings, groans and the occasional hysterical scream come from inside the darkened cells."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1961": ";e fput 'turn wheel'; fput 'open trapdoor'; move 'go trapdoor'"
+    },
+    "timeto": {
+      "1961": 0.8
+    },
+    "uid": [
+      3003055
+    ]
+  }
+}

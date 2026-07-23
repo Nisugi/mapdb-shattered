@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24220,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Wan amber light flickers across the scuffed and scored tunnel walls to the northwest, igniting iridescent striations in the rough-hewn rock.  At the light's edge, the shadows are deep, their ragged silhouettes hinting at earthen detritus lying in wait to trip the unwary.  Distant clicks and chitters echo through the winding passage."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24212": "northwest",
+      "24227": "east"
+    },
+    "timeto": {
+      "24212": 0.2,
+      "24227": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1190,
+      463,
+      1218,
+      493
+    ],
+    "uid": [
+      13041110
+    ]
+  }
+}

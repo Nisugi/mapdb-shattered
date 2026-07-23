@@ -1,0 +1,88 @@
+{
+  "room": {
+    "id": 2500,
+    "title": [
+      "[Icemule Trail, Snowy Forest]"
+    ],
+    "description": [
+      "Paw prints crisscross the faint trail, making random patterns in the freshly-fallen snow.  They are just the right size to be from some of the snow hares you saw earlier."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2499": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'northeast'",
+      "2501": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'south'"
+    },
+    "timeto": {
+      "2499": 0.2,
+      "2501": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      1188,
+      273,
+      1198,
+      283
+    ],
+    "tags": [
+      "angelica root",
+      "azure iceblossom",
+      "bolmara lichen",
+      "bright blue iceblossom",
+      "bright red iceblossom",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "fiery red iceblossom",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "ice blue iceblossom",
+      "iceblossoms",
+      "ironfern root",
+      "lavender iceblossom",
+      "light red iceblossom",
+      "lingonberry",
+      "orange rowanberry",
+      "pale green iceblossom",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "peach iceblossom",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "pink iceblossom",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "silver iceblossom",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snow white iceblossom",
+      "snowberries",
+      "soft orange iceblossom",
+      "soft yellow iceblossom",
+      "some bolmara lichen",
+      "some frostweed",
+      "some pennyroyal stem",
+      "some pine needles",
+      "some tree bark",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf",
+      "yellow iceblossom"
+    ],
+    "uid": [
+      4044216
+    ]
+  }
+}

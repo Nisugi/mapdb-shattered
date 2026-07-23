@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23136,
+    "title": [
+      "[Goblin King Dolls, Foyer]"
+    ],
+    "description": [
+      "Chipped, pale pink, raised panels enclose this entrance hall with sliding doors closing off the two side rooms to the east and west.  Sideboards have been pressed up against the mold-coated walls around a round center table, each surface holding various dolls.  A wide set of stairs leads up to a small landing where a single door sits.  Broken, unadorned dolls hang from miniature nooses from the railings."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22810": "go double doors",
+      "23137": "go stairs"
+    },
+    "timeto": {
+      "22810": 0.2,
+      "23137": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084623
+    ]
+  }
+}

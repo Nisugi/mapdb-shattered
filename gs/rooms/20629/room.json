@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20629,
+    "title": [
+      "[Just For Kicks]"
+    ],
+    "description": [
+      "In front of a long wooden counter, faded and threadbare rugs are scattered over a hard-packed dirt floor.  Various cobbling tools hang from nails and spikes driven into oaken walls, while an assortment of broken shoe forms are piled high in one corner beside an open battered trunk.  A broken crate sits at the foot of a narrow staircase leading to a small loft."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20627": "out",
+      "20630": "go staircase"
+    },
+    "timeto": {
+      "20627": 0.2,
+      "20630": 0.2
+    },
+    "uid": [
+      8212567
+    ]
+  }
+}

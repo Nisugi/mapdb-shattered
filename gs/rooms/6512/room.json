@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 6512,
+    "title": [
+      "[Old Noralgar Road]"
+    ],
+    "description": [
+      "The road ambles through the forest, marred by potholes and insurgent boulders which have been liberated by the elements.  Dense beds of dwarf andromeda create intermittent patches of dark green color on either side of the way.  A courageous deer mouse suddenly darts through the ruts, almost underfoot, before disappearing into a thick carpet of tall clover."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6511": "north",
+      "6513": "southeast"
+    },
+    "timeto": {
+      "6511": 0.2,
+      "6513": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      898,
+      976,
+      908,
+      986
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some tree bark",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      4286007
+    ]
+  }
+}

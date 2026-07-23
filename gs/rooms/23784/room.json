@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23784,
+    "title": [
+      "[Frostmain Docks, Shoreline]"
+    ],
+    "description": [
+      "Sprouting from a shore of black sand and sharp stone, the docks are an aging trident of planks that stretch out into the forbidding waters of the Frostmain.  Chunks of ice born from the vast white icebergs not far offshore bob in the dark water to the seaward side of the walk.  Despite the cold, silvery fish dart in the dark waters, little bothered by the frigid tides in which they swim."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23776": "go shore",
+      "23785": "west",
+      "23786": "east",
+      "23787": "north"
+    },
+    "timeto": {
+      "23776": 0.2,
+      "23785": 0.2,
+      "23786": 0.2,
+      "23787": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2015,
+      1117,
+      2088,
+      1191
+    ],
+    "uid": [
+      7133002
+    ]
+  }
+}

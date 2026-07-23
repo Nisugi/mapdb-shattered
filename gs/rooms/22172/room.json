@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22172,
+    "title": [
+      "[Widow's Beach, Driftwood's Rest]"
+    ],
+    "description": [
+      "Seashells tumbled smooth speckle the soft white sand of the expansive beach, and wavelets move rhythmically in and out along the shore.  Isolated just beyond the water's reach, a driftwood log rests next to a small pile of broken crab shells."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22171": "east",
+      "22184": "north"
+    },
+    "timeto": {
+      "22171": 0.2,
+      "22184": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      241,
+      729,
+      270,
+      757
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138002
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 13958,
+    "title": [
+      "[Curlew Brook, Shoreline Path]"
+    ],
+    "description": [
+      "Fine gravel crunches underfoot, leaving faint footprints in the neatly raked path that wanders alongside the Mistydeep River.  Mature oaks and maorals dot the riverbank, while inland is a grassy sward, dotted with tiny white and yellow flowers.  As the trail winds northward, it leads upwards into a stand of trees."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Curlew Brook neighborhood",
+    "wayto": {
+      "13957": "southeast",
+      "13959": "north"
+    },
+    "timeto": {
+      "13957": 0.2,
+      "13959": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      622,
+      636,
+      650,
+      665
+    ],
+    "uid": [
+      7056103
+    ]
+  }
+}

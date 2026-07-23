@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20500,
+    "title": [
+      "[New Look, Distinctive Marks]"
+    ],
+    "description": [
+      "The strange emptiness of this portion of the tent gives it an even more ominous feel.  The only object is an upright wooden box just large enough to contain one person.  Its narrow door latches solidly on the outside."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "20495": "southwest",
+      "20499": "south"
+    },
+    "timeto": {
+      "20495": 0.2,
+      "20499": 0.2
+    },
+    "uid": [
+      9006332
+    ]
+  }
+}

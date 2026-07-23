@@ -1,0 +1,81 @@
+{
+  "room": {
+    "id": 11693,
+    "title": [
+      "[Millah's Fens, Spongy Path]"
+    ],
+    "description": [
+      "Movement is impossible without the ground giving way several inches into a thin layer of muck, as the pathway dips lower into the surrounding water before winding its way to the northeast and southwest.  Rotting broken shields and spear hafts covered in moss, lay about the area half-submerged in shallow pools of water.  Farther away from the pathway, a small mound has been built of the neglected armor and shields covered with mud and filth."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11692": "west",
+      "11694": "northeast",
+      "11696": "southeast"
+    },
+    "timeto": {
+      "11692": 0.2,
+      "11694": 0.2,
+      "11696": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      566,
+      1234,
+      576,
+      1244
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some talneo root",
+      "some wingstem root",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      376016
+    ]
+  }
+}

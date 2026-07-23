@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 178,
+    "title": [
+      "[Ta'Illistim, Ellaerin Var]"
+    ],
+    "description": [
+      "The spacious area of land next to the hall to the south is filled with an aromatic herb garden.  Plants of all varieties, a few yet unidentifiable, fill the garden, sending a cacophony of scents into the breeze as it stirs the petals and leaves.  The cobblestoned var winds its way amongst the flora.",
+      "The spacious area of land next to the hall to the south is filled with an aromatic herb garden.  Plants of all varieties, a few yet unidentifiable, fill the garden, sending a cacophony of scents into the breeze as it stirs the petals and leaves.  The cobblestoned var winds its way amongst the flora, lit by a row of brightly lit lanterns hanging from ironwork posts."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "177": "north",
+      "179": "south"
+    },
+    "timeto": {
+      "177": 0.2,
+      "179": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1066,
+      878,
+      1089,
+      900
+    ],
+    "uid": [
+      13100021
+    ]
+  }
+}

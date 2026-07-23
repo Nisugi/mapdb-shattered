@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 4829,
+    "title": [
+      "[Gyldemar Green, Forest]"
+    ],
+    "description": [
+      "Thick woods surround this wide clearing.  High ferns and rocky outcroppings dot the landscape amid tall grasses.  The tall grass sways rhythmically when a breeze stirs the air."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4828": "east"
+    },
+    "timeto": {
+      "4828": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      90,
+      290,
+      100,
+      300
+    ],
+    "tags": [
+      "some angelica root"
+    ]
+  }
+}

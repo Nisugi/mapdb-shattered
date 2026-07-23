@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19290,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "Although an attempt at creating a solid walkway across the shore is apparent in the wooden slats haphazardly arranged in one of the muddier areas, the project was obviously abandoned where the limestone base appears to take over the sludge.  Devoid of a front wall and door, a small shack appears ready to fall at any moment, saved only by the massive bald cypress that the rear wall leans against."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19164": "south",
+      "19282": "north",
+      "19291": "go shack",
+      "19292": "go tree",
+      "19294": "go mound"
+    },
+    "timeto": {
+      "19164": 0.2,
+      "19282": 0.2,
+      "19291": 0.2,
+      "19292": 0.2,
+      "19294": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      272,
+      455,
+      308,
+      492
+    ]
+  }
+}

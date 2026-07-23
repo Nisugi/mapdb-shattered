@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19919,
+    "title": [
+      "[Sanctum of Scales, Courtyard]"
+    ],
+    "description": [
+      "Decay has set in to the property at its furthest untended fringes, tarnishing the ornate brass frames of the windows and cracking the stone of the foundation.  One of the pillars sprouting up from the slabs of the courtyard leans askew, marred by a dark handprint that has dried to the sullen red of river mud.  The pathway bends suddenly to the northwest, guided by a winding trail of copper disks laid into the ground."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19918": "east",
+      "19920": "northwest"
+    },
+    "timeto": {
+      "19918": 0.2,
+      "19920": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      627,
+      251,
+      642,
+      263
+    ]
+  }
+}

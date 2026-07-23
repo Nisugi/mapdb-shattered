@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24480,
+    "title": [
+      "[Titan's Crown, Tempest Shore]"
+    ],
+    "description": [
+      "Streaks of blindingly white lightning illuminate the sky, bright against dark, rain-swollen clouds, and the scent of wet stone and ozone fills the air.  Raging thunder accompanies every brilliant flash, each deafening clap an assault.  Somehow, a contorted white birch has managed to weather the storm."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24477": "southeast",
+      "24481": "north"
+    },
+    "timeto": {
+      "24477": 0.2,
+      "24481": 0.2
+    },
+    "uid": [
+      13150405
+    ]
+  }
+}

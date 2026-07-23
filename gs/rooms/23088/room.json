@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 23088,
+    "title": [
+      "[Ironmonger's Smithy, Salon]"
+    ],
+    "description": [
+      "Walnut bookshelves fill every wall making this narrow shop with a low ceiling a bit claustrophobic.  Though carpeted, the floor creaks and groans with every step.  Between two of the bookcases, a side door opens out to an open-air scrapyard.  A little more exploration reveals an almost hidden set of stairs that leads up to another space above.  A large casement window offers a view of the street outside next to the salon's threshold."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22832": "out",
+      "23089": "go stairs",
+      "23090": "go door"
+    },
+    "timeto": {
+      "22832": 0.2,
+      "23089": 0.2,
+      "23090": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084381
+    ]
+  }
+}

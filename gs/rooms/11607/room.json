@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 11607,
+    "title": [
+      "[Smuggler's Tunnel]"
+    ],
+    "description": [
+      "Moonlight filters into the tunnel from a small opening to the west.  Some steps, made of wide planks of wood set into the dirt, lead upward into the darkness.  A trickle of water runs down the steps and out the small tunnel entrance.  The smell of saltwater and the sound of crashing waves fills the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: west, up"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11606": "up",
+      "11608": "west"
+    },
+    "timeto": {
+      "11606": 0.2,
+      "11608": 0.2
+    },
+    "tags": [
+      "creature:moor hound",
+      "creature:moor witch"
+    ],
+    "uid": [
+      420044
+    ]
+  }
+}

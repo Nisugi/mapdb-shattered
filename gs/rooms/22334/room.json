@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22334,
+    "title": [
+      "[Caravan Trail]"
+    ],
+    "description": [
+      "Growing with wild abandon, firewitch dianthus brightens the alpine tundra with shocks of vibrant pink.  Backed by a rock-dotted slope lush with grasses and cushions of moss campion, short brass braziers warm the tigerwood pavilions at the base of the northerly hillock.  Long swaths of shimmering, richly dyed silk, veiled in ebon lacebark, drape from the ornately carved frames and undulate like water under the constant coercion of crisp breezes."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22241": "northwest",
+      "22335": "go tent",
+      "22372": "south"
+    },
+    "timeto": {
+      "22241": 0.2,
+      "22335": 0.2,
+      "22372": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1022,
+      672,
+      1065,
+      711
+    ],
+    "uid": [
+      8208757
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18928,
+    "title": [
+      "[Spitfire, 'Tween Deck]"
+    ],
+    "description": [
+      "Without bunks and table taking up space, this lower level seems spacious.  The ceiling is higher, offering anyone taller than a halfling the chance to stand erect.  A few chairs are scattered about, and a wooden washtub is pushed against the wall."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18821": "south",
+      "18927": "east"
+    },
+    "timeto": {
+      "18821": 0.2,
+      "18927": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      760,
+      96,
+      796,
+      132
+    ]
+  }
+}

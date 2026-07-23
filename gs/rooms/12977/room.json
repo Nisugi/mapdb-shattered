@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12977,
+    "title": [
+      "[Cavern Home, Outlet]"
+    ],
+    "description": [
+      "Granite forms the walls, floor and ceiling of this small room, but the granite has been sculpted so that there are no flat surfaces or right angles in any of it.  A gelatinous trail creeps along the ceiling from the northeast, stopping just short of the misshapen panel on the southwest wall, and bursts of energy travel up and down the trail, crackling loudly and casting an electric blue glow around the room."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "wayto": {
+      "11998": "go panel",
+      "13210": "northeast",
+      "18694": ";e move 'northeast'; move 'northeast'; move 'northeast'",
+      "18697": ";e move 'northeast'; move 'southeast'"
+    },
+    "timeto": {
+      "11998": 0.2,
+      "13210": 0.2,
+      "18694": 0.6,
+      "18697": 0.4
+    },
+    "image": "otf-test.png",
+    "image_coords": [
+      43,
+      190,
+      55,
+      202
+    ]
+  }
+}

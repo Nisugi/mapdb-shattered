@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19969,
+    "title": [
+      "[Sanctum Tower, Third Floor]"
+    ],
+    "description": [
+      "Peridot and sandstone tiles weave across the floor in a patchwork design.  Entire swatches of ground are crusted with dried blood and shriveled bits of gore.  A small ebonwood table sits between two etched bronze candlebras, the light from the waxy candles casting a subtly shifting blanket of shadows along the back wall.  The hiss of the flames is constant and reproachful."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19960": "southwest",
+      "19972": "north"
+    },
+    "timeto": {
+      "19960": 0.2,
+      "19972": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      198,
+      316,
+      213,
+      329
+    ]
+  }
+}

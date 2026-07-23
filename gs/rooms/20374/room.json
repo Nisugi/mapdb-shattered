@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20374,
+    "title": [
+      "[Discreet Edge]"
+    ],
+    "description": [
+      "The sounds of the outside world are but a din within this dark and quiet tent.  Beside a candelabra thick with days of wax drippings, a pair of mannequins models rather nondescript clothing and armor accessories.  Atop a small leather-topped table, a tastefully scripted note invites your attention."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20373": "out"
+    },
+    "timeto": {
+      "20373": 0.2
+    }
+  }
+}

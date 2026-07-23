@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 3741,
+    "title": [
+      "[Silvergate, Courtyard]"
+    ],
+    "description": [
+      "A magnificent grey stone manor rises before you.  Thick arrays of ivy climb the ancient walls and frame a set of arched doors leading into the manor itself.  Flanking the main building, twin towers rise gracefully, providing a striking balance and harmony to the view.",
+      "A magnificent grey stone manor rises before you.  Thick arrays of ivy climb the ancient walls and frame a set of elegantly arched doors leading into the manor itself.  Flanking the main building, twin towers rise gracefully, providing a striking balance and harmony to the view."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "290": "go gate",
+      "3736": "go doors"
+    },
+    "timeto": {
+      "290": 0.2,
+      "3736": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      47,
+      979,
+      83,
+      1012
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sprig of alyssum",
+      "wild carrot"
+    ],
+    "uid": [
+      109001
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 6994,
+    "title": [
+      "[Darkstone, Plateau]"
+    ],
+    "description": [
+      "Not a tree remains here of what once must have been a mighty forest.  Stumps and bare dirt extend to the edge of the plateau.  The remains of the road continue to the south from here, towards a structure of some kind, and wind towards the plateau edge to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6993": "northeast",
+      "6995": "south"
+    },
+    "timeto": {
+      "6993": 0.2,
+      "6995": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      158,
+      674,
+      168,
+      684
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "creature:centaur",
+      "creature:roater",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      45101
+    ]
+  }
+}

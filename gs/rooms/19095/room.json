@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19095,
+    "title": [
+      "[Eaten Be Merry, Storage]"
+    ],
+    "description": [
+      "This section of the ramshackle shelter is stocked with moldy boxes and warped crates that are filled with dead insects and moldy food products better left alone.  The cloth curtain that divides the room hangs nearly to touch the threadbare and soggy rug that covers the uneven wooden plank flooring."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19094": "go curtain"
+    },
+    "timeto": {
+      "19094": 0.2
+    }
+  }
+}

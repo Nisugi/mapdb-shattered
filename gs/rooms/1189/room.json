@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 1189,
+    "title": [
+      "[Khohallatain Forest's Edge]"
+    ],
+    "description": [
+      "The Locksmehr River runs wider, deeper and slower here, allowing a ferry service to take passengers across to the opposite shore.  A weathered wooden dock, firmly lashed to several large pilings, juts out into the river.  To the west and north a deciduous forest basks in the moonlight, and no trails appear through the undergrowth.  Eastward the forest recedes somewhat from the rushing river, allowing passage along the bank.  Smoke curls lazily from the chimney of a nearby rustic cabin.",
+      "The Locksmehr River runs wider, deeper and slower here, allowing a ferry service to take passengers across to the opposite shore.  A weathered wooden dock, firmly lashed to several large pilings, juts out into the river.  To the west and north a deciduous forest basks in the sunlight, and no trails appear through the undergrowth.  Eastward the forest recedes somewhat from the rushing river, allowing passage along the bank.  Smoke curls lazily from the chimney of a nearby rustic cabin."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1188": "east",
+      "1190": "go ironwood bridge",
+      "9620": "go rustic cabin"
+    },
+    "timeto": {
+      "1188": 0.2,
+      "1190": 0.2,
+      "9620": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      257,
+      547,
+      267,
+      557
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue whortleberry",
+      "calamia fruit",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13000002
+    ]
+  }
+}

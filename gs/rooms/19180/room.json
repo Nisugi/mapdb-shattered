@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19180,
+    "title": [
+      "[Feywrot Mire, Rotary of Runes]"
+    ],
+    "description": [
+      "A few dilapidated buildings, with doors ajar and swaying from rusty hinges, are tucked beside the pathway.  Creeping vines swaddle the wood-planked exteriors and porches, and several runners have managed incursions at the rooflines."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19159": "west",
+      "19181": "go arch",
+      "19203": "east"
+    },
+    "timeto": {
+      "19159": 0.2,
+      "19181": 0.2,
+      "19203": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      703,
+      672,
+      739,
+      708
+    ]
+  }
+}

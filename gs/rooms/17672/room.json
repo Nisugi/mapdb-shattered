@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 17672,
+    "title": [
+      "[The Warren, Way to Creyth]"
+    ],
+    "description": [
+      "The street widens, and set before it is a statue of an elf standing slightly askew.  Behind the statue, set between two large brick columns, is a large elevated riverstone slab accompanied by a bench placed directly behind it of the same material.  The yellow sandy composition of the street is sporadically decorated with spots of dark red and black.  Against one of the columns, an old elven pike leans against one of the columns.",
+      "The street widens, and set before it is a statue of an elf standing slightly askew.  Behind the statue, set between two large brick columns, is a large elevated riverstone slab accompanied by a bench placed directly behind it of the same material.  The yellow sandy composition of the street is sporadically decorated with spots of dark red and black.  An old river rat sleeps slumped over against one of the columns, an old elven pike cradled in his arms."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "17671": "northwest",
+      "17673": "southeast"
+    },
+    "timeto": {
+      "17671": 0.2,
+      "17673": 0.2
+    },
+    "image": "rr-warrens-1266380776.png",
+    "image_coords": [
+      199,
+      548,
+      235,
+      584
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 7280,
+    "title": [
+      "[Slither Creek, South Bank]"
+    ],
+    "description": [
+      "The nest of a marsh bird is nestled in the water plants, and several mottled eggs rest in the bowl of sticks and mud.  A thin track leads to the nest, and a slightly fatter track leads away from the nest, each long and squiggled.  Apparently, a snake found the bird's eggs to be a much-desired delicacy, as the creek is easily accessible from the bank."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7279": "west",
+      "7281": "northeast",
+      "7295": "go creek"
+    },
+    "timeto": {
+      "7279": 0.2,
+      "7281": 0.2,
+      "7295": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      284,
+      251,
+      292,
+      259
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:cobra",
+      "creature:death dirge",
+      "ephlox moss",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pearly green vine",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some ephlox moss",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2156008
+    ]
+  }
+}

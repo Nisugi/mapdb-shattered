@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18989,
+    "title": [
+      "[Cavernhold, Wide Intersection]"
+    ],
+    "description": [
+      "Three large tunnels come together here.  The floor is decidedly compacted, a sign that all the passages are well travelled in this area."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18988": "northeast",
+      "18990": "northwest",
+      "18998": "southeast"
+    },
+    "timeto": {
+      "18988": 0.2,
+      "18990": 0.2,
+      "18998": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      434,
+      820,
+      442,
+      833
+    ]
+  }
+}

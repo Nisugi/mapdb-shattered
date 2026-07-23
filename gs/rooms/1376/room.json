@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 1376,
+    "title": [
+      "[Cairnfang Uplands]"
+    ],
+    "description": [
+      "The trail jogs to the west to avoid the head of a small gully.  Extending to the east, and likely harboring a tributary or backwater of the Cairnfang, the gully is filled with young willows, giant thrakwoods, and tall grasses."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "1375": "north",
+      "1377": "south"
+    },
+    "timeto": {
+      "1375": 0.2,
+      "1377": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      983,
+      431,
+      993,
+      441
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:hobgoblin",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some motherwort",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4745044
+    ]
+  }
+}

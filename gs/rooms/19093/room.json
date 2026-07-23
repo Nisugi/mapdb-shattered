@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19093,
+    "title": [
+      "[Kikthuum Submersible, Internals]"
+    ],
+    "description": [
+      "The many copper air tanks create an unreasonably crammed space inside the submarine.  Pale blue veniom pipes wend overhead along the ceiling and snake underneath the suspended metal flooring.  A constant hissing sound pierces the area, and any hatch leading further into the submersible is firmly sealed closed.  Stashed in every nook and cranny, aquamarine wands provide a measure of safety should something go awry."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19087": "climb fore ladder",
+      "19090": "climb aft ladder"
+    },
+    "timeto": {
+      "19087": 0.2,
+      "19090": 0.2
+    }
+  }
+}

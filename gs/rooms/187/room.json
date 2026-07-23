@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 187,
+    "title": [
+      "[Ta'Illistim, Shimmarglin Court]"
+    ],
+    "description": [
+      "The northern corner of the court is relatively quiet, the low hum of conversation punctuated only by the occasional bursts of laughter emanating from the nearby dais.  A row of monir trees delineates the curvature of the cobblestoned lane, their leafy boughs creating a shady resting spot.",
+      "The northern corner of the court is relatively quiet, the low hum of conversation punctuated only by the occasional bursts of laughter emanating from the nearby dais.  A row of monir trees delineates the curvature of the cobblestoned lane, their leafy boughs creating a peaceful resting spot."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "186": "southwest",
+      "188": "go dais",
+      "528": "southeast"
+    },
+    "timeto": {
+      "186": 0.2,
+      "188": 0.2,
+      "528": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1199,
+      441,
+      1220,
+      461
+    ],
+    "uid": [
+      13100046
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3435,
+    "title": [
+      "[Silvermule, Corridor]"
+    ],
+    "description": [
+      "The corridor is lined with piles of neatly folded--and empty--money sacks.  Boxes of playing cards are stacked upon closed crates bearing labels from the Borthuum Mining Company."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "wayto": {
+      "3434": "south"
+    },
+    "timeto": {
+      "3434": 0.2
+    }
+  }
+}

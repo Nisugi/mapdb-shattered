@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 8001,
+    "title": [
+      "[Kobold Mines, Short Passageway]"
+    ],
+    "description": [
+      "Thick wooden beams lend support to this dark passage.  The walls are jagged and the ground is slick with mud.  One wooden brace sags wetly overhead and you quickly duck past it."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "7999": "southeast",
+      "8002": "northwest"
+    },
+    "timeto": {
+      "7999": 0.2,
+      "8002": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      80,
+      788,
+      90,
+      798
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:kobold",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      401205
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 1036,
+    "title": [
+      "[Glo'antern Moor]"
+    ],
+    "description": [
+      "The thick fog wraps the area in a stifling cloud of wet mist.  Sounds are deadened and breathing becomes more labored in the heavy air.  The grass drips water, running down the blades to pool on the trail.  At this point the trail changes direction slightly, proceeding levelly to the west but rising gently to the northeast.  Lights of various colors appear far off in the distance to the northwest and south, just barely visible in the fog."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1035": "northeast",
+      "1037": "west"
+    },
+    "timeto": {
+      "1035": 0.2,
+      "1037": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1276,
+      493,
+      1286,
+      503
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:centaur",
+      "cuctucae berry",
+      "fairy primrose",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13001076
+    ]
+  }
+}

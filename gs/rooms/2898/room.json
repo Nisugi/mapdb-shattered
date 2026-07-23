@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 2898,
+    "title": [
+      "[Southern Slopes, Treeline]"
+    ],
+    "description": [
+      "Snow covers the large rocks and boulders that have found a perch along the mountainside.  Further below, majestic spruce, maple and aspen trees decorate the slopes, but not here.  This far up the mountain, only a few stunted scrub pines have managed to take root."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Sleeping Lady Mountains",
+    "wayto": {
+      "2897": ";e \n\t\tresolve=Spell['Sigil of Resolve']\n\t\thaste=Spell['Haste']\n\t\tif $go2_ice_mode == :wait || Skills.survival < 50 || percentencumbrance >= 50\n\t\t\techo 'trying not to slip...'; sleep 6\n\t\telsif resolve.known? && resolve.affordable? && !resolve.active?\n\t\t\tresolve.cast\n\t\tend\n\t\tresult = fput 'east'\n\t\tif result =~ /^Rushing heedlessly/\n\t\t\thaste.cast if haste.known? && haste.affordable? && !haste.active?\n\t\t\tfput 'stand'\n\t\t\t$go2_restart = true\n\t\tend\n\t",
+      "2899": ";e \n\t\tresolve=Spell['Sigil of Resolve']\n\t\thaste=Spell['Haste']\n\t\tif $go2_ice_mode == :wait || Skills.survival < 50 || percentencumbrance >= 50\n\t\t\techo 'trying not to slip...'; sleep 6\n\t\telsif resolve.known? && resolve.affordable? && !resolve.active?\n\t\t\tresolve.cast\n\t\tend\n\t\tresult = fput 'west'\n\t\tif result =~ /^Rushing heedlessly/\n\t\t\thaste.cast if haste.known? && haste.affordable? && !haste.active?\n\t\t\tfput 'stand'\n\t\t\t$go2_restart = true\n\t\tend\n\t",
+      "2901": "go stairway"
+    },
+    "timeto": {
+      "2897": 0.2,
+      "2899": 7.0,
+      "2901": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      1052,
+      313,
+      1062,
+      323
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "bright green iceblossom",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "fiery red iceblossom",
+      "golden aster",
+      "handful of snowberries",
+      "ice blue iceblossom",
+      "iceblossoms",
+      "ironfern root",
+      "lavender iceblossom",
+      "light red iceblossom",
+      "lingonberry",
+      "no-auto-map",
+      "orange rowanberry",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "pennyroyal stem",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snow lily",
+      "snow white iceblossom",
+      "snowberries",
+      "soft orange iceblossom",
+      "soft yellow iceblossom",
+      "some arctic moss",
+      "some tundra grass",
+      "some valerian root",
+      "some wingstem root",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4560032
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20364,
+    "title": [
+      "[Whip and Wight Inn, Great Room]"
+    ],
+    "description": [
+      "The immensity of this chamber belies the fact that it exists beneath and within a mountain.  In addition to those anchored by chains to the ceiling, myriad lanterns are mounted at intervals on the walls, and a warm amber haze suffuses the air.  Dark iron braziers piled with embers are interspersed among the tables to ward off the chill of the underground, and vents found in the floor beneath them draw the smoke out and away."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20359": "northwest",
+      "20365": "southeast"
+    },
+    "timeto": {
+      "20359": 0.2,
+      "20365": 0.2
+    }
+  }
+}

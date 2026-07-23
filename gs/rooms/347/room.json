@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 347,
+    "title": [
+      "[East Row, Pine Point]"
+    ],
+    "description": [
+      "The aged pines to the north do little to inhibit the sea's salty breeze from wafting over the area.  The ground here is rough and the roadway is littered with broken bits of red and blue-grey rock."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "346": "west",
+      "348": "east",
+      "349": "south"
+    },
+    "timeto": {
+      "346": 0.2,
+      "348": 0.2,
+      "349": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1424,
+      38,
+      1434,
+      48
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      731039
+    ]
+  }
+}

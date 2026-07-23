@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7432,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "Black mud cakes have been piled along the base of the walls.  Resembling nothing you'd expect to find in a silver mine, they serve only to promote a sense of puzzlement about the former workers of this mine."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7431": "south",
+      "7433": "northwest"
+    },
+    "timeto": {
+      "7431": 0.2,
+      "7433": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1337,
+      245,
+      1345,
+      253
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158005
+    ]
+  }
+}

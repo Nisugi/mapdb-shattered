@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24525,
+    "title": [
+      "[Atoll, Topaz Crevice]"
+    ],
+    "description": [
+      "A yellow-tinted mist drifts across the slick stone floor of the narrow crevice, twining in and out of the numerous humanoid skulls stuck to the rock walls with rusted daggers.  Crudely carved beneath the skulls are several pictograms of monstrosities rising from the sea.  A citrine glow emanates from the grotto to the north."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22204": "north"
+    },
+    "timeto": {
+      "22204": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      426,
+      382,
+      452,
+      411
+    ],
+    "uid": [
+      7138123
+    ]
+  }
+}

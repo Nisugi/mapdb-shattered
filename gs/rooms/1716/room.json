@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 1716,
+    "title": [
+      "[Trail Ascent]"
+    ],
+    "description": [
+      "The path, if it could even be called that, plunges down a hillside into the dense forest below.  Barely discernible traces of passage also lead off to the south, following a ridgeline that drops steeply on the eastern side of the forest.  The footing in both directions appears tricky, but it also looks much easier to navigate than plunging directly into several feet of powdery snow underneath the trees to the north and west."
+    ],
+    "paths": [
+      "Obvious paths: south, down"
+    ],
+    "location": "Gossamer Valley",
+    "wayto": {
+      "1715": "down",
+      "1717": "south"
+    },
+    "timeto": {
+      "1715": 0.2,
+      "1717": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      391,
+      837,
+      401,
+      847
+    ],
+    "tags": [
+      "angelica root",
+      "bright red teaberry",
+      "broken twig",
+      "cluster of butterflyweed",
+      "handful of pinenuts",
+      "ironfern root",
+      "moonflower",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some pine needles",
+      "some tree bark",
+      "some valerian root",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13023004
+    ]
+  }
+}

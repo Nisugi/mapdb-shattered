@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24442,
+    "title": [
+      "[Giant's Ridge, Winding Path]"
+    ],
+    "description": [
+      "Moisture clings to the verdant grass like glue, the large water droplets elongating past their limit before breaking away to merge with the constant rains.  Lightning strikes nearby, and a thunderous boom across the ridge sends a flurry of creatures running for cover.  Tilted slightly to the left, due largely to the sodden ground, is a handpainted sign that has obviously been repainted a number of times."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24443": "northwest",
+      "24441": "east"
+    },
+    "timeto": {
+      "24443": 0.2,
+      "24441": 0.2
+    },
+    "uid": [
+      13150208
+    ]
+  }
+}

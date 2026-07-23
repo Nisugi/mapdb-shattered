@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 2194,
+    "title": [
+      "[Eye of V'Tull, Crystal Chamber]"
+    ],
+    "description": [
+      "Steam slowly settles among several igneous rock formations in a sheet of mist causing shadows as it drifts over the luminous blue crystal stalagtites.  Light and dark dance along the walls in an eerie rhythm to the violent incessant tremors that permeate the area."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, south"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2192": "east",
+      "2193": "southeast",
+      "2195": "south"
+    },
+    "timeto": {
+      "2192": 0.2,
+      "2193": 0.2,
+      "2195": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      868,
+      549,
+      876,
+      557
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom",
+      "some cave moss"
+    ],
+    "uid": [
+      3060014
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 3146,
+    "title": [
+      "[A Frozen Glen]"
+    ],
+    "description": [
+      "The breeze softly blowing through here carries a mournful wail, its sound as bleak as the white wasteland surrounding you.  High above, the sun is clearly losing its battle to free itself from the bonds of the darkened clouds embracing it.",
+      "The breeze softly blowing through here carries a mournful wail, its sound as bleak as the white wasteland surrounding you.  High above, the moon is clearly losing its battle to free itself from the bonds of the darkened clouds embracing it."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3143": "northeast",
+      "3145": "southeast",
+      "3147": "south"
+    },
+    "timeto": {
+      "3143": 0.2,
+      "3145": 0.2,
+      "3147": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      1064,
+      758,
+      1074,
+      768
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bright blue iceblossom",
+      "bright green iceblossom",
+      "bright red iceblossom",
+      "bright red teaberry",
+      "calamintha blossom",
+      "fiery red iceblossom",
+      "frostflower",
+      "golden aster",
+      "iceblossoms",
+      "ironfern root",
+      "lavender iceblossom",
+      "light red iceblossom",
+      "pale green iceblossom",
+      "pale thornberry",
+      "peach iceblossom",
+      "pennyroyal stem",
+      "red winterberry",
+      "sassafras leaf",
+      "silver iceblossom",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snow white iceblossom",
+      "snowberries",
+      "soft orange iceblossom",
+      "some arctic moss",
+      "some bolmara lichen",
+      "some tree bark",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf",
+      "yellow iceblossom"
+    ],
+    "uid": [
+      4124128
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21729,
+    "title": [
+      "[Rocky Shoals, Pier Four]"
+    ],
+    "description": [
+      "All but the most diminutive of races are well advised to duck their heads while traversing the sodden sand beneath the low-to-the-ground pier.  The shallow footings of the short pilings struggle to support the weight of the walkway overhead.  Carcasses of wharf rats lay exposed upon the gravelly sand, inviting flies and scavengers to feast upon the corpses."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21721": "northwest",
+      "21746": "south"
+    },
+    "timeto": {
+      "21721": 0.2,
+      "21746": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      769,
+      727,
+      779,
+      736
+    ],
+    "uid": [
+      7127008
+    ]
+  }
+}

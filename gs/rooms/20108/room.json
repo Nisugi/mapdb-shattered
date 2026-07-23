@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20108,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Underfoot, the grass is damp and the dirt is moist and squishy.  Every movement leaves a brief impression in the earth.  A large, oddly shaped rock seems out of place amongst the wildflowers and lush green of the grassy foothills.  The rock is the size of a small mammal and has all sorts of jagged edges and bulbous extensions."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20107": "east",
+      "20109": "west"
+    },
+    "timeto": {
+      "20107": 0.2,
+      "20109": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      801,
+      2321,
+      821,
+      2340
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 18495,
+    "title": [
+      "[Grawood Farmstead, Maze]"
+    ],
+    "description": [
+      "The smell of the soil here is heady and rich and the ground is slightly damp.  Rows of corn are arranged in a neat and orderly fashion, lined up like soldiers standing shoulder to shoulder on a battlefield.  Their sashes of yellow silk hang limply from their husks, damp and lifeless."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "wayto": {
+      "18494": "north",
+      "18496": "southeast"
+    },
+    "timeto": {
+      "18494": 0.2,
+      "18496": 0.2
+    }
+  }
+}

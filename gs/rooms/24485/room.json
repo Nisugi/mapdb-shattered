@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24485,
+    "title": [
+      "[Titan's Crown, Tempest Shore]"
+    ],
+    "description": [
+      "Set back from the water's edge, a large round stone hut partially conceals the mouth of a cave.  Always assailing, powerful gusts of wind blow between them and create something like a low whistle; a sad and mournful song."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24486": "go cave",
+      "24487": "go hut",
+      "24483": "w"
+    },
+    "timeto": {
+      "24486": 0.2,
+      "24487": 0.2,
+      "24483": 0.2
+    },
+    "uid": [
+      13150409
+    ]
+  }
+}

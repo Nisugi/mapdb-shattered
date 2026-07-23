@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 10377,
+    "title": [
+      "[Cleric Guild, Courtyard]"
+    ],
+    "description": [
+      "Thin columns of ivory form a circular design around the golden domed building situated in the northern end of the courtyard, the metal gleaming in the sunlight.  Pale white cobblestones lead toward the shallow steps of the low structure.  Vines are twined around the large iron gates enclosing the area, the verdant growths blocking all but the tallest buildings of the city from view.",
+      "Thin columns of ivory form a circular design around the golden domed building situated in the northern end of the courtyard, the metal cast in a dim illumination from the moons.  Pale white cobblestones lead toward the shallow steps of the low structure.  Vines are twined around the large iron gates enclosing the area, the verdant growths blocking all but the tallest buildings of the city from view."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "10376": "south",
+      "13502": "go building"
+    },
+    "timeto": {
+      "10376": 0.2,
+      "13502": 0.2
+    },
+    "image": "en-ta_vaalor_cleric_guild.png",
+    "image_coords": [
+      208,
+      827,
+      260,
+      880
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      675002
+    ]
+  }
+}

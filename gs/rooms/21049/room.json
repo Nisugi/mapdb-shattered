@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21049,
+    "title": [
+      "[The F'Eyrie, Crater Ledge]"
+    ],
+    "description": [
+      "Leaning a little too close for comfort over the boiling magma lake in the crater to the west, the path snakes around large obsidian peaks to the east.  Noxious vapors thick with sulfur rise from the crater to cloak the area in a toxic haze."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, south"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21047": "south",
+      "21048": "east",
+      "21050": "northeast"
+    },
+    "timeto": {
+      "21047": 0.2,
+      "21048": 0.2,
+      "21050": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      548,
+      140,
+      573,
+      166
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023121
+    ]
+  }
+}

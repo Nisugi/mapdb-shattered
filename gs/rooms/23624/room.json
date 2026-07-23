@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23624,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "A small house sits at the bottom of the curved hill, the walls covered in thick layers of blackened webs, the surface decorated by desiccated insects and bits of bone.  Broken windows reveal eggs stuck to the inner frame of the home, covering the tiny enclosure from floor to ceiling."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23623": "west",
+      "23625": "east"
+    },
+    "timeto": {
+      "23623": 0.2,
+      "23625": 0.2
+    },
+    "uid": [
+      8086053
+    ]
+  }
+}

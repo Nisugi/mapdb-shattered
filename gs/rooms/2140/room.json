@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 2140,
+    "title": [
+      "[Lava Flows, Old Channel]"
+    ],
+    "description": [
+      "An old lava channel forms a ready path through the basalt outcroppings and boulders that the volcano has thrown this far.  To the north, a hillock rises out of the litter of stones, its shoulders strewn with rubble and its top a flat expanse.  A trail zigzags up the incline, punctuated with pockets of lava that decorate the hillock with their flickering red light."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2139": "southwest",
+      "2141": "east",
+      "2154": "climb hill"
+    },
+    "timeto": {
+      "2139": 0.2,
+      "2141": 0.2,
+      "2154": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1238,
+      516,
+      1248,
+      526
+    ],
+    "tags": [
+      "blue poppy",
+      "cactus flower",
+      "heath aster",
+      "moonlight cactus-bloom",
+      "pepperthorn root",
+      "pink poppy",
+      "stalk of chicory",
+      "stalk of drakefern",
+      "white poppy",
+      "yellow poppy"
+    ],
+    "uid": [
+      3050024
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 1438,
+    "title": [
+      "[Solhaven, North Market]"
+    ],
+    "description": [
+      "The crush of the crowd is almost overwhelming here in the center of the market.  Peddlers wheeling small carts push their way through, shouting loudly.  Nearby, a group of dwarves argue heatedly with a local merchant.",
+      "The crush of the crowd is almost overwhelming here in the center of the market.  Peddlers wheeling small carts push their way through, shouting loudly.  Nearby, a group of dwarves argue heatedly with a local merchant.  Cracks splinter many of the cobblestones of the square.",
+      "The press of the crowd is little diminished by the late hour.  Peddlers wheel small carts, pushing their way through and splitting the air with their shouts.  Delectable scents of baked goods grace the air, drifting from the wrought iron oven of the Muffinsmith's stall at the corner of the market.  Before it, a blond thanot bench embellished with bas-relief pelican feathers glistens in the starlight thanks to a coat of varnish.  On the opposite end of the market, the Belts booth and the Small Blades stand laze beneath the night sky, still open for custom.",
+      "The crush of the crowd is almost overwhelming in the center of the sprawling marketplace.  Peddlers wheel small carts, pushing their way through and splitting the air with their shouts.  Delectable scents of baked goods grace the air, drifting from the wrought iron oven of the Muffinsmith's stall at the corner of the market.  Before it, a blond thanot bench embellished with bas-relief pelican feathers glistens in the sunlight thanks to a coat of varnish.  On the opposite end of the market, the Belts booth and the Small Blades stand battle for the throng's attention."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1437": "north",
+      "1448": "northeast",
+      "1453": "east",
+      "1460": "southeast",
+      "1472": "south",
+      "1473": "southwest",
+      "1474": "west",
+      "3668": ";e UserVars.mapdb_fwi_return_room = Room.current.id;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end;pause 0.5;$go2_restart=true;",
+      "3749": "go booth",
+      "3782": "go stand",
+      "3903": "go stall"
+    },
+    "timeto": {
+      "1437": 0.5,
+      "1448": 0.5,
+      "1453": 0.5,
+      "1460": 0.5,
+      "1472": 0.5,
+      "1473": 0.5,
+      "1474": 0.5,
+      "3668": ";e if (!UserVars.mapdb_fwi_trinket.nil? and !UserVars.mapdb_fwi_trinket.empty?); 10.0;else;nil;end;",
+      "3749": 0.5,
+      "3782": 0.5,
+      "3903": 0.5
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      941,
+      575,
+      965,
+      599
+    ],
+    "tags": [
+      "meta:mapcategory:Towns",
+      "meta:mapcategory:Vornavis",
+      "meta:mapname:Vornavis - Solhaven",
+      "meta:mapshortname:Solhaven",
+      "node",
+      "town"
+    ],
+    "uid": [
+      4209030
+    ]
+  }
+}

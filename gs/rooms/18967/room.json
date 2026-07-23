@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18967,
+    "title": [
+      "[Tisla's Apparel Shoppe]"
+    ],
+    "description": [
+      "The teakwood floor of this cabin is spotless and the brass rail around the cabin is polished to a high shine.  On the wall is a framed painting of a small grassy hill with a gold-knobbed and round red wooden door in its flank."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18837": "go door"
+    },
+    "timeto": {
+      "18837": 0.2
+    }
+  }
+}

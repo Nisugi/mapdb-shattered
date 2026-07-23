@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 207,
+    "title": [
+      "[Ta'Illistim, BriarStone Court]"
+    ],
+    "description": [
+      "Set well back from the court stands a small stonework building, its grey granite doorpost and window embrasures heavily carved with grinning gargoyles.  A dark mithglin plaque swings from a rod mounted beside the building's thick ironwood door.",
+      "Set well back from the court stands a small stonework building, its grey granite doorpost and window embrasures heavily carved with grinning gargoyles.  A dark mithglin plaque swings from a rod mounted beside the building's thick ironwood door.  A single lantern mounted on a nearby post casts a dull yellow glow across the area."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "206": "northeast",
+      "208": "south",
+      "644": "go building"
+    },
+    "timeto": {
+      "206": 0.2,
+      "208": 0.2,
+      "644": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      480,
+      297,
+      504,
+      319
+    ],
+    "uid": [
+      13101023
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 10988,
+    "title": [
+      "[Cleric Guild, Courtyard]"
+    ],
+    "description": [
+      "Dark wooden trellises are positioned against the walls of the guild, and lush ivy has wrapped around the structures so completely as to nearly obscure the building.  A simple dirt path leads northward into a small valley where a ring of willows lies, and soft white flowers line its edges.  Blades of long grass sway slowly with every gentle breeze that passes through the area, and the quiet sounds of nature abound in this peaceful garden."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10856": "go gate",
+      "10989": "north"
+    },
+    "timeto": {
+      "10856": 0.2,
+      "10989": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2053,
+      1086,
+      2089,
+      1122
+    ],
+    "tags": [
+      "some murkweed",
+      "some sovyn clove"
+    ],
+    "uid": [
+      673012
+    ]
+  }
+}

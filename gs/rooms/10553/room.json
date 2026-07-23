@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 10553,
+    "title": [
+      "[Lunule Weald, Knoll]"
+    ],
+    "description": [
+      "Several stone steps have been carved into the hillside and would be useful, if they were not inverted.  Large rock formations atop the hill block out the moonlight, deepening the shadows.  A strange whistling sound pierces the silence.",
+      "Several stone steps have been carved into the hillside and would be useful, if they were not inverted.  Large rock formations atop the hill block out the sun, deepening the shadows.  A strange whistling sound pierces the silence."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10552": "west",
+      "10554": "southwest"
+    },
+    "timeto": {
+      "10552": 0.2,
+      "10554": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      549,
+      1554,
+      561,
+      1565
+    ],
+    "tags": [
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of currants",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      14016014
+    ]
+  }
+}

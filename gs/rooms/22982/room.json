@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22982,
+    "title": [
+      "[Gleyminn Anni River, Lake]"
+    ],
+    "description": [
+      "The meandering river waters flow into a miniature lake, a silvery grey gem embedded in the surrounding hills.  In the mists over the dead calm surface, a small island appears, home to a tiny hut constructed from mud, sticks, and stones.  The hut is overshadowed by an immense snag, its cracked trunk filled with empty nests and its parched branches clawing over the ground toward the water's edge."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "wayto": {
+      "22981": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "23000": "go island"
+    },
+    "timeto": {
+      "22981": 0.2,
+      "23000": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1447,
+      876,
+      1469,
+      899
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083413
+    ]
+  }
+}

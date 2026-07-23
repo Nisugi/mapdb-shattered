@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 1117,
+    "title": [
+      "[Overland Trail]"
+    ],
+    "description": [
+      "The flat hilltop extends to the northwest.  Down the hillside, to the north and northeast, a small creek runs through an inviting stand of maple and elm trees.  Further east, a grey rock plateau rises straight up several hundred feet, its top appearing perfectly flat from this vantage point.  A short series of switchbacks steeply climbs the side of the plateau, and the plateau looks to be even more barren than the hills around you."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1116": "down",
+      "1118": "northwest"
+    },
+    "timeto": {
+      "1116": 0.2,
+      "1118": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      987,
+      859,
+      997,
+      869
+    ],
+    "tags": [
+      "blueberries",
+      "broken twig",
+      "cactacae spine",
+      "cactus flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "elderberries",
+      "handful of currants",
+      "Imaera's Lace",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "wild grapes",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13000078
+    ]
+  }
+}

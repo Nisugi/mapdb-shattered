@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 11411,
+    "title": [
+      "[Hidden Vale, Slopes]"
+    ],
+    "description": [
+      "A stand of thick and sturdy trees cuts across from east to west where the valley floor begins to level off.  The hills rise to the south, reaching upwards towards the mountains.  Small animals can be seen dashing from place to place."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Hidden Vale",
+    "wayto": {
+      "11409": "south",
+      "11410": "east",
+      "11412": "west"
+    },
+    "timeto": {
+      "11409": 0.2,
+      "11410": 0.2,
+      "11412": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      842,
+      1194,
+      852,
+      1204
+    ],
+    "tags": [
+      "blue passionflower",
+      "creature:cave troll",
+      "creature:hill troll",
+      "creature:mountain troll",
+      "some murkweed",
+      "white passionflower",
+      "yellow passionflower"
+    ],
+    "uid": [
+      36008
+    ]
+  }
+}

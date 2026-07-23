@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22326,
+    "title": [
+      "[Tortoise Holdings, Enclosures]"
+    ],
+    "description": [
+      "Draped with umber clothes embroidered with virescent images, a pair of open air enclosures flank the roofed corridor.  Heavily reinforced by pipes, the enclosures are largely circular expanses filled with dirt and hay.  A long, low steel trough is built between the two spaces for the occupants of both enclosures to share."
+    ],
+    "paths": [
+      "Obvious paths: east, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22324": "out",
+      "22327": "go enclosure",
+      "22409": "east"
+    },
+    "timeto": {
+      "22324": 0.2,
+      "22327": 0.2,
+      "22409": 0.2
+    },
+    "uid": [
+      8209253
+    ]
+  }
+}

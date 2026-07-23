@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23801,
+    "title": [
+      "[Frostmain Docks, Briar Pier]"
+    ],
+    "description": [
+      "Two great pilings stand at the end of the pier.  Each is deeply engraved with ornate briars, the work done by a master's hand.  Salt has caked the recesses and glints brightly where there ought to be shadows in the carvings."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23800": "south"
+    },
+    "timeto": {
+      "23800": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2011,
+      93,
+      2091,
+      170
+    ],
+    "uid": [
+      7133010
+    ]
+  }
+}

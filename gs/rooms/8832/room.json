@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8832,
+    "title": [
+      "[Orc's Nest Road]"
+    ],
+    "description": [
+      "A low wooden fence lines the cobblestones, surrounded by tufts of colorful weeds.  Small gates in the fence lead to the entrances of cottages along the way.  A faint haze of smoke from chimneys and cooking fires permeates the area."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8831": "west",
+      "8833": "northeast"
+    },
+    "timeto": {
+      "8831": 0.2,
+      "8833": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      253,
+      792,
+      273,
+      812
+    ],
+    "uid": [
+      701359
+    ]
+  }
+}

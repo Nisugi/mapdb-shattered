@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22230,
+    "title": [
+      "[Ruins, Terrace of Runes]"
+    ],
+    "description": [
+      "Stained with a sticky red substance, the stone platform is covered in runes.  Terraced outer edges hold numerous racks of weaponry and armor, each level covered in chiseled symbols and markings.  A stone pillar sits at the exact center, its base wider than its top."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22227": "west",
+      "22231": "southeast"
+    },
+    "timeto": {
+      "22227": 0.2,
+      "22231": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      772,
+      383,
+      801,
+      412
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138204
+    ]
+  }
+}

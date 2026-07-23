@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8845,
+    "title": [
+      "[Manticore Lane]"
+    ],
+    "description": [
+      "A larger-than-life wooden statue of a snarling manticore stands on a block of stone by the side of the lane, overseeing the passing wagons and playing children as they go by.  Patches of grass and flowering weeds grow along the dirt thoroughfare, and the various odors of cooking and firewood fill the air."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8843": "south",
+      "8846": "north"
+    },
+    "timeto": {
+      "8843": 0.2,
+      "8846": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      110,
+      721,
+      128,
+      739
+    ],
+    "uid": [
+      701368
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20888,
+    "title": [
+      "[Covenants Kept, Entry]"
+    ],
+    "description": [
+      "Four hanging moons of colored glass hang from the overhead, lit from within to cast their commingled light on the shop foyer.  Statues, one pale and one dark, guard a trio of arches that lead off to the north, south, and east.  One of them holds a burning stick of incense, the heavy scent of which thickens the air."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20887": "go door",
+      "20892": "south",
+      "20893": "east",
+      "20894": "north"
+    },
+    "timeto": {
+      "20887": 0.2,
+      "20892": 0.2,
+      "20893": 0.2,
+      "20894": 0.2
+    },
+    "uid": [
+      4903456
+    ]
+  }
+}

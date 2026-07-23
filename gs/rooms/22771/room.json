@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22771,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Hunkering in the shadows at the edge of the city, a gated neighborhood sprawls within the confines of a wrought iron fence topped with warding sigils.  Painted symbols dapple the cobblestones closest to its entry, while brightly burning lanterns struggle to stave off the shadows that seem to push outward from the neighborhood.  A lone shop braves the miasmic air of the area, its windows filled with brightly burning lights."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22753": "southeast",
+      "22772": "northeast",
+      "22779": "southwest",
+      "23071": "go shop",
+      "23630": "go neighborhood"
+    },
+    "timeto": {
+      "22753": 0.2,
+      "22772": 0.2,
+      "22779": 0.2,
+      "23071": 0.2,
+      "23630": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      421,
+      255,
+      443,
+      273
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083024
+    ]
+  }
+}

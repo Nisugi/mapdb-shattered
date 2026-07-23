@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2374,
+    "title": [
+      "[Icemule, Enchantment Alley]"
+    ],
+    "description": [
+      "Snow blown up against the walls is the only pure white in the alley, because all the rest has been trampled into a muddy filth by the passage of innumerable feet.  Passing a back corner of the Sorcerer Guild compound, Enchantment Alley boasts even less-reputable buildings than are its norm."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2373": "east",
+      "2375": "west"
+    },
+    "timeto": {
+      "2373": 0.2,
+      "2375": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      164,
+      253,
+      184,
+      273
+    ],
+    "uid": [
+      735001
+    ]
+  }
+}

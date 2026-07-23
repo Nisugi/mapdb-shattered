@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20208,
+    "title": [
+      "[Alhan'naht River, Jungle Pass]"
+    ],
+    "description": [
+      "Falling away from the foothills, the river tumbles through the forest.  A dense haze clings to the chillier surface of the water as it passes through the choking humidity of the jungle and draws the attention of small flying insects.  The delicate hum of the winged beasts fills the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20207": "push ne",
+      "20209": "push s"
+    },
+    "timeto": {
+      "20207": 5,
+      "20209": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1579,
+      2561,
+      1599,
+      2581
+    ]
+  }
+}

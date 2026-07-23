@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 7853,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "A large shadow looms out of the blizzard to the north, implying that a hill stands in that direction.  It seems to funnel the wind, directing the icy blasts directly at you."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "3617": "west",
+      "7854": "east"
+    },
+    "timeto": {
+      "3617": 0.2,
+      "7854": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      864,
+      563,
+      874,
+      573
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153005
+    ]
+  }
+}

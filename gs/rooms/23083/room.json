@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23083,
+    "title": [
+      "[Illusory Dreams, Entryway]"
+    ],
+    "description": [
+      "A variety of twilight and celestial-themed knickknacks adorn the walls and decorate the fabrics chosen for this shop.  A narrow window with drawn moon and stars curtains adorns the eastern wall.  Empty doorframes leading into other rooms hint at this building's previous function as a house, although it is unclear how long ago the conversion took place."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22766": "go panel-inset door",
+      "23084": "south",
+      "23085": "southwest",
+      "23086": "west",
+      "23522": "go blue curtain"
+    },
+    "timeto": {
+      "22766": 0.2,
+      "23084": 0.2,
+      "23085": 0.2,
+      "23086": 0.2,
+      "23522": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084341
+    ]
+  }
+}

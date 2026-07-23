@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 4537,
+    "title": [
+      "[A Dark Enclosure]"
+    ],
+    "description": [
+      "Unlike the other enclosures, this one is completely devoid of debris and cobwebs.  The ground feels like densely packed earth and the walls are made of unusually smooth solid rock.  There is not even a speck of loose dirt to be found."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "4536": "south",
+      "7389": ";e fput 'push circular depression'; fput 'push triangular depression'; fput 'push square depression'; fput 'push rectangular depression'; fput 'stand' unless standing?"
+    },
+    "timeto": {
+      "4536": 0.2,
+      "7389": 1.0
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1302,
+      512,
+      1312,
+      522
+    ],
+    "tags": [
+      "creature:ghostly pooka",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389026
+    ]
+  }
+}

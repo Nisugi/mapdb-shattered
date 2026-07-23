@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22328,
+    "title": [
+      "[Quit Stallin', The White Knight]"
+    ],
+    "description": [
+      "Gilded fixtures are placed throughout the space, giving a touch of class to this elegant display room.  Spread across one section of flooring is a layer of clean straw bedding.  A slatted cobalt blue hay rack has been affixed to some rough-hewn wall planks, beside a black-banded platinum feed pail.  A display table resting in the straw shows off the appearance of a unicorn-inked white watering trough.  Prominently nailed near the entrance is a large parchment notice."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": false,
+    "wayto": {
+      "22324": "out",
+      "22406": "east"
+    },
+    "timeto": {
+      "22324": 0.2,
+      "22406": 0.2
+    },
+    "uid": [
+      8209115
+    ]
+  }
+}

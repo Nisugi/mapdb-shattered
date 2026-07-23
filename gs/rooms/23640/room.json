@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23640,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Evocative of wispy parasols, towering flowers shelter the narrow trail, globules of dew gracing their cerulean-limned, emerald ray florets.  Overgrown lilies thrive in the dappled shade, their sprawling, jewel-toned blooms bespeckling the landscape with saturated coloration.  Adding hints of vibrant foliage, heart-shaped wild ginger peeks out from around the blossoms."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "23638": "north",
+      "23641": "south"
+    },
+    "timeto": {
+      "23638": 0.2,
+      "23641": 0.2
+    },
+    "uid": [
+      8086310
+    ]
+  }
+}

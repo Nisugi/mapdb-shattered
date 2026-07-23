@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22778,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Stacked stones and wrought iron fencing rises in a slow incline from the south to the north along this curve of the cobblestone road.  Enormous scrollwork gates offer passage down a well-trod dirt path that leads into the mist-laced graveyard, while cobbled steps lead to decorative brownstones with shutter-flanked windows.  Decorative urns filled with lilies hold the enormous gates open."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22769": "southeast",
+      "22770": "northwest",
+      "22916": "go path"
+    },
+    "timeto": {
+      "22769": 0.2,
+      "22770": 0.2,
+      "22916": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      360,
+      436,
+      382,
+      455
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083031
+    ]
+  }
+}

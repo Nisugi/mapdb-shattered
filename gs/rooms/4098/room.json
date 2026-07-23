@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 4098,
+    "title": [
+      "[Bay's Watch, East Bluffs]"
+    ],
+    "description": [
+      "The trail winds back from the edge of the bluff through a stand of tall pines.  A soft carpet of needles covers the ground, and a fresh hint of sea breeze fills the air.  The passing sails of boats can be spotted through the trees in the distance.",
+      "The trail winds back from the edge of the bluff through a stand of tall pines.  A soft carpet of needles covers the ground, and a fresh hint of sea breeze fills the air.  The dark sails of passing boats can be spotted now and then through the trees in the distance."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4096": "east",
+      "4099": "southeast"
+    },
+    "timeto": {
+      "4096": 0.2,
+      "4099": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      946,
+      1262,
+      964,
+      1280
+    ],
+    "uid": [
+      700065
+    ]
+  }
+}

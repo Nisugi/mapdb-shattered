@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7050,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Another sharp bend in the tunnel, and you get the feeling you are travelling in circles.  The dried husks of large beetles crunch beneath your feet."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7049": "southeast",
+      "7051": "east"
+    },
+    "timeto": {
+      "7049": 0.2,
+      "7051": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      136,
+      816,
+      146,
+      826
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42509
+    ]
+  }
+}

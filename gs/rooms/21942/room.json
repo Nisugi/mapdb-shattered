@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 21942,
+    "title": [
+      "[Cold River, Thoroughfare]"
+    ],
+    "description": [
+      "A ramshackle tavern of raw pine presides over the stretch of roadway, the space before its burled wooden doors heavily trodden by countless small feet.  Its swinging sign is painted with a blunt-looking fist.  Several spent ale barrels sit beneath the eaves of the low, sloping roof, tracings of rime glistening on the wood in the aurora's light.  The lazy laughter of rushing water from the west is almost drowned out by the noise from the village center nearby."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast, west, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21933": "west",
+      "21941": "go tavern",
+      "21943": "northwest",
+      "21947": "southeast",
+      "21949": "northeast",
+      "21951": "north"
+    },
+    "timeto": {
+      "21933": 0.2,
+      "21941": 0.2,
+      "21943": 0.2,
+      "21947": 0.2,
+      "21949": 0.2,
+      "21951": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      502,
+      1065,
+      517,
+      1081
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "frostweed",
+      "gok nut",
+      "ironfern root",
+      "manroot stalk",
+      "murdroot",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "red lichen",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wingstem root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503202
+    ]
+  }
+}

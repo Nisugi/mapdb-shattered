@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 3976,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "Entering this stretch of the tunnel, you notice a shifting blob of some sort on one wall.  As you approach, the mound breaks up into hundreds of bugs, running for cover.  Left behind is what appears to be some type of skull, imbedded in the wall!  It's hard to even imagine the force it would take to do this."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "wayto": {
+      "3938": "southeast",
+      "3975": "northwest"
+    },
+    "timeto": {
+      "3938": 0.2,
+      "3975": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      580,
+      485,
+      600,
+      505
+    ]
+  }
+}

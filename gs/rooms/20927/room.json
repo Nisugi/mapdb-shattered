@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20927,
+    "title": [
+      "[Dollhouse, Parlor]"
+    ],
+    "description": [
+      "Resembling more a salon than a parlor, the tiny room has bright yellow and white flowers painted on the walls and tiny teardrop lanterns that dangle from the white rafters.  Couches and settees are pushed to one side so that the center of the living space can proudly display a row of mannequin heads that rests upon a long table.  Tiny jewelry boxes have been placed to the right of each decorated head, while to the left are several paper hat boxes painted with bright red roses."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20926": "south",
+      "20928": "northwest",
+      "20931": "northeast"
+    },
+    "timeto": {
+      "20926": 0.2,
+      "20928": 0.2,
+      "20931": 0.2
+    }
+  }
+}

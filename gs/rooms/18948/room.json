@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18948,
+    "title": [
+      "[Vanishing Point]"
+    ],
+    "description": [
+      "Twin vaalin-framed glass windows stretch along each broad side of the spinewood wagon, streaming bands of pure moonlight throughout the room and over the proffered wares.  A claw-footed heart of pine bureau and a scrollworked pale driftwood wardrobe stand against the back wall, just behind a graduated trio of buffed leather portmanteaus."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "250": "out",
+      "18949": "go door"
+    },
+    "timeto": {
+      "250": 0.2,
+      "18949": 0.2
+    }
+  }
+}

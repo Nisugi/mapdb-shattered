@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 22793,
+    "title": [
+      "[Moorlyn, Dignity Point]"
+    ],
+    "description": [
+      "Appearing somewhat populated, a cluster of modest residences is built upon a substantial but unusually shaped mass of land with raised walkways that lead from each home to a central point at the far tip of the pseudo-island.  Orderly rows of torches illuminate each path and bathe the weathered planks in dancing golden shadows from the flickers of the flames."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22792": "west",
+      "22794": "east",
+      "23120": "go home",
+      "23508": "go wooden house"
+    },
+    "timeto": {
+      "22792": 0.2,
+      "22794": 0.2,
+      "23120": 0.2,
+      "23508": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1073,
+      709,
+      1095,
+      730
+    ],
+    "tags": [
+      "amber-hued mushroom",
+      "auroral starflowers",
+      "cerulean starflowers",
+      "dark cyan mistbloom",
+      "deep plum direbloom",
+      "fairy's skirt mushroom",
+      "gold-cored ruby starflowers",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "misty pink dreamphlox",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "pearly green vine",
+      "pink and violet mushroom",
+      "rainbow-striped mushroom",
+      "red pincushion moss",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "spectral violet dreamphlox",
+      "tangerine mushroom",
+      "teal pincushion moss",
+      "turquoise vine",
+      "violet-tipped starflowers",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083065
+    ]
+  }
+}

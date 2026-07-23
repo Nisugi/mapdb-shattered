@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7055,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "A dejected-looking corpse lies slumped in this cramped, V-shaped bend in the passage.  What remains of his rotted clothing is smeared with dark,  reddish-brown stains.  One frail, bony hand still clutches a crudely-made shovel blade, obviously ineffective against the wall of solid rock he encountered here."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7054": "southwest",
+      "7056": "southeast"
+    },
+    "timeto": {
+      "7054": 0.2,
+      "7056": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      351,
+      763,
+      361,
+      773
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42518
+    ]
+  }
+}

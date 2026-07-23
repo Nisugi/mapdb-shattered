@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 5241,
+    "title": [
+      "[Vornavian Coast, Beached Hulk]"
+    ],
+    "description": [
+      "Here on deck, the weathered ship looks almost seaworthy, belying the massive holes in the hull.  The wooden timbers of the deck are bleached almost white from years of the relentless beating of the sun.  Still solid but worn smooth by years of weathering, the deck continues northeast to the bow.  A ladder leads down into the hold."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5239": "climb ladder",
+      "5242": "northeast"
+    },
+    "timeto": {
+      "5239": 0.2,
+      "5242": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      39,
+      670,
+      47,
+      678
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4202151
+    ]
+  }
+}

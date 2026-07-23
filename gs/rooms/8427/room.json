@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8427,
+    "title": [
+      "[Thanatoph Bowels, Cavern]"
+    ],
+    "description": [
+      "Erosion and time have formed a tall earthen cliff, the lake below still visible from this vantage.  Several crushed pieces of stone lie scattered about the ground, most no bigger than a pebble."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8426": "south",
+      "8428": "west",
+      "8430": "climb ledge"
+    },
+    "timeto": {
+      "8426": 0.2,
+      "8428": 0.2,
+      "8430": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1328,
+      664,
+      1338,
+      674
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293046
+    ]
+  }
+}

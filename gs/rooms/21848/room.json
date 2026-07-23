@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21848,
+    "title": [
+      "[Eastern Harbor, Pelican Lane]"
+    ],
+    "description": [
+      "Thick, wrought iron fencing crafted of gracefully twisted poles surrounds the pristine courtyard of the town theatre.  Loops and whirls rise above the elegantly appointed gate and support a sign fashioned in the image of theatre masks.  Disappearing to the north, a small alley positioned alongside a large building connects Pelican Lane to Crane Lane."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21846": "go alley",
+      "21861": "go gate",
+      "21867": "west",
+      "21876": "east"
+    },
+    "timeto": {
+      "21846": 0.2,
+      "21861": 0.2,
+      "21867": 0.2,
+      "21876": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      4032,
+      1743,
+      4065,
+      1776
+    ],
+    "uid": [
+      3223010
+    ]
+  }
+}

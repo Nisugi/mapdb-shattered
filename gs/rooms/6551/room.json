@@ -1,0 +1,66 @@
+{
+  "room": {
+    "id": 6551,
+    "title": [
+      "[Shores of Lough Ne'halin]"
+    ],
+    "description": [
+      "A dense stand of modwir trees crowds the shore line.  Beneath their large branches, a path wends along, following the curves of the water like an admiring suitor.  A thin fog floats gently in the air, curling sensuously around the modwir trunks, and slipping out across the quiet water.  The gentle slapping of the waves against the rocks is absorbed almost completely, lending an eerie ambiance to the beach."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6550": "south",
+      "6552": "northwest"
+    },
+    "timeto": {
+      "6550": 0.2,
+      "6552": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      934,
+      888,
+      944,
+      898
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pearly green vine",
+      "small wild rose",
+      "soft white mushroom",
+      "some aloeas stem",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4286020
+    ]
+  }
+}

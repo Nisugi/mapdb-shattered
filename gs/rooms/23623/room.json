@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23623,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "Some crumbled sculptures lie ruined before a pair of chateaus, their marble arms reaching out from beneath the piles of stone, palms facing up at the sky.  Rivulets of dark liquid spill forth from the shattered windows, staining the grass in circles of black."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23622": "west",
+      "23624": "east"
+    },
+    "timeto": {
+      "23622": 0.2,
+      "23624": 0.2
+    },
+    "uid": [
+      8086052
+    ]
+  }
+}

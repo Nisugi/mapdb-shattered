@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 4539,
+    "title": [
+      "[A Dark Enclosure]"
+    ],
+    "description": [
+      "This makeshift stall is filled with the shredded remains of some unidentifiable material.  Old racks still rest upon the walls but whatever once hung there is gone."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "4538": "north"
+    },
+    "timeto": {
+      "4538": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1278,
+      566,
+      1288,
+      576
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389024
+    ]
+  }
+}

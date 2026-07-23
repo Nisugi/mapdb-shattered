@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19026,
+    "title": [
+      "[Cavernhold, Wide Passage]"
+    ],
+    "description": [
+      "This passage is actually large enough to be considered a room in other parts of the cavern, but here it is merely a connection between two larger chambers."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19025": "northeast",
+      "19027": "southwest"
+    },
+    "timeto": {
+      "19025": 0.2,
+      "19027": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      967,
+      804,
+      980,
+      817
+    ]
+  }
+}

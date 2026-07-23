@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 1811,
+    "title": [
+      "[Wraithenmist, Boughs of Shadow]"
+    ],
+    "description": [
+      "Three sections of trail converge in this small clearing.  No grass grows underfoot, only a greyish mossy substance that apparently needs little light to thrive.  The mist rolling in from the lake thickens as it finds the pocket of air between the trees."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1810": "southeast",
+      "1812": "northwest",
+      "1814": "southwest"
+    },
+    "timeto": {
+      "1810": 0.2,
+      "1812": 0.2,
+      "1814": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      332,
+      317,
+      340,
+      325
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some ephlox moss",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13027026
+    ]
+  }
+}

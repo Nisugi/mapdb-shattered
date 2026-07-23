@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 5594,
+    "title": [
+      "[Vornavis Caravansary, Tents]"
+    ],
+    "description": [
+      "Three large tents are grouped around a large firepit here.  The eastern tent is a dull, reddish-brown color.  The southern tent looks brand new and is made of a bright green canvas.  The western tent is a faded blue color, almost grey.  A tall pole stands near the firepit with a coiled whip affixed to the top of it.  A worn footpath leads south between the green and the blue tents."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5593": "go footpath",
+      "5596": "go red tent",
+      "5597": "go green tent",
+      "20715": "north"
+    },
+    "timeto": {
+      "5593": 0.2,
+      "5596": 0.2,
+      "5597": 0.2,
+      "20715": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      561,
+      969,
+      571,
+      979
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "ayana leaf",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2120065
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19926,
+    "title": [
+      "[Sanctum of Scales, Antechamber]"
+    ],
+    "description": [
+      "Faded silken pennants trail from narrow patinated rods jutting outward over the bronze double doors of the entryway.  Walls of smooth sandstone stretch high above, stippled with reflective circles of hammered copper.  Intermittently gracing the tiled ground, diamond-shaped verdigris accents add tenuous slices of color to the neutral stonework."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19925": "go doors",
+      "19931": "northwest",
+      "19934": "northeast"
+    },
+    "timeto": {
+      "19925": 0.2,
+      "19931": 0.2,
+      "19934": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      659,
+      184,
+      673,
+      199
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23787,
+    "title": [
+      "[Frostmain Docks, Crab Pier]"
+    ],
+    "description": [
+      "A sign with a blue crab on it hangs askew from one of the pilings, the paint having flaked away in places.  Its inspiration seems to be the bright blue crabs that skitter around on the rocks near to the shore.  They are evidently the only creatures hardy enough to thrive near the warmthless shores of the main."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23784": "south",
+      "23795": "north"
+    },
+    "timeto": {
+      "23784": 0.2,
+      "23795": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2014,
+      987,
+      2091,
+      1067
+    ],
+    "uid": [
+      7133003
+    ]
+  }
+}

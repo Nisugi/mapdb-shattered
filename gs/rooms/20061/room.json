@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20061,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Weaving the tops of several trees together, the branches of an ancient and oversized banyan tree stretch across the sky.  Tendrils of mist slide in and out among the leaves above, blocking all light from penetrating into the lower levels of the forest.  Smaller trees sprout up between stands of rising ferns, collecting beads of moisture on limb and frond.  The smell of decay and mold fills the area."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, south"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20006": "north",
+      "20062": "south",
+      "20064": "southeast"
+    },
+    "timeto": {
+      "20006": 0.2,
+      "20062": 0.2,
+      "20064": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1220,
+      681,
+      1240,
+      698
+    ]
+  }
+}

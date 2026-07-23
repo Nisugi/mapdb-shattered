@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 16121,
+    "title": [
+      "[Maelstrom Bay, Underwater]"
+    ],
+    "description": [
+      "Light green water above, deep green water below, green water all around.  Club-fingered coral grows on a reef wall to the west.  A wide patch of sargassum on the surface hinders the sunlight.  The long, flat-bladed streamers hanging beneath the sargassum sway and undulate sinuously in a green dance."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, up, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11440": ";e move 'swim up'; waitrt?",
+      "11465": ";e move 'swim south'; waitrt?",
+      "11466": ";e move 'swim southeast'; waitrt?",
+      "11472": ";e move 'swim east'; waitrt?",
+      "11473": ";e move 'swim down'; waitrt?",
+      "11475": ";e move 'swim north'; waitrt?",
+      "11476": ";e move 'swim northeast'; waitrt?"
+    },
+    "timeto": {
+      "11440": 3.0,
+      "11465": 2.0,
+      "11466": 2.0,
+      "11472": 2.0,
+      "11473": 3.0,
+      "11475": 2.0,
+      "11476": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      761,
+      1207,
+      771,
+      1217
+    ],
+    "uid": [
+      304128
+    ]
+  }
+}

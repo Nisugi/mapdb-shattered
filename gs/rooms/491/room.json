@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 491,
+    "title": [
+      "[Coastal Cliffs, Wet Ravine]"
+    ],
+    "description": [
+      "The ground slopes sharply and you find it hard to keep from slipping on the slurry of mud and fungus underfoot."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "490": "north",
+      "505": "southwest"
+    },
+    "timeto": {
+      "490": 0.2,
+      "505": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      322,
+      826,
+      332,
+      836
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:carrion worm",
+      "creature:sea nymph",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      67040
+    ]
+  }
+}

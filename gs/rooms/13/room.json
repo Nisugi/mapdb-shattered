@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 13,
+    "title": [
+      "[Ta'Illistim, Erissian Var]"
+    ],
+    "description": [
+      "The glowing sapphire-tiled roof of the United Bank of City-States sparkles in the moonlight reflected like tiny spangled stars.  The tall stonework columns framing the windows are intricately carved with gargoyles, which vary in expression from the amusing to the horrifying.  A small flight of stone steps leads upward into the building.",
+      "The glowing sapphire-tiled roof of the United Bank of City-States reflects tiny variegated blue rainbows across the cobblestoned var.  The tall stonework columns framing the windows are intricately carved with gargoyles, which vary in expression from the amusing to the horrifying.  A small flight of stone steps leads upward into the building."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "12": "go bank",
+      "14": "east",
+      "172": "west",
+      "635": "south"
+    },
+    "timeto": {
+      "12": 0.2,
+      "14": 0.2,
+      "172": 0.2,
+      "635": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      587,
+      545,
+      611,
+      569
+    ],
+    "uid": [
+      13100087
+    ]
+  }
+}

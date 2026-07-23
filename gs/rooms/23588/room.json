@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23588,
+    "title": [
+      "[Endeltime Estates, Maudel Lane]"
+    ],
+    "description": [
+      "A trio of blackened wooden cottages dominate the barren grasses along the walkway, their rooftops canted across the log-bound framework, the windows crushed beneath the charred weight.  A broken wagon lays splintered in the dirt, its canopy splattered in ichor and patches of hide."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23587": "west",
+      "23589": "east"
+    },
+    "timeto": {
+      "23587": 0.2,
+      "23589": 0.2
+    },
+    "uid": [
+      8086017
+    ]
+  }
+}

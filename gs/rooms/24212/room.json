@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 24212,
+    "title": [
+      "[Kresh Warrens, Breached Hollow]"
+    ],
+    "description": [
+      "Broad and vaguely ovoid, an unnatural hollow opens within the mottled stone to form a chamber.  Spiraling furrows, deep and sharp-edged, adorn the curved walls and unevenly sloping floor, though the topmost curve of the ceiling appears relatively smooth by comparison.  Tunnel mouths gape at irregularly spaced intervals, their recesses cast in shadow by the pulsing emanations of an amber-hued barrier stretched taut like a membrane of light across a ragged crevice in the chamber's wall."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24211": "go barrier",
+      "24218": "southwest",
+      "24220": "southeast",
+      "24221": "east",
+      "24222": "north"
+    },
+    "timeto": {
+      "24211": 0.2,
+      "24218": 0.2,
+      "24220": 0.2,
+      "24221": 0.2,
+      "24222": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1141,
+      414,
+      1167,
+      442
+    ],
+    "uid": [
+      13041101
+    ]
+  }
+}

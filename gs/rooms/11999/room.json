@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11999,
+    "title": [
+      "[Aqueduct]"
+    ],
+    "description": [
+      "The tunnel ends here with the only exit to the east.  The north and south sides of the tunnel, though roughly cut, are vertical and flat, and they curve around to meet at the west, blocking further travel in that direction.  It looks as if the miners intended the tunnel to stop at this point and left it for possible expansion at a later time."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11996": "east"
+    },
+    "timeto": {
+      "11996": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      309,
+      213,
+      319,
+      223
+    ],
+    "tags": [
+      "some wingstem root"
+    ],
+    "uid": [
+      17003204
+    ]
+  }
+}

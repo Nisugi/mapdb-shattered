@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14937,
+    "title": [
+      "[Peaceful Meadow, Forest Edge]"
+    ],
+    "description": [
+      "The forest opens up here to an enormous meadow stretching as far as the eye can see.  Tall green grass sways softly in the wind, and the stars overhead twinkle in the moonlight.",
+      "The forest opens up here to an enormous meadow stretching as far as the eye can see.  Tall green grass sways softly in the wind, and the clouds overhead move lazily across the sky."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14936": "south",
+      "14938": "east"
+    },
+    "timeto": {
+      "14936": 0.2,
+      "14938": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      531,
+      137,
+      555,
+      160
+    ],
+    "uid": [
+      101166
+    ]
+  }
+}

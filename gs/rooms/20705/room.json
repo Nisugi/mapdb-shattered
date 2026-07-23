@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20705,
+    "title": [
+      "[Underground Temple, Subdued]"
+    ],
+    "description": [
+      "A steel-footed iron brazier rests in the center of the room, its hazy glow barely enough to illuminate the area.  Faceless stone idols stand shoulder-to-shoulder in a protective formation before the southerly exits.  Two sizeable spheres, one of fire opal and the other copper-hued, are mounted prominently on the south wall and are unmistakable representations of the Tilaok and Makiri moons."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, southwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20674": "north",
+      "20706": "southwest",
+      "20708": "southeast",
+      "21298": "go fissure"
+    },
+    "timeto": {
+      "20674": 0.2,
+      "20706": 0.2,
+      "20708": 0.2,
+      "21298": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1334,
+      414,
+      1342,
+      423
+    ],
+    "uid": [
+      8213602
+    ]
+  }
+}

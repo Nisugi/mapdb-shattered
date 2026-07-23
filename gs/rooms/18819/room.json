@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18819,
+    "title": [
+      "[Spitfire, 'Tween Deck]"
+    ],
+    "description": [
+      "The main gathering area of the 'tween deck quarters features a long wooden table surrounded by low chairs occupied by a halfling, a ruddy sailor and a chess player, obviously members of the Spitfire's crew.  The thick trunk of the mainmast cuts through the center of the table, disappearing up through the roof.  The ceiling is so low, it's impossible for all but shorter races of folks to stand upright.  Bunks line both sides of the room, and to starboard, a low, narrow flight of stairs leads down."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, northwest, down"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18776": "south",
+      "18820": "down",
+      "18821": "northwest",
+      "18822": "northeast"
+    },
+    "timeto": {
+      "18776": 0.2,
+      "18820": 0.2,
+      "18821": 0.2,
+      "18822": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      830,
+      240,
+      868,
+      276
+    ]
+  }
+}

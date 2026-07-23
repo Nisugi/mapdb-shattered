@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20839,
+    "title": [
+      "[Ravenswood, Streambank]"
+    ],
+    "description": [
+      "The willows that line both sides of the stream bow over the burbling water, their hanging branches touching the moss-covered stepping stones that lead to the other side.  Filtered light flickers on the stream, reflecting patterns of shimmering light on the mossy banks."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20838": "east"
+    },
+    "timeto": {
+      "20838": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1021,
+      377,
+      1039,
+      395
+    ],
+    "uid": [
+      701215
+    ]
+  }
+}

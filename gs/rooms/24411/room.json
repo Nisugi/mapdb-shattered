@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24411,
+    "title": [
+      "[Sheer Cliff]"
+    ],
+    "description": [
+      "Several yards away from the last of the crabapple trees is the base of a grey granite cliff that climbs high into the sky.  The face is not completely smooth, as several outcroppings that could serve as anchor points for hands or feet are visible."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24412": "go cliff",
+      "24410": "southeast"
+    },
+    "timeto": {
+      "24412": 0.2,
+      "24410": 0.2
+    },
+    "uid": [
+      13018060
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 4047,
+    "title": [
+      "[Elaraeyn's Boutique]"
+    ],
+    "description": [
+      "The scents of oak paneling, oiled leather, and fine cigar smoke indicate that Elanthia's most discriminating gentlemen shop here.  Several hooks placed along the wall are bedecked with finery of all hues and textures."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "1245": "southwest",
+      "4048": "northwest"
+    },
+    "timeto": {
+      "1245": 0.2,
+      "4048": 0.2
+    },
+    "uid": [
+      4321005
+    ]
+  }
+}

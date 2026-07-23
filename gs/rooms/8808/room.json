@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8808,
+    "title": [
+      "[Dragonsclaw Arms, Third Floor]"
+    ],
+    "description": [
+      "Faint footsteps echo on the hardwood floor from somewhere around a corner.  A gold-framed painting of a rotund but not unattractive human woman reclining on a couch in a state of semi-undress is mounted on the beige-painted wall."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8807": "west",
+      "8809": "east"
+    },
+    "timeto": {
+      "8807": 0.2,
+      "8809": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      615,
+      780,
+      633,
+      798
+    ],
+    "uid": [
+      700117
+    ]
+  }
+}

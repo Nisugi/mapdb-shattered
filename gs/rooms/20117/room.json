@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20117,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Moonlight kisses the heads of the thousands of wildflowers that dot the rolling hills, causing splashes of silvery amongst the shadowy depths of the grass.  A pale luna moths dance around the flowers, fluttering their wings as they stop to rest for a brief second before flying away."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20116": "northeast",
+      "20118": "southwest"
+    },
+    "timeto": {
+      "20116": 0.2,
+      "20118": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      640,
+      2082,
+      662,
+      2101
+    ]
+  }
+}

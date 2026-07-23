@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 10723,
+    "title": [
+      "[Plains of Bone, Boneyard]"
+    ],
+    "description": [
+      "To the south some crude bone steps lead down into a small pond, ominously dark in the night.  A pair of short stakes flank the steps, each capped with a humanoid skull.  The skulls rock on the posts as the wind blows, like heads nodding.  A nearby tree spreads its bare limbs partially over the lake.",
+      "To the south some crude bone steps lead down into a small pond.  A pair of short stakes flank the steps, each capped with a humanoid skull.  The skulls rock on the posts as the wind blows, like heads nodding.  A nearby tree spreads its bare limbs partially over the lake."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10722": "north",
+      "10724": "south"
+    },
+    "timeto": {
+      "10722": 0.2,
+      "10724": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      728,
+      189,
+      739,
+      199
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011051
+    ]
+  }
+}

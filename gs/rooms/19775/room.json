@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 19775,
+    "title": [
+      "[Empath Guild, Storage]"
+    ],
+    "description": [
+      "Unadorned, pristine white walls provide a striking background against the polished teak floor.  Tall, whitewashed cabinets stenciled in pastel colors depicting fresh healing herbs provide ample space to store all manners of supplies.  Adjacent to the entrance there is a large dust bin, surrounded by a subtle layer of fine brownish powder."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19774": "go door",
+      "19782": "north"
+    },
+    "timeto": {
+      "19774": 0.2,
+      "19782": 0.2
+    },
+    "tags": [
+      "empath alchemy cleaning supplies"
+    ]
+  }
+}

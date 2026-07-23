@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23504,
+    "title": [
+      "[Pierced Veil, Second Floor]"
+    ],
+    "description": [
+      "The stairs lead up to a spacious room with a pair of splintered doors on the western wall.  Tattered shreds of gossamer drape from the edges of the ceiling, brokenly veiling tilted paintings and a full-length mirror tucked into one corner.  In the center of the room, open manacles hang from the armrests and footrest of a reclined leather chair.  Scattered around a mahogany console table, piles of dusty velvet cushions provide an alternative to the questionable seating."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "23503": "go stairs"
+    },
+    "timeto": {
+      "23503": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084130
+    ]
+  }
+}

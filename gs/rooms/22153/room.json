@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 22153,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Stark against the ruddy rock comprising the walls and floor, an archway of lightless black stone dominates the northern wall at the corridor's dead end.  Steps ascend to the archway, but beyond it is just a wall of cragged stone.  The walls to either side are painted with patterns of golden wings, the pigments enhanced with metal powder that makes the artwork glitter strangely."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22152": "southwest"
+    },
+    "timeto": {
+      "22152": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      362,
+      598,
+      377,
+      614
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503444
+    ]
+  }
+}

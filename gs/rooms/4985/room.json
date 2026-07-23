@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 4985,
+    "title": [
+      "[Maernstrike Caverns, Tunnel]"
+    ],
+    "description": [
+      "The pear-shaped objects that occupied other parts of the cavern line the floor.  These stand empty now.  Cracked and jagged pieces from their tops are scattered across the ground as if something fought its way out of their interiors.  Beside the eggs are heaps of gnawed bones.  On the very top of the bone-pile lies the skull of a human child."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the Maernstrike Caverns",
+    "wayto": {
+      "4984": "southeast",
+      "4986": "northeast"
+    },
+    "timeto": {
+      "4984": 0.2,
+      "4986": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1304,
+      335,
+      1312,
+      343
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom"
+    ],
+    "uid": [
+      13037017
+    ]
+  }
+}

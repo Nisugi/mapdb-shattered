@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1156,
+    "title": [
+      "[Locksmehr River Trail, Swamp]"
+    ],
+    "description": [
+      "A slight, widespread depression in the forest floor has gathered waters from previous floods.  The ridge along the riverbank blocks the drainage of water back into the river.  Clumps of long-bladed grass have popped up randomly in dry areas of the swamp.  Once mighty trees now lie rotten and moss-covered, victims of the soft ground's weakened support."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1155": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'north'",
+      "1157": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'southeast'"
+    },
+    "timeto": {
+      "1155": 0.2,
+      "1157": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      656,
+      374,
+      666,
+      384
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "calamia fruit",
+      "creature:great boar",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "some wingstem root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13000036
+    ]
+  }
+}

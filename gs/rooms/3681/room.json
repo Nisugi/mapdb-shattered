@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 3681,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "The cold has claimed at least one victim.  A pile of bones lies half buried in the snow, an eerie reminder of the frailties of life in this harsh environment."
+    ],
+    "paths": [
+      "Obvious paths: north, east, northwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "3680": "northwest",
+      "3682": "north",
+      "7856": "east"
+    },
+    "timeto": {
+      "3680": 0.2,
+      "3682": 0.2,
+      "7856": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      959,
+      741,
+      969,
+      751
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153024
+    ]
+  }
+}

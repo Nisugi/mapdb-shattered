@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 19685,
+    "title": [
+      "[Iceland Skate Center]"
+    ],
+    "description": [
+      "A towering building built of ice stands tall at the end of a snow-packed trail.  Icicle-covered trees hang heavy over the structure, every breeze causing a tinkling sound to emanate from above.  Two detailed ice statues, depicting both male and female halfling skaters, stand on either side of an ice-covered arch.  Beside the entrance, a large wool-lined cart is piled high with wintery supplies."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "19684": "go trail",
+      "19686": "go arch"
+    },
+    "timeto": {
+      "19684": 0.2,
+      "19686": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      847,
+      1983,
+      974,
+      2039
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4002012
+    ]
+  }
+}

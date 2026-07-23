@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18992,
+    "title": [
+      "[Cavernhold, Huge Arch]"
+    ],
+    "description": [
+      "The prominent feature of this room is a huge natural arch that cuts through the thick rock layer of the north wall.  Through this arch you can see a small part of what seems to be a tremendous chamber.  Away from arch, to the southeast, can be heard the quiet gurgle of slowly flowing water."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18991": "southeast",
+      "18993": "go arch"
+    },
+    "timeto": {
+      "18991": 0.2,
+      "18993": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      336,
+      788,
+      348,
+      799
+    ]
+  }
+}

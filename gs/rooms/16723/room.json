@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 16723,
+    "title": [
+      "[Aradhul Road, Precipice]"
+    ],
+    "description": [
+      "Wrapped securely around the base of a weathered a stone column is a thick rope leading downward, which disappears over the precipice edge and out of sight.  Directly opposite the column is the shattered remains of another, the pair of stone sentinels guarding the entrance to a broken bridge that ends abruptly after only a few feet.  Further ahead and in the ravine, a broken section of the stone bridge stands alone, reachable only by flying creatures or those who wish to attempt a dangerous leap."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16722": "northwest",
+      "16724": ";e resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'climb rope'; waitrt?",
+      "19143": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'jump bridge'; waitrt?"
+    },
+    "timeto": {
+      "16722": 0.2,
+      "16724": 10.2,
+      "19143": 10.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      327,
+      560,
+      351,
+      577
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 24412,
+    "title": [
+      "[Mountainside, Cliff's Edge]"
+    ],
+    "description": [
+      "A dizzying drop to the crabapple orchards below is just a few paces away.  The areas at a lower elevation are obscured by clouds ringing the mountain, and not even the tallest tree breaks through the dense grey wreath."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west, down"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24411": "down",
+      "24414": "west",
+      "24415": "east",
+      "24416": "north"
+    },
+    "timeto": {
+      "24411": 0.2,
+      "24414": 0.2,
+      "24415": 0.2,
+      "24416": 0.2
+    },
+    "uid": [
+      13018062
+    ]
+  }
+}

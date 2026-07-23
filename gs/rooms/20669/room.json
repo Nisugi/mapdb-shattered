@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20669,
+    "title": [
+      "[Bloodriven Village, Hushed Park]"
+    ],
+    "description": [
+      "Encircled by bright hedges, the small park is oddly tidy in comparison to other sections of the town.  Clean, bright red bricks form a patio of sorts where a large grey stone fountain quietly burbles amid greyish-pink water lilies and daisies."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20668": "out",
+      "21281": "go staircase"
+    },
+    "timeto": {
+      "20668": 0.2,
+      "21281": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      354,
+      620,
+      382,
+      646
+    ],
+    "uid": [
+      8214538
+    ]
+  }
+}

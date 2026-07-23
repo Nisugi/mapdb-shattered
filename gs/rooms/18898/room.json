@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 18898,
+    "title": [
+      "[Treasure Hunt, Safe Harbor]"
+    ],
+    "description": [
+      "Gentle hills of clay and sand form a semi-circle that overlooks a perspective on a small port set against the east wall.  People line the streets going about their daily business, and the wharf looks quite busy with merchants.  Ships in the harbor seem frozen, small figures climb about in the rigging and on deck.  From somewhere the far away clop of horse on cobblestone and the occasional ringing of a ship's bell dance through the air.",
+      "Gentle hills of clay and sand form a semi-circle that overlooks a perspective on a small port set against the east wall.  Quiet now, the light from windows casts a different look.  A warehouse near the wharf appears to be having a party, and groups of sailors wander the docks.  Ships in the harbor rest quietly at anchor, sails dropped and single lanterns hanging from the crow's nest for the watches."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18867": "southwest",
+      "18899": "northwest",
+      "18900": "west"
+    },
+    "timeto": {
+      "18867": 0.2,
+      "18899": 0.2,
+      "18900": 0.2
+    }
+  }
+}

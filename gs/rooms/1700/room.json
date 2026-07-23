@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 1700,
+    "title": [
+      "[Bottom of the Well]"
+    ],
+    "description": [
+      "The wind blowing over the top of the well creates an odd, eerie moaning sound.  The moonlight slants into the well, illuminating the rope so that it looks like a bright strand of spidersilk.  The air at the bottom is rank, smelling of mud and mold.  A narrow tunnel in the wall leads north under the lake.",
+      "The wind blowing over the top of the well creates an odd, eerie moaning sound.  The sunlight slants into the well, illuminating the rope so that it looks like a bright strand of spidersilk.  The air at the bottom is rank, smelling of mud and mold.  A narrow tunnel in the wall leads north under the lake."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Teorainn Dale",
+    "wayto": {
+      "1699": "north",
+      "1701": "climb rope"
+    },
+    "timeto": {
+      "1699": 0.2,
+      "1701": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1161,
+      1104,
+      1171,
+      1114
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "some talneo root",
+      "white hook mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13024082
+    ]
+  }
+}

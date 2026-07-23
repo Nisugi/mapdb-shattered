@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19260,
+    "title": [
+      "[Feywrot Mire, Rotting Grounds]"
+    ],
+    "description": [
+      "Golden trumpet pitcher plants poke their heads out of the mass of ferns that covers the shore and then spreads out like a blanket over the water.  In between the verdant fronds, the brackish water is filled with the debris of dead leaves and rotting plant matter.  A sharply pungent aroma permeates the air, adding a layer to the prevalently damp odor of the swamp."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19257": "southeast",
+      "19261": "go tavern",
+      "19263": "west"
+    },
+    "timeto": {
+      "19257": 0.2,
+      "19261": 0.2,
+      "19263": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      774,
+      21,
+      813,
+      59
+    ]
+  }
+}

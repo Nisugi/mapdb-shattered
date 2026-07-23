@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 2826,
+    "title": [
+      "[Northern Slopes, Snowy Drifts]"
+    ],
+    "description": [
+      "Tall green giants lift their needled branches in graceful arcs, some weighted down with thick sleeves of snow, vivid white against the near-black boughs of the pines.  The sound of the river to the south has faded into the fog, which shifts in a silent dance and frays the further north one looks."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast, west"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2825": "northeast",
+      "2827": "north",
+      "2828": "southeast",
+      "2834": "west"
+    },
+    "timeto": {
+      "2825": 0.2,
+      "2827": 0.2,
+      "2828": 0.2,
+      "2834": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      483,
+      1384,
+      495,
+      1396
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "golden aster",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some angelica root",
+      "some arctic moss",
+      "some pennyroyal stem",
+      "some wingstem root",
+      "sprig of edelweiss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4563009
+    ]
+  }
+}

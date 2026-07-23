@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 16058,
+    "title": [
+      "[Warcat Suite, Living Room]"
+    ],
+    "description": [
+      "Wood paneled walls stretch in every direction of the living room, their surfaces burnished to a nice sheen that brightens slightly from the light of bronze lanterns nearby.  The center of the area is dominated by an oversized plush sofa, its rich burgundy hue matching the massive threaded tapestry hanging near a carved archway.  Nestled to the side of a modwir door stands a polished granite-topped bar."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16056": "go door",
+      "16114": "go archway",
+      "16116": "west",
+      "16145": "east"
+    },
+    "timeto": {
+      "16056": 0.2,
+      "16114": 0.2,
+      "16116": 0.2,
+      "16145": 0.2
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 24311,
+    "title": [
+      "[Moonsedge Castle, Crypt]"
+    ],
+    "description": [
+      "Recessed shelves of dust-laden stone stretch along the walls.  Skulls beyond count, of a variety of shapes and sizes, rest amid the dust, their empty black sockets staring sightlessly out at the crypt.  Spiderwebs form a funeral veil over the lifeless bones, wispy, tattered, and dangling detritus."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "24312": "southeast",
+      "24310": "west",
+      "23933": "turn skull"
+    },
+    "timeto": {
+      "24312": 0.2,
+      "24310": 0.2,
+      "23933": 0.2
+    },
+    "image": "imt-Moonsedge_Crypt-1673678727.png",
+    "image_coords": [
+      382,
+      247,
+      427,
+      294
+    ],
+    "tags": [
+      "white hook mushroom",
+      "ironfern root",
+      "bolmara lichen",
+      "wingstem root",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11",
+      "meta:mapname:Icemule Trace - Moonsedge Crypt",
+      "meta:mapcategory:Icemule Trace",
+      "meta:mapshortname:Moonsedge Crypt"
+    ],
+    "uid": [
+      4577223
+    ]
+  }
+}

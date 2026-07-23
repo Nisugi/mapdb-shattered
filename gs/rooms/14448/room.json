@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 14448,
+    "title": [
+      "[Wehnimer's Museum, Grand Foyer]"
+    ],
+    "description": [
+      "You are in the grand entry hall of the Wehnimer's Museum.  This building houses much ancient and historical lore, artifacts and antiquities.  The museum complex consists of galleries bedecked in fine works of art, wings devoted to historical artifacts, a library of rare manuscripts, a wing devoted to the natural history of Elanthia, and a Hall of Magic and Technology."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "235": "out",
+      "14643": "west",
+      "14645": "south",
+      "14647": "east",
+      "14648": "north"
+    },
+    "timeto": {
+      "235": 0.2,
+      "14643": 0.2,
+      "14645": 0.2,
+      "14647": 0.2,
+      "14648": 0.2
+    },
+    "uid": [
+      28001
+    ]
+  }
+}

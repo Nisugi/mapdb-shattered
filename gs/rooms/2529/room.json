@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 2529,
+    "title": [
+      "[Snowy Plains, White Ice Lake]"
+    ],
+    "description": [
+      "The broken remains of an old, weather-beaten dinghy lies upon the lake shore.  It seems rather odd to find a boat of any kind beside a frozen lake, even a broken one.  You ponder on what possible use it might serve."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2528": "northeast",
+      "2530": "southwest"
+    },
+    "timeto": {
+      "2528": 0.2,
+      "2530": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      958,
+      573,
+      968,
+      583
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "creature:ghost wolf",
+      "frostweed",
+      "ironfern root",
+      "murdroot",
+      "some arctic moss",
+      "some frostweed",
+      "some talneo root",
+      "talneo root",
+      "wavepetal blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4044108
+    ]
+  }
+}

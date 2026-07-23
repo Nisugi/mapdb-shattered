@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 1453,
+    "title": [
+      "[Solhaven, North Market East]"
+    ],
+    "description": [
+      "A brown awning stretches across the front of the large stone building here.  Hanging above the entrance is a metal breastplate, rusted from exposure to the salty sea air.  Two giantmen, deeply engrossed in conversation, lean casually against the building."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1438": "west",
+      "1448": "north",
+      "1454": "east",
+      "1460": "south",
+      "12813": "go entrance",
+      "20239": ";e move 'go rift'; UserVars.shattered_nexus_exit = '1453'"
+    },
+    "timeto": {
+      "1438": 0.2,
+      "1448": 0.2,
+      "1454": 0.2,
+      "1460": 0.2,
+      "12813": 0.2,
+      "20239": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      1002,
+      576,
+      1026,
+      600
+    ],
+    "uid": [
+      4209031
+    ]
+  }
+}

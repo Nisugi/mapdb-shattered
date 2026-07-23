@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 5669,
+    "title": [
+      "[Warrens]"
+    ],
+    "description": [
+      "It appears that the inhabitants of the warren were attempting to create another tunnel, but a huge chunk of stone clearly ended any attempts to dig further.  The surface of the partially buried boulder glitters in the dim light from numerous crystalline growths covering its surface."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5668": "northeast",
+      "5670": "south"
+    },
+    "timeto": {
+      "5668": 0.2,
+      "5670": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      549,
+      607,
+      559,
+      617
+    ],
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4006031
+    ]
+  }
+}

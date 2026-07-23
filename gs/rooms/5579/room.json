@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 5579,
+    "title": [
+      "[Vornavis Caravansary, Tent Lane]"
+    ],
+    "description": [
+      "Foot traffic moves steadily past a trio of tents clustered around a firepit to the south, and a similar set of tents and firepit to the north."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5577": "east",
+      "5591": "west",
+      "5594": "south",
+      "13203": "north"
+    },
+    "timeto": {
+      "5577": 0.2,
+      "5591": 0.2,
+      "5594": 0.2,
+      "13203": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      561,
+      942,
+      571,
+      952
+    ],
+    "tags": [
+      "some sovyn clove",
+      "withered black mushroom"
+    ]
+  }
+}

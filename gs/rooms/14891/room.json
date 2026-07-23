@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 14891,
+    "title": [
+      "[Hidden Canyon, Switchback]"
+    ],
+    "description": [
+      "Tall trees line both sides of a wide and rocky path, a mixture of grey-barked haon mingling with shingle monirs, quaking aspens, and silvery beeches to create a thick canopy overhead.  Slivers of moonlight strike the forest floor in thin beams, lending to the stillness of the setting, broken by the occasional hoot of an owl.",
+      "Tall trees line both sides of a wide and rocky path, a mixture of grey-barked haon mingling with shingle monirs, quaking aspens, and silvery beeches to create a thick canopy overhead.  Dappled sunlight streams down to the forest floor in thin beams, encouraging the growth of wild flowers, like delicate white may apples and lavender lady slippers.",
+      "Tall trees line both sides of a wide and rocky path, a mixture of grey-barked haon mingling with shingle monirs, quaking aspens, and silvery beeches to create a thick canopy overhead.  Dappled sunlight streams down to the forest floor in thin beams, encouraging the growth of wild flowers, like delicate white may apples and lavender lady slippers.  The switchback lead up toward a mountain forest and down toward a canyon."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14890": "climb promontory",
+      "14906": "down"
+    },
+    "timeto": {
+      "14890": 0.2,
+      "14906": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1155,
+      304,
+      1180,
+      329
+    ],
+    "uid": [
+      101102
+    ]
+  }
+}

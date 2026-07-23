@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19946,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "A row of curved windows positioned along the far sandstone wall delivers a breathtaking view of the deep silver, brown, and black of the desert's landscape in the distance.  Far beyond the inner walls of the sanctum, the shadow of a sandstorm churns violently on the horizon.  Dried trails of blood lead to a large copper-barred door, where a dampened sound savagely rattles from within.",
+      "A row of curved windows positioned along the far sandstone wall delivers a breathtaking view of the deep red, yellow, and gold of the desert's landscape in the distance.  Far beyond the inner walls of the sanctum, a blackish brown sandstorm churns violently on the horizon.  Dried trails of blood lead to a large copper-barred door, where a dampened sound savagely rattles from within."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19944": "south",
+      "19945": "west"
+    },
+    "timeto": {
+      "19944": 0.2,
+      "19945": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      760,
+      121,
+      771,
+      132
+    ]
+  }
+}

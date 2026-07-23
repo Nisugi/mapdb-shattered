@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 8217,
+    "title": [
+      "[Sea Caverns, Spider Lair]"
+    ],
+    "description": [
+      "The cavern widens into a vast, circular chamber.  Various small skeletons are scattered about, all of them stripped clean.  Faint chitterings echo down the passages to the east and southeast.  The western wall is covered by a mass of webs."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8216": "go web",
+      "8218": "east",
+      "8219": "southeast"
+    },
+    "timeto": {
+      "8216": 0.2,
+      "8218": 0.2,
+      "8219": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      435,
+      284,
+      445,
+      294
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      392006
+    ]
+  }
+}

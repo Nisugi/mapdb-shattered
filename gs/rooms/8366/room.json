@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 8366,
+    "title": [
+      "[Stronghold, Descent]"
+    ],
+    "description": [
+      "The passageway ends in an alcove, its bottom a well of dust.  The sediment creates a miniature landscape of dunes rippling across the chamber with no solid floor visible.  Shadows crouch in the corners and cower in the lee of the drifts, and the walls tower silently into the gloom's embrace, their faces covered with runes."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "8365": "south"
+    },
+    "timeto": {
+      "8365": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      667,
+      290,
+      677,
+      300
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ],
+    "uid": [
+      4292032
+    ]
+  }
+}

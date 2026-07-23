@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20987,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Large, shallow wooden boxes hold blazingly white sand interrupted by large metal blocks.  Small stone columns sit alongside the path, just tall enough to sit on.  A scattering of golden asters and yellow buttercups dot the grass surrounding the path."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20986": "east",
+      "20988": "go forge",
+      "20990": "west"
+    },
+    "timeto": {
+      "20986": 0.2,
+      "20988": 0.2,
+      "20990": 0.2
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 19825,
+    "title": [
+      "[Empath Guild, Alchemy Supplies]"
+    ],
+    "description": [
+      "A reflective glass dome roofs over this section of the training annex, revealing the full splendor of the night sky.  The northern wall of this room, backing on the hallway of the training annex, boasts an expansive display of shelves containing a wonderland of potions, reagents, and materials.  Arcing in a half-moon arrangement around the southern section of the room, the entries to the alchemy workshops beckon."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, southeast, south, southwest, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "19824": "go doors",
+      "19828": "west",
+      "19829": "southwest",
+      "19830": "south",
+      "19831": "southeast",
+      "19832": "east",
+      "19833": "northeast"
+    },
+    "timeto": {
+      "19824": 0.2,
+      "19828": 0.2,
+      "19829": 0.2,
+      "19830": 0.2,
+      "19831": 0.2,
+      "19832": 0.2,
+      "19833": 0.2
+    },
+    "tags": [
+      "empath alchemy shop",
+      "Icemule Trace empath alchemy shop"
+    ]
+  }
+}

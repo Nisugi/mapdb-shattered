@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11852,
+    "title": [
+      "[Old Ta'Faendryl, East]"
+    ],
+    "description": [
+      "Weeds, ivy, and grass fill in the cracks that extend in a webbed pattern down the entire length of a long paved walkway.  On each side of the path, vegetation creeps over sun-bleached blocks of stone, like mold growing over the skeleton of the city."
+    ],
+    "paths": [
+      "Obvious paths: east, west, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11851": "west",
+      "11853": "east",
+      "12041": "northwest"
+    },
+    "timeto": {
+      "11851": 0.2,
+      "11853": 0.2,
+      "12041": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1148,
+      661,
+      1158,
+      671
+    ],
+    "uid": [
+      17004072
+    ]
+  }
+}

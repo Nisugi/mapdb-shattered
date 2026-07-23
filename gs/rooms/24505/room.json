@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24505,
+    "title": [
+      "[Raining Caves, Tunnel]"
+    ],
+    "description": [
+      "Dark granite walls with a slick sheen form a long east-west tunnel with what appears to be a larger open area at the eastern end.  Droplets of moisture fall from the ceiling and create a pit-a-pat that echoes throughout the corridors and resembles the sound of a light rain.  Translucid veils of mist, tinged slightly with a greenish hue, appear periodically and float in the air like clouds, only to be dispersed with the least bit of movement."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24504": "out",
+      "24506": "west",
+      "24510": "east"
+    },
+    "timeto": {
+      "24504": 0.2,
+      "24506": 0.2,
+      "24510": 0.2
+    },
+    "uid": [
+      13150112
+    ]
+  }
+}

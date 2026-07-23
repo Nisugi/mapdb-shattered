@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 10451,
+    "title": [
+      "[Guardian Keep, Outer Wall]"
+    ],
+    "description": [
+      "The southeastern corner of the outer wall can barely be seen under a mass of green vines that cling to both the south and eastern walls.  The long vines have been recently hacked off near the base of the wall, apparently in an attempt to keep the vines from spreading out into the surrounding grassy area.",
+      "The shadow-filled eastern corner of the outer wall can barely be seen under a mass of vines that cling to both the south and eastern walls.  The long vines have been recently hacked off near the base of the wall in an attempt to keep the vines from spreading out into the surrounding grassy area."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "wayto": {
+      "10448": "north",
+      "10452": "west",
+      "13623": "go simple shop",
+      "13624": "go tent",
+      "13625": "go watered pavilion",
+      "13628": "go velveteen pavilion"
+    },
+    "timeto": {
+      "10448": 0.2,
+      "10452": 0.2,
+      "13623": 0.2,
+      "13624": 0.2,
+      "13625": 0.2,
+      "13628": 0.2
+    },
+    "tags": [
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom"
+    ]
+  }
+}

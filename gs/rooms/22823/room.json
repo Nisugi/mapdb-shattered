@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22823,
+    "title": [
+      "[Vigil's End, Legion Lane]"
+    ],
+    "description": [
+      "Gnarled, fruitless orchards stretch behind the moldering frames of ruinous houses, shrouded by smoke curling from the orange embers tucked within the wreckage.  A blackened cottage, a stalwart survivor observing the still smoldering scene, stands defiantly beside a ramshackle stand with a slashed canvas canopy.  Facedown in the churned mud between widely spaced cobblestones, a wooden doll in tattered clothing lies abandoned before a gouge-riddled storefront."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22822": "west",
+      "22824": "east"
+    },
+    "timeto": {
+      "22822": 0.2,
+      "22824": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1282,
+      333,
+      1305,
+      354
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083095
+    ]
+  }
+}

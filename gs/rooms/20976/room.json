@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20976,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Acorns litter the walkway, the bounty of the oak trees lining both sides of the path.  Squirrel's nests are plentiful in the oaks' branches, and other fauna have made themselves at home in this perfect pocket of woodland habitat.  A bench carved of fallen wood sits at the path's edge, allowing rest and the opportunity to observe the wildlife."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20975": "southwest",
+      "20977": "northeast"
+    },
+    "timeto": {
+      "20975": 0.2,
+      "20977": 0.2
+    }
+  }
+}

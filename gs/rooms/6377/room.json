@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 6377,
+    "title": [
+      "[Lysierian Hills, Rocky Trail]"
+    ],
+    "description": [
+      "You stand at a high pass between two higher peaks.  To the northwest, the trail leads down, out of the foothills.  The southeast trail leads deeper into the Trollfang Mountains.  Looking either side of the pass, you can see isolated patches of low lying fog.  The silvery sheen of the misty patches bears out the reason that this place is called \"The Land of the Silver Mists.\""
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6376": "northwest",
+      "6378": "southeast"
+    },
+    "timeto": {
+      "6376": 0.2,
+      "6378": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      615,
+      350,
+      625,
+      360
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      92024
+    ]
+  }
+}

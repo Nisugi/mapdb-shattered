@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20043,
+    "title": [
+      "[Fantas-Stick]"
+    ],
+    "description": [
+      "The large hollow has been carved into the interior of the beech tree's trunk.  The warm tones of the natural wood are brightened by the moon's light that streams through a small arched opening off to one side of the circular aperture.  In the far back, a table carved from the trunk resides comfortably, while a niche provides additional storage space."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20040": "out"
+    },
+    "timeto": {
+      "20040": 0.2
+    }
+  }
+}

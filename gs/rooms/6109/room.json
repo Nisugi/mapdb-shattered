@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 6109,
+    "title": [
+      "[A Mountain Trail]"
+    ],
+    "description": [
+      "The trail here is barely passable, probably due to the avalanche that occurred here many years ago."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6108": "go trail",
+      "6110": ";e move 'climb ravine'",
+      "7922": "up"
+    },
+    "timeto": {
+      "6108": 0.2,
+      "6110": 0.2,
+      "7922": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      305,
+      1201,
+      315,
+      1211
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      8030
+    ]
+  }
+}

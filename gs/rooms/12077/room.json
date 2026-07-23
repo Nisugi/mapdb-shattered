@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 12077,
+    "title": [
+      "[Old Ta'Faendryl, North]"
+    ],
+    "description": [
+      "A large, flat slab of rock rises from the soil, rectangular in shape and smooth on the top, undeniably shaped by the tools of man.  Loose soil piled around the base suggests that one or more burrowing creatures has made themselves a cozy home beneath the stony shelter."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12074": "northwest",
+      "12076": "west",
+      "12078": "south",
+      "12079": "southwest",
+      "12080": "southeast",
+      "12081": "east"
+    },
+    "timeto": {
+      "12074": 0.2,
+      "12076": 0.2,
+      "12078": 0.2,
+      "12079": 0.2,
+      "12080": 0.2,
+      "12081": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      761,
+      254,
+      771,
+      264
+    ],
+    "tags": [
+      "rose-marrow root",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "stalk of monkeyflower",
+      "wild orchid"
+    ],
+    "uid": [
+      17004105
+    ]
+  }
+}

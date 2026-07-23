@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23982,
+    "title": [
+      "[Flotilla, Mermaid's Plunge]"
+    ],
+    "description": [
+      "Ocean water churns below, taking up a large portion of the flotilla's core.  A rope strung between two unsteady-looking poles is all that separates the denizens of the deck from a plunge, and a series of painted buoys has been wrapped around one pole for rescue purposes.  The deck here has deep score marks that look a bit too uneven to be from moving crates and are deepest right next to the edge of the pool."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "23979": "south",
+      "23981": "west",
+      "23984": "north"
+    },
+    "timeto": {
+      "23979": 0.2,
+      "23981": 0.2,
+      "23984": 0.2
+    },
+    "uid": [
+      7134058
+    ]
+  }
+}

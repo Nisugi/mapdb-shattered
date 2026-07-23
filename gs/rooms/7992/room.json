@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7992,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "A shallow cave has been carved in the side of this cliff overlooking the Bay.  Small animal bones lay strewn about a cold fire pit.  The cave's low ceiling provides some shelter from cloudbursts but the cold breezes echo around you."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "4205": "southeast"
+    },
+    "timeto": {
+      "4205": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      343,
+      709,
+      353,
+      719
+    ],
+    "tags": [
+      "cave moss",
+      "creature:goblin",
+      "creature:kobold",
+      "creature:lesser orc",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      20012
+    ]
+  }
+}

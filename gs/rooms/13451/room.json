@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 13451,
+    "title": [
+      "[Highpark, Nob Hill]"
+    ],
+    "description": [
+      "Rounding a large garden, the lane passes through a promenade of columns, athletic statuary posed on each pillar.  The silent figures stand in attitudes of action, as if frozen during some long-ago event.  Just inside the perimeter of marble guards, hedges have been trimmed into tall, thin fingers of green, their forms as elegant as the sculpture they escort."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13450": "west",
+      "13452": "north"
+    },
+    "timeto": {
+      "13450": 0.2,
+      "13452": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1486,
+      159,
+      1505,
+      177
+    ],
+    "tags": [
+      "some sovyn clove",
+      "stargazer lily"
+    ],
+    "uid": [
+      710119
+    ]
+  }
+}

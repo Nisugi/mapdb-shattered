@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 1024,
+    "title": [
+      "[Western DragonSpine, Slope]"
+    ],
+    "description": [
+      "A thick mist envelops the mountainside just below this narrow ledge.  Wisps of the mist rise up on the steady breeze, drifting slowly through the air before dissipating.  The dry air pushes gritty, loose dirt across the now smooth, rocky mountainside.",
+      "A thick mist envelopes the mountainside just below this narrow ledge.  Wisps of the mist rise up on the steady breeze, drifting slowly through the air before dissipating.  The dry air pushes gritty, loose dirt across the now smooth, rocky mountainside."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "between Wehnimer's Landing and Zul Logoth",
+    "wayto": {
+      "1023": "southeast",
+      "1025": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'climb ledge'"
+    },
+    "timeto": {
+      "1023": 0.2,
+      "1025": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1294,
+      322,
+      1304,
+      332
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:centaur",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13002008
+    ]
+  }
+}

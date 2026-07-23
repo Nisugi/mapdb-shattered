@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19894,
+    "title": [
+      "[Mistydeep, Sorcerer's Isle]"
+    ],
+    "description": [
+      "An unruly flock of birds circles the center of this island where a soaring keep protrudes from the tree line.  Seemingly chiseled from a columnar rock formation, the solitary tower is actually formed of precisely-cut stone blocks set by masterful hands.  Half a dozen windowed turrets and several open landings emerge from the tower's smooth walls below an onion-domed peak.  Heedless of the obelisk, the river continues its inexorable journey south and east, swirling lazily round the island's graveled shore."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "19893": "go shore",
+      "19895": "swim down",
+      "19896": "swim northwest"
+    },
+    "timeto": {
+      "19893": 0.2,
+      "19895": 0.2,
+      "19896": 0.2
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18926,
+    "title": [
+      "[Spitfire, Walk The Plank!]"
+    ],
+    "description": [
+      "The walls and floor of this large cabin are crafted of paneled oak, their surface stained in places by years of exposure to salt-water and the elements.  A cool breeze drifts in through several open, circular portholes.  A large salt-stained table rests against the far wall, and several hats and bandanas hang from some rusted steel hooks beside it.  A weathered driftwood strongbox sits quietly underneath the hooks."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18924": "go hatchway",
+      "18929": "northwest",
+      "18930": "northeast"
+    },
+    "timeto": {
+      "18924": 0.2,
+      "18929": 0.2,
+      "18930": 0.2
+    }
+  }
+}

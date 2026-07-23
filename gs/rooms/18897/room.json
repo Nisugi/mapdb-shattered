@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 18897,
+    "title": [
+      "[Treasure Hunt, Thar Bluffs]"
+    ],
+    "description": [
+      "A whistling wind cuts through this elevated area.  Near the west wall, the sand and clay ground drops away abruptly into masterfully recreated cliffs.  The waves painted below are done to perspective, making the beach at the base seem many hundreds of feet down.  A variety of gaunt sand-hugging miniature trees and scrub dominate the area, and the occasional rock festooned with moss complete the scene.",
+      "A wind cuts through this elevated area.  Near the west wall, the sand and clay ground drops away abruptly into cliffs.  The waves painted below are done to perspective, making the beach at the base seem many hundreds of feet down.  A variety of miniature trees and scrub dominate the area, and the occasional rock festooned with moss complete the scene.  The torches here fight to stay alight, casting shadows."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18867": "southeast",
+      "18899": "northeast",
+      "18900": "east"
+    },
+    "timeto": {
+      "18867": 0.2,
+      "18899": 0.2,
+      "18900": 0.2
+    }
+  }
+}

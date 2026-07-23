@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 16823,
+    "title": [
+      "[Castle Dungeons, Cell]"
+    ],
+    "description": [
+      "A six-foot long sleeping pallet leans against the north wall.  Oddly, the rushes that cover it seem almost fresh.  Along the east wall is a mildewed pine table, its poorly-cured wood no challenge for the dampness of the dungeon.  On the west wall you see some faint white scratches."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "16817": "south"
+    },
+    "timeto": {
+      "16817": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      494,
+      325,
+      504,
+      335
+    ],
+    "tags": [
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk"
+    ]
+  }
+}

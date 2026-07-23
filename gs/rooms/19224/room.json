@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 19224,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Bright banners of red, green, and yellow draped beneath wall-mounted torches mark the entrance to a large cedar-planked building.  Potted bromeliads, in a variety of colors, are tucked to each side of the broad wooden stairs.  Sturdy handrailings, festooned with silk ribbons, invite patrons inside for respite from the nighttime chill and fierce, biting insects.  To the west, the sound of laughter filters from an enormous ancient banyan."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19184": "go banyan",
+      "19216": "east",
+      "19225": "go building",
+      "19232": "go stall",
+      "19233": "south",
+      "19295": "north"
+    },
+    "timeto": {
+      "19184": 0.2,
+      "19216": 0.2,
+      "19225": 0.2,
+      "19232": 0.2,
+      "19233": 0.2,
+      "19295": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      847,
+      383,
+      883,
+      419
+    ]
+  }
+}

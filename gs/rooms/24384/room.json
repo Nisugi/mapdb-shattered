@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24384,
+    "title": [
+      "[Talon Isle, Tidepools]"
+    ],
+    "description": [
+      "The stretch of diamond-white beach shines like a mirror to the night sky.  Liquid light glistens off of several tidepools clinging to the cliffside, refracting onto the rocks in curtains of rainbowed color.  The scents of the sea and the isle's overgrown greenery commingle into a salty-sweet melange in the air."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Talon Isle",
+    "wayto": {
+      "24385": "northwest",
+      "24386": "southwest"
+    },
+    "timeto": {
+      "24385": 0.2,
+      "24386": 0.2
+    },
+    "uid": [
+      4903018
+    ]
+  }
+}

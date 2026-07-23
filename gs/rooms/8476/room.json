@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8476,
+    "title": [
+      "[Vegetable Garden]"
+    ],
+    "description": [
+      "Wind rustles through the dry stalks of plants in what must have been a small vegetable garden.  The neat rows of plants have all withered and died, but strangely no other damage is evident.  To the north rises the sheer face of the mountain, capped in dark clouds, and a splintered door leads back into the temple to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Temple of Love",
+    "wayto": {
+      "8474": "go door"
+    },
+    "timeto": {
+      "8474": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      216,
+      727,
+      226,
+      737
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:nedum vereri",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some angelica root",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2155017
+    ]
+  }
+}

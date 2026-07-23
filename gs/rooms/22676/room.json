@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22676,
+    "title": [
+      "[Man O' War, Social Room]"
+    ],
+    "description": [
+      "Not much more than a raised wooden platform, a small stage lined with brass lanterns welcomes the next bardic performer.  Stools are lined up in front of a long bar crafted from polished teak, tapped barrels of ale and wine behind.  A small tip jar sits at one end of the bar next to a music box plinking out a jaunty tune."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22672": "west"
+    },
+    "timeto": {
+      "22672": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      439,
+      1226,
+      455,
+      1241
+    ],
+    "uid": [
+      -7117109
+    ]
+  }
+}

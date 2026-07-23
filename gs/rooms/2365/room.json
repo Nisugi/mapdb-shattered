@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 2365,
+    "title": [
+      "[Magical Burrow, Wraith Road]"
+    ],
+    "description": [
+      "Wrought-iron fences and a dense fog seem to be everywhere.  The fog is low to the ground and swirls in a chilling caress around you, even when you stand still.  The fog is probably just from the nearby glacier--at least, that is what you keep telling yourself."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2364": "northeast",
+      "2366": "southeast",
+      "2381": "east",
+      "3350": "go gate"
+    },
+    "timeto": {
+      "2364": 0.2,
+      "2366": 0.2,
+      "2381": 0.2,
+      "3350": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      138,
+      520,
+      174,
+      556
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042116
+    ]
+  }
+}

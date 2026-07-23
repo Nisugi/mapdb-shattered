@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 3995,
+    "title": [
+      "[Griffin's Keen, Switchbacks]"
+    ],
+    "description": [
+      "A dark peak looms above, making a blank spot in a field of stars.  The thin air is cold and makes breathing difficult, but it brings such clarity of vision that the diamond bright stars look close enough to touch.",
+      "A black peak looms above, piercing the jewel blue sky.  At your feet, delicate crystalline patterns deep in the black ice make the trail look beautiful rather than dangerous.  In the distance, white peaks shine with diamond clarity."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "wayto": {
+      "3994": "southeast",
+      "3996": "northeast"
+    },
+    "timeto": {
+      "3994": 0.2,
+      "3996": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      789,
+      243,
+      799,
+      253
+    ]
+  }
+}

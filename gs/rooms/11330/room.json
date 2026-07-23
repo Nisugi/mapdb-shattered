@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11330,
+    "title": [
+      "[Citadel, Gardens]"
+    ],
+    "description": [
+      "The path, like a snake surrounded by tall grass on either side, twists and turns through the area.  Crickets chirping alongside and grasshoppers jumping from beneath your feet provide some small entertainment as you walk through."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "unreachable",
+    "wayto": {
+      "11329": "southeast",
+      "11331": "west"
+    },
+    "timeto": {
+      "11329": 0.2,
+      "11331": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1088,
+      875,
+      1098,
+      885
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton",
+      "flaming violet",
+      "some brostheras grass"
+    ],
+    "uid": [
+      2102051
+    ]
+  }
+}

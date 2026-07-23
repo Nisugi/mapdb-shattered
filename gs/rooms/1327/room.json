@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1327,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "Grasshoppers jump wildly across the trail in a bizarre dance only understood by others of their kind.  The air is filled with a buzzing that changes from loud to soft with the rhythm of the dance."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1326": "northwest",
+      "1328": "southeast"
+    },
+    "timeto": {
+      "1326": 0.2,
+      "1328": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      207,
+      767,
+      217,
+      777
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024004
+    ]
+  }
+}

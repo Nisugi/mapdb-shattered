@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20619,
+    "title": [
+      "[Duskruin Warehouse]"
+    ],
+    "description": [
+      "Dingy walls rise upon the eastern and western sides of the room, their thick cobblestone faces devoid of window or furnishing, while the joining walls are made of rough oak slabs.  Crates and boxes, each labeled with rough slate and chalk signs, are pushed back from the open flooring to provide easy passage between a long iron and wood counter and a copper-bound door that leads to the alleyway beyond.  A pair of enormous wrought iron candelabras are positioned to provide the best possible light to the cramped space."
+    ],
+    "paths": [
+      "Obvious paths: west",
+      "Obvious exits: none"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20615": "go door",
+      "20655": "west"
+    },
+    "timeto": {
+      "20615": 0.2,
+      "20655": 0.2
+    },
+    "tags": [
+      "trove"
+    ]
+  }
+}

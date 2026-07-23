@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20454,
+    "title": [
+      "[Caligos Isle, Black Sand Beach]"
+    ],
+    "description": [
+      "Fine black sand continues to stretch in a slight arc between the points of the cliffs, with the approaching sea a matching darkness that reflects the moonlight.  Streamers of kelp litter the beach and glisten in the glow produced by the line of flaming torches lighting the way for diggers.  A small white crab skitters along in a wavering gait avoiding the wash of waves."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20453": "northeast",
+      "20455": "west"
+    },
+    "timeto": {
+      "20453": 0.2,
+      "20455": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      728,
+      566,
+      740,
+      578
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22110,
+    "title": [
+      "[Angargreft, Hanging Gardens]"
+    ],
+    "description": [
+      "Beyond the jagged edge of the hanging gardens' ruins and far below, the snow-clad woodland spreads to the furthest vagaries of vision.  Here and there, the primordial forest is broken by dozens of sprawling settlements, but from such a distance they seem very small.  The wind is cold and cuts like glass, screaming over the crumbling edifice like a vengeful banshee."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22109": "north",
+      "22111": "southwest"
+    },
+    "timeto": {
+      "22109": 0.2,
+      "22111": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      941,
+      307,
+      957,
+      322
+    ],
+    "uid": [
+      7503469
+    ]
+  }
+}

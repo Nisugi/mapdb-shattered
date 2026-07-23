@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 15982,
+    "title": [
+      "[Coastal Cliffs, Gnarled Trees]"
+    ],
+    "description": [
+      "The trail winds downward through the trees, past an ancient, wind-twisted trunk that leans across the path.  The sound of the bay crashing against the rocks at the foot of the trail can be heard from below."
+    ],
+    "paths": [
+      "Obvious paths: west, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "15980": "west",
+      "15983": "down"
+    },
+    "timeto": {
+      "15980": 0.2,
+      "15983": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      332,
+      254,
+      350,
+      272
+    ],
+    "tags": [
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some valerian root",
+      "stick",
+      "sweetfern stalk"
+    ],
+    "uid": [
+      700402
+    ]
+  }
+}

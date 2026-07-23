@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24213,
+    "title": [
+      "[Czeroth Subterrane, Tunnels]"
+    ],
+    "description": [
+      "Amber radiance seethes from the west in even pulses.  It is accompanied by a faint hum that resonates through the surrounding stalagmites, making droplets of water shiver and dance as they trickle down the sides of the stone formations.  An intense odor of stale vinegar hangs on the cold air, the scent distinctly out of place amidst the melange of mineral-laden water and the earthiness of abundant mushrooms."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24211": "west",
+      "24210": "southwest"
+    },
+    "timeto": {
+      "24211": 0.2,
+      "24210": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1447,
+      163,
+      1474,
+      190
+    ],
+    "uid": [
+      13041025
+    ]
+  }
+}

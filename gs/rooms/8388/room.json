@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 8388,
+    "title": [
+      "[Thanatoph Bowels, Tunnel]"
+    ],
+    "description": [
+      "Tendrils of uneven moss fan out along the walls, their greenish illumination creating oddly shaped shadows within this passage.  The air trapped in this tunnel is old and stale but still breathable."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8384": "northwest",
+      "8386": "south"
+    },
+    "timeto": {
+      "8384": 0.2,
+      "8386": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1183,
+      440,
+      1193,
+      450
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293010
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 20727,
+    "title": [
+      "[The Wayside Lodge, Garret]"
+    ],
+    "description": [
+      "Quiet laughter and subdued conversation punctuate the otherwise peaceful atmosphere of this little room tucked beneath the garret of the inn.  The smoke-blackened wooden beams meet at an angle, cradling a brass fixture with candles that bathe the room in a soothing glow."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20726": "go stair"
+    },
+    "timeto": {
+      "20726": 0.2
+    },
+    "image": "GSF-Shattered-Nexus-1609037072.png",
+    "image_coords": [
+      136,
+      99,
+      172,
+      135
+    ],
+    "tags": [
+      "locksmith pool",
+      "meta:boxpool:npc:pale halfling worker",
+      "meta:boxpool:table:sturdy wooden table",
+      "meta:trashcan:simple modwir wastebasket",
+      "nexus room"
+    ],
+    "uid": [
+      3005
+    ]
+  }
+}

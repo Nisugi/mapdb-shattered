@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23538,
+    "title": [
+      "[A. B. Witching, Undercroft]"
+    ],
+    "description": [
+      "Muted by the massive stone blocks of the walls, miniature explosions seem to be occurring somewhere nearby, sending minute tremors through the floor underfoot.  The scents of loam and smoke grow stronger as the passage continues on, and soot stains the stone above a stately black marble arch."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "23536": "east",
+      "23537": "go black arch"
+    },
+    "timeto": {
+      "23536": 0.2,
+      "23537": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084612
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20466,
+    "title": [
+      "[Caligos Isle, Lower Berm]"
+    ],
+    "description": [
+      "Smooth grey pebbles mix with the darker black sand on the rise of the berm, making travel a bit treacherous for those not sure of foot.  Mixed in are bits of sea-worn seashells, their iridescence picked out by the moonlight, glittering pale white, cream, and pink, when the fog allows the beams through its mist."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20465": "southeast",
+      "20467": "west"
+    },
+    "timeto": {
+      "20465": 0.2,
+      "20467": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      638,
+      477,
+      649,
+      486
+    ]
+  }
+}

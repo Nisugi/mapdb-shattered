@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 5102,
+    "title": [
+      "[Vornavis, West Road]"
+    ],
+    "description": [
+      "The dirt of the road turns to fine, gray ash here, and no plants grow anywhere near the path.  Travelers stir up dust clouds while moving through this bleak, desolate valley.  Jumbles of rocks break up the otherwise featureless landscape."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5101": "northeast",
+      "5103": "west"
+    },
+    "timeto": {
+      "5101": 0.2,
+      "5103": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      817,
+      842,
+      827,
+      852
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cactacae spine",
+      "elderberries",
+      "fire lily",
+      "golden buttercup",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4213116
+    ]
+  }
+}

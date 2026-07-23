@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12273,
+    "title": [
+      "[Razor Grass Road]"
+    ],
+    "description": [
+      "The path continues as the thick undergrowth of the forest give way to grasslands.  Small stones and tiny bits of seashells are mixed in with the coarse sand of the walkway, creating a crunching sound with each footfall.  Tall island grasses look like the waves as they flutter and bow in the stiff island breeze.",
+      "The path continues as the thick trees to the north give way to grasslands.  Lanterns hanging from the branches illuminate several small whitewashed stones, and tiny bits of seashells mixed in with the coarse sand of the walkway create a crunching sound with each footfall.  Tall island grass look like waves as they flutter and bow in the stiff island breeze."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "12266": "south",
+      "12272": "north",
+      "16348": "go storefront",
+      "16570": "go emporium",
+      "16571": "go simple shop",
+      "16573": "go glass-front shop",
+      "17522": "go shack"
+    },
+    "timeto": {
+      "12266": 0.2,
+      "12272": 0.2,
+      "16348": 0.2,
+      "16570": 0.2,
+      "16571": 0.2,
+      "16573": 0.2,
+      "17522": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1120,
+      590,
+      1130,
+      600
+    ]
+  }
+}

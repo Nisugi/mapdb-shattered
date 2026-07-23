@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23427,
+    "title": [
+      "[Sorcerer Guild, Storage]"
+    ],
+    "description": [
+      "Far cooler than the outdoor platforms above, the room is dimly lit by two feeble candles placed on two large wooden stands opposite each other by opposing walls.  Much of the wall space is covered in large wooden shelves and a series of cabinets replete with many small wooden drawers.  A few inches of dust cover much of everything, including the floor, revealing a number of tiny clawed footprints."
+    ],
+    "paths": [
+      "Obvious exits: east, up"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23421": "up",
+      "23428": "east"
+    },
+    "timeto": {
+      "23421": 0.2,
+      "23428": 0.2
+    },
+    "image": "rr-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      921,
+      322,
+      961,
+      360
+    ],
+    "tags": [
+      "sorcerer alchemy cleaning supplies"
+    ],
+    "uid": [
+      663106
+    ]
+  }
+}

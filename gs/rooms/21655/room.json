@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21655,
+    "title": [
+      "[Cliffwalk, Shattered Tree]"
+    ],
+    "description": [
+      "Two halves of a large, rough-barked pine drape precariously across the trail, threatening to block further passage should they be completely torn asunder at the base of the shattered trunk.  Scorch marks mar the woody pulp of the interior where nodules of amber, glass-like resins have been tempered to a hardened state.  Loose, flat slabs of limestone, cleaved off from the cliff face above, litter the narrow trail."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, up"
+    ],
+    "location": "Cliffwalk",
+    "wayto": {
+      "21653": "southeast",
+      "21656": "up",
+      "21657": "southwest"
+    },
+    "timeto": {
+      "21653": 0.2,
+      "21656": 0.2,
+      "21657": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      500,
+      413,
+      514,
+      426
+    ],
+    "uid": [
+      7129004
+    ]
+  }
+}

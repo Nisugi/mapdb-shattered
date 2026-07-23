@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19204,
+    "title": [
+      "[Feywrot Mire, Trail of Hexes]"
+    ],
+    "description": [
+      "A few brightly painted structures, some raised above the moist soil, beckon visitors with signage on the upslope of the path.  To the downslope side, the knobby knees of a grouping of pond cypress have effectively thwarted the plans of any builders to locate here."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19203": "southwest",
+      "19205": "go pathway",
+      "19206": "northeast"
+    },
+    "timeto": {
+      "19203": 0.2,
+      "19205": 0.2,
+      "19206": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      823,
+      623,
+      859,
+      660
+    ]
+  }
+}

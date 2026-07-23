@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20086,
+    "title": [
+      "[Monsoon Jungle, Highlands]"
+    ],
+    "description": [
+      "Raised above the level of the rest of the valley, the plateau is a haven for huge ferns and even a few of the larger jungle trees.  From this vantage point, a section of coastal cliff is plainly visible in the distance.  One fallen tree trunk forms a bridge of sorts to a small ridge in those cliffs.  To the south the sloping sides of the tableland provide a natural descent to the floor of the cirque below."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20085": "go descent",
+      "20087": "go trunk"
+    },
+    "timeto": {
+      "20085": 0.2,
+      "20087": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      821,
+      740,
+      840,
+      759
+    ]
+  }
+}

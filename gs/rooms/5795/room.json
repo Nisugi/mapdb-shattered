@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 5795,
+    "title": [
+      "[Zaerthu Tunnels, Natural Cavern]"
+    ],
+    "description": [
+      "The curvilinear forms of stalactites and stalagmites are a dramatic contrast to rigidly angular mine shafts.  Curtainlike rock formations as thin as parchment hang down almost to the floor, and the only sign of sentient hands is a serpentine form crudely incised on one of the larger stalagmites."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Zaerthu Tunnels",
+    "wayto": {
+      "5794": "north",
+      "5796": "go crevice"
+    },
+    "timeto": {
+      "5794": 0.2,
+      "5796": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      206,
+      695,
+      216,
+      705
+    ],
+    "tags": [
+      "ironfern root",
+      "some wolifrew lichen",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13009028
+    ]
+  }
+}

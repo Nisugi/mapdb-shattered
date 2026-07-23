@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 11874,
+    "title": [
+      "[Aqueduct]"
+    ],
+    "description": [
+      "A steady stream pours down the slope from the east, and another stream of nearly the same volume joins from the northeast.  The water sprays up into the air where the two streams collide, showering anything near with the emerald spray before continuing on its way westward through the dimly lit tunnel.  Near the bottom of the slope, the constant action of pouring water has eroded a deep hole, but the rest of the area seems to be covered by a uniform two feet of water."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11873": "northeast",
+      "11875": "west"
+    },
+    "timeto": {
+      "11873": 0.2,
+      "11875": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1188,
+      1097,
+      1198,
+      1107
+    ],
+    "uid": [
+      17003011
+    ]
+  }
+}

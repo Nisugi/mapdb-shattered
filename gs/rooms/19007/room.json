@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19007,
+    "title": [
+      "[Cavernhold, Corridor]"
+    ],
+    "description": [
+      "This narrow passage is very quiet and hushed."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19006": "north",
+      "19008": "southwest"
+    },
+    "timeto": {
+      "19006": 0.2,
+      "19008": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      742,
+      837,
+      753,
+      849
+    ]
+  }
+}

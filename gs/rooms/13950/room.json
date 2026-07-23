@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 13950,
+    "title": [
+      "[Natulcien's Healer Hall, Garden]"
+    ],
+    "description": [
+      "Orderly rows of herbs and flowers line a bright white riverstone walkway that ambles between the shop and the healer's pavilion.  Filigreed eahnor lanterns suspend frosted globes along the walkway, which has benches sporadically placed among the lush flora.  A birdbath fashioned of moss green marble rests at the center of the garden beneath the cool shade of the surrounding modwir trees."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the hamlet of Ravelin",
+    "wayto": {
+      "13943": "up",
+      "13951": "go pavilion"
+    },
+    "timeto": {
+      "13943": 0.2,
+      "13951": 0.2
+    },
+    "tags": [
+      "black trafel mushroom",
+      "blue poppy",
+      "cactacae spine",
+      "daggerstalk mushroom",
+      "fire lily",
+      "fresh basil",
+      "fresh cilantro",
+      "golden poppy",
+      "green pepper",
+      "heath aster",
+      "meta:forage-sensed:night:2022-09",
+      "nightbloom blossom",
+      "orange pepper",
+      "pink poppy",
+      "purple poppy",
+      "red pepper",
+      "red poppy",
+      "star anise",
+      "white poppy",
+      "yellow pepper",
+      "yellow poppy"
+    ],
+    "uid": [
+      14201011
+    ]
+  }
+}

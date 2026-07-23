@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19304,
+    "title": [
+      "[The Goblin Oddity, The Gak]"
+    ],
+    "description": [
+      "Poor lighting offers very little in terms of visibility in the cramped room.  Clumps of wool litter the floor leading up to a rusted iron cage, which contains a two-headed albino gak.  A large sign hanging over the cage reads, \"Noos feedun dees gak.  Two heads fight if dees fed wrong!\""
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19301": "out",
+      "19390": "east"
+    },
+    "timeto": {
+      "19301": 0.2,
+      "19390": 0.2
+    }
+  }
+}

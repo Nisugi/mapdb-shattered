@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21884,
+    "title": [
+      "[Eastern Harbor, Pier Three]"
+    ],
+    "description": [
+      "Framed by tall pylons, a small building with wide open windows rests at the end of the pier.  Stretching across the peaked roof, an elegantly painted sign proclaims the name of the shop and is flanked by bright green, red, and blue banners."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21883": "north",
+      "21885": "go building"
+    },
+    "timeto": {
+      "21883": 0.2,
+      "21885": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3472,
+      2583,
+      3503,
+      2610
+    ],
+    "uid": [
+      3223017
+    ]
+  }
+}

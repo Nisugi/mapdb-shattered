@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 2973,
+    "title": [
+      "[Abbey Ossuary, Antechamber]"
+    ],
+    "description": [
+      "Thousands of crushed, dried rose petals carpet the floor, blackened with age, their fragrance long since departed.  Golden torch sconces adorn the plain fitted stone walls, but no torches sit within them.  It is dark, yet quiet, lending a sense of serenity."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "2972": "go panel",
+      "2974": "go staircase"
+    },
+    "timeto": {
+      "2972": 0.2,
+      "2974": 0.2
+    }
+  }
+}

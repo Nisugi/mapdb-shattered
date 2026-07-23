@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20980,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Blinding brightness from a large fire with a sunburst-shaped reflector behind it lights up the surrounding area.  The grass itself is limp and brown, becoming greener as it retreats from the flames.  A small bench is the focus of the reflected heat, and seems suitable to contemplate the power of Phoen.",
+      "The blast of heat from a large fire with a sunburst-shaped reflector behind it is nearly visible in rippling waves in the air.  The grass itself is limp and brown, becoming greener as it retreats from the flames.  A small bench is the focus of the reflected heat, and seems a suitable to contemplate the power of Phoen."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20978": "south",
+      "20981": "north"
+    },
+    "timeto": {
+      "20978": 0.2,
+      "20981": 0.2
+    },
+    "uid": [
+      14116015
+    ]
+  }
+}

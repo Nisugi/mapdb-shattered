@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18203,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "A soft almost imperceptible glow radiates from this portion of the garden making you feel at ease with all the world.  Just to the left of the path, you catch a glimpse of a small tiered fountain hidden behind the foliage."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "wayto": {
+      "18202": "northeast",
+      "18204": "southwest"
+    },
+    "timeto": {
+      "18202": 0.2,
+      "18204": 0.2
+    },
+    "uid": [
+      312010
+    ]
+  }
+}

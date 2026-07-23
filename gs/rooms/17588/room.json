@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 17588,
+    "title": [
+      "[Western Harbor, Seathrak Way]"
+    ],
+    "description": [
+      "Prismatic swirls spiral across the pale cobblestones, their source the glass-sided lanterns that are hung in even intervals amongst the cottages and shops that line the street.  Loud and distinct, the thunderous crash of the surf upon the nearby jetty floods the area and carries with it the acrid scent of the sea, while nearer at hand is the sound of women laughing.",
+      "Golden light bathes the pale cobblestones, their source the glass-sided lanterns that are hung in even intervals amongst the cottages and shops that line the street.  Loud and distinct, the thunderous sound of the tide crashing upon the nearby jetty fills the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "wayto": {
+      "17587": "southeast",
+      "17589": "northwest",
+      "17595": "southwest",
+      "17603": "northeast"
+    },
+    "timeto": {
+      "17587": 0.2,
+      "17589": 0.2,
+      "17595": 0.2,
+      "17603": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      1227,
+      903,
+      1267,
+      939
+    ]
+  }
+}

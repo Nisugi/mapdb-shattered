@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 18845,
+    "title": [
+      "[Back to Basics]"
+    ],
+    "description": [
+      "Plain wool tapestries hang over the small dusty windows of this cramped room.  Poorly painted walls and a plain wooden floor leave little doubt that this room was constructed with basic materials.  Dust-covered shelves house cans filled with everyday items, while several pieces of cut materials lay strewn about in an untidy manner.  A dim light filters through one of the dusty windows.",
+      "Plain wool tapestries hang over the small dusty windows of this cramped room.  Poorly painted walls and a plain wooden floor leave little doubt that this room was constructed with basic materials.  Dust-covered shelves house cans filled with everyday items, while several pieces of cut materials lay strewn about in an untidy manner.  The moonlight filters through one of the dusty windows offering barely enough light to see."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18843": "out"
+    },
+    "timeto": {
+      "18843": 0.2
+    }
+  }
+}

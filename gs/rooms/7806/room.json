@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7806,
+    "title": [
+      "[Cave, Litter Room]"
+    ],
+    "description": [
+      "The bones of animals, bits of bright colored cloth, a few scraps of odd metal and some broken pottery shards litter the floor of this room.  It could be a storeroom.  Or it could be a garbage pit."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7805": "southeast",
+      "7807": "northwest"
+    },
+    "timeto": {
+      "7805": 0.2,
+      "7807": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      286,
+      677,
+      296,
+      687
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14036
+    ]
+  }
+}

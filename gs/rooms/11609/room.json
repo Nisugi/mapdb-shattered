@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 11609,
+    "title": [
+      "[Maelstrom Bay, Rocky Cove]"
+    ],
+    "description": [
+      "Bits of flotsam and jetsam lie scattered along the flood tide mark...shattered staves of barrels, broken spars, lengths of sodden rope.  Waves crash against the jagged rocks, sending a huge froth into the air.  The noise of the sea, echoed back by the tall cliffs, is deafening.  A narrow pathway leads up to a rocky shelf in the cliff face."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11608": "up"
+    },
+    "timeto": {
+      "11608": 0.2
+    },
+    "tags": [
+      "creature:moor hound",
+      "creature:moor witch",
+      "handful of currants"
+    ],
+    "uid": [
+      420046
+    ]
+  }
+}

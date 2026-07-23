@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 14216,
+    "title": [
+      "[Noralgar Hollow, Water Reeds]"
+    ],
+    "description": [
+      "The path curves around the boggy edge of Moonlight Pool, its edge marked by tall water reeds.  Bull frogs and lesser amphibians sing a mixed chorus from the protection of the grasses.  Cottages built along the curved bank sit contemplating the mirror-like surface of the water, dotted intermittently with loons swimming at the far end."
+    ],
+    "paths": [
+      "Obvious paths: north, east, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13971": "northwest",
+      "14375": "north",
+      "14395": "east"
+    },
+    "timeto": {
+      "13971": 0.2,
+      "14375": 0.2,
+      "14395": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      193,
+      1340,
+      211,
+      1358
+    ],
+    "tags": [
+      "stick"
+    ],
+    "uid": [
+      702414
+    ]
+  }
+}

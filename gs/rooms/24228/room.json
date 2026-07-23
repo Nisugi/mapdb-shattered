@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24228,
+    "title": [
+      "[Kresh Warrens, Whistling Pit]"
+    ],
+    "description": [
+      "Already broad, the tunnel widens here, its fluted floor spiraling toward the circular maw of a pit in its southern quadrant.  A similarly rounded hole burrows up through the ceiling overhead.  Air whistles through the vertical passages, carrying with it the faint, astringent scent of vinegar."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24227": "northwest",
+      "24229": "northeast"
+    },
+    "timeto": {
+      "24227": 0.2,
+      "24229": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1293,
+      512,
+      1321,
+      541
+    ],
+    "uid": [
+      13041108
+    ]
+  }
+}

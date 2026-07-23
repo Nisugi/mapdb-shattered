@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 9184,
+    "title": [
+      "[Thurfel's Keep]"
+    ],
+    "description": [
+      "Shimmering silver glyphs painted on the floor and wall form three very distinct patterns.  Each of the sigils is extremely detailed, and, considering their placement, they seem oddly unworn.  Directly above these etchings, the ceiling looks quite discolored."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "Thurfel's Island",
+    "wayto": {
+      "9182": "east",
+      "9185": "southwest"
+    },
+    "timeto": {
+      "9182": 0.2,
+      "9185": 0.2
+    },
+    "image": "imt-underground-1264234799.png",
+    "image_coords": [
+      739,
+      821,
+      749,
+      831
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      7531034
+    ]
+  }
+}

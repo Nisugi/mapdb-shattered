@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7348,
+    "title": [
+      "[Shadow Valley, Dark Pasture]"
+    ],
+    "description": [
+      "The trail dies out here, swallowed by the desolation surrounding it.  Parched and cracked, the ground crumbles beneath your feet as you walk through."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7340": "northeast",
+      "7343": "northwest",
+      "7349": "southeast"
+    },
+    "timeto": {
+      "7340": 0.2,
+      "7343": 0.2,
+      "7349": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1148,
+      864,
+      1156,
+      872
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "creature:shadow mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2161022
+    ]
+  }
+}

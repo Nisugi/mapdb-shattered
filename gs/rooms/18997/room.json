@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18997,
+    "title": [
+      "[Cavernhold, Stream Passage]"
+    ],
+    "description": [
+      "A small, shallow stream runs down the center of this short passage."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18991": "northwest",
+      "19045": "south"
+    },
+    "timeto": {
+      "18991": 0.2,
+      "19045": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      405,
+      859,
+      418,
+      870
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12955,
+    "title": [
+      "[Base of Tower Hill]"
+    ],
+    "description": [
+      "The grassy hillside rises steeply to the east, dotted with moss-covered stones and hillocks.  A narrow track follows the curve of the hill in an upward spiral to the southeast.  Another path, little more than a deeper shadow in the grass, winds northeast toward a dark cut in the hillside."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "wayto": {
+      "12956": "southeast"
+    },
+    "timeto": {
+      "12956": 0.2
+    }
+  }
+}

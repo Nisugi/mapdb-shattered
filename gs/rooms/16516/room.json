@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16516,
+    "title": [
+      "[Cloakhe's Magic Shoppe]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  Some stained driftwood shelves and a rusted metal display rack sit in opposite corners while a worn rug rests on an unfinished wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "wayto": {
+      "16391": "south"
+    },
+    "timeto": {
+      "16391": 0.2
+    }
+  }
+}

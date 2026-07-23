@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19061,
+    "title": [
+      "[Cavernhold, Lichen Farm]"
+    ],
+    "description": [
+      "This part of the cavern is damp, bright and warm.  The dampness is caused by a myriad of rivulets of water that flow down the sides of the room.  The light and warmth are provided by five stones, firmly embedded in the rock wall, that emit a warm glow.  Under this light is growing a large patch of lichen and moss."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18993": "southeast",
+      "19055": "northeast",
+      "19056": "north",
+      "19062": "east"
+    },
+    "timeto": {
+      "18993": 0.2,
+      "19055": 0.2,
+      "19056": 0.2,
+      "19062": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      304,
+      691,
+      315,
+      702
+    ]
+  }
+}

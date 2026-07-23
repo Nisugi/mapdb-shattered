@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 1340,
+    "title": [
+      "[Tor Aganrahk, Ravine]"
+    ],
+    "description": [
+      "Rising as steeply as caravan traffic will allow, the trail climbs within the shadow of the ravine's western wall.  The blunt peak of Tor Soranrahk is easily visible to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Central Caravansary",
+    "wayto": {
+      "1339": "northeast",
+      "1341": "south"
+    },
+    "timeto": {
+      "1339": 0.2,
+      "1341": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      124,
+      1054,
+      134,
+      1064
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4748311
+    ]
+  }
+}

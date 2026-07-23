@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 8614,
+    "title": [
+      "[Helden Hall, Outside the Gate]"
+    ],
+    "description": [
+      "Rough-hewn stone walls tower above a wrought-iron gate, the only entrance.  As you peer through the gate, you see an immense structure at the end of a vast bailey."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "280": "go path"
+    },
+    "timeto": {
+      "280": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      510,
+      86,
+      546,
+      122
+    ],
+    "tags": [
+      "some wingstem root",
+      "warrior guild sheet metal"
+    ],
+    "uid": [
+      212001
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19162,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "The trees thin out here, leaving a large expanse of water between the shore and the next spot of solid land.  In between, lumps of dead, leafy refuse spot the water, shifting occasionally in the visible current.  At the edge of the shore, a large black stone rests beneath a black gum tree, the duo surrounded in a wide radius by nothing but the corpses of insects and small animals in various stages of decay."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19161": "southeast",
+      "19163": "northwest"
+    },
+    "timeto": {
+      "19161": 0.2,
+      "19163": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      415,
+      671,
+      451,
+      707
+    ]
+  }
+}

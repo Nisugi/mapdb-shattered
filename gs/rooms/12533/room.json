@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 12533,
+    "title": [
+      "[Swimming Hole, Water's Edge]"
+    ],
+    "description": [
+      "A massive pool spreads out before you.  Flowing down several tall rocks, a quiet waterfall pours fresh water into the pool.  A massive slab of granite lies partially submerged, providing a gentle slope into the water."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "12532": "south",
+      "14729": "go water"
+    },
+    "timeto": {
+      "12532": 0.2,
+      "14729": 0.2
+    },
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      3011002
+    ]
+  }
+}

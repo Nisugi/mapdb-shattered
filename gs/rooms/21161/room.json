@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21161,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "The parapets continue their rising and falling, like that of the ocean.  Collected into circular patterns are spools of rope with spiked balls attached at the end.  A single large iron vat filled with oil rests atop two angled pivoting points, allowing for its contents to be dumped on those below."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21160": "north",
+      "21162": "south"
+    },
+    "timeto": {
+      "21160": 0.2,
+      "21162": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      504,
+      669,
+      520,
+      683
+    ]
+  }
+}

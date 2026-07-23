@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 23276,
+    "title": [
+      "[Sorcerer's Isle, Rocky Shore]"
+    ],
+    "description": [
+      "Sloping from clifftop to shore, the dirt path becomes slightly more treacherous with the addition of thousands of rocks and smaller stones.  River water washes the smoothed ovals, sending up a constant susurrus that gently soothes.  The occasional swarm of miniscule gnats buzzes nearby with an annoying whine.",
+      "Sloping from clifftop to shore, the dirt path becomes slightly more treacherous with the addition of thousands of rocks and smaller stones.  River water washes the smoothed ovals, casting a temporarily glistening sheen over each with every tiny wave.  Slender shadowy fish dart close, hovering near the sandy bottom, while searching for a winged snack."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "23275": "south",
+      "23280": "northeast"
+    },
+    "timeto": {
+      "23275": 0.2,
+      "23280": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      957,
+      284,
+      988,
+      314
+    ],
+    "tags": [
+      "aloeas stem",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "orchil lichen",
+      "some aloeas stem",
+      "some orchil lichen",
+      "stalk of cattail",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wood violet"
+    ],
+    "uid": [
+      14202011
+    ]
+  }
+}

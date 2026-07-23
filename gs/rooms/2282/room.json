@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 2282,
+    "title": [
+      "[Abandoned Mine]"
+    ],
+    "description": [
+      "The passage here is narrow, and care must be taken to avoid the sharp outcroppings jutting from the abrasive walls.  Despite the cramped space, the cargo railway continues on in both directions unimpeded.  To the east, a faintly flickering light can be seen further along the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "the Abandoned Mine",
+    "wayto": {
+      "2275": "southwest",
+      "2280": "east"
+    },
+    "timeto": {
+      "2275": 0.2,
+      "2280": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      693,
+      1027,
+      703,
+      1037
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3005022
+    ]
+  }
+}

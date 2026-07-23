@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 20723,
+    "title": [
+      "[Basalt Cliff, Base]"
+    ],
+    "description": [
+      "Towering above, a wide cliff face of exposed grey basalt columns stretches upwards to the blue sky, the top of which is barely visible.  While completely vertical, ample hand and footholds can be found for even the most novice of climbers.  Hexagonal blocks of basalt lay on the ground at the base, having fallen from the face over time.",
+      "Towering above, a wide cliff face of exposed grey basalt columns stretches upwards to the starry sky, the top of which is barely visible.  While completely vertical, ample hand and footholds can be found for even the most novice of climbers.  Hexagonal blocks of basalt lay on the ground at the base, having fallen from the face over time."
+    ],
+    "paths": [
+      "Obvious paths: south, up"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "20247": "south",
+      "20845": "up"
+    },
+    "timeto": {
+      "20247": 0.2,
+      "20845": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      101,
+      378,
+      127,
+      400
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023102
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 6467,
+    "title": [
+      "[Lysierian Hills, Lake Shore]"
+    ],
+    "description": [
+      "The long lake that spreads out before you looks peaceful and pleasant.  The water at the base of the waterfall churns and bubbles, but the disturbances caused by the falling water are localized and do not spread far, indicating that the lake is very deep indeed."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6464": "northwest",
+      "6468": "south"
+    },
+    "timeto": {
+      "6464": 0.2,
+      "6468": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      307,
+      720,
+      317,
+      730
+    ],
+    "tags": [
+      "blue whortleberry",
+      "bolmara lichen",
+      "broken twig",
+      "creature:puma",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "sticks",
+      "wild gooseberry",
+      "yew twig"
+    ],
+    "uid": [
+      92098
+    ]
+  }
+}

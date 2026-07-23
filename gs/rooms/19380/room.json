@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19380,
+    "title": [
+      "[Hang'em High, Oak Tree]"
+    ],
+    "description": [
+      "Most of the trees in this clearing are dead, save for a swamp white oak tree.  Their spindly figures rise up from the thick mist like specters from the past."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19378": "south"
+    },
+    "timeto": {
+      "19378": 0.2
+    }
+  }
+}

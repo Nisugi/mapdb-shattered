@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 3127,
+    "title": [
+      "[Abandoned Farm, Field]"
+    ],
+    "description": [
+      "A rusted iron plow rises out of the deep snow, its days of usefulness long since gone.  The chill breeze carries with it the mournful sound of those who no longer till this frozen wasteland."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3126": "west",
+      "3128": "north",
+      "3134": "south",
+      "3135": "east"
+    },
+    "timeto": {
+      "3126": 0.2,
+      "3128": 0.2,
+      "3134": 0.2,
+      "3135": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      946,
+      759,
+      956,
+      769
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124119
+    ]
+  }
+}

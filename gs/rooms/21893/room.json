@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21893,
+    "title": [
+      "[Cobbling Warehouse, Corridor]"
+    ],
+    "description": [
+      "Surrounded on both sides by wide windows, the corridor stretches from the foyer to the northeast and is illuminated by frosted globes."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21880": "southwest",
+      "21896": "northeast"
+    },
+    "timeto": {
+      "21880": 0.2,
+      "21896": 0.2
+    },
+    "uid": [
+      4058002
+    ]
+  }
+}

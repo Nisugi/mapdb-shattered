@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18271,
+    "title": [
+      "[Saewehna Jungle, Waterfall]"
+    ],
+    "description": [
+      "Fed by the river winding in from the northwest, the multi-level waterfall shimmers with muted shafts of moonlight that enhances its natural beauty.  The dark water spills forth in a cascade over this plateau to pool up on the next, then empties into a shadowy lagoon below with splashes of water that rise up in misty plumes.  Deep shadows accentuate the darkness of the jungle on the western shore, while the other is open to the night sky as the terrain surrenders to the coastal cliffs."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18270": "go path",
+      "18272": "northwest"
+    },
+    "timeto": {
+      "18270": 0.2,
+      "18272": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      913,
+      172,
+      937,
+      196
+    ]
+  }
+}

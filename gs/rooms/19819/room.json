@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19819,
+    "title": [
+      "[Meeting Dome]"
+    ],
+    "description": [
+      "Tall pillars of stout polished pine rise skyward to support a web of steel.  The steel, in turn, supports a dome composed of large panes of stained glass, each of which bears the insignia of the Empath Guild.  Rows of emerald green benches stand on thick silver carpet to surround a tall round dais in this spacious circular room.  Along the perimeter herb bushes in bright brass pots lend a tangy scent to the air.   Above the herbs wall-mounted torches await blaze to illuminate the room."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "19818": "east",
+      "19822": "north"
+    },
+    "timeto": {
+      "19818": 0.2,
+      "19822": 0.2
+    }
+  }
+}

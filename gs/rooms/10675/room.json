@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 10675,
+    "title": [
+      "[Glaise Cnoc, Storage Shed]"
+    ],
+    "description": [
+      "Shovels, hoes and rakes hang neatly from pegs on the wall of this old shed.  A small handcart filled with rocks looks as if it has seen recent use.  Broken pieces of an old statue lie in a heap in one corner."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Glaise Gnoc Cemetary",
+    "wayto": {
+      "5851": "out"
+    },
+    "timeto": {
+      "5851": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      508,
+      358,
+      519,
+      368
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14008072
+    ]
+  }
+}

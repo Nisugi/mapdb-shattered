@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17098,
+    "title": [
+      "[Cavernhold, Corridor]"
+    ],
+    "description": [
+      "This corridor is very narrow and short.  Obviously, ease of passage between rooms does not seem to be its primary purpose."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17097": "north",
+      "17099": "south"
+    },
+    "timeto": {
+      "17097": 0.2,
+      "17099": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      580,
+      966,
+      591,
+      978
+    ]
+  }
+}

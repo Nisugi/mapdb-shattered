@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 13328,
+    "title": [
+      "[Highpark Lane, Gardens]"
+    ],
+    "description": [
+      "Highpark Lane approaches a heavily wooded area to the east, where the dark trunks of ancient trees punctuate the woodland landscape beneath a canopy of green.  The carefully tended lawn is dotted with several teak benches, and statuary stands in reverent attitudes here and there.",
+      "Highpark Lane approaches a heavily wooded area to the east, where the dark trunks of ancient trees punctuate the woodland landscape beneath a shadowy canopy of green.  The carefully tended lawn is dotted with the shadows of several teak benches, and moonlit statuary stands in reverent attitudes here and there."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13327": "west",
+      "13330": "east"
+    },
+    "timeto": {
+      "13327": 0.2,
+      "13330": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1346,
+      356,
+      1364,
+      373
+    ],
+    "tags": [
+      "blaestonberry blossom",
+      "fig",
+      "iris blossom",
+      "luckbloom blossom",
+      "pink begonia",
+      "pink hydrangea",
+      "small daisy",
+      "small turnip",
+      "some cactacae spine",
+      "some sovyn clove",
+      "sprig of clematis",
+      "stargazer lily",
+      "white hydrangea"
+    ],
+    "uid": [
+      710107
+    ]
+  }
+}

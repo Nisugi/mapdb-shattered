@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 8790,
+    "title": [
+      "[Tiger Court, Calico Lane]"
+    ],
+    "description": [
+      "Filtered light streams through the oaks and elms that shade the lane, throwing flickering patterns on the cobblestones.  Songbirds flitter and roost among the branches, avoiding the felines that roam the hedges below.",
+      "Filtered moonlight streams through the oaks and elms that shade the lane, throwing flickering patterns on the cobblestones.  A few night birds flitter and roost among the branches, avoiding the prowling felines that roam the hedges below."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8775": "southeast",
+      "8789": "north"
+    },
+    "timeto": {
+      "8775": 0.2,
+      "8789": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      92,
+      1137,
+      110,
+      1155
+    ],
+    "uid": [
+      700265
+    ]
+  }
+}

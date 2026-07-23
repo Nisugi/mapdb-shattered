@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 19912,
+    "title": [
+      "[Sea of Fire, Desert]"
+    ],
+    "description": [
+      "Surrounding you is the apotheosis of all deserts, a wildly shifting sea of sands that swirl in pools of silver and shadow beneath the starlit sky.  Cold moonlight stretches its icy talons down from a sky as black as a bed of jeweler's velvet.  Frigid winds scream by in stinging waves, blowing veils of pallid grit before them.",
+      "Surrounding you is the apotheosis of all deserts, a wildly shifting sea of sands that swirl in pools of tawny and ruddy hue.  Sunlight pounds down from an open sky that is as blue as a jewel, reflecting in rippling waves off of the superheated grit.  Winds sweep down in stinging waves, blowing golden veils before them."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19902": "east",
+      "19913": "south",
+      "19917": "northeast",
+      "19978": "northwest",
+      "19982": "southwest"
+    },
+    "timeto": {
+      "19902": 1,
+      "19913": 1,
+      "19917": 0.2,
+      "19978": 0.2,
+      "19982": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      655,
+      442,
+      677,
+      466
+    ]
+  }
+}

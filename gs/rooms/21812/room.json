@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21812,
+    "title": [
+      "[Czeroth Labyrinth, Tunnel]"
+    ],
+    "description": [
+      "As the tunnel snakes its way through solid granite, angled marks cover the walls where any sought after material was shorn from the bedrock.  No sign of life inhabits the surrounding subterranean blackness.  Chunks of rock lay strewn haphazardly in the walking path."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21810": "southwest",
+      "21815": "southeast"
+    },
+    "timeto": {
+      "21810": 0.2,
+      "21815": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      211,
+      174,
+      232,
+      197
+    ],
+    "uid": [
+      13007204
+    ]
+  }
+}

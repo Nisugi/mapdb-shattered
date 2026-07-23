@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 3807,
+    "title": [
+      "[Land Tower East, Office]"
+    ],
+    "description": [
+      "The ground floor of this guard tower appears to be some kind of office.  A single guard sits behind one of the desks reviewing some paperwork.  A small wood stove in the corner provides heat to the room."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "223": "out",
+      "6932": "go steps"
+    },
+    "timeto": {
+      "223": 0.2,
+      "6932": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      317,
+      84,
+      353,
+      120
+    ],
+    "tags": [
+      "locksmith pool",
+      "meta:boxpool:npc:scruffy human worker",
+      "meta:boxpool:table:sturdy wooden table",
+      "meta:trashcan:large wastebasket",
+      "node"
+    ],
+    "uid": [
+      3040
+    ]
+  }
+}

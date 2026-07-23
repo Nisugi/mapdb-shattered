@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 643,
+    "title": [
+      "[Company Lockers]"
+    ],
+    "description": [
+      "You are standing in a tiny room whose facing wall is an array of small, locked doors.  One of the lockers has been removed for you and is sitting in a small counter."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "13059": "go opening"
+    },
+    "timeto": {
+      "13059": 0.2
+    },
+    "uid": [
+      3003105
+    ]
+  }
+}

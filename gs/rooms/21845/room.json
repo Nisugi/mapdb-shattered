@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21845,
+    "title": [
+      "[Eastern Harbor, Crane Lane]"
+    ],
+    "description": [
+      "Sunlight slants across the cobblestone street and illuminates the windows of the edifice that has an elegant painted sign dangling over its entry.  Lost in the shadows of the large building, a small alley stretches to the south and offers a glimpse of the street below.  Entwined with sunset-hued plumerias and lined with benches, a white picket fence creates a protective barrier that prevents pedestrians from falling down the sheer cliff on the other side."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21843": "west",
+      "21846": "go alley",
+      "21849": "go edifice",
+      "21850": "southwest"
+    },
+    "timeto": {
+      "21843": 0.2,
+      "21846": 0.2,
+      "21849": 0.2,
+      "21850": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      4032,
+      1466,
+      4066,
+      1488
+    ],
+    "uid": [
+      3223004
+    ]
+  }
+}

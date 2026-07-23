@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 4001,
+    "title": [
+      "[Griffin's Keen, Onyx Point]"
+    ],
+    "description": [
+      "The path disappears into a long gash that pierces the cracked and broken ice wall.  This near the peak, the wind rips at your clothes with a force that threatens to part you from the mountain, but cracks and crags in the grey ice face provide handholds for anyone who can manage to grab on."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "wayto": {
+      "4000": "go gash",
+      "4002": "down"
+    },
+    "timeto": {
+      "4000": 0.2,
+      "4002": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      770,
+      170,
+      780,
+      180
+    ]
+  }
+}

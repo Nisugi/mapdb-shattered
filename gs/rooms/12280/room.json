@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 12280,
+    "title": [
+      "[Melorna's Boutique]"
+    ],
+    "description": [
+      "Golden sunlight spills across the polished white birch planks as it trickles through the open wide oak window.  Shelves and baskets teeming with wares are scattered in playful clusters about the room, while an open carved oak wardrobe occupies one corner and is filled with hanging garments.",
+      "Silvery moonlight spills across the polished white birch planks as it trickles through the open wide oak window.  Shelves and baskets teeming with wares are scattered in playful clusters about the room, while an open carved oak wardrobe occupies one corner and is filled with hanging garments."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "wayto": {
+      "16346": "southeast",
+      "16469": "east"
+    },
+    "timeto": {
+      "16346": 0.2,
+      "16469": 0.2
+    }
+  }
+}

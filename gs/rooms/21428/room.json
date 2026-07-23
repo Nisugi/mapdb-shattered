@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 21428,
+    "title": [
+      "[Den of Rot, Portal Ring]"
+    ],
+    "description": [
+      "The southeastern curve of the plaza looks out onto the eastern rock face of a torchlit stone grotto far below.  Carved into the face are countless contorted bodies, sculpted as if caught in paroxysms of pleasure.  The features of its base are concealed by the curve of the surrounding rock formations.  Out on the waters near the grotto, the silhouette of a dock is barely visible in the darkness."
+    ],
+    "paths": [
+      "Obvious exits: north, west, northwest"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21421": "northwest",
+      "21425": "west",
+      "21429": "north"
+    },
+    "timeto": {
+      "21421": 0.2,
+      "21425": 0.2,
+      "21429": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      364,
+      294,
+      410,
+      342
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132206
+    ]
+  }
+}

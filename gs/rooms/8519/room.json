@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 8519,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The roar of an unseen beast of some size rings in your ears followed by the squeal of a smaller animal.  Hunter and hunted.  Each has a place."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8518": "southwest",
+      "8520": "northeast"
+    },
+    "timeto": {
+      "8518": 0.2,
+      "8520": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      821,
+      785,
+      831,
+      795
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16016
+    ]
+  }
+}

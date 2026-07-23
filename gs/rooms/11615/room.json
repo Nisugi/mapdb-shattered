@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 11615,
+    "title": [
+      "[Miasmal Forest, Slough]"
+    ],
+    "description": [
+      "Leaves and small branches from the surrounding trees float on the surface of a dark, brackish pool.  Condensed moisture from the trees drips sporadically into the pool with a sound that is strangely melodic.  The boggy ground around the umbrageous pool is devoid of footprints.  The soft moonlight barely filters through the fog and casts no reflection on the surface of the pool.",
+      "Leaves and small branches from the surrounding trees float on the surface of a dark, brackish pool.  Condensed moisture from the trees drips sporadically into the pool with a sound that is strangely melodic.  The boggy ground around the umbrageous pool is devoid of footprints.  The pale sunlight barely filters through the fog and does not refract off the surface of the pool."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11614": "north"
+    },
+    "timeto": {
+      "11614": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      576,
+      681,
+      586,
+      691
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some mistweed",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003014
+    ]
+  }
+}

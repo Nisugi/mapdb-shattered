@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20149,
+    "title": [
+      "[Cloud Forest, Mudslide]"
+    ],
+    "description": [
+      "Constant rain and moisture have worn away the floor, allowing mud to flow freely through the area and down the slope to the west.  The thick, sticky covering makes it difficult to walk and gives off a foul scent.  Misshapen roots mingle and intertwine above ground, creating a series of archways and short tunnels to walk through.  Several clusters of tiny bell-capped mushrooms dot the terrain, and large black flies swarm about."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20137": "northeast",
+      "20150": "west"
+    },
+    "timeto": {
+      "20137": 0.2,
+      "20150": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1002,
+      1601,
+      1020,
+      1618
+    ]
+  }
+}

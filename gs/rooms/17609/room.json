@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 17609,
+    "title": [
+      "[Silken Mist, Deck]"
+    ],
+    "description": [
+      "A small but detailed sculpture of a leaping dolphin has been carved from ice, an expansive ocean of ice covering most of the table below it.  Various holes have been carved into the icy ocean and hold delicate glasses of sparkling champagne.  Fine crystal stemware hangs from silver hooks nearby to refill the elaborate display."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "17608": "go archway",
+      "17622": "north",
+      "17624": "south"
+    },
+    "timeto": {
+      "17608": 0.2,
+      "17622": 0.2,
+      "17624": 0.2
+    }
+  }
+}

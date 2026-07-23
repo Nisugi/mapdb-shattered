@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21163,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "A narrow roof jutting out from the stone wall offers little shelter along the precarious walkway.  Several pieces of the plank covering have fallen to the ground, the splintered remains kicked to one side.  Hung from small iron hooks is a collection of polished weapons, still ready for battle."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21162": "east",
+      "21164": "west"
+    },
+    "timeto": {
+      "21162": 0.2,
+      "21164": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      482,
+      703,
+      495,
+      716
+    ]
+  }
+}

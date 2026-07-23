@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10151,
+    "title": [
+      "[Fethayl Bog, Dead End]"
+    ],
+    "description": [
+      "A vast copse of tree trunks creates an impassible barrier, preempting any chance of northern progress.  The swamp bubbles at recurrent intervals, releasing putrid green gases that swirl just above the muddy ground.  Misshapen land and footprints surround a stagnant pool, the tracks look to be fresh but have no visible source."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "Fethayl Bog",
+    "wayto": {
+      "10150": "southwest"
+    },
+    "timeto": {
+      "10150": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1336,
+      542,
+      1346,
+      552
+    ],
+    "tags": [
+      "bolmara lichen",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "some bolmara lichen",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      13038025
+    ]
+  }
+}

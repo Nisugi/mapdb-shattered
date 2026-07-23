@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 6472,
+    "title": [
+      "[Abandoned Trail]"
+    ],
+    "description": [
+      "Taller grasses and small trees are all that mark a strip of high ground that runs southeast through the cattails and reeds.  Peering over the tops of the marsh plants in that direction is the squat shape of a stone building with a gabled roof."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "6471": "go cattails",
+      "6473": "southeast"
+    },
+    "timeto": {
+      "6471": 0.2,
+      "6473": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      45,
+      668,
+      55,
+      678
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "murdroot",
+      "soft white mushroom",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      18057004
+    ]
+  }
+}

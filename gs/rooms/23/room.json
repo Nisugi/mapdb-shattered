@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23,
+    "title": [
+      "[Ta'Illistim, Glamesine Var]"
+    ],
+    "description": [
+      "The ornate facade of a guild hall stands back from the var, clad in blue-grey granite and carved in heavy relief.  A wide variety of gargoyles grin from their perches atop window embrasures, doorframes, and rainspouts.  A few gargoyles dance gleefully across the blue tiled rooftop as the moonlight bathes their forms in silvery light.",
+      "The ornate facade of a guild hall stands back from the var, clad in blue-grey granite and carved in heavy relief.  A wide variety of gargoyles grin from their perches atop window embrasures, doorframes, and rainspouts.  A few gargoyles dance gleefully across the blue tiled rooftop."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "22": "north",
+      "24": "southeast"
+    },
+    "timeto": {
+      "22": 0.2,
+      "24": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      947,
+      723,
+      969,
+      746
+    ],
+    "tags": [
+      "bardguild"
+    ],
+    "uid": [
+      13100047
+    ]
+  }
+}

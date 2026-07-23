@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 21370,
+    "title": [
+      "[Dark Cavern]"
+    ],
+    "description": [
+      "A single row of stalactites line the ceiling, each large formation dripping water upon the corresponding arrangement of stalagmites at random intervals.  Curiously, the tips of each rocky growth are curved slightly, giving the pale objects the look of a fang rather than something of cavernous origins.  A faint scent of decay permeates the area, the smell wafting through the damp air."
+    ],
+    "paths": [
+      "Obvious exits: east, south, northwest"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "21369": "south",
+      "21371": "northwest",
+      "21375": "east"
+    },
+    "timeto": {
+      "21369": 0.2,
+      "21371": 0.2,
+      "21375": 0.2
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24499,
+    "title": [
+      "[Thunder Plateau]"
+    ],
+    "description": [
+      "Overhead, a thick metal cable can occasionally be seen through the thick puffy clouds, and a massive wall of boulders to the west blocks further travel in that direction.  Heaps of griffin droppings and unending puddles of mud make for challenging foot travel, though frequent stones and rocks provide a slightly elevated pathway for avoiding mishaps despite its equally troublesome attributes.  Rotten logs are both imbedded between rocks and boulders as well as strewn across the ground."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24500": "south",
+      "24458": "north"
+    },
+    "timeto": {
+      "24500": 0.2,
+      "24458": 0.2
+    },
+    "uid": [
+      13150320
+    ]
+  }
+}

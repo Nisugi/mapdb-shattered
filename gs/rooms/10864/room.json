@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 10864,
+    "title": [
+      "[Empath Guild, Entrance]"
+    ],
+    "description": [
+      "Two stately magnolias stand as sentinels before a black wrought iron gate.  What the gate is attached to has been entirely obscured by the dark green privet hedges that crowd the gate on both sides.  Torches mounted in wrought iron sconces blaze brilliantly, illuminating the entrance and surrounding area.  A large banner suspended between the magnolias sways gently in the warm breeze, and a lush layer of bluegrass carpets the area except for the well-worn path leading to and from the gate.",
+      "Two stately magnolias stand as sentinels before a black wrought iron gate.  What the gate is attached to has been entirely obscured by the dark green privet hedges that crowd the gate on both sides.  Torches mounted in wrought iron sconces protrude through the hedge, awaiting the onset of night.  A large banner suspended between the magnolias sways gently in the warm breeze, and a lush layer of bluegrass carpets the area except for the well-worn path leading to and from the gate."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10863": "south",
+      "17723": "go gate"
+    },
+    "timeto": {
+      "10863": 0.2,
+      "17723": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2289,
+      708,
+      2326,
+      745
+    ],
+    "tags": [
+      "daggerstalk mushroom",
+      "empathguild",
+      "flaming violet",
+      "fragrant white lily",
+      "handful of huckleberries",
+      "luckbloom blossom",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rose-marrow root",
+      "small daisy",
+      "small rose",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some mistweed",
+      "some murkweed",
+      "some sovyn clove",
+      "some wiregrass",
+      "sprig of alyssum",
+      "sprig of Imaera's Lace",
+      "wild strawberry",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      653001
+    ]
+  }
+}

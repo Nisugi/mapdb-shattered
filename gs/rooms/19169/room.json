@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19169,
+    "title": [
+      "[Feywrot Mire, Trail of Runes]"
+    ],
+    "description": [
+      "The scent of peat and decaying leaves drift upwards from nearby swamp waters, wafting on currents of humid air.  Toward the outer areas, a stand of moss-bearded trees keep silent watch on their surroundings.  Knees protrude around them like knobby, gnarled daggers piercing the glassy surface of the waters."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19159": "east",
+      "19170": "go tent",
+      "19171": "west"
+    },
+    "timeto": {
+      "19159": 0.2,
+      "19170": 0.2,
+      "19171": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      556,
+      670,
+      592,
+      706
+    ]
+  }
+}

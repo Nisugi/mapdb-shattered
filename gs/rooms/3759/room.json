@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 3759,
+    "title": [
+      "[Melgorehn's Valley, Riverbank]"
+    ],
+    "description": [
+      "From here, you can see under the bridge that crosses the river.  Phosphorescent lichen covers the underside, and large spiderwebs hang from the corners.  You think you might see large, shiny eyes in one of the shadows, but when you look again they have disappeared.  Shaken, you continue through the grass.",
+      "From here, you can see under the bridge that crosses the river.  Moss covers the underside, and large spiderwebs hang from the corners.  You think you might see large, shiny eyes in one of the shadows, but when you look again they have disappeared.  Shaken, you continue through the grass."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "3758": "east",
+      "7927": "southwest",
+      "7930": "south"
+    },
+    "timeto": {
+      "3758": 0.2,
+      "7927": 0.2,
+      "7930": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      925,
+      199,
+      935,
+      209
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "creature:lesser burrow orc",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "murdroot",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some calamia fruit",
+      "some talneo root",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2148003
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 6549,
+    "title": [
+      "[Shores of Lough Ne'halin]"
+    ],
+    "description": [
+      "The path meanders closer to the lake, rocks covered in moss and moisture, making for treacherous footing.  Water laps gently against the stones, the sound a quiet refrain.  To the south, a copse of trees stands in silent vigil, a guardian to this shore."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6547": "southwest",
+      "6548": "south",
+      "6550": "west"
+    },
+    "timeto": {
+      "6547": 0.2,
+      "6548": 0.2,
+      "6550": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      960,
+      914,
+      970,
+      924
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4286058
+    ]
+  }
+}

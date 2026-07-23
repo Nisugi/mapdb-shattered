@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17577,
+    "title": [
+      "[Mist Harbor, Southern Walk]"
+    ],
+    "description": [
+      "Dark foliage, their broad leaves glistening with collected humidity, rises on either side of the wide dirt path that winds its way through jungle.  In the distance, the sound of macaws and wild animals can be heard echoing through the canopy, their harsh calls punctuated by the annoying buzz of mosquitoes and black flies."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "17518": "north",
+      "17578": "southwest"
+    },
+    "timeto": {
+      "17518": 0.2,
+      "17578": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2772,
+      2442,
+      2809,
+      2476
+    ]
+  }
+}

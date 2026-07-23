@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 4657,
+    "title": [
+      "[Cysaegir, Gorge Base]"
+    ],
+    "description": [
+      "Water crashes down from overhead and breaks over several crags jutting out from the face of the mountainside.  A cave mouth creates a dark roundish shadow peeking out from behind the curtain of cascading water, near an overgrown path leading back up the side of the steep gorge.  Heading east from the crystaline pool collecting at the base of the cliff, a cobblestone walk glimmers in the moonlight as it leads to the town common.",
+      "Water crashes down from overhead and breaks over several crags jutting out from the face of the mountainside.  A cave mouth partially peeks out from behind the curtain of cascading water, near an overgrown path leading back up the side of the steep gorge.  Heading east from the crystaline pool collecting at the base of the cliff is a neatly manicured cobblestone walk leading to the town common."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the village of Cysaegir",
+    "wayto": {
+      "4654": "east",
+      "4659": "go path",
+      "4660": "go mouth"
+    },
+    "timeto": {
+      "4654": 0.2,
+      "4659": 0.2,
+      "4660": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      145,
+      653,
+      169,
+      676
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "ironfern root",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      14050030
+    ]
+  }
+}

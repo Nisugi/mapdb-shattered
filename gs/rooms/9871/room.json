@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 9871,
+    "title": [
+      "[Masked Hills, Saddle Ridge]"
+    ],
+    "description": [
+      "A bold outcropping of rock stands up against the ceaseless buffeting, providing a small windbreak.  The air is dry, and you can feel it pulling moisture from your body as it races by.  To the northeast the trail ascends, approaching a ragged peak."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "9870": "south",
+      "9872": "northeast"
+    },
+    "timeto": {
+      "9870": 0.2,
+      "9872": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      800,
+      709,
+      810,
+      719
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13301190
+    ]
+  }
+}

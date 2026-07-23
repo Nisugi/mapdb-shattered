@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 6952,
+    "title": [
+      "[Forest Path]"
+    ],
+    "description": [
+      "The forest canopy is particularly thick here, making the forest floor dark and damp below.  Spongy green moss coats the northern sides of the tree trunks, and a number of ferns and other plants still grow here, despite the dense shade.  What little you can make of the trail extends east and west from here."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6953": "west",
+      "6956": "east"
+    },
+    "timeto": {
+      "6953": 0.2,
+      "6956": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      211,
+      179,
+      221,
+      189
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      43002
+    ]
+  }
+}

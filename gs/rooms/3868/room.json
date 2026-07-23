@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3868,
+    "title": [
+      "[Cobblestone Path]"
+    ],
+    "description": [
+      "Brightly painted cobblestones in red, blue, gold, and green transition into a sandy path to the north.  Jutting out into the pathway here and there, razor grass lines the path interspersed with stems of torch ginger, their blooms a brilliant red.  Obviously well traveled, the sandy part of the path is well packed into an almost rock-like surface.",
+      "Mullein torches have been set out to light the way and illuminate the brightly painted cobblestones.  Jutting out into the pathway here and there, razor grass lines the path interspersed with stems of torch ginger, their blooms a brilliant red.  Obviously well traveled, the sandy part of the path to the north is well packed into an almost rock-like surface."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "wayto": {
+      "3655": "go arch",
+      "3869": "north"
+    },
+    "timeto": {
+      "3655": 0.2,
+      "3869": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1160,
+      630,
+      1170,
+      640
+    ],
+    "tags": [
+      "murdroot",
+      "some acantha leaf"
+    ]
+  }
+}

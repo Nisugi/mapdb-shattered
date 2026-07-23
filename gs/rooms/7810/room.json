@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7810,
+    "title": [
+      "[Cave, Markings Room]"
+    ],
+    "description": [
+      "A pot of putrid dye and a few sticks with colored ends collect dust on the floor of this room.  Crude markings, the same color as the dye on the sticks, mark one wall and part of the ceiling of the chamber."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7809": "north",
+      "7811": "go opening"
+    },
+    "timeto": {
+      "7809": 0.2,
+      "7811": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      168,
+      679,
+      178,
+      689
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14040
+    ]
+  }
+}

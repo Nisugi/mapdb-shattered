@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20763,
+    "title": [
+      "[Windfellow's Retreat, Courtyard]"
+    ],
+    "description": [
+      "The courtyard stretches from east to west through this area with a number of stalls set up to house visiting merchants.  The construction is a bit shabby though attention seems to have been paid to the decorations, as there are any number of bright-painted tapestries adorning both the walls of the stalls and the inner walls of the keep itself.  The straw underfoot is thicker in this area but the added layers do nothing to hide the rather pungent aroma."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20749": "west",
+      "20764": "go tent",
+      "20766": "go wooden wagon",
+      "20768": "go painted wagon",
+      "20772": "east"
+    },
+    "timeto": {
+      "20749": 0.2,
+      "20764": 0.2,
+      "20766": 0.2,
+      "20768": 0.2,
+      "20772": 0.2
+    }
+  }
+}

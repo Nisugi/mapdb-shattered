@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 11552,
+    "title": [
+      "[Shattered Moors, Salt Marsh]"
+    ],
+    "description": [
+      "The path climbs a small hummock, completely surrounded by tall cattails, bullrushes and thick reeds.  A ridge can be seen thrusting up along the north side of the marsh, leading to a spare and desolate moor.  A large boulder is visible to the east.  The path to the southwest disappears among the reeds."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11532": "east",
+      "11551": "north"
+    },
+    "timeto": {
+      "11532": 0.2,
+      "11551": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      486,
+      897,
+      496,
+      907
+    ],
+    "tags": [
+      "alligator lily",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:moor eagle",
+      "creature:moor hound",
+      "creature:moor witch",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      420014
+    ]
+  }
+}

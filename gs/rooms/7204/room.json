@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7204,
+    "title": [
+      "[Graveyard, Creek Bank]"
+    ],
+    "description": [
+      "You see the bank of the creek that helps hold back the waters farther upstream.  The route along the bank is not easy, but lying between the swamp and the murky waters of the creek, it seems to offer the best path for the cautious traveller."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7203": "northeast",
+      "7205": "southwest"
+    },
+    "timeto": {
+      "7203": 0.2,
+      "7205": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      182,
+      674,
+      192,
+      684
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue whortleberry",
+      "bur-clover root",
+      "creature:cobra",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some aloeas stem",
+      "some bur-clover root",
+      "wingstem root"
+    ],
+    "uid": [
+      18053
+    ]
+  }
+}

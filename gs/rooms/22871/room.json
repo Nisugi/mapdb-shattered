@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22871,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "The crowns of every tree are arrayed in crowns of autumnal color -- ember reds, fiery oranges, and gilded yellows -- so vibrant that they nearly glow in the tonal light that spills over the crest of the ridge.  Set within the cradle the niche of trees creates is a sizable wooden cabin, with barrel upon barrel of apples lined in an orderly fashion against one side, while the opposite end of the structure is occupied by a tall metal still that occasionally releases puffs of steam from its chimney."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22870": "west",
+      "22875": "southeast",
+      "22887": "go cabin"
+    },
+    "timeto": {
+      "22870": 0.2,
+      "22875": 0.2,
+      "22887": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      487,
+      150,
+      508,
+      170
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083164
+    ]
+  }
+}

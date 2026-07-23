@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 4315,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "The floor is covered with guano which makes footing unsure as you make your way between the stalagmites.  The sounds from the bats above you grow louder as you sense that they are disturbed by your presence."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4312": ";e move checkpaths[rand(checkpaths.length)] until checkpaths('down') or checkpaths('up'); move 'up' if checkpaths('up')"
+    },
+    "timeto": {
+      "4312": 2.0
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      966,
+      277,
+      976,
+      287
+    ],
+    "tags": [
+      "no-auto-map"
+    ]
+  }
+}

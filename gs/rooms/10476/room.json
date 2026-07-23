@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 10476,
+    "title": [
+      "[Catacombs, Temple]"
+    ],
+    "description": [
+      "Oddly colored stone pillars, which are really stones stacked atop each other, look ready to topple over and crush anyone foolish enough to venture too close.  In the center of the pillars rests an empty raised dais.  Directly behind the dais, strange and indecipherable markings mar the surface of the wall.  Closer inspection reveals that blood covers all surfaces in this chamber."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "5922": "out",
+      "18713": ";e [ 'touch pointed stone', 'push pointed stone', 'push small stone', 'push round stone', 'push long stone', 'push thick stone', 'push flat stone' ].each { |d| fput d }; fput 'stand'"
+    },
+    "timeto": {
+      "5922": 0.2,
+      "18713": 5.0
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      346,
+      958,
+      353,
+      968
+    ],
+    "tags": [
+      "ayana'al leaf",
+      "ayana'al lichen",
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14009015
+    ]
+  }
+}

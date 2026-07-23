@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19312,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Continuations of the dwarf cypress grove to the north stretch along the cracked mud pathways.  Two large trees grow beside a small painted structure, with cotton clotheslines strung taut between their branches.  Two pair of overalls, an oversized red-checkered frock, and some frilly undergarments flap in the moonlight, as if dancing to silent music with every passing breeze."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19309": "northeast",
+      "19313": "go tent",
+      "19314": "southwest"
+    },
+    "timeto": {
+      "19309": 0.2,
+      "19313": 0.2,
+      "19314": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      511,
+      215,
+      546,
+      251
+    ]
+  }
+}

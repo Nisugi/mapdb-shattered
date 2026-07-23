@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19789,
+    "title": [
+      "[Chamber of Healing]"
+    ],
+    "description": [
+      "Swirls of lavender incense rise from bejeweled censers set against the soothing pale blue walls.  A row of softly padded cots stand before a glaesine-accented counter featuring all manner of salves, potions, and tinctures.  Clad in pure white robes, several attendants bustle about the chamber."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19788": "go doors"
+    },
+    "timeto": {
+      "19788": 0.2
+    }
+  }
+}

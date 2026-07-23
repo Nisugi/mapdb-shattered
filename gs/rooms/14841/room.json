@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14841,
+    "title": [
+      "[Halcyon Hills, Lakefront]"
+    ],
+    "description": [
+      "The water of the tranquil lake sparkles brilliantly where the moonlight strikes its surface.  Barely visible in the distance, dozens of burning candles float upon the water, their tiny flames almost indistinguishable from the reflected stars.  Small waves ripple against the shore before you and a cool breeze caresses your skin.",
+      "The water of the tranquil lake sparkles brilliantly where the sunlight strikes its surface.  Barely visible in the distance, dozens of burning candles float upon the water.  Small waves ripple against the shore before you and a cool breeze caresses your skin."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14839": "west",
+      "14840": "northwest",
+      "14842": "north"
+    },
+    "timeto": {
+      "14839": 0.2,
+      "14840": 0.2,
+      "14842": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      471,
+      641,
+      495,
+      664
+    ],
+    "uid": [
+      101008
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24300,
+    "title": [
+      "[Seething Crescent, Viscous Pool]"
+    ],
+    "description": [
+      "A wide pool of red-orange fluid, thick and sluggish, spans much of the chamber.  The syrupy substance has a pungent sweetness to it that, combined with the heat billowing into the chamber from craggy vents along its exterior, makes the air heavy to the point of suffocation.  Though little light penetrates the murky jelly, the glow of crystals in the chamber's ceiling catches on humanoid figures trapped near the surface, reduced to twisted shapes of vitrifying flesh and exposed bone."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24299": "southwest",
+      "24301": "northeast",
+      "24291": "north"
+    },
+    "timeto": {
+      "24299": 0.2,
+      "24301": 0.2,
+      "24291": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      886,
+      873,
+      918,
+      902
+    ],
+    "uid": [
+      13041208
+    ]
+  }
+}

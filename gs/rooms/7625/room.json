@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7625,
+    "title": [
+      "[The Black Sands]"
+    ],
+    "description": [
+      "A narrow strip of black sand winds between the pulsing sea and the huddled rocks.  You look out at the dark waters of the bay, set against the grey sky.  With the black sands beneath your feet and the frozen black lava behind you, you feel as though all the color has been blotted out of the world."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7623": "east",
+      "7626": "west"
+    },
+    "timeto": {
+      "7623": 0.2,
+      "7626": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      115,
+      529,
+      125,
+      539
+    ],
+    "tags": [
+      "creature:greater kappa",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      85007
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23086,
+    "title": [
+      "[Illusory Dreams, West]"
+    ],
+    "description": [
+      "Old wooden floors creak underfoot in this small room.  An assortment of toadstool lanterns adorn the room's walls, each providing a steady celestial blue glow that illuminates its surroundings.  A large locked armoire rests forgotten in one corner."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23083": "east"
+    },
+    "timeto": {
+      "23083": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084344
+    ]
+  }
+}

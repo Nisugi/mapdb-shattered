@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20858,
+    "title": [
+      "[North Shore, Woods]"
+    ],
+    "description": [
+      "Large evergreens overlook the path leading to the beach below.  The hill continues upward to the east.  Despite the sandy ground and the steep incline, the trees seem to be thriving here."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "3862": "southwest",
+      "20867": "east"
+    },
+    "timeto": {
+      "3862": 0.2,
+      "20867": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      449,
+      732,
+      466,
+      751
+    ],
+    "uid": [
+      700320
+    ]
+  }
+}

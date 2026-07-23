@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19445,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Heavy vines of half-rotted bittersweet chokingly coil about the spindled branches of ebon hawthorn saplings that valiantly try to find nourishment in the nearby soil.  Gurgling and splutter, the watercourse tugs at the landscape dislodging earth, roots, and rotted debris.  A constant creak echoes through the area, as larger trees surrounding the saplings sway due to the wet ground."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19442": "southwest",
+      "19443": "west",
+      "19446": "southeast"
+    },
+    "timeto": {
+      "19442": 0.2,
+      "19443": 0.2,
+      "19446": 0.2
+    }
+  }
+}

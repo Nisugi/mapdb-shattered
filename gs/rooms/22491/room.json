@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22491,
+    "title": [
+      "[Caligae of the Colossus, Deck]"
+    ],
+    "description": [
+      "Narrowing perceptibly near the bow, the space beside the foremast is wide open and free of benches or barrels, leaving room for patches of snow and slush.  The dark-stained decking planks are meticulously reinforced for winter, the walls covered in wool and fur to prevent chill.  Short railings, solid save for a small window every few feet that allows sea and rain water to escape, are dotted with a series of some round shields with painted faces."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22489": "north",
+      "22495": "southeast",
+      "22498": "northeast"
+    },
+    "timeto": {
+      "22489": 0.2,
+      "22495": 0.2,
+      "22498": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      241,
+      883,
+      269,
+      912
+    ],
+    "uid": [
+      8214709
+    ]
+  }
+}

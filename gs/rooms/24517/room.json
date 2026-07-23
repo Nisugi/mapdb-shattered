@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24517,
+    "title": [
+      "[Raining Caves, East Ledge]"
+    ],
+    "description": [
+      "A short overhang provides a temporary reprieve from relentless raindrops falling from the ceiling.  Significantly cooler drafts from above plummet and commingle with the humid, warmer air below, creating a blanket of thick fog that swells and recedes, like ocean waves."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24516": "south",
+      "24518": "go bridge"
+    },
+    "timeto": {
+      "24516": 0.2,
+      "24518": 0.2
+    },
+    "uid": [
+      13150106
+    ]
+  }
+}

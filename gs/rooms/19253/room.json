@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19253,
+    "title": [
+      "[Feywrot Mire, Lily's Cradle]"
+    ],
+    "description": [
+      "An eerie quiet pervades the swamp.  Not even a hint of a rustle of life comes from beneath the poision ivy vines and shoreline brush or the overhead branches.  In the water, bald cypress trees form a loose semi-circle around the shore, the water within completely still.  Splinters of moonlight from above streak down on the black water to illuminate the single, ghost-like water lily that floats on the otherwise shadowy, unreflective surface."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19249": "south",
+      "19254": "northwest"
+    },
+    "timeto": {
+      "19249": 0.2,
+      "19254": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      991,
+      240,
+      1028,
+      276
+    ]
+  }
+}

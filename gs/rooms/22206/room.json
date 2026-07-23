@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22206,
+    "title": [
+      "[Atoll, Obsidian Pathway]"
+    ],
+    "description": [
+      "A collection of seaweed stretches down the almost aimless obsidian path, the water inside the atoll swirling to and fro with a mind of its own.  A humming noise of inexplicable origin can be heard in the distance, its volume rising and falling in counterpoint to the ocean's waves."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22205": "south",
+      "22207": "northwest"
+    },
+    "timeto": {
+      "22205": 0.2,
+      "22207": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      425,
+      236,
+      455,
+      263
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138105
+    ]
+  }
+}

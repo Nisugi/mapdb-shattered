@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 6116,
+    "title": [
+      "[Twin Canyons, Western Canyon]"
+    ],
+    "description": [
+      "Towering over five hundred feet, the southern wall of the canyon stands like a void against the silvery night sky.  Rubble forms a ramp up to the western canyon wall where a ledge can barely be discerned high above.  The canyon junction can be seen to the distant east as the canyon turns again, around the central rock outcrop.  Heat wafts up from the canyon floor here, where it is almost uncomfortably warm, while small puddles of glowing yellowish water bubble to the surface."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, northwest, up"
+    ],
+    "location": "Wehntoph",
+    "wayto": {
+      "6115": "east",
+      "6117": "northwest",
+      "7917": "up",
+      "14724": "northeast"
+    },
+    "timeto": {
+      "6115": 0.2,
+      "6117": 0.2,
+      "7917": 0.2,
+      "14724": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      334,
+      1381,
+      344,
+      1391
+    ],
+    "tags": [
+      "creature:nasty little gremlin",
+      "creature:slimy little grub"
+    ]
+  }
+}

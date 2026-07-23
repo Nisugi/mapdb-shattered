@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22123,
+    "title": [
+      "[Angargreft, Berserker's End]"
+    ],
+    "description": [
+      "Imposing runestones point toward the sky like adamant fingers, but the copper-filled sigils on the unyielding stone are defaced with smears of dried brown blood and black char.  The vile graffiti takes on snaking forms with cruel curves and violent strokes, marring the runework beneath.  Bodies are scattered in the snow drifts that have collected in the shadows of the stones, broken and mangled as if crushed by incredible force."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22122": "northwest",
+      "22124": "southwest",
+      "22128": "south"
+    },
+    "timeto": {
+      "22122": 0.2,
+      "22124": 0.2,
+      "22128": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      690,
+      107,
+      705,
+      121
+    ],
+    "uid": [
+      7503491
+    ]
+  }
+}

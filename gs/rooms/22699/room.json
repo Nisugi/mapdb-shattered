@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 22699,
+    "title": [
+      "[Rogue Guild, Sewers]"
+    ],
+    "description": [
+      "Much of the water flowing into the area cascades through the gates in the floor in a frothy rush, leaving the available footing covered with spray and as slippery as metal.   Recessed into the wall, a ladder pushes up toward a trapdoor."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21873": "go ladder",
+      "22694": "north",
+      "22703": "south"
+    },
+    "timeto": {
+      "21873": 0.2,
+      "22694": 0.2,
+      "22703": 0.2
+    },
+    "image": "ifw-rogue_guild.png",
+    "image_coords": [
+      601,
+      537,
+      617,
+      550
+    ],
+    "tags": [
+      "rogue guild dirt"
+    ],
+    "uid": [
+      265013
+    ]
+  }
+}

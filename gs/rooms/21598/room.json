@@ -1,0 +1,96 @@
+{
+  "room": {
+    "id": 21598,
+    "title": [
+      "[Kraken's Fall, Logging Colony]"
+    ],
+    "description": [
+      "Rising dark and ominous into the sky, a large wooden guard tower overlooks the tapered points of the surrounding colony walls.  A hard-packed dirt road pushes through gates to the west, though it quickly turns to mud as it travels east.  Very little traffic makes its way through the town entry, which is bathed in bright starlight.",
+      "Rising dark and ominous into the sky, a large wooden guard tower overlooks the tapered points of the surrounding colony walls.  A hard-packed dirt road pushes through gates to the west, though it quickly turns to mud as it travels east.  Very little traffic makes its way through the town entry, which is bathed in bright starlight.  Cracked mud, soft and viscous at its center, fills the entry to a sprawling oak and pine barn that is built in the center of the lane.",
+      "Casting its shadow upon the area, a large wooden guard tower rises above the tapered points of the surrounding colony walls.  A hard-packed dirt road pushes through gates to the west, though it quickly turns to mud as it travels east.  Steady traffic from loggers skidding their daily haul keeps the bustling town entry busy.  Cracked mud, soft and viscous at its center, fills the entry to  that is built in the center of the lane."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Widowmaker's Road",
+    "wayto": {
+      "21597": "southeast",
+      "21599": "go gates",
+      "21600": "go tower",
+      "21604": "northeast"
+    },
+    "timeto": {
+      "21597": 0.2,
+      "21599": 0.2,
+      "21600": 0.2,
+      "21604": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      700,
+      142,
+      717,
+      155
+    ],
+    "tags": [
+      "angelica root",
+      "areca frond",
+      "bearberries",
+      "blackened moss",
+      "bright pink plumeria",
+      "bright pink protea",
+      "bur-clover root",
+      "calamia fruit",
+      "canary yellow hibiscus",
+      "coral hibiscus",
+      "coral plumeria",
+      "crimson crane flower",
+      "crimson heliconia",
+      "crimson hibiscus",
+      "dark pink plumeria",
+      "ebon hibiscus",
+      "golden heliconia",
+      "heath aster",
+      "ironfern root",
+      "lavender heliconia",
+      "lobster-claw heliconia",
+      "monstera frond",
+      "motherwort",
+      "murdroot",
+      "orange crane flower",
+      "pale blue hibiscus",
+      "pandanus twig",
+      "pepperthorn root",
+      "perwinkle blue hibiscus",
+      "pink ostrich plume",
+      "pink protea",
+      "pristine white plumeria",
+      "sagebrush root",
+      "scarlet heliconia",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "soft white plumeria",
+      "sovyn clove",
+      "spear-headed heliconia",
+      "sponge mushroom",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "tangerine hibiscus",
+      "turquoise plumeria",
+      "vibrant yellow plumeria",
+      "violet hibiscus",
+      "white baneberry",
+      "wild carrot",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow ostrich plume",
+      "yellow primrose"
+    ],
+    "uid": [
+      7119052
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18927,
+    "title": [
+      "[Spitfire, 'Tween Deck]"
+    ],
+    "description": [
+      "The floor here is polished to a high shine, though it still shows scuff marks in swirling patterns.  Either the crew uses this area to spar, or they spend the long weeks at sea relieving the monotony with lively dances."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18924": "east",
+      "18928": "west"
+    },
+    "timeto": {
+      "18924": 0.2,
+      "18928": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      831,
+      96,
+      868,
+      132
+    ]
+  }
+}

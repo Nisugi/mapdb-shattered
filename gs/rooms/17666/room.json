@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 17666,
+    "title": [
+      "[The Warren, Broad Way]"
+    ],
+    "description": [
+      "The broad street continues east to west, wide enough to handle two passing wagons, but not much more.  Children run back and forth across the street from one boarded sidewalk to the next, leaping over an open sewage trench that runs lengthwise down the road.  A ramshackle wood storefront sits at the center of the street.",
+      "The broad street continues east to west, wide enough to handle two passing wagons, but not much more.  Several children, irregardless of the time of day, run back and forth across the street from one boarded sidewalk to the next, leaping over an open sewage trench that runs lengthwise down the road.  A ramshackle wood storefront sits at the center of the street."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "17660": "east",
+      "17667": "go storefront",
+      "17668": "west",
+      "17673": "south"
+    },
+    "timeto": {
+      "17660": 0.2,
+      "17667": 0.2,
+      "17668": 0.2,
+      "17673": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      361,
+      211,
+      400,
+      249
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "cactacae spine",
+      "murdroot",
+      "sagebrush root",
+      "tiger lily",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      5009038
+    ]
+  }
+}

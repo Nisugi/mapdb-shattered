@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 8249,
+    "title": [
+      "[Wolves' Den, Bedchamber]"
+    ],
+    "description": [
+      "Whatever furnishings this room contained are long departed.  Only the vague outline of a bed remains, the work of some long-departed parasite."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Wolves' Den",
+    "wayto": {
+      "8235": "out"
+    },
+    "timeto": {
+      "8235": 0.2
+    },
+    "uid": [
+      390032
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18939,
+    "title": [
+      "[Baker's Good Baked Goods]"
+    ],
+    "description": [
+      "Behind a long oak-topped counter stand three short halfling-sized mannequins in one corner of the room.  Each of the three is dressed up to resemble a cook or perhaps a pastry chef, and an interesting variety of tools adorns the counter before them.  Oddly, the faces of all three mannequins are covered with jam, fruit, and chocolate.  It seems almost as if a food fight occurred here...recently."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18937": "north",
+      "18940": "east",
+      "18941": "northeast"
+    },
+    "timeto": {
+      "18937": 0.2,
+      "18940": 0.2,
+      "18941": 0.2
+    }
+  }
+}

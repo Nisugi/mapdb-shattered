@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24523,
+    "title": [
+      "[Atoll, Cerulean Crevice]"
+    ],
+    "description": [
+      "Blue light reflects from the grotto to the south, barely illuminating the cramped, damp walls of this small crevice.  A small, manmade hole in the crevice wall holds a grey stone mermaid figurine, and desiccated remains of small crabs pile up beneath it as if in offering."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22213": "south"
+    },
+    "timeto": {
+      "22213": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      146,
+      129,
+      177,
+      163
+    ],
+    "uid": [
+      7138120
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 2264,
+    "title": [
+      "[Abandoned Mine]"
+    ],
+    "description": [
+      "The colorful vein along the eastern wall widens to the south and narrows almost to a point at the north.  Several moths dart and weave around a single torch that flickers weakly near the southwestern edge of the chamber."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the Abandoned Mine",
+    "wayto": {
+      "2263": "north",
+      "2265": "southwest"
+    },
+    "timeto": {
+      "2263": 0.2,
+      "2265": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      521,
+      948,
+      531,
+      958
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3005004
+    ]
+  }
+}

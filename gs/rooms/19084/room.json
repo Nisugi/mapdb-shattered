@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19084,
+    "title": [
+      "[Cavernhold, Island]"
+    ],
+    "description": [
+      "This small island is actually nothing more than a large piece of rock that sticks up out of the water in the very center of the lake.  Two structures can be seen on the island.  A small hut sits near the waterline, while a tiny pavillion sits on higher ground in the center of the island.  A thin trail seems to lead up that way."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19059": "go ferryboat",
+      "19083": "go trail",
+      "19085": "go hut"
+    },
+    "timeto": {
+      "19059": 0.2,
+      "19083": 0.2,
+      "19085": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      946,
+      453,
+      958,
+      464
+    ]
+  }
+}

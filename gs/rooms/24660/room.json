@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24660,
+    "title": [
+      "[Asteroid Dome 323]"
+    ],
+    "description": [
+      "Particles streak past in silent arcs, whipping by outside the clear plastic dome.  Each burst of cosmic dust flashes momentarily in the artificial lights overhead, a reminder of the void beyond.  The ground below is jagged and cold, its loose gravel crunching underfoot.  Rising from the asteroid's surface, two slender posts stand several paces apart, connected by a gently swaying hammock that offers a curious contrast to the stark, lunar-like environment."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "24655": "down"
+    },
+    "timeto": {
+      "24655": 0.2
+    },
+    "uid": [
+      13040109
+    ]
+  }
+}

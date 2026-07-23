@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 5200,
+    "title": [
+      "[Vornavian Coast, The Lagoon]"
+    ],
+    "description": [
+      "Dried, sun-bleached animal bones litter this section of the lagoon beach, and no living animals linger here.  Huge paw prints in the sand appear to be cat-like, perhaps from a tiger or lion.  The forest to the south and east is eerily quiet."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5199": "east",
+      "5201": "west"
+    },
+    "timeto": {
+      "5199": 0.2,
+      "5201": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      558,
+      398,
+      568,
+      408
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "dark shambler",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "withered black mushroom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      4217204
+    ]
+  }
+}

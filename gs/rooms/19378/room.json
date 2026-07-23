@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19378,
+    "title": [
+      "[Hang'em High]"
+    ],
+    "description": [
+      "Some branches have been noticeably sawed off of the trees in the area, culminating in several piles a distance aways.  Just beyond that area is a small wagon with lit windows that emanates the sounds of merriment."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19243": "southwest",
+      "19377": "south",
+      "19380": "north"
+    },
+    "timeto": {
+      "19243": 0.2,
+      "19377": 0.2,
+      "19380": 0.2
+    }
+  }
+}

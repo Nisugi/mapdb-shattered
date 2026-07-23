@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 16569,
+    "title": [
+      "[Rogue Guild, Rooftop]"
+    ],
+    "description": [
+      "The north end of the rooftop ends in a low stone rampart looking down on a dimly lit alleyway.  A faint odor of smoke rising from the stone chimney that rests against the north rampart hints that the building may not be as deserted as its boarded windows and doors suggest."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16536": "south"
+    },
+    "timeto": {
+      "16536": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      1185,
+      502,
+      1223,
+      541
+    ],
+    "uid": [
+      261032
+    ]
+  }
+}

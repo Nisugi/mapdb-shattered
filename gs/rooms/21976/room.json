@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21976,
+    "title": [
+      "[Ojandhaart, Smithy]"
+    ],
+    "description": [
+      "Smoke belches from the rounded chimney of a nearby smithy.  The stones comprising it are huge blackened blocks of ponderous weight.  Crossed axes and a round, notched shield hang over the high open doorway.  The quality of the work is exceptional, but the weapons and targe are too large to be wielded."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21975": "northwest",
+      "21977": "go smithy",
+      "21979": "southeast"
+    },
+    "timeto": {
+      "21975": 0.2,
+      "21977": 0.2,
+      "21979": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1181,
+      1145,
+      1195,
+      1161
+    ],
+    "uid": [
+      7503308
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 18180,
+    "title": [
+      "[Melgorehn's Reach, Stream]"
+    ],
+    "description": [
+      "The mountain trail ends here, opening into a wide area that provides a good place to rest.  Progress to the west ends with an exposure of several thousand feet.  You notice a wooden beam trellis which runs from this point up the side of the mountain to quite a distance above you.  On one side, a freshwater mountain stream tumbles out of an opening into a pool."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Melgorehn's Reach",
+    "climate": "freshwater",
+    "terrain": "mountainous",
+    "wayto": {
+      "18179": "east",
+      "18181": ";e sleep(0.2);\nrefill_hands=false;(refill_hands = true;empty_hands;) if GameObj.right_hand.id or GameObj.left_hand.id;\nif !GameObj.loot.find{|o| o.name=='wooden cab'};\n  dothistimeout \"close dam\",3,/You push hard on the wooden dam slat and it slides closed.|It is already closed./;\n  fill_hands if refill_hands;\n  _respond \"#{monsterbold_start}Waiting for 'riding on the trellis'.  This may take around four and a half minutes.#{monsterbold_end}  #{Time.now}\";\n  waitfor \"riding on the trellis, crawls down the side of the mountain and comes to a clunky stop\";\nend;\nfput \"open dam\";\nmove('go cab');\n"
+    },
+    "timeto": {
+      "18179": 0.2,
+      "18181": 240.0
+    },
+    "tags": [
+      "bolmara lichen",
+      "meta:forage-sensed",
+      "wingstem root"
+    ],
+    "uid": [
+      52012
+    ]
+  }
+}

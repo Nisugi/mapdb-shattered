@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 14893,
+    "title": [
+      "[Memory Peak, Rocky Trail]"
+    ],
+    "description": [
+      "Small rocks and rounded dusty pebbles make this trail a bit hazardous, but the ghostly illusion of the white ice dome off in the distance serves as a reward for a journey completed.  A small cavern entrance provides a bit of shelter.",
+      "Small rocks and rounded dusty pebbles make this trail a bit hazardous, but the blinding brightness of the white ice dome off in the distance serves as a reward for a journey completed.  A small cavern entrance provides a bit of shelter."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14892": "east",
+      "14894": "go entrance",
+      "14895": "southwest"
+    },
+    "timeto": {
+      "14892": 0.2,
+      "14894": 0.2,
+      "14895": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      963,
+      257,
+      989,
+      279
+    ],
+    "uid": [
+      101139
+    ]
+  }
+}

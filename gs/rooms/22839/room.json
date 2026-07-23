@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22839,
+    "title": [
+      "[Innocent's End, The Ravaged]"
+    ],
+    "description": [
+      "An aged mechanical carousel creaks loudly as it turns, the small fabric ponies pierced through by thin poles carved into overlapping arrowheads.  Faded panels cover the center column of the device, the idyllic inked countryside punctured with leaf-scribed arrows, the broken shafts littering the grass-painted floor.  The stuffed ponies are covered in thick wool blankets, their heads and bodies entirely concealed by a curtain of black."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22838": "west",
+      "22840": "east"
+    },
+    "timeto": {
+      "22838": 0.2,
+      "22840": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1035,
+      801,
+      1055,
+      822
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083111
+    ]
+  }
+}

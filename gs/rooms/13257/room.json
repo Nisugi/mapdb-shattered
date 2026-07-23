@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 13257,
+    "title": [
+      "[The Lost Home, Bar]"
+    ],
+    "description": [
+      "Set before an archway leading to the Lost Home's kitchen, a slim granite bar provides ample room to order food.  The soft, green grass is perfectly manicured, right up to the counter's blue mosaic tile base.  A sweeping, majestic oak's canopy extends beyond the deep, overhanging roof to provide ample shade.",
+      "The area is dimly lit by a set of wrought iron torches.  Set before an archway leading to the Lost Home's kitchen, a slim granite bar provides ample room to order food.  The soft, green grass is perfectly manicured, right up to the counter's blue mosaic tile base.  A sweeping, majestic canopy from the oak in the patio's center extends beyond the deep, overhanging roof."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Lost Home",
+    "wayto": {
+      "13256": "south"
+    },
+    "timeto": {
+      "13256": 0.2
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      586,
+      173,
+      645,
+      229
+    ],
+    "uid": [
+      13112015
+    ]
+  }
+}

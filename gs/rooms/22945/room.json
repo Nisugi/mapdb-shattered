@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 22945,
+    "title": [
+      "[The Graveyard Temporalis]"
+    ],
+    "description": [
+      "In the space between several broken headstones, the ground has been cleared of grass and granite, all marble and vines swept away to make room for a pitched wood fire and a massive cast iron cauldron.  The legs of the cauldron loft the receptacle well above the flames, which are balefire green, and its contents glow with a sickly celadon hue, with gouts of mists creeping over the rim to spill out onto the ground.  Behind it are several vaults arranged in sets."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22944": "north",
+      "22946": "south",
+      "23118": "go blanched vault",
+      "23129": "go black vault"
+    },
+    "timeto": {
+      "22944": 0.2,
+      "22946": 0.2,
+      "23118": 0.2,
+      "23129": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      773,
+      645,
+      795,
+      665
+    ],
+    "tags": [
+      "auroral starflowers",
+      "black vampire lily",
+      "cerulean starflowers",
+      "dark cyan mistbloom",
+      "deep plum direbloom",
+      "gold-cored ruby starflowers",
+      "Gosaena's grace dianthus",
+      "inky scorpidium moss",
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "misty pink dreamphlox",
+      "Mularosian whip vine",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "red-black amaranth",
+      "resurrection fern",
+      "rust scorpidium moss",
+      "saffron alpestris",
+      "sapphire blue rose",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "spectral violet dreamphlox",
+      "velvet martagon lily",
+      "velvety onyx rose",
+      "vert drake claw root",
+      "violet-tipped starflowers",
+      "wraith's hand dianthus"
+    ],
+    "uid": [
+      8083350
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3989,
+    "title": [
+      "[Griffin's Keen, Switchbacks]"
+    ],
+    "description": [
+      "This part of the trail is far too high for any vegetation and if any of the natural fauna venture here, the evidence of it is lost on the hard icy surface.  The mountainside itself has been crudely carved in spots to widen the trail where otherwise it would have dwindled to an end.",
+      "The rise of the trail is shallow here, but a misstep could still send an unwary climber tumbling.  The slender trail hugs the icy mountainside and almost disappears in places."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "3985": "southeast",
+      "3990": "northeast"
+    },
+    "timeto": {
+      "3985": 0.2,
+      "3990": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      799,
+      384,
+      809,
+      394
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302162
+    ]
+  }
+}

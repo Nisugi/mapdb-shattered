@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 16805,
+    "title": [
+      "[Minion Quarters]"
+    ],
+    "description": [
+      "This cavern is caked with dried blood which coats the floor and walls in this area drinking in all the light.  Every cave looks like the last as you struggle to find your way around inside them."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "4172": "east"
+    },
+    "timeto": {
+      "4172": 0.2
+    },
+    "image": "wl-graveyard-1319817361.png",
+    "image_coords": [
+      742,
+      837,
+      750,
+      845
+    ],
+    "tags": [
+      "creature:lesser mummy"
+    ]
+  }
+}

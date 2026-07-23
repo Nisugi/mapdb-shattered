@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24427,
+    "title": [
+      "[Giant's Ridge, Landing]"
+    ],
+    "description": [
+      "Completely surrounded by unnavigable boulders save a single moss-covered ramp with a precarious incline, this landing offers some shelter from what appears to be a high-precipitation area beyond.  Luxuriant vegetation rich with deep greens and patterned shrubbery paints a painting-perfect backdrop to this mud and stone-filled space around the natural embankment.  Painstakingly manicured to remove obstacles and unsightly overgrowth, the trail from the landing is precipitous but viable."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24423": "go ramp",
+      "24428": "up"
+    },
+    "timeto": {
+      "24423": 0.2,
+      "24428": 0.2
+    },
+    "uid": [
+      13150201
+    ]
+  }
+}

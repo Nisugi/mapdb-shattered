@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 14060,
+    "title": [
+      "[Hall of the Arkati, Lower Hall]"
+    ],
+    "description": [
+      "Here the hallway ends its long descent, amid pillars of cold, dark basalt, the tops of which are lost amid the shadows far above.  The only light to relieve the cold darkness glimmers from higher up the passage, to the east, as faint as the memory of summer at mid-winter.  In that dim light, gems set into a massive vaalorn door glint coldly, casting an unearthly light on a dark-hued tapestry."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "13766": "east",
+      "18764": ";e unless move 'go vaalorn door'; echo 'put a gem in the vaalorn door'; waitfor 'A deep, metallic click resonates from within the door, which slowly opens, swinging inward.'; move 'go vaalorn door'; end"
+    },
+    "timeto": {
+      "13766": 0.2,
+      "18764": 15.0
+    },
+    "uid": [
+      14110102
+    ]
+  }
+}

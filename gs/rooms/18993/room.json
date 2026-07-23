@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 18993,
+    "title": [
+      "[Cavernhold, Huge Chamber]"
+    ],
+    "description": [
+      "This is the southern end of what is perhaps the largest underground chamber you have ever seen.  In the dim light of the cavern, you can make out the faint shoreline of a large lake of calm black water to the north.  You can also see a collection of barrels and vats to the northeast.  To the northwest, you notice a strange light."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18992": "go arch",
+      "19054": "northeast",
+      "19061": "northwest",
+      "19062": "north"
+    },
+    "timeto": {
+      "18992": 0.2,
+      "19054": 0.2,
+      "19061": 0.2,
+      "19062": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      336,
+      725,
+      347,
+      735
+    ]
+  }
+}

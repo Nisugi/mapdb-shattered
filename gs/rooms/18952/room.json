@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18952,
+    "title": [
+      "[Romance for Two]"
+    ],
+    "description": [
+      "Hundreds of roses perfume the air with their sweet yet sultry fragrance as they spill from a large crystal bowl.  Faceted gems and precious metals sparkle across the top of a velvet-draped shelf, and, beside the jewelry display, pillows and blankets have been neatly arranged behind some picnic baskets on a pure white puma fur rug."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "250": "out",
+      "18957": "north"
+    },
+    "timeto": {
+      "250": 0.2,
+      "18957": 0.2
+    }
+  }
+}

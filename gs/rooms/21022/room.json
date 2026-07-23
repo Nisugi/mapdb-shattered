@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21022,
+    "title": [
+      "[Guards' Quarters]"
+    ],
+    "description": [
+      "Rows of wooden bunk beds fill the room.  At the foot of each bed stand two footlockers.  Small tables stand between each set of bunks, each with a lantern and a prayerbook neatly set atop them.  A long rug runs down the center of the room."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21020": "north",
+      "21023": "south"
+    },
+    "timeto": {
+      "21020": 0.2,
+      "21023": 0.2
+    }
+  }
+}

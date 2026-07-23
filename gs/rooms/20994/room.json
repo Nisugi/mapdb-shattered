@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20994,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "The flexible withes of a weeping willow droop down to the grass bordering the path to the north.  Within the protection of the leafy boughs, the glint of water can be seen reflecting the dapples of sunlight.  Deep croaking breaks the silence intermittently, indicating that the small pond houses at least one frog."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20993": "east",
+      "20995": "west"
+    },
+    "timeto": {
+      "20993": 0.2,
+      "20995": 0.2
+    }
+  }
+}

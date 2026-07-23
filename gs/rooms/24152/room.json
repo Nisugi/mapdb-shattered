@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24152,
+    "title": [
+      "[Deck the Halls, Show Room]"
+    ],
+    "description": [
+      "Decorative items line the ecru walls on all sides, the pale hue serving as a warm backdrop.  Directly across from a rose-etched door is a low platform exhibiting larger items."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24087": "go rose-etched door"
+    },
+    "timeto": {
+      "24087": 0.2
+    },
+    "uid": [
+      7110467
+    ]
+  }
+}

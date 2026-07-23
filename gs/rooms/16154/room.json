@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16154,
+    "title": [
+      "[Boreas Ridge, Zephyr Lane]"
+    ],
+    "description": [
+      "Boxwood bushes set with small lanterns line both sides of the meticulously kept path here, trimmed into neat rigid rectangles that outline the sinuous way.  Darkness presses in through thick foliage, the sounds of the forest filling the air.",
+      "Boxwood bushes line both sides of the meticulously kept path here, trimmed into neat rigid rectangles that outline the sinuous way.  Glimpses of the view below are scarce through the thick foliage."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "wayto": {
+      "3867": "southwest",
+      "16319": "southeast"
+    },
+    "timeto": {
+      "3867": 0.2,
+      "16319": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1025,
+      135,
+      1035,
+      145
+    ]
+  }
+}

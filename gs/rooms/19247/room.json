@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19247,
+    "title": [
+      "[Feywrot Mire, Misty Shore]"
+    ],
+    "description": [
+      "Barely lit by the moonlight that spreads its arms over the swamp, thin white mist swirls and eddies around the shoreline, moving at the same pace as the current of the water.  Phantasmal tendrils wrap their skeletal fingers around the bald cypress grove that makes its home in the black water, clenching the trunks in a close grip before fading away and rising up elsewhere."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19246": "northeast",
+      "19248": "southwest"
+    },
+    "timeto": {
+      "19246": 0.2,
+      "19248": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      848,
+      673,
+      884,
+      708
+    ]
+  }
+}

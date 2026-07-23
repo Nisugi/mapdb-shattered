@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19471,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Standing alone within a wasteland of tumbled rocks and thick clumps of moss is an enormous banyan tree reaching toward the sky.  Thick roots, resembling the legs of an enormous spider, rise out of the soft, muddy ground and create arches that encircle the smooth barked monstrosity.  High in the tangled canopy are several enormous nests, their ragged edges cluttered with vulture feathers and rodent bones.",
+      "Near black in hue, the verdant foliage of the swamp creates a thick barrier that is difficult to move through, though not impossible.  Rotting vines dangle from above, their thickly corded lengths laden with rotting leaves and shaggy strands of moss, while below the ground is comprised of a sucking mud that has a thin layer of water running across it.  Several nearby trees bend toward the path and lend the space an enclosed, almost claustrophobic feel."
+    ],
+    "paths": [
+      "Obvious paths: east",
+      "Obvious paths: north, northeast, east, southeast, south"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19470": "east",
+      "19538": "south",
+      "19540": "southeast",
+      "19542": "northeast"
+    },
+    "timeto": {
+      "19470": 0.2,
+      "19538": 0.2,
+      "19540": 0.2,
+      "19542": 0.2
+    }
+  }
+}

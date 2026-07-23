@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19072,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "Smoldering from atop a stone pedestal in the center of the room is an iron charcoal burner.  Drops of water sizzle fitfully as they land on the hot coals after a brief fall from the damp ceiling."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19071": "south",
+      "19073": "north"
+    },
+    "timeto": {
+      "19071": 0.2,
+      "19073": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1076,
+      906,
+      1088,
+      918
+    ]
+  }
+}

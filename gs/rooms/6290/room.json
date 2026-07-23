@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6290,
+    "title": [
+      "[Dirt Mines, Dark Tunnel]"
+    ],
+    "description": [
+      "The tunnel narrows and slopes downward a bit.  A faint hint of light flickers somewhere in the darkness to the north.  The floor is broken with small holes and mounds of dirt, either the signs of recent mining or perhaps the burrows of some small animals."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6289": "west",
+      "6291": "north"
+    },
+    "timeto": {
+      "6289": 0.2,
+      "6291": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      282,
+      137,
+      292,
+      147
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant rat",
+      "creature:kobold",
+      "creature:rabid squirrel",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pothinir grass",
+      "some bur-clover root",
+      "some cave moss",
+      "some pothinir grass",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      372008
+    ]
+  }
+}

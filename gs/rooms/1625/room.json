@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 1625,
+    "title": [
+      "[Gorget Trails, Fissure]"
+    ],
+    "description": [
+      "Two rock walls converge here, with only a narrow fissure allowing passage to the west.  A scrawny blue oak stands to one side like a gatekeeper, branches outstretched to collect a toll."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "1624": "west",
+      "1626": "east",
+      "9856": "northeast"
+    },
+    "timeto": {
+      "1624": 0.2,
+      "1626": 0.2,
+      "9856": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      798,
+      845,
+      808,
+      855
+    ],
+    "tags": [
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "cactus flower",
+      "elderberries",
+      "moonlight cactus-bloom",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sticks",
+      "tree bark",
+      "white lily",
+      "wild pink geranium",
+      "wild sage",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13301214
+    ]
+  }
+}

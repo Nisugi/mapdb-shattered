@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 4686,
+    "title": [
+      "[Cysaegir Bank]"
+    ],
+    "description": [
+      "Simple wooden teller windows fitted with glaes panes stand open to service the many Aelotoi men and women bustling about.  A domed skylight allows sunshine to stream in, glinting off the silver coins being transferred, withdrawn, and deposited.  Vivid butterflies have been painted flitting across the pale pink and blue-tinted stone walls.  Set back in the wall is a small alcove that is partially obscured by a curtain of gold velvet.",
+      "Simple wooden teller windows fitted with glaes panes stand open to service the many Aelotoi men and women bustling about.  A domed skylight allows sunshine to stream in, glinting off the silver coins being transferred, withdrawn, and deposited.  Vivid butterflies have been painted flitting across the pale pink and blue-tinted stone walls."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Cysaegir",
+    "wayto": {
+      "4639": "out",
+      "9667": "go arch"
+    },
+    "timeto": {
+      "4639": 0.2,
+      "9667": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      85,
+      449,
+      109,
+      472
+    ],
+    "tags": [
+      "bank",
+      "no forageables"
+    ],
+    "uid": [
+      14051015
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19330,
+    "title": [
+      "[Tug-of-War, Cottonwood Knoll]"
+    ],
+    "description": [
+      "Rows of cottonwood benches are clustered atop a gently sloping knoll, providing a clear view of a span of trenched swampland below.  Bits and pieces of rope and clothing litter the area, each stained with blood, mud, and a multitude of unrecognized substances."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19178": "southeast",
+      "19331": "go field",
+      "19332": "north"
+    },
+    "timeto": {
+      "19178": 0.2,
+      "19331": 0.2,
+      "19332": 0.2
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 9417,
+    "title": [
+      "[Zul Logoth, Chalcedony Tunnel]"
+    ],
+    "description": [
+      "Dwarven men and women trudge slowly in and out of the stone arch to the south.  Those entering the arch seem to be alert and talkative, while those exiting are, for the most part, tired and quiet.  A desk abuts the wall just beside the arch, and a dwarven guard carefully examines those passing through.  The guard points to various items on each dwarf and notes something on her clipboard.  The items she points to most often are tools of the mining trade."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "the tunnels and caverns of Zul Logoth",
+    "wayto": {
+      "9416": "north",
+      "9418": "east"
+    },
+    "timeto": {
+      "9416": 0.2,
+      "9418": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      609,
+      847,
+      629,
+      867
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "empathguild",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13006024
+    ]
+  }
+}

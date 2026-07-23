@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24397,
+    "title": [
+      "[Shallow Cave]"
+    ],
+    "description": [
+      "This cave is not deep or very tall, but it does offer some protection from the cold air and roving creatures outside.  It appears that someone attempted to scrawl a message on the rough walls with charcoal, but the letters have long since faded away."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24396": "out"
+    },
+    "timeto": {
+      "24396": 0.2
+    },
+    "uid": [
+      13018046
+    ]
+  }
+}

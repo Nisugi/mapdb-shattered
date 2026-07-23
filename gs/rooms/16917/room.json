@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 16917,
+    "title": [
+      "[Zul Logoth, Iron Walkway]"
+    ],
+    "description": [
+      "Flanked by thick columns of polished, black iron is a slightly raised walkway that leads to the end of the cavern.  The natural rock has been smoothed away, leaving behind a flat surface upon which a heavily detailed bas-relief has been carved.  A pair of immense, double doors wrought of pure white marble accented in mithril have been set deeply into the wall, surrounded by the ornate etchings.  Standing guard beside the entrance to the Zul Logoth Warrior Guild is a large, armored dwarf."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "9430": "west"
+    },
+    "timeto": {
+      "9430": 0.2
+    },
+    "tags": [
+      "restricted:9430:prof:Warrior",
+      "warrior guild",
+      "warriorguild"
+    ],
+    "uid": [
+      258001
+    ]
+  }
+}

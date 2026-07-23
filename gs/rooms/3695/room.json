@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3695,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "The cold, stone floor is slick with damp and slime, and it is hard not to slip and fall as you travel the sloping passage.  Hundreds of pairs of small, glowing yellow eyes watch your progress from tiny fissures in the rock walls."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3694": "northeast",
+      "3696": "west"
+    },
+    "timeto": {
+      "3694": 0.2,
+      "3696": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      336,
+      1260,
+      346,
+      1270
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:stone sentinel",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      42021
+    ]
+  }
+}

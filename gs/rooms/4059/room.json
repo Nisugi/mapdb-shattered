@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4059,
+    "title": [
+      "[Shanty Town, Boatyard Alley]"
+    ],
+    "description": [
+      "The boatyard fence winds to the east down to the river's edge.  A variety of graffiti, colorful in more ways than one, has been painted and carved into the wood.  A scrawny dog roots around in the tufts of grass by the side of the muddy road."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4058": "east",
+      "4060": "southwest"
+    },
+    "timeto": {
+      "4058": 0.2,
+      "4060": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      578,
+      392,
+      598,
+      412
+    ],
+    "uid": [
+      702303
+    ]
+  }
+}

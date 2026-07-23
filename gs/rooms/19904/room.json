@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19904,
+    "title": [
+      "[Locus Lyceum, Western Corridor]"
+    ],
+    "description": [
+      "Tangerine-hued zebra wood is cut into thin planks to create the darkly grained floor panels that line the corridor and stretch both north and south.  Deep plum hues decorate the western walls, which are crafted of bamboo-framed screens, while a vine-etched golden linden archway sits in the northwestern wall.  Silvery moonlight and sweet scents spread through the room from the wide opening that the archway creates."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19903": "southeast",
+      "19905": "go archway",
+      "19906": "northwest"
+    },
+    "timeto": {
+      "19903": 0.2,
+      "19905": 0.2,
+      "19906": 0.2
+    }
+  }
+}

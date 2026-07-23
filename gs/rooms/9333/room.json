@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 9333,
+    "title": [
+      "[Underway, Cavern]"
+    ],
+    "description": [
+      "A stalactite-and-gemstone spotlight shines down on the bald pate of a two-foot-tall rock carving that stands just north of the trail."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the Central Caravansary",
+    "wayto": {
+      "9331": "northeast",
+      "9334": "southwest"
+    },
+    "timeto": {
+      "9331": 0.2,
+      "9334": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      363,
+      845,
+      373,
+      853
+    ],
+    "tags": [
+      "creature:large ogre",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      4748106
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 6725,
+    "title": [
+      "[Upper Dragonsclaw, Village NE]"
+    ],
+    "description": [
+      "A well-traveled path winds up the side of the mountain, away from the main village.  A penetrating wind howls through the scraggly pines that cling dangerously among the rocks.  A rotten stench wafts out at you from the mouth of a small cave dug into the mountainside."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6722": "southwest",
+      "6726": "go cave"
+    },
+    "timeto": {
+      "6722": 0.2,
+      "6726": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      210,
+      820,
+      220,
+      830
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4121010
+    ]
+  }
+}

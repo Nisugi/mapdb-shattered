@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 5612,
+    "title": [
+      "[Locksmith, Backroom]"
+    ],
+    "description": [
+      "The backroom of the locksmith's shop is stark, and lit by a single tallow candle.  A blob of wax secures the candle atop a locked case that provides the only seating in the uncomfortable room.  A tall cabinet secured with a sturdy padlock occupies the far wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4610": "go doorway"
+    },
+    "timeto": {
+      "4610": 0.2
+    },
+    "tags": [
+      "locksmith"
+    ],
+    "uid": [
+      3024
+    ]
+  }
+}

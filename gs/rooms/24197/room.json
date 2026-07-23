@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24197,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "The sickly sweet stench of decay rises from the sloughing corpse of an immense worm, which is draped over a ledge that overlooks a dark sea of stalagmites.  Fungi and mushrooms have raced to consume the fallen monstrosity and grow in profusion across the folds of its rotting flesh.  The rock of the cavern floor is cracked around the corpse, evidently shattered during the beast's death throes."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, down"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24198": "down",
+      "24199": "southeast",
+      "24196": "north"
+    },
+    "timeto": {
+      "24198": 0.2,
+      "24199": 0.2,
+      "24196": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1553,
+      319,
+      1572,
+      342
+    ],
+    "uid": [
+      13041006
+    ]
+  }
+}

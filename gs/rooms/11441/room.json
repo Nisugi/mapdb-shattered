@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 11441,
+    "title": [
+      "[Maelstrom Bay, Surface]"
+    ],
+    "description": [
+      "The rolling green waters of Maelstrom Bay stretch out in all directions.  A pale tower rises needle-like over the rise of the mainland cliffs to the east.  The soft susurration of the gentle swells rolling against the cliff base is almost hypnotic.  Overhead, sea birds whirl and frolic in a complex avian dance."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south, southwest, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11440": ";e if checkspell(112) then move 'south' else move 'swim south' end; waitrt?",
+      "11442": ";e if checkspell(112) then move 'north' else move 'swim north' end; waitrt?",
+      "11444": ";e if checkspell(112) then move 'southwest' else move 'swim southwest' end; waitrt?",
+      "11453": ";e if checkspell(112) then move 'east' else move 'swim east' end; waitrt?",
+      "11454": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?",
+      "11475": ";e move 'swim down'; waitrt?"
+    },
+    "timeto": {
+      "11440": 2.0,
+      "11442": 2.0,
+      "11444": 2.0,
+      "11453": 2.0,
+      "11454": 2.0,
+      "11475": 3.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      675,
+      1180,
+      685,
+      1190
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304032
+    ]
+  }
+}

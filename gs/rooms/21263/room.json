@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21263,
+    "title": [
+      "[Mystic Phrases]"
+    ],
+    "description": [
+      "Several tented and rusted cauldrons are placed about the small room to collect the steadily dripping water that seeps through the sodden roof.  Tiny rivulets cascade down the northern wall, their passage causing the paint to blister and peel.  A small round table sits in the only dry section of both floor and ceiling, its contents illuminated by a flickering candle."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20631": "out",
+      "21294": "west"
+    },
+    "timeto": {
+      "20631": 0.2,
+      "21294": 0.2
+    },
+    "uid": [
+      8212708
+    ]
+  }
+}

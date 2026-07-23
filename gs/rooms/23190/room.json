@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23190,
+    "title": [
+      "[Airmen's Rest, Hallway]"
+    ],
+    "description": [
+      "Dark wooden paneling lines the walls of the small hallway.  Intricately carved molding lines the ceiling, while the floor is cushioned with a thick, crimson wool carpet that travels from a narrow wooden staircase to a tall oval window.  A small bronze lantern is hung on either side of each door, the pale glow softly illuminating the narrow space."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Elven Nations Port",
+    "wayto": {
+      "23187": "go staircase",
+      "23191": "go other wooden door",
+      "23192": "go wooden door"
+    },
+    "timeto": {
+      "23187": 0.2,
+      "23191": 0.2,
+      "23192": 0.2
+    },
+    "uid": [
+      7136057
+    ]
+  }
+}

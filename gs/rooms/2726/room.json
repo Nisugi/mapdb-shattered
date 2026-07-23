@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 2726,
+    "title": [
+      "[Top of the World, Frozen Tundra]"
+    ],
+    "description": [
+      "The frozen tundra comes to an end here, at an arch of ice standing defiantly against the savage elements.  The arch leads into the largest mountain in the world, beyond it steps lead up the mountain before disappearing from sight.  To the west, the wasteland stretches on endlessly."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2709": "go arch",
+      "2727": "west"
+    },
+    "timeto": {
+      "2709": 0.2,
+      "2727": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      873,
+      690,
+      883,
+      700
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some angelica root",
+      "some arctic moss",
+      "some daggit root",
+      "some pennyroyal stem",
+      "some red lichen",
+      "some valerian root",
+      "some wyrmwood bark",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561020
+    ]
+  }
+}

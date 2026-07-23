@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 1238,
+    "title": [
+      "[Vipershroud, Brackish Stream]"
+    ],
+    "description": [
+      "The stream continues its slow progress, meandering around towering firs and creeping under razor-sharp brambles while encouraging the swarms of voracious insects.  The conditions are intensified by the smothering humidity and lack of light.  One might be able to fend off the insects if one could only see them.  A lone boot, the top and a few laces visible, protrudes up through the mud.",
+      "The stream continues its slow progress, meandering around towering firs and creeping under razor-sharp brambles while encouraging the swarms of voracious insects.  The conditions are intensified by the smothering humidity and lack of sunlight.  One might be able to fend off the insects if one could only see them.  A lone boot, the top and a few laces visible, protrudes up through the mud."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Vipershroud",
+    "wayto": {
+      "1237": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'south'; waitrt?",
+      "1239": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'northeast'; waitrt?"
+    },
+    "timeto": {
+      "1237": 5.0,
+      "1239": 5.0
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      170,
+      615,
+      180,
+      625
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue water lily",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bur-clover root",
+      "creature:dark panther",
+      "creature:tree viper",
+      "murdroot",
+      "some aloeas stem",
+      "some wingstem root",
+      "stalk of cattail",
+      "strand of seaweed",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "white water lily",
+      "wild gooseberry",
+      "wingstem root",
+      "yellow water lily"
+    ],
+    "uid": [
+      2190031
+    ]
+  }
+}

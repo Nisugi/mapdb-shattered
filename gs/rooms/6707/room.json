@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 6707,
+    "title": [
+      "[Mountain Trail]"
+    ],
+    "description": [
+      "This spot is at the crest of an old rockslide, a few stray rocks still littering the ground.  It seems that they have been arranged into a definite pattern, though its meaning eludes you.  The rocky slope of the avalanche leads down to the northwest.  A trail leads upwards to a small plateau to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6692": "climb slope",
+      "6708": "southeast"
+    },
+    "timeto": {
+      "6692": 0.2,
+      "6708": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      100,
+      1184,
+      110,
+      1194
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "creature:mountain snowcat",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      2121004
+    ]
+  }
+}

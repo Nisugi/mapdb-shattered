@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 97,
+    "title": [
+      "[Gorget Trails, Foothills]"
+    ],
+    "description": [
+      "A dense, thorny row of bushes separates the trail from a precipitous drop off to the southwest.  Sprouting bravely from a rocky crevice is a small heliotrope bush, toothmarks puncturing its foliage."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "96": "east",
+      "98": "northwest"
+    },
+    "timeto": {
+      "96": 0.2,
+      "98": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      582,
+      952,
+      592,
+      962
+    ],
+    "tags": [
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "cactus flower",
+      "elderberries",
+      "moonlight cactus-bloom",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sticks",
+      "tree bark",
+      "white lily",
+      "wild pink geranium",
+      "wild sage",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13301227
+    ]
+  }
+}

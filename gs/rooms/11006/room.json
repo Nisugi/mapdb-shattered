@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 11006,
+    "title": [
+      "[South River Road, Drawbridge]"
+    ],
+    "description": [
+      "A worn but sturdy drawbridge spans the vast river here, connecting the road with the town on the opposite bank.  Some of the more daring children from town make sport of jumping off the bridge into the water below, swimming quickly to the beach a short way down the river.  You also see a road winding westward to a wide body of water while to the east it travels further up river."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "10840": "go drawbridge",
+      "11007": "west",
+      "11023": "east"
+    },
+    "timeto": {
+      "10840": 0.2,
+      "11007": 0.2,
+      "11023": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2295,
+      1645,
+      2317,
+      1666
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "banana leaf",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "creature:blood eagle",
+      "creature:rolton",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some calamia fruit",
+      "some talneo root",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2104011
+    ]
+  }
+}

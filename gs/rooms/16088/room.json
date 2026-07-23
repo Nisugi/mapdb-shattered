@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 16088,
+    "title": [
+      "[Aritril's Magic Shoppe]"
+    ],
+    "description": [
+      "Beneath an uneven wooden ceiling, a tattered merchant permit hangs on one of the plain wooden walls.  A deep brass-bound trunk and a plain wooden table sit in opposite corners while a worn rug rests on an unfinished wooden floor."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "16035": "west"
+    },
+    "timeto": {
+      "16035": 0.2
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20697,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "Appearing less traveled, a few of the iron sconces lining the walls have burnt out, leaving dark patches along the narrow stone corridor.  Dust covers a few suits of armor, standing alone and forgotten in the shadows."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20689": "east",
+      "20698": "southwest"
+    },
+    "timeto": {
+      "20689": 0.2,
+      "20698": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1303,
+      150,
+      1334,
+      180
+    ],
+    "uid": [
+      8213007
+    ]
+  }
+}

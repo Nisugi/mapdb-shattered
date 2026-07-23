@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 10886,
+    "title": [
+      "[Sorcerer Guild, Entrance]"
+    ],
+    "description": [
+      "Tall palisade walls of logged white birch trunks march into the vicious brambles on either side.  The tips of the log wall's trunks have been whittled to nasty points, and something brown and malodorous has been spread across these sharpened spires.  A wide piece of surfaced redwood arches over the open gate, upon which an insignia has been painted, and to one side something has been burned into the palisade wall itself.  Several torches illuminate the path and gate.",
+      "Tall palisade walls of logged white birch trunks march into the vicious brambles on either side.  The tips of the log wall's trunks have been whittled to nasty points, and something brown and malodorous has been spread across these sharpened spires.  A wide piece of surfaced redwood arches over the open gate, upon which an insignia has been painted, and to one side something has been burned into the palisade wall itself.  Several torches line the path, ready to provide illumination when darkness falls."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10884": "go path",
+      "23408": "go gate"
+    },
+    "timeto": {
+      "10884": 0.2,
+      "23408": ";e Char.prof == 'Sorcerer' ? 0.2 : nil"
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1892,
+      689,
+      1931,
+      725
+    ],
+    "tags": [
+      "bloodwood twig",
+      "luckbloom blossom",
+      "restricted:10884:prof:Sorcerer",
+      "some acantha leaf",
+      "some basal moss",
+      "some murkweed",
+      "sorcerer guild",
+      "sorcererguild",
+      "stick",
+      "tkaro root",
+      "twisted twig",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      663001
+    ]
+  }
+}

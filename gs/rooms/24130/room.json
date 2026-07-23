@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24130,
+    "title": [
+      "[The Last Chapter, Display]"
+    ],
+    "description": [
+      "Slabs of polished alabaster marble line the walls of the shop, veins of gold glistening in the pale light of a trio of silver lamps that hang from the domed ceiling.  A pair of cushioned velvet-covered chairs rest on a thick carpet of woven silk that covers the elegant stone floor.  Some dark mahogany shelves that are filled with various books, tomes, and volumes line the side of the spacious room.  Hanging by the entrance is a polished wooden plaque."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, out"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24089": "out",
+      "24131": "northeast",
+      "24132": "northwest"
+    },
+    "timeto": {
+      "24089": 0.2,
+      "24131": 0.2,
+      "24132": 0.2
+    },
+    "uid": [
+      7110425
+    ]
+  }
+}

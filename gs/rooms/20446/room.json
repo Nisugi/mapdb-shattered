@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20446,
+    "title": [
+      "[The Betterment Boutique]"
+    ],
+    "description": [
+      "Multiple hard-backed chairs of steel are scattered around the area, which is edged in gold-framed mirrors of varying sizes.  Placed in the spaces between the mirrors are warped wooden blocks with Elven alphabet letters painted on them in vibrant violets and yellows."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20270": "southeast",
+      "20450": "east"
+    },
+    "timeto": {
+      "20270": 0.2,
+      "20450": 0.2
+    }
+  }
+}

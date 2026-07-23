@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23802,
+    "title": [
+      "[Frostmain Docks, Salty Pier]"
+    ],
+    "description": [
+      "Salt cakes, deposited by the waters over the years, have turned the planks of the pier into a crunchy mess.  The salt is stained red and orange by the rust coming off of the nails that hold the planks together.  Brine stings sharply in the air."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23786": "south",
+      "23803": "north"
+    },
+    "timeto": {
+      "23786": 0.2,
+      "23803": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2143,
+      989,
+      2220,
+      1067
+    ],
+    "uid": [
+      7133020
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19766,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "As the corridor curves gently, the ivory-toned walls display several remarkable murals.  Each tapestry depicts a region around Ta'Illistim, ranging from the snowy Gossamer Valley to the bustling city itself."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19763": "southeast",
+      "19767": "west"
+    },
+    "timeto": {
+      "19763": 0.2,
+      "19767": 0.2
+    }
+  }
+}

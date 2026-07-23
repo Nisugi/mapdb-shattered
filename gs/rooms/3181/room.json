@@ -1,0 +1,90 @@
+{
+  "room": {
+    "id": 3181,
+    "title": [
+      "[Icemule Cemetary, Entrance]",
+      "[Icemule Cemetery, Entrance]"
+    ],
+    "description": [
+      "Tall, thick spruce trees nearly obscure the entrance to an old cemetary.  Between two of the sharply-scented trees, you glimpse white fields and a dull grey building.",
+      "Tall, thick spruce trees nearly obscure the entrance to an old cemetery.  Between two of the sharply-scented trees, you glimpse white fields and a dull grey building."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3180": "northwest",
+      "3182": "go cemetery"
+    },
+    "timeto": {
+      "3180": 0.2,
+      "3182": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      851,
+      1081,
+      863,
+      1093
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "buckthorn berry",
+      "crowberry",
+      "ephlox moss",
+      "fiddlehead fern",
+      "frostflower",
+      "handful of pinenuts",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snowberries",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some pine needles",
+      "some tree bark",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "winter rose",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      4128062
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18780,
+    "title": [
+      "[Spitfire, Forward Deckhouse]"
+    ],
+    "description": [
+      "Bunks line the walls of the deckhouse.  Beneath each bunk sits a highly polished, wooden sea chest with shining brass hardware.  The bunks are strung with heavy hemp cording, and a blanket rests at the foot of each, neatly folded.  A small window on the forward bulkhead offers light, amplified by the pristine white walls."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18779": "go door",
+      "18945": "south"
+    },
+    "timeto": {
+      "18779": 0.2,
+      "18945": 0.2
+    }
+  }
+}

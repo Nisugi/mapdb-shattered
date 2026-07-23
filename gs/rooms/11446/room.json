@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 11446,
+    "title": [
+      "[Maelstrom Bay, Surface]"
+    ],
+    "description": [
+      "The green waters of Maelstrom Bay stretch out in all directions.  Swells roll in from the great western sea without interruption.  A sharp current prohibits movement to the west.  To the east, the mainland is marked by a sheer, rocky cliff."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, northwest, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11439": ";e if checkspell(112) then move 'east' else move 'swim east' end; waitrt?",
+      "11445": ";e if checkspell(112) then move 'northwest' else move 'swim northwest' end; waitrt?",
+      "11447": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?",
+      "11455": ";e if checkspell(112) then move 'northeast' else move 'swim northeast' end; waitrt?",
+      "11462": ";e move 'swim down'; waitrt?",
+      "16041": ";e if checkspell(112) then move 'north' else move 'swim north' end; waitrt?"
+    },
+    "timeto": {
+      "11439": 2.0,
+      "11445": 2.0,
+      "11447": 2.0,
+      "11455": 2.0,
+      "11462": 3.0,
+      "16041": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      675,
+      1260,
+      685,
+      1270
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304020
+    ]
+  }
+}

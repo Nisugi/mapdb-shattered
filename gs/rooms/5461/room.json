@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 5461,
+    "title": [
+      "[Vornavis, Peasant Holdings]"
+    ],
+    "description": [
+      "A large wheeled produce cart sits abandoned next to an irrigation pool.  Several wooden ladders and large wicker baskets lie strewn about the cart as if the pickers had fled the area in a rush.  An odd leathery sound seems to emanate from the shadowed boughs of the ancient apple trees."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, west, northwest"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "5454": "northwest",
+      "5456": "northeast",
+      "5457": "north",
+      "5462": "west",
+      "5463": "east"
+    },
+    "timeto": {
+      "5454": 0.2,
+      "5456": 0.2,
+      "5457": 0.2,
+      "5462": 0.2,
+      "5463": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      1279,
+      701,
+      1289,
+      711
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2130121
+    ]
+  }
+}

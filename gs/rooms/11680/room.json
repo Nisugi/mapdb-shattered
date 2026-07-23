@@ -1,0 +1,81 @@
+{
+  "room": {
+    "id": 11680,
+    "title": [
+      "[Ghastly Swamp, Foggy Path]"
+    ],
+    "description": [
+      "The thick fog reduces visibility to the surrounding reeds, great brown and tan stalks that rise high over head and frame the twisting soggy pathway.  Muted screams from unknown inhabitants filter through the thick, white wall of mist that hides their origin and location.  Occasionally, something splashes through the water and mud just beyond the wall of reeds, drawing close, then fading away.",
+      "The thick fog reduces visiblity to the surrounding reeds, great brown and tan stalks that rise high over head and frame the twisting soggy pathway.  Muted screams from unknown inhabitants filter through the thick, white wall of mist that hides their origin and location.  Occasionally, something splashes through the water and mud just beyond the wall of reeds, drawing close, then fading away."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11679": "northwest",
+      "11681": "northeast"
+    },
+    "timeto": {
+      "11679": 0.2,
+      "11681": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      97,
+      1233,
+      107,
+      1243
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "some aloeas stem",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some talneo root",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "white alligator lily",
+      "white spider lily",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      376003
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12344,
+    "title": [
+      "[The Rift]"
+    ],
+    "description": [
+      "An immense statue stands before you towering hundreds of feet high, giving you an excellent view of its ankle.  The statue has a large, muscular frame, and is resting his hands on the pommel of a two-handed sword.  As you look up the statue's length, you realize it has one fatal flaw - it's headless."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest",
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the Rift",
+    "wayto": {
+      "12091": "northwest"
+    },
+    "timeto": {
+      "12091": 0.2
+    },
+    "image": "imt-rift-1554575848.png",
+    "image_coords": [
+      131,
+      1193,
+      141,
+      1203
+    ],
+    "tags": [
+      "slime-covered grave blossom",
+      "twisted black mawflower"
+    ]
+  }
+}

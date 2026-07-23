@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 7723,
+    "title": [
+      "[Caverns, Tunnel]"
+    ],
+    "description": [
+      "The floor of the tunnel slopes upward, and a number of large stones lie piled against the walls in small, uneven pyramids.  The raised part of the cavern floor is dry and rough, and a few patches of moss, dried lichen and seaweed provide a mottled carpet."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7719": "north",
+      "7722": "northeast",
+      "7724": "west"
+    },
+    "timeto": {
+      "7719": 0.2,
+      "7722": 0.2,
+      "7724": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      295,
+      1466,
+      305,
+      1476
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:lesser shade",
+      "creature:pale crab",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2163616
+    ]
+  }
+}

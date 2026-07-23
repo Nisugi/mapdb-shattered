@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 8836,
+    "title": [
+      "[Gnoll Street, Dead End]"
+    ],
+    "description": [
+      "The road ends at the back wall of an inn that rises two stories above you.  Clinging vines of ivy climb the stone wall, thriving in the shade and spreading onto the nearby cottages, and patches of flowering weeds and grass grow thickly in the corners."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8835": "south"
+    },
+    "timeto": {
+      "8835": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      253,
+      685,
+      273,
+      705
+    ],
+    "uid": [
+      701362
+    ]
+  }
+}

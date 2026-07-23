@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 6275,
+    "title": [
+      "[Kobold Village]"
+    ],
+    "description": [
+      "A little circle of huts have collapsed inward on themselves, leaning together for support like a group of their owners in a drunken stupor.  Around them, a twisted octopus of metal extends its tentacles.  The strange conglomeration of metal debris at first appears to be some hellish sculpture, but closer inspection, by sight and smell, suggests it is an animal cage."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6264": "northeast",
+      "6276": "go slab",
+      "6282": "west"
+    },
+    "timeto": {
+      "6264": 0.2,
+      "6276": 0.2,
+      "6282": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      202,
+      453,
+      212,
+      463
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:big ugly kobold",
+      "creature:kobold",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      373010
+    ]
+  }
+}

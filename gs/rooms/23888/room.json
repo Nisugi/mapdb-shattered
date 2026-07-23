@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23888,
+    "title": [
+      "[Moonsedge Castle, Well]"
+    ],
+    "description": [
+      "A covered well sits at the intersection of two flagstone paths, one winding toward the castle entrance in the east and the other dwindling as it meanders northward.  The sounds of flowing water echo up from below, crisply musical.  A number of pottery jugs rest next to the well, consumed by the high grasses during the flora's unfettered growth."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23887": "southwest",
+      "23889": "northwest",
+      "23890": "southeast"
+    },
+    "timeto": {
+      "23887": 0.2,
+      "23889": 0.2,
+      "23890": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      684,
+      705,
+      706,
+      729
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577109
+    ]
+  }
+}

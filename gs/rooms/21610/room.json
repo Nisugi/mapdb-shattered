@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21610,
+    "title": [
+      "[Kraken's Fall, Logging Colony]"
+    ],
+    "description": [
+      "Built against the rough stockade fence that encircles the colony, a set of stone reinforced stairs climbs to a parapet built along the top of the wall.  Water sluiced through gutters along the roof of a fortified tower spills upon the ground, creating a muddy mess that the locals avoid by making walkways of rough oak planks.  A large blackened fist painted within a canary yellow sun decorates the lowest floor of the tower."
+    ],
+    "paths": [
+      "Obvious paths: south, west",
+      "Obvious paths: east, southeast, south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21602": "south",
+      "21604": "west",
+      "21611": "go stairs",
+      "22167": "east",
+      "22180": "southeast"
+    },
+    "timeto": {
+      "21602": 0.2,
+      "21604": 0.2,
+      "21611": 0.2,
+      "22167": 0.2,
+      "22180": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      803,
+      108,
+      814,
+      121
+    ],
+    "uid": [
+      589001
+    ]
+  }
+}

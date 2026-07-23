@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 24041,
+    "title": [
+      "[Isle of Ornath, Pentas Avenue]"
+    ],
+    "description": [
+      "Smooth gold-veined tiles line the narrow lane, their edges inlaid with red, blue, green, black, and white circles that overlap in labyrinthine designs.  Verdant cypress trees sway in a breeze that hints at the scent of the sea, heady roses, and delectable cuisines, while the star-spangled night sky enhances the soft glow of the distant travertine spire."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24040": "south",
+      "24042": "north",
+      "24086": "west",
+      "24100": "east"
+    },
+    "timeto": {
+      "24040": 0.2,
+      "24042": 0.2,
+      "24086": 0.2,
+      "24100": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      918,
+      1139,
+      945,
+      1165
+    ],
+    "uid": [
+      7110003
+    ]
+  }
+}

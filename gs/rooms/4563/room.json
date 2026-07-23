@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 4563,
+    "title": [
+      "[Griffin's Keen, Corrie]"
+    ],
+    "description": [
+      "The rock face rising out of the snow at your feet is completely featureless.  A thick rope, crusted in ice and apparently secured above, turns slowly in the ever-present wind."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4562": "climb rope",
+      "4601": "east",
+      "9881": "go spot"
+    },
+    "timeto": {
+      "4562": 0.2,
+      "4601": 0.2,
+      "9881": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      662,
+      331,
+      672,
+      341
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302152
+    ]
+  }
+}

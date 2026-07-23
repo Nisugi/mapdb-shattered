@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11373,
+    "title": [
+      "[Council Library]"
+    ],
+    "description": [
+      "Once the private library of the magi, this room appears to have been ransacked in earlier times.  Three desks, three chairs, and a large sculpture of a knight slaying a small drake remain.  The understated elegance of the chamber is hinted at by the exquisitely carved bookshelves, still lined with the remains of books, tomes, scrolls and letters."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11372": "west"
+    },
+    "timeto": {
+      "11372": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      296,
+      1089,
+      306,
+      1099
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377012
+    ]
+  }
+}

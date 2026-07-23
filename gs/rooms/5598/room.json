@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 5598,
+    "title": [
+      "[Mercantylers' Storage Warehouse]"
+    ],
+    "description": [
+      "This dimly lit room appears to be an entryway which opens out and leads to the south."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5580": "out",
+      "5599": "south"
+    },
+    "timeto": {
+      "5580": 0.2,
+      "5599": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      2120201
+    ]
+  }
+}

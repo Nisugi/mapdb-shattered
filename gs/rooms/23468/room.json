@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23468,
+    "title": [
+      "[Unknown]"
+    ],
+    "description": [
+      "Beneath a crimson sky, a lush jungle extends as far the eye can see with vibrant, deep cerulean foliage.  Skeletal parrots watch the movement below from atop their leafy perches, especially the struggle of some poor unfortunate creature being devoured by a carnivorous pink and yellow flower.  A raging green waterfall tumbles off a steep cliff nearby, the viridian water teeming with bony fish.  A pair of glowing eyes peer out of a hollow tree stump.  The bizarrely picturesque area is disturbingly absent in all other sensation."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23469": "go waterfall",
+      "23470": "go stump"
+    },
+    "timeto": {
+      "23469": 0.2,
+      "23470": 0.2
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      482,
+      322,
+      521,
+      360
+    ],
+    "uid": [
+      668010
+    ]
+  }
+}

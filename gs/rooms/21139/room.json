@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21139,
+    "title": [
+      "[Reim Settlement, Dungeon]"
+    ],
+    "description": [
+      "The stairwell ends abruptly in a pit of cracked, moss-covered cobblestone, a crater amidst the otherwise smooth flooring of the dungeon.  A single torch with bits of dried blood on the marred handle is affixed to one wall.  Past the rubble, the dungeon opens up, but the sputtering torchlight gives no clues as to what may be found."
+    ],
+    "paths": [
+      "Obvious exits: south, up"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21138": "up",
+      "21187": "south"
+    },
+    "timeto": {
+      "21138": 0.2,
+      "21187": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      211,
+      638,
+      221,
+      651
+    ]
+  }
+}

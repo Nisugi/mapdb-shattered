@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21018,
+    "title": [
+      "[Grandmaster's Quarters]"
+    ],
+    "description": [
+      "Warmth extends from the marble fireplace in the corner to every other point in the room, including the large, four-poster bed on the opposite wall.  A mahogany armoire and dresser set flank the fireplace, while a small window is cracked open to allow fresh air to flow through the room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21017": "go door",
+      "21019": "go arch"
+    },
+    "timeto": {
+      "21017": 0.2,
+      "21019": 0.2
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22997,
+    "title": [
+      "[Gleyminn Anni River, Pool]"
+    ],
+    "description": [
+      "Formed by an ancient landslide, the river waters flow into a substantial pool before tumbling down over a natural dam in a crooked line of rocks.  High on an illuminated ridge, an extensive orchard filled with apple and nut trees glows like a smoldering ember against the darkened hills.  A small fleet of boats are left unattended near the shore."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22892": "go shore",
+      "22996": ";e dothistimeout 'push west',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22892": 0.2,
+      "22996": 3.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1678,
+      452,
+      1701,
+      473
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083428
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 2816,
+    "title": [
+      "[Northern Mountains, Bluff]"
+    ],
+    "description": [
+      "The trees open into a clearing bound on one side by a fallen log.  The tree trunk's wood is rotted in parts, and coated with thick moss and snow elsewhere.  It points away from the thick stands of pines, as if gesturing to the south where the ground disappears, dropping into a sheer cliff of granite that shelters a pool nestled at its feet."
+    ],
+    "paths": [
+      "Obvious paths: northeast, down"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2815": ";e fput 'search'\nmove 'go trail'",
+      "2817": "down",
+      "2821": "northeast"
+    },
+    "timeto": {
+      "2815": 0.2,
+      "2817": 0.2,
+      "2821": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      431,
+      1282,
+      441,
+      1292
+    ],
+    "tags": [
+      "angelica root",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "moonflower",
+      "moonflowers",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some frostweed",
+      "some pine needles",
+      "some tree bark",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4563019
+    ]
+  }
+}

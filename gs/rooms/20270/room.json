@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20270,
+    "title": [
+      "[The Betterment Boutique, Entry]"
+    ],
+    "description": [
+      "A combination of pale blues and dark blues spill down from the silver tent's ceiling, the lengths of fabric anything but asymmetrical in their placement and patterning.  Accenting the fabric and lighting the largely open tent are a plethora of lanterns lit with brightly burning flames, and the smoke rising out of them creates a dull haze that hangs in the air.  Tall unlit candles border walkways that lead farther into the tent.  Just beyond the entrance, a small plaque sits atop a black wood table."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west, northwest, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20269": "out",
+      "20446": "northwest",
+      "20447": "west",
+      "20448": "northeast"
+    },
+    "timeto": {
+      "20269": 0.2,
+      "20446": 0.2,
+      "20447": 0.2,
+      "20448": 0.2
+    }
+  }
+}

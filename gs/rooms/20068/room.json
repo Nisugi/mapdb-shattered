@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20068,
+    "title": [
+      "[Monsoon Jungle, Sandbar]"
+    ],
+    "description": [
+      "At this end of the sandbar, all views of the surrounding sea remain concealed beneath the persistent island mist.  Rock material abounds, jutting dangerously out of the ground in many places.  A series of irregular stones, each double the size of a human fist, form an oval around a shallow depression in the dark sand."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20054": "northwest"
+    },
+    "timeto": {
+      "20054": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1701,
+      500,
+      1721,
+      518
+    ]
+  }
+}

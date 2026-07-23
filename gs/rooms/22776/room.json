@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22776,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Large and small pavers decorate the cobblestone street along the western section of the road, while the eastern section is comprised of a curving boardwalk that allows for passage through a tangled bog towards homes and stores built on stilts.  Slipping towards the Gleyminn Anni river, an uneven luminescent azure stone path disappears into the dense foliage that hides the water from sight."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22767": "northeast",
+      "22768": "southwest",
+      "22780": "go path"
+    },
+    "timeto": {
+      "22767": 0.2,
+      "22768": 0.2,
+      "22780": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      602,
+      555,
+      625,
+      575
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083029
+    ]
+  }
+}

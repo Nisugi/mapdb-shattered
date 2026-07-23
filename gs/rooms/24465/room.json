@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24465,
+    "title": [
+      "[Thunder Plateau]"
+    ],
+    "description": [
+      "Constant droplet impacts generate endless capillary waves in sizable rainwater puddles that have formed outside a dark tunnel, which appears to curve sharply to the southwest and disappear into sheer darkness.  Years of foot traffic and windblown techniques have left elaborate designs along the southern granite barricade."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24466": "go tunnel",
+      "24464": "up"
+    },
+    "timeto": {
+      "24466": 0.2,
+      "24464": 0.2
+    },
+    "uid": [
+      13150310
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 155,
+    "title": [
+      "[Ta'Illistim, BriarStone Court]"
+    ],
+    "description": [
+      "A mordant odor descends from the smoking chimney of a sturdy little building on the east side of the court.  From the deeply recessed windows, it appears that the walls of the building have been constructed out of a double layer of heavy granite blocks, though for what purpose you cannot imagine.  A tarnished brass sign is set into the iron-banded thanot doors leading into the establishment."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "7": "south",
+      "156": "west",
+      "208": "southwest",
+      "13051": "go supply"
+    },
+    "timeto": {
+      "7": 0.2,
+      "156": 0.2,
+      "208": 0.2,
+      "13051": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      529,
+      356,
+      552,
+      379
+    ],
+    "uid": [
+      13101022
+    ]
+  }
+}

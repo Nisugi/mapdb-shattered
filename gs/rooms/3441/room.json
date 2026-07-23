@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3441,
+    "title": [
+      "[Icemule, Bootlegger's Alley]"
+    ],
+    "description": [
+      "The cobblestone alley is slick in some places, covered in frozen puddles.  Patches of snow and ice hang from the eaves of various short buildings that are spread out on either side of the alley.  To the south, you can see the gleam of sunlight reflecting off the icy wall.",
+      "The cobblestone alley is slick in some places, covered in frozen puddles.  Patches of snow and ice hang from the eaves of various short buildings that are spread out on either side of the alley.  To the south, you can see the gleam of moonlight reflecting off the icy wall."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3439": "east",
+      "3442": "west"
+    },
+    "timeto": {
+      "3439": 0.2,
+      "3442": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      298,
+      1399,
+      316,
+      1417
+    ],
+    "uid": [
+      735025
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 8481,
+    "title": [
+      "[Temple, Attic]"
+    ],
+    "description": [
+      "The floor creaks beneath your feet.  It seems to give a little, and you carefully test where you put your feet with each step, for fear that you will fall through.  Upended boxes line the walls, their contents spilling from their mouths.  To the south, the attic grows brighter, as if from sunlight through a window."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the Temple of Love",
+    "wayto": {
+      "8480": "west",
+      "8482": "south"
+    },
+    "timeto": {
+      "8480": 0.2,
+      "8482": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      65,
+      754,
+      75,
+      764
+    ],
+    "tags": [
+      "creature:nedum vereri",
+      "no forageables"
+    ],
+    "uid": [
+      2155047
+    ]
+  }
+}

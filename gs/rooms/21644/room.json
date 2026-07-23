@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21644,
+    "title": [
+      "[Muddy Village, Commons]"
+    ],
+    "description": [
+      "Tucked away from the rest of the village, one dilapidated hut sits close to Widowmaker's Road, which passes to the south.  Sounds filter in from travelers on the road, making this a less than desirable spot for a homestead.  Some overgrown weeds have invaded the doorless entry of the simple mud and stick abode, and tracks of animals leading to and from the structure suggest it is not completely abandoned."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21636": "northwest",
+      "21645": "go hut",
+      "21650": "northeast"
+    },
+    "timeto": {
+      "21636": 0.2,
+      "21645": 0.2,
+      "21650": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      824,
+      218,
+      839,
+      231
+    ],
+    "uid": [
+      7128015
+    ]
+  }
+}

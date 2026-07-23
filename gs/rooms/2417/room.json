@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2417,
+    "title": [
+      "[Corleo's Cartography]"
+    ],
+    "description": [
+      "Thousands of scrolls sit neatly in an oversized bookshelf, each neatly placed in its own beautifully lacquered pigeonhole and clearly labelled.  A drawing table erected in the corner has a piece of fresh clean parchment tacked to it, and several pots of tightly closed ink sit nearby, ready for use.  A huge skylight above showers the small, clean shop with soft light."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2416": "out"
+    },
+    "timeto": {
+      "2416": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      760,
+      1232,
+      796,
+      1268
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4049020
+    ]
+  }
+}

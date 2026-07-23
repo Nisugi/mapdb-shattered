@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 7393,
+    "title": [
+      "[Mine Shaft]"
+    ],
+    "description": [
+      "The shaft comes to an abrupt end as the ceiling begins to slope rapidly downward to meet the floor.  The wall juts sharply underneath itself and you can see the ground reaching far underneath it."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7328": ";e move 'crawl hole'; fput 'stand' unless standing?",
+      "7392": "west"
+    },
+    "timeto": {
+      "7328": 0.4,
+      "7392": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1438,
+      338,
+      1448,
+      348
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some blue moss",
+      "some cave moss",
+      "some shadowlace moss"
+    ],
+    "uid": [
+      389057
+    ]
+  }
+}

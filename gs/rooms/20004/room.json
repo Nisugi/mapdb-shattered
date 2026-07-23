@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 20004,
+    "title": [
+      "[Circle of Trees, Platform Level]"
+    ],
+    "description": [
+      "Several wide planks and boards have been affixed to the massive teak tree that rises even further above this level with its spreading branches.  Twin rope bridges stretch in opposite directions, heading to neighboring platforms, and allowing access to other areas within the circle of trees.  From here, a trail of evenly spaced grooves heads down to ground level.  Hanging lanterns made with green glass jars illuminate the shady area, adding even more green to the verdant space."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20003": "go grooves",
+      "20026": "go moss",
+      "20028": "go bridge",
+      "20029": "go hut",
+      "20031": "west",
+      "20036": "east"
+    },
+    "timeto": {
+      "20003": 0.2,
+      "20026": 0.2,
+      "20028": 0.2,
+      "20029": 0.2,
+      "20031": 0.2,
+      "20036": 0.2
+    }
+  }
+}

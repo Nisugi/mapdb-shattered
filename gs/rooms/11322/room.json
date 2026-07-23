@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11322,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The walkway heads southwest around to the front of the old stone building.  Towards the east it forks, circling to the north and south of the old dry fountain.  A cold clammy breeze blows through the area, sending you into a fit of shivering."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11160": "southeast",
+      "11161": "northeast",
+      "11293": "southwest"
+    },
+    "timeto": {
+      "11160": 0.2,
+      "11161": 0.2,
+      "11293": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      913,
+      661,
+      923,
+      671
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102032
+    ]
+  }
+}

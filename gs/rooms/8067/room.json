@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 8067,
+    "title": [
+      "[Luinne Bheinn, Cliff]"
+    ],
+    "description": [
+      "Smooth granite makes getting a purchase difficult, though the climb up is decidedly easier than the steep mountainside that awaits below.  An eerie strain drifts down occasionally from the pass further up."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8065": "climb mountainside",
+      "8068": "up"
+    },
+    "timeto": {
+      "8065": 0.2,
+      "8068": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      667,
+      865,
+      677,
+      875
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:mountain rolton",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251010
+    ]
+  }
+}

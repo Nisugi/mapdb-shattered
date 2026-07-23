@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22963,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "Curiously absent of birdsong, the thickening woods on either side of the somber river echo the sound of dry branches scraping against each other as an errant breeze sweeps through.  Heavy mists obscure the treetops along the banks with sullen clouds constantly changing shape."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "wayto": {
+      "22962": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?",
+      "22964": ";e dothistimeout 'push east',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22962": 0.2,
+      "22964": 3.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      867,
+      761,
+      889,
+      783
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083394
+    ]
+  }
+}

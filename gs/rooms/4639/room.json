@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 4639,
+    "title": [
+      "[Cysaegir, Citadel Bailey]"
+    ],
+    "description": [
+      "Twin towers stand as sentinels to a vaulted archway leading out to the town common.  The adjoining walls extend to encircle a grassy bailey, until they butt up against the stony face of the mountainside.  Across from the granite facade of the bank is a pale stone gate that gives entrance to a verdant corral near the wooden hostelry.",
+      "Twin towers stand as sentinels to a vaulted archway leading out to the town common.  The adjoining, thick stone walls extend to encircle a grassy bailey, until they butt up against the stony face of the granite mountainside.  Protected within this small fortress are a rustic wooden hostelry and the grey granite facade of the bank."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the village of Cysaegir",
+    "wayto": {
+      "4638": "go archway",
+      "4686": "go bank",
+      "4687": "go hostelry"
+    },
+    "timeto": {
+      "4638": 0.2,
+      "4686": 0.2,
+      "4687": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      85,
+      377,
+      108,
+      401
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      14050037
+    ]
+  }
+}

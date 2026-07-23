@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1333,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "A chilly, moisture-laden breeze blows over the edge of the plateau to the west.  It continues across the plain, tumbling weeds in a bounding dance.  Further to the south, mountain peaks rise in the distance."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1332": "northeast",
+      "1334": "south"
+    },
+    "timeto": {
+      "1332": 0.2,
+      "1334": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      127,
+      923,
+      137,
+      933
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024011
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 13437,
+    "title": [
+      "[Ta'Illistim, Catacombs]"
+    ],
+    "description": [
+      "At the far end of this subterranean granite tunnel, a darkened opening resembling a gaping maw seems to beckon, while a nearby trickle of light provides a welcome refuge."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13244": "east",
+      "13438": "west"
+    },
+    "timeto": {
+      "13244": 0.2,
+      "13438": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      219,
+      984,
+      241,
+      1005
+    ],
+    "uid": [
+      13117005
+    ]
+  }
+}

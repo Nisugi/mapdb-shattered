@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 2102,
+    "title": [
+      "[Teras Isle, Fhorian Village]"
+    ],
+    "description": [
+      "A stray breeze from the west brings with it a rancid scent of decay that is strong enough to mask even the smell of burned wood and cinders so prevalent in this ghost town."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, west"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2090": "east",
+      "2091": "southeast",
+      "2101": "west",
+      "2103": "go warehouse",
+      "2107": "go house"
+    },
+    "timeto": {
+      "2090": 0.2,
+      "2091": 0.2,
+      "2101": 0.2,
+      "2103": 0.2,
+      "2107": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      965,
+      1170,
+      975,
+      1180
+    ],
+    "tags": [
+      "some motherwort"
+    ],
+    "uid": [
+      3030230
+    ]
+  }
+}

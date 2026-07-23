@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10876,
+    "title": [
+      "[River's Rest, Olive Grove]"
+    ],
+    "description": [
+      "Fireflies wink in and out of sight as they flit through the olive grove.  The pallid light of the lanterns hung among the branches of the trees is enough to reveal the outlines of a few stucco buildings.  The air is redolent with the pleasant smell of ripening olives.  A blue riverstone bench sits beneath a particularly well-pruned tree.",
+      "Birdsong drifts faintly through the olive grove, providing a delicate and melodious environment for the pastel-colored stucco buildings scattered among the trees.  The air is redolent with the pleasant smell of ripening olives.  A blue riverstone bench sits beneath a particularly well-pruned tree."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south"
+    ],
+    "wayto": {
+      "10874": "southeast",
+      "10875": "east",
+      "10877": "south",
+      "16042": "go riverstone shop",
+      "16044": "go building",
+      "16045": "go stucco shop",
+      "16104": "go small hut"
+    },
+    "timeto": {
+      "10874": 0.2,
+      "10875": 0.2,
+      "10877": 0.2,
+      "16042": 0.2,
+      "16044": 0.2,
+      "16045": 0.2,
+      "16104": 0.2
+    },
+    "tags": [
+      "some acantha leaf",
+      "some talneo root",
+      "some torban leaf"
+    ]
+  }
+}

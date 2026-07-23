@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 10888,
+    "title": [
+      "[Fleet Captain's Yard]"
+    ],
+    "description": [
+      "This small yard is bounded on the east by the walls of the Captain's Quarters, on the west by a reed-lined creek, and on the northeast by the tall stucco wall of the River's Rest Hoosegow.  A rabbit hutch stands against the wall of the Captain's Quarters.  A pathway leads north between the creek and the Hoosegow wall.  The fetid smell of the slow-moving creek water competes with the acrid smell of the hutch.  The moons glint off the surface of the creek.",
+      "This small yard is bounded on the east by the walls of the Captain's Quarters, on the west by a reed-lined creek, and on the northeast by the tall stucco wall of the River's Rest Hoosegow.  A rabbit hutch stands against the wall of the Captain's Quarters.  A pathway leads north between the creek and the Hoosegow wall.  The fetid smell of the slow-moving creek water competes with the acrid smell of the hutch."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10887": "go quarters",
+      "10889": "north",
+      "17680": "crawl hutch"
+    },
+    "timeto": {
+      "10887": 0.2,
+      "10889": 0.2,
+      "17680": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1385,
+      926,
+      1408,
+      949
+    ],
+    "uid": [
+      5007200
+    ]
+  }
+}

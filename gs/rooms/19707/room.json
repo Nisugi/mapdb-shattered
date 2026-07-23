@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 19707,
+    "title": [
+      "[Etesian Villa, Landing]"
+    ],
+    "description": [
+      "Carpeted by a muted burgundy woven rug, the small patch of solid ground here at the top of the stairs is bordered by a rosewood-paneled wall that boasts a curved ebonwood arch, a pale linden door, and a curved golden doorway.  Through the former, the mingling scents of tobacco and alcohol exude in an invisible cloud.  Flanking the doors are two ensconced gold oil lanterns that easily illuminate the small space."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19703": "go stairs",
+      "19709": "go doorway",
+      "19710": "go linden door",
+      "19711": "go arch"
+    },
+    "timeto": {
+      "19703": 0.2,
+      "19709": 0.2,
+      "19710": 0.2,
+      "19711": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      376,
+      847,
+      500,
+      900
+    ],
+    "uid": [
+      4002608
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20523,
+    "title": [
+      "[Caligos Isle, Village Edge]"
+    ],
+    "description": [
+      "Vines drape from the high granite wall that disappears into the sky, the stone's dark face and towering height looming ominously over the small village.  Cracked barrels, discarded wagon wheels, and piles of warped boards lie broken upon the ground and display signs of long exposure to water and other elements.  Cracked coral, dried-out seaweed, and tangles of kelp rest in huge piles throughout the area, the strange aquatic flora looking out of place in the jungle-like foliage."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20521": "southwest",
+      "20528": "go fissure",
+      "20529": "northwest",
+      "20535": "west"
+    },
+    "timeto": {
+      "20521": 0.2,
+      "20528": 0.2,
+      "20529": 0.2,
+      "20535": 0.2
+    }
+  }
+}

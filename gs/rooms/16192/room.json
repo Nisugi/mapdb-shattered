@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 16192,
+    "title": [
+      "[Beacon Hall, Dock]"
+    ],
+    "description": [
+      "A well-built stone pier juts out into the bay at the foot of a long stairway carved from the face of the cliff."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "16193": "climb stairway",
+      "16207": "go gangplank"
+    },
+    "timeto": {
+      "16193": 0.2,
+      "16207": 0.2
+    }
+  }
+}

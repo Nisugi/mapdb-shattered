@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 12846,
+    "title": [
+      "[A Dark Building]"
+    ],
+    "description": [
+      "A high, vaulted window arcs up the northern wall, its glass clouded and punctuated by blots of accumulated grit.  Sunlight streams through in fractured, dim beams, illuminating the large counter that stands underneath it, its gilded edges lustrous and its glass panes crystal clear.  Numerous herbs and plants are placed haphazardly upon many shelves near the ceiling, and an intoxicating mix of pungent aromas wafts through the area.",
+      "A high, vaulted window arcs up the northern wall, its glass clouded and punctuated by blots of accumulated grit.  Moonlight streams through in pale, hazy beams, illuminating the large counter that stands underneath it, its gilded edges lustrous and the glass panes crystal clear.  Numerous herbs and plants are placed haphazardly upon many shelves near the ceiling, and an intoxicating mix of pungent aromas wafts through the area."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "12845": "southeast",
+      "12847": "southwest"
+    },
+    "timeto": {
+      "12845": 0.2,
+      "12847": 0.2
+    }
+  }
+}

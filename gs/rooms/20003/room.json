@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20003,
+    "title": [
+      "[Circle of Trees, Entry]"
+    ],
+    "description": [
+      "The pathway to this secluded circle of trees is flanked by low burning torches set into the ground.  Encroaching on either side, the edge of the jungle creates a green tunnel through which only the barest glimpse of the vegetation beyond can be seen.  The ring of trees stretches to the east and west, and a bright glow beckons from the clearing in the center.  Nearby, a tall teak tree with a massively thick trunk looms overhead and a trail of evenly spaced grooves leads up into its height."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20002": "go pathway",
+      "20004": "go grooves",
+      "20017": "west",
+      "20021": "east"
+    },
+    "timeto": {
+      "20002": 0.2,
+      "20004": 0.2,
+      "20017": 0.2,
+      "20021": 0.2
+    }
+  }
+}

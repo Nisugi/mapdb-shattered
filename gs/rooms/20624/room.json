@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20624,
+    "title": [
+      "[Bolt From The Blue]"
+    ],
+    "description": [
+      "The narrow walls are painted in shades of midnight blue and stormy grey, the paler hues sweeping in spiraling arcs around a rectangular seascape painting at the back.  On opposite sides of the room, a dark-grained mistwood case and a carved white pine chest symmetrically mirror the position of a broad willow-planked hutch, each container illuminated by a solitary hanging silver lantern."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20623": "out",
+      "20663": "south"
+    },
+    "timeto": {
+      "20623": 0.2,
+      "20663": 0.2
+    },
+    "uid": [
+      8212607
+    ]
+  }
+}

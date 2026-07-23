@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24343,
+    "title": [
+      "[A Dark Tunnel]"
+    ],
+    "description": [
+      "It is very dark inside this tunnel.  The floor continues to rise as loose bits of rock crunch underfoot."
+    ],
+    "paths": [
+      "Obvious exits: northwest, out"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24344": "northwest",
+      "24342": "out"
+    },
+    "timeto": {
+      "24344": 0.2,
+      "24342": 0.2
+    },
+    "uid": [
+      13018003
+    ]
+  }
+}

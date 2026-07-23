@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 13532,
+    "title": [
+      "[Silverwood Manor, Vestibule]"
+    ],
+    "description": [
+      "The polished mahogany of the high, arching ceilings in this chamber is a stark contrast to the alabaster stone of the reinforcing ribbed vaults.  Dangling from the center vault is a gleaming chain of silver links, suspending a softly glowing globe of crackled glass.  A silver-threaded tapestry hangs next to a spindly black willow table that is pushed against the wall.  Opposite the entry door, the area widens considerably to allow space for a dramatic staircase of silver-flecked white marble."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13533": "go staircase",
+      "14002": "west",
+      "14005": "east",
+      "14659": ";e UserVars.silverwood_manor_town = nil; move 'go door'",
+      "15606": ";e UserVars.silverwood_manor_town = nil; move 'go door'",
+      "19640": ";e UserVars.silverwood_manor_town = nil; move 'go door'"
+    },
+    "timeto": {
+      "13533": 0.2,
+      "14002": 0.2,
+      "14005": 0.2,
+      "14659": ";e if UserVars.silverwood_manor_town == 'Ta\\'Vaalor'; 0.2; else; nil; end",
+      "15606": ";e if UserVars.silverwood_manor_town == 'Icemule Trace'; 0.2; else; nil; end",
+      "19640": ";e if UserVars.silverwood_manor_town == 'Wehnimer\\'s Landing'; 0.2; else; nil; end"
+    },
+    "image": "silverwood_manor-1378538823.png",
+    "image_coords": [
+      464,
+      995,
+      531,
+      1062
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3248,
+    "title": [
+      "[A Frozen Battlefield]"
+    ],
+    "description": [
+      "Snowdrifts cover the area in random patterns, the swirling wind leaving nothing of permanence within this wasteland of ice and frost.  The gusting wind bites deep, reinforcing the unrelenting chill."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, west"
+    ],
+    "location": "the Ice Plains",
+    "wayto": {
+      "3249": "southeast"
+    },
+    "timeto": {
+      "3249": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      68,
+      428,
+      78,
+      438
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      7502010
+    ]
+  }
+}

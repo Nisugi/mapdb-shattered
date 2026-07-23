@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21134,
+    "title": [
+      "[Reim Settlement, Courtyard]"
+    ],
+    "description": [
+      "The cobblestone paths leading from the north and south come together here, forming one path to the west.  Set near the center of the two paths is an ethereal lamp hung from a long iron post, offering heatless light.  Below, errant pieces of straw line the sides of the path, accompanied by small brown apple-shaped objects."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21133": "southeast",
+      "21135": "west",
+      "21141": "northeast"
+    },
+    "timeto": {
+      "21133": 0.2,
+      "21135": 0.2,
+      "21141": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      274,
+      540,
+      287,
+      552
+    ]
+  }
+}

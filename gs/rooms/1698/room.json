@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 1698,
+    "title": [
+      "[Bottom of the Well]"
+    ],
+    "description": [
+      "The damp stone walls of the well rise steeply, ending in a dark circle of star-filled sky.  Water trickles down the stone walls and drips onto the muddy floor with a soft, repetitious plop.  On the southern wall is the entrance to a narrow tunnel.",
+      "The damp stone walls of the well rise steeply, ending in a bright blue circle of cloudless sky.  Water trickles down the stone walls and drips onto the muddy floor with a soft, repetitious plop.  On the southern wall is the entrance to a low tunnel."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Teorainn Dale",
+    "wayto": {
+      "1697": ";e empty_hands; move 'climb wall'; fill_hands",
+      "1699": "south"
+    },
+    "timeto": {
+      "1697": 0.2,
+      "1699": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1161,
+      1051,
+      1171,
+      1061
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13024080
+    ]
+  }
+}

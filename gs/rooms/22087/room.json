@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22087,
+    "title": [
+      "[Eldurhaart, Village Lane]"
+    ],
+    "description": [
+      "Crushed white stones form a path between looming longhouses, their walls imposing and dark in the perennial twilight.  Garlands of hardy arctic flowers stream from the eaves high above.  Wind whistles through the space between the two great dwellings, carrying hints of a hot iron tang from the north."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22086": "south",
+      "22088": "north"
+    },
+    "timeto": {
+      "22086": 0.2,
+      "22088": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1225,
+      721,
+      1240,
+      736
+    ],
+    "uid": [
+      7503343
+    ]
+  }
+}

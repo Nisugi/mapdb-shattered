@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24506,
+    "title": [
+      "[Raining Caves, Tunnel]"
+    ],
+    "description": [
+      "Oversized and extremely hairy, a fast-moving shadow scampers along the wall and disappears into a narrow cavity.  Darkness is extreme, and intermittent sparkles of silver-blue flecks imbedded in the granite give minimal insight to spacial location.  Wafts of fresh rain sneak past but are quickly overtaken by unpleasant scents that border on noxious."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24507": "south",
+      "24505": "east"
+    },
+    "timeto": {
+      "24507": 0.2,
+      "24505": 0.2
+    },
+    "uid": [
+      13150111
+    ]
+  }
+}

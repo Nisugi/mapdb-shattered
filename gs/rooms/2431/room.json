@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 2431,
+    "title": [
+      "[Icemule Trace Clerks Suite]"
+    ],
+    "description": [
+      "The wide hallway leading from the east branches north and south as it continues to the west.  Two white marble benches covered with blackworked cushions sit low to the floor on either side of a large painting that hangs on the south wall."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2430": "east",
+      "2432": "northwest",
+      "2433": "southwest",
+      "2437": "go door"
+    },
+    "timeto": {
+      "2430": 0.2,
+      "2432": 0.2,
+      "2433": 0.2,
+      "2437": 0.2
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7030,
+    "title": [
+      "[Castle Darkstone, Outer Ward]"
+    ],
+    "description": [
+      "Rubble and blocks of stone from the shattered remains of the main southeast tower have all but filled the space between the walls to the east, making further passage in that direction quite impossible."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7029": "west"
+    },
+    "timeto": {
+      "7029": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      543,
+      562,
+      553,
+      572
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:lesser stone gargoyle",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45118
+    ]
+  }
+}

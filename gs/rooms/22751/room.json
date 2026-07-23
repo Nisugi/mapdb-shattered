@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 22751,
+    "title": [
+      "[Evermore Hollow, Inner Ring]"
+    ],
+    "description": [
+      "Crowded by the densely packed shadows of nearby arboreal giants, a maroon and iron-gabled manse dominates the corner of the avenue and is positioned so that its shutter-flanked windows can keep an eye on the various lanes that intersect at this corner of town.  Slipping beyond the manicured lawns to the east and the cramped structures to the west, a narrow pathway disappears southward, while an arching arbor hosts a plethora of painted plant life as it offers entry to a small alley."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22755": "go arbor",
+      "22757": "go pathway",
+      "22758": "go bridge",
+      "22761": "northwest",
+      "22763": "east",
+      "23144": "go manse"
+    },
+    "timeto": {
+      "22755": 0.2,
+      "22757": 0.2,
+      "22758": 0.2,
+      "22761": 0.2,
+      "22763": 0.2,
+      "23144": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      482,
+      436,
+      505,
+      455
+    ],
+    "tags": [
+      "auroral starflowers",
+      "cerulean starflowers",
+      "gold-cored ruby starflowers",
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "red-black amaranth",
+      "saffron alpestris",
+      "sapphire blue rose",
+      "velvet martagon lily",
+      "velvety onyx rose",
+      "violet-tipped starflowers",
+      "wraith's hand dianthus"
+    ],
+    "uid": [
+      8083004
+    ]
+  }
+}

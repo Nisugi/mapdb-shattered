@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 23439,
+    "title": [
+      "[Sorcerer Guild, Shop]"
+    ],
+    "description": [
+      "A natural rock shelf in the cavern has been converted into an impromptu shop.  Crates of newly-sawn pine form a neat line, displaying a modest collection of clothing.  Smaller boxes perched along alcoves in the rock contain an interesting assortment of wands and rods."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23437": "out"
+    },
+    "timeto": {
+      "23437": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      766,
+      468,
+      805,
+      506
+    ],
+    "tags": [
+      "sorcerer guild shop"
+    ],
+    "uid": [
+      667009
+    ]
+  }
+}

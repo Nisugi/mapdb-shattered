@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22805,
+    "title": [
+      "[Icebriar Lake, Oblivion Lane]"
+    ],
+    "description": [
+      "Snow blankets the ground, almost obscuring the cobblestone path wending its way through the area.  Several almost identical houses overlook a large lake, and crimson-tipped spikes of ice bristle en masse to block all access to its frozen expanse.  Set farther back, dark vines drape over numerous smaller structures and wind around snowmen looming in the shadows."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22800": "northwest",
+      "22804": "west",
+      "22807": "southeast"
+    },
+    "timeto": {
+      "22800": 0.2,
+      "22804": 0.2,
+      "22807": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1283,
+      165,
+      1305,
+      185
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083077
+    ]
+  }
+}

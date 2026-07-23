@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 18302,
+    "title": [
+      "[Saewehna Jungle, Swamp]"
+    ],
+    "description": [
+      "The gurgling sounds of various murky, water-filled pockets of mud upon the ground contribute to the ominous environment of the swamp.  Insects buzz as they light upon the muck collecting in a partially decayed log, joined by the incessant drone of mosquitoes that call this dark place home.  The slime covering the rotting vegetation makes travel a cautious venture, only enhanced by the dangling liana vines draped down from the few trees managing to survive in the habitat."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "wayto": {
+      "18301": "go log",
+      "18341": "southeast"
+    },
+    "timeto": {
+      "18301": 0.2,
+      "18341": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      390,
+      362,
+      414,
+      386
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 3657,
+    "title": [
+      "[Oleander Crossing]"
+    ],
+    "description": [
+      "Built nearly on top of one another, there is barely a crack between the buildings here.  Only the colorful awnings and decorative trim differentiate one from another.  Outside one shop, a set of silver wind chimes hangs and issues an eerie melody as the breeze passes through them."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "3651": "west",
+      "3655": "south",
+      "3658": "east",
+      "3668": "north",
+      "12281": "go shop"
+    },
+    "timeto": {
+      "3651": 0.2,
+      "3655": 0.2,
+      "3658": 0.2,
+      "3668": 0.2,
+      "12281": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2770,
+      1460,
+      2810,
+      1500
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      3201024
+    ]
+  }
+}

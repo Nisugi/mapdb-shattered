@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 18295,
+    "title": [
+      "[Saewehna Jungle, Mushroom Bed]"
+    ],
+    "description": [
+      "The maze of trees begins to thin, though the canopy of leaves still blots out much of the moonlight.  Normally sturdy, the soil increasingly becomes waterlogged toward the east, the muddy conditions making travel difficult.  As the atmosphere becomes dank, the vividly hued flowers make way for more subdued fungi and mosses.  Clustering around the base of one of the larger trees, a number of pale white mushrooms brighten the area."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest"
+    ],
+    "wayto": {
+      "18296": "southwest",
+      "18301": "east",
+      "18303": "northeast"
+    },
+    "timeto": {
+      "18296": 0.2,
+      "18301": 0.2,
+      "18303": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      295,
+      314,
+      319,
+      338
+    ]
+  }
+}

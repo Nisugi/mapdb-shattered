@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14844,
+    "title": [
+      "[A Peaceful Garden]"
+    ],
+    "description": [
+      "Several granite benches are positioned directly in front of the intricately carved marble fountain, surrounded by a small field of flowers in full bloom.  Someone's initials are chiseled into the side of one of the benches, surrounded by a perfectly carved heart.  The tranquil gurgling of the fountain is relaxing as you take in the garden scene."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14843": "north",
+      "14845": "east"
+    },
+    "timeto": {
+      "14843": 0.2,
+      "14845": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      532,
+      617,
+      555,
+      641
+    ],
+    "uid": [
+      101017
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 9854,
+    "title": [
+      "[Gorget Trails, Foothills]"
+    ],
+    "description": [
+      "Quartz-veined boulders interrupt the green wash of tall grass and darker splotches of bushes.  A flock of parrots bursts out of the forest canopy to the southwest, circling madly, then plunges back into the rippling sea of leaves.",
+      "Quartz-veined boulders interrupt the green wash of tall grass and darker splotches of bushes.  A cloud of bats bursts out of the forest canopy to the southwest, circling madly, then plunges back into the rippling sea of leaves."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "9853": "west",
+      "9855": "northeast"
+    },
+    "timeto": {
+      "9853": 0.2,
+      "9855": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      773,
+      952,
+      783,
+      962
+    ],
+    "tags": [
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "cactus flower",
+      "elderberries",
+      "moonlight cactus-bloom",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "some wild sage",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of sky-blue delphinuris",
+      "stalk of chicory",
+      "sticks",
+      "tree bark",
+      "white lily",
+      "wild pink geranium",
+      "wild sage",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13301232
+    ]
+  }
+}

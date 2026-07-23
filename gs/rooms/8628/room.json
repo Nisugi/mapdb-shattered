@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 8628,
+    "title": [
+      "[Merchant's Guild, Records]"
+    ],
+    "description": [
+      "The only sound in this lavishly appointed room is the ticking of a wood clock.  The floor is covered with a rug of Velnalin pelts, the walls decorated with ornate stencils depicting various sorts of business transactions.  You notice a series of bookshelves, a rich mahogany desk, and an iron-bound chest."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8627": "out"
+    },
+    "timeto": {
+      "8627": 0.2
+    },
+    "uid": [
+      4038
+    ]
+  }
+}

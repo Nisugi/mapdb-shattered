@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 13270,
+    "title": [
+      "[Ta'Illistim Forging Supply Shop]"
+    ],
+    "description": [
+      "A wide haon counter bisects this portico.  Standing near the gap in the length of the counter, a tall elf with weathered features and broad shoulders looks ready to assist those wishing to purchase items from the inventory displayed beneath the counter's glaes top, or to collect silvers from aspiring weaponsmiths wishing to use one of the numerous workshops joined to the portico by paved walkways."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13269": "south"
+    },
+    "timeto": {
+      "13269": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      998,
+      807,
+      1014,
+      823
+    ],
+    "tags": [
+      "forge"
+    ],
+    "uid": [
+      4908003
+    ]
+  }
+}

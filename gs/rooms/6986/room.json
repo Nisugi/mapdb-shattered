@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 6986,
+    "title": [
+      "[Gorge, Rock Ledge]"
+    ],
+    "description": [
+      "You stand in awe on a large rock shelf which protrudes out over the canyon as if by magic.  Gazing northeast, you turn your attention to the sheer cliff that blocks further passage in that direction.  You can find no way to scale the wall from this side."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6985": "go path"
+    },
+    "timeto": {
+      "6985": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      32,
+      383,
+      42,
+      393
+    ],
+    "tags": [
+      "creature:roater",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      43012
+    ]
+  }
+}

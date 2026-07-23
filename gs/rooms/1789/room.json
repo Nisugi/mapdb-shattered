@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 1789,
+    "title": [
+      "[Wraithenmist, Winding Trail]"
+    ],
+    "description": [
+      "The trail moves along the edge of the ridgeline, skirting the bases of the massive trees dotting the cliffside.  Large granite boulders, many covered in glowing lichen, jut raggedly from the ground."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1790": "east",
+      "1791": "climb rocks"
+    },
+    "timeto": {
+      "1790": 0.2,
+      "1791": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      610,
+      133,
+      618,
+      141
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13027062
+    ]
+  }
+}

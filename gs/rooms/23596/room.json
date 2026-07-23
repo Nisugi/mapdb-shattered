@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23596,
+    "title": [
+      "[Endeltime Estates, Mawk Street]"
+    ],
+    "description": [
+      "The iron-fenced clearing is covered in a blanket of dead grass, the field littered with broken wooden tables strewn onto the ground before the hollowed-out dwellings.  Wicker picnic baskets lay smashed amongst the wreckage, the spilled meals consumed by swarms of buzzing flies."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "wayto": {
+      "23595": "west",
+      "23599": "southeast"
+    },
+    "timeto": {
+      "23595": 0.2,
+      "23599": 0.2
+    },
+    "uid": [
+      8086025
+    ]
+  }
+}

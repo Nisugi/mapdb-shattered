@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4354,
+    "title": [
+      "[Emerald Level, Morgue]"
+    ],
+    "description": [
+      "The tiny room is simple, but clean, although the limited size will make it a challenge to store more than one or two dead bodies at one time.  A pair of short, but wide, metal slab tables placed up against the walls are unoccupied at the moment."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "4351": "east"
+    },
+    "timeto": {
+      "4351": 0.2
+    }
+  }
+}

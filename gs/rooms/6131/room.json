@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 6131,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "The biting winds that echo through this narrow passage sound like screeching banshees after they have sighted fresh prey.  Rising abruptly from the lava bed is a giant-sized rock, topped by a slack-jawed human skull.  Was the skull placed here as a warning?"
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6130": "northeast",
+      "6132": "southwest"
+    },
+    "timeto": {
+      "6130": 0.2,
+      "6132": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1310,
+      693,
+      1346,
+      729
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495013
+    ]
+  }
+}

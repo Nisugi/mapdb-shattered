@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 17295,
+    "title": [
+      "[Stockade, Storage Room]"
+    ],
+    "description": [
+      "Flickering in the slight draft that flows by, torchlight stretches down to the earth, where the dirt floor quickly absorbs the bright invasion.  The small storage room is filled with boxes and crates stacked against its walls.  On the far wall, behind the stairway, a rusting door leads into a tiny cell.  An eerie series of sounds drifts in from further down the hallway, where darkness has taken over."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "17294": "climb stairway",
+      "17298": "west"
+    },
+    "timeto": {
+      "17294": 0.2,
+      "17298": 0.2
+    },
+    "uid": [
+      14114008
+    ]
+  }
+}

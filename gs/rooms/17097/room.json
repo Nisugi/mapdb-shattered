@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 17097,
+    "title": [
+      "[Cavernhold, Column Passage]"
+    ],
+    "description": [
+      "A large column of creamy stone, tinted with shades of red, stands in the center of this passage.  It is the result of a large stalagmite and stalactite slowly growing together."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "16816": "north",
+      "17098": "south",
+      "17659": "northeast"
+    },
+    "timeto": {
+      "16816": 0.2,
+      "17098": 0.2,
+      "17659": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      580,
+      933,
+      589,
+      945
+    ]
+  }
+}

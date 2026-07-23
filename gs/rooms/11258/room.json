@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11258,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The mist clears a bit here due to a small breeze coming in through the ruined castle walls, giving you a good look at the ruin around you.  The buildings and structures seem to have not only crumbled with age, but appear to have been damaged deliberately quite some time ago.  Blasted walls and charred timber seem to make up most of the destruction."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11257": "east",
+      "11259": "south"
+    },
+    "timeto": {
+      "11257": 0.2,
+      "11259": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      332,
+      634,
+      342,
+      644
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102042
+    ]
+  }
+}

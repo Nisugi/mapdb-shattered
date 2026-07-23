@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 9669,
+    "title": [
+      "[Cysaegir, Cave]"
+    ],
+    "description": [
+      "Deeper into the cave, the walls are a tad drier and set with several burning torches that reveal a rough carving of winged beasts towering over smaller figures holding spears in their hands.  Small niches are visible on both the east and west walls of the cave.  Burning mullein torches frame a jagged opening."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the village of Cysaegir",
+    "wayto": {
+      "4682": "go opening",
+      "9670": "go west niche",
+      "9671": "go east niche"
+    },
+    "timeto": {
+      "4682": 0.2,
+      "9670": 0.2,
+      "9671": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      289,
+      892,
+      313,
+      916
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14050020
+    ]
+  }
+}

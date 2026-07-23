@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3842,
+    "title": [
+      "[Cobblestone Path]"
+    ],
+    "description": [
+      "The cobblestone path narrows slightly as the sidewalk becomes wider, creating better access for the pedestrian.  Houses and cottages dot the areas to either side of the sidewalk.  Just over a rise to the west, a large stone wall covered with climbing ivy blocks any further passage in that direction, while the path to the east leads into the core of town."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "wayto": {
+      "3843": "east"
+    },
+    "timeto": {
+      "3843": 0.2
+    }
+  }
+}

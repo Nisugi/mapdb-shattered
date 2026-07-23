@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11907,
+    "title": [
+      "[Old Ta'Faendryl, East Woods]"
+    ],
+    "description": [
+      "A tall, regal oak stands watch here over a bend in the path where the beaten trail skirts around several large boulders. A circle of stones surrounds a small firepit near a low outcropping of rocks.  Apparently some weary traveler paused here for a moment of rest."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11906": "southwest",
+      "11908": "east"
+    },
+    "timeto": {
+      "11906": 0.2,
+      "11908": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1321,
+      541,
+      1331,
+      551
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some bolmara lichen"
+    ],
+    "uid": [
+      17002224
+    ]
+  }
+}

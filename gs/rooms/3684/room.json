@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 3684,
+    "title": [
+      "[Hall of Brotherhood]"
+    ],
+    "description": [
+      "Members of the order walk along the stone floor under the graceful arch of the ceiling in hushed conversation, their footsteps echoing as they pass by.  Tapestries depicting key events in the order cover the walls extending eastward."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "wayto": {
+      "3683": "west",
+      "3685": "go hall",
+      "18212": "go arch",
+      "18213": "go white door",
+      "18214": "go wooden door",
+      "18215": "south"
+    },
+    "timeto": {
+      "3683": 0.2,
+      "3685": 0.2,
+      "18212": 0.2,
+      "18213": 0.2,
+      "18214": 0.2,
+      "18215": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1163,
+      67,
+      1173,
+      77
+    ],
+    "uid": [
+      312027
+    ]
+  }
+}

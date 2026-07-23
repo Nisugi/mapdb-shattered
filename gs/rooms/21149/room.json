@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21149,
+    "title": [
+      "[Reim Settlement, Barracks]"
+    ],
+    "description": [
+      "The hallway opens up into a large, circular room with entrances to living quarters in all directions.  High overhead, a thick, glass dome framed with iron offers little light to the area, its surface thick with dust and grime.  A woolen rug bearing the crest of Reim covers a dark stone floor."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21146": "southwest",
+      "21150": "northwest",
+      "21151": "southeast",
+      "21152": "northeast"
+    },
+    "timeto": {
+      "21146": 0.2,
+      "21150": 0.2,
+      "21151": 0.2,
+      "21152": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      473,
+      505,
+      486,
+      519
+    ]
+  }
+}

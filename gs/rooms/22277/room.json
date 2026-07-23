@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22277,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Newer stones of give the low border wall to the south a mottled appearance, which is only enhanced by the dappled moonlight that filters through the spear-shaped leaves in the canopy above.  Tufts of alpine grass grow in verdant patches along the twisting game trails, while plum and gold crocuses grow between the roots of the surrounding aspens.  Tiny sumac saplings manipulated into looping arcs form the frame for a domed shelter woven with colorful ribbons and decorated with hawk and grouse feathers."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22265": "east",
+      "22266": "northeast",
+      "22268": "north",
+      "22274": "west",
+      "22278": "go shelter"
+    },
+    "timeto": {
+      "22265": 0.2,
+      "22266": 0.2,
+      "22268": 0.2,
+      "22274": 0.2,
+      "22278": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      296,
+      599,
+      338,
+      641
+    ],
+    "uid": [
+      8208711
+    ]
+  }
+}

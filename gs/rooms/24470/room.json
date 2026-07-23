@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24470,
+    "title": [
+      "[Thunder Plateau, Vista]"
+    ],
+    "description": [
+      "Imposing crags and rock faces dominate the western segment of the plateau, but are far less treacherous than the perpetual lightning strikes that befall the higher elevations.  Extending nearly ten feet from the eastern edge is a narrow rocky shelf that stretches over a gaping cavity of the plateau.  Blending with the current sounds of wind, rain, and thunder is the unmistakable roar of a waterfall from somewhere far below.  A sharp descent leads into a smoky tunnel."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24469": "climb descent",
+      "24471": "north"
+    },
+    "timeto": {
+      "24469": 0.2,
+      "24471": 0.2
+    },
+    "uid": [
+      13150314
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 2149,
+    "title": [
+      "[Lava Flows, Bubbling Pool]"
+    ],
+    "description": [
+      "A pool of lava bubbles and seethes, fed by the resurfacing flows from further west.  Overflowing from the fresh lava pushing up from beneath, the pool feeds a stream of molten rock that has cut its own channel toward the east."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2148": "northeast"
+    },
+    "timeto": {
+      "2148": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1237,
+      625,
+      1247,
+      635
+    ],
+    "tags": [
+      "blue poppy",
+      "heath aster",
+      "pepperthorn root",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050035
+    ]
+  }
+}

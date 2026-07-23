@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24034,
+    "title": [
+      "[Talondown Arena, Gate]"
+    ],
+    "description": [
+      "Standing beneath the low-hanging and outstretched talons of a firebird sculpture, the wooden gate leading to the stands is a splintered confection of warped wood and rusted nails.  The deck underfoot is paneled in mismatched blond and dark wood planks."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": false,
+    "wayto": {
+      "24032": "south",
+      "24036": "go wooden gate",
+      "24037": "go burnt door"
+    },
+    "timeto": {
+      "24032": 0.2,
+      "24036": 0.2,
+      "24037": 0.2
+    },
+    "tags": [
+      "no-auto-map"
+    ],
+    "uid": [
+      4903603
+    ]
+  }
+}

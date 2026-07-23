@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19997,
+    "title": [
+      "[Outpost, Western Outlook]"
+    ],
+    "description": [
+      "Surrounded on three sides by windows, the small room is largely open to the elements.  Dark bars prevent anything from climbing in through the windows, and an oak-framed arch is the only means of exiting the area.  Two low stools flank a small card table, which has been set with a stubby candle and an oiled zebrawood vessel of water."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19993": "southeast"
+    },
+    "timeto": {
+      "19993": 0.2
+    }
+  }
+}

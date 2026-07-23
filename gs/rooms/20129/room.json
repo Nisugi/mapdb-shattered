@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20129,
+    "title": [
+      "[Alhan'aht River, Southern Pass]"
+    ],
+    "description": [
+      "Swiftly moving, the river cascades through the landscape, creating a soft musical sound as it passes by several tall river reeds.  The melodic sound of their hollow interiors clacking against each other echoes through the area and is punctuated by the soft sound of bird song and the delicate chirp of birds.  Curving slightly, the water smoothly circles around an enormous banyan tree that has taken root in the western banks."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20128": "push se",
+      "20130": "push n"
+    },
+    "timeto": {
+      "20128": 5,
+      "20130": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1200,
+      1618,
+      1220,
+      1638
+    ]
+  }
+}

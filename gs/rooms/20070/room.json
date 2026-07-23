@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20070,
+    "title": [
+      "[Monsoon Jungle, Sandbar]"
+    ],
+    "description": [
+      "The northern shore, the lowest point on the sandbar, accesses the sea via wave-washed shallows.  Coastal waters brim with a multitude of smaller marine life.  Salty breezes coming off the water cool the temperature to a less uncomfortable level than those potentially in the jungle or the valley, despite the density of the island mist.  With the unusual dark sand characteristic of the entire area soft, if moist, underfoot, the setting is prototypically serene."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20054": "south",
+      "20069": "southeast"
+    },
+    "timeto": {
+      "20054": 0.2,
+      "20069": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1620,
+      340,
+      1640,
+      360
+    ]
+  }
+}

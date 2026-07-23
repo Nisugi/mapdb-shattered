@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19087,
+    "title": [
+      "[Kikthuum Submersible, Fore]"
+    ],
+    "description": [
+      "Highly polished steel forms the sleek design of the submersible, interrupted only by the sail.  Pale blue veniom outlines each welded seam to provide the lightening effect needed to keep the otherwise dense vessel from sinking.  A colorful awning provides relief from the elements, and a spread blanket allows for an unhindered view of the night sky."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "13923": "go gangplank",
+      "19088": "go awning",
+      "19090": "go sail",
+      "19093": "go hatch"
+    },
+    "timeto": {
+      "13923": 0.2,
+      "19088": 0.2,
+      "19090": 0.2,
+      "19093": 0.2
+    }
+  }
+}

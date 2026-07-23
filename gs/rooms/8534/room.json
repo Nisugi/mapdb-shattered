@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 8534,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The tangled mass of roots that grow here seem to reach out and grab your ankles as you pass.  The fact that you are sinking deep into the mud only complicates your situation."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8533": ";e move 'east'; waitrt?",
+      "8535": ";e move 'southwest'; waitrt?"
+    },
+    "timeto": {
+      "8533": 5.0,
+      "8535": 5.0
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      954,
+      652,
+      964,
+      662
+    ],
+    "tags": [
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "daggerstalk mushroom",
+      "genkew mushroom",
+      "soft white mushroom",
+      "some bur-clover root",
+      "some talneo root",
+      "some wingstem root",
+      "trollfear mushroom",
+      "water chestnut",
+      "withered black mushroom"
+    ]
+  }
+}

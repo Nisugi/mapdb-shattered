@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22879,
+    "title": [
+      "[Ember Ridge, Eastern Slope]"
+    ],
+    "description": [
+      "A split rail fence guards the cliff-shorn side of the path, and its wooden beams are darkened with age and use, though appear sturdy enough.  Vines twist along its length, emerald green and dotted with trumpet-shaped coral-hued flowers clustered atop fans of heart-shaped leaves.  The perfume in the air is less fruit and more floral here, sweet with the slightest hint of bitterness beneath."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22875": "northwest",
+      "22882": "southeast"
+    },
+    "timeto": {
+      "22875": 0.2,
+      "22882": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      563,
+      228,
+      585,
+      249
+    ],
+    "tags": [
+      "lapis-hued alpestris",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "old man's beard lichen",
+      "saffron alpestris"
+    ],
+    "uid": [
+      8083172
+    ]
+  }
+}

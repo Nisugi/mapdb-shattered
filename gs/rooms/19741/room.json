@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19741,
+    "title": [
+      "[Seamist Hall, Beach]"
+    ],
+    "description": [
+      "Wave upon wave of crushing surf constantly batters the beach, which is more pebbles and stone than sand.  In the distance, barges, sailboats, and other seaworthy vessels float atop the water, near the piers to the north and south.  A set of stone steps leads away from the beach, toward an elegant estate."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19740": "go steps",
+      "19742": "go surf"
+    },
+    "timeto": {
+      "19740": 0.2,
+      "19742": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1777,
+      1465,
+      1900,
+      1520
+    ],
+    "uid": [
+      4002513
+    ]
+  }
+}

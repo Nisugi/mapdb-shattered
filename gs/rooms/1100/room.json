@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 1100,
+    "title": [
+      "[Dead Plateau]"
+    ],
+    "description": [
+      "The way is flat and solid around the plateau's edge, and the edge itself provides a familiar landmark by which to navigate.  A scuffed surface runs off to the northeast at this point, though, winding between two parallel crevices deep into the plateau's interior.  No signs, messages or carvings indicate why the path exists and, judging from the lack of fearsome creatures encountered thus far, exploring it might not prove particularly dangerous."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1099": "east",
+      "1101": "west"
+    },
+    "timeto": {
+      "1099": 0.2,
+      "1101": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1144,
+      981,
+      1154,
+      991
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ironfern root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001010
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 10838,
+    "title": [
+      "[River's Rest, Underbridge]"
+    ],
+    "description": [
+      "It's shady and cool beneath the drawbridge.  The Tempest River, though swift in the channel, chuckles slowly and cheerfully among the stones and alluvium along the bank.  Reeds, cattails, tall river grasses, and other various weeds flourish in the rich mud and silt.  Set off to the side of the drawbridge is a rickety shack with a cast iron fish set into the ground in front of it.",
+      "It's dark and cool beneath the drawbridge.  The Tempest River, though swift in the channel, chuckles slowly and cheerfully among the stones and alluvium along the bank.  Reeds, cattails, tall river grasses, and other various weeds flourish in the rich mud and silt.  Set off to the side of the drawbridge is a rickety shack with a cast iron fish set into the ground in front of it."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "250": ";e multifput 'ask portmaster about travel 1','ask portmaster about travel 1';waitfor 'A crew member escorts you off the ship.'",
+      "1870": ";e multifput 'ask portmaster about travel 4','ask portmaster about travel 4';waitfor 'A crew member escorts you off the ship.'",
+      "10839": "east",
+      "10840": "go weeds",
+      "11749": ";e ticket_nouns = [ 'scrip', 'scroll', 'document', 'parchment', 'paper', 'note' ]; check_ticket = proc { |test_id|; look_result = dothistimeout \"look ##{test_id}\", 3, /reads, \".*#{checkname}|^You see nothing unusual\\.|^It takes you a moment to focus|[0-9]+ silver/; if look_result =~ /reads, \".*#{checkname}/; test_id; else; nil; end; }; if ticket_nouns.include?(GameObj.right_hand.noun); ticket_id = check_ticket.call(GameObj.right_hand.id); else; ticket_id = nil; end; unless ticket_id; if ticket_nouns.include?(GameObj.left_hand.noun); if ticket_id = check_ticket.call(GameObj.left_hand.id); fput 'swap'; end; end; end; unless ticket_id; empty_hands; checked_containers = Array.new; for container in GameObj.inv; unless container.contents.nil? or container.contents.empty?; checked_containers.push(container.id); for item in container.contents; if ticket_nouns.include?(item.noun); break if ticket_id = check_ticket.call(item.id); end; end; end; break if ticket_id; end; if ticket_id; fput \"get ##{ticket_id}\"; end; end; unless ticket_id; status_tags; inv_result = dothis 'inventory containers', /^You are wearing/; status_tags; container_list = inv_result.scan(/exist=\"([0-9]+)\"/).flatten; for container_id in (container_list - checked_containers); container = GameObj.inv.find { |obj| obj.id == container_id }; next unless container; open_result = dothis \"open ##{container.id}\", /^You open|^That is already open\\.$/; if open_result == 'That is already open.'; fput \"look in ##{container.id}\"; end; for item in container.contents; if ticket_nouns.include?(item.noun); break if ticket_id = check_ticket.call(item.id); end; end; if ticket_id; fput \"get ##{ticket_id}\"; if open_result =~ /^You open/; fput \"close ##{container.id}\"; end; break; else; if open_result =~ /^You open/; fput \"close ##{container.id}\"; end; end; end; end; unless ticket_id; echo 'failed to find your ticket'; if $go2_get_silvers.nil?; echo 'update go2 for automatic ticket buying'; exit; elsif $go2_get_silvers; echo 'going to buy one...'; sleep 3; move 'go weeds'; move 'north'; move 'northeast'; move 'east'; move 'north'; move 'north'; move 'northwest'; move 'west'; move 'climb stair'; move 'northeast'; move 'northwest'; move 'climb stairway'; fput 'unhide' if hidden? or checkspell(916); ask_result = dothis 'ask percy about ticket', /^Percy whispers, \"Look \\-\\- I need [0-9]+ coins for something like that\\.|^Percy quietly takes your money/; if ask_result =~ /^Percy whispers, \"Look -- I need ([0-9]+) coins for something like that\\./; cost = $1; move 'climb stairway'; move 'southeast'; move 'southwest'; move 'out'; move 'east'; move 'southeast'; move 'south'; move 'south'; move 'go tavern'; move 'go door'; move 'southwest'; move 'east'; move 'go bank'; fput 'unhide' if hidden? or checkspell(916); withdraw_result = dothis \"withdraw #{cost} silvers\", /hands you [0-9]+ silvers|don't seem to have that much/; unless withdraw_result =~ /hands you [0-9]+ silvers/; echo \"you are too poor to go to Solhaven\"; exit; end; move 'out'; move 'west'; move 'northeast'; move 'go door'; move 'out'; move 'north'; move 'north'; move 'northwest'; move 'west'; move 'climb stair'; move 'northeast'; move 'northwest'; move 'climb stairway'; fput 'unhide' if hidden? or checkspell(916); ask_result = dothis 'ask percy about ticket', /^Percy quietly takes your money/; end; move 'climb stairway'; move 'southeast'; move 'southwest'; move 'out'; move 'east'; move 'southeast'; move 'south'; move 'south'; move 'west'; move 'southwest'; move 'south'; move 'go weeds'; else; echo 'for automatic ticket buying, use   ;go2 getsilvers=on'; exit; end; end; fput 'unhide' if (hidden? or checkspell(916)) and checkloot.include?('gangplank'); unless checkloot.include?('gangplank') and move('go gangplank'); echo 'waiting for the cutter...'; line = get until line =~ /^A small cutter glides up beneath the bridge.  The crew swiftly extends a gangplank\\.|^You hear a voice on the cutter shouting, \"Are the passengers all aboard\\?\"/; fput 'unhide' if hidden? or checkspell(916); move 'go gangplank'; end",
+      "11756": ";e multifput 'ask portmaster about travel 2','ask portmaster about travel 2';waitfor 'A crew member escorts you off the ship.'",
+      "21760": ";e multifput 'ask portmaster about travel 5','ask portmaster about travel 5';waitfor 'A crew member escorts you off the ship.'",
+      "23184": ";e multifput 'ask portmaster about travel 6','ask portmaster about travel 6';waitfor 'A crew member escorts you off the ship.'",
+      "23808": ";e multifput 'ask portmaster about travel 7','ask portmaster about travel 7';waitfor 'A crew member escorts you off the ship.'"
+    },
+    "timeto": {
+      "250": ";e UserVars.mapdb_use_portmasters == true ? 600 : nil",
+      "1870": ";e UserVars.mapdb_use_portmasters == true ? 600 : nil",
+      "10839": 0.2,
+      "10840": 0.2,
+      "11749": 700.0,
+      "11756": ";e UserVars.mapdb_use_portmasters == true ? 600 : nil",
+      "21760": ";e UserVars.mapdb_use_portmasters == true ? 600 : nil",
+      "23184": ";e UserVars.mapdb_use_portmasters == true ? 600 : nil",
+      "23808": ";e UserVars.mapdb_use_portmasters == true ? 600 : nil"
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2342,
+      1242,
+      2381,
+      1281
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "murdroot",
+      "portmaster",
+      "silver-cost:11756:25000",
+      "silver-cost:1870:25000",
+      "silver-cost:21760:25000",
+      "silver-cost:23184:35000",
+      "silver-cost:23808:25000",
+      "silver-cost:250:25000",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some talneo root",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2101030
+    ]
+  }
+}

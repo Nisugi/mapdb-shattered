@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 3763,
+    "title": [
+      "[Swimming Hole, Rocky Ledge]"
+    ],
+    "description": [
+      "Time and nature have created the perfect vantage point for observing the pool below.  A nearby stream supplies the waterfall with a steady flow of fresh water.  The water quietly passes over the edge and begins its brief descent through the darkness below."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "3762": "go ledge"
+    },
+    "timeto": {
+      "3762": 0.2
+    },
+    "uid": [
+      3011007
+    ]
+  }
+}

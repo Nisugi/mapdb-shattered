@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 346,
+    "title": [
+      "[East Row, Pine Point]"
+    ],
+    "description": [
+      "Beyond the shops to the south, newly planted tanik trees mingle with a well-established growth of old pines.  The rocky roadway goes on, though to the west, it dips down slightly."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "345": "west",
+      "347": "east"
+    },
+    "timeto": {
+      "345": 0.2,
+      "347": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1397,
+      37,
+      1407,
+      47
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      731038
+    ]
+  }
+}

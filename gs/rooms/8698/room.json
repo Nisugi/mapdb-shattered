@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8698,
+    "title": [
+      "[Cothinar Gardens, Sunflower Way]"
+    ],
+    "description": [
+      "Bright sunlight filters through the branches of the linden trees that line the lane.  Sunflowers grow in a row behind the low stone wall that lines the cobblestones, their faces turning to the light."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8697": "southwest",
+      "8699": "east"
+    },
+    "timeto": {
+      "8697": 0.2,
+      "8699": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      933,
+      348,
+      951,
+      366
+    ],
+    "uid": [
+      701102
+    ]
+  }
+}

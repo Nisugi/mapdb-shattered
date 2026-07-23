@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 6516,
+    "title": [
+      "[Old Noralgar Road]"
+    ],
+    "description": [
+      "The road snakes down a hill in lazy curves.  Water run-off has rendered the rocks and ruts into a hazardous obstacle course.  To the northeast, a trail descends toward a lake, which lies in the distance like a flat, grey mirror.  It's curious how the surface of the water seems to absorb light instead of reflect it."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6515": "west",
+      "6517": "south",
+      "6542": "go trail"
+    },
+    "timeto": {
+      "6515": 0.2,
+      "6517": 0.2,
+      "6542": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1002,
+      1028,
+      1012,
+      1038
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some pennyroyal stem",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "yew twig"
+    ],
+    "uid": [
+      4286011
+    ]
+  }
+}

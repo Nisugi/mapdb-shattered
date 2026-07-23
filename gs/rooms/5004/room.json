@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 5004,
+    "title": [
+      "[Yegharren Valley, Wooded Slope]"
+    ],
+    "description": [
+      "Acorns lie scattered around the leaf-carpeted soil under a particularly fruitful old oak, and a few red and grey squirrels scamper in and around the tree, gathering their nutty feast even in the night's darkness.  The forest floor dips in a shaded, brush-filled furrow just to the north.",
+      "Acorns lie scattered around the leaf-carpeted soil under a particularly fruitful old oak, and red and grey squirrels scamper in and around the tree, gathering their nutty feast.  The forest floor dips in a shaded, brush-filled furrow just to the north."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "5003": "west",
+      "5005": "north",
+      "5006": "east"
+    },
+    "timeto": {
+      "5003": 0.2,
+      "5005": 0.2,
+      "5006": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      918,
+      529,
+      926,
+      537
+    ],
+    "tags": [
+      "coppery rain lily",
+      "dark pink rain lily",
+      "handful of elderberries",
+      "some haphip root",
+      "some torban leaf",
+      "wild chokecherry",
+      "wolfsbane root"
+    ],
+    "uid": [
+      13034112
+    ]
+  }
+}

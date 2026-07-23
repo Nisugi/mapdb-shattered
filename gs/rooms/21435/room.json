@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 21435,
+    "title": [
+      "[Den of Rot, Plateau]"
+    ],
+    "description": [
+      "Carved into a rise in the stone of the subterranean plateau, crude steps ascend toward a great figure of green stone at the rock formation's peak.  Luminous fungi clinging to the cavern's far-off ceiling halo the figure in pale blue and green light, ominously silhouetting tentacles swarming around the great effigy."
+    ],
+    "paths": [
+      "Obvious exits: west, northwest"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "12953": "west",
+      "21427": "northwest"
+    },
+    "timeto": {
+      "12953": 0.2,
+      "21427": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      365,
+      512,
+      408,
+      555
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132214
+    ]
+  }
+}

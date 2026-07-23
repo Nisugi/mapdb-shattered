@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 17424,
+    "title": [
+      "[Solhaven, Falcon's Nest]"
+    ],
+    "description": [
+      "The waves of the Sunderer's Glaive lap at the white sands surrounding the multicolored tiles of the courtyard, the center of which is dominated by a red-banded alabaster spire surrounded by several levitating vessels.  Their low-pitched droning sound fills the air with a constant thrumming sound.  Pastel paints stand out like ghostly lights over the dark walls of the court.  Spades of red imflass protrude from the tops of the walls, making a carved archway the only safe means of egress."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "1496": "east",
+      "17425": "go spire"
+    },
+    "timeto": {
+      "1496": 0.2,
+      "17425": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      819,
+      1143,
+      842,
+      1166
+    ],
+    "uid": [
+      4902041
+    ]
+  }
+}

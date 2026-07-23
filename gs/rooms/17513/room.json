@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 17513,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "A faint light trickles in through the cracks in the ceiling, as the tunnel continues to drop.  In the distance, you can hear the faint scratching sounds of vermin being about their business."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the catacombs",
+    "wayto": {},
+    "timeto": {},
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      585,
+      438,
+      595,
+      447
+    ],
+    "tags": [
+      "set desc on; peer north =~ /^You carefully pick your way around/"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21162,
+    "title": [
+      "[Reim Settlement, Barbican]"
+    ],
+    "description": [
+      "The wall opens up into a narrow passageway, leading out to a twisting windy vortex suspended in midair.  The fortifications here are sparse save the collection of large aegis shields lining the wall."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21161": "north",
+      "21163": "west"
+    },
+    "timeto": {
+      "21161": 0.2,
+      "21163": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      506,
+      702,
+      519,
+      715
+    ]
+  }
+}

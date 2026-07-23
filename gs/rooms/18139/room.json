@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 18139,
+    "title": [
+      "[Ta'Illistim Keep, Council Salon]"
+    ],
+    "description": [
+      "The council chamber rises in three stages -- stone, glass, and tile.  Its lowest register, the floor and walls, is silvery grey.  Above that, a ring of windows stack one atop another, paned in alternating clear and blue glass.  At the dome of the room, a mosaic covers the ceiling, depicting the formal crest of House Illistim with its peacock pavonated.  A round table and upholstered seats take up the majority of the floor, though ample space is present in a ring around the furniture."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "18137": "go mistwood door",
+      "18683": "go portal",
+      "18684": "go opening"
+    },
+    "timeto": {
+      "18137": 0.2,
+      "18683": 0.2,
+      "18684": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      639,
+      1000,
+      661,
+      1022
+    ],
+    "uid": [
+      13102025
+    ]
+  }
+}

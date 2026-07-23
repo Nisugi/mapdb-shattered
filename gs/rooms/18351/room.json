@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 18351,
+    "title": [
+      "[South Crossing, Wooded Path]"
+    ],
+    "description": [
+      "Wispy mosses dangle from the trees, clinging to their branches like cobwebs.  Some of them hang quite low, causing the people walking this path to navigate around them."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18350": "northeast",
+      "18352": "northwest",
+      "18353": "west"
+    },
+    "timeto": {
+      "18350": 0.2,
+      "18352": 0.2,
+      "18353": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      153,
+      731,
+      171,
+      749
+    ],
+    "uid": [
+      702215
+    ]
+  }
+}

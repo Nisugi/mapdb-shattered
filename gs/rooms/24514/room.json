@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24514,
+    "title": [
+      "[Raining Caves, Dead End]"
+    ],
+    "description": [
+      "Higher than even the tallest giant, the cavern ceiling opens up to the sky to reveal dark grey stormclouds looming overhead against a nighttime sky.  Rain flows freely down the granite walls and fills up small depressions scattered about, exacerbating the humid quality of this place.  The muffled roar of a neighboring waterfall adds a natural harmony to the sounds of an approaching storm, but extended periods of such auditory stimulation can be deafening."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24508": "south"
+    },
+    "timeto": {
+      "24508": 0.2
+    },
+    "uid": [
+      13150120
+    ]
+  }
+}

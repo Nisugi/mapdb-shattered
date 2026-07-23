@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4102,
+    "title": [
+      "[Bay's Watch, Bluffs]"
+    ],
+    "description": [
+      "The trail winds along the stone bluffs above the rocky shore some thirty feet below.  Gulls and other seabirds nest in the rocks at the edge of the cliff and in the rafters of the small houses built along the rim."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4087": "northwest",
+      "4095": "east"
+    },
+    "timeto": {
+      "4087": 0.2,
+      "4095": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      873,
+      1224,
+      893,
+      1244
+    ],
+    "uid": [
+      700059
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20365,
+    "title": [
+      "[Whip and Wight Inn, Terminus]"
+    ],
+    "description": [
+      "The pitch of the ceiling leading from the great room plummets to create something of a shallow and narrow passage that terminates in this confined circular space.  At the center is a tiered wooden table set with a variety of pleasantries for the nearby guestrooms, as well as a small dark metal sculpture that sits on the topmost shelf.  Several old paintings adorn the walls, their frames scuffed and tarnished and their faces cracked and chipping."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20364": "northwest",
+      "20366": "go mahogany door",
+      "20367": "go teak door",
+      "20368": "go alder door"
+    },
+    "timeto": {
+      "20364": 0.2,
+      "20366": 0.2,
+      "20367": 0.2,
+      "20368": 0.2
+    }
+  }
+}

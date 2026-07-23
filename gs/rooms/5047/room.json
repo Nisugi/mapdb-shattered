@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 5047,
+    "title": [
+      "[Marshtown, Jag Point]"
+    ],
+    "description": [
+      "A wide, flat clearing stretches out here atop Jag Hill, rising from the bog and providing a much needed break from the damp and soggy conditions down the hill to the south.  A ring of stones in the center of the clearing contains the burned out remains of many campfires.  Large stones, crates, and small barrels have been arranged around the fire pit, providing convenient resting places while drying out.  To the north, the terrain flattens out, but is covered by dense brush."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the lowlands of Marshtown",
+    "wayto": {
+      "5046": "down",
+      "5048": "go brush"
+    },
+    "timeto": {
+      "5046": 0.2,
+      "5048": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      747,
+      498,
+      757,
+      508
+    ],
+    "tags": [
+      "acantha leaf",
+      "calamia fruit",
+      "motherwort",
+      "murdroot",
+      "pothinir grass",
+      "small wild rose",
+      "some pothinir grass",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4744023
+    ]
+  }
+}

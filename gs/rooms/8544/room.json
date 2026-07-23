@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 8544,
+    "title": [
+      "[Foothills]"
+    ],
+    "description": [
+      "The soaring peak of Zeltoph Mountain looms to the south.  Cloaked in pine trees, the northern base of the mountain rises above the foothills, wearing the zigzag scar of the caravan trail switchbacks."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "8541": "northwest",
+      "8543": "north",
+      "8545": "west",
+      "8546": ";e while checkpaths('northwest'); fput 'search'; sleep 1; waitrt?; move 'go crevice'; end"
+    },
+    "timeto": {
+      "8541": 0.2,
+      "8543": 0.2,
+      "8545": 0.2,
+      "8546": 3.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1140,
+      678,
+      1150,
+      688
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:gnoll ranger",
+      "creature:gnoll worker",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "some cothinar flower",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      10006
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 11749,
+    "title": [
+      "[Smuggler's Cutter, Deck]"
+    ],
+    "description": [
+      "The wood of the deck is missing varnish where the salt-water has eaten through.  The brass fittings are a dull green and are in desperate need of some polish.  Ratty coils of rope lie about the deck ready for use when needed.  The single mast and large sail are the only things in pristine condition on the deck."
+    ],
+    "paths": [
+      "Obvious paths: down, out"
+    ],
+    "wayto": {
+      "10838": ";e echo 'Waiting... '\nwaitfor 'River\\'s Rest...all ashore who\\'s going ashore!', 'This is River\\'s Rest...time to go ashore!'\nif Room.current.id == 11752\nmove 'west'\nmove 'up'\nelsif Room.current.id == 11751\nmove 'east'\nmove 'up'\nelsif Room.current.id == 11750\nmove 'up'\nend\nmove 'out'",
+      "11750": "down",
+      "11753": ";e echo 'Waiting... '\nwaitfor 'Solhaven...all ashore who\\'s going ashore!', 'This is Solhaven...time to go ashore!'\nif Room.current.id == 11752\nmove 'west'\nmove 'up'\nelsif Room.current.id == 11751\nmove 'east'\nmove 'up'\nelsif Room.current.id == 11750\nmove 'up'\nend\nmove 'out'"
+    },
+    "timeto": {
+      "10838": 300.0,
+      "11750": 0.2,
+      "11753": 300.0
+    }
+  }
+}

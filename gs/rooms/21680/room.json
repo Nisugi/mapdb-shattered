@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21680,
+    "title": [
+      "[Black Weald, Softwood Stretch]"
+    ],
+    "description": [
+      "Stands of immature firs, spreading hemlocks, and stately pines are staggered throughout the open space.  A carpet of browning needles cushions the ground underfoot, and the husks of deceased beetles lend an iridescence to many of the standing trunks.  Downward draping boughs lightly kiss the tops of the waving grasses at their feet."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south"
+    ],
+    "location": "Black Weald",
+    "wayto": {
+      "21679": "northeast",
+      "21681": "south",
+      "21682": "southeast"
+    },
+    "timeto": {
+      "21679": 0.2,
+      "21681": 0.2,
+      "21682": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      528,
+      120,
+      542,
+      133
+    ],
+    "uid": [
+      7130004
+    ]
+  }
+}

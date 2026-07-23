@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19948,
+    "title": [
+      "[Sanctum Tower, First Floor]"
+    ],
+    "description": [
+      "Age-worn brass and copper spears are shackled inside of an elongated crystalline case in an elegant formation amid a varied assortment of ancient coins and tools.  Erupting in sporadic intervals from the periphery, a quivering hiss rises to a fever pitch and is quickly silenced by a reverberating thud.  A lengthy, gently curving path cuts cleanly through the leftover gritty rubble of a crumbling sandstone wall."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19941": "southwest",
+      "19954": "north"
+    },
+    "timeto": {
+      "19941": 0.2,
+      "19954": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      264,
+      316,
+      278,
+      331
+    ]
+  }
+}

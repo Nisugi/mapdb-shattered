@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6111,
+    "title": [
+      "[Twin Canyons, Eastern Canyon]"
+    ],
+    "description": [
+      "Crisp air swirls here, carrying little chattering sounds that echo around the canyon.  The wind has frozen the surfaces of small puddles of water that have collected in weatherworn divots on the canyon floor.  Small patches of lichen are the only signs of vegetation within the canyon, though the thickly wooded northern slope of The Krag is visible above the canyon rim.  In the southwestern wall a small crack can barely be made out in the shadows of the canyon."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest"
+    ],
+    "location": "Wehntoph",
+    "wayto": {
+      "6110": "northwest",
+      "6112": "southeast",
+      "14725": "southwest"
+    },
+    "timeto": {
+      "6110": 0.2,
+      "6112": 0.2,
+      "14725": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      331,
+      1302,
+      341,
+      1312
+    ],
+    "tags": [
+      "creature:nasty little gremlin",
+      "creature:slimy little grub"
+    ]
+  }
+}

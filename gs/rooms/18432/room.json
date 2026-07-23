@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 18432,
+    "title": [
+      "[Grawood Farmstead, Meadow]"
+    ],
+    "description": [
+      "Fences line the sides of this pathway, their presence moderately unobtrusive in the setting of dark green grasses, wildflowers, and sprawling fields beyond.  Though it is obvious this path is frequently used, it has not suffered great abuse, and the trails of wagon wheels are bordered and separated by swathes of lush grass."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "wayto": {
+      "18395": "northeast",
+      "18433": "southwest"
+    },
+    "timeto": {
+      "18395": 0.2,
+      "18433": 0.2
+    }
+  }
+}

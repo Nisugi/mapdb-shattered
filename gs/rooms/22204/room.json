@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 22204,
+    "title": [
+      "[Atoll, Citrine Grotto]"
+    ],
+    "description": [
+      "Blankets of blackened moss line a small pool in the center of the grotto.  A single skull is nailed to the wall with large iron spikes, a yellow crystal in its mouth.  An abandoned rusted knife is stuck into a piece of driftwood near the entry."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22203": "out",
+      "24525": "south"
+    },
+    "timeto": {
+      "22203": 0.2,
+      "24525": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      428,
+      328,
+      458,
+      356
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blackened moss",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "green lichen",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "sponge mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      7138119
+    ]
+  }
+}

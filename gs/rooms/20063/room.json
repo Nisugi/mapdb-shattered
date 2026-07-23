@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20063,
+    "title": [
+      "[Forbidden Hills, Rainforest]"
+    ],
+    "description": [
+      "Whether it is raining or not, occasional droplets of water fall from the trees above, splattering on the moist, leaf-covered ground below.  The sound of rushing water can be heard nearby, but no river or stream is apparent in the near vicinity.  A small clearing is visible in the foliage, but branches and vines make it impossible to tell where it leads."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20062": "go clearing",
+      "20093": "south",
+      "20095": "east"
+    },
+    "timeto": {
+      "20062": 0.2,
+      "20093": 0.2,
+      "20095": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      961,
+      1840,
+      979,
+      1860
+    ]
+  }
+}

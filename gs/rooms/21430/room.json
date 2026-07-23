@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 21430,
+    "title": [
+      "[Den of Rot, Portal Ring]"
+    ],
+    "description": [
+      "A huge stalactite hangs over the northeastern portion of the plaza, its base heavily eroded by seeping, milky water that steams along its mossy length, dripping to form a cloudy pool on the stones underfoot.  Mushrooms, black and banded with vivid orange stripes, have sprung up in the runnel worn by the constantly dripping fluid."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest, west"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21421": "southwest",
+      "21429": "south",
+      "21431": "west"
+    },
+    "timeto": {
+      "21421": 0.2,
+      "21429": 0.2,
+      "21431": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      365,
+      148,
+      410,
+      196
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132204
+    ]
+  }
+}

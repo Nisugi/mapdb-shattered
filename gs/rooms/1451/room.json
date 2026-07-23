@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 1451,
+    "title": [
+      "[Solhaven, Triton Road]"
+    ],
+    "description": [
+      "A large cottage rests in the shadow of the Vornavis Cliffs.  Well-dressed patrons wander past, carrying small boxes and packages.  Rose colored awnings cover the doors and windows, and a small silver sign is posted beside the entrance.",
+      "Stopping at the base of the Vornavian cliffs, the road ends in a small cul-de-sac.  A path lined with crystal lamps leads up to an elegant stone cottage.  Beds filled with beautiful flowers cover the lawn in front of the building."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1443": "west",
+      "9063": "go cottage"
+    },
+    "timeto": {
+      "1443": 0.2,
+      "9063": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      1307,
+      513,
+      1331,
+      537
+    ],
+    "uid": [
+      4209028
+    ]
+  }
+}

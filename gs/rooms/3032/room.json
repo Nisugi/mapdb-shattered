@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 3032,
+    "title": [
+      "[Mountainside, Snow Drifts]"
+    ],
+    "description": [
+      "A high cliff towers before you, impassable but for the rubble of an ancient landslide.  Among the boulders and strewn rocks, a trail is visible twisting up the mountainside."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the High Plains",
+    "wayto": {
+      "3031": ";e move 'climb trail'",
+      "3033": "southwest"
+    },
+    "timeto": {
+      "3031": 0.2,
+      "3033": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      271,
+      1017,
+      281,
+      1027
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4129202
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3258,
+    "title": [
+      "[A Frozen Battlefield]"
+    ],
+    "description": [
+      "Deep grey fog battles with a harsh driving snow, completely eliminating any visibility.  A deep gouge mars the icy ground cover, clearly created by someone or something big."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, northwest"
+    ],
+    "location": "the Ice Plains",
+    "wayto": {
+      "3259": "east"
+    },
+    "timeto": {
+      "3259": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      95,
+      251,
+      105,
+      261
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      7502019
+    ]
+  }
+}

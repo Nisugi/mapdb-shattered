@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11351,
+    "title": [
+      "[Citadel, Walkway]"
+    ],
+    "description": [
+      "The porous black rocks of the pathway glow a dull red with the heat they contain.  Smoke rises from the soles of your feet as you make your way quickly through this section of the walkway."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11350": "east",
+      "11352": "northwest"
+    },
+    "timeto": {
+      "11350": 0.2,
+      "11352": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      171,
+      1471,
+      181,
+      1481
+    ],
+    "tags": [
+      "creature:firephantom"
+    ],
+    "uid": [
+      2102066
+    ]
+  }
+}

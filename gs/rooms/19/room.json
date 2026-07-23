@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19,
+    "title": [
+      "[Ta'Illistim, Sylvar Wey]"
+    ],
+    "description": [
+      "At either side of this intersection, two mansions compete for the eye's attention.  To the west, a slate-grey granite manor sits in an immaculately manicured lawn.  Its tall columns support a two-story portico that shelters tall windows framed with silvery curtains.  The mansion to the east is built on a grander plan, with high greystone walls supported by flying buttresses and magnificent stained glass windows.  Through meticulous care, a lush flower garden appears perfectly wild."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20": "southeast",
+      "695": "northeast",
+      "20221": "southwest"
+    },
+    "timeto": {
+      "20": 0.2,
+      "695": 0.2,
+      "20221": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      898,
+      498,
+      920,
+      520
+    ],
+    "uid": [
+      13100074
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 8929,
+    "title": [
+      "[Wizard Guild, Cauldrons]"
+    ],
+    "description": [
+      "Several training rooms completely equipped with cauldrons, beakers, measures, and other supplies, are accessible around the perimeter of this room, their arched entryways carefully positioned so that no room looks directly into the entrance of another.  A bundle of dried herbs is hung above each archway.  Rippling in each entryway, the air wavers and dances, as if thicker in the archways than elsewhere."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8923": "up",
+      "15906": "go cauldrons"
+    },
+    "timeto": {
+      "8923": 0.2,
+      "15906": 0.2
+    },
+    "tags": [
+      "trash"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20181,
+    "title": [
+      "[Shimmering Mists, Hazy Horizon]"
+    ],
+    "description": [
+      "The soft ground inclines sharply, reaching upwards until finally breaking through the thick plane of mist surrounding the treetops.  Surrounding the small circle of earth is a view of nothing but haze, giving the illusion of floating among a wide stretch of clouds.  Bright rays of moonlight are instantly broken into hundreds of rainbows in the white mist below.  Echoes of rushing water floats through the air, and the rocky protrusions of a natural stone bridge jut from the earth to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20164": "northwest",
+      "20180": "go bridge"
+    },
+    "timeto": {
+      "20164": 0.2,
+      "20180": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2000,
+      1739,
+      2020,
+      1760
+    ]
+  }
+}

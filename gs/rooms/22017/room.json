@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 22017,
+    "title": [
+      "[Hinterwilds, Hoarbriar]"
+    ],
+    "description": [
+      "Patches of cerulean and sapphire iceblossoms peek out of the briar here and there, lending splashes of color to the commingling of grey and brown and white.  The mischievous little flowers seem to sprout up where the brambles are thickest, keeping themselves safe behind thorny walls that keep both the wind and clumsy intruders at bay.  One spray of blossoms is a rich violet that could rival the finest cut amethysts."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest, west, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22010": "northwest",
+      "22012": "southwest",
+      "22013": "west",
+      "22016": "south",
+      "22082": "east"
+    },
+    "timeto": {
+      "22010": 0.2,
+      "22012": 0.2,
+      "22013": 0.2,
+      "22016": 0.2,
+      "22082": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      902,
+      961,
+      916,
+      975
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503150
+    ]
+  }
+}

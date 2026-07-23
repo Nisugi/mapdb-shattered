@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24256,
+    "title": [
+      "[Crystalline Depths, Terrace]"
+    ],
+    "description": [
+      "Tiered gradations ascend toward a raised terrace, the pocked material from which they are formed looking to have been grown rathern than hewn into such configurations.  All along the border are obelisks in a jumble of spindly shapes, none entirely alike to another.  The edges of the platform look down on a sea of waxy, hexagonal chambers anchored to the ground.  They are possessed of a dark amber hue marred by deep red and livid violet splotches."
+    ],
+    "paths": [
+      "Obvious exits: east, south, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24255": "northwest",
+      "24257": "south",
+      "24259": "east"
+    },
+    "timeto": {
+      "24255": 0.2,
+      "24257": 0.2,
+      "24259": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      349,
+      277,
+      378,
+      308
+    ],
+    "uid": [
+      13041303
+    ]
+  }
+}

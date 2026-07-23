@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16734,
+    "title": [
+      "[Aradhul Road, Broken Road]"
+    ],
+    "description": [
+      "The broken road continues to the north, its cobblestones growing closer and more uniform, in contrast to the southwest where it takes a more roughshod appearance interrupted by small plants and trees growing from between the stones.  Bordered by brush and tall brown grass, the great trees of a forest are visible to the south, but only isolated oaks and maples offer any shade or places to rest."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16733": "north",
+      "16735": "southwest"
+    },
+    "timeto": {
+      "16733": 0.2,
+      "16735": 0.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      749,
+      207,
+      776,
+      232
+    ]
+  }
+}

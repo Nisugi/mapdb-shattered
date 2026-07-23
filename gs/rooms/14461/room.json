@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 14461,
+    "title": [
+      "[Chapel]"
+    ],
+    "description": [
+      "Soft light through the open double doors illuminates the whole of this small chapel.  Plain stone walls are decorated with bundles of local herbs and dried flowers, and a cloth-covered altar rests towards the back of the structure."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "11772": "go doors"
+    },
+    "timeto": {
+      "11772": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      712118
+    ]
+  }
+}

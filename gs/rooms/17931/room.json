@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 17931,
+    "title": [
+      "[A Concealed Room]"
+    ],
+    "description": [
+      "Crates, boxes and pieces of dusty, broken furniture are stacked along the walls of this seemingly forgotten storage room.  A simple desk and chair sit next to a narrow door."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "13243": "go steps",
+      "17932": ";e if UserVars.rogue_password.nil? or UserVars.rogue_password.empty?; echo 'No Rogue Guild password has been set.'; echo 'example:  ;set change rogue_password kick, slap, turn, scratch, kick, slap'; exit; end; fput 'lean door'; UserVars.rogue_password.split(/, */).each { |verb| fput \"#{verb} door\" }; fput 'go door'"
+    },
+    "timeto": {
+      "13243": 0.2,
+      "17932": ";e if Char.prof == 'Rogue'; 1.6; else; nil; end"
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      1166,
+      577,
+      1202,
+      613
+    ],
+    "tags": [
+      "meta:mapcategory:Guilds",
+      "meta:mapcategory:Vornavis",
+      "meta:mapname:Vornavis - Rogue Guild",
+      "meta:mapshortname:Rogue Guild (VO)",
+      "restricted:17932:prof:Rogue",
+      "rogue guild"
+    ],
+    "uid": [
+      264001
+    ]
+  }
+}

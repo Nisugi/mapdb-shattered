@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8155,
+    "title": [
+      "[Hummingbird Pond, East Bank]"
+    ],
+    "description": [
+      "A dense hedge boasts a thick mantle of bright yellow blossoms.  It follows the road for a piece, then turns to run beside a cottage with shutters painted a shade of yellow that rivals the flowers.  Sitting on a pole anchored in the ground rests a flat platform of wood, filled with seeds and nuts.  Birds cluster around it, chirping at each other in an effort to gain control of the feast."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8154": "southwest",
+      "8161": "northwest"
+    },
+    "timeto": {
+      "8154": 0.2,
+      "8161": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1036,
+      655,
+      1056,
+      675
+    ],
+    "tags": [
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701312
+    ]
+  }
+}

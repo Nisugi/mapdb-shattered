@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20778,
+    "title": [
+      "[The Ivory Mask]"
+    ],
+    "description": [
+      "Creamy white walls are inset along the borders with colorful gem shards, creating a clean, but soft, atmosphere.  Framed by lace curtains, several windows allow moonlight to pour in, and a broad collection of flame-lit candles sitting in silver sconces illuminates various decorative masks that hang from the ceiling.  Across from an armoire, a crystal case is crowded with items on display, and a gold-painted arch leads further into the wagon."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20777": "out",
+      "20779": "go arch"
+    },
+    "timeto": {
+      "20777": 0.2,
+      "20779": 0.2
+    }
+  }
+}

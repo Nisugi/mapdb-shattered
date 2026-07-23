@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8207,
+    "title": [
+      "[Sea Caverns, Small Chamber]"
+    ],
+    "description": [
+      "This small space is unremarkable except for the hideous stench of the refuse.  Peeking out of an impressive pile heaped against the south wall are various bones and ragged pelts, obviously unpalatable even to goblins.  To the southeast, a shimmer of light can be discerned. To the northeast, the darkness thickens."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8204": "northeast",
+      "8208": "southeast",
+      "8222": "climb wall"
+    },
+    "timeto": {
+      "8204": 0.2,
+      "8208": 0.2,
+      "8222": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      526,
+      209,
+      536,
+      219
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391016
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6438,
+    "title": [
+      "[Abandoned Mine]"
+    ],
+    "description": [
+      "Dust coated rails snake through from west to southeast, then disappear into the darkness beyond.  The sound of water dripping echoes down dark and musty corridors, setting your teeth on edge with its constant, steady rhythm."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, west"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6437": "west",
+      "6439": "north",
+      "6442": "southeast"
+    },
+    "timeto": {
+      "6437": 0.2,
+      "6439": 0.2,
+      "6442": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1154,
+      136,
+      1164,
+      146
+    ],
+    "tags": [
+      "cave moss",
+      "creature:krolvin mercenary",
+      "creature:krolvin warfarer",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      93072
+    ]
+  }
+}

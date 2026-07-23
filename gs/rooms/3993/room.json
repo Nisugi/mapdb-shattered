@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 3993,
+    "title": [
+      "[Bloodriven Village, Bailey Park]"
+    ],
+    "description": [
+      "An abandoned two-story building stands nearly against the stone wall, leaving only a small dark space between.  The tracks of small creatures, likely rats, lead toward the gap, while next to the door, a pile of hard, dry droppings litters the front step."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "4402": "east",
+      "20592": "west"
+    },
+    "timeto": {
+      "4402": 0.2,
+      "20592": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1093,
+      983,
+      1122,
+      1013
+    ],
+    "uid": [
+      8214509
+    ]
+  }
+}

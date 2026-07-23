@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11093,
+    "title": [
+      "[Krol Ship, Crow's Nest]"
+    ],
+    "description": [
+      "This is a small wooden basket suspended high above the deck on the mainmast.  Lookouts here have a commanding view of the surrounding seas, but even the slight motion of the ship riding at anchor is enough to make you feel ill at this tremendous height."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Sea Caves",
+    "wayto": {
+      "11092": "climb ratlines"
+    },
+    "timeto": {
+      "11092": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      3966,
+      1526,
+      3988,
+      1548
+    ],
+    "tags": [
+      "creature:krolvin warrior",
+      "creature:krolvin wayfarer",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      26010
+    ]
+  }
+}

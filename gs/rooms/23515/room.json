@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23515,
+    "title": [
+      "[The Minaret, Up the Spire]"
+    ],
+    "description": [
+      "Only a bit of light seeps in from above and below to illuminate the sharp curve of the spiral staircase.  It wends its way upwards and downwards in the minaret, its risers and treads carved from the tower's stone itself.  There is no handrail."
+    ],
+    "paths": [
+      "Obvious exits: up"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23514": "go staircase",
+      "23516": "up"
+    },
+    "timeto": {
+      "23514": 0.2,
+      "23516": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084250
+    ]
+  }
+}

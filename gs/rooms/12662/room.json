@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 12662,
+    "title": [
+      "[Teras Isle, Beach]"
+    ],
+    "description": [
+      "Dim moonlight bathes the beach in its glow, causing portions of the beach to shimmer like a masterfully cut gem.  The gentle, rhythmic breaking of waves against rock can be heard coming from the sea.",
+      "Sunlight breaks through the clouds and ash above in bright streams, bathing the area in shadowed light.  Tiny crustaceans skitter across the beach, appearing and disappearing near the rocks of the sea.  The gentle, rhythmic breaking of waves against rock and sand echoes through the cove, interrupted only by the occasional call of a sea bird."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Ruined Temple",
+    "wayto": {
+      "2071": "go incline",
+      "12677": ";e dest_room=12677;swim_dir={12662 => 'whirlpool',12987 => 'south',12663 => 'west',12988 => 'southeast',12664 => 'south',12726 => 'east',12665 => 'south',12666 => 'south',12667 => 'south',12989 => 'southeast',12991 => 'southwest',12668 => 'northeast',12727 => 'west',12990 => 'east',12669 => 'southeast',12670 => 'north',12728 => 'south',12671 => 'southeast',12672 => 'west',12673 => 'fissure',12674 => 'steps',12675 => 'northeast',12729 => 'southeast',12676 => 'up'};this_id = Room.current.id;empty_hand if this_id == 12677 or this_id == 22465 or this_id == 12662;until this_id == dest_room;if dir = swim_dir[this_id];put 'swim ' + dir;if Skills.swimming >= 200 and !checkencumbrance(1);matchtimeout 2, 'you begin to swim','You swim','powerful strokes and kicks, you','your swim comes to an end','You manage','You fail to gain','You flail around','You scramble about';sleep 0.1;end;elsif this_id == nil;echo 'RoomID is nil, swimming random direction, then breaking';put 'swim ' + [n,ne,e,se,s,sw,w,nw,'steps'][rand(9)];sleep 0.5;break;else;echo 'Unexpected room ID, breaking';break;end;if Skills.swimming < 200 or checkencumbrance(1) or checkrt > 0;sleep 0.5;wait_while { checkrt > 0 };sleep 0.5;end;this_id = Room.current.id;end;fill_hand",
+      "22465": ";e dest_room=22465;swim_dir={12662 => 'whirlpool',12987 => 'south',12663 => 'west',12988 => 'southeast',12664 => 'south',12726 => 'east',12665 => 'south',12666 => 'south',12667 => 'south',12989 => 'southeast',12991 => 'southwest',12668 => 'northeast',12727 => 'west',12990 => 'east',12669 => 'southeast',12670 => 'north',12728 => 'south',12671 => 'southeast',12672 => 'west',12673 => 'fissure',12674 => 'steps',12675 => 'northwest',12729 => 'up',12676 => 'southwest'};this_id = Room.current.id;empty_hand if this_id == 12677 or this_id == 22465 or this_id == 12662;until this_id == dest_room;if dir = swim_dir[this_id];put 'swim ' + dir;if Skills.swimming >= 200 and !checkencumbrance(1);matchtimeout 2, 'you begin to swim','You swim','powerful strokes and kicks, you','your swim comes to an end','You manage','You fail to gain','You flail around','You scramble about';sleep 0.1;end;elsif this_id == nil;echo 'RoomID is nil, swimming random direction, then breaking';put 'swim ' + [n,ne,e,se,s,sw,w,nw,'steps'][rand(9)];sleep 0.5;break;else;echo 'Unexpected room ID, breaking';break;end;if Skills.swimming < 200 or checkencumbrance(1) or checkrt > 0;sleep 0.5;wait_while { checkrt > 0 };sleep 0.5;end;this_id = Room.current.id;end;fill_hand"
+    },
+    "timeto": {
+      "2071": 0.2,
+      "12677": 10.0,
+      "22465": 10.0
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      1173,
+      768,
+      1191,
+      786
+    ],
+    "tags": [
+      "meta:mapcategory:Teras Isle",
+      "meta:mapname:Teras Isle - Nelemar",
+      "meta:mapshortname:Nelemar",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      3031001
+    ]
+  }
+}

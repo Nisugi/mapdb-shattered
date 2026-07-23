@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 6268,
+    "title": [
+      "[Kobold Village]"
+    ],
+    "description": [
+      "A fetid pond of murky green slime swirls lazily around a gurgling spring at the lowest point of the vale.  A circle of tumbled stones nearby suggests that this was once the site of a well, and a few scattered buckets and washboards hint that the kobolds might actually use the brackish filth here as a water supply.  It's not a pleasant thought."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6265": "east",
+      "6269": "southwest"
+    },
+    "timeto": {
+      "6265": 0.2,
+      "6269": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      175,
+      400,
+      185,
+      410
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:big ugly kobold",
+      "creature:kobold",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      373007
+    ]
+  }
+}

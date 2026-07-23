@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20829,
+    "title": [
+      "[Dread Lord's Suite, Workshop]"
+    ],
+    "description": [
+      "This corner of the workshop is far darker than the others, and a musty smell suffuses the area.  Sounds are muffled here, as the plethora of books and tomes act as dampeners for any echo they encounter.  Bookshelves sag under the weight of various tomes, a desk is piled high with scrolls, and various crates lining the floor are stuffed full of paper.  There's a layer of dust over most things, though the sheer amount of books and various tomes makes this area feel rather crowded."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20824": "south",
+      "20828": "east"
+    },
+    "timeto": {
+      "20824": 0.2,
+      "20828": 0.2
+    }
+  }
+}

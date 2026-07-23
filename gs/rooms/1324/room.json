@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 1324,
+    "title": [
+      "[Plateau, Flynth River]"
+    ],
+    "description": [
+      "Scattered remains of a burned-out wagon litter the east side of the trail.  Although it appears the fire was extinguished before getting completely out of hand, a large area was destroyed.  A crow pecks through the debris looking for a tidbit that escaped the flames."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1323": "north",
+      "1325": "south"
+    },
+    "timeto": {
+      "1323": 0.2,
+      "1325": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      180,
+      688,
+      190,
+      698
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024016
+    ]
+  }
+}

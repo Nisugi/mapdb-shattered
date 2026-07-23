@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7415,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "A violent upheaval has left this part of the tunnel partially collapsed.  You are forced to pick your way carefully through the rubble to continue."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7414": "north",
+      "7416": "south"
+    },
+    "timeto": {
+      "7414": 0.2,
+      "7416": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1124,
+      110,
+      1134,
+      120
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158030
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 8993,
+    "title": [
+      "[Windmill Burrow, Oatmeal Street]"
+    ],
+    "description": [
+      "Snug, one-story wooden homes press the sides of this narrow road.  The cobblestones are of alternating black and yellow granite, forming an abstract pattern where the snow has been cleared.  A trio of penguins stand to one side, chattering and chirping at one another with great enthusiasm."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "8992": "northeast",
+      "8994": "south"
+    },
+    "timeto": {
+      "8992": 0.2,
+      "8994": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      505,
+      424,
+      525,
+      444
+    ],
+    "tags": [
+      "calmintha flower"
+    ],
+    "uid": [
+      705112
+    ]
+  }
+}

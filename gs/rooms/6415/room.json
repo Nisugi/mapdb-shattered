@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 6415,
+    "title": [
+      "[Lysierian Hills, Steep Gully]"
+    ],
+    "description": [
+      "This gully cuts sharply down to the valley floor.  The sides look steep and dangerous, so your choice is to go down towards the valley or head up to the ridge."
+    ],
+    "paths": [
+      "Obvious paths: northeast, down"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6414": "northeast",
+      "6416": "down"
+    },
+    "timeto": {
+      "6414": 0.2,
+      "6416": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      844,
+      197,
+      854,
+      207
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:krolvin mercenary",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      93050
+    ]
+  }
+}

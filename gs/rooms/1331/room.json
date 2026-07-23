@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1331,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "Grass valiantly tries to grow between the wheel tracks on the trail.  To the west, a herd of rolton grazes peacefully.  They spook at some imagined horror and run northward, only to stop and begin grazing again."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1330": "north",
+      "1332": "southwest"
+    },
+    "timeto": {
+      "1330": 0.2,
+      "1332": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      181,
+      871,
+      191,
+      881
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024009
+    ]
+  }
+}

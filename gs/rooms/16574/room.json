@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 16574,
+    "title": [
+      "[Rogue Guild, Basement Workshop]"
+    ],
+    "description": [
+      "Better lit than the rest of the basement, this corner seems to have been reserved for utilitarian purposes.  Rows of cluttered toolbenches line the far wall and small scraps of metal lay scattered about mixing with smaller shavings."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16443": "north",
+      "24188": "go toolbench"
+    },
+    "timeto": {
+      "16443": 0.2,
+      "24188": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      413,
+      1071,
+      451,
+      1108
+    ],
+    "tags": [
+      "rogue guild toolbenchs",
+      "rogue guild workshop"
+    ],
+    "uid": [
+      261039
+    ]
+  }
+}

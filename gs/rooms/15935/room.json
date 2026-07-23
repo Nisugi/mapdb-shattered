@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 15935,
+    "title": [
+      "[Icemule Trace, Exterior]"
+    ],
+    "description": [
+      "A light coating of sand crunches with each step, adding some traction to the icy, slick pathway.  The howl of a nocturnal animal echoes in the night, its lonesome cry continuing unanswered.  Moonlight makes the snow softly glitter here and there and gives it a pale blue cast."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3044": "south",
+      "15936": "north"
+    },
+    "timeto": {
+      "3044": 0.2,
+      "15936": 0.2
+    }
+  }
+}

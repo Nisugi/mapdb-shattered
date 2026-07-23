@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20817,
+    "title": [
+      "[Dread Lord's Suite, Entrance]"
+    ],
+    "description": [
+      "The staircase terminates in a small alcove recessed into the tower wall which contains a pair of sturdy iron doors.  Various sigils have been etched into the metal though they are of inconsistent quality, with some being very precise and deep and others appearing ragged and haphazard.  A rope is suspended from the ceiling to the right, and a small rug lies on the floor before the doors."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20809": "go steps",
+      "20821": "go doors"
+    },
+    "timeto": {
+      "20809": 0.2,
+      "20821": 0.2
+    }
+  }
+}

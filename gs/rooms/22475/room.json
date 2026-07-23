@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22475,
+    "title": [
+      "[Locksmehr River, Encampment]"
+    ],
+    "description": [
+      "Carved benches depicting wild beasts ring a banked fire at the center of a clearing near the bend of the river.  A small awning to the southwest provides shelter for a communal kitchen and wooden larder that is filled with a variety of provisions and supplies.  Stacked firewood sits in a wrought iron cradle-like structure nearby."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, south, northwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22474": "northwest",
+      "22476": "south",
+      "22478": "southeast",
+      "22480": "east",
+      "22482": "northeast"
+    },
+    "timeto": {
+      "22474": 0.2,
+      "22476": 0.2,
+      "22478": 0.2,
+      "22480": 0.2,
+      "22482": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      301,
+      1103,
+      330,
+      1131
+    ],
+    "uid": [
+      8214734
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 16810,
+    "title": [
+      "[Cavernhold, Long Passage]"
+    ],
+    "description": [
+      "You strain your eyes to take in every bit of the dim light cast by the strange glowing fungus as you move along this confining passage.  You can make out the intersection of three tunnels, but no light seems to be coming from any of them."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "15992": "north",
+      "16816": "southwest",
+      "17693": "east"
+    },
+    "timeto": {
+      "15992": 0.2,
+      "16816": 0.2,
+      "17693": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      611,
+      803,
+      622,
+      817
+    ]
+  }
+}

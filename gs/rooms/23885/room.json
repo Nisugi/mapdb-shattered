@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23885,
+    "title": [
+      "[Moonsedge, Castle Approach]"
+    ],
+    "description": [
+      "The walls of the castle are high and crenellated, vaulting far overhead.  Cut and carved from dark basalt, they are etched with a bas-relief moon and briar emblem over a heavy steel portcullis that appears to be the primary means of entering the castle grounds.  Banners in scarlet and charcoal fabric bear the same device, flapping forlornly overhead on the cold highland breeze."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23883": "northwest",
+      "23886": "go portcullis"
+    },
+    "timeto": {
+      "23883": 0.2,
+      "23886": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      503,
+      768,
+      521,
+      787
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577106
+    ]
+  }
+}

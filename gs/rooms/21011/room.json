@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21011,
+    "title": [
+      "[Salle]"
+    ],
+    "description": [
+      "Several racks of wooden practice weapons stand opposite the windows in the outer wall.  Squares, circles, triangles, and a smattering of other odd shapes are demarcated in darkly stained wood at wide intervals on the honey-colored, polished hardwood floor."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21008": "go door",
+      "21015": "south"
+    },
+    "timeto": {
+      "21008": 0.2,
+      "21015": 0.2
+    }
+  }
+}

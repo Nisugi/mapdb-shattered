@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 8450,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "Up here on the peak of Sentoph, the crags soar like teeth into the sky.  A narrow, rocky ridge winds its way down the mountainside where it soon gets lost in the fog that covers the lower slopes.  Footing is uneven here, and you see no plant life anywhere."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8447": "climb ridge",
+      "8451": "southwest",
+      "8455": "southeast",
+      "8456": "south"
+    },
+    "timeto": {
+      "8447": 0.2,
+      "8451": 0.2,
+      "8455": 0.2,
+      "8456": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      536,
+      611,
+      546,
+      621
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:skeletal giant",
+      "creature:storm giant",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "some cothinar flower",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      16065
+    ]
+  }
+}

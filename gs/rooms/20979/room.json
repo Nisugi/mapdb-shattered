@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20979,
+    "title": [
+      "[Shrine to Kai]"
+    ],
+    "description": [
+      "Eight basalt columns hold a marble dome over a statue of Kai.  Fresh breezes blow through the open structure.  The floor is made of more marble, echoing the color of the dome.  A pile of broken weapons of all types, save those used for brawling, are piled at the foot of the statue."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20978": "go walkway"
+    },
+    "timeto": {
+      "20978": 0.2
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8573,
+    "title": [
+      "[Secluded Valley]"
+    ],
+    "description": [
+      "You have reached the end of this little valley.  The high stone walls that tower above you are quite unclimbable and very flat, almost as if unknown hands had carved them in this way to prevent an easy ascent."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "8572": "southwest",
+      "8574": "northwest"
+    },
+    "timeto": {
+      "8572": 0.2,
+      "8574": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1319,
+      950,
+      1329,
+      960
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      10114
+    ]
+  }
+}

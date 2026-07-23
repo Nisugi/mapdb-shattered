@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 1457,
+    "title": [
+      "[Solhaven, Abalone Street]"
+    ],
+    "description": [
+      "The rough, cobblestone street dead-ends here in the shadow of Vornavis' soaring west wall.  Far to the west, you can hear the bustling sounds of the North Market.  A group of travelers mills about, drifting westward one by one."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1456": "west"
+    },
+    "timeto": {
+      "1456": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      1307,
+      576,
+      1331,
+      600
+    ],
+    "uid": [
+      4209036
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 23031,
+    "title": [
+      "[Second Floor, Ascent]"
+    ],
+    "description": [
+      "A gold-framed painting adorns the top of a decorative golden linden entry, the cityscape painted in muted tones and obscured by thin cobwebs draped along the ceiling and railings of blackened iron like macabre lacework.  To the right of the entry stands a suit of wren-engraved armor forged from pale steel, its arm held aloft, longsword angled at a set of wide stairs covered in dark velvet.  Heavy gouges litter the geometrical floor, the scuff marks distinguished by curls of steel and scorched wood."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23017": "go golden entry",
+      "23029": "go stairs",
+      "23032": "east",
+      "23034": "west"
+    },
+    "timeto": {
+      "23017": 0.2,
+      "23029": 0.2,
+      "23032": 0.2,
+      "23034": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084043
+    ]
+  }
+}

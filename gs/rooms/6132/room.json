@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 6132,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "The fierce wind sends low-lying clouds scudding across the path, almost obscuring the fact that one side of the rock has fallen away and the way forward becomes a narrow ledge.  A long fissure has been gouged in the dark rock, barely visible in the covering darkness.",
+      "The fierce wind sends low-lying clouds scudding across the path, almost obscuring the fact that one side of the rock has fallen away and the way forward becomes a narrow ledge.  A long fissure has been gouged in the dark rock, barely visible in the deep shadows that linger there."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6131": "northeast",
+      "6133": "south",
+      "8608": "go fissure"
+    },
+    "timeto": {
+      "6131": 0.2,
+      "6133": 0.2,
+      "8608": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1243,
+      760,
+      1279,
+      796
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495014
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 5757,
+    "title": [
+      "[Mraent Cavern, Granite Tunnel]"
+    ],
+    "description": [
+      "A long tunnel runs straight and level through the heart of the mountain.  Steel pins and brackets are scattered on the floor, the only evidence that the quarry's rail system once ran though here.  Directional signals are scratched into the marble walls at regular intervals to prevent the workers from becoming disoriented in the darkness."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the Mraent Caverns",
+    "wayto": {
+      "5756": "west",
+      "5758": "east",
+      "5763": "south"
+    },
+    "timeto": {
+      "5756": 0.2,
+      "5758": 0.2,
+      "5763": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      357,
+      97,
+      367,
+      107
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "giant glowing toadstool",
+      "glowing toadstool",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13008012
+    ]
+  }
+}

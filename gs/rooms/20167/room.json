@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20167,
+    "title": [
+      "[Cor'rah, Fruit Trees]"
+    ],
+    "description": [
+      "The terrain becomes increasingly more difficult to maneuver through as the density of vegetation increases.  The moistness of the oppressive environment is evident in the humidity, a product of the large amount of rain needed to maintain the lush surroundings.  Palm fronds dip low from their tall trunks, mingling with the tall grasses sprouting forth from the damp soil.  Fallen fruit, rotting amongst the decaying leaves that litter the ground, aid in the fertilizing of the soil beneath."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20142": "south",
+      "20170": "northeast"
+    },
+    "timeto": {
+      "20142": 0.2,
+      "20170": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2041,
+      1380,
+      2059,
+      1400
+    ]
+  }
+}

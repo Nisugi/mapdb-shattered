@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21214,
+    "title": [
+      "[Sprite Club]"
+    ],
+    "description": [
+      "Floor tiles of alternating colors spiral outward from a central mosaic of a sprite.  A thick teal trunk and a slender silver strongbox are set against opposing walls.  Spheres of light are suspended magically overhead, each tented with colored silks.  Pinned to the wall by two steel spikes is a rugged red rucksack."
+    ],
+    "paths": [
+      "Obvious exits: northeast, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20577": "out",
+      "21234": "northeast"
+    },
+    "timeto": {
+      "20577": 0.2,
+      "21234": 0.2
+    },
+    "uid": [
+      8212427
+    ]
+  }
+}

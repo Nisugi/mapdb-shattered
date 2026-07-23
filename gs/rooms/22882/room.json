@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22882,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "The whisper of running water can be heard somewhere further along the path, though the origins of the sound are hidden by a thickening layer of mist that has begun to blanket the ground.  Tendrils of it twist up the posts of the split rail fence and tease at the wan light cast by the metal-framed pendant lanterns mounted at intervals along the barrier."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22879": "northwest",
+      "22880": "northeast",
+      "22884": "southeast"
+    },
+    "timeto": {
+      "22879": 0.2,
+      "22880": 0.2,
+      "22884": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      603,
+      267,
+      622,
+      287
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083176
+    ]
+  }
+}

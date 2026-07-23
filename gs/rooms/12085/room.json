@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 12085,
+    "title": [
+      "[Old Ta'Faendryl, River Bank]"
+    ],
+    "description": [
+      "The overgrowth of reeds and bulrush grows thick along the banks of the river, making the beaten trails left by the passing of animals seeking water the easiest path of travel.  The muddy soil clearly shows the deep cleft-toed prints of grazing herbivores mingled in with the lighter impressions of web-footed water fowl."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12080": "west",
+      "12082": "north",
+      "12084": "east"
+    },
+    "timeto": {
+      "12080": 0.2,
+      "12082": 0.2,
+      "12084": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      813,
+      281,
+      823,
+      291
+    ],
+    "tags": [
+      "some aloeas stem",
+      "some orchil lichen"
+    ],
+    "uid": [
+      17004092
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 8727,
+    "title": [
+      "[Shanty Town, Sewage Outlet]"
+    ],
+    "description": [
+      "The stench is overwhelming, rising from the soppy mud and refuse around the opening of the sewer outlet like a malevolent fog.  Piles of trash trap stagnant eddies in the flow, their surface mottled with floating debris and the occasional dead fish floating white belly up."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4068": "southwest",
+      "8728": "west",
+      "8729": "north"
+    },
+    "timeto": {
+      "4068": 0.2,
+      "8728": 0.2,
+      "8729": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      615,
+      500,
+      635,
+      520
+    ],
+    "uid": [
+      702315
+    ]
+  }
+}

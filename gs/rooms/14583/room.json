@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 14583,
+    "title": [
+      "[Vornavis Caravansary Pawnshop]"
+    ],
+    "description": [
+      "Weathered planks and threadbare canvas combine to create the most abject structure in the caravansary.  Even the bins that the pawned items are tossed into look like they're reused feed bins discarded by the caravansary stable."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5591": "out",
+      "13014": "north"
+    },
+    "timeto": {
+      "5591": 0.2,
+      "13014": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2120062
+    ]
+  }
+}

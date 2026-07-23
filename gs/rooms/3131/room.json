@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3131,
+    "title": [
+      "[Abandoned Farm, Field]"
+    ],
+    "description": [
+      "The remains of a wooden fence poke up from the frosty ground, the rails warped from years of water damage.  Ragged pieces of torn cloth have caught on the rough edges, the wind causing them to ripple with the breeze."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3130": "north",
+      "3132": "south",
+      "3135": "west"
+    },
+    "timeto": {
+      "3130": 0.2,
+      "3132": 0.2,
+      "3135": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      1002,
+      760,
+      1012,
+      770
+    ],
+    "tags": [
+      "angelica root",
+      "frostflower",
+      "ice tulip",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "winter rose"
+    ],
+    "uid": [
+      4124121
+    ]
+  }
+}

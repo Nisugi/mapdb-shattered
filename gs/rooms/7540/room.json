@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 7540,
+    "title": [
+      "[Catacombs, Dry Passage]"
+    ],
+    "description": [
+      "A rough-hewn passage slopes gently down and eastward here.  The tunnel seems remarkably dry, so dry that motes of dust, not beads of moisture, coat the floor and walls.  The tinkling of water is not far off, however, with splashing sounds echoing from the east.  The western wall seems more finely finished and well-preserved than the rest of the structure here.  A plain iron cresset is bolted to the wall at almost dead center."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7539": "east",
+      "7542": ";e empty_hands; move 'pull cresset'; fill_hands"
+    },
+    "timeto": {
+      "7539": 0.2,
+      "7542": 0.4
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      447,
+      1208,
+      457,
+      1218
+    ],
+    "tags": [
+      "creature:cave gnome",
+      "creature:fire salamander",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      46025
+    ]
+  }
+}

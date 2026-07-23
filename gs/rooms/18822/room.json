@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18822,
+    "title": [
+      "[Spitfire, 'Tween Deck]"
+    ],
+    "description": [
+      "Bunks along the outside bulkhead crowd the aisle, competing with the low table for floor space.  Each bunk boasts a brightly colored blanket at its foot, the bright, alternating colors of wool lending a cheerful atmosphere to the room.  The room opens up a little toward the ship's bow."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18819": "southwest",
+      "18924": "north"
+    },
+    "timeto": {
+      "18819": 0.2,
+      "18924": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      904,
+      168,
+      941,
+      206
+    ]
+  }
+}

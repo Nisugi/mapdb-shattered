@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20887,
+    "title": [
+      "[The Firebird, Main Deck]"
+    ],
+    "description": [
+      "Crossed swords adorn one wall, still-honed edges gleaming dimly in the passway's half-light.  They hang opposite a brick-hued double door, the molding around which is marked with a pattern of interlocking feathers.  A faint acrid bite of wood polish lingers in the air."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20885": "south",
+      "20888": "go door",
+      "20891": "north"
+    },
+    "timeto": {
+      "20885": 0.2,
+      "20888": 0.2,
+      "20891": 0.2
+    },
+    "uid": [
+      4903417
+    ]
+  }
+}

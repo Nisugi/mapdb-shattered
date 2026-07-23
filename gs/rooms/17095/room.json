@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 17095,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "Crate parts, cart wheels, and odd tools litter the floor.  While not the finest of materials, they could certainly come in handy for emergency repairs while shipping contraband.  It would perhaps be best not to dwell on the reasoning behind the extra chains and shackles stored amid the grain sacks and other strange bits."
+    ],
+    "paths": [
+      "Obvious exits: northeast, east"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6915": "northeast",
+      "6916": "east"
+    },
+    "timeto": {
+      "6915": 0.2,
+      "6916": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      934,
+      1356,
+      944,
+      1365
+    ],
+    "tags": [
+      "creature:dark orc",
+      "creature:giant marmot",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37013
+    ]
+  }
+}

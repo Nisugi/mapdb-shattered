@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 19616,
+    "title": [
+      "[Sorcerer Guild, Library]"
+    ],
+    "description": [
+      "Light maple paneling compliments the sparkling silver carpeting in this stately library.  Long, heavy, white tables with silver footrests extend down the center of this expansive room, and silver chandeliers provide ample lighting.  Dozens of tall bookcases carry much of the written knowledge of the lands, including many volumes in foreign tongues.  At the north end of the room, a stern-looking librarian keeps a careful eye on those studying from his vantage point at a small wooden desk."
+    ],
+    "paths": [
+      "Obvious exits: southeast, south, northwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19612": "southeast",
+      "19617": "south",
+      "19618": "go mist",
+      "19619": "go arch",
+      "19620": "northwest"
+    },
+    "timeto": {
+      "19612": 0.2,
+      "19617": 0.2,
+      "19618": 0.2,
+      "19619": 0.2,
+      "19620": 0.2
+    },
+    "image": "ti-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      216,
+      372,
+      255,
+      409
+    ],
+    "uid": [
+      662009
+    ]
+  }
+}

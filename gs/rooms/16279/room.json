@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16279,
+    "title": [
+      "[Karazja Jungle, Beach]"
+    ],
+    "description": [
+      "Seashells dot the sand in an ever-changing abstract pattern influenced by the small waves which roll up onto the beach.  Farther into the bay, larger waves break against a hidden reef.  The slow, monotonous waves provides a peaceful counterpoint to the frenetic darting of the shore birds."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south"
+    ],
+    "location": "the Karazja Jungle",
+    "wayto": {
+      "16256": "southeast",
+      "16280": "south"
+    },
+    "timeto": {
+      "16256": 0.2,
+      "16280": 0.2
+    },
+    "tags": [
+      "creature:dark panther",
+      "creature:jungle troll",
+      "creature:jungle troll chieftan",
+      "creature:tree viper",
+      "red heliconia",
+      "some pothinir grass",
+      "white passionflower",
+      "yellow heliconia"
+    ]
+  }
+}

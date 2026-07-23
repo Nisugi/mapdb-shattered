@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22314,
+    "title": [
+      "[Rumor Woods, Hackney Row]"
+    ],
+    "description": [
+      "The ground trembles as horses charge across the arena behind the market, causing the occasional clay pot or glass jar to roll across one of the makeshift counters in front of the shops.  Elongated replica lances and gaudy renditions of shields lay against the back wall of the markets, each one depicting the image of a dragon painted in silver and plum hues."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22311": "east",
+      "22315": "go tent",
+      "22317": "go awning",
+      "22318": "go wagon",
+      "22319": "west",
+      "22324": "south",
+      "22329": "southeast"
+    },
+    "timeto": {
+      "22311": 0.2,
+      "22315": 0.2,
+      "22317": 0.2,
+      "22318": 0.2,
+      "22319": 0.2,
+      "22324": 0.2,
+      "22329": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      658,
+      744,
+      701,
+      787
+    ],
+    "uid": [
+      8208725
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20481,
+    "title": [
+      "[Damsel of the Deep, Passageway]"
+    ],
+    "description": [
+      "The wide passageway is well lit by swaying brass lanterns suspended from chains anchored in the teak panelling of the low ceiling.  Pale blue carpeting with a gold, nautical themed border provides plush footing between the various staterooms accessible through the illuminated passage.  A pair of softly glowing wall sconces mark the entry to each side room, beckoning guests to enter and browse the available wares."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Damsel of the Deep",
+    "wayto": {
+      "20474": "north",
+      "20482": "go door",
+      "20483": "south"
+    },
+    "timeto": {
+      "20474": 0.2,
+      "20482": 0.2,
+      "20483": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      545,
+      656,
+      557,
+      668
+    ]
+  }
+}

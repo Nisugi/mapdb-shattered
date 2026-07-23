@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19493,
+    "title": [
+      "[Black Banyan, Northerly Limb]"
+    ],
+    "description": [
+      "The bough forms a wide pathway -- almost a street's width of wood hanging out in open space.  It's sturdy bulk is natural, curving organically out from the banyan's trunk, then straightening for a spell, then curving again.  Rope nets swaddle the branching branch, preventing a nasty and almost certainly fatal fall to the grass and mud below."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19492": "south",
+      "19494": "north"
+    },
+    "timeto": {
+      "19492": 0.2,
+      "19494": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1243,
+      599,
+      1279,
+      635
+    ]
+  }
+}

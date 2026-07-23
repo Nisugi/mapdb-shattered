@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 21651,
+    "title": [
+      "[Muddy Village, Pathway]"
+    ],
+    "description": [
+      "Much of the area has been cleared of vegetation, its muddy ground a mixture of wet dirt, coarse sand, and slick clay.  Interspersed with a few sparse tufts of dead grasses, tracks from foxes, raccoons, and a host of small rodents crisscross the muddy ground.  One tall, yellow sunflower, its head brimming with tiny black seeds, stands sentinel over the area, the lone splash of color in this otherwise dreary space.",
+      "Much of the area has been cleared of vegetation, its muddy ground a mixture of wet dirt, coarse sand, and slick clay.  Interspersed with a few sparse tufts of dead grasses, tracks from foxes, raccoons, and a host of small rodents crisscross the muddy ground.  One tall, yellow sunflower, its head brimming with tiny black seeds, stands sentinel over the area, the lone splash of color in this othrerwise dreary space."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21650": "south",
+      "21652": "northwest"
+    },
+    "timeto": {
+      "21650": 0.2,
+      "21652": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      857,
+      151,
+      869,
+      164
+    ],
+    "uid": [
+      7128013
+    ]
+  }
+}

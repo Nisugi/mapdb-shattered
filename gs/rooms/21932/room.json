@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21932,
+    "title": [
+      "[The Issenflow, Currents]"
+    ],
+    "description": [
+      "Frigid water swirls around you, the current slow but relentless.  Illuminated by the light of the aurora overhead, the water is murky and stretches downward toward lightless depths.  Chunks of pure white ice bob by, ranging in size from mere shards to great bergs."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "22159": ";e while Room.current.id == 21932; fput 'south'; waitrt; end;",
+      "21933": ";e while Room.current.id == 21932; fput 'north'; waitrt; end; if Room.current.id != 21933; $go2_restart = true; end;"
+    },
+    "timeto": {
+      "22159": 60,
+      "21933": 60
+    },
+    "image": "imt-Hinterwilds.jpg",
+    "image_coords": [
+      676,
+      1231,
+      735,
+      1272
+    ],
+    "uid": [
+      7503052
+    ]
+  }
+}

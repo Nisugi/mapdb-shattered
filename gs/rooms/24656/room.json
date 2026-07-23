@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24656,
+    "title": [
+      "[The Royal Library of Ashur]"
+    ],
+    "description": [
+      "Some huge wooden doors, flanked by winged bulls, open into the great library.  Scholars work to interpret omens from the gods, and scribes press styli into soft clay tablets to record known history for future generations.  Wooden shelving holds tens of thousands of finished clay tablets.  Dominating the northern wall is a large kroderine throne, where the emperor sits dictating his deeds to scriveners."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "24655": ";e fput 'stow all';fput 'get my kroderine key';fput 'unlock wooden doors with kroderine key'; fput 'open wooden doors';move 'go wooden doors'; fput 'close wooden doors'; fput 'lock wooden doors with kroderine key';fput 'stow all'"
+    },
+    "timeto": {
+      "24655": 0.2
+    },
+    "uid": [
+      13040108
+    ]
+  }
+}

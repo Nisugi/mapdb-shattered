@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 723,
+    "title": [
+      "[Ta'Illistim, Aaendarein Gaer]"
+    ],
+    "description": [
+      "The gaer ends abruptly at the cliff's edge.  A small cottage clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost, illuminated by a lantern resting on the doorstep.",
+      "The gaer ends abruptly at the cliff's edge.  A small cottage clad in fitted dark blue granite bricks is perched safely on a stone outcropping.  A sign swings from the cottage's doorpost."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "722": "west",
+      "3560": "go cottage"
+    },
+    "timeto": {
+      "722": 0.2,
+      "3560": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1543,
+      463,
+      1566,
+      486
+    ],
+    "uid": [
+      13100040
+    ]
+  }
+}

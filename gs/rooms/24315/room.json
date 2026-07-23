@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 24315,
+    "title": [
+      "[Moonsedge Castle, Crypt]"
+    ],
+    "description": [
+      "Gilt on an ancient painting gleams from the walls, though time has made the thin metallic layer peel at the edges.  Flanked by graves carved into the walls, the mural depicts golden, winged figures soaring above a gate that is blacker than the surrounding shadows.  A displaced skull lies on the ground, its empty eye sockets fixed on the artwork."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "24316": "northwest",
+      "24314": "east"
+    },
+    "timeto": {
+      "24316": 0.2,
+      "24314": 0.2
+    },
+    "image": "imt-Moonsedge_Crypt-1673678727.png",
+    "image_coords": [
+      194,
+      434,
+      240,
+      478
+    ],
+    "tags": [
+      "white hook mushroom",
+      "ironfern root",
+      "bolmara lichen",
+      "wingstem root",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11"
+    ],
+    "uid": [
+      4577227
+    ]
+  }
+}

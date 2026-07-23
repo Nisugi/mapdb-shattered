@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20109,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "A light layer of dew covers the green foothills, causing the grass to shine whenever the moonlight hits it a certain way.  Every so often, an owl flies by, perhaps heading back to the woods from a hunt."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20108": "east",
+      "20110": "west"
+    },
+    "timeto": {
+      "20108": 0.2,
+      "20110": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      719,
+      2320,
+      738,
+      2339
+    ]
+  }
+}

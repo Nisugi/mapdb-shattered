@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 8113,
+    "title": [
+      "[Luinne Bheinn, Outer Watch]"
+    ],
+    "description": [
+      "The plateau opens up a bit to the north, as the cliff to the east slowly descends to the level of the pathway.  The settlement can barely be seen in the distance."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8083": "northwest",
+      "8093": "southeast"
+    },
+    "timeto": {
+      "8083": 0.2,
+      "8093": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1131,
+      786,
+      1141,
+      796
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251030
+    ]
+  }
+}

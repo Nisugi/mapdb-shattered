@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20332,
+    "title": [
+      "[Caligos Isle, High Plateau]"
+    ],
+    "description": [
+      "Parting from the mountain's face and rising high into the air, a grey and ivory flagstone tower casts its long shadow across the pathway and plunges the area into a murky darkness despite the haze of sunlight that tries to invade the area.  Water streams down the face of the cliff, creating deep rivulets in the cobblestones and moves swiftly enough to carry bits of shale and sand with it.  Clumps of seaweed-infested ground display signs of erosion near the wrought iron railing that prevents passersby from tumbling over the edge.",
+      "Parting from the mountain's face and rising high into the air, a grey and ivory flagstone tower casts its long shadow across the pathway and plunges the area into a murky darkness suffused with silvery moonlight.  Water streams down the face of the cliff, creating deep rivulets in the cobblestones and moves swiftly enough to carry bits of shale and sand with it.  Clumps of seaweed-infested ground display signs of erosion near the wrought iron railing that prevents passersby from tumbling over the edge."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20311": "northwest",
+      "20333": "go manor",
+      "20334": "go hut",
+      "20335": "go building",
+      "20336": "south"
+    },
+    "timeto": {
+      "20311": 0.2,
+      "20333": 0.2,
+      "20334": 0.2,
+      "20335": 0.2,
+      "20336": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      242,
+      353,
+      254,
+      365
+    ]
+  }
+}

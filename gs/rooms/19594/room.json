@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 19594,
+    "title": [
+      "[Cleric Guild, Makiri Workshop]"
+    ],
+    "description": [
+      "A dark silk-covered workbench sits against the back wall of this narrow rectangular room.  The walls are pristine and white, as is the marble floor.  At the intersection of the two, a narrow gully flows with dark red lava.  In the center of the high ceiling is a square window, through which the night's glow enters."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19581": "southeast"
+    },
+    "timeto": {
+      "19581": 0.2
+    },
+    "tags": [
+      "cleric alchemy workshop"
+    ]
+  }
+}

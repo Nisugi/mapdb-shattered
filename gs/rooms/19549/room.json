@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19549,
+    "title": [
+      "[Albatross, Silvers' Taproom]"
+    ],
+    "description": [
+      "Sunlight filters through the heavy, leaded crystal windows that span floor to ceiling on the port and starboard sides.  A gold-accented mahogany counter sits in the center of the dark green marble floor, with a young brown-eyed bartender running the taproom.  To the north, music echoes from the ballroom, while a tapestry-lined hallway leads toward the buffet and a silver-inlaid mahogany archway leads toward the casino floor."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19548": "go archway",
+      "19561": "go hallway",
+      "19562": "north"
+    },
+    "timeto": {
+      "19548": 0.2,
+      "19561": 0.2,
+      "19562": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      142,
+      441,
+      161,
+      461
+    ]
+  }
+}

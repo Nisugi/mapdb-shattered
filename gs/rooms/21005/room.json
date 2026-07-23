@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21005,
+    "title": [
+      "[The Keep, Grandmaster's Office]"
+    ],
+    "description": [
+      "Airy and spacious, this comfortable room is a fitting office for the Grandmaster.  A few papers are stacked tidily on the corner of a broad mahogany desk.  A bay window overlooks the grounds, outbuildings and the forge.  Pulled up to the desk is a chair fit for nobility, from its velvet upholstery to its majestic size.  Behind the chair a large heraldic crest hangs, the only adornment on the otherwise plain teak paneled walls."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21004": "go door"
+    },
+    "timeto": {
+      "21004": 0.2
+    }
+  }
+}

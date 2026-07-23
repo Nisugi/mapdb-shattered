@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21711,
+    "title": [
+      "[Converted Weather Station, Hall]"
+    ],
+    "description": [
+      "Floor to ceiling windows dominate the southern wall, the thick panes providing a view of the road beyond while also provide protection from the coastal winds.  A pair of doors, one inset with a whistle and the other engraved with a ship, stand on opposite sides of a northern corridor.  Tiny scratches in the mahogany floors hint that something large was dragged from this location, the sun-leached wood around it suggest it was square at the base."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21707": "west",
+      "21712": "east",
+      "21713": "north"
+    },
+    "timeto": {
+      "21707": 0.2,
+      "21712": 0.2,
+      "21713": 0.2
+    },
+    "uid": [
+      4940008
+    ]
+  }
+}

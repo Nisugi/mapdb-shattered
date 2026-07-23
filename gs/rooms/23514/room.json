@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23514,
+    "title": [
+      "[The Minaret, Ground Floor]"
+    ],
+    "description": [
+      "The ground floor of the minaret is packed earth, nearly frozen solid even within the thick walls.  A dusty cushion sits half askew at the base of a stone spiral staircase, the steep curve of which disappears upwards into a distant darkness.  Someone has left a bulky ceramic jug and a few lumpy pottery cups to lie in a dusty pile."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22812": "out",
+      "23515": "go spiral staircase"
+    },
+    "timeto": {
+      "22812": 0.2,
+      "23515": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084249
+    ]
+  }
+}

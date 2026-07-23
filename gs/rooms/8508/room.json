@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 8508,
+    "title": [
+      "[Upper Trollfang, Dead Path]"
+    ],
+    "description": [
+      "The path becomes less and less lush, and the grass withers off to straw beneath your feet.  Whatever sinister force has caused the very sap of living things to curdle and run dry chills you to the depths of your being.  Still something draws you to the dark circle of trees to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8435": "go path",
+      "8509": "southeast"
+    },
+    "timeto": {
+      "8435": 0.2,
+      "8509": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      767,
+      937,
+      777,
+      947
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cactacae spine",
+      "creature:darkwoode",
+      "creature:greater orc",
+      "creature:werebear",
+      "elderberries",
+      "fire lily",
+      "golden buttercup",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murkweed",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some cactacae spine",
+      "sprig of alyssum",
+      "sprig of Imaera's Lace",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "vermilion fire lily",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      16043
+    ]
+  }
+}

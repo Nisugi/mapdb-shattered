@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20193,
+    "title": [
+      "[Veiled Stream, Cascade]"
+    ],
+    "description": [
+      "A variety of roots and vines entangled around one another provide a solid grip for any missteps up and down the steeply rising ground, while also making way for the multitude of growth that springs up around the delicate cascade of water splashing its way down to a shallow pool much further below.  Further up the highland, trees converge on one another, alluding to a more dense coverage than the shallow veil of ferns that surrounds a series of wide and round rocks."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "20080": "go rocks",
+      "20192": "push s"
+    },
+    "timeto": {
+      "20080": 0.2,
+      "20192": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1060,
+      1002,
+      1080,
+      1020
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 5520,
+    "title": [
+      "[Outlands Manor, Courtyard]"
+    ],
+    "description": [
+      "This overgrown courtyard might have been impressive once, but the flagstones are almost entirely hidden by the weeds and bushes that have grown up between them.  A pathway has been trampled through the weeds to the northeast where the tower stands and another to the southeast and the front door of the manor house."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5519": "go gate",
+      "5521": "northeast",
+      "5522": "southeast"
+    },
+    "timeto": {
+      "5519": 0.2,
+      "5521": 0.2,
+      "5522": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      941,
+      469,
+      951,
+      479
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4215101
+    ]
+  }
+}

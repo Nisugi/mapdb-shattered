@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 6130,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "A tremendous landslide has tumbled rocks and boulders over much of the miniscule track, all but barring passage.  Beyond the rubble, a grotesque pile of rotting bodies lies outside a narrow crack in the crumbling wall ahead."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6129": "west",
+      "6131": "southwest",
+      "8607": "go crack"
+    },
+    "timeto": {
+      "6129": 0.2,
+      "6131": 0.2,
+      "8607": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1378,
+      627,
+      1412,
+      661
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495012
+    ]
+  }
+}

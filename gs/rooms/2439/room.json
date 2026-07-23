@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 2439,
+    "title": [
+      "[Clovertooth Hall, Lockers]"
+    ],
+    "description": [
+      "A long hallway stretches off to the east, leading to the public locker rooms.  Various clerks rush about, shuffling paperwork and directing visitors to the offices to the west.  A large sign hangs on the south wall."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2429": "west",
+      "2440": "east"
+    },
+    "timeto": {
+      "2429": 0.2,
+      "2440": 0.2
+    },
+    "tags": [
+      "lockers",
+      "public lockers",
+      "public lockers im"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19287,
+    "title": [
+      "[Feywrot Mire, Western Walkway]"
+    ],
+    "description": [
+      "The raised cedar walkway ends abruptly on three sides, each leading straight down into the muck."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19284": "east"
+    },
+    "timeto": {
+      "19284": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      18,
+      383,
+      56,
+      418
+    ]
+  }
+}

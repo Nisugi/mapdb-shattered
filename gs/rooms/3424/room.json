@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3424,
+    "title": [
+      "[The Nightowl Pub, Lounge]"
+    ],
+    "description": [
+      "Waitresses wearing feathered headdresses fashioned like the heads of owls work the room swiftly and quietly, trying not to interrupt the guests or the stage act.  Although the tables are set relatively close together, the darkness creates a feeling of intimacy.  After their number, the chorus glides off the stage and all but disappears behind a dark curtain."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2389": "go staircase",
+      "3609": "go barn table",
+      "3631": "go screech table",
+      "3632": "go hoot table",
+      "3821": "go white table",
+      "3822": "go spotted table",
+      "9006": "go curtain",
+      "17088": "go burrowing table",
+      "17089": "go horned table",
+      "17090": "go winking table"
+    },
+    "timeto": {
+      "2389": 0.2,
+      "3609": 0.2,
+      "3631": 0.2,
+      "3632": 0.2,
+      "3821": 0.2,
+      "3822": 0.2,
+      "9006": 0.2,
+      "17088": 0.2,
+      "17089": 0.2,
+      "17090": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      139,
+      877,
+      175,
+      913
+    ],
+    "uid": [
+      4043215
+    ]
+  }
+}

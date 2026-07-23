@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19524,
+    "title": [
+      "[Haunted Pass, Dense Trees]"
+    ],
+    "description": [
+      "A mushroom circle sprouts up in the center of the trail, surrounding a patch of bluegrass.  A group of tall modwirs has a small gap in their branches, offering a little sunlight to seep through the frondescence.  A tall yew dangles a yellowed skull from one of its branches."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19469": "northwest",
+      "19523": "southeast"
+    },
+    "timeto": {
+      "19469": 0.2,
+      "19523": 0.2
+    }
+  }
+}

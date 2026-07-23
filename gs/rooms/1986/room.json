@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 1986,
+    "title": [
+      "[Warrior Guild, Main Entrance]"
+    ],
+    "description": [
+      "The tall granite walls frame large, ornately carved doors bound with krodera and mithril.  Upon their center is a large seal bearing the regal emblem of the Warrior Guild.  Beyond the walls, the domed roof of the white marbled guild complex can be seen looming over the guild proper.  In the soft light of the moon, the surface of the dome glows dimly as if it were made of solid gold.",
+      "The tall granite walls frame large, ornately carved doors bound with krodera and mithril.  Upon their center is a large seal bearing the regal emblem of the Warrior Guild.  Beyond the walls, the domed roof of the white marbled guild complex can be seen looming over the guild proper.  In the light of day, the surface of the dome glints as if it were made of solid gold."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1985": "south",
+      "17253": "go doors"
+    },
+    "timeto": {
+      "1985": 0.2,
+      "17253": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      468,
+      39,
+      504,
+      75
+    ],
+    "tags": [
+      "warriorguild"
+    ],
+    "uid": [
+      252001
+    ]
+  }
+}

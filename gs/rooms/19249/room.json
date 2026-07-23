@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19249,
+    "title": [
+      "[Feywrot Mire, Bald Cypress Arc]"
+    ],
+    "description": [
+      "Crawling over the shoreline, creepers seem to be slowly choking the life out a collection of white orchids, several of which already dangle, dead, within the grasp of the vines.  Barely moving, the water, black as night, stands still amid the bald cypress growth.  Small cooing sounds flit through the air from an unknown source."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19220": "south",
+      "19250": "go airship",
+      "19253": "north"
+    },
+    "timeto": {
+      "19220": 0.2,
+      "19250": 0.2,
+      "19253": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      990,
+      312,
+      1026,
+      348
+    ]
+  }
+}

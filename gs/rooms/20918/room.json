@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20918,
+    "title": [
+      "[Delirium Manor, Side Porch]"
+    ],
+    "description": [
+      "A small penned-off section on this airy side porch is lined with paper flooring.  Tiny bowls contain water, and an overturned dish of meat scraps has been left unattended.  Three black and white-spotted puppies are curled together on a soft fleece blanket in the corner, the smallest one spawled across the rumps of the other two."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20909": "southeast",
+      "20920": "northeast"
+    },
+    "timeto": {
+      "20909": 0.2,
+      "20920": 0.2
+    }
+  }
+}

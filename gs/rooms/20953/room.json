@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20953,
+    "title": [
+      "[Delirium Manor, Crawlspace]"
+    ],
+    "description": [
+      "Clouds of dust and dried rodent feces billow up with even the lightest passing footstep.  Nails protrude downward from the low, slanted roofline overhead, posing significant threat to the taller races.  Atop the wide-planked floorboards, a disfigured baby doll awaits a ride in a discarded pull-toy wagon lying half-buried in the filth and debris."
+    ],
+    "paths": [
+      "Obvious exits: north, west, out"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20941": "out",
+      "20954": "west",
+      "20956": "north"
+    },
+    "timeto": {
+      "20941": 0.2,
+      "20954": 0.2,
+      "20956": 0.2
+    }
+  }
+}

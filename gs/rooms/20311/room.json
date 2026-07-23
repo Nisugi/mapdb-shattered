@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20311,
+    "title": [
+      "[Caligos Isle, High Plateau]"
+    ],
+    "description": [
+      "Curtains of dark, slippery kelp lay in ropy lengths down the dark mountainside, their constantly dripping, rubbery leaves parted to reveal sculpted architecture that is vaguely elven in origin.  Off-kilter pillars support a lintel that shows signs of recent scrubbing and fresh carvings, though the teak door beneath has clearly seen better days.  The short steps leading to the waterlogged entry fill most of the cobbled pathway and nearly reach the protective railing that borders the cliff's edge.",
+      "Silvery grey mist swirls around the dark shadows of slippery kelp, which produce fey curtains across the granite mountainside that only partially hide a plethora of looming shapes.  Off-kilter pillars, distorted by the moonlight, support a warped alder lintel above a warped teak door whose edges are limned with golden light from within.  A railing at the edge of the path provides a view of mist-shrouded open air, and the only sound is that of the waves crashing on stone."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20299": "south",
+      "20312": "go door",
+      "20314": "southwest",
+      "20332": "southeast"
+    },
+    "timeto": {
+      "20299": 0.2,
+      "20312": 0.2,
+      "20314": 0.2,
+      "20332": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      211,
+      323,
+      223,
+      335
+    ]
+  }
+}

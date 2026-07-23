@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22454,
+    "title": [
+      "[Ostwicke Hall, Dressing Room]"
+    ],
+    "description": [
+      "This spacious room houses a myriad of effects used to prepare for a theatrical production.  Costumes, makeup, and other accouterments of the profession lay in various levels of organization around the area.  The back wall is occupied by a large wardrobe, on either side of which hang faded handbills, highlighting theatrical productions of years gone by.  A burgundy velvet curtain leads back to the stage."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22453": "go curtain",
+      "22455": "west",
+      "22456": "south",
+      "22457": "east",
+      "22458": "north"
+    },
+    "timeto": {
+      "22453": 0.2,
+      "22455": 0.2,
+      "22456": 0.2,
+      "22457": 0.2,
+      "22458": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      754,
+      264,
+      803,
+      315
+    ],
+    "uid": [
+      8211390
+    ]
+  }
+}

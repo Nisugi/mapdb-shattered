@@ -1,0 +1,85 @@
+{
+  "room": {
+    "id": 214,
+    "title": [
+      "[Lower Dragonsclaw, Forest]"
+    ],
+    "description": [
+      "You pause to allow your eyes to adjust to the further dimming of the light as you move deeper into the trees.  The oaks surrounding you loom larger, and are interspersed with modwir trees, further blocking the rays of the moon.",
+      "You pause to allow your eyes to adjust to the further dimming of the light as you move deeper into the trees.  The oaks surrounding you loom larger, and are interspersed with modwir trees, further blocking the rays of the sun."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "213": "west",
+      "215": "north",
+      "421": "south"
+    },
+    "timeto": {
+      "213": 0.2,
+      "215": 0.2,
+      "421": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      550,
+      413,
+      560,
+      423
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:kobold",
+      "creature:rolton",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of pinenuts",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      9033
+    ]
+  }
+}

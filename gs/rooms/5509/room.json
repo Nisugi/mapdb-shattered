@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 5509,
+    "title": [
+      "[Ruined Village]"
+    ],
+    "description": [
+      "Tumbled houses line the street.  The structures look very unsound, discouraging any thought of going inside.  Time has not been kind to this village, and the elements have taken their toll."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5506": "north",
+      "5541": "east"
+    },
+    "timeto": {
+      "5506": 0.2,
+      "5541": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      727,
+      469,
+      737,
+      479
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2152014
+    ]
+  }
+}

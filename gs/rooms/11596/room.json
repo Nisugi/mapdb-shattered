@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11596,
+    "title": [
+      "[Smuggler's Lair, Storage]"
+    ],
+    "description": [
+      "The wide-planked ash floor is badly scratched and scarred.  The shattered ribs and staves of broken barrels are scattered among the splintered slats of damaged crates.   A pale, glowing orb hangs in a rope net strung from one of the tarred oak support columns.  The tracks of some small rodent are visible in the dust."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest, west, northwest"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11595": "northwest",
+      "11597": "west",
+      "11598": "southwest",
+      "11599": "north"
+    },
+    "timeto": {
+      "11595": 0.2,
+      "11597": 0.2,
+      "11598": 0.2,
+      "11599": 0.2
+    },
+    "tags": [
+      "creature:moor hound",
+      "creature:moor witch"
+    ],
+    "uid": [
+      420029
+    ]
+  }
+}

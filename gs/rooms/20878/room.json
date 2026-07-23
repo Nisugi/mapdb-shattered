@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20878,
+    "title": [
+      "[The Firebird, Main Deck]"
+    ],
+    "description": [
+      "Daylight filters in through an ornate red bronze hatch in the ceiling, the ostentatious bronzework at odds with the simple, elegant care that has gone in to the stone-colored wood of the deck and paneled walls.  A spiraling ladder ascends up toward light and open sky.  Faint metallic whistling echoes down through the aperture, muted by distance so that it almost sounds like the music of woodwinds.",
+      "Daylight filters in through an ornate red bronze hatch in the ceiling, the ostentatious bronzework at odds with the simple, elegant care that has gone in to the stone-colored wood of the deck and paneled walls.  A spiraling stairway ascends up toward light and open sky.  Faint metallic whistling echoes down through the aperture, muted by distance so that it almost sounds like the music of woodwinds."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20876": "north",
+      "20879": "go hatch",
+      "20880": "south"
+    },
+    "timeto": {
+      "20876": 0.2,
+      "20879": 0.2,
+      "20880": 0.2
+    },
+    "uid": [
+      4903412
+    ]
+  }
+}

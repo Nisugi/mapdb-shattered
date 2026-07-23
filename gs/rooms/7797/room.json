@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7797,
+    "title": [
+      "[Cave, Root Room]"
+    ],
+    "description": [
+      "A large clump of roots hangs from the ceiling of this room.  Apparently this chamber is relatively close to the surface."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7796": "northeast",
+      "7798": "southwest"
+    },
+    "timeto": {
+      "7796": 0.2,
+      "7798": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      147,
+      740,
+      157,
+      750
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:cave troll",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14058
+    ]
+  }
+}

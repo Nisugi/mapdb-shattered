@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19935,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "A huge copper-paneled sandstone wall stretches from east to west along the northern edge of the antechamber.  Limned across every available space along the wall are ancient friezes, each painting depicting the image of a serpent-headed humanoid locked in a detailed and macabre ritual.  A low, guttural sound echoes from somewhere unseen, rising and falling like an ocean tide."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19931": "west",
+      "19934": "east",
+      "19940": "north"
+    },
+    "timeto": {
+      "19931": 0.2,
+      "19934": 0.2,
+      "19940": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      659,
+      152,
+      673,
+      166
+    ]
+  }
+}

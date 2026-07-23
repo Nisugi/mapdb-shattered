@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16302,
+    "title": [
+      "[Boreas Hills, Etesian Terrace]"
+    ],
+    "description": [
+      "The hill rises up high enough here to provide an unobstructed view of the meadow below.  Several tall mahogany trees dot the landscape as the hills continue to grow into the mountain.",
+      "The hill rises up high enough here to provide an unobstructed view of the meadow below bathed in moonlight.  Several tall mahogany trees dot the landscape as the hills continue to grow into the mountain."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "wayto": {
+      "16301": "east",
+      "16304": "north"
+    },
+    "timeto": {
+      "16301": 0.2,
+      "16304": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      984,
+      213,
+      996,
+      225
+    ],
+    "tags": [
+      "luckbloom blossom"
+    ]
+  }
+}

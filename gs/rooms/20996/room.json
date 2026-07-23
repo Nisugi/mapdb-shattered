@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20996,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Flowers of every shade of gold, from pale lemon yellow to dark tawny red, surround a massive blue-flecked sunstone sundial that sits on a raised mound of grass on the southern side of the path.  A circular bench sits near the rampart wall, allowing contemplation of either the sundial or the procession of names.  Threading through a sunstone sundial, a walkway leads to an open air shrine next to the keep."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20995": "northeast",
+      "20997": "go walkway",
+      "20998": "southwest"
+    },
+    "timeto": {
+      "20995": 0.2,
+      "20997": 0.2,
+      "20998": 0.2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16738,
+    "title": [
+      "[Aradhul Road, Forest Trail]"
+    ],
+    "description": [
+      "Trees tower above, light forcing its way through the thick canopy overhead.  An unusual, blue-hued moss grows on several mounds found just off the edges of the trail.  The green shrubbery that carpets the rest of the forest floor turns brown near the moss, and nothing else grows on the odd, elongated mounds."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16737": "north",
+      "16739": "southwest"
+    },
+    "timeto": {
+      "16737": 0.2,
+      "16739": 0.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      697,
+      408,
+      728,
+      432
+    ]
+  }
+}

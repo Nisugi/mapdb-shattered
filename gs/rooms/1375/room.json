@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 1375,
+    "title": [
+      "[Cairnfang Uplands]"
+    ],
+    "description": [
+      "The trail forms a 'T' here, with the base of the 'T' stretching south.  One arm of the trail heads west, and the other heads east towards the river.  A dauntingly sheer face of rock rises just beyond the intersection, a shoulder of the mountain to the north shrugging itself free of trees and soil."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "1374": "west",
+      "1376": "south",
+      "9336": "east"
+    },
+    "timeto": {
+      "1374": 0.2,
+      "1376": 0.2,
+      "9336": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      983,
+      405,
+      993,
+      415
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:hobgoblin",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some motherwort",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4745045
+    ]
+  }
+}

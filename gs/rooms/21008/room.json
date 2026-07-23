@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 21008,
+    "title": [
+      "[Second Floor, Main Hall]"
+    ],
+    "description": [
+      "Two staircases cross here, one set of steps upwards and one down.  The cramped space smells faintly of food and sweat and the passing of many people.  A mural runs across what would otherwise be a featureless wall at the back of the landing.  A thick iron door leads into a salle, while through a large open arch rows of tables and benches are visible."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21006": "go staircase",
+      "21009": "go arch",
+      "21011": "go door",
+      "21014": "go steps"
+    },
+    "timeto": {
+      "21006": 0.2,
+      "21009": 0.2,
+      "21011": 0.2,
+      "21014": 0.2
+    }
+  }
+}

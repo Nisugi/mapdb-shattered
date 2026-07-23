@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 4253,
+    "title": [
+      "[The Slope, Thicket]"
+    ],
+    "description": [
+      "A thicket envelopes the rocky path, tall enough to block any view.  Small trees dot the area, but they are thin and scraggly."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Slope",
+    "wayto": {
+      "4252": "southeast",
+      "4254": "northeast"
+    },
+    "timeto": {
+      "4252": 0.2,
+      "4254": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1226,
+      342,
+      1236,
+      352
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "creature:black bear",
+      "creature:great boar",
+      "creature:hill troll",
+      "creature:manticore",
+      "creature:war troll",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      395020
+    ]
+  }
+}

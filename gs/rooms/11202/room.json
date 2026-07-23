@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11202,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "Most of the wall here is still standing, with only a small pile of collapsed blocks.  You can see the feet and legs of an armored body, crushed under the pile when siege engines blasted a hole in the wall."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11166": "east",
+      "11203": "go building",
+      "11223": "west"
+    },
+    "timeto": {
+      "11166": 0.2,
+      "11203": 0.2,
+      "11223": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      460,
+      552,
+      470,
+      562
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102030
+    ]
+  }
+}

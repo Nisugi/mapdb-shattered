@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22813,
+    "title": [
+      "[Garden of Shadows]"
+    ],
+    "description": [
+      "Several stone buildings are set within the cultivated grounds of a large garden with trails wending this way and that off the main pathway.  Tall trees entwined with brambles and vines outline the area, the canopy overhead dense enough to cast deep shadows while still allowing just enough light for the garden to thrive.  Blue-black rosebushes climb trellises amidst ivory moonflowers, while pale pink jasmine blossoms near evening primrose, all seemingly unaffected by the chill air and massive snow drifts all around."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22812": "west",
+      "22814": "east",
+      "23157": "go old abbey"
+    },
+    "timeto": {
+      "22812": 0.2,
+      "22814": 0.2,
+      "23157": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1245,
+      243,
+      1266,
+      264
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083085
+    ]
+  }
+}

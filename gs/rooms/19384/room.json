@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19384,
+    "title": [
+      "[The Hair Appeal, Counter]"
+    ],
+    "description": [
+      "Gaping holes in the ceiling are edged with black slime where the thatching has rotted away and allow splotches of moonlight to trickle into the dank room.  Roughened oak boards form the walls, though they display heavy signs of water damage and in places appear to be decomposing.  A long rough counter acts as guardian for the open door that rests off-kilter to its frame."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19296": "south",
+      "19385": "go door"
+    },
+    "timeto": {
+      "19296": 0.2,
+      "19385": 0.2
+    }
+  }
+}

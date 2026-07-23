@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 8136,
+    "title": [
+      "[Dubh Brugh, Cavern]"
+    ],
+    "description": [
+      "Shadows exaggerate the rugged surfaces, conjuring up images of twisted faces and fantastical beasts.  Some of the images seem alive in the flickering darkness, as if they are struggling to escape their rocky imprisonment.  Contorted faces gape open with silent screams of hysteria.  But there is no escape."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "Dubh Brugh",
+    "wayto": {
+      "8135": "west",
+      "8137": "southeast"
+    },
+    "timeto": {
+      "8135": 0.2,
+      "8137": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1333,
+      778,
+      1343,
+      788
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:striped warcat",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4003015
+    ]
+  }
+}

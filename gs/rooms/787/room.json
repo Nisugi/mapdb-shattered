@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 787,
+    "title": [
+      "[Whistler's Pass, Tunnel]"
+    ],
+    "description": [
+      "Some light spills through the entrance, but the tunnel quickly turns as dark and chill as krolvin dreams.  The smooth surfaces of floor and walls suggest that the passage was not created by nature."
+    ],
+    "paths": [
+      "Obvious exits: northeast, out"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "786": "northeast",
+      "788": "out"
+    },
+    "timeto": {
+      "786": 0.2,
+      "788": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      955,
+      225,
+      965,
+      235
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "white hook mushroom",
+      "wingstem root"
+    ],
+    "uid": [
+      13016086
+    ]
+  }
+}

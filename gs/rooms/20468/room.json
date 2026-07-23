@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20468,
+    "title": [
+      "[Caligos Isle, Upper Berm]"
+    ],
+    "description": [
+      "A thin, horizontal landing separates the lower, sandier berm from the more established rise created over time and leading back toward the wall of the cliff.  Serving as a level path that runs the length of the beach, it is easier to navigate than slogging through wet sand or dune-like drift."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20467": "south",
+      "20469": "northwest"
+    },
+    "timeto": {
+      "20467": 0.2,
+      "20469": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      603,
+      442,
+      619,
+      456
+    ]
+  }
+}

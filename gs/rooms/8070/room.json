@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8070,
+    "title": [
+      "[Luinne Bheinn, Pass]"
+    ],
+    "description": [
+      "Dark, granite mountain walls hem the small trail.  A cave is partly hidden in the shadows.  Strange-looking symbols are chiseled around the cave opening.  An eerie aura seems to emanate from the cave and you can't help but notice that the locals stay well away from it."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8069": "southwest",
+      "8071": "east",
+      "8073": "go cave"
+    },
+    "timeto": {
+      "8069": 0.2,
+      "8071": 0.2,
+      "8073": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      721,
+      813,
+      731,
+      823
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:mountain rolton",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251015
+    ]
+  }
+}

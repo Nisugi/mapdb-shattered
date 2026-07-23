@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 10779,
+    "title": [
+      "[Calelith Villa, Storage Shed]"
+    ],
+    "description": [
+      "Sunlight filters through several splits in the walls and ceiling of the shed.  A worn counter runs along the wall, covered with old rusty gardening tools.  An old plow blade holds the door open."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4821": "go door"
+    },
+    "timeto": {
+      "4821": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      143,
+      370,
+      153,
+      380
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "murdroot",
+      "slender twig",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13028058
+    ]
+  }
+}

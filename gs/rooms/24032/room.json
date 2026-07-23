@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 24032,
+    "title": [
+      "[Talondown Arena, Entry]"
+    ],
+    "description": [
+      "Despite its humble entrance between two stacks of crates, the arena's antechamber thrives with frenetic activity.  Champions push and shove each other for a glimpse of the latest information on a painted wooden leaderboard while seedy lenders prey on those recently divorced from their hard-earned marks.  All of this occurs beneath the low roof formed by the deck above, in an atmosphere tainted by the smoke of cigars and pleasure herbs."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "682": ";e move('go exit passage');UserVars.mapdb_talondown_origin = nil;",
+      "1955": ";e move('go exit passage');UserVars.mapdb_talondown_origin = nil;",
+      "2302": ";e move('go exit passage');UserVars.mapdb_talondown_origin = nil;",
+      "10883": ";e move('go exit passage');UserVars.mapdb_talondown_origin = nil;",
+      "17425": ";e move('go exit passage');UserVars.mapdb_talondown_origin = nil;",
+      "20890": ";e move('go exit passage');UserVars.mapdb_talondown_origin = nil;",
+      "24033": "northwest",
+      "24034": "north",
+      "24035": "northeast"
+    },
+    "timeto": {
+      "682": ";e (!UserVars.mapdb_talondown_origin.nil? and UserVars.mapdb_talondown_origin == 682) ? 0.2 : nil;",
+      "1955": ";e (!UserVars.mapdb_talondown_origin.nil? and UserVars.mapdb_talondown_origin == 1955) ? 0.2 : nil;",
+      "2302": ";e (!UserVars.mapdb_talondown_origin.nil? and UserVars.mapdb_talondown_origin == 2302) ? 0.2 : nil;",
+      "10883": ";e (!UserVars.mapdb_talondown_origin.nil? and UserVars.mapdb_talondown_origin == 10883) ? 0.2 : nil;",
+      "17425": ";e (!UserVars.mapdb_talondown_origin.nil? and UserVars.mapdb_talondown_origin == 17425) ? 0.2 : nil;",
+      "20890": ";e (!UserVars.mapdb_talondown_origin.nil? and UserVars.mapdb_talondown_origin == 20890) ? 0.2 : nil;",
+      "24033": 0.2,
+      "24034": 0.2,
+      "24035": 0.2
+    },
+    "tags": [
+      "exit",
+      "no-auto-map",
+      "talondown",
+      "talondown exit"
+    ],
+    "uid": [
+      4903601
+    ]
+  }
+}

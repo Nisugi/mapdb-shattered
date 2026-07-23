@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 1776,
+    "title": [
+      "[Gemcutter's, Front Room]"
+    ],
+    "description": [
+      "Inside the Gemcutter's shop, you see two glass showcases holding jewelry and precious stones.  Directly ahead of you is a low desk with several racks holding tools of the Gemcutter's trade."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "298": "out",
+      "6324": "east",
+      "13487": "go door"
+    },
+    "timeto": {
+      "298": 0.2,
+      "6324": 0.2,
+      "13487": 0.2
+    },
+    "tags": [
+      "gemshop"
+    ],
+    "uid": [
+      4026
+    ]
+  }
+}

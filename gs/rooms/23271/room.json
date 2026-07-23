@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 23271,
+    "title": [
+      "[Sorcerer's Isle, Outcrop]"
+    ],
+    "description": [
+      "As this path winds in toward the interior of the island, the earthen wall farthest from the water has given way in an eroding slide.  Crickets sing in a cacaphony of pitches, and tiny fireflies flit about like winking stars against an indigo sky.  Soft moonlight barely illuminates the rocky egress.",
+      "As this path winds in toward the interior of the island, the earthen wall farthest from the water has given way in an eroding slide.  Roots from trees and bushes snare like gnarled fingers reaching out in a death grasp, and stripes of shale and clay layer in monotone hues just above a base of bedrock."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Sorcerer's Isle",
+    "wayto": {
+      "19892": "northeast",
+      "23272": "northwest"
+    },
+    "timeto": {
+      "19892": 0.2,
+      "23272": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1158,
+      487,
+      1186,
+      512
+    ],
+    "tags": [
+      "blue passionflower",
+      "broken twig",
+      "cactus flower",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "meta:forage-sensed:night:2022-09",
+      "pepperthorn root",
+      "small wild rose",
+      "stalk of chicory",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "yellow passionflower",
+      "yellow primrose"
+    ],
+    "uid": [
+      14202006
+    ]
+  }
+}

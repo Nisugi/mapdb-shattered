@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 18315,
+    "title": [
+      "[Mooring Dock, Shoreline]"
+    ],
+    "description": [
+      "A series of wooden steps leads down to the shoreline of the island, each plank covered in slick spray and crusts of salt from the water.  Several posts jut forth from the walkway here to tie off boats, flickering lanterns casting illumination upon them and the glassy water cradling them in its current."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "18314": "go steps"
+    },
+    "timeto": {
+      "18314": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      723,
+      505,
+      747,
+      529
+    ]
+  }
+}

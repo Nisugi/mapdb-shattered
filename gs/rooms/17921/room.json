@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 17921,
+    "title": [
+      "[Rogue Guild, Dead End]"
+    ],
+    "description": [
+      "A wall of natural rock abruptly cuts off this short tunnel, its numerous jags and cracks cast in light and shadow by the abundant luminescent moss growing here.  Several pronounced fissures run along the edge of the dead end, and a faint draft can be felt from somewhere nearby."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "17913": "north",
+      "17924": "search\ngo passage"
+    },
+    "timeto": {
+      "17913": 0.2,
+      "17924": 0.2
+    },
+    "image": "en-zul_logoth-rogue-1648915933.jpg",
+    "image_coords": [
+      477,
+      1113,
+      516,
+      1149
+    ],
+    "tags": [
+      "rogue guild plant"
+    ],
+    "uid": [
+      268059
+    ]
+  }
+}

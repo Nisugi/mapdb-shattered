@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 11973,
+    "title": [
+      "[Cottage Garden, Brick Path]"
+    ],
+    "description": [
+      "The narrow brick path winds lazily through a fragrant patch of pastel-colored wildflowers.  Sprigs of grass push between the crumbled mortar of the path, giving it a somewhat overgrown appearance.  The path ends at a small stone barn that extends out from the corner of the high stone wall that surrounds the cottage to the west."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11970": "west",
+      "11974": "go barn"
+    },
+    "timeto": {
+      "11970": 0.2,
+      "11974": 0.2
+    },
+    "tags": [
+      "blaestonberry blossom",
+      "crimson dragonstalk",
+      "fennel bulb",
+      "handful of huckleberries",
+      "handful of mustard seeds",
+      "handful of raspberries",
+      "honeysuckle vine",
+      "juicy plum",
+      "large sunflower",
+      "nettle leaf",
+      "pepperthorn root",
+      "rose-marrow root",
+      "small apple",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some barley grass",
+      "some brostheras grass",
+      "some sovyn clove",
+      "some wild sage",
+      "some wiregrass",
+      "spearmint leaf",
+      "sprig of columbine",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of lavender",
+      "sprig of mournbloom",
+      "sprig of wild phlox",
+      "stalk of monkeyflower",
+      "tarweed plant",
+      "wild chokecherry",
+      "wild orchid",
+      "wild pansy blossom",
+      "wood violet"
+    ],
+    "uid": [
+      17002333
+    ]
+  }
+}

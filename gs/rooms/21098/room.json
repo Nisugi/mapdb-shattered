@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21098,
+    "title": [
+      "[Reim Settlement, Bandit Camp]"
+    ],
+    "description": [
+      "A halo of barbed arrows decorate a dirt trail, the projectiles pierced through a gnarled oak tree standing tall across the dusty path.  Wrapped sinuously across a bare branch is a tightly knotted noose, the rope's edges frayed and stained from continuous use, the material discolored in shades of crimson.  A small fire pit faces the trunk of the tree, the ashes intermingled with hollow logs and charred remains of unknown origin."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21097": "go trail",
+      "21100": "west"
+    },
+    "timeto": {
+      "21097": 0.2,
+      "21100": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      111,
+      934,
+      124,
+      947
+    ]
+  }
+}

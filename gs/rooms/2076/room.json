@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2076,
+    "title": [
+      "[Teras Isle, Fhorian Village]"
+    ],
+    "description": [
+      "The charred remains of what was once a huge tree lie across the path here. The branches have all been burned away, and fire has eaten enough of the trunk to cause the tree to fall to the ground.  Even after all of that, the huge log that remains is over twelve feet long and several feet in diameter."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2075": "east",
+      "2077": "west",
+      "12652": "south"
+    },
+    "timeto": {
+      "2075": 0.2,
+      "2077": 0.2,
+      "12652": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      392,
+      998,
+      402,
+      1008
+    ],
+    "tags": [
+      "small wild rose",
+      "some pothinir grass"
+    ],
+    "uid": [
+      3030210
+    ]
+  }
+}

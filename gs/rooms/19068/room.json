@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19068,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "The narrow passage makes an extremely sharp turn in this area as it bends from a north-south tunnel to one that runs generally east to west.  Built into the south wall of the bend is a sturdy stone door which seems oddly out of place."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19067": "southeast",
+      "19069": "north"
+    },
+    "timeto": {
+      "19067": 0.2,
+      "19069": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1044,
+      1037,
+      1055,
+      1049
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 18816,
+    "title": [
+      "[Spitfire, Tartbelly Bar]"
+    ],
+    "description": [
+      "The long cabin is paneled in polished modwir and shining brass lamps hang from the ceiling, their reflective surfaces adorning the dark interior like jewelry.  Along the portside bulkhead is a low bar, finely crafted in the same richly veined wood and being polished by a halfling.  Heaping baskets of tarts are spaced at regular intervals along it.  In the chamber's center sits a small wooden platform, looking for all the world like a performance stage."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, south",
+      "Obvious exits: northeast, east, south"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18797": "south",
+      "18811": "go modwir door",
+      "18931": "east",
+      "18932": "northeast"
+    },
+    "timeto": {
+      "18797": 0.2,
+      "18811": 0.2,
+      "18931": 0.2,
+      "18932": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      903,
+      609,
+      937,
+      643
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 18291,
+    "title": [
+      "[Saewehna Jungle, Wilds]"
+    ],
+    "description": [
+      "Trees, enormous in size, dominate the landscape.  Diffused by the canopy of broad leaves above, dim moonlight dapples the surrounding plant life, transforming simple raindrops into lustrous pearls.  Flitting amongst the leaves of a large fig tree, a tiny bat feasts on figs and insects.  Unruly shrubs and ferns grow together into a dense thicket, the tightly packed vegetation offering ground cover for the jungle's smallest creatures."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "wayto": {
+      "18280": "northeast",
+      "18289": "southwest",
+      "18290": "northwest",
+      "18292": "go thicket"
+    },
+    "timeto": {
+      "18280": 0.2,
+      "18289": 0.2,
+      "18290": 0.2,
+      "18292": 0.2
+    },
+    "image": "ifw-saewehna_lagoon-1272338315.png",
+    "image_coords": [
+      248,
+      172,
+      272,
+      196
+    ]
+  }
+}

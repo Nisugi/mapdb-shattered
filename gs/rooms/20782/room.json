@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20782,
+    "title": [
+      "[Off the Beaten Trail]"
+    ],
+    "description": [
+      "A bright lamp juts out from the corner pole, providing illumination for this quiet space.  Beneath the lamp sits a padded stool with a an angled drawing table standing behind it."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20781": "out"
+    },
+    "timeto": {
+      "20781": 0.2
+    }
+  }
+}

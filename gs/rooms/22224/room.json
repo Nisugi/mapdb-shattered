@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22224,
+    "title": [
+      "[Ruins, Stairwell]"
+    ],
+    "description": [
+      "The stone of the pathways and platforms appears freshly cleaned here.  A stairwell leads down to the calm waters of the atoll below, coils of rope flanking either side."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22222": "west",
+      "22223": "north",
+      "22225": "east"
+    },
+    "timeto": {
+      "22222": 0.2,
+      "22223": 0.2,
+      "22225": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      611,
+      490,
+      642,
+      518
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138210
+    ]
+  }
+}

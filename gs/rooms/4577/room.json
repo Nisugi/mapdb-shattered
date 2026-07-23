@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4577,
+    "title": [
+      "[Griffin's Keen, Topaz Point]"
+    ],
+    "description": [
+      "The uneven trail is almost vertical here, and keeping your balance is difficult.  The ice-covered wall of the mountain is veined with spidery cracks which might give purchase to a grasping hand.  A collection of sticks or bones is wedged into the bottom of one of the larger ones."
+    ],
+    "paths": [
+      "Obvious paths: northwest, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4576": "down",
+      "4578": "northwest"
+    },
+    "timeto": {
+      "4576": 0.2,
+      "4578": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      586,
+      167,
+      596,
+      177
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302107
+    ]
+  }
+}

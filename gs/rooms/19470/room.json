@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19470,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Thickly knotted wildrye grass stretches across the landscape and fills every available space.  Blue-green blades gentle bend back upon themselves and, despite the hardy nature of the plant, display signs of browning upon their edges.  Upon the northern edge of the area, several tufts of grass have been uprooted, their worm-knotted roots exposed to the air.  Barely visible through foliage, an opening heading north can be seen, deep muck on both sides of it."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south, west",
+      "Obvious paths: north, northeast, southeast, south, west"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19284": "go opening",
+      "19471": "west",
+      "19472": "south",
+      "19475": "northeast",
+      "19477": "north"
+    },
+    "timeto": {
+      "19284": 0.2,
+      "19471": 0.2,
+      "19472": 0.2,
+      "19475": 0.2,
+      "19477": 0.2
+    }
+  }
+}

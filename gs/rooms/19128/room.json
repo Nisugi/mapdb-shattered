@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19128,
+    "title": [
+      "[Albatross, Upper Balcony]"
+    ],
+    "description": [
+      "Ribbons and banners decorating the gold railings which enclose the open air balcony catch the starlight, their bright colors muted.  The night-darkened waters far below seem to swallow the moonlight in its depths, but bright lanterns strung about the foredeck below break the darkness.  A pair of leaded crystal doors leads inside.",
+      "Cheerfully festooned gold railings enclose the open air balcony, and a large portion of the surrounding area is visible from this vantage point.  Daylight reflects off the waters far below, and the expanse of the foredeck is visible.  A pair of leaded crystal doors leads inside."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19127": "go doors"
+    },
+    "timeto": {
+      "19127": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      367,
+      80,
+      400,
+      114
+    ]
+  }
+}

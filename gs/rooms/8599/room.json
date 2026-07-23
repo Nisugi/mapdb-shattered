@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8599,
+    "title": [
+      "[Krag Slopes, Dark Cave]"
+    ],
+    "description": [
+      "The dim light that creeps in through the cave entrance casts eerie shadows that dance upon the mounds of bones scattered about the floor.  It is hard to imagine a beast who could pick the bones so clean.",
+      "The dim moonlight that creeps in through the cave entrance casts eerie shadows that dance upon the mounds of bones scattered about the floor.  It is hard to imagine a beast who could pick the bones so clean."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6121": "go entrance",
+      "8600": "northeast"
+    },
+    "timeto": {
+      "6121": 0.2,
+      "8600": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1643,
+      226,
+      1679,
+      262
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      495018
+    ]
+  }
+}

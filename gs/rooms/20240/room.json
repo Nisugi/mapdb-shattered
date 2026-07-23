@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20240,
+    "title": [
+      "[Collectibles Shop]"
+    ],
+    "description": [
+      "This cluttered warehouse is nearly packed to the rafters with all manner of trinkets and collectibles.  Attendants busy themselves by sorting items into densely packed displays, following an organizational system apparently known only to themselves."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "12394": "out"
+    },
+    "timeto": {
+      "12394": 0.2
+    },
+    "tags": [
+      "collectible",
+      "collectibles"
+    ],
+    "uid": [
+      3003175
+    ]
+  }
+}

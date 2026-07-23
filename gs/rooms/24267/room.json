@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24267,
+    "title": [
+      "[Crystalline Depths, Monolith]"
+    ],
+    "description": [
+      "A pale monolith rises from a pentagonal dais, shaped from limpid crystal without a single imperfection in its clear depths.  Scintillations of unnatural color fork up from the depths of the obelisk, brilliantly illuminating the surroundings.  The base is tangled in clumps of dense webbing in vile colors, the substance spreading across the surrounding stone like an aberrant splotch."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24268": "northwest",
+      "24266": "northeast",
+      "24272": "north"
+    },
+    "timeto": {
+      "24268": 0.2,
+      "24266": 0.2,
+      "24272": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      248,
+      677,
+      277,
+      705
+    ],
+    "uid": [
+      13041315
+    ]
+  }
+}

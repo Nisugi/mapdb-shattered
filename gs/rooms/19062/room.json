@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 19062,
+    "title": [
+      "[Cavernhold, Large Chamber]"
+    ],
+    "description": [
+      "You are in center of this large chamber.  The lake lies to the north while the brewery and lichen farm are easily visible."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, south, west, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18993": "south",
+      "19054": "east",
+      "19055": "north",
+      "19056": "northwest",
+      "19061": "west",
+      "19063": "northeast"
+    },
+    "timeto": {
+      "18993": 0.2,
+      "19054": 0.2,
+      "19055": 0.2,
+      "19056": 0.2,
+      "19061": 0.2,
+      "19063": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      336,
+      691,
+      349,
+      703
+    ]
+  }
+}

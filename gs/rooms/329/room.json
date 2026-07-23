@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 329,
+    "title": [
+      "[Wehnimer's, River Ramble]"
+    ],
+    "description": [
+      "The unpaved path that passes for a road here runs between the riverbank and the backs of several old buildings.  The slick, rocky surface makes for uneven footing, forcing wayfarers to keep close to the supporting walls of the wooden structures to avoid a slip down the bank into the dark river waters.",
+      "The unpaved path that passes for a road here runs between the riverbank and the backs of several old buildings.  The slick, rocky surface makes for uneven footing, forcing wayfarers to keep close to the supporting walls of the wooden structures to avoid a slip down the muddy riverbank."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "328": "south",
+      "330": "north"
+    },
+    "timeto": {
+      "328": 0.2,
+      "330": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1272,
+      613,
+      1308,
+      649
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7100
+    ]
+  }
+}

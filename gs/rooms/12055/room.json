@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 12055,
+    "title": [
+      "[Old Ta'Faendryl, North]"
+    ],
+    "description": [
+      "A stand of waxy-leafed bushes pokes above the tall meadow grass.  Movement in the branches seems to indicate the presence of one or more small occupants.  Exposed bush roots extend through the grass and out over a bare spot of ground where a slab of stone, only partially buried in the soil, prevents vegetation from taking root."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12047": "south",
+      "12056": "north",
+      "12057": "northeast",
+      "12061": "east"
+    },
+    "timeto": {
+      "12047": 0.2,
+      "12056": 0.2,
+      "12057": 0.2,
+      "12061": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      537,
+      252,
+      547,
+      262
+    ],
+    "tags": [
+      "blaestonberry blossom",
+      "crimson dragonstalk",
+      "fennel bulb",
+      "handful of huckleberries",
+      "handful of mustard seeds",
+      "handful of raspberries",
+      "honeysuckle vine",
+      "juicy plum",
+      "nettle leaf",
+      "small apple",
+      "small flower",
+      "small rose",
+      "some acantha leaf",
+      "some barley grass",
+      "some brostheras grass",
+      "some sovyn clove",
+      "some wild sage",
+      "some wiregrass",
+      "sprig of columbine",
+      "sprig of ivy",
+      "sprig of lavender",
+      "sprig of mournbloom",
+      "stalk of monkeyflower",
+      "tarweed plant",
+      "wild chokecherry",
+      "wild orchid",
+      "wild pansy blossom",
+      "wood violet"
+    ],
+    "uid": [
+      17004097
+    ]
+  }
+}

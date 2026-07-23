@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20007,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "A thin mist floats close to the treetops here, offering but a hazy glimpse of the leafy canopy above.  Humid air envelopes everything like a blanket, causing the dampness to cling to the vegetation.  The ground is spongy, covered in layers of rotting greenery.  One particularly massive rosewood tree shows signs in its outer bark covering of many types of fungal infestations."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20005": "east",
+      "20006": "southeast",
+      "20015": "north"
+    },
+    "timeto": {
+      "20005": 0.2,
+      "20006": 0.2,
+      "20015": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1141,
+      418,
+      1161,
+      438
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20241,
+    "title": [
+      "[Collectibles Shop]"
+    ],
+    "description": [
+      "This cozy little warehouse almost has a boutique-like feel to it.  Individual displays are separated by large hanging tapestries and are individually attended by smartly dressed assistants.  A light perfume hangs in the air, continually refreshed by occasional spritzes from an unseen source."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "286": "out"
+    },
+    "timeto": {
+      "286": 0.2
+    },
+    "tags": [
+      "collectible",
+      "collectibles"
+    ],
+    "uid": [
+      5300
+    ]
+  }
+}

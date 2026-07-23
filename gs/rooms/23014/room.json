@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23014,
+    "title": [
+      "[Wrencrest Rookery, Kitchen]"
+    ],
+    "description": [
+      "The walls are tiled in cracked pieces of porcelain, the sharp pieces painted with tiny wrens, their broken bodies scattered across the wooden floor.  Small clay pots with bell-shaped purple and white flowers hang above sets of bent cutlery set on a cutting block, with a trail of berries smashed between the handles.  A set of shelves diagonally drop above a grime-covered porcelain wash basin beside a small glass-paned door, the shattered glass jars seeping their liquid down to a woolen rug."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23035": "go doublewide archway",
+      "23036": "go glass-paned door"
+    },
+    "timeto": {
+      "23035": 0.2,
+      "23036": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084026
+    ]
+  }
+}

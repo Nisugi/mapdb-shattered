@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20113,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "At first glance, the foothills appear quiet and still, however, upon further inspection, a variety of insects and wildlife can be seen.  Overly large crickets occasionally jump to and fro amongst the grass and wildflowers, disappearing in the lush green grass every time they land."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20112": "east",
+      "20114": "west"
+    },
+    "timeto": {
+      "20112": 0.2,
+      "20114": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      401,
+      2319,
+      419,
+      2340
+    ]
+  }
+}

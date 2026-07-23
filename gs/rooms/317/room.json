@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 317,
+    "title": [
+      "[Wehnimer's, Beolost Rd.]"
+    ],
+    "description": [
+      "Townswomen and loiterers cluster around a local well, which is constructed of stone with a slate overhang that provides a spot for rest and conversation.  The oft-swept, cobbled square also contains the baker's shop and its adjoining tea room, and several other small merchants.",
+      "Townswomen and loiterers cluster around a local well, which is constructed of stone with a slate overhang that provides a spot of shade and rest.  The oft-swept, cobbled square also contains the baker's shop and its adjoining tea room, and several other small merchants."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "257": "west",
+      "307": "east",
+      "8717": "go shop"
+    },
+    "timeto": {
+      "257": 0.2,
+      "307": 0.2,
+      "8717": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      813,
+      877,
+      849,
+      913
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7088
+    ]
+  }
+}

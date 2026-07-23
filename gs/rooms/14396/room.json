@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 14396,
+    "title": [
+      "[Noralgar Hollow, Fern Amble]"
+    ],
+    "description": [
+      "The path branches, leading north toward the lake and another arm leading toward the sound of a stream gurgling to the northeast.  A monstrous oak is visible guarding the trail to the west.  Thick banks of ferns surround the crossroads, their fronds waving languidly in the breeze.  A couple of cabins sit in the midst of the ferns, small patches of flowers planted around them."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14083": "west",
+      "14085": "north",
+      "14397": "northeast"
+    },
+    "timeto": {
+      "14083": 0.2,
+      "14085": 0.2,
+      "14397": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      193,
+      1411,
+      211,
+      1429
+    ],
+    "tags": [
+      "some haphip root",
+      "stick"
+    ],
+    "uid": [
+      702411
+    ]
+  }
+}

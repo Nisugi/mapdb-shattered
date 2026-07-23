@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14855,
+    "title": [
+      "[Halcyon Hills, Meadow Trail]"
+    ],
+    "description": [
+      "A moonlit trail winds through mounds of wild flowers competing with the lush grasses inhabiting the meadow.  To the west, the dark silhouettes of poplar trees offer a lighter contrast to the denser shadows of a forested hillside behind them, and, to the south, the darkness of a lake offers a fond, reflective surface to the moons above.  A single stone stele stands tall among the grasses, its sides rich with carved symbols.",
+      "A trail winds through mounds of wild flowers, which compete with the lush grasses inhabiting the meadow.  To the west, the pastel green tones of poplar trees offer a lush contrast to the darker greens of a forested hillside behind them, and, to the south, the crystalline blue hues of a lake sweep the palette into refreshing, cooler tones.  A single stone stele stands tall among the flowers, its sides rich with carved symbols."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14853": "northwest",
+      "14869": "northeast"
+    },
+    "timeto": {
+      "14853": 0.2,
+      "14869": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      399,
+      399,
+      424,
+      423
+    ],
+    "uid": [
+      101026
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22210,
+    "title": [
+      "[Atoll, Canopied Path]"
+    ],
+    "description": [
+      "Two paths converge into one here, ivory stepping stones from the southwest, obsidian from the southeast, creating a narrow, checkered path winding to the south.  The air surrounding the southern path shimmers with distortion, a copse of dark-thorned trees rising along either side to create a canopy overhead.  Skeletons of ships litter the waters of the ocean beyond, each worn from long exposure to weather."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22209": "southeast",
+      "22211": "southwest",
+      "22215": "south"
+    },
+    "timeto": {
+      "22209": 0.2,
+      "22211": 0.2,
+      "22215": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      289,
+      98,
+      318,
+      127
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138108
+    ]
+  }
+}

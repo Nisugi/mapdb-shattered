@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7326,
+    "title": [
+      "[Shadow Valley]"
+    ],
+    "description": [
+      "A sea of grey clouds fills the sky above.  Coming from all around you, the sound of pounding hooves echoes across the valley."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, southwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7325": "southwest",
+      "7327": "east",
+      "7329": "southeast",
+      "7330": "south"
+    },
+    "timeto": {
+      "7325": 0.2,
+      "7327": 0.2,
+      "7329": 0.2,
+      "7330": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1348,
+      595,
+      1358,
+      605
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "creature:shadow mare",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      389031
+    ]
+  }
+}

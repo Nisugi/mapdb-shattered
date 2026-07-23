@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 2370,
+    "title": [
+      "[Magical Burrow, Demons Lane]"
+    ],
+    "description": [
+      "Behind a tall, mithril gate lies a flagstone path that winds past a small stream as it moves in the direction of a stately fieldstone building at the opposite end of the estate.  Dark robed figures move purposefully in and out of the building, or wander the grounds in silent contemplation, at all hours of the day and night.",
+      "Behind a tall mithril gate lies a flagstone path that winds past a small stream as it moves in the direction of a stately fieldstone building at the opposite end of the estate.  Dark robed figures move purposefully in and out of the building, or wander the grounds in silent contemplation, at all hours of the day and night."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2361": "northwest",
+      "2368": "southwest",
+      "3352": "go gate"
+    },
+    "timeto": {
+      "2361": 0.2,
+      "2368": 0.2,
+      "3352": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      495,
+      519,
+      531,
+      555
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042113
+    ]
+  }
+}

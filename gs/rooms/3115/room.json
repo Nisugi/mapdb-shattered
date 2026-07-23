@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 3115,
+    "title": [
+      "[Bramble Ravine]"
+    ],
+    "description": [
+      "The footing is treacherous beyond this point as icy rocks and sharp spikes combine in an effort to throw you to the ground.  Branches snap and crackle in the undergrowth as though some small creature is attempting to bypass this route."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3114": "southeast"
+    },
+    "timeto": {
+      "3114": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      856,
+      353,
+      866,
+      363
+    ],
+    "tags": [
+      "bearberries",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "handful of bearberries",
+      "handful of blueberries",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4124036
+    ]
+  }
+}

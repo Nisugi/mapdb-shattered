@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 3726,
+    "title": [
+      "[Icemule Defenses, North Wall]"
+    ],
+    "description": [
+      "This vantage point affords a view of the North Gate and the wide North Road running straight into the heart of Icemule Trace.  The few travelers at the near end of the road slip and slide over the ice-covered cobbles, while a few local citizens measure their strides for a more steady pace."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2359": "go stairs",
+      "15703": "east"
+    },
+    "timeto": {
+      "2359": 0.2,
+      "15703": 0.2
+    },
+    "uid": [
+      4050005
+    ]
+  }
+}

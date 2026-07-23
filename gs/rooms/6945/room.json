@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 6945,
+    "title": [
+      "[Militia Barracks, Entrance]"
+    ],
+    "description": [
+      "This is the entry hall to the large militia barracks.  Housed within is the Town Guard.  The hall itself is narrow and dark."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "281": "out",
+      "6946": "south"
+    },
+    "timeto": {
+      "281": 0.2,
+      "6946": 0.2
+    },
+    "uid": [
+      1039
+    ]
+  }
+}

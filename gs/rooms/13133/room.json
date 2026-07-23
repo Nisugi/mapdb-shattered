@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 13133,
+    "title": [
+      "[Sunfist Outpost, Parade Grounds]"
+    ],
+    "description": [
+      "Sturdy palisades enclose a square of neatly packed dirt, perhaps twenty yards on a side.  Each corner is guarded by a stout tower, providing both a secure room at the base and a defensive platform above."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Guardians of Sunfist outpost",
+    "wayto": {
+      "13132": "go door",
+      "13134": "southwest",
+      "13135": "northwest"
+    },
+    "timeto": {
+      "13132": 0.2,
+      "13134": 0.2,
+      "13135": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      675,
+      344,
+      683,
+      352
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      567010
+    ]
+  }
+}

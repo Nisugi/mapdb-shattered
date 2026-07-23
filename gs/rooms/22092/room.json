@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22092,
+    "title": [
+      "[Eldurhaart, Bonfire]"
+    ],
+    "description": [
+      "A raging inferno blazes from a stone-ringed pit dug into a basin within the village's perimeter.  Redolent with the smell of burning pine sap, the air near the blaze is choked with smoke and blistering hot, save when it is dispersed by a cutting gale swooping through the village.  Tree trunks are stacked high a safe distance from the fire, but several have intact roots, as if the boles were ripped from the ground whole in a feat of incredible strength."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22091": "southeast",
+      "22093": "northwest"
+    },
+    "timeto": {
+      "22091": 0.2,
+      "22093": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1144,
+      600,
+      1159,
+      615
+    ],
+    "uid": [
+      7503349
+    ]
+  }
+}

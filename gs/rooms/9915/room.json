@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 9915,
+    "title": [
+      "[Wraithenmist, Shallow Swamp]"
+    ],
+    "description": [
+      "The thickly wooded forest melts into swampland, the bushes giving way to thin silvery reeds.  A few trees, gnarled and ancient, grow from the boggy ground, their twisted roots rearing above the water."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, northwest"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "9914": "northwest",
+      "9916": "southeast",
+      "9918": "south"
+    },
+    "timeto": {
+      "9914": 0.2,
+      "9916": 0.2,
+      "9918": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      662,
+      418,
+      672,
+      428
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some talneo root",
+      "some wingstem root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13027083
+    ]
+  }
+}

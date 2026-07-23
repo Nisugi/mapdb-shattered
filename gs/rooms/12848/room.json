@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 12848,
+    "title": [
+      "[Dark Alley]"
+    ],
+    "description": [
+      "The alley is narrow, passing between two large stone buildings whose eaves almost touch far above.  Oddly shaped cobblestones have been laid at an angle, sloping towards a trough that is littered with small scraps of leather and broken feathers and runs towards the market.  Large crates, some broken, line the walls."
+    ],
+    "paths": [
+      "Obvious paths: east, out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "1524": "out",
+      "12849": "east"
+    },
+    "timeto": {
+      "1524": 0.2,
+      "12849": 0.2
+    },
+    "uid": [
+      708401
+    ]
+  }
+}

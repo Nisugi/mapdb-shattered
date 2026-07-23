@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24058,
+    "title": [
+      "[Garden of the Planes, Tree]"
+    ],
+    "description": [
+      "Towering over the garden walls, an enormous ironwood tree stretches its broad fingers towards the sky as if reaching for the apex of the Needle of Pentas.  Broad leaves of a pale green hue wreathe the arboreal giant, while small, blood red blossoms decorate its lower boughs, which are laden with tiny prismatic baubles.  A low stone bench rests within crimson gravel along the southeastern bend of the cobbled pathway."
+    ],
+    "paths": [
+      "Obvious paths: north, west, northwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24057": "north",
+      "24059": "west",
+      "24061": "northwest"
+    },
+    "timeto": {
+      "24057": 0.2,
+      "24059": 0.2,
+      "24061": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      838,
+      981,
+      863,
+      1007
+    ],
+    "uid": [
+      7110203
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3870,
+    "title": [
+      "[Heleconia Way]"
+    ],
+    "description": [
+      "A dragonfly hovers over the path momentarily before landing on a yellow flower growing beside the sandy trail.  A weather-beaten wood boat with a large hole in its hull sits to one side of the path, half buried in the sand.  Clumps of grass and hardy purple wildflowers have taken root, threatening to overtake what little is left of the craft.",
+      "The sounds of insect life can be heard, but in the dim light here you can't see them.  A weather-beaten wood boat with a large hole in its hull sits to one side of the path, half buried in the sand.  A lantern with five or six glow worms in it has been set on the boat's hull to light the area."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "3869": "east",
+      "12266": "west",
+      "16482": "go cottage",
+      "16483": "go hut",
+      "16484": "go shop",
+      "16550": "go storefront"
+    },
+    "timeto": {
+      "3869": 0.2,
+      "12266": 0.2,
+      "16482": 0.2,
+      "16483": 0.2,
+      "16484": 0.2,
+      "16550": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1140,
+      609,
+      1150,
+      619
+    ]
+  }
+}

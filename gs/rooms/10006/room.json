@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 10006,
+    "title": [
+      "[Ravine's End]"
+    ],
+    "description": [
+      "Piles of jagged rocks fill the end of the ravine, deposited by some long-ago landslide or explosion that has completely concealed whatever route the ancient stream that carved out the ravine took to disappear into the earth.  A steep ladder of crude stairs extends up the north wall, transformed by the rubble and muddy runoff from above into an unstable and treacherous climb."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "10004": "climb rocks",
+      "10007": "go ledge",
+      "10008": "climb stairs"
+    },
+    "timeto": {
+      "10004": 0.2,
+      "10007": 0.2,
+      "10008": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1350,
+      722,
+      1360,
+      732
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "mountain dryan",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13036119
+    ]
+  }
+}

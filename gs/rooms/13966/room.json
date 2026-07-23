@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 13966,
+    "title": [
+      "[Mistydeep, Ravelin]"
+    ],
+    "description": [
+      "Nature's harmony is undisturbed as the river rolls along its course.  Breezes whisper amidst the trees on either side of the embankment while the river gurgles in quiet counterpoint.  To the southwest, a well-built dock overhangs the water's edge and numerous boats jostle each other as they try to slip free of their rope moorings."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south, southwest, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "13923": ";e while Room.current.id == 13966; fput 'row southwest'; waitrt?; end"
+    },
+    "timeto": {
+      "13923": 10.0
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1124,
+      690,
+      1142,
+      709
+    ],
+    "uid": [
+      14117009
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19964,
+    "title": [
+      "[Sanctum, Hall of Making]"
+    ],
+    "description": [
+      "To the north, a narrow opening breaks the curve of the walls, proceeding toward an alcove lit by a furious inferno of emerald radiance.  Shadows race and dance at the verges of the wide bar of light it leaves pooling on the floor, curling about the edges of a circular bronze seal set into the sandstone.  Overhead, the ceiling is patterned with gleaming copper scales."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, southwest"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19962": "southwest",
+      "19963": "southeast",
+      "19966": "north"
+    },
+    "timeto": {
+      "19962": 0.2,
+      "19963": 0.2,
+      "19966": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      67,
+      118,
+      81,
+      133
+    ]
+  }
+}

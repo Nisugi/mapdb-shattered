@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14888,
+    "title": [
+      "[Remembrance Ridge]"
+    ],
+    "description": [
+      "Trees begin to give way to low brush, fragrant with woodland scents.  Wild honeysuckles entwine the hand-shaped leaves of sassafras, as ripening huckleberries add a dash of purple to the earthy hues.  A narrow, cleared trail makes its way along the ridgeline like a meandering snake."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14887": "down",
+      "14889": "go trail"
+    },
+    "timeto": {
+      "14887": 0.2,
+      "14889": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      1011,
+      412,
+      1035,
+      435
+    ],
+    "uid": [
+      101182
+    ]
+  }
+}

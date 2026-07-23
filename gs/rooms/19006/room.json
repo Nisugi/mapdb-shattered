@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19006,
+    "title": [
+      "[Cavernhold, Shrine]"
+    ],
+    "description": [
+      "Carved from a pocket of obsidian and quartz is the shrine dedicated to the Mountain Father and his Sons.  The altar is a plume of polished obsidian.  Clusters of spiked quartz crystals protrude from the walls and small ledges hold offerings."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19005": "northeast",
+      "19007": "south"
+    },
+    "timeto": {
+      "19005": 0.2,
+      "19007": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      741,
+      803,
+      754,
+      815
+    ]
+  }
+}

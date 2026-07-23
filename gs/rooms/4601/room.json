@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 4601,
+    "title": [
+      "[Griffin's Keen, Corrie]"
+    ],
+    "description": [
+      "In the bitter cold, it's hard to imagine anything melting, but a stream of rushing black water cuts through the valley floor here.  Rounded rocks on the creek's banks are covered with dense, clear blue ice.  In between two of the larger rocks, what should be a space filled with ice or snow looks only dark and empty."
+    ],
+    "paths": [
+      "Obvious paths: west, up"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4563": "west",
+      "4602": "up",
+      "9878": ";e fput 'search'\nmove 'go tunne'"
+    },
+    "timeto": {
+      "4563": 0.2,
+      "4602": 0.2,
+      "9878": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      691,
+      331,
+      701,
+      341
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302153
+    ]
+  }
+}

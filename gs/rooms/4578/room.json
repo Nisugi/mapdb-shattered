@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 4578,
+    "title": [
+      "[Griffin's Keen, Topaz Point]"
+    ],
+    "description": [
+      "A jagged spire of granite rises out of the ground in this unexpected flat spot on the top of the peak.  A huge nest constructed of tree branches, whole bushes, and bits and pieces of broken armor takes up most of the available space in this sheltered spot.  What ground you can see is littered with the bones of small and not-so-small animals frozen into the ice."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4577": "southeast",
+      "4579": "southwest"
+    },
+    "timeto": {
+      "4577": 0.2,
+      "4579": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      553,
+      142,
+      563,
+      152
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302101
+    ]
+  }
+}

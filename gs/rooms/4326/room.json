@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 4326,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "The passage is well shorn with timbers but the ceiling is low compared to the other passages.  You notice an odd stench that has not been present in the rest of this mine."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4325": "south",
+      "4327": "north"
+    },
+    "timeto": {
+      "4325": 0.2,
+      "4327": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      677,
+      472,
+      687,
+      482
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "murdroot",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24026
+    ]
+  }
+}

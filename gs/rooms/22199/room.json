@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22199,
+    "title": [
+      "[Atoll, Ivory Path]"
+    ],
+    "description": [
+      "The outer ring of the atoll bends inward and upright to form a grotto, the natural stone encompassing its structure worn from repeated exposure to the elements surrounding it.  Ivory blocks edge the path leading around the grotto."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22198": "southeast",
+      "22200": "go grotto",
+      "22201": "northwest"
+    },
+    "timeto": {
+      "22198": 0.2,
+      "22200": 0.2,
+      "22201": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      199,
+      329,
+      229,
+      357
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138113
+    ]
+  }
+}

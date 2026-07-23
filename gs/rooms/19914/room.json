@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19914,
+    "title": [
+      "[Lost Outpost, Watchtower]"
+    ],
+    "description": [
+      "Sand pools in the corners of the tower's ground floor.  It seeps in through chinks in the ill-made walls of stone, but the real flood of it pours in through the wide open doorway, accompanied by frigid wind and impassive moonlight.  Although the stairway ascending to the second story is wrought from blocks of solid stone, it manages to look exceedingly treacherous and unstable.",
+      "Sand pools in the corners of the tower's ground floor.  It seeps in through chinks in the ill-made walls of stone, but the real flood of it pours in through the wide open doorway, accompanied by searing wind and stinging sunlight.  Although the stairway ascending to the second story is wrought from blocks of solid stone, it manages to look exceedingly treacherous and unstable."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19913": "go doorway",
+      "19915": "go stairway"
+    },
+    "timeto": {
+      "19913": 0.2,
+      "19915": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      693,
+      581,
+      708,
+      593
+    ]
+  }
+}

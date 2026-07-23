@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 14823,
+    "title": [
+      "[Halcyon Hills, Forest Glade]"
+    ],
+    "description": [
+      "Located roughly in the center of the glade is a small log cabin.  It seems to be made predominantly of oak, with cedar and mahogany trim.  A tall stone chimney protrudes from the roof, a wisp of grey smoke drifting from the top.  The smell of scented wax comes from the cabin's general direction.  Written above the door are the words, \"Mourner's Cabin.\""
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south, southwest, west, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14817": "southwest",
+      "14821": "south",
+      "14822": "west",
+      "14834": "go cabin",
+      "14835": "northwest",
+      "14836": "north",
+      "14839": "east",
+      "14840": "northeast"
+    },
+    "timeto": {
+      "14817": 0.2,
+      "14821": 0.2,
+      "14822": 0.2,
+      "14834": 0.2,
+      "14835": 0.2,
+      "14836": 0.2,
+      "14839": 0.2,
+      "14840": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      291,
+      639,
+      315,
+      664
+    ],
+    "uid": [
+      101006
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 8526,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "A small cottage stands in this small and very secluded glen.  Smoke is curling lazily from the high chimney and drifts gently into the surrounding wood.  Behind the cottage can be seen a quiet pool that has formed below a bubbling spring."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8525": "southeast",
+      "8527": "go door"
+    },
+    "timeto": {
+      "8525": 0.2,
+      "8527": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      874,
+      785,
+      884,
+      795
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16034
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 4304,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "To the west is a rough opening to another tunnel which looks cavelike and lacks the shoring timbers as in the passageway where you stand."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4303": "south",
+      "4305": "north",
+      "4334": "go crevice"
+    },
+    "timeto": {
+      "4303": 0.2,
+      "4305": 0.2,
+      "4334": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      754,
+      604,
+      764,
+      614
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "murdroot",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24004
+    ]
+  }
+}

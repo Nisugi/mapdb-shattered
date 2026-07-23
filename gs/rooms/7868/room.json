@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 7868,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "You reach a spot at the base of an ice-covered cliff.  The cliff blocks most of the wind, but the temperature is still far colder than you care to contemplate.  This might be a good place to rest a while, if you can manage to keep your feet on the icy rock."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "7867": "south"
+    },
+    "timeto": {
+      "7867": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      757,
+      538,
+      767,
+      548
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "sprig of holly",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      35072
+    ]
+  }
+}

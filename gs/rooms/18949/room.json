@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18949,
+    "title": [
+      "[Vanishing Point, Alcove]"
+    ],
+    "description": [
+      "Pooling veils of dark turquoise dupioni frame an arched glass window that fills the back room with soft, natural moonshine.  The undersized area is impeccably furnished with gilded silk-bolstered divans and a pair of high-backed cameline side chairs.  A cedar-lined ironwood shipping trunk has been placed off to the side, the ink-stamped lid pried open for curious eyes."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18948": "go door"
+    },
+    "timeto": {
+      "18948": 0.2
+    }
+  }
+}

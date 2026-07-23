@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 374,
+    "title": [
+      "[East Row, Ebonwood Way]"
+    ],
+    "description": [
+      "Creating a natural end to the roadway, young ebonwood trees are packed more densely here.  Visible beyond the new growth to the east, the town's wooden fortifications loom overhead."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "373": "west"
+    },
+    "timeto": {
+      "373": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1450,
+      224,
+      1460,
+      234
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731005
+    ]
+  }
+}

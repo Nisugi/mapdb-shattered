@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 22019,
+    "title": [
+      "[Hinterwilds, Red Guardian]"
+    ],
+    "description": [
+      "Rearing out of the snow-capped trees at the end of a shattered road of white stone, a colossal stone statue stands guard over the woodland.  He cuts a severe figure, with his warrior's muscles and sullen features.  The stone scimitar the statue carries swoops threateningly low over the path where it cuts through a break in the trees."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21994": "southwest",
+      "22020": "go break"
+    },
+    "timeto": {
+      "21994": 0.2,
+      "22020": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1103,
+      800,
+      1118,
+      815
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "handful of pinenuts",
+      "ironfern root",
+      "manroot stalk",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503126
+    ]
+  }
+}

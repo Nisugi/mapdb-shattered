@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22291,
+    "title": [
+      "[The Lists, Dragon Entry]"
+    ],
+    "description": [
+      "Pennants of silvered leather hang low along the dirt-splattered road, their tapered ends licking like small flames along the ebonwood posts outlining the area adjacent to the viewing stands.  Squires laden with lances stand ready at an opening in a pennant-festooned, wooden barrier separating the viewing stands from the competition.  A makeshift wall of decorative shields leans against several charred aspen stumps, each one carved with the image of a dual-winged dragon raised against a field of plum."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22265": "northwest",
+      "22292": "go opening",
+      "22293": "go stands",
+      "22319": "southeast"
+    },
+    "timeto": {
+      "22265": 0.2,
+      "22292": 0.2,
+      "22293": 0.2,
+      "22319": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      514,
+      673,
+      556,
+      713
+    ],
+    "uid": [
+      8208718
+    ]
+  }
+}

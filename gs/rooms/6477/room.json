@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 6477,
+    "title": [
+      "[Lysierian Hills, Rocks]"
+    ],
+    "description": [
+      "The rocks are smooth and slick from being wet.  You are soon drenched by the spray of falling water.  Unlike the other calmer banks of the lake, which spreads out before you, there are no grasses or reeds growing here."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6468": "go shore",
+      "6478": "go lake"
+    },
+    "timeto": {
+      "6468": 0.2,
+      "6478": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      641,
+      747,
+      651,
+      757
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      92100
+    ]
+  }
+}

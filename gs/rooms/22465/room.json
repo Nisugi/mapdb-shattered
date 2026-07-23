@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 22465,
+    "title": [
+      "[Ruined Temple, Dais]"
+    ],
+    "description": [
+      "Gentle waves ebb and flow across the short dais, crashing into the carved staircase that leads to the floor above.  Several large metal pots, etched with intricate wavy designs, rest at the base of the staircase, rusted and worn where submerged."
+    ],
+    "location": "the Ruined Temple",
+    "wayto": {
+      "12662": ";e dest_room=12662;swim_dir = {12987 => 'beach',12663 => 'north',12988 => 'east',12664 => 'north',12726 => 'northeast',12665 => 'north',12666 => 'north',12989 => 'northeast',12991 => 'northwest',12667 => 'north',12668 => 'north',12727 => 'northwest',12669 => 'southwest',12990 => 'northeast',12670 => 'northwest',12728 => 'southwest',12671 => 'south',12672 => 'northwest',12673 => 'east',12674 => 'fissure',12675 => 'steps',12676 => 'southwest',12729 => 'southeast',12677 => 'down',22465 => 'down'};if bounty? =~ /^You have made contact with the child/;50.times { ;break if GameObj.npcs.any? { |npc| npc.noun == 'child' };sleep 0.1;};child = GameObj.npcs.find { |npc| npc.noun == 'child' };echo 'Ya, ya, ya... I see the stupid kid';else;child = nil;end;this_id = Room.current.id;empty_hand if this_id == 12677 or this_id == 22465 or this_id == 12662;until this_id == dest_room;if child;50.times {;break if GameObj.npcs.any? { |npc| npc.id == child.id };sleep 0.1;};end;if dir = swim_dir[this_id];put 'swim ' + dir;if Skills.swimming >= 200 and !checkencumbrance(1);matchtimeout 2, 'you begin to swim','You swim','powerful strokes and kicks, you','your swim comes to an end','You manage','You fail to gain','You flail around','You scramble about';sleep 0.1;end;elsif this_id == nil;echo 'RoomID is nil, swimming random direction, then breaking';put 'swim ' + [n,ne,e,se,s,sw,w,nw,'steps'][rand(9)];sleep 0.5;break;else;echo 'Unexpected room ID, breaking';break;end;if Skills.swimming < 200 or checkencumbrance(1) or checkrt > 0;sleep 0.5;wait_while { checkrt > 0 };sleep 0.5;end;this_id = Room.current.id;end;fill_hand",
+      "12712": "go staircase"
+    },
+    "timeto": {
+      "12662": 10.0,
+      "12712": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      609,
+      862,
+      643,
+      897
+    ],
+    "uid": [
+      3031024
+    ]
+  }
+}

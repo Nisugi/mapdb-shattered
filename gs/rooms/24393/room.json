@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24393,
+    "title": [
+      "[Alpine Forest, Rocky Trail]"
+    ],
+    "description": [
+      "A wide circle of rock is covered in ruts from wagon wheels, the most prominent trail leading to the closed door of a large carriage house.  Across the circle and opposite the gate, the trail meanders in northeast through the trees."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24380": "go gate",
+      "24394": "go house",
+      "24395": "northeast"
+    },
+    "timeto": {
+      "24380": 0.2,
+      "24394": 0.2,
+      "24395": 0.2
+    },
+    "uid": [
+      13018041
+    ]
+  }
+}

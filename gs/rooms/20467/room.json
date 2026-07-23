@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20467,
+    "title": [
+      "[Caligos Isle, Lower Berm]"
+    ],
+    "description": [
+      "Sand rolled up by storm-powered waves has built into a small berm featuring gravel-like grey stones washed and rounded by the sea.  Beyond is a thin landing and another berm of grass-tufted sand, or a hazardous hike back down the pebbles toward the beach."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20465": "east",
+      "20468": "north"
+    },
+    "timeto": {
+      "20465": 0.2,
+      "20468": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      604,
+      476,
+      619,
+      485
+    ]
+  }
+}

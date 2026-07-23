@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 6998,
+    "title": [
+      "[Castle Darkstone]"
+    ],
+    "description": [
+      "You peer up at the intimidating stone towers which flank the entrance to the castle, silently guarding the passage in.  Inexplicably, a mound of hay has been piled up close to the wall here, in odd contrast to the gleaming white mein portcullis which towers overhead."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6997": ";e loop { result = dothistimeout 'push lever', 5, /^Ok, you push a heavy steel lever protruding from a slit in one wall.  Now what|^Summoning all your strength, you manage to push a heavy steel lever protruding from a slit in one wall forward just enough to lower a wooden drawbridge|^You try to push the heavy steel lever, but it won't budge!/; break unless result =~ /^You try to push the heavy steel lever, but it won't budge!/ }; waitrt?; move 'go drawbridge'",
+      "6999": ";e loop { result = dothistimeout 'pull lever', 5, /^Ok, you pull a heavy steel lever protruding from a slit in one wall.  Now what|^Summoning all your strength, you manage to pull a heavy steel lever protruding from a slit in one wall back just enough to raise a wooden drawbridge|^You try to pull the heavy steel lever, but it won't budge!/; waitrt?; break unless result =~ /^You try to pull the heavy steel lever, but it won't budge!/ }; move 'go white portcullis'"
+    },
+    "timeto": {
+      "6997": 0.2,
+      "6999": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      320,
+      429,
+      330,
+      439
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45104
+    ]
+  }
+}

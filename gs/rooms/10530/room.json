@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 10530,
+    "title": [
+      "[The Toadwort, Fetid Muck]"
+    ],
+    "description": [
+      "Oval-shaped objects are visible in the black muck that fills a narrow bayou.  Branches from a dwarfed willow tree hang low to the ground.  Their lance-shaped leaves sweeps gently over the land around it, as a chilly wind ruffles them."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Toadwort",
+    "wayto": {
+      "10523": "northeast",
+      "10525": "southeast",
+      "10527": "southwest",
+      "10529": "northwest"
+    },
+    "timeto": {
+      "10523": 0.2,
+      "10525": 0.2,
+      "10527": 0.2,
+      "10529": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      361,
+      1612,
+      371,
+      1622
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "lady slipper blossom",
+      "mistweed",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom",
+      "wood violet"
+    ],
+    "uid": [
+      14007028
+    ]
+  }
+}

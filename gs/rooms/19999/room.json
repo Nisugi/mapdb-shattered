@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19999,
+    "title": [
+      "[Outpost, Barracks]"
+    ],
+    "description": [
+      "Redwood-framed bunk beds are bolted into the northern wall, which is painted white and left utterly unadorned.  Shielded lanterns attached to each bed provide its occupant with enough light to read by without invading the larger darkness of the room."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19993": "south"
+    },
+    "timeto": {
+      "19993": 0.2
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20305,
+    "title": [
+      "[Caligos Isle, Southern Ravine]"
+    ],
+    "description": [
+      "Rolling mist, limned with indigo and moonlight, tumbles down the shale walls of the ravine and fills the area with a blanket of dampness that slowly soaks everything it touches.  Gloom and shadows dance around a destroyed flagstone room that is partially fused with the mountain, its high walls and broken windows causing the passing wind to howl and moan.  The sound of running water filters towards a narrow water-slick tunnel in the ground that has a strange light filtering through it."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20262": "go tunnel",
+      "20302": "north",
+      "20329": "south"
+    },
+    "timeto": {
+      "20262": 0.2,
+      "20302": 0.2,
+      "20329": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      211,
+      505,
+      223,
+      515
+    ]
+  }
+}

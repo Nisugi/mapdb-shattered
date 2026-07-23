@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14994,
+    "title": [
+      "[Boreas Meadows, Levantera Road]"
+    ],
+    "description": [
+      "The cobblestone street winds up into the hills, continuing on through a wooden gate set into a tidy stone wall.  Magnolia trees grow behind the wall, obscuring what lies beyond it.  Many of the homes here are clustered closely together near the wall.",
+      "The cobblestone street winds up into the hills, continuing on through a wooden gate set into a tidy stone wall.  Two lanterns sit on either side of the gate while magnolia trees grow behind the wall, obscuring what lies beyond it.  Many of the homes here are clustered closely together near the wall, their windows bright with light."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "wayto": {
+      "12345": "southeast",
+      "16118": "go gate"
+    },
+    "timeto": {
+      "12345": 0.2,
+      "16118": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1065,
+      175,
+      1075,
+      185
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "pepperthorn root"
+    ]
+  }
+}

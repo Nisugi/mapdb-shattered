@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 7450,
+    "title": [
+      "[The Broken Lands, Jagged Plain]"
+    ],
+    "description": [
+      "A large crystal dome rises above the jumble of huge boulders and jagged rocks, breaking the monotony of the terrain.  There is no question in your mind that the dome is man-made and not a natural feature of the area.  A dense fog swirls around the base of the dome, and generally obscures your vision."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "7443": ";e move 'northwest'",
+      "7453": ";e move 'southeast'",
+      "17319": ";e move 'southwest'"
+    },
+    "timeto": {
+      "7443": 0.2,
+      "7453": 0.2,
+      "17319": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      676,
+      897,
+      686,
+      907
+    ],
+    "tags": [
+      "creature:giant fog beetle",
+      "creature:hooded figure",
+      "large black toadstool",
+      "some blackened moss"
+    ],
+    "uid": [
+      306033
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21037,
+    "title": [
+      "[The F'Eyrie, Crater Rim]"
+    ],
+    "description": [
+      "Running west-to-east along the crater rim, this trail is rocky yet flat enough to make easy progress.  Gasses billow up from the distant crater, and a dwarven settlement can be seen to the south amidst the mist-covered jungle at the base of the volcanic slope."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "21031": "east",
+      "21038": "west"
+    },
+    "timeto": {
+      "21031": 0.2,
+      "21038": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      322,
+      307,
+      351,
+      335
+    ],
+    "tags": [
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023115
+    ]
+  }
+}

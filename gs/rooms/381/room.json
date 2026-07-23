@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 381,
+    "title": [
+      "[Wehnimer's, Bay's Watch East]"
+    ],
+    "description": [
+      "This remote northeast end of Wehnimer's Landing, swept by the fresh breeze from the bay, seems far removed from the commerce and activity of the town to the west.  A few guards and militiamen patrol here, the intense look on their faces as the watches come and go bespeaking of the importance of the round-the-clock vigil they keep."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "333": "southeast",
+      "1246": "go tower",
+      "4087": "go gate"
+    },
+    "timeto": {
+      "333": 0.2,
+      "1246": 0.2,
+      "4087": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1269,
+      267,
+      1305,
+      303
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7106
+    ]
+  }
+}

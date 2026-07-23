@@ -1,0 +1,80 @@
+{
+  "room": {
+    "id": 2497,
+    "title": [
+      "[Icemule Trace, Forest]"
+    ],
+    "description": [
+      "A solitary wooden signpost stands at the head of a road leading southwest.  It marks the intersection with a smaller trail leading east and west.  Straw has been scattered on the snowy road, helping you maintain your footing as you continue on your way."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "2496": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'west'",
+      "2498": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'southwest'",
+      "3176": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'east'"
+    },
+    "timeto": {
+      "2496": 0.2,
+      "2498": 0.2,
+      "3176": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      317,
+      707,
+      327,
+      717
+    ],
+    "tags": [
+      "angelica root",
+      "azure iceblossom",
+      "bolmara lichen",
+      "bright blue iceblossom",
+      "bright green iceblossom",
+      "bright red iceblossom",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "handful of snowberries",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pine needles",
+      "some tree bark",
+      "some valerian root",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4128014
+    ]
+  }
+}

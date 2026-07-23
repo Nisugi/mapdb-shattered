@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 3898,
+    "title": [
+      "[Marshtown Road, Ravine]"
+    ],
+    "description": [
+      "An ancient stone bridge stretches overhead from one side of the ravine to the other and as the ravine shallows to the north, a gravel ramp provides an easy route to the the eastern lip.  Beyond the bridge the roadbed drops as it heads south."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "3897": "go ramp",
+      "3899": "south"
+    },
+    "timeto": {
+      "3897": 0.2,
+      "3899": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      972,
+      568,
+      982,
+      578
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2130015
+    ]
+  }
+}

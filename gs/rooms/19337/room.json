@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19337,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "A musty smell of decaying plant life hangs heavily in the still air.  Slick, lichen-covered rocks make for hazardous travel along the main north to south route.  Tall, greyish-white trees block out much of the sky, and long-abandoned nests droop precariously from the unions of bare branches with the bark-stripped trunks."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19179": "south",
+      "19288": "north",
+      "19336": "go path"
+    },
+    "timeto": {
+      "19179": 0.2,
+      "19288": 0.2,
+      "19336": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      342,
+      454,
+      379,
+      492
+    ]
+  }
+}

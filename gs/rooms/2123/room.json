@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 2123,
+    "title": [
+      "[Lava Flows, Black Rocks]"
+    ],
+    "description": [
+      "Black rock, as far as the eye can see, is yet unsoftened by wind or rain, with edges that snag clothing and tear flesh.  It seems to have thrust up from the island's gut, offering no purpose other than that.  Yet the marks are plain that something dwells in this wasteland.",
+      "Black rock, as far as the eye can see, is yet unsoftened by wind or rain, with edges that snag clothing and tear flesh.  It seems to have thrust up from the island's gut and left to smoulder in the sunshine, offering no purpose other than that.  Yet the marks are plain that something dwells in this wasteland."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2122": "southwest",
+      "2124": "northwest",
+      "2150": "northeast"
+    },
+    "timeto": {
+      "2122": 0.2,
+      "2124": 0.2,
+      "2150": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1184,
+      624,
+      1192,
+      632
+    ],
+    "tags": [
+      "blue poppy",
+      "cactus flower",
+      "golden poppy",
+      "heath aster",
+      "moonlight cactus-bloom",
+      "pepperthorn root",
+      "pink poppy",
+      "purple poppy",
+      "red poppy",
+      "small wild rose",
+      "stalk of chicory",
+      "stalk of drakefern",
+      "white poppy",
+      "yellow poppy",
+      "yellow primrose"
+    ],
+    "uid": [
+      3050006
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 18137,
+    "title": [
+      "[Ta'Illistim Keep, The Argentate]"
+    ],
+    "description": [
+      "The airy chamber is rectangular, its ceiling a soaring vault of reflective silver-gilt mosaic.  Beneath the glassy mirror is an open expanse of polished stone flooring and a rostrum, the surface raised three stairsteps above the rest of the room.  Two doors, mistwood paneled in silver plating, mark the long walls of the hall, and an immense arch stands opposite the platform."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "18136": "go arch",
+      "18138": "go westerly door",
+      "18139": "go easterly door"
+    },
+    "timeto": {
+      "18136": 0.2,
+      "18138": 0.2,
+      "18139": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      544,
+      1002,
+      566,
+      1022
+    ],
+    "uid": [
+      13102003
+    ]
+  }
+}

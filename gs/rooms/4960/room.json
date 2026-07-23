@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 4960,
+    "title": [
+      "[Seethe Naedal, Crags]"
+    ],
+    "description": [
+      "The rocks provide a small resting place in the form of a narrow ledge jutting out from the sheer cliff.  Far below, the city of Ta'Illistim spreads eastward, the valley below it a blur of verdant green.  A large crevasse opens into the cliff's face."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Seethe Naedal",
+    "wayto": {
+      "4959": "down",
+      "4969": "go crevasse"
+    },
+    "timeto": {
+      "4959": 0.2,
+      "4969": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1340,
+      496,
+      1348,
+      504
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "some wingstem root",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13025023
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 18433,
+    "title": [
+      "[Grawood Farmstead, Meadow]"
+    ],
+    "description": [
+      "A wild rose vine has staked its claim on a portion of the fence here, trailing down and around the wood, brightening the lackluster rails with flowers of deep crimson.  The fragrance of the blossoms fills the air, sweet and heady, with the slightest hint of spice"
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "wayto": {
+      "18432": "northeast",
+      "18434": "southwest"
+    },
+    "timeto": {
+      "18432": 0.2,
+      "18434": 0.2
+    }
+  }
+}

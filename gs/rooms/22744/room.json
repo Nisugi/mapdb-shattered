@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22744,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Faint illumination provides the passage with barely enough light to make out the unobstructed way through the tunnel.  Consistent and repetitive, the sound of dripping water echoes through the area."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22743": "east",
+      "22745": "west"
+    },
+    "timeto": {
+      "22743": 0.2,
+      "22745": 0.2
+    },
+    "uid": [
+      265430
+    ]
+  }
+}

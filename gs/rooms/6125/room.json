@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 6125,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "A crushed skull and a few scattered bones lie just outside a deep breach in the wall facing.  Perhaps the looming darkness of the breach offers some blessed relief from the biting cold and sharp wind."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6124": "northeast",
+      "6126": "south",
+      "8602": "go breach"
+    },
+    "timeto": {
+      "6124": 0.2,
+      "6126": 0.2,
+      "8602": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1377,
+      359,
+      1413,
+      395
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495007
+    ]
+  }
+}

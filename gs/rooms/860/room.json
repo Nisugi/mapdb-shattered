@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 860,
+    "title": [
+      "[Whistler's Pass, Stone Steps]"
+    ],
+    "description": [
+      "The easiest path down the stairway is clearly marked where travelers' feet have scoured the stones free of lichen.  If you pause a moment to catch your breath, you'll catch the pleasant scent rising from a nearby meadow of crimson clover."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "859": "down",
+      "861": "up"
+    },
+    "timeto": {
+      "859": 0.2,
+      "861": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      954,
+      1145,
+      964,
+      1155
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      13016013
+    ]
+  }
+}

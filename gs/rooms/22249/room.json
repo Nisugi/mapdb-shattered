@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 22249,
+    "title": [
+      "[Rumor Woods, Anvil Strip]"
+    ],
+    "description": [
+      "Merchants wander the stump-lined, muddy road, hawking their wares in front of a large, open-air forge.  Across from the forge, an iron-banded oaken trough filled with water is attended by a painted mare and her young filly.  A cobalt banner bearing a black and white unicorn snaps back and forth atop a tall pole, the equine appearing to move in the breeze."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22246": "southeast",
+      "22250": "go forge",
+      "22251": "go tents",
+      "22252": "go stalls",
+      "22253": "go canvas tent",
+      "22254": "west",
+      "22294": "southwest",
+      "22298": "south"
+    },
+    "timeto": {
+      "22246": 0.2,
+      "22250": 0.2,
+      "22251": 0.2,
+      "22252": 0.2,
+      "22253": 0.2,
+      "22254": 0.2,
+      "22294": 0.2,
+      "22298": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      730,
+      381,
+      774,
+      424
+    ],
+    "uid": [
+      8208741
+    ]
+  }
+}

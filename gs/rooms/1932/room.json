@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 1932,
+    "title": [
+      "[Dragonspine and Krodera]"
+    ],
+    "description": [
+      "The street widens into a circular plaza several hundred feet across.  Dwarves and giantmen lounge on stone benches by a massive granite fountain in the center.  The burbling of the waters, the low mumblings of the dwarves and the booming laughter of the giants somehow blend together into a vibrant harmony."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1898": "south",
+      "1931": "east",
+      "1933": "west",
+      "1944": "north",
+      "3668": ";e UserVars.mapdb_fwi_return_room = Room.current.id;worn = false; if GameObj[UserVars.mapdb_fwi_trinket] then worn=true end; unless worn then fput 'get my ' + UserVars.mapdb_fwi_trinket; end; fput 'turn #' + GameObj[UserVars.mapdb_fwi_trinket].id; unless worn then fput 'stow my ' + UserVars.mapdb_fwi_trinket; end;pause 0.5;$go2_restart=true;"
+    },
+    "timeto": {
+      "1898": 0.2,
+      "1931": 0.2,
+      "1933": 0.2,
+      "1944": 0.2,
+      "3668": ";e if (!UserVars.mapdb_fwi_trinket.nil? and !UserVars.mapdb_fwi_trinket.empty?); 10.0;else;nil;end;"
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      1036,
+      518,
+      1066,
+      548
+    ],
+    "tags": [
+      "meta:mapcategory:Teras Isle",
+      "meta:mapcategory:Towns",
+      "meta:mapname:Teras Isle - Kharam-Dzu",
+      "meta:mapshortname:Kharam-Dzu",
+      "node",
+      "town"
+    ],
+    "uid": [
+      3001025
+    ]
+  }
+}

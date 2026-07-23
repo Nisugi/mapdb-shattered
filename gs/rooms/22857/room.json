@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 22857,
+    "title": [
+      "[Fate's Holding]"
+    ],
+    "description": [
+      "Standing stones, some monolithic giants, act as quiet sentinels to the entrance of a court cairn at the northernmost edge of the twining trail, the ground slowly transitioning from a rock-riddled landscape covered in moss to bristly grasses ranging in hue from yellow to pale green.  Wild gorse grows in clusters against the highwalls of the barrow along the western edge of the track, while fields of Asharikan lilies surround winding pathways to thatch-roofed dwellings."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22856": "north",
+      "22858": "south",
+      "23060": "go grey cottage",
+      "23063": "go ivory cottage"
+    },
+    "timeto": {
+      "22856": 0.2,
+      "22858": 0.2,
+      "23060": 0.2,
+      "23063": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      513,
+      797,
+      534,
+      815
+    ],
+    "tags": [
+      "deep plum direbloom",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "pearly green vine",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083129
+    ]
+  }
+}

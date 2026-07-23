@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 2750,
+    "title": [
+      "[Arctic Tundra]"
+    ],
+    "description": [
+      "Freezing winds have scoured away much of the snow, allowing passage in several directions.  Through the flurries to the north, a ghostly outline can barely be discerned, a towering spire standing imperviously within the onslaught of the storms."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south, northwest"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2747": "northeast",
+      "2748": "southeast",
+      "2749": "south",
+      "2751": "northwest"
+    },
+    "timeto": {
+      "2747": 0.2,
+      "2748": 0.2,
+      "2749": 0.2,
+      "2751": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      744,
+      903,
+      754,
+      913
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "crowberry",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "ironfern root",
+      "lingonberry",
+      "manroot stalk",
+      "orange rowanberry",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "some angelica root",
+      "some daggit root",
+      "some wyrmwood bark",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4563056
+    ]
+  }
+}

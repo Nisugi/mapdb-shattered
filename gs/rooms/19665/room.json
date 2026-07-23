@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19665,
+    "title": [
+      "[Icemule Trace Room]"
+    ],
+    "description": [
+      "Ice blue walls surround this small alcove off the central nexus to the south.  The focal point of the space is a swirling white and green portal framed by an oval of wrought silver.  Myriad snowflakes have been etched into the metal, each one different from the last, much like their icy inspirations.  A cold breeze swirls around the area, scented of the unique flora of Icemule Trace."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19660": "south",
+      "19692": "go portal"
+    },
+    "timeto": {
+      "19660": 0.2,
+      "19692": 0.2
+    }
+  }
+}

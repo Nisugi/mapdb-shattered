@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22801,
+    "title": [
+      "[Icebriar Lake, Lodge]"
+    ],
+    "description": [
+      "Dark briar hedges loom behind a riverstone lodge, dozens of tiny, candelit gourds impaled on their thorns casting eerie shadows across the grounds.  In front of the lodge, a frozen lake sparkles in the starlight, and large drifts of snow block access to everything except the lodge entrances and the pathway.",
+      "Dark briar hedges loom behind a riverstone lodge, dozens of tiny, bright orange gourds impaled on their thorns.  In front of the lodge, a frozen lake glitters in the daylight, and large drifts of snow block access to everything except the lodge entrances and the pathway."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22799": "northeast",
+      "22802": "east",
+      "22806": "southwest"
+    },
+    "timeto": {
+      "22799": 0.2,
+      "22802": 0.2,
+      "22806": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1128,
+      165,
+      1150,
+      187
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083073
+    ]
+  }
+}

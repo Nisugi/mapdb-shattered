@@ -1,0 +1,111 @@
+{
+  "room": {
+    "id": 10625,
+    "title": [
+      "[Neartofar Forest]"
+    ],
+    "description": [
+      "The trail breaks from the deep cover of oak trees just as it reaches the top of a small but high hill.  From that vantage, one can see numerous trails snaking off into the distance.  One trail descends into the river bottom to the northwest.  A second path, to the north, climbs a rocky ridge.  The third traces to the northeast before plunging into a dense forest of towering elms.  The others fork to east and west before disappearing beneath the oaks halfway down the hill to the south."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Neartofar Forest",
+    "wayto": {
+      "10624": "southwest",
+      "10626": "southeast",
+      "10629": "northwest",
+      "10634": "northeast",
+      "10638": "north"
+    },
+    "timeto": {
+      "10624": 0.2,
+      "10626": 0.2,
+      "10629": 0.2,
+      "10634": 0.2,
+      "10638": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      519,
+      1244,
+      530,
+      1254
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "fuzzy peach",
+      "genkew mushroom",
+      "golden buttercup",
+      "green pear",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "raw almonds",
+      "red cherries",
+      "slender twig",
+      "small lime",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some basal moss",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "stick",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yellow lemon",
+      "yew twig"
+    ],
+    "uid": [
+      14015004
+    ]
+  }
+}

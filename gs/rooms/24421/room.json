@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24421,
+    "title": [
+      "[Mountain Top, Wide Path]"
+    ],
+    "description": [
+      "Open to the sky above, the wildflowers that line the path sway gently in the breeze.  Tall grey walls enclose a massive grey structure, hiding the majority of the building from view.",
+      "Open to the sky above, the wildflowers that line the path sway gently in the breeze.  A large grey structure can be seen in the distance.",
+      "Open to the sky above, the wildflowers that line the path sway gently in the breeze.  Something large looms in the distance."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24420": "south"
+    },
+    "timeto": {
+      "24420": 0.2
+    },
+    "uid": [
+      13018068
+    ]
+  }
+}

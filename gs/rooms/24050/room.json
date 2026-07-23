@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 24050,
+    "title": [
+      "[Needle of Pentas, Apex]"
+    ],
+    "description": [
+      "Rising from a perfect hole in the granite floor, a spiral staircase spills into the room amid a halo of five golden mirrors that reflect the moonlight in all directions.  Alabaster, carnelian, aventurine, onyx, and azurite tiles form half circles upon the floor, their open-ends facing matching half-circle archways that lead towards illuminated balconies."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24049": "down",
+      "24051": "go carnelian balcony",
+      "24052": "go azurite balcony",
+      "24053": "go aventurine balcony",
+      "24054": "go onyx balcony",
+      "24055": "go alabaster balcony"
+    },
+    "timeto": {
+      "24049": 0.2,
+      "24051": 0.2,
+      "24052": 0.2,
+      "24053": 0.2,
+      "24054": 0.2,
+      "24055": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1407,
+      240,
+      1435,
+      269
+    ],
+    "uid": [
+      7110107
+    ]
+  }
+}

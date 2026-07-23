@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19428,
+    "title": [
+      "[Rods Springs N' Blades - Sharp]"
+    ],
+    "description": [
+      "Several display tables occupy the room.  Drawings of various ideas and contraptions adorn the walls and a pile of crates fills the farthest corner."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19272": "southeast",
+      "19430": "northeast"
+    },
+    "timeto": {
+      "19272": 0.2,
+      "19430": 0.2
+    }
+  }
+}

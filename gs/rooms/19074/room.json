@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19074,
+    "title": [
+      "[Cavernhold, Lower Passage]"
+    ],
+    "description": [
+      "There is very little clearance between the rough floor and the jagged stones in the roof of this tunnel section.  Shadowy recesses to either side appear to be quite large enough to hold a hidden enemy or an unsavory cavern-dwelling lower life form.  The low clearance and jagged stones above your head, however, make rapid movement impossible."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19073": "south",
+      "19075": "go recess",
+      "19076": "northeast"
+    },
+    "timeto": {
+      "19073": 0.2,
+      "19075": 0.2,
+      "19076": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1076,
+      787,
+      1087,
+      800
+    ]
+  }
+}

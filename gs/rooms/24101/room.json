@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 24101,
+    "title": [
+      "[The Impressed Olive, Entry]"
+    ],
+    "description": [
+      "Lowered to maintain warmth, the satin walls of the pavilion are bright white.  Brass lanterns with decorative red, orange, and green windows shed bright light throughout the space, banishing the shadows and aiding the workers in maintaining a cheery space.  Display cases, wire racks, and a couple of brass trays range about the entry, offering treats for those seeking solace at the nearby tables."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24096": "out",
+      "24102": ";e table = \"Pandemonium\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "24103": ";e table = \"Structured\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "24104": ";e table = \"Essentials\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "24105": ";e table = \"Ethos\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "24106": ";e table = \"Interdimensional\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/"
+    },
+    "timeto": {
+      "24096": 0.2,
+      "24102": 0.2,
+      "24103": 0.2,
+      "24104": 0.2,
+      "24105": 0.2,
+      "24106": 0.2
+    },
+    "uid": [
+      7110351
+    ]
+  }
+}

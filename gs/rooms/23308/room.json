@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 23308,
+    "title": [
+      "[Mistydeep, Northern Strand]"
+    ],
+    "description": [
+      "Tumbled from craggy hillsides now overgrown with trees, chunks of fractured shale and sandstone lie in jagged clumps along the west bank of the river.  A line of smaller rocks leads from the shore to one very large boulder that overlooks a particularly deep and clear section of river where large fish seem content to dwell.  As if to confirm the popularity of the site, fresh bear tracks and a few partially-eaten fish dot the surface of this particularly well-placed rock slab."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, south, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23305": "swim northwest",
+      "23306": "swim north",
+      "23307": "swim northeast",
+      "23309": "swim east",
+      "23310": "swim south",
+      "23311": "swim southeast",
+      "23321": "swim down"
+    },
+    "timeto": {
+      "23305": 0.2,
+      "23306": 0.2,
+      "23307": 0.2,
+      "23309": 0.2,
+      "23310": 0.2,
+      "23311": 0.2,
+      "23321": 0.5
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1241,
+      888,
+      1261,
+      910
+    ],
+    "uid": [
+      14117021
+    ]
+  }
+}

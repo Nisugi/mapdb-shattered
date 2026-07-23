@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 4871,
+    "title": [
+      "[Gyldemar Forest, Crumbling Road]"
+    ],
+    "description": [
+      "The paving stones are so widely spaced that the causeway is almost nonexistent, only the youth of the trees to the northwest revealing where the roadbed once lay.  Creepers as thick as a troll's wrist and almost as warty hang from the branches of some of the older trees.",
+      "The paving stones are so widely spaced that the causeway is almost nonexistent, only the youth of the trees to the northwest revealing where the roadbed once lay.  Creepers as thick as a troll's wrist and almost as warty hang from the branches of some of the older trees like ghostly hands in the darkness."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4870": "southeast",
+      "4872": "northwest"
+    },
+    "timeto": {
+      "4870": 0.2,
+      "4872": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      740,
+      481,
+      750,
+      491
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13030004
+    ]
+  }
+}

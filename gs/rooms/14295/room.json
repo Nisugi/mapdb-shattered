@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 14295,
+    "title": [
+      "[Royal Court, Anodheles Way]"
+    ],
+    "description": [
+      "Moonlight shines through the swaying, sparse canopy and glimmers softly as it dances across darkened puddles.  Faint echoes of scratching and scurrying seem to originate from a decrepit wishing well embraced by the spindly limbs of a weeping willow.",
+      "Shadows play across the muddy puddles that darkly reflect the swaying, sparse canopy overhead.  Faint echoes of scratching and scurrying seem to originate from a decrepit wishing well, embraced by the spindly limbs of a weeping willow."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "14293": "southwest",
+      "14299": "east"
+    },
+    "timeto": {
+      "14293": 0.2,
+      "14299": 0.2
+    }
+  }
+}

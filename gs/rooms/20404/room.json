@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20404,
+    "title": [
+      "[A Head Above Water, Showroom]"
+    ],
+    "description": [
+      "Thin frames of gilt-painted linen border vellum screens cut out with hundreds of minute stars, the celestial scene illuminated by small glass lanterns strewn about the wagon.  A circular crystal-covered case sits within the center of the room, the container encircled by a rack of silvered haon carved into a series of moons."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20401": "out"
+    },
+    "timeto": {
+      "20401": 0.2
+    }
+  }
+}

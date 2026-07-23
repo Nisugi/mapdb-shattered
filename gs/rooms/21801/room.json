@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 21801,
+    "title": [
+      "[Hornwort Cavern, Sky Terrace]"
+    ],
+    "description": [
+      "This open-air terrace juts from the mountain at a dizzying height.  A bird's-eye view of the town of Kraken's Fall spreads out below, its cobblestone streets basking in the reflections of silvery moonlight.  The rising and falling swells of the blue-green ocean stretch toward the darkened horizon.  The gentle fragrance of the forest below dances lanquidly within the cool mountain breeze."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21800": "go fissure"
+    },
+    "timeto": {
+      "21800": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      54,
+      117,
+      67,
+      131
+    ],
+    "uid": [
+      7131018
+    ]
+  }
+}

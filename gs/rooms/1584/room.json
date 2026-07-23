@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 1584,
+    "title": [
+      "[Warehouse, First Floor]"
+    ],
+    "description": [
+      "Several smashed crates litter the floor here, apparently broken after having fallen a great distance from the top of one of the stacks.  The contents of the broken containers have long been removed, but the refuse remains.  The boxes and crates part to allow passage to the west and south from here."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "5410": "go stairs",
+      "5412": "west"
+    },
+    "timeto": {
+      "5410": 0.2,
+      "5412": 0.2
+    }
+  }
+}

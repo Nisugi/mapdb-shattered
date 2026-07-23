@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 19599,
+    "title": [
+      "[Cleric Guild, Liabo Workshop]"
+    ],
+    "description": [
+      "A silver cloth covered workbench sits against the back wall of this narrow rectangular room.  The walls are pristine and white, as is the marble floor.  At the intersection of the two, a narrow gully flows with dark red lava.  In the center of the high ceiling is a square window, through which the night's glow enters."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19581": "south"
+    },
+    "timeto": {
+      "19581": 0.2
+    },
+    "tags": [
+      "cleric alchemy workshop"
+    ]
+  }
+}

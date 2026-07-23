@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 10202,
+    "title": [
+      "[Grassland]"
+    ],
+    "description": [
+      "A large, tranquil pond stretches out to the west, its waters rippling in a soft breeze.  The tips of marsh grass and cattails rise from the surface of the pond, looking as though each plant had decided to take a quick dip in the cool, refreshing water.  Many deep sets of prints and diggings in the muddy shore mark this spot as a favored watering hole for the nearby fauna."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "10200": "north",
+      "10203": "east"
+    },
+    "timeto": {
+      "10200": 0.2,
+      "10203": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      147,
+      489,
+      157,
+      499
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "bunch of wild grapes",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some calamia fruit",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wood violet",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      14012100
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 314,
+    "title": [
+      "[Wehnimer's, Shanty Town]"
+    ],
+    "description": [
+      "No bright lamps light the unpaved road here, and the layer of mud that passes for streets in Shanty Town is treacherous and slippery with seepage from the nearby river.  A few sorry shacks stand cluttered together in this southeast corner, their doors and windows dark with tattered and drawn curtains, holding untold tales of suffering or malice.",
+      "The unpaved layer of mud that passes for streets in Shanty Town is treacherous and slippery with seepage from the nearby river.  A few sorry shacks stand cluttered together in this southeast corner, their doors and windows dark with tattered and drawn curtains, holding untold tales of suffering or malice."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "312": "north",
+      "315": "west",
+      "3890": "go path"
+    },
+    "timeto": {
+      "312": 0.2,
+      "315": 0.2,
+      "3890": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1199,
+      1054,
+      1234,
+      1087
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7019
+    ]
+  }
+}

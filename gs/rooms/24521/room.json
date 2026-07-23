@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24521,
+    "title": [
+      "[Raining Caves, Platform]"
+    ],
+    "description": [
+      "Deep scrapes and gashes surrounding a deep pit suggest that a clawed creature has either buried a treasure or wants to dig something up.  Given the harsh aromas ascending from the center of the cavern, the likelihood that dead things are buried throughout is increasing.  From this ledge, it's difficult to see any detail given the lack of lighting, but there is definite movement at the bottom of the chasm."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24520": "go bridge",
+      "24502": "go south"
+    },
+    "timeto": {
+      "24520": 0.2,
+      "24502": 0.2
+    },
+    "uid": [
+      13150102
+    ]
+  }
+}

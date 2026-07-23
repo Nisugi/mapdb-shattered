@@ -1,0 +1,80 @@
+{
+  "room": {
+    "id": 5269,
+    "title": [
+      "[Vornavian Coast, The Hills]"
+    ],
+    "description": [
+      "To the north, the hills rise out of the fog that grows denser to the south.  Dense bushes and vines cover the hills, except along this well-trodden path.  A steep climb to the northeast leads through some tall lilac bushes, and a steady incline leads alongside a dry ravine to the northwest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, northwest"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5268": "east",
+      "5270": "northeast",
+      "5271": "northwest"
+    },
+    "timeto": {
+      "5268": 0.2,
+      "5270": 0.2,
+      "5271": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      652,
+      527,
+      662,
+      537
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "cluster of gorse",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "genkew mushroom",
+      "huckleberries",
+      "ironfern root",
+      "luckbloom blossom",
+      "motherwort",
+      "nightbloom blossom",
+      "oak twig",
+      "rose-marrow root",
+      "slender twig",
+      "soft white mushroom",
+      "sprig of alyssum",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of rosemary",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4214201
+    ]
+  }
+}

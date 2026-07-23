@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 11040,
+    "title": [
+      "[A Silent Path, Meadowlands]"
+    ],
+    "description": [
+      "In this pastoral setting, a babbling creek rushes alongside the path, starlight glinting on the water in silvery glimmers of reflection.  As it turns it widens and hurries past grassy banks blooming with tiny flowers.  Large stones smoothed by eons of running water line the creek shores, signaling the long ago existence of an ancient riverbed.  The path runs northwest towards a forest, while the northeast direction moves over rolling meadowed hills.",
+      "In this pastoral setting, a babbling creek rushes alongside the path, sunlight glinting on the water in tiny bright bursts of reflection.  As it turns it widens and hurries past grassy banks blooming with tiny flowers.  Large stones smoothed by eons of running water line the creek shores, signaling the long ago existence of an ancient riverbed.  The path runs northwest towards a forest, while the northeast direction moves over rolling meadowed hills."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "11039": "northwest",
+      "11041": "northeast"
+    },
+    "timeto": {
+      "11039": 0.2,
+      "11041": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2999,
+      1461,
+      3021,
+      1483
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some calamia fruit",
+      "some tree bark",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      5000105
+    ]
+  }
+}

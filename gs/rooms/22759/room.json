@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22759,
+    "title": [
+      "[Evermore Hollow, Inner Ring]"
+    ],
+    "description": [
+      "Teeming with fragrant, herbaceous growth, an overgrown garden tumbles across a cobbled pathway that departs from the crooked street toward a barely visible, squat cottage.  Thin ribbons of smoke slip from the off-center chimney to disappear in the aura-tinted sky.  Its nearest neighbor, a small confections shop, is festooned with colorful lights and pennants that create a festive air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22748": "northeast",
+      "22749": "southwest",
+      "22753": "northwest",
+      "23037": "go cottage",
+      "23094": "go shop"
+    },
+    "timeto": {
+      "22748": 0.2,
+      "22749": 0.2,
+      "22753": 0.2,
+      "23037": 0.2,
+      "23094": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      481,
+      313,
+      503,
+      335
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083012
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19649,
+    "title": [
+      "[A Stony Path]"
+    ],
+    "description": [
+      "A path of finely cobbled river stone winds northwest towards a narrow building perched on a slight rise in the landscape.  Twisted black pine trees lean over the pathway, their limbs entangled like the strands of a spider's web."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1840": "southeast",
+      "19650": "northwest"
+    },
+    "timeto": {
+      "1840": 0.2,
+      "19650": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      681,
+      569,
+      715,
+      603
+    ],
+    "uid": [
+      4002201
+    ]
+  }
+}

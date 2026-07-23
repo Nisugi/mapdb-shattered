@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21639,
+    "title": [
+      "[Muddy Village, Commons]"
+    ],
+    "description": [
+      "Devoid of vegetation, the ground has been cleared surrounding a modest hut in the center of the space.  Its walls are a collection of mismatched lengths of planking, and its roof consists of a flat sheet of rusted metal.  Tiny clay pots flank the simple doorway, each brimming with a carefully tended collection of weeds."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21636": "southeast",
+      "21640": "go hut",
+      "21641": "southwest",
+      "21647": "northeast"
+    },
+    "timeto": {
+      "21636": 0.2,
+      "21640": 0.2,
+      "21641": 0.2,
+      "21647": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      759,
+      152,
+      771,
+      164
+    ],
+    "uid": [
+      7128006
+    ]
+  }
+}

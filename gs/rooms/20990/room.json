@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20990,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "A well-tended rose garden borders the north side of the pathway.  Raised beds of cultivated roses are arranged in an elegant tiered pattern, allowing passersby to admire the variety of hues displayed by the blooms.  Each bush holds at least one perfect bloom, and the fragrance of roses permeates the air."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20987": "east",
+      "20991": "west"
+    },
+    "timeto": {
+      "20987": 0.2,
+      "20991": 0.2
+    }
+  }
+}

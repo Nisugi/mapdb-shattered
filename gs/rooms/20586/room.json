@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20586,
+    "title": [
+      "[Gamac's Goods, Front Room]"
+    ],
+    "description": [
+      "Faded velvet curtains heavy with dust are drawn over the windows at the front of the shop.  In the center, a few overturned crates are clustered around a makeshift table littered with the remains of a card game.  A pair of oil lamps sputter and spit atop a cracked display in the corner."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20584": "out",
+      "20667": "north"
+    },
+    "timeto": {
+      "20584": 0.2,
+      "20667": 0.2
+    },
+    "uid": [
+      8212504
+    ]
+  }
+}

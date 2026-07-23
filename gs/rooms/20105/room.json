@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20105,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Uneven patches of wildflowers and grass make the terrain here slightly difficult to travel.  There is no visible path through the foothills, though there is the occasional faint footprint in the dirt, possibly left by a previous traveler.  In the distance, a rather large mountain is visible, though the top is hidden by a shroud of misty clouds."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20104": "southeast",
+      "20106": "northwest"
+    },
+    "timeto": {
+      "20104": 0.2,
+      "20106": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1041,
+      2479,
+      1060,
+      2500
+    ]
+  }
+}

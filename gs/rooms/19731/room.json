@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 19731,
+    "title": [
+      "[Seamist Hall, Central Lounge]"
+    ],
+    "description": [
+      "Crafted from modwir, a circular bar dominates the center of the room, several potted ferns placed about its base.  Scattered throughout are clusters of plump cerulean cushioned chairs and sofas, creating a vibrant contrast to the thick ivory carpet that covers the floor.  A pale modwir bin and a small ceramic basket of sticks rest next to a large stone fireplace built opposite from a velvet-draped arch.  Copper sconces hang on the walls, their etched globes shooting patterns across the lounge, while a pair of carved oak doors leads out."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19729": "go arch",
+      "19732": "go doors",
+      "19736": "northwest",
+      "19737": "northeast"
+    },
+    "timeto": {
+      "19729": 0.2,
+      "19732": 0.2,
+      "19736": 0.2,
+      "19737": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1768,
+      1918,
+      1891,
+      1971
+    ],
+    "uid": [
+      4002505
+    ]
+  }
+}

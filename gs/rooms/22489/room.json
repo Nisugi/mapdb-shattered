@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22489,
+    "title": [
+      "[Caligae of the Colossus, Deck]"
+    ],
+    "description": [
+      "Lashed to the railings along the starboard decking, a trio of rain barrels sit covered in layers of frost and salt.  Spirals of teak peak out beneath the icy veil, the avian-carved silhouettes caught in clouds of ice.  Cast by the proximity of both the fore and aftmasts, shadows dance through the area as the ambient light slips around them."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22486": "northeast",
+      "22488": "north",
+      "22491": "south",
+      "22498": "east"
+    },
+    "timeto": {
+      "22486": 0.2,
+      "22488": 0.2,
+      "22491": 0.2,
+      "22498": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      240,
+      700,
+      269,
+      732
+    ],
+    "uid": [
+      8214708
+    ]
+  }
+}

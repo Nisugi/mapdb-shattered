@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 17851,
+    "title": [
+      "[Hallway]"
+    ],
+    "description": [
+      "Unremarkable wooden walls are interrupted at the corner by a pair of wooden shelves.  The lower of the two holds a few glass figurines housed in a small wooden curio, while a flourishing pot of beautiful wildflowers rests above it."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "17850": "east",
+      "17875": "north"
+    },
+    "timeto": {
+      "17850": 0.2,
+      "17875": 0.2
+    },
+    "image": "en-Illistim_rogue_guild-1267238976.jpg",
+    "image_coords": [
+      234,
+      904,
+      284,
+      944
+    ],
+    "tags": [
+      "rogue guild plant"
+    ],
+    "uid": [
+      266018
+    ]
+  }
+}

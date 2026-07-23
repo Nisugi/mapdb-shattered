@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8409,
+    "title": [
+      "[Thanatoph Bowels, Tunnel]"
+    ],
+    "description": [
+      "Nearly searing heat scorches the sulphuric air, and flecks of ash drift up like grey snowflakes from cracks in the slick, cracked stone floor.  Only a wispy tendril of cooler air beckons from the lighted opening to the south, accompanying a low, constant hum."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8408": "north",
+      "8410": "south"
+    },
+    "timeto": {
+      "8408": 0.2,
+      "8410": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1258,
+      599,
+      1268,
+      609
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293054
+    ]
+  }
+}

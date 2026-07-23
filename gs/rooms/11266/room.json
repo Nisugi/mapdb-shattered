@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11266,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The littered walkway here runs from northeast to southwest, lined by relatively intact but deserted buildings.  A cool breeze follows the pathway, creating soft whispers as it flows through the cracks and holes in the building walls."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "unreachable",
+    "wayto": {
+      "11260": "southwest",
+      "11267": "northeast"
+    },
+    "timeto": {
+      "11260": 0.2,
+      "11267": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      387,
+      661,
+      397,
+      671
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102041
+    ]
+  }
+}

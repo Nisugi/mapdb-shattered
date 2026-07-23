@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 16124,
+    "title": [
+      "[Miasmal Forest, Ghostly Trees]"
+    ],
+    "description": [
+      "Rotting reeds and marsh grasses mix with the turbid water to befoul the air with a noxious stench.  The sickly trees rising from the miasma look like skeletal figures reaching into the befouled mist.  The trails disappear into the thick chalky mist."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11620": ";e while checkpaths == ['ne', 'se', 'sw', 'nw']; move ['northwest','southwest'][rand(2)]; end; move 'west' while checkpaths('west')",
+      "11623": ";e while checkpaths == ['ne', 'se', 'sw', 'nw']; move ['northwest','southwest'][rand(2)]; end; move 'east' while checkpaths('east')",
+      "11653": ";e while checkpaths == ['ne', 'se', 'sw', 'nw']; move ['northeast','southeast'][rand(2)]; end;"
+    },
+    "timeto": {
+      "11620": 10.0,
+      "11623": 10.0,
+      "11653": 10.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      738,
+      515,
+      748,
+      525
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      5004014
+    ]
+  }
+}

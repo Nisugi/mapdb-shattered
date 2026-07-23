@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19103,
+    "title": [
+      "[River Rovers, Fishing Platform]"
+    ],
+    "description": [
+      "Placed atop a flat-bottomed boat, the raft has been built out at odd angles.  A wood railing surrounds the area, coming to a point as one corner juts out over the river.  A driftwood bench is nailed down near the railing, a discarded tackle box tucked underneath.  Bridges of netting and rope lead out to other parts of the floating plaza."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19092": "go bridge",
+      "19104": "go netting",
+      "19105": "go plank",
+      "19107": "go gangplank"
+    },
+    "timeto": {
+      "19092": 0.2,
+      "19104": 0.2,
+      "19105": 0.2,
+      "19107": 0.2
+    }
+  }
+}

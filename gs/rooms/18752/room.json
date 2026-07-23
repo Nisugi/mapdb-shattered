@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18752,
+    "title": [
+      "[Cleric Guild, Cauldrons]"
+    ],
+    "description": [
+      "Several training rooms completely equipped with cauldrons, beakers, measures, and other supplies, are accessible around the perimeter of this room, their arched entryways carefully positioned so that no room looks directly into the entrance of another.  A bundle of dried herbs is hung above each archway.  Rippling in each entryway, the air wavers and dances, as if thicker in the archways than elsewhere."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "18751": "south",
+      "18754": "go cauldrons"
+    },
+    "timeto": {
+      "18751": 0.2,
+      "18754": 0.2
+    },
+    "image": "vo-cleric_guild-1275418702.png",
+    "image_coords": [
+      54,
+      116,
+      97,
+      158
+    ]
+  }
+}

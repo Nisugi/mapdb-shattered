@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20119,
+    "title": [
+      "[Forbidden Hills, Grasslands]"
+    ],
+    "description": [
+      "Lightly covering the hills is a barely visible layer of mist that swirls down from the huge mountain at the center of the island.  Throughout the fields are a myriad of wildflowers, growing in large patches over the green grass."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Forbidden Hills",
+    "wayto": {
+      "20118": "northeast",
+      "20120": "west"
+    },
+    "timeto": {
+      "20118": 0.2,
+      "20120": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      481,
+      2240,
+      500,
+      2260
+    ]
+  }
+}

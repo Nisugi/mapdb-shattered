@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 15987,
+    "title": [
+      "[Coastal Cliffs, Rocky Slope]"
+    ],
+    "description": [
+      "Windswept trees line the trail as it winds up the cliffside, sloping down to the east and rising in a steep path away from the bay.  The wind whistles through the branches, filling the air with a faint howling.  Small cabins and cottages have been built along the trail, tucked into sheltered niches in the stone."
+    ],
+    "paths": [
+      "Obvious paths: east, up"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "15986": "up",
+      "15989": "east"
+    },
+    "timeto": {
+      "15986": 0.2,
+      "15989": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      153,
+      343,
+      171,
+      361
+    ],
+    "uid": [
+      700409
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 16275,
+    "title": [
+      "[Karazja Jungle, Stone Idol]"
+    ],
+    "description": [
+      "A large stone idol dominates this small clearing in the jungle-covered ruins.  Directly in front of the idol is a long slab of native riverstone.  The front of the idol is covered with tacky gore.  Flies swarm everywhere.  The stink of putrefaction and death casts a pall over the area."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Karazja Jungle",
+    "wayto": {
+      "16274": "west"
+    },
+    "timeto": {
+      "16274": 0.2
+    },
+    "tags": [
+      "creature:dark panther",
+      "creature:jungle troll",
+      "creature:jungle troll chieftan",
+      "creature:tree viper",
+      "pink passionflower",
+      "purple passionflower",
+      "red passionflower",
+      "some acantha leaf",
+      "some pothinir grass",
+      "some tree bark",
+      "some woth flower",
+      "yellow passionflower"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 10724,
+    "title": [
+      "[Plains of Bone, Boneyard]"
+    ],
+    "description": [
+      "An eclectic mix of skulls line the bank of the pond.  A pile of various long bones serves as a makeshift stairway out of the pond to the north.  A few lily pads congregate near the bone steps, dark forms against the even darker water.",
+      "An eclectic mix of skulls line the bank of the pond.  A pile of various long bones serves as a makeshift stairway out of the pond to the north.  A few lily pads congregate near the bone steps."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10723": "north",
+      "10725": "southwest"
+    },
+    "timeto": {
+      "10723": 0.2,
+      "10725": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      729,
+      221,
+      739,
+      230
+    ],
+    "tags": [
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "lady slipper blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small wild rose",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some haphip root",
+      "some mistweed",
+      "some talneo root",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom",
+      "wood violet"
+    ],
+    "uid": [
+      14011050
+    ]
+  }
+}

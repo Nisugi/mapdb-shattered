@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 11158,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The grass nearly reaches your knees and the old walkway is only identifiable as a line of short grass, heading north.  You get a glimpse of something through the wisps of mist to the north, but can't get a clear enough look to tell what it is.  To the southeast, the grass gets crowded out by two huge bushy hedges flanking the walkway."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11157": "southeast",
+      "11159": "north"
+    },
+    "timeto": {
+      "11157": 0.2,
+      "11159": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      941,
+      743,
+      951,
+      753
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton",
+      "some aloeas stem"
+    ],
+    "uid": [
+      2102021
+    ]
+  }
+}

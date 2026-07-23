@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 13329,
+    "title": [
+      "[Highpark, Woodland Lane]"
+    ],
+    "description": [
+      "Woodland Lane branches off of Highpark Lane with a small pond marking the demarcation.  From the pond's center spurts a fountain, its diminutive arc creating a gentle cascade of falling water.  To the north, as the lane travels between noble residences, twin rows of graceful Illistim maples provide a leafy canopy overhead.",
+      "Woodland Lane branches off of Highpark Lane with a small pond marking the demarcation.  From the pond's center spurts a fountain, its diminutive arc creating a gentle cascade of falling water.  To the north, as the lane travels between noble residences, twin rows of graceful Illistim maples provide a shadowy canopy overhead."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13327": "southwest",
+      "13341": "north"
+    },
+    "timeto": {
+      "13327": 0.2,
+      "13341": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1341,
+      326,
+      1357,
+      342
+    ],
+    "tags": [
+      "small daisy",
+      "some sovyn clove",
+      "stargazer lily"
+    ],
+    "uid": [
+      710104
+    ]
+  }
+}

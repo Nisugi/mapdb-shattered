@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11387,
+    "title": [
+      "[Citadel, Battlement]"
+    ],
+    "description": [
+      "The floor in the corner of the battlement drops away into a spiraling stone staircase that vanishes below.  On either side of the staircase, the crenellated walls of the battlement run to the west and to the east, periodically marked by rusting flagpoles absent any streaming banners."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11386": "climb staircase",
+      "11388": "south",
+      "11402": "west"
+    },
+    "timeto": {
+      "11386": 0.2,
+      "11388": 0.2,
+      "11402": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      569,
+      1302,
+      579,
+      1312
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377329
+    ]
+  }
+}

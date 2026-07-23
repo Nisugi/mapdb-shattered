@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 3814,
+    "title": [
+      "[A Dark Cavern]"
+    ],
+    "description": [
+      "The walls of the great cavern curve somewhat here from the southwest to a more easterly direction before fading away into an inky blackness."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast, south, southwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3723": "southeast",
+      "3810": "south",
+      "3813": "southwest",
+      "3815": "east"
+    },
+    "timeto": {
+      "3723": 0.2,
+      "3810": 0.2,
+      "3813": 0.2,
+      "3815": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      542,
+      1242,
+      552,
+      1252
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:massive troll king",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some cave moss",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      388034
+    ]
+  }
+}

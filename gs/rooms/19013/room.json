@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19013,
+    "title": [
+      "[Cavernhold, Living Area]"
+    ],
+    "description": [
+      "This room is cluttered with the everyday items used by the Gnolls.  A large number of beds, tables, chairs and trunks are scattered about the room."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19012": "west",
+      "19015": "southeast"
+    },
+    "timeto": {
+      "19012": 0.2,
+      "19015": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      871,
+      707,
+      881,
+      718
+    ]
+  }
+}

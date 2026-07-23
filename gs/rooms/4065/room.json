@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4065,
+    "title": [
+      "[Shanty Town, South Wall]"
+    ],
+    "description": [
+      "A wisp of foul-smelling smoke rises from a heap of smoldering refuse in a pit by the side of the road.  A group of small boys play in a vacant space between the clusters of shacks, tossing coins against the south wall as they curse and slap at one another."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4064": "west",
+      "4066": "east"
+    },
+    "timeto": {
+      "4064": 0.2,
+      "4066": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      543,
+      572,
+      563,
+      592
+    ],
+    "uid": [
+      702311
+    ]
+  }
+}

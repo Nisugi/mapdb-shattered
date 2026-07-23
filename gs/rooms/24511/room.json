@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24511,
+    "title": [
+      "[Raining Caves, Hound Den]"
+    ],
+    "description": [
+      "Piles of bones, some with bits of flesh still attached and others gnawed completely clean, are scattered everywhere with nearly every section of ground covered.  About five feet in diameter, a creature-made hole has filled with a foul smelling liquid, and bits of debris float along its murky surface.  Thick, long scratch marks around the depression's perimeter suggest it was burrowed by a clawed animal."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24510": "west",
+      "24512": "south"
+    },
+    "timeto": {
+      "24510": 0.2,
+      "24512": 0.2
+    },
+    "uid": [
+      13150114
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 7166,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "Several graves here are clustered around a large marble monument.  A low iron railing encloses the area.  The burial plots seem to be unplundered, but the dark, freshly turned earth atop one of the graves indicates the presence of an unquiet soul."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7164": "west",
+      "7172": "go path"
+    },
+    "timeto": {
+      "7164": 0.2,
+      "7172": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      288,
+      834,
+      298,
+      844
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:goblin",
+      "creature:lesser ghoul",
+      "creature:phantom",
+      "creature:skeleton",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      18061
+    ]
+  }
+}

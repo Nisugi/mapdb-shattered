@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21200,
+    "title": [
+      "[Reim Castle, Pantry]"
+    ],
+    "description": [
+      "Row after row of trays, plates, and utensils are neatly organized on a collection of carved ironwood racks.  A hollowed chamber, lined with giant ice blocks, contains a collection of meats, cheeses, and dairy products.  Sitting opposite the hollowed chamber is a long pantry lined with assorted dry goods and jarred vegetables.  Some small, wooden carts remain half-packed with goods awaiting delivery."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21171": "south",
+      "21199": "north"
+    },
+    "timeto": {
+      "21171": 0.2,
+      "21199": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      174,
+      342,
+      188,
+      355
+    ]
+  }
+}

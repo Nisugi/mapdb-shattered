@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22025,
+    "title": [
+      "[Angargreft, Greatchamber]"
+    ],
+    "description": [
+      "The entrance stands, framed by a pair of colossal red stone pillars, at the apogee of a crescent-shaped walk that curves along the interior of the fane.  Towering gigas statues, male and female, stand with battleaxes in hand in alcoves along either wall.  Their faces are unwelcoming and their postures unmistakably aggressive.  Ruddy stone steps breach the wall to the north, heading precipitously downward into stygian shadow."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22024": "go pillars",
+      "22026": "go steps",
+      "22033": "west",
+      "22035": "east"
+    },
+    "timeto": {
+      "22024": 0.2,
+      "22026": 0.2,
+      "22033": 0.2,
+      "22035": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      820,
+      549,
+      836,
+      564
+    ],
+    "uid": [
+      7503422
+    ]
+  }
+}

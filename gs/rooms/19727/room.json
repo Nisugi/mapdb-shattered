@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19727,
+    "title": [
+      "[Solano Hall, Alcove Landing]"
+    ],
+    "description": [
+      "A small, level landing fits snugly into a rock alcove.  Shaped like an artist's palette, the landing has been carefully leveled, and a brilliant mosaic of clear, blue, and yellow quartz spells out a message on the floor.  An amber toadstool in a stone pot illuminates the area with a soft glow, its light playing off the mica flakes in the nearby wall.  The sound of rushing water permeates the area, and an oblong stone reflecting pool rests against the far wall."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "19726": "east"
+    },
+    "timeto": {
+      "19726": 0.2
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 7860,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "A strange whistling sound is carried on the wind, adding an eerie overtone to the howling.  You cannot imagine what might make that sound, but whatever it is you hope it is not alive and hungry this night.",
+      "A strange whistling sound is carried on the wind, adding an eerie overtone to the howling.  You cannot imagine what might make that sound, but whatever it is you hope it is not alive and hungry."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, south, northwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "3678": "northwest",
+      "7858": "south",
+      "7859": "east",
+      "7861": "northeast"
+    },
+    "timeto": {
+      "3678": 0.2,
+      "7858": 0.2,
+      "7859": 0.2,
+      "7861": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      1013,
+      713,
+      1023,
+      723
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153028
+    ]
+  }
+}

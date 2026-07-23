@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17693,
+    "title": [
+      "[Cavernhold, Loud Corridor]"
+    ],
+    "description": [
+      "The loud banging of metal on metal can be heard coming from the room to the southeast."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "16810": "west",
+      "19009": "southeast"
+    },
+    "timeto": {
+      "16810": 0.2,
+      "19009": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      645,
+      804,
+      655,
+      816
+    ]
+  }
+}

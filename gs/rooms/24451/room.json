@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24451,
+    "title": [
+      "[Giant's Ridge, Scree Deposits]"
+    ],
+    "description": [
+      "Piles of rocks and boulders have accumulated at the base of the trail leading to higher areas of the mountain.  Unskilled climbers falling victim to the harsh demands for passage remain wedged between the ruthless stone graves."
+    ],
+    "paths": [
+      "Obvious paths: southwest, up"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24452": "up",
+      "24450": "southwest"
+    },
+    "timeto": {
+      "24452": 0.2,
+      "24450": 0.2
+    },
+    "uid": [
+      13150217
+    ]
+  }
+}

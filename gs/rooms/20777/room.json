@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20777,
+    "title": [
+      "[Windfellow's Retreat, Courtyard]"
+    ],
+    "description": [
+      "The courtyard extends into a rather grubby stretch of land liberally punctuated with banners, flags, and hand-painted signs that invite festival goers to sample every delight the retreat has to offer.  An insufficient amount of straw has been trampled into the muddy ground creating a slippery walkway through the maze of merchant stalls."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20772": "west",
+      "20778": "go white wagon",
+      "20780": "go linden-paneled wagon",
+      "20781": "go tent",
+      "20783": "east"
+    },
+    "timeto": {
+      "20772": 0.2,
+      "20778": 0.2,
+      "20780": 0.2,
+      "20781": 0.2,
+      "20783": 0.2
+    }
+  }
+}

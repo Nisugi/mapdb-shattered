@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 3957,
+    "title": [
+      "[Abandoned Sewer]"
+    ],
+    "description": [
+      "Large blobs of some sort of slime occasionally drip from the ceiling here.  They collect on the floor, making the footing a bit more treacherous than normal.  Keeping one eye on the descending blobs, and one eye on your path, you gingerly pick your way through."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "wayto": {
+      "3956": "southwest",
+      "3958": "northeast"
+    },
+    "timeto": {
+      "3956": 0.2,
+      "3958": 0.2
+    }
+  }
+}

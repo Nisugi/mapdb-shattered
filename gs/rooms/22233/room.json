@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22233,
+    "title": [
+      "[Ruins, Altar]"
+    ],
+    "description": [
+      "An altar covered in assorted bones stands imposingly at the center of the dais, undersized, knee-high stools arranged in a semicircle facing it.  Perched on a raised rectangle of stone with three steps leading up, a commanding chair flanked by diminutive tables overlooks the altar.  A stone mug rests on one table, and a pair of jagged stone knives sit on the other, their blades stained vermilion."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22225": "south"
+    },
+    "timeto": {
+      "22225": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      665,
+      437,
+      695,
+      465
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138217
+    ]
+  }
+}

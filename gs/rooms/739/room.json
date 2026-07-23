@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 739,
+    "title": [
+      "[Ta'Illistim, Weyr Var]"
+    ],
+    "description": [
+      "The var comes to an end at a tiny greystone cottage.  Through the large bay window, you can see an ancient elven woman dozing in an easy chair.  A warming fire, burned down to glowing embers, bathes the room in a cozy orange glow.",
+      "The var comes to an end at a tiny greystone cottage.  An ancient elven woman, wizened and wrinkled by untold years, sits at a small table in her grassy yard.  The table is covered with piece of thin black silk embroidered with indecipherable symbols in gleaming gold thread.  A large crystal ball sits atop the silk, refracting the sunlight into a rainbow of colors.  The old woman hums a quiet tune as she gazes deep within the orb."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "694": "northeast"
+    },
+    "timeto": {
+      "694": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      600,
+      202,
+      622,
+      225
+    ],
+    "uid": [
+      13101036
+    ]
+  }
+}

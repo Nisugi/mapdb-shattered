@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 20646,
+    "title": [
+      "[Bloodriven Bowery, Back]"
+    ],
+    "description": [
+      "The back room is cluttered with various shipping crates partially concealed with stained canvas tarps.  A small area has been cleared out to display a set of rickety shelves and a warped pine rack."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20641": "south"
+    },
+    "timeto": {
+      "20641": 0.2
+    },
+    "uid": [
+      8212503
+    ]
+  }
+}

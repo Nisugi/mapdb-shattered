@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19196,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "A broad, flat piece of ground has been wrestled here from the surrounding vegetative incursion.  Well-tended and planted with a border of colorful flowers, there is room here for many to gather on red and white benches.  Vendors have taken advantage of the open space with the placement of small booths and kiosks, and the aromas of baked goods perfume the humid air."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19192": "southeast",
+      "19197": "go silver pavilion",
+      "19198": "go amethyst pavilion",
+      "19199": "northwest"
+    },
+    "timeto": {
+      "19192": 0.2,
+      "19197": 0.2,
+      "19198": 0.2,
+      "19199": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      511,
+      549,
+      547,
+      587
+    ]
+  }
+}

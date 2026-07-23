@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 23305,
+    "title": [
+      "[Mistydeep, Sorcerer's Isle]"
+    ],
+    "description": [
+      "A mysterious monolithic tower of granite rises above the foliage of this large island at its axis.  The structure's apex, bulbous in shape, tapers to a point like an up-ended onion, while angular turrets are strategically placed at uneven elevations on each of its six sheer outer walls.  Tall trees obscure the base of the tower and any sign of entry.  Radiating outward, forest soon gives way to smaller brush and vines, while bulrushes sway in the current at the water's edge."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23303": "swim northwest",
+      "23304": "swim northeast",
+      "23306": "swim east",
+      "23308": "swim southeast",
+      "23319": "swim down"
+    },
+    "timeto": {
+      "23303": 0.2,
+      "23304": 0.2,
+      "23306": 0.2,
+      "23308": 0.2,
+      "23319": 0.5
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1203,
+      852,
+      1221,
+      870
+    ],
+    "uid": [
+      14117018
+    ]
+  }
+}

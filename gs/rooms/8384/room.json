@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8384,
+    "title": [
+      "[Thanatoph Bowels, Tunnel]"
+    ],
+    "description": [
+      "The sound of muffled shuffling fills the area, the noise random and varying in intensity.  The passageway is partially blocked by a large boulder completely covered with a thick brown fungus."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest, northwest"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8383": "northwest",
+      "8385": "southwest",
+      "8388": "southeast"
+    },
+    "timeto": {
+      "8383": 0.2,
+      "8385": 0.2,
+      "8388": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1156,
+      413,
+      1166,
+      423
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293011
+    ]
+  }
+}

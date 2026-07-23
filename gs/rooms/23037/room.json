@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23037,
+    "title": [
+      "[Clove and Dandelion]"
+    ],
+    "description": [
+      "Bundles of fragrant phlox, winter savory, and tufted goosegrass hang from the exposed rafters of the cottage, the scent of dried flora mingling with the haze from a cobblestone chimney.  Baskets, gardening and hunting tools, and various trinkets hang from the rough pine walls, creating a cluttered yet cozy feel to the space.  Low chairs surround the fireplace and rest upon a faded rug of ebon and tangerine hues."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22759": "out",
+      "23038": "north"
+    },
+    "timeto": {
+      "22759": 0.2,
+      "23038": 0.2
+    },
+    "tags": [
+      "herbalist",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084051
+    ]
+  }
+}

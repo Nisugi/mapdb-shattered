@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 7329,
+    "title": [
+      "[Shadow Valley]"
+    ],
+    "description": [
+      "Steep rocky walls rise high above, squelching any thoughts of climbing out.  A cold biting wind blows across your face, stinging your eyes and lips."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, west, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7326": "northwest",
+      "7327": "north",
+      "7328": "northeast",
+      "7330": "west",
+      "7332": "climb trail"
+    },
+    "timeto": {
+      "7326": 0.2,
+      "7327": 0.2,
+      "7328": 0.2,
+      "7330": 0.2,
+      "7332": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1374,
+      632,
+      1384,
+      642
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "creature:shadow mare",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      389034
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 8423,
+    "title": [
+      "[Thanatoph Bowels, Cavern]"
+    ],
+    "description": [
+      "A path leads upward but abruptly ends at a massive barrier of rocks and dirt.  The passage may have led to an exit, but it would take an army of workers to clear the rubble piled here.  Thudding can be heard from the other side of the heap, but there is no way to tell what might be causing it."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8422": "north",
+      "8424": "southeast",
+      "8429": "east"
+    },
+    "timeto": {
+      "8422": 0.2,
+      "8424": 0.2,
+      "8429": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1187,
+      700,
+      1197,
+      710
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293041
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 13760,
+    "title": [
+      "[Avern's Weaponry]"
+    ],
+    "description": [
+      "Enclosed by plain wooden walls, the shop features a worn rug in the center of its wooden floor.  A tattered merchant permit hangs under the wooden ceiling.  Right near the front is a plain wooden table and a slender driftwood counter."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "13749": "east"
+    },
+    "timeto": {
+      "13749": 0.2
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21670,
+    "title": [
+      "[Black Weald, Spur Road]"
+    ],
+    "description": [
+      "A well-trodden pathway leads deeper into the forest to the northeast.  One set of paw prints, as large as a giantkin's hand, are layered atop the tiny hoof prints of a juvenile ungulate.  Thick foliage and brambled patches make the southeast spur appear as a less inviting option."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "Black Weald",
+    "wayto": {
+      "21626": "southwest",
+      "21675": "southeast",
+      "21676": "northeast"
+    },
+    "timeto": {
+      "21626": 0.2,
+      "21675": 0.2,
+      "21676": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      561,
+      186,
+      576,
+      198
+    ],
+    "uid": [
+      7130009
+    ]
+  }
+}

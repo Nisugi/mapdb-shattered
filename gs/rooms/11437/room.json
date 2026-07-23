@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 11437,
+    "title": [
+      "[Tempest River, Bay Mouth]"
+    ],
+    "description": [
+      "The cliffs of the mainland rise steeply from the green swells of the bay.  From this angle it's impossible to see what's on top of the cliffs.  Clumps of scrub brush cling tenaciously to the sides of the cliff.  The wide mouth of the north fork of the Tempest River lies to the southeast.  To the west is Maelstrom Bay, and beyond it lies the great western sea.  The water, though deep, is clear enough that the gold-colored sand that forms the floor of the bay is visible."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, west, northwest"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11436": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?",
+      "11438": ";e if checkspell(112) then move 'northwest' else move 'swim northwest' end; waitrt?",
+      "11448": ";e if checkspell(112) then move 'west' else move 'swim west' end; waitrt?",
+      "11449": ";e if checkspell(112) then move 'south' else move 'swim south' end; waitrt?"
+    },
+    "timeto": {
+      "11436": 2.0,
+      "11438": 2.0,
+      "11448": 2.0,
+      "11449": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      756,
+      1314,
+      766,
+      1324
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304014
+    ]
+  }
+}

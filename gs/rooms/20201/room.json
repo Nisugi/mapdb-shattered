@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20201,
+    "title": [
+      "[Alhan'naht River, Jungle Pass]"
+    ],
+    "description": [
+      "Careening into the eastern banks, the river rises high against the smooth granite wall that causes it to bend to the south.  Mangroves and banyan trees clog the western rise, their verdant leaves creating deep shadows throughout the passage."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20200": "push nw",
+      "20202": "push s"
+    },
+    "timeto": {
+      "20200": 5,
+      "20202": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1659,
+      2319,
+      1680,
+      2341
+    ]
+  }
+}

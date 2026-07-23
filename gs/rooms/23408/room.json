@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 23408,
+    "title": [
+      "[Sorcerer Guild, The Green]"
+    ],
+    "description": [
+      "Thick undergrowth limits travel in most directions.  The deciduous canopy closes thickly overhead, blocking much of the moonlight from reaching this tight clearing.  Blinking yellow eyes appear here and there in the foliage, remain for a moment, and disappear.  A narrow path winds off to the west, while to the east the trees have tightened to form a shadowy green tunnel.  A hill rises to the north, and a switchback ascends the steep slope."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10886": "go gate",
+      "23409": "climb switchback",
+      "23410": "go path",
+      "23414": "go tunnel",
+      "23419": "go vortex"
+    },
+    "timeto": {
+      "10886": 0.2,
+      "23409": 0.2,
+      "23410": 0.2,
+      "23414": 0.2,
+      "23419": 0.2
+    },
+    "image": "rr-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      362,
+      461,
+      400,
+      499
+    ],
+    "tags": [
+      "meta:mapcategory:Guilds",
+      "meta:mapcategory:River's Rest",
+      "meta:mapname:River's Rest - Sorcerer Guild",
+      "meta:mapshortname:Sorcerer Guild (River's Rest)",
+      "some basal moss",
+      "sorcerer alchemy administrator",
+      "sorcerer guild administrator"
+    ],
+    "uid": [
+      663002
+    ]
+  }
+}

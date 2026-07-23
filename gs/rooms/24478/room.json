@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24478,
+    "title": [
+      "[Titan's Crown, Tempest Shore]"
+    ],
+    "description": [
+      "A force of nature, the storm is a raw expression of the power and fury of the elements.  Lightning paints the sky with a blue-violet web that is reflected back on the surface of a large puddle."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24475": "southwest",
+      "24479": "north"
+    },
+    "timeto": {
+      "24475": 0.2,
+      "24479": 0.2
+    },
+    "uid": [
+      13150411
+    ]
+  }
+}

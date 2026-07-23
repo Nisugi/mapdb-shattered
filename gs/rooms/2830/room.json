@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 2830,
+    "title": [
+      "[Northern Slopes, Alpine Track]"
+    ],
+    "description": [
+      "Ancient, pocked granite domes create a steep slope that extends up to a stand of pines on a ridge above.  Here and there, smaller trees cling to folds in the boulders, stunted into contorted forms by starting life in the rocks instead of in nourishing peat."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Pinefar forests",
+    "wayto": {
+      "2829": "west",
+      "2831": ";e empty_hands; move 'climb slope'"
+    },
+    "timeto": {
+      "2829": 0.2,
+      "2831": 0.6
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      565,
+      1385,
+      575,
+      1395
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "golden aster",
+      "handful of snowberries",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some angelica root",
+      "some arctic moss",
+      "some wingstem root",
+      "sprig of edelweiss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4563006
+    ]
+  }
+}

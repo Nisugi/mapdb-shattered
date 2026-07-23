@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24299,
+    "title": [
+      "[Seething Crescent, Egg Chamber]"
+    ],
+    "description": [
+      "Fat, long larvae writhe in pallid tangles along the floor of the vast chamber, the walls of which rise in concentric tiers toward a high ceiling dripping with stalactites.  The rings are crowded with countless eggs, each roughly the size of a human child, uniformly translucent and the color of curdled milk.  Pools of viscous reddish goop bubble at the center of the chamber, attracting the larval kiramon and filling the space with a saccharine odor faintly tinged with a hint of hot copper."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24293": "northwest",
+      "24300": "northeast"
+    },
+    "timeto": {
+      "24293": 0.2,
+      "24300": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      834,
+      922,
+      868,
+      956
+    ],
+    "uid": [
+      13041207
+    ]
+  }
+}

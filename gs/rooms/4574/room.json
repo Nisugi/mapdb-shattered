@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 4574,
+    "title": [
+      "[Griffin's Keen, Valley View]"
+    ],
+    "description": [
+      "A jagged horizontal crack parts the rock along the base of the trail making an uncomfortable space between you and the mountain.  Although the trail here seems solid and is not as steep as in the higher reaches, the effect is dizzying."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4573": "down",
+      "4575": "up",
+      "9882": ";e empty_hands\nmove 'climb crack'\nfill_hands"
+    },
+    "timeto": {
+      "4573": 0.2,
+      "4575": 0.2,
+      "9882": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      583,
+      291,
+      593,
+      301
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302139
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 9,
+    "title": [
+      "[Bank of Ta'Illistim, Lobby]"
+    ],
+    "description": [
+      "The stained glaes rosette windows, capturing just enough moonlight from the night sky, cast a rainbow of shimmering color across the bank's pure white marble floors.  A richly hued Loenthran carpet, vibrant in shades of wine, sapphire and emerald, rests in front of the bank's entrance.",
+      "The stained glaes rosette windows cast a rainbow of shimmering color across the bank's pure white marble floors.  A richly hued Loenthran carpet, vibrant in shades of wine, sapphire and emerald, rests in front of the bank's entrance."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "8": "out",
+      "10": "south"
+    },
+    "timeto": {
+      "8": 0.2,
+      "10": 0.2
+    },
+    "uid": [
+      13103001
+    ]
+  }
+}

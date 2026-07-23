@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 3997,
+    "title": [
+      "[Griffin's Keen, Turnaround]"
+    ],
+    "description": [
+      "The path takes a perpendicular turn here as the slow rising switchbacks below give way to an almost vertical ascent above.  To the north, the DragonSpine Mountains march off into the purple distance, their snow-covered sides glistening in the moonlight."
+    ],
+    "paths": [
+      "Obvious paths: southwest, up"
+    ],
+    "wayto": {
+      "3996": "southwest",
+      "3998": "up"
+    },
+    "timeto": {
+      "3996": 0.2,
+      "3998": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      825,
+      204,
+      835,
+      214
+    ]
+  }
+}

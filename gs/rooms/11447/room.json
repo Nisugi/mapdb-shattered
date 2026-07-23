@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 11447,
+    "title": [
+      "[Maelstrom Bay, Surface]"
+    ],
+    "description": [
+      "The slow-moving swells of the bay disguise the swift currents that make it impossible to move to the west.  To the east is the tall, steep cliff of the mainland.  The island of River's Rest is visible to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, northwest, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11438": ";e if checkspell(112) then move 'east' else move 'swim east' end; waitrt?",
+      "11439": ";e if checkspell(112) then move 'north' else move 'swim north' end; waitrt?",
+      "11446": ";e if checkspell(112) then move 'northwest' else move 'swim northwest' end; waitrt?",
+      "11448": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?",
+      "11450": ";e if checkspell(112) then move 'northeast' else move 'swim northeast' end; waitrt?",
+      "11456": ";e move 'swim down'; waitrt?"
+    },
+    "timeto": {
+      "11438": 2.0,
+      "11439": 2.0,
+      "11446": 2.0,
+      "11448": 2.0,
+      "11450": 2.0,
+      "11456": 3.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      702,
+      1288,
+      712,
+      1298
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304017
+    ]
+  }
+}

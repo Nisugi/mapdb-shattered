@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20913,
+    "title": [
+      "[Delirium Giftshop, Back Room]"
+    ],
+    "description": [
+      "A wide and colorful banner proclaims, \"~Get Your Souvenirs Here~\" from its prominent spot along the back wall.  To one side is a souvenir-filled bookcase, complete with a line of stuffed blue bunnies perched along the base and positioned to stare up at the showcased goods.  In the middle of the space rests an elongated carved maple toychest, its lid flung open to better display its contents."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20912": "out",
+      "20924": "east"
+    },
+    "timeto": {
+      "20912": 0.2,
+      "20924": 0.2
+    }
+  }
+}

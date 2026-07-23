@@ -1,0 +1,86 @@
+{
+  "room": {
+    "id": 3574,
+    "title": [
+      "[Thanatoph, Stone Valley]"
+    ],
+    "description": [
+      "The dying valley runs headlong into the desolation of Thanatoph.  Straddling the twin peaks, a stone structure cut into the northern face of the mountain looms above you.  Scaling the wall is impossible and the only way around the wall is a narrow winding trail to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3571": "northwest",
+      "3576": "climb trail"
+    },
+    "timeto": {
+      "3571": 0.2,
+      "3576": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      320,
+      887,
+      330,
+      897
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "blackberries",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "creature:mountain lion",
+      "creature:red bear",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "golden apricot",
+      "green pear",
+      "haphip root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "pothinir grass",
+      "red cherries",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some murkweed",
+      "some pothinir grass",
+      "some tree bark",
+      "some woth flower",
+      "sprig of wild lilac",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower"
+    ],
+    "uid": [
+      4291025
+    ]
+  }
+}

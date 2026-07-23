@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22816,
+    "title": [
+      "[Darkbriar Woods, Shadowed Copse]"
+    ],
+    "description": [
+      "Snowladen trees arch high above, casting shadows across the copse.  Several stone structures dot the depths of the woods, and several icy trails lead to additional buildings.  Icicle-fraught briars and brambles cluster together beneath the trees, the occasional frozen wild rose blossom adding a splash of color."
+    ],
+    "paths": [
+      "Obvious paths: west, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22807": "northwest",
+      "22815": "west"
+    },
+    "timeto": {
+      "22807": 0.2,
+      "22815": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1361,
+      245,
+      1383,
+      264
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083088
+    ]
+  }
+}

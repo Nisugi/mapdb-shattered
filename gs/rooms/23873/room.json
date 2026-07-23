@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 23873,
+    "title": [
+      "[Moonsedge, Scarlet Road]"
+    ],
+    "description": [
+      "Beneath flapping scarlet banners, a decrepit jeweler's shop stands at an intersection choked with empty carriages and wagons.  Beds of black velvet near the windows of the shop have been stripped of their valuables and the door hangs open.  Outside, the vehicles are abandoned, whatever wares or baggage they carried either taken or ruined by the elements."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west, northwest"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23868": "west",
+      "23869": "northwest",
+      "23874": "go shop",
+      "23878": "east",
+      "23879": "south"
+    },
+    "timeto": {
+      "23868": 0.2,
+      "23869": 0.2,
+      "23874": 0.2,
+      "23878": 0.2,
+      "23879": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      502,
+      283,
+      519,
+      303
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577019
+    ]
+  }
+}

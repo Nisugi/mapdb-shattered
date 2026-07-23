@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 19185,
+    "title": [
+      "[Black Banyan, Trunk]"
+    ],
+    "description": [
+      "The airy, open chamber is multi-leveled, arising organically out of a wind-carved pocket within the monumental trunk of the tree.  A similar pocket leads out from the room, and several of the heavy boughs are wide enough to act as paths in their own rights.  A single burning lantern hangs from the ceiling, illuminating a staircase leading further up into the canopy and a spiraling ramp leading downwards towards the base of the tree."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19184": "climb ramp",
+      "19186": "go west limb",
+      "19343": "climb staircase",
+      "19344": "go pocket",
+      "19492": "go north limb",
+      "19496": "go east limb",
+      "19500": "go south limb"
+    },
+    "timeto": {
+      "19184": 0.2,
+      "19186": 0.2,
+      "19343": 0.2,
+      "19344": 0.2,
+      "19492": 0.2,
+      "19496": 0.2,
+      "19500": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1170,
+      748,
+      1207,
+      784
+    ]
+  }
+}

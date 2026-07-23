@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21815,
+    "title": [
+      "[Czeroth Labyrinth, Tunnel]"
+    ],
+    "description": [
+      "A crude junction of angled walls curl around a central shaft that climbs into pitch black darkness above.  Crumbling slabs of excavated granite create dangerous obstacles to progress through the area.  No signs of any valuable material can be observed in the numerous crevices carved into the rock."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, up"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21812": "northwest",
+      "21814": "up",
+      "21817": "northeast"
+    },
+    "timeto": {
+      "21812": 0.2,
+      "21814": 0.2,
+      "21817": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      280,
+      242,
+      302,
+      261
+    ],
+    "uid": [
+      13007205
+    ]
+  }
+}

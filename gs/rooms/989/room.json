@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 989,
+    "title": [
+      "[Eastern DragonSpine, Slope]"
+    ],
+    "description": [
+      "The wind gusts, mounding clouds up against the mountainside, obscuring vision and making movement difficult.  Then, in the next gust, the clouds are driven away and the moon shines down brightly on the path, creating blinding reflections off the ice and, in its own way, making the path once again difficult to traverse.  It is hard to decide which is preferable, clouds or moonlight.  The wind makes its own decisions, however.",
+      "The wind gusts, mounding clouds up against the mountainside, obscuring vision and making movement difficult.  Then, in the next gust, the clouds are driven away and the sun shines down brightly on the path, creating blinding reflections off the ice and, in its own way, making the path once again difficult to traverse.  It is hard to decide which is preferable, clouds or sunlight.  The wind makes its own decisions, however."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Zhindel's Post",
+    "wayto": {
+      "988": ";e fput 'incant 506' if not checkspell(506) and (Spells.wizard >= 6) and checkmana(6); move 'climb mountainside'; waitrt?; fill_hands",
+      "990": ";e fput 'incant 506' if not checkspell(506) and (Spells.wizard >= 6) and checkmana(6); move 'climb path'; waitrt?"
+    },
+    "timeto": {
+      "988": 10.0,
+      "990": 10.0
+    }
+  }
+}

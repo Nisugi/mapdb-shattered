@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20389,
+    "title": [
+      "[Caligos Isle, Eastern Slope]"
+    ],
+    "description": [
+      "Black-headed frigatebirds circle overhead, gliding by on outstreched wings of enormous size.  Where the updraft from the eastern sea meets the fierce winds coming off the plateau, the turbulent gusts lend an extra touch of treachery to the steep and slippery slope of loose, wet rock.",
+      "Eerie, high-pitched shrieks are carried in on chilled sea breezes from the blackened waters below, their clarity distorted as the vorteces of swirling winds collide with upcurrents of sulfurous steam.  Though the origin of the plaintive cries is impossible to determine, they at least to identify the direction of the steep dropoff toward the rocks below, hidden in the fog enshrouded darkness."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20387": "south",
+      "20390": "go hut",
+      "20391": "go shack",
+      "20392": "go tent",
+      "20395": "north"
+    },
+    "timeto": {
+      "20387": 0.2,
+      "20390": 0.2,
+      "20391": 0.2,
+      "20392": 0.2,
+      "20395": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      424,
+      351,
+      436,
+      366
+    ]
+  }
+}

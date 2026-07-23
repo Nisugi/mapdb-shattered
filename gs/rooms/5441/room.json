@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 5441,
+    "title": [
+      "[Garrison, Sergeant's Quarters]"
+    ],
+    "description": [
+      "A smashed weapon case and insect-ridden mattress are the focal points in the sergeant's sleeping quarters.  A looted display case probably once held the sergeant's medals and battle trophies."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Citadel",
+    "climate": "none",
+    "terrain": "none",
+    "wayto": {
+      "11198": "south"
+    },
+    "timeto": {
+      "11198": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      516,
+      28,
+      525,
+      37
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      2100054
+    ]
+  }
+}

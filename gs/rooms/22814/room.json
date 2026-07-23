@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22814,
+    "title": [
+      "[Darkbriar Woods, Shadowed Wilds]"
+    ],
+    "description": [
+      "Almost swallowed by the dark, briar-filled woods, many wooden edifices fight for life against the ice-hardened snow drifts blanketing the area.  Strings of jacinthe-hued baubles glow against the dark green cedar boughs to light up the path cutting through the woods.  Off to one side of the path, a giant ice sculpture sits, carved into the likeness of a jack-o'-lantern on a manticore's body.",
+      "Almost swallowed by the dark, briar-filled woods, many wooden edifices fight for life against the ice-hardened snow drifts blanketing the area.  Strings of jacinthe-hued baubles glow against the dark green cedar boughs to light up the path cutting through the woods.  Off to one side of the path, a giant ice sculpture sits, carved into the likeness of a jack'o'lantern on a manticore's body."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22813": "west",
+      "22815": "east",
+      "23551": "go iced-over store"
+    },
+    "timeto": {
+      "22813": 0.2,
+      "22815": 0.2,
+      "23551": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1282,
+      243,
+      1304,
+      264
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083086
+    ]
+  }
+}

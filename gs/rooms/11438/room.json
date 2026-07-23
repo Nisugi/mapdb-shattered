@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 11438,
+    "title": [
+      "[Maelstrom Bay, Surface]"
+    ],
+    "description": [
+      "The sea swells break lazily against the stony base of the cliff wall, creating a dull and muted sussuration.  The cliff towers overhead, unwelcoming and unclimbable.  The waters of Maelstrom Bay, made a deep, bluish green by the moonlight, stretch out to the west.",
+      "The sea swells break lazily against the stony base of the cliff wall, creating a dull and muted susurration.  The cliff towers overhead, unwelcoming and unclimbable.  The green waters of Maelstrom Bay, bright in the sunlight, stretch out to the west."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, south, west, northwest, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11437": ";e if checkspell(112) then move 'southeast' else move 'swim southeast' end; waitrt?",
+      "11439": ";e if checkspell(112) then move 'northwest' else move 'swim northwest' end; waitrt?",
+      "11447": ";e if checkspell(112) then move 'west' else move 'swim west' end; waitrt?",
+      "11448": ";e if checkspell(112) then move 'south' else move 'swim south' end; waitrt?",
+      "11450": ";e if checkspell(112) then move 'north' else move 'swim north' end; waitrt?",
+      "11457": ";e move 'swim down'; waitrt?"
+    },
+    "timeto": {
+      "11437": 2.0,
+      "11439": 2.0,
+      "11447": 2.0,
+      "11448": 2.0,
+      "11450": 2.0,
+      "11457": 3.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      729,
+      1287,
+      739,
+      1297
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      304016
+    ]
+  }
+}

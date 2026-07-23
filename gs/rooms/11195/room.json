@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11195,
+    "title": [
+      "[Garrison, Hallway]"
+    ],
+    "description": [
+      "Tapestries, long ago destroyed, lie in shredded and mildewed piles along the base of the walls.  A number of objects seem to have been brought to this hallway just so that they could be slashed and destroyed."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "3875": "north",
+      "3876": "south",
+      "3877": "west",
+      "11192": "east"
+    },
+    "timeto": {
+      "3875": 0.2,
+      "3876": 0.2,
+      "3877": 0.2,
+      "11192": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      544,
+      246,
+      554,
+      256
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "no forageables"
+    ],
+    "uid": [
+      2100031
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23613,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "Decaying garlands of ichor-covered flora drape from each of the four houses sitting at the foot of the hill, the strands dangling at intermittent lengths before drooping into the puddles of brackish water filling the holes dipping in the dry grass.  Flashes of fur dart between the homes, skittering off into the shadowed recesses through the open doors."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west, northwest"
+    ],
+    "wayto": {
+      "23610": "northwest",
+      "23611": "southwest",
+      "23612": "west",
+      "23614": "east"
+    },
+    "timeto": {
+      "23610": 0.2,
+      "23611": 0.2,
+      "23612": 0.2,
+      "23614": 0.2
+    },
+    "uid": [
+      8086042
+    ]
+  }
+}

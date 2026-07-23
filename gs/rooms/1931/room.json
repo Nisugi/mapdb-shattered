@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 1931,
+    "title": [
+      "[Krodera Street]"
+    ],
+    "description": [
+      "There is an enormous hole in the middle of this cobblestone street, wide enough to swallow a small hill and deep enough that you can't see the bottom.  The dwarves who wander by ignore it, walking around the edges on their way.  A small wooden booth sits near the edge of the crater."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1929": "east",
+      "1932": "west",
+      "16728": "go hovel"
+    },
+    "timeto": {
+      "1929": 0.2,
+      "1932": 0.2,
+      "16728": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      1124,
+      519,
+      1154,
+      549
+    ],
+    "uid": [
+      3001026
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 1095,
+    "title": [
+      "[Dead Plateau, River Chasm]"
+    ],
+    "description": [
+      "The roar of the rushing water within the parallel crevice combines with the howling wind to render conversation a difficult task, even if one is only talking to oneself.  The crevice turns sharply, defining the trail to be westward and southward.  Small crevices converge with the much larger one, either causing a moment's inconvenience in the form of a small jump or a large detour to find a safer crossing."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1096": "south",
+      "1269": "west"
+    },
+    "timeto": {
+      "1096": 0.2,
+      "1269": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1213,
+      963,
+      1223,
+      973
+    ],
+    "tags": [
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "creature:ridge orc",
+      "creature:urgh",
+      "ironfern root",
+      "some pothinir grass",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001015
+    ]
+  }
+}

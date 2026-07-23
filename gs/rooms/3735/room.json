@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 3735,
+    "title": [
+      "[Silvergate, Private Lounge]"
+    ],
+    "description": [
+      "The grey stone of the manor walls is softened by a silvery wool carpet and large tapestries depicting the histories of the peoples of this land.  Comfortable chairs and a sofa, flanked by end tables, are arranged to provide a quiet spot to sit and compare notes at the end of a long day's hunt.  In the far corner of the lounge you see a silver veined marble bar, its mahogany base gleaming in the light which filters through windows overlooking the wilderness beyond this haven."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "3734": "go arch",
+      "3736": "go door"
+    },
+    "timeto": {
+      "3734": 0.2,
+      "3736": 0.2
+    }
+  }
+}

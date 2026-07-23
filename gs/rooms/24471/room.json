@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24471,
+    "title": [
+      "[Thunder Plateau]"
+    ],
+    "description": [
+      "Slippery and unstable, piles of stones lie atop one another like bodies in a mass grave and hamper travel in all directions.  Dark grey clouds hang low, and intermittent bursts of light in the sky provide the only reliable area nighttime lighting.  Disfigured shadows cast from a looming western peak dance across the rocks, further impairing navigation."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24470": "south",
+      "24472": "north"
+    },
+    "timeto": {
+      "24470": 0.2,
+      "24472": 0.2
+    },
+    "uid": [
+      13150315
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4426,
+    "title": [
+      "[Ruby Level, Barracks]"
+    ],
+    "description": [
+      "Several dwarves sit at a table playing cards.  Mostly they seem to be using silvers, but gold nuggets, a few gems, and bit of jewelry also seem to be used for wagering.  A massive pitcher of ale is within reach of all of the gamblers."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "wayto": {
+      "4417": "south"
+    },
+    "timeto": {
+      "4417": 0.2
+    }
+  }
+}

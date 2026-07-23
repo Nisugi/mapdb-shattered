@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2451,
+    "title": [
+      "[Icemule Trace, East Road]"
+    ],
+    "description": [
+      "Crowds of adventurers flock along this main road, traveling back and forth between the East Gate and the Icemule town center.  Young children run around, tugging at travellers' coattails as they hawk cheap gems.  A rather squat wooden building sits comfortably on the north side of the road."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2427": "west",
+      "2452": "east",
+      "3372": "go building"
+    },
+    "timeto": {
+      "2427": 0.2,
+      "2452": 0.2,
+      "3372": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      848,
+      785,
+      884,
+      821
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042303
+    ]
+  }
+}

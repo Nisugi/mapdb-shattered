@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22722,
+    "title": [
+      "[Ceiluir Glade, Quiet Path]"
+    ],
+    "description": [
+      "Strong white light spills onto the cobblestone pathway as it follows the gentle curve of the landscape and ambles through an intricate wrought iron gate, its source a lantern dangling from a slender post.  The illuminating glow gives life to the dark azalea and wild lilac bushes that blanket the area, as well as tiny violets the hue of periwinkle feystones that mingle with thin blades of beach grass.  Rising from the north, the seaward breeze is soothing and carries with it the soft sound of waves touching to shore."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "12305": "go gate"
+    },
+    "timeto": {
+      "12305": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      1935,
+      625,
+      1961,
+      651
+    ],
+    "tags": [
+      "ayana'al leaf",
+      "luckbloom blossom",
+      "nightbloom blossom",
+      "onion skin",
+      "rose-marrow root",
+      "wavepetal blossom",
+      "yew twig"
+    ],
+    "uid": [
+      3206024
+    ]
+  }
+}

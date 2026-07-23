@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20058,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Partially covered, the trunk of a thick rosewood tree peeks out from the choking embrace of young banyan roots. Sturdy liana vines twine about several other trees, reaching for the rich canopy above.  Scrubby bushes rise up at irregular intervals, locking the hot, decaying air down below the dense cover.  Clusters of fungus dot the forest floor."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20057": "north",
+      "20059": "south"
+    },
+    "timeto": {
+      "20057": 0.2,
+      "20059": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1381,
+      660,
+      1401,
+      680
+    ]
+  }
+}

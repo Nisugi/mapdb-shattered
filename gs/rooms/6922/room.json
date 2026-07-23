@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6922,
+    "title": [
+      "[Smuggling Tunnels, Passage]"
+    ],
+    "description": [
+      "Most of the ceiling has fallen in to the south, closing the tunnel almost completely.  Signs of recent excavation and repair are evident, but the work seems to be progressing slowly.  An orc claw hanging out of the wall may explain the delay."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, west"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6919": "northeast",
+      "6921": "north",
+      "6923": "west"
+    },
+    "timeto": {
+      "6919": 0.2,
+      "6921": 0.2,
+      "6923": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      934,
+      1464,
+      944,
+      1474
+    ],
+    "tags": [
+      "cave moss",
+      "creature:dark orc",
+      "creature:giant marmot",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37020
+    ]
+  }
+}

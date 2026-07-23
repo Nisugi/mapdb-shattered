@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20198,
+    "title": [
+      "[Alhan'aht River, The Divide]"
+    ],
+    "description": [
+      "Roughly churning, the river carves a path through the smooth granite bedrock that is the foundation of the surrounding hills.  Dips and gullies cause the water to drop from various heights as it moves in a northern direction away from the large mountain that looms in the southwest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20197": "push ne",
+      "20199": "push s"
+    },
+    "timeto": {
+      "20197": 5,
+      "20199": 5
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1498,
+      2081,
+      1518,
+      2100
+    ]
+  }
+}

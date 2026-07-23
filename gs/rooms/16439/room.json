@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16439,
+    "title": [
+      "[Rogue Guild, Hallway]"
+    ],
+    "description": [
+      "A slight draft from the west stirs the tapestries that cover parts of the stone wall.  Faint torchlight from the west provides enough illumination to make out the geometric patterns on the well-worn carpeting that muffles any footsteps."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16433": "east",
+      "16442": "west"
+    },
+    "timeto": {
+      "16433": 0.2,
+      "16442": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      577,
+      863,
+      613,
+      901
+    ],
+    "uid": [
+      261036
+    ]
+  }
+}

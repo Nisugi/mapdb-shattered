@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19429,
+    "title": [
+      "[Rods Springs N' Blades - Point]"
+    ],
+    "description": [
+      "Only a series of display cases and a work table covered in designs occupy this room."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19272": "southwest",
+      "19430": "northwest"
+    },
+    "timeto": {
+      "19272": 0.2,
+      "19430": 0.2
+    }
+  }
+}

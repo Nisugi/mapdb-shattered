@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19201,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Bent and trampled grasses mix with fallen pine needles carpeting the conspicuous path.  A large black gum towers nearby, its foliage aflame with yellow and scarlet highlights.  The lower limbs have deteriorated, leaving vacant dens for squirrels, racoons, or other arboreal dwellers."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19191": "north",
+      "19199": "southeast",
+      "19202": "go path"
+    },
+    "timeto": {
+      "19191": 0.2,
+      "19199": 0.2,
+      "19202": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      415,
+      455,
+      451,
+      490
+    ]
+  }
+}

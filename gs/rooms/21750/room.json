@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 21750,
+    "title": [
+      "[Adventurer's Guild, Taskmaster]"
+    ],
+    "description": [
+      "This room is excessively fragrant, due largely to the number of burning braziers interspersed about the space.  Each one appears to be emitting a slightly different hue of wispy smoke, and a purplish haze has accumulated along the ceiling, nearly obscuring the timber overhead.  A small desk sits against one wall, piled high with papers and scrolls of various sizes and shapes."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21518": "south"
+    },
+    "timeto": {
+      "21518": 0.2
+    },
+    "tags": [
+      "advguild"
+    ],
+    "uid": [
+      7118462
+    ]
+  }
+}

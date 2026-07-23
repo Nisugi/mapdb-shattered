@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7008,
+    "title": [
+      "[Castle Darkstone, Outer Ward]"
+    ],
+    "description": [
+      "A large section of the inner curtain wall has collapsed here, virtually filling the outer ward with huge blocks and bits and pieces of stone.  Although the ward once continued to the south from here, it is quite impossible to travel that way today."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7007": "north"
+    },
+    "timeto": {
+      "7007": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      622,
+      402,
+      632,
+      412
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:lesser stone gargoyle",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45114
+    ]
+  }
+}

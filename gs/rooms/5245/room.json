@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 5245,
+    "title": [
+      "[Vornavian Coast, Beached Hulk]"
+    ],
+    "description": [
+      "A plank crosses the mast here, providing lookouts and dockhands a place to rest while working.  Rusted metal rings provide tie-offs for ropes that once hoisted sails up this mast.  The ladder continues up and down from this point."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5243": "down",
+      "5246": "up"
+    },
+    "timeto": {
+      "5243": 0.2,
+      "5246": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      91,
+      544,
+      101,
+      554
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4202155
+    ]
+  }
+}

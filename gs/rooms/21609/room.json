@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 21609,
+    "title": [
+      "[Kraken's Fall, Penitent Pass]"
+    ],
+    "description": [
+      "Carved directly into the cliff facing, long tunnels lead away from the railing-encircled, rough stony ledge.  Black-eyed yellow daisies peek out from a wall of bracken that prolifically grows around oak posts at the cliff's edge.  A set of stairs, narrow and cut directly into the bedrock, ascends to a logging colony surrounded by palisades."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Widowmaker's Road",
+    "wayto": {
+      "21608": "go stairs"
+    },
+    "timeto": {
+      "21608": 0.2
+    },
+    "uid": [
+      7119451
+    ]
+  }
+}

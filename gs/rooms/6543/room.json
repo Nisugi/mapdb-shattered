@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 6543,
+    "title": [
+      "[Shores of Lough Ne'halin]"
+    ],
+    "description": [
+      "Fog drifts in and out across the water, floating above the waves between here and the castle to the east.  The stone battlements rise forbodingly in dark stone, mute testament to the need for protection of the builders."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6542": "southeast",
+      "6544": "west"
+    },
+    "timeto": {
+      "6542": 0.2,
+      "6544": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1013,
+      966,
+      1023,
+      976
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "ephlox moss",
+      "fiddlehead fern",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pearly green vine",
+      "small wild rose",
+      "soft white mushroom",
+      "some aloeas stem",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4286022
+    ]
+  }
+}

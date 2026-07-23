@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 925,
+    "title": [
+      "[Whistler's Pass, Tunnel]"
+    ],
+    "description": [
+      "The tunnel twists, following a course determined centuries ago by the flow of water.  Although sound within the passage seems muffled, the muted thunder of an underground river, its source hidden within the mountain itself, rolls across the stone, sending a discernible shudder through the tunnel system."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "924": "northeast",
+      "926": "southeast"
+    },
+    "timeto": {
+      "924": 0.2,
+      "926": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      327,
+      593,
+      337,
+      603
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "white hook mushroom",
+      "wingstem root"
+    ],
+    "uid": [
+      13015048
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21184,
+    "title": [
+      "[Reim Settlement, Stable]"
+    ],
+    "description": [
+      "Either side of the stable is lined with small and large animal pens, all filled with fresh hay and outfitted with a feed trough.  Metal buckets hang beside the troughs, offering fresh grain and crystal clear water.  A glass-paned lantern is suspended from a thick beam overhead."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21185": "west"
+    },
+    "timeto": {
+      "21185": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      174,
+      506,
+      189,
+      518
+    ]
+  }
+}

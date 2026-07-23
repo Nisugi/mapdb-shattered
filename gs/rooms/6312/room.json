@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 6312,
+    "title": [
+      "[Dirt Mines, Mud Pits]"
+    ],
+    "description": [
+      "Great bubbles burst up from the mud on all sides, filling the chamber with a putrid smell of sulphur.  The overpowering odor probably reminds the kobolds of the rotten eggs their mothers used to serve for breakfast.  It just reminds you of kobolds."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6311": "north",
+      "6313": "southeast"
+    },
+    "timeto": {
+      "6311": 0.2,
+      "6313": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      38,
+      84,
+      48,
+      94
+    ],
+    "tags": [
+      "creature:giant rat",
+      "creature:kobold",
+      "creature:rabid squirrel",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot"
+    ],
+    "uid": [
+      372038
+    ]
+  }
+}

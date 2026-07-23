@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19786,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "A single winding stairway with rose-carved alabaster banisters rises to the peak of the hall's highest tower.  A velvety blue sapphire runner spills like a waterfall down the steps, pooling to a crescent-shaped landing."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19785": "northwest",
+      "19787": "go stairway",
+      "19788": "northeast"
+    },
+    "timeto": {
+      "19785": 0.2,
+      "19787": 0.2,
+      "19788": 0.2
+    }
+  }
+}

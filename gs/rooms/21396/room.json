@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 21396,
+    "title": [
+      "[Abbey Evergreen Garden]"
+    ],
+    "description": [
+      "At the base of some broad stone steps, cultivated cousins of wild local trees form a small arbor.  The bite of pine resin is cool and clean on the frigid air, rising off of Olbin pine and Ossian spruce.  One side of the garden is bordered by the facade of abbey, while the other is framed by the edge of the cliff upon which the compound is built."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21395": "go steps",
+      "21401": "north"
+    },
+    "timeto": {
+      "21395": 0.2,
+      "21401": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      605,
+      640,
+      656,
+      698
+    ],
+    "tags": [
+      "angelica root",
+      "bright red cranberry",
+      "frostflower",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-10",
+      "moonflower",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "winter rose",
+      "yew twig"
+    ],
+    "uid": [
+      4132051
+    ]
+  }
+}

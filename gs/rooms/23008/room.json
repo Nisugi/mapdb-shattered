@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23008,
+    "title": [
+      "[Gavelsdown Hall, Library]"
+    ],
+    "description": [
+      "With the exception of the southern wall, the library is encircled by floor-to-ceiling bookcases laden with tomes, volumes, and manuals.  Chandeliers, evenly spaced throughout the ceiling, provide ample illuminations for those reclining on any of the many cushioned armchairs scattered about the space.  A lectern rests opposite the entry and is surrounded by storage chests and broad oak tables."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23007": "out"
+    },
+    "timeto": {
+      "23007": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084016
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 17132,
+    "title": [
+      "[Rhyaesdid Hall, Second Floor]"
+    ],
+    "description": [
+      "On opposite ends of the corridor, covering the windows are wooden shutters carved in lacy patterns that allow a trickle of sunlight into the room.  A gilded mirror hangs above an ebonwood table laden with food and drinks.  Plush flowered carpeting runs the length of the hallway, and colorful, semi-circular doormats occupy the space at the foot of several locked doors.",
+      "On opposite ends of the corridor, covering the windows are wooden shutters carved in lacy patterns that allow a trickle of sunlight into the room.  A gilded mirror hangs above an ebonwood table laden with food and drinks.  Plush flowered carpeting runs the length of the hallway, and a colorful, semi-circular doormat occupies the space at the foot of an ebonwood door."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Cysaegir",
+    "wayto": {
+      "4670": "climb stairway",
+      "20963": "go door"
+    },
+    "timeto": {
+      "4670": 0.2,
+      "20963": 0.2
+    },
+    "uid": [
+      14053002
+    ]
+  }
+}

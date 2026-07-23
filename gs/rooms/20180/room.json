@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20180,
+    "title": [
+      "[Shimmering Mists, Crossroads]"
+    ],
+    "description": [
+      "Tendrils of silvery mist hover above the small stream that winds through this part of the jungle.  Like the tentacles of an octopus, the mist crawls along the ground, wrapping itself around the vine-covered trunks of the nearby trees.  Gigantic ferns uncoil their fronds, rivaling the size of the trees above them.  A large tree branch lies across the water, allowing dry passage to the northwest, while a natural rock bridge leads to the northeast."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20179": "go branch",
+      "20181": "go bridge",
+      "20186": "southwest",
+      "20187": "southeast"
+    },
+    "timeto": {
+      "20179": 0.2,
+      "20181": 0.2,
+      "20186": 0.2,
+      "20187": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1920,
+      1819,
+      1940,
+      1840
+    ]
+  }
+}

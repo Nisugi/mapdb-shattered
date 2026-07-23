@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 17624,
+    "title": [
+      "[Silken Mist, Deck]"
+    ],
+    "description": [
+      "Numerous snowy white gulls flock just over the schooner in search of a treat, all of them squawking quite noisily.  They don't appear to be flying in any type of formation, but from time to time one will dive into the sea in hopes of spearing a meal."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "17609": "north",
+      "17613": "south"
+    },
+    "timeto": {
+      "17609": 0.2,
+      "17613": 0.2
+    }
+  }
+}

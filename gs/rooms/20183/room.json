@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20183,
+    "title": [
+      "[Shimmering Mists, Geyser]"
+    ],
+    "description": [
+      "An immense rocky outcropping rises from the ground, its surface covered in moss and vines.  A large hollow has been carved out from one side of the rock by a bubbling pool of boiling water.  A large gush of water occasionally bursts from the pool, slamming the top of the outcropping, leaving the water to drip down and form a small stream that flows east and southeast.  Steam roils forth from the scalding liquid, leaving the air hot and humid."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20182": "east",
+      "20184": "southeast"
+    },
+    "timeto": {
+      "20182": 0.2,
+      "20184": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1681,
+      1740,
+      1700,
+      1761
+    ]
+  }
+}

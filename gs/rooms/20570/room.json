@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20570,
+    "title": [
+      "[Copper Workshop]"
+    ],
+    "description": [
+      "Carved out of the bedrock, the smoothly finished stone walls in this room form a fitting backdrop for the various contraptions the dwarven crafters have constructed to aid them in their work.  Along the eastern wall stands a low workbench with rows of tool racks against the wall behind it.  Evenly spaced about the room are a grinder, a polisher and a vise, the bases of each set with copper studs."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "1954": "out",
+      "20571": "go door"
+    },
+    "timeto": {
+      "1954": 0.2,
+      "20571": 0.2
+    }
+  }
+}

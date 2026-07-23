@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23356,
+    "title": [
+      "[Slave Pen]"
+    ],
+    "description": [
+      "Low-ceilinged and shallow, this room is lighted only by the modest rays of moonlight permitted by the small porthole.  Iron manacles, flecked with rust and what might be dried blood, are attached to a bolt on the inner bulkhead.",
+      "Low-ceilinged and shallow, this room is lighted only by the modest rays of sunshine permitted by the small porthole.  Iron manacles, flecked with rust and what might be dried blood, are attached to a bolt on the inner bulkhead."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11561": "go door"
+    },
+    "timeto": {
+      "11561": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      420526
+    ]
+  }
+}

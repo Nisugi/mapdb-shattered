@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23337,
+    "title": [
+      "[Mushroom Farm]"
+    ],
+    "description": [
+      "This small alcove is filled by rows of wooden racks, each containing several trays of mushrooms growing rich loamy soil.  A large sign is nailed to the first rack."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23336": "southwest"
+    },
+    "timeto": {
+      "23336": 0.2
+    },
+    "image": "rr-rogue_guild-1305438533.png",
+    "image_coords": [
+      257,
+      467,
+      277,
+      485
+    ],
+    "uid": [
+      263054
+    ]
+  }
+}

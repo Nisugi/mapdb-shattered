@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 7776,
+    "title": [
+      "[Arboreal Platform]"
+    ],
+    "description": [
+      "This sturdy platform seems to have served as a vantage point for someone or something.  From here is commanded a magnificent view of the surrounding countryside as well as a leafy alcove protected from spying eyes and silvery moon."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "wayto": {
+      "7759": ";e empty_hands; move 'climb ladder'; fill_hands"
+    },
+    "timeto": {
+      "7759": 0.6
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      240,
+      1168,
+      250,
+      1178
+    ]
+  }
+}

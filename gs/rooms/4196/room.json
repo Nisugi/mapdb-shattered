@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 4196,
+    "title": [
+      "[Mine Road]"
+    ],
+    "description": [
+      "As you top the ridge of the bank of the Locksmehr River you see the remains of the northern mining road that leads northeastward into the hills near Darkstone Bay.  It is obvious that the road is in little use now."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "3608": "go bank",
+      "4197": "northeast"
+    },
+    "timeto": {
+      "3608": 0.2,
+      "4197": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      291,
+      971,
+      301,
+      981
+    ],
+    "tags": [
+      "acantha leaf",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cinnamon bark",
+      "creature:goblin",
+      "creature:kobold",
+      "creature:lesser orc",
+      "cumin seeds",
+      "meta:forage-sensed:day:2022-09",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Old Mine Road",
+      "meta:mapshortname:Old Mine Road",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pink peppercorn",
+      "pothinir grass",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "some pothinir grass",
+      "some wingstem root",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      20019
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12272,
+    "title": [
+      "[Razor Grass Road]"
+    ],
+    "description": [
+      "The path continues in northerly and southerly directions here, past moss-covered trees on either side growing in the sandy soil.  A small thicket of bushes grows off to one side of the pathway, laden with bright red berries and sharp-looking thorns.  The branches rustle slightly as some animal braves the prickly barrier to make a meal out of the red fruit.",
+      "A swarm of fireflies has made a home here and light this section of the path quite well.  The path continues in northerly and southerly directions, past trees on either side.  A small thicket of bushes grows off to one side of the path, laden with some type of berries and sharp-looking thorns.  The branches rustle slightly as some animal braves the prickly barrier to make a meal out of the red fruit."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "12271": "north",
+      "12273": "south",
+      "16362": "go store",
+      "16364": "go bungalow",
+      "16564": "go enclosure",
+      "16567": "go cottage",
+      "16568": "go shop"
+    },
+    "timeto": {
+      "12271": 0.2,
+      "12273": 0.2,
+      "16362": 0.2,
+      "16364": 0.2,
+      "16564": 0.2,
+      "16567": 0.2,
+      "16568": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1120,
+      570,
+      1130,
+      580
+    ]
+  }
+}

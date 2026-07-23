@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 6284,
+    "title": [
+      "[Kobold Village, Crater]"
+    ],
+    "description": [
+      "What appears to be a huge mound of dirt from outside, actually slopes to a hole in the center, as though a rabid giant rodent had tunneled there, throwing dirt in all directions.  The hole is protected from the shifting earthy dunes by a sheath of rotting boards.  A confused mass of knotted ropes and pulleys dangles down into the darkness."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6267": ";e move 'climb rim'",
+      "6285": ";e move 'climb rope'"
+    },
+    "timeto": {
+      "6267": 0.2,
+      "6285": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      230,
+      288,
+      240,
+      298
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      372002
+    ]
+  }
+}

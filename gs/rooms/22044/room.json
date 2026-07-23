@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22044,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Beneath a low ceiling of hewn stone, the corridor proceeds southward past the empty eyes of crumbling stone statues of men and women in primitive armor.  One statue is missing half of its head.  The sundered portion lies in the shadowed crevice between the effigy's booted feet, its single eye open as if in fascination or horror."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22037": "north",
+      "22045": "west"
+    },
+    "timeto": {
+      "22037": 0.2,
+      "22045": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      443,
+      558,
+      458,
+      573
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503445
+    ]
+  }
+}

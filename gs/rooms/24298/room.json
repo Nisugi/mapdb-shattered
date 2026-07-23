@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24298,
+    "title": [
+      "[Seething Crescent, Rim]"
+    ],
+    "description": [
+      "Gusts of hot gas whistle up from the belly of the vast cavern beneath the overlook, meeting colder drafts near its ceiling in a clash that whips the air currents into blasts that scour the stony rim.  An almost overpowering odor reminiscent of vinegar lingers despite the efforts of the subterranean breeze.  Below, a strange complex of porous, crumbling stone spreads out from the base of a vast, pale crystal, much of which still lies buried beneath the earth."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24296": "southeast"
+    },
+    "timeto": {
+      "24296": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      581,
+      922,
+      616,
+      952
+    ],
+    "uid": [
+      13041201
+    ]
+  }
+}

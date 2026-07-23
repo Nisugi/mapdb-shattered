@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21648,
+    "title": [
+      "[Muddy Village, Commons]"
+    ],
+    "description": [
+      "Low hanging vines, their sharp needles threatening harm to any who approach, drape downward to engulf the tops of some low, spindly shrubs.  Partially consumed by the voracious vines, a simple mud-walled hut cowers amid the encroaching greenery.  A large, fallen bird's nest lays broken on the ground, bits of shattered eggshells and a few tiny feathers stuck between the twigs and grass around them."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Muddy Village",
+    "wayto": {
+      "21636": "south",
+      "21649": "go hut",
+      "21652": "northeast"
+    },
+    "timeto": {
+      "21636": 0.2,
+      "21649": 0.2,
+      "21652": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      791,
+      153,
+      804,
+      164
+    ],
+    "uid": [
+      7128011
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23323,
+    "title": [
+      "[Mistydeep, Eastern Shore]"
+    ],
+    "description": [
+      "A narrow beach of dusky granite gravel provides a small gap between the river to the west and the encroaching forest, a dense thicket of young willows, and thorn-covered vines.  A brace of curlews wades through the edge of the river, digging through the mud of the shallows."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "5830": ";e fput 'search'; move 'go trail'",
+      "23311": ";e fput 'go river'; move 'go river'"
+    },
+    "timeto": {
+      "5830": 0.2,
+      "23311": 30.0
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1441,
+      923,
+      1468,
+      951
+    ],
+    "uid": [
+      14117224
+    ]
+  }
+}

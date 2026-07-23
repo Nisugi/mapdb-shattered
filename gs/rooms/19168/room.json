@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19168,
+    "title": [
+      "[Feywrot Mire, Misty Shore]"
+    ],
+    "description": [
+      "Steady waves lap against the shore, the noise loud and startling in the quiet swamp.  Black gum trees grow up just off-shore, with several fallen trunks surrounding the tempestuous, leaf-strewn water.  Further out, the dark water is completely still."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19154": "west",
+      "19248": "east"
+    },
+    "timeto": {
+      "19154": 0.2,
+      "19248": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      703,
+      745,
+      737,
+      779
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24194,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "Ribbons of calcite in dusky orange and dried blood hues wind away from a rust-colored speleothem on the ceiling.  The rock formation looms down over the passageway like the descending fangs of some vast and hungering beast.  To the east, a ledge dips down into the inky shadows of a formless chamber below, the edges of stalagmites visible only from the faint sheen of fungus clinging to the rock."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, down"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24195": "down",
+      "24196": "southeast",
+      "24193": "north"
+    },
+    "timeto": {
+      "24195": 0.2,
+      "24196": 0.2,
+      "24193": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1498,
+      216,
+      1521,
+      241
+    ],
+    "uid": [
+      13041004
+    ]
+  }
+}

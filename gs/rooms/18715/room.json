@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 18715,
+    "title": [
+      "[Catacombs, Fetid Alcove]"
+    ],
+    "description": [
+      "Bits of moldering cloth and broken bones litter the floor of this tiny cavern.  A small patch of phosphorescent moss, casting a dim and eerie light across the room, grows on the upper portion of one wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "5924": ";e fput 'search'; move 'go crevice'"
+    },
+    "timeto": {
+      "5924": 5.0
+    }
+  }
+}

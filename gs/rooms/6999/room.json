@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6999,
+    "title": [
+      "[Castle Darkstone]"
+    ],
+    "description": [
+      "This narrow passage between the gatetowers is flanked at either end by two great portcullises crafted from solid mein.  Slits in the walls and holes in the ceiling provide defenders of the castle means to eliminate enemy forces trapped between the great gates.  Deep red stains on the floors and walls attest to their efficiency."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6998": "go white portcullis",
+      "7000": ";e fput 'kneel'\nfput 'kiss red portcullis'\nfput 'stand' unless standing?"
+    },
+    "timeto": {
+      "6998": 0.2,
+      "7000": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      431,
+      428,
+      441,
+      438
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      45105
+    ]
+  }
+}

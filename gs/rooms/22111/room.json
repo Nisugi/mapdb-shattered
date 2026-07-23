@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22111,
+    "title": [
+      "[Angargreft, Hanging Gardens]"
+    ],
+    "description": [
+      "One of the huge earthen planters along the outer reaches of the terrace has burst open, unable to contain the frozen earth within it.  Brown, dead remnants of the flora within is scattered across the pocked red ground.  The cold black soil has scattered everywhere, leaving a grit that rattles like old bones whenever the wind screeches past."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22110": "northeast",
+      "22112": "southwest"
+    },
+    "timeto": {
+      "22110": 0.2,
+      "22112": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      901,
+      348,
+      916,
+      362
+    ],
+    "uid": [
+      7503468
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 382,
+    "title": [
+      "[Empath Guild, Entrance]"
+    ],
+    "description": [
+      "Deep gravel crunches loudly underfoot.  A tall, well-constructed wall of yellow brick bends away to the east and west as if enclosing an area the size of a small house.  In the center the wall is interrupted by a pair of open gates flanked by wall mounted torches.  Ivy clambers out of two large red clay pots and up the gates, holding fast to them and preventing them from closing.  A silver plaque is mounted on the wall."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "377": "go path",
+      "18224": "go gates"
+    },
+    "timeto": {
+      "377": 0.2,
+      "18224": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1194,
+      788,
+      1230,
+      824
+    ],
+    "tags": [
+      "empathguild"
+    ],
+    "uid": [
+      651001
+    ]
+  }
+}

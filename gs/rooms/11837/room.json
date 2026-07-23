@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11837,
+    "title": [
+      "[Old Ta'Faendryl, South]"
+    ],
+    "description": [
+      "A dense jumble of collapsed walls and toppled pillars gives way to a scattering of stone blocks spread across an open plaza to the west.  A flight of wide stone steps leads up to the back of a building that is perched upon base of stone."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11836": "west",
+      "11838": "go steps",
+      "11855": "east"
+    },
+    "timeto": {
+      "11836": 0.2,
+      "11838": 0.2,
+      "11855": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      889,
+      919,
+      899,
+      929
+    ],
+    "uid": [
+      17004077
+    ]
+  }
+}

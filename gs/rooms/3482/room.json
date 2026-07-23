@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 3482,
+    "title": [
+      "[Deep Freeze, Cave of Ice]"
+    ],
+    "description": [
+      "The light is so dim that you fail to see the huge mound of ice until you are upon it!  Peering closely, you discover that the mass is an ice-glazed titan who is sitting -- staring eyes opened wide and quite dead!"
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "3480": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'north'"
+    },
+    "timeto": {
+      "3480": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      889,
+      705,
+      899,
+      715
+    ],
+    "tags": [
+      "arctic moss",
+      "creature:arctic titan",
+      "creature:cold guardian",
+      "creature:frost giant",
+      "ironfern root"
+    ],
+    "uid": [
+      4044138
+    ]
+  }
+}

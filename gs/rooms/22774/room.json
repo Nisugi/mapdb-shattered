@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22774,
+    "title": [
+      "[Evermore Hollow, Outer Circle]"
+    ],
+    "description": [
+      "Cramped and crowded, cottages and shops squat upon both sides of the thoroughfare beneath thatched roofs of pampas, straw, and haulm.  Stray bits of dried roofing collect against the drainage slots and grates, while ropy vines invade from Bittermere Woods and snake under the cobblestones, lifting them from their footings to generate an uneven terrain.  Enormous trees loom over the northeastern buildings, their thick canopies flickering with lights that do little to dispel the heavy shadows they throw."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22765": "northwest",
+      "22766": "southeast",
+      "23108": "go whitewashed store",
+      "23122": "go thatched store"
+    },
+    "timeto": {
+      "22765": 0.2,
+      "22766": 0.2,
+      "23108": 0.2,
+      "23122": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      723,
+      315,
+      747,
+      337
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083027
+    ]
+  }
+}

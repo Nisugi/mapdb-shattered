@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 393,
+    "title": [
+      "[Moot Hall, Storage Hall]"
+    ],
+    "description": [
+      "You are in a darkly lit hallway which ends here at a curtained opening along its east wall.  To the north you can see what looks like an intersection leading out of the storage area."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "392": "north"
+    },
+    "timeto": {
+      "392": 0.2
+    },
+    "tags": [
+      "publiclockers"
+    ],
+    "uid": [
+      54057
+    ]
+  }
+}

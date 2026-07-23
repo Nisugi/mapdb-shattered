@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 14287,
+    "title": [
+      "[Royal Court, Burzost Boulevard]"
+    ],
+    "description": [
+      "The wide road of the boulevard is flanked by broad footpaths and the shells of many run-down buildings.  Once these footpaths must have catered to a brisk pedestrian trade but now they only serve a few rats and drunks, both using the ruins for shelter."
+    ],
+    "paths": [
+      "Obvious paths: north, out"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "14286": "out",
+      "14288": "north"
+    },
+    "timeto": {
+      "14286": 0.2,
+      "14288": 0.2
+    }
+  }
+}

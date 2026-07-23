@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 14083,
+    "title": [
+      "[Noralgar Hollow, Clearing]"
+    ],
+    "description": [
+      "A huge white oak towers above, dwarfing the surrounding hemlocks and sycamores.  Its widely spreading branches reach out around it in an expansive diameter.  The top must reach up more than 130 feet.  The bark is a pale shade of grey, deeply fissured with age.  A stair is built against it in matching oak wood, wrapping around the massive trunk in an elegant spiral.  It leads up into the lower branches where a platform is visible."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest, up"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14054": "northwest",
+      "14084": "up",
+      "14396": "east"
+    },
+    "timeto": {
+      "14054": 0.2,
+      "14084": 0.2,
+      "14396": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      157,
+      1411,
+      175,
+      1429
+    ],
+    "tags": [
+      "some haphip root",
+      "stick"
+    ],
+    "uid": [
+      702409
+    ]
+  }
+}

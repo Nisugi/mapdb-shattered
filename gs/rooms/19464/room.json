@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19464,
+    "title": [
+      "[Miasmic Verge, Outer Swamp]"
+    ],
+    "description": [
+      "Near black in hue, the verdant foliage of the swamp creates a thick barrier that is difficult to move through, though not impossible.  Rotting vines dangle from above, their thickly corded lengths laden with rotting leaves and shaggy strands of moss, while below the ground is comprised of a sucking mud that has a thin layer of water running across it.  Several nearby trees bend toward the path and lend the space an enclosed, almost claustrophobic feel."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south"
+    ],
+    "location": "The Miasmic Verge",
+    "wayto": {
+      "19458": "south",
+      "19463": "southeast",
+      "19467": "east"
+    },
+    "timeto": {
+      "19458": 0.2,
+      "19463": 0.2,
+      "19467": 0.2
+    }
+  }
+}

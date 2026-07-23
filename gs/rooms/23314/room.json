@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23314,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "The deep, clear waters of the Mistydeep filter the bright sunlight into ever-changing ripples along the sand and rocks that line the riverbed.  An eel peers out from its rocky lair, poised to strike at any fish that has the misfortune to pass by."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "13966": "swim up",
+      "23313": "swim north",
+      "23315": "swim southeast"
+    },
+    "timeto": {
+      "13966": 0.2,
+      "23313": 0.2,
+      "23315": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1123,
+      930,
+      1141,
+      949
+    ],
+    "uid": [
+      14117109
+    ]
+  }
+}

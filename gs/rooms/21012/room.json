@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21012,
+    "title": [
+      "[The Meditation Chamber]"
+    ],
+    "description": [
+      "Four rows of pews are arranged in a square, facing inward toward an unadorned altar holding a lamp lit with a steadily burning flame.  Soft gauzy fabric panels drape down from each of the corners of the room.  Suspended from the ceiling, a set of meditation chimes rotates slowly, filling the room with a rhythmic pattern of sound."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21006": "west"
+    },
+    "timeto": {
+      "21006": 0.2
+    }
+  }
+}

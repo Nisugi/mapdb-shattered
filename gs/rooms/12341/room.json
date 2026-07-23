@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 12341,
+    "title": [
+      "[Boreas Meadows, Ostria Court]"
+    ],
+    "description": [
+      "The road ends here where a tall tree stands amidst the grasses, its branches swaying gently in the breeze.  The trill of a bird can occasionally be heard from above.  A worn wooden bench rests beneath the tree while wild roses run rampant on bushes growing low to the ground.",
+      "The road ends here where a tall tree stands amidst the grasses, its branches swaying gently in the breeze.  Small lanterns hang from the tree, providing a bit of illumination to the wooden bench beneath it.  Wild roses run rampant on bushes growing low to the ground."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "wayto": {
+      "12339": "south"
+    },
+    "timeto": {
+      "12339": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1145,
+      155,
+      1155,
+      165
+    ],
+    "tags": [
+      "luckbloom blossom",
+      "pepperthorn root"
+    ]
+  }
+}

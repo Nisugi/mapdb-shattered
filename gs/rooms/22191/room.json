@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22191,
+    "title": [
+      "[Widow's Beach, Atoll Path]"
+    ],
+    "description": [
+      "As the water flows in and out, the sand shifts, occasionally revealing glowing runes upon a hard surface.  The near-constant fluctuation of wave and sand make it impossible to determine the nature of either the material hidden beneath the sands or its lambent symbols.  A sandbar is visible to the southwest, and a precarious bridge of rockpiles leads southeasterly.  The sand levels out, creating a path heading straight for the atoll, the lush tropical foliage of the beach retreating in the distance."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22187": "southwest",
+      "22195": "north",
+      "22196": "southeast"
+    },
+    "timeto": {
+      "22187": 0.2,
+      "22195": 0.2,
+      "22196": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      289,
+      533,
+      320,
+      563
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138010
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10462,
+    "title": [
+      "[Guardian Keep, Outer Wall]"
+    ],
+    "description": [
+      "Under the protection of the towering south walls, small multicolored tents can be seen sporadically placed throughout the grassy area.  Various shoppers wander the area, while silent guards keep a watchful eye out for trouble.",
+      "Under the protection of the towering south walls, small multicolored tents can be seen sporadically placed throughout the grassy area.  The shadowed shapes of late night shoppers wander the area, while silent guards keep a watchful eye out for trouble."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "wayto": {
+      "10459": "east",
+      "10460": "north",
+      "13570": "go watered pavilion",
+      "18051": "go tent"
+    },
+    "timeto": {
+      "10459": 0.2,
+      "10460": 0.2,
+      "13570": 0.2,
+      "18051": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some mistweed",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom"
+    ]
+  }
+}

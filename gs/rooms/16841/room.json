@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 16841,
+    "title": [
+      "[Bluerock Brewery, Mash Tun]"
+    ],
+    "description": [
+      "Lined up against the grey north wall is a row of copper mash tuns.  A series of white tubes feed each tun with fresh water, while another set of steel-braced tubes carry the wort westward to be boiled.  Attending each tun is a stoic-faced dwarf who carefully monitors the grist, the mashing and lautering processes."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "16839": "west",
+      "16842": "east"
+    },
+    "timeto": {
+      "16839": 0.2,
+      "16842": 0.2
+    },
+    "uid": [
+      13014009
+    ]
+  }
+}

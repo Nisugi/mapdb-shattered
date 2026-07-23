@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19513,
+    "title": [
+      "[Haunted Pass, Under the Willow]"
+    ],
+    "description": [
+      "Large, soil-covered rocks block any further travel under the tree, leaving only the path heading west.  A series of twisted roots hang from a hole just above a patch of moss, which sunlight beams down upon."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19512": "climb roots",
+      "19521": "west"
+    },
+    "timeto": {
+      "19512": 0.2,
+      "19521": 0.2
+    }
+  }
+}

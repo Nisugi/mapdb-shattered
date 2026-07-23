@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 5124,
+    "title": [
+      "[Vornavis, Sandy Path]"
+    ],
+    "description": [
+      "To the northeast, the path flattens out a bit, running between low, rolling sand dunes.  To the southwest, the path slopes up sharply before descending down onto the beach below.  Gulls circle the path, landing on the dunes to watch travelers make their way on the path."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "5123": "northeast",
+      "5125": "go beach"
+    },
+    "timeto": {
+      "5123": 0.2,
+      "5125": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      199,
+      1076,
+      209,
+      1086
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "cactacae spine",
+      "murdroot",
+      "some bur-clover root",
+      "some cactacae spine",
+      "some wingstem root",
+      "tiger lily",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      4213138
+    ]
+  }
+}

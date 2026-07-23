@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19794,
+    "title": [
+      "[Potion Platform]"
+    ],
+    "description": [
+      "The small platform clings precariously to the side of the canal wall.  A stone stairway leads upward while a wooden stairway slips down into a recessed cavern below.  The wall, the stairways, and the canal's waters underneath encompass the platform.  Long, winding orchid vines sporting deep blue flowers entwine around the platform's railing, and narrow workbenches support bottles, herbs, powders, and ointments piled haphazardly.  Seagulls wheel noisily nearby, hoping for a meal."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19792": "go stone stairway",
+      "19795": "go wooden stairway"
+    },
+    "timeto": {
+      "19792": 0.2,
+      "19795": 0.2
+    }
+  }
+}

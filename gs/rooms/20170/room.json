@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20170,
+    "title": [
+      "[Cor'rah, Dense Jungle]"
+    ],
+    "description": [
+      "Trees, vines, creepers, bushes, and tall grasses create a thick tangle of vegetation.  Rattan palms stretch long stems toward the sky, competing with coconut-bearing palms and hardy banana trees.  Curious monkeys screech and play amid the variety of tree branches, clearly at home high above the jungle floor.  Bamboo edges the area, its strong, graceful shoots whispering softly in the sporadic breezes.  Carpeting the ground, a snarl of pothinir grass helps insulate the already stifling, humid air."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20167": "southwest",
+      "20171": "north"
+    },
+    "timeto": {
+      "20167": 0.2,
+      "20171": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2179,
+      1240,
+      2199,
+      1261
+    ]
+  }
+}

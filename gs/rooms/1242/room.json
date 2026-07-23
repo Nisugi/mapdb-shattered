@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 1242,
+    "title": [
+      "[Vipershroud, Locksmehr River]"
+    ],
+    "description": [
+      "Moonlight sparkles off the Locksmehr River as it rushes toward the west.  The current is very fast here, and the flow is interrupted by several protruding rocks.  To the east, a ferry service for crossing the river operates from a sturdy wooden dock.  The Vipershroud, a near impenetrable forest, looms to the south and west.",
+      "Sunlight sparkles off the Locksmehr River as it rushes toward the west.  The current is very fast here, and the flow is interrupted by several protruding rocks.  To the east, a ferry service for crossing the river operates from a sturdy wooden dock.  The Vipershroud, a near impenetrable forest, looms to the south and west."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Vipershroud",
+    "wayto": {
+      "1193": "east",
+      "1241": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nbegin\nfput 'search'\nsearch_result = waitfor \"discover a\", \"don't find anything\", \"Roundtime\", \"Round time\"\nwaitrt?\nend until search_result =~ /discover a/\nmove 'go path'"
+    },
+    "timeto": {
+      "1193": 0.2,
+      "1241": 10.0
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      171,
+      546,
+      181,
+      556
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "bunch of wild grapes",
+      "calamia fruit",
+      "creature:dark panther",
+      "creature:tree viper",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of blueberries",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "kylan berry",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some talneo root",
+      "sprig of Imaera's Lace",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      2190035
+    ]
+  }
+}

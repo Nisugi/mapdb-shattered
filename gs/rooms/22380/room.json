@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22380,
+    "title": [
+      "[Caravan Trail]"
+    ],
+    "description": [
+      "Creating a semicircular barrier, a rich mountain hemlock grove casts shadows upon the burgeoning shoots of frost-kissed lupine that rise above more delicate chocolate lilies.  Bristle-headed sedge trails across the steep slopes of Cysaelotar to the northeast, while a narrow track winds through the fragrant, ungroomed puffs of alpine grass.  Banners in plum and cobalt blue snap in tugging breezes, their emblazoned faces difficult to discern in the constant movement."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": false,
+    "wayto": {
+      "22375": "north",
+      "22381": "go lean-to",
+      "22382": "go tent"
+    },
+    "timeto": {
+      "22375": 0.2,
+      "22381": 0.2,
+      "22382": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1095,
+      891,
+      1140,
+      933
+    ],
+    "uid": [
+      8208760
+    ]
+  }
+}

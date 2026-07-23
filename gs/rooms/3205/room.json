@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 3205,
+    "title": [
+      "[Snowflake Vale, Forest]"
+    ],
+    "description": [
+      "A light breeze stirs up the powdery snow on the ground, briefly obscuring the trails.  A thicket of blackberry brambles is covered with a delicate icing of snow."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, west"
+    ],
+    "location": "the southern snowfields",
+    "wayto": {
+      "3204": "west",
+      "3206": "southwest",
+      "3207": "northeast"
+    },
+    "timeto": {
+      "3204": 0.2,
+      "3206": 0.2,
+      "3207": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      317,
+      1118,
+      327,
+      1128
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some angelica root",
+      "some bolmara lichen",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4128029
+    ]
+  }
+}

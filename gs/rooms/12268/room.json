@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12268,
+    "title": [
+      "[Anthurium Way]"
+    ],
+    "description": [
+      "Cresting the top of the hill, the path continues turning west past an abandoned thatched roof hut.  Makeshift flowerboxes have been placed at the entrance to the hut, each brimming with a combination of withered flowering plants and tall weeds.  A broken-handled hoe leans against the hut seemingly holding the structure from collapsing to the ground.  A wicker chair sits next to the hut, using an overturned watering can as a replacement for a broken leg.",
+      "Cresting the top of the hill, the path continues turning west past an abandoned thatched roof hut.  Makeshift flowerboxes have been placed at the entrance to the hut, each brimming with a combination of withered flowering plants and tall weeds.  Outside the hut a couple of lanterns hang, lighting the area quite brightly.  A broken-handled hoe leans against the hut, seemingly holding the structure from collapsing to the ground."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "12267": "east",
+      "12269": "west",
+      "16340": "go simple shop",
+      "16543": "go longboat",
+      "16544": "go glass-front shop",
+      "17531": "go outpost",
+      "17532": "go shed"
+    },
+    "timeto": {
+      "12267": 0.2,
+      "12269": 0.2,
+      "16340": 0.2,
+      "16543": 0.2,
+      "16544": 0.2,
+      "17531": 0.2,
+      "17532": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1190,
+      550,
+      1200,
+      560
+    ]
+  }
+}

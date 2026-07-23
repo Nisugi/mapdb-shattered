@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3449,
+    "title": [
+      "[Honeybeer Inn, Tap Room]"
+    ],
+    "description": [
+      "The lower walls are tinted plaster over stone, as evidenced by the chips at the exact level of the chair backs.  The bar itself is worn, and the low brass footrest is polished only by the shoes of the many customers who have cradled a pint while leaning against the bar."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3448": "east"
+    },
+    "timeto": {
+      "3448": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      314,
+      1232,
+      350,
+      1268
+    ],
+    "tags": [
+      "node"
+    ],
+    "uid": [
+      4043217
+    ]
+  }
+}

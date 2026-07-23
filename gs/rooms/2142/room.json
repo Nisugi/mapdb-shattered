@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 2142,
+    "title": [
+      "[Lava Flows, Sulfurous Billows]"
+    ],
+    "description": [
+      "Ground-hugging clouds of vile smoke drift downhill from the north and west.  The area is devoid of life.",
+      "Ground-hugging clouds of vile, yellow smoke drift downhill from the north and west.  The rock and cinders here have taken on an unhealthy yellowish tinge, and the area is devoid of life."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2141": "southwest"
+    },
+    "timeto": {
+      "2141": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1316,
+      489,
+      1326,
+      499
+    ],
+    "tags": [
+      "blue poppy",
+      "pepperthorn root",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050027
+    ]
+  }
+}

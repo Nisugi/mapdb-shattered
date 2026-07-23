@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19040,
+    "title": [
+      "[Cavernhold, Natural Bridge]"
+    ],
+    "description": [
+      "Great plumes of water billow from the deep canyon in the form of a silver mist which coats the surrounding rock in a thin film of shimmer dew.  The wet stone is beautiful to view as the moisture has released the vibrant natural colors."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19039": "east",
+      "19041": "west"
+    },
+    "timeto": {
+      "19039": 0.2,
+      "19041": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      351,
+      1188,
+      363,
+      1199
+    ]
+  }
+}

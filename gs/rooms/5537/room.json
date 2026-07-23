@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 5537,
+    "title": [
+      "[Outlands Manor, Well]"
+    ],
+    "description": [
+      "A fieldstone well stands in the middle of the manor yard, sheltered by its own wooden roof.  A pulley hangs above the well, but there is no sign of the rope or any bucket."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5534": "southwest",
+      "14603": "climb well"
+    },
+    "timeto": {
+      "5534": 0.2,
+      "14603": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      1319,
+      460,
+      1329,
+      470
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4215114
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24359,
+    "title": [
+      "[A Dark Tunnel]"
+    ],
+    "description": [
+      "Pinpricks of light illuminate this part of the tunnel very faintly.  The ceiling above appears to have crumbled slightly, revealing miniscule patches of sky.  Water drips through the tiny holes to form stubby icicles."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24358": "south",
+      "24360": "north"
+    },
+    "timeto": {
+      "24358": 0.2,
+      "24360": 0.2
+    },
+    "uid": [
+      13018022
+    ]
+  }
+}

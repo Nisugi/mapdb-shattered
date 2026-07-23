@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 11639,
+    "title": [
+      "[Miasmal Forest, Slough]"
+    ],
+    "description": [
+      "The malodorous mire to the north is barely distinguishable from the boggy soil on either side of the pathways.  The mire is fed by a thin, reed-choked creek that curls to the northeast.  An acrid miasma, harsh on the eyes and the nose, emerges from the mire.  Many of the slowly-dying trees in the forest are nearly entirely wound around with brown, dead vines.  To the northeast, barely visible through the fog, the barest hint of a wooden structure can be seen beside the creek."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west, down"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11632": "southwest",
+      "11641": "down",
+      "11646": "east"
+    },
+    "timeto": {
+      "11632": 0.2,
+      "11641": 0.2,
+      "11646": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      608,
+      362,
+      618,
+      372
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some mistweed",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003050
+    ]
+  }
+}

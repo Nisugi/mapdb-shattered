@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19220,
+    "title": [
+      "[Feywrot Mire, Bald Cypress Arc]"
+    ],
+    "description": [
+      "A dense copse of trees hugs the water's edge, while a small hole has worn through the limestone shore's crumbly base to form an inland pool ringed with swamp rose bushes.  The limestone then rises up at a low slant, the formation immediately covered with a thick coating of brownish-black mud, with a barely-there path cutting through it and leading inland.  Bridging over the swamp's expanse of water, a raised wood plank walkway makes its way through into the darkness."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19216": "climb path",
+      "19221": "go walkway",
+      "19244": "south",
+      "19249": "north"
+    },
+    "timeto": {
+      "19216": 0.2,
+      "19221": 0.2,
+      "19244": 0.2,
+      "19249": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      991,
+      382,
+      1027,
+      420
+    ]
+  }
+}

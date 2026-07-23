@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 7159,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This part of the trail is difficult to follow as it winds up the side of a long and winding ridge.  Up and to the north the trail becomes even steeper while to the south it appears to dive into a hedge of thick undergrowth."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7158": "up",
+      "7160": "down"
+    },
+    "timeto": {
+      "7158": 0.2,
+      "7160": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      714,
+      455,
+      724,
+      465
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:cockatrice",
+      "creature:lesser orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some bolmara lichen",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16001
+    ]
+  }
+}

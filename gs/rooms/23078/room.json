@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23078,
+    "title": [
+      "[The Other Daughter, Entry Vault]"
+    ],
+    "description": [
+      "Dark stone walls are infested along multitudinous cracks with a bright violet luminescence, its glow so vibrant as to faintly illuminate the majority of the dank, damp space.  Dripping down from the decrepit ceiling and oozing across the floor, viscous fluids and goo intermingle with scattered, nondescript bones, broken glass, and, in one corner, a collection of oversized rat's nests.  In the midst of it all, four candle-topped coffins offer a neatly laid out selection of curious oddities."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23077": "go stairway",
+      "23519": "go ladder"
+    },
+    "timeto": {
+      "23077": 0.2,
+      "23519": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084262
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22372,
+    "title": [
+      "[Caravan Trail]"
+    ],
+    "description": [
+      "Frozen dew clings to the southern verdure, evocative of shattered crystal sprinkled over the swelling vista.  Rife with loose granite stones, the uneven path snakes between gilt-washed wagons adorned with obsidian cabochons, scaly wastesdragon skins pulled taut over their arched tops.  Little plum bitterroot thrives in the surrounding grasses, its salmon-brushed blossoms cradled by compact rosettes of thick evergreen leaves."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": false,
+    "wayto": {
+      "22334": "north",
+      "22373": "go tent",
+      "22374": "go wagon",
+      "22375": "southeast"
+    },
+    "timeto": {
+      "22334": 0.2,
+      "22373": 0.2,
+      "22374": 0.2,
+      "22375": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1022,
+      743,
+      1061,
+      784
+    ],
+    "uid": [
+      8208758
+    ]
+  }
+}

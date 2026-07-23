@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24507,
+    "title": [
+      "[Raining Caves, Tunnel]"
+    ],
+    "description": [
+      "While mostly advantageous, a noticeable increase in distant ambient lighting gives a splash of insight into the claustrophobic quality of these tunnels.  At the juncture of multiple passageways, a strong wind whips through the tunnel and brings with it a myriad of smells and sounds, a subterranean concoction with an unsavory appeal.  With a slight downgrade, the ground becomes increasingly slippery as the moisture levels rise and solid footing turns to mud."
+    ],
+    "paths": [
+      "Obvious exits: north, east, northwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24508": "northwest",
+      "24509": "east",
+      "24506": "north"
+    },
+    "timeto": {
+      "24508": 0.2,
+      "24509": 0.2,
+      "24506": 0.2
+    },
+    "uid": [
+      13150118
+    ]
+  }
+}

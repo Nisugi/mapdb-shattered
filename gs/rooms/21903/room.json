@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21903,
+    "title": [
+      "[Bath House, Stern Corridor]"
+    ],
+    "description": [
+      "Forming a striped pattern, the floor of the corridor has mahogany and teak boards laid diagonally from northeast to southwest.  Stained sky lights, recessed into the ceiling, allow the golden light of the day to illuminate the room, while an enormous filigree-edged arch in the southern wall leads to the bathing annexes."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21857": "north",
+      "21902": "northwest",
+      "21904": "northeast"
+    },
+    "timeto": {
+      "21857": 0.2,
+      "21902": 0.2,
+      "21904": 0.2
+    },
+    "uid": [
+      3223117
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 8097,
+    "title": [
+      "[Luinne Bheinn, Settlement]"
+    ],
+    "description": [
+      "A large building dominates the rest.  Though squat like most of the other buildings, the Great Hall is easily three times the size of any other.  Narrow windows, a reinforced door and a slate roof make the hall an admirable defensive structure, should that dire need occur.  Mostly it is just used for village gatherings and feasts."
+    ],
+    "paths": [
+      "Obvious paths: east, west, northwest"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8096": "northwest",
+      "8098": "east",
+      "8099": "west",
+      "8120": "go door"
+    },
+    "timeto": {
+      "8096": 0.2,
+      "8098": 0.2,
+      "8099": 0.2,
+      "8120": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      982,
+      839,
+      992,
+      849
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251050
+    ]
+  }
+}

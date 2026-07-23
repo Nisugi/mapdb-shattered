@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 10855,
+    "title": [
+      "[River's Rest, Sanctuary]"
+    ],
+    "description": [
+      "Deep in the forest rests a small shrine lovingly carved of the silvery haon wood that surrounds you.  Crickets chirping and the gentle rustling of leaves fill the air with a strong sense of life.  From somewhere nearby the gentle sound of running water completes the quiet symphony.  Little else disturbs the peace save for an occasional muted voice drifting on the breeze.",
+      "Deep in the forest rests a small shrine lovingly carved of the silvery haon wood that surrounds you.  Birdsong and the gentle rustling of leaves fill the air with a strong sense of life.  From somewhere nearby the gentle sound of running water completes the quiet symphony.  Little else disturbs the peace save for an occasional muted voice drifting on the breeze."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10856": "southeast"
+    },
+    "timeto": {
+      "10856": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      1776,
+      926,
+      1811,
+      963
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables",
+      "node"
+    ],
+    "uid": [
+      2101400
+    ]
+  }
+}

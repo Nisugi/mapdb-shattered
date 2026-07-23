@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 24013,
+    "title": [
+      "[The Drowned Moose, Cap's Taps]"
+    ],
+    "description": [
+      "A scavenged gangplank spans several barrels to create a bar, behind which stands a short, brawny dwarf glaring from above a matted beard.  Crates behind the bar contain spare glasses and dishes, all of which are either chipped, cracked, or dirty.  Strategically placed groups of crates have been arranged in the small area into some tables, and directly opposite the makeshift bar is a crooked companionway.  A large hole in one wall provides a glorious view of whitecaps."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the Flotilla",
+    "wayto": {
+      "24012": "go companionway",
+      "24013": ";e table = \"Bloated\";  fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "24014": ";e table = \"Grinning\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "24015": ";e table = \"White\";    fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "24016": ";e table = \"Barnacle\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "24018": "down"
+    },
+    "timeto": {
+      "24012": 0.2,
+      "24013": 0.2,
+      "24014": 0.2,
+      "24015": 0.2,
+      "24016": 0.2,
+      "24018": 0.2
+    },
+    "uid": [
+      7134172
+    ]
+  }
+}

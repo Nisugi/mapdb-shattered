@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 14972,
+    "title": [
+      "[Ravenswood, Forest]"
+    ],
+    "description": [
+      "A glimmer of sunlight can be seen to the northeast, but the forest here is dark and thick, and little light seeps through the heavy canopy of trees.  The air is heavy with the scent of jasmine growing among the small houses that stand scattered through the woods, and a raven cries somewhere in the distance."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14971": "northeast",
+      "14973": "south",
+      "14975": "east"
+    },
+    "timeto": {
+      "14971": 0.2,
+      "14973": 0.2,
+      "14975": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      842,
+      247,
+      860,
+      266
+    ],
+    "tags": [
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      701206
+    ]
+  }
+}

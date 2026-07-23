@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22804,
+    "title": [
+      "[Icebriar Lake, Snowmere Way]"
+    ],
+    "description": [
+      "Clusters of trees thin out as they approach the lake, leaving drifts of snow surrounding numerous icy buildings.  A cobblestone pathway wends east to west, and steep banks of snow block access to the glittering frozen lake.  Dozens of ice-melded penguins swarm across a giant mound of snow, many sporting unnatural, serrated beaks holding tiny bits of flesh."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22802": "west",
+      "22805": "east"
+    },
+    "timeto": {
+      "22802": 0.2,
+      "22805": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1245,
+      164,
+      1265,
+      186
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083076
+    ]
+  }
+}

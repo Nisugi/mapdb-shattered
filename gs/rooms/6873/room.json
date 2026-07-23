@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6873,
+    "title": [
+      "[Abandoned Inn, Dining Room]"
+    ],
+    "description": [
+      "Tables and chairs of deeply polished wood lend a simple elegance to this comfortable room.  Waiters and waitresses float between the tables, attending to the guests sitting at them, bringing food and drink to those who order it.  Thick glass windows provide a view of the outside, keeping out even the worst winds and inclement weather.  Happy chatter and savory, homelike smells fill the room with a sense of contentment."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "the Abandoned Inn",
+    "wayto": {
+      "6870": "south",
+      "6874": "east"
+    },
+    "timeto": {
+      "6870": 0.2,
+      "6874": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      799,
+      967,
+      809,
+      977
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      21113
+    ]
+  }
+}

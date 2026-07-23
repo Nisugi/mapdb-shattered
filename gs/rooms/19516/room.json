@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19516,
+    "title": [
+      "[Feymist Cemetery, Fetid Sink]"
+    ],
+    "description": [
+      "The fetid odor that fills the air is visible as green wisps of smoke that pour out from the muck.  It is difficult to find stable enough ground to stand on, as the mud engulfs everything in the area.  To the north, a trio of torches burn cerulean blue flames and are affixed to the front wall of a sunken mausoleum.  Enshrouding most of the mausoleum is a tangled mess of vines."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19512": "south",
+      "19515": "southeast",
+      "19517": "go mausoleum",
+      "19520": "southwest"
+    },
+    "timeto": {
+      "19512": 0.2,
+      "19515": 0.2,
+      "19517": 0.2,
+      "19520": 0.2
+    }
+  }
+}

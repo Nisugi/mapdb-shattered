@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 11638,
+    "title": [
+      "[Miasmal Forest]"
+    ],
+    "description": [
+      "A pair of skeletal monir trees, embraced by the bone-grey fog, guard the northern pathway.  A sluggish breeze barely shifts the fetid air.  Barbed and spiky weeds, their broad leaves spotted with diseased-looking blotches, line the pathways."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11633": "south",
+      "11635": "southwest",
+      "11637": "north"
+    },
+    "timeto": {
+      "11633": 0.2,
+      "11635": 0.2,
+      "11637": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      526,
+      393,
+      536,
+      403
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003045
+    ]
+  }
+}

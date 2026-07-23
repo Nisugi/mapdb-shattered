@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 11697,
+    "title": [
+      "[Marsh Keep, South Wall]"
+    ],
+    "description": [
+      "The shrubs quickly fall away as the wall advances to the east toward the keep's gateway and portcullis.  The footpath expands to the east and adopts a more gravel-like consistency, joining a wide road leading in the same direction.  Two large stakes, driven cross-wise into the ground, are tied together to support the skeletal remains of a soldier in tattered armor."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11695": "east",
+      "11698": "west"
+    },
+    "timeto": {
+      "11695": 0.2,
+      "11698": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      493,
+      1161,
+      503,
+      1171
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "bright red cranberry",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some mistweed",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      376033
+    ]
+  }
+}

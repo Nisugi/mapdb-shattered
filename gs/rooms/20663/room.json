@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20663,
+    "title": [
+      "[Bolt From The Blue, Niche]"
+    ],
+    "description": [
+      "A faint note of ozone hangs lightly in the air, aptly playing off the sky blue tones used in the niche's interior.  Finely honed woodworking skills are presented in the forms of a glossy mahogany counter and a lacquered oak table placed at the center of the space.  Stacked neatly at the back, some golden bramblespine crates sit next to an oversized iron-bound trunk that is incised with an array of silvery glyphs and symbols."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20624": "north",
+      "20664": "west"
+    },
+    "timeto": {
+      "20624": 0.2,
+      "20664": 0.2
+    },
+    "uid": [
+      8212608
+    ]
+  }
+}

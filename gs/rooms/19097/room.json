@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19097,
+    "title": [
+      "[The Barged Inn, Tavern]"
+    ],
+    "description": [
+      "Freshly cut, matted green straw covers the floor and a predominately citrus smell is nearly overwhelming.  Oars, rigging, and the broken hulls of several fishing vessels form the walls and ceiling of this dimly lit lounge.  Stained black with dye, a ramshackle bar resides in one corner, attended to by a youthful aelotoi girl who also keeps watch over the inn's makeshift dance floor and stage.  Directly across from the bar, irregular walls join to create an oddly shaped nook near some swinging doors leading out."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19096": "out",
+      "19098": "go nook"
+    },
+    "timeto": {
+      "19096": 0.2,
+      "19098": 0.2
+    }
+  }
+}

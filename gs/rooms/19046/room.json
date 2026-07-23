@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19046,
+    "title": [
+      "[Cavernhold, Smelly Passage]"
+    ],
+    "description": [
+      "This passage carries the definite odor of animal dung."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19045": "north",
+      "19047": "south"
+    },
+    "timeto": {
+      "19045": 0.2,
+      "19047": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      405,
+      938,
+      418,
+      950
+    ]
+  }
+}

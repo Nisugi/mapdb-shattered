@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 1947,
+    "title": [
+      "[Imflass Street]"
+    ],
+    "description": [
+      "The air in the tunnel is comfortably cool and clammy.  The stout little stone homes lining the street are bathed in a dim yellow glow.  Many folks are headed to or from a large wood and stone shop.  Its wares are displayed in the windows, cuts of meat, potatoes and other hearty foodstuffs."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1946": "west",
+      "1948": "east",
+      "12534": "go shop"
+    },
+    "timeto": {
+      "1946": 0.2,
+      "1948": 0.2,
+      "12534": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      1305,
+      428,
+      1335,
+      458
+    ],
+    "uid": [
+      3001034
+    ]
+  }
+}

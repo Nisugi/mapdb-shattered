@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 2534,
+    "title": [
+      "[Snowy Plains, White Ice Lake]"
+    ],
+    "description": [
+      "The snow-packed trail has led you to where the raging river feeds into White Ice Lake.  The roiling water sends huge ice chunks crashing together, some skittering and sliding across the frozen lake."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2533": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'southeast'",
+      "2535": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'northwest'"
+    },
+    "timeto": {
+      "2533": 0.2,
+      "2535": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      871,
+      574,
+      881,
+      584
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "creature:ghost wolf",
+      "frostweed",
+      "ironfern root",
+      "murdroot",
+      "some arctic moss",
+      "some frostweed",
+      "some talneo root",
+      "talneo root",
+      "wavepetal blossom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4044103
+    ]
+  }
+}

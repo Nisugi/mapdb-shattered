@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22815,
+    "title": [
+      "[Darkbriar Woods, Shadowed Path]"
+    ],
+    "description": [
+      "Dense thickets of black briars and stands of hawthorn, cedar, and birch obscure several buildings, deep snow further hindering access.  An icy cobweb spreads its lacy pattern between two winterberry bushes, something rodent-sized trapped in a glittering array of ice and webbing at its center.  Tree branches arch over the pathway, creating a canopy blocking the skies above."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22814": "west",
+      "22816": "east",
+      "23053": "go icicle-laden abode",
+      "23142": "go vine-wrapped edifice"
+    },
+    "timeto": {
+      "22814": 0.2,
+      "22816": 0.2,
+      "23053": 0.2,
+      "23142": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1321,
+      245,
+      1343,
+      264
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083087
+    ]
+  }
+}

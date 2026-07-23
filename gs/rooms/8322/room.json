@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 8322,
+    "title": [
+      "[Lower Trollfang, Near Shrine]"
+    ],
+    "description": [
+      "You are walking a narrow, well worn path on the southern side of this forbidding shrine.  Two large basalt legs, polished to a dull gleam, menacingly flank you to the east and west."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8321": "southwest",
+      "8323": "southeast"
+    },
+    "timeto": {
+      "8321": 0.2,
+      "8323": 0.2
+    },
+    "image": "wl-spider_temple-1264234799.png",
+    "image_coords": [
+      637,
+      1151,
+      647,
+      1161
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:arachne servant",
+      "creature:major spider",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      12044
+    ]
+  }
+}

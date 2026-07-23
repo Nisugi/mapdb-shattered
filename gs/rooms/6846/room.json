@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6846,
+    "title": [
+      "[Badlands, Gully]"
+    ],
+    "description": [
+      "A landslide has left the underlying rock of the northern hillside bare.  The sandstone is a darker red than the greyish topsoil, and is colored in layers like an artist's palette.  Claw marks from some large creature mar the stone in places.",
+      "A landslide has left the underlying rock of the northern hillside bare.  The revealed sandstone is darker than the pale topsoil and is arranged in layers of varying shades of grey.  Claw marks from some large creature mar the stone in places."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "6845": "west",
+      "6847": "southeast"
+    },
+    "timeto": {
+      "6845": 0.2,
+      "6847": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1125,
+      530,
+      1133,
+      538
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "creature:hill troll",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some strigae cactus",
+      "strigae cactus",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root"
+    ],
+    "uid": [
+      374011
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 18790,
+    "title": [
+      "[New Look, Facial Repair]"
+    ],
+    "description": [
+      "A series of shaped wooden frames with adjustable metal screws have been fixed at head height in front of a row of straight-backed chairs.  They all face the near wall of the tent, where inspirational phrases have been painted in bright, cheery colors.  A few of the protruding screws still show traces of former users."
+    ],
+    "paths": [
+      "Obvious exits: north, northwest"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "18786": "northwest",
+      "18791": "north"
+    },
+    "timeto": {
+      "18786": 0.2,
+      "18791": 0.2
+    },
+    "image_coords": [
+      547,
+      595,
+      563,
+      611
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      9006450
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 13463,
+    "title": [
+      "[Tyramia Hollow, Rocky Steps]"
+    ],
+    "description": [
+      "A steep flight of stone steps has been chiseled out of the bluff's rough face.  Carved handrails line each side of the steps' course, making the precipitous assent less hazardous.  Dogwood trees can be seen growing throughout the surrounding forest, their white flowers vivid in the forest canopy's shadows.",
+      "A steep flight of stone steps has been chiseled out of the bluff's rough face.  Carved handrails line each side of the steps' course, making the precipitous assent less hazardous.  Dogwood trees can be seen growing throughout the surrounding forest, their white flowers vivid in the forest canopy's greenish haze."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the city of Ta'Illistim",
+    "wayto": {
+      "13462": "west",
+      "13464": "climb steps"
+    },
+    "timeto": {
+      "13462": 0.2,
+      "13464": 0.2
+    },
+    "image": "en-vo-homes-1264234799.png",
+    "image_coords": [
+      285,
+      567,
+      305,
+      587
+    ],
+    "tags": [
+      "stargazer lily"
+    ],
+    "uid": [
+      710013
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 1323,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "Patches of burnt grass survive despite a spark that went astray from the fire to the south.  The ground is scorched, blackened by spidery patches of black grass ash.  Fortunately, the winds drove the fire towards the river or the entire grasslands would be gone."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1322": "north",
+      "1324": "south"
+    },
+    "timeto": {
+      "1322": 0.2,
+      "1324": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      181,
+      661,
+      191,
+      671
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "some pennyroyal stem",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024002
+    ]
+  }
+}

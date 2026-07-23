@@ -1,0 +1,80 @@
+{
+  "room": {
+    "id": 1810,
+    "title": [
+      "[Wraithenmist, Maze of Mist]"
+    ],
+    "description": [
+      "The silvery mist is so thick it is impossible to even see the trees nearby.  The very air glows faintly, as if the mist were a light source on its own, instead of merely reflecting the light from whatever stars might shine above this desolate place.",
+      "The silvery mist is so thick it is impossible even to see the trees nearby.  The very air glows faintly, as if the mist were a light source on its own, instead of merely reflecting the light from whatever stars might shine above this desolate place."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, northwest"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1809": ";e move 'northeast'; move 'southeast' unless checkpaths('northwest')",
+      "1811": ";e move 'northwest' while checkpaths('northeast')",
+      "9895": ";e move 'southeast' while checkpaths('southeast')",
+      "13481": ";e move 'northeast'; move 'northwest' if checkpaths('northwest')"
+    },
+    "timeto": {
+      "1809": 0.4,
+      "1811": 0.4,
+      "9895": 0.4,
+      "13481": 0.4
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      372,
+      354,
+      382,
+      364
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some ephlox moss",
+      "some valerian root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13027027
+    ]
+  }
+}

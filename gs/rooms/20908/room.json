@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20908,
+    "title": [
+      "[Delirium Manor, Front Lawn]"
+    ],
+    "description": [
+      "Vibrant flowers fill small planters that have been arranged in orderly rows to guide visitors to and from an inviting manor.  Manicured grounds encircle the residence on all sides and are dappled with white-pebbled walkways and brightly painted outbuildings.  From this wide open vantage point, massive retaining walls surrounding the entire area are visible in every direction."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20907": "south",
+      "20909": "go manor",
+      "20910": "northwest",
+      "20916": "northeast"
+    },
+    "timeto": {
+      "20907": 0.2,
+      "20909": 0.2,
+      "20910": 0.2,
+      "20916": 0.2
+    }
+  }
+}

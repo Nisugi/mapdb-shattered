@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16802,
+    "title": [
+      "[Hall of the Dead, Debtors Vault]"
+    ],
+    "description": [
+      "This area must be one for the poorest of the lands.  The wall notches are very deep here, allowing multiple bodies to be placed into each slot.  Blood has dried on the cave walls where it has run from the openings.  Some bodies seem to be missing fingers and others teeth."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "4169": "south",
+      "16803": "west"
+    },
+    "timeto": {
+      "4169": 0.2,
+      "16803": 0.2
+    },
+    "image": "wl-graveyard-1319817361.png",
+    "image_coords": [
+      939,
+      809,
+      949,
+      819
+    ],
+    "tags": [
+      "creature:lesser mummy"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "room": {
+    "id": 1397,
+    "title": [
+      "[Cairnfang, Stepfalls Gorge]"
+    ],
+    "description": [
+      "The roar of the river from the gorge below makes talking almost impossible here.  The black granite walls of the gorge reflect the river's thunder upward as the water tumbles over huge boulders and arcs from jagged ledges."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "1396": "northeast",
+      "1398": "southwest"
+    },
+    "timeto": {
+      "1396": 0.2,
+      "1398": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1206,
+      727,
+      1216,
+      737
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:greater orc",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4745010
+    ]
+  }
+}

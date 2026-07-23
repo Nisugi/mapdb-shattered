@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7553,
+    "title": [
+      "[Twisting Tunnel]"
+    ],
+    "description": [
+      "This section of the passage turns from the south to the east, where it narrows slightly.  Patches of faintly glowing moss cling to the walls, shedding a faint illumination around you.  Small puddles of water have gathered across the floor, making footing slippery at best."
+    ],
+    "paths": [
+      "Obvious exits: east, south"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7552": "south",
+      "7554": "east"
+    },
+    "timeto": {
+      "7552": 0.2,
+      "7554": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      314,
+      937,
+      324,
+      947
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:relnak",
+      "creature:thyril",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some cave moss",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      490009
+    ]
+  }
+}

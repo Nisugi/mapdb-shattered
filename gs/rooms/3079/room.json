@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3079,
+    "title": [
+      "[Snowfields, Blizzard Way]"
+    ],
+    "description": [
+      "The harsh weather has given a creative individual the wonderful idea of creating a playground of ice and snow.  Hollowed out tubes create snakey slides whipping through the heart of the snowbank, while a plank leads up to an icy pirate ship.  Another icy spot creates a makeshift flat slide for children to skim across before careening into a fluffy embankment."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3078": "south",
+      "3080": "northeast"
+    },
+    "timeto": {
+      "3078": 0.2,
+      "3080": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      99,
+      788,
+      119,
+      808
+    ],
+    "tags": [
+      "some arctic moss",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      704114
+    ]
+  }
+}

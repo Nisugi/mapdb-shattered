@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 2970,
+    "title": [
+      "[Abbey Chapel, Vaulted Aisle]"
+    ],
+    "description": [
+      "The posts, each hewn from a single tree, stand wide and straight.  Sounds, no matter how slight, travel lightly along the high ceiling and seem magnified by the distance they must travel."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "2969": "west",
+      "2971": "east"
+    },
+    "timeto": {
+      "2969": 0.2,
+      "2971": 0.2
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18889,
+    "title": [
+      "[Tropic Treasure, A Shore Thing]"
+    ],
+    "description": [
+      "Fine white sand dotted with small dunes obscures the wooden floor, reinforcing the illusion of a tropical beach.  A white cotton rope hammock has been tied between two support beams decorated to resemble palm trees.  Painted on a nearby wall is a vivid oceanscape complete with a bright yellow sun."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18859": "north",
+      "18890": "southeast"
+    },
+    "timeto": {
+      "18859": 0.2,
+      "18890": 0.2
+    }
+  }
+}

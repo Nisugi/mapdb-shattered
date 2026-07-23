@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20145,
+    "title": [
+      "[Cor'rah, Root Lounge]"
+    ],
+    "description": [
+      "Travel becomes difficult as the blanket of foliage grows wildly across the ground.  Thick tree roots wind languidly over the floor, and the spindly branches of smaller shrubs extend to form obstacles for a traveler on foot.  Emerald green vines dangle from high upon tree branches near the massive canopy of leaves, various creatures of the night scurrying up and down their lengths.  The moonlight barely penetrates the oppressive darkness, and a cacophony of nighttime sounds echo constantly."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, west"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20135": "west",
+      "20138": "south",
+      "20144": "southeast",
+      "20169": "east"
+    },
+    "timeto": {
+      "20135": 0.2,
+      "20138": 0.2,
+      "20144": 0.2,
+      "20169": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1619,
+      1240,
+      1638,
+      1259
+    ]
+  }
+}

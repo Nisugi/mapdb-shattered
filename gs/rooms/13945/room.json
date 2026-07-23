@@ -1,0 +1,102 @@
+{
+  "room": {
+    "id": 13945,
+    "title": [
+      "[The Ravelin, South Wall]"
+    ],
+    "description": [
+      "Dark waters of the river flow smoothly and quickly southward again.  Sitting opposite the basalt protective wall, a medium-sized building emanates the smells of baking bread and cooking food.  The occasional crimson-clad soldier wanders over to the mess hall.",
+      "Dark waters of the river flow smoothly and quickly southward again.  Sitting opposite the basalt protective wall, a medium-sized building emanates the smells of baking bread and cooking food.  Steady streams of crimson-clad troops move in and out of the mess hall."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "the hamlet of Ravelin",
+    "wayto": {
+      "13944": "north",
+      "13946": "northeast"
+    },
+    "timeto": {
+      "13944": 0.2,
+      "13946": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      400,
+      520,
+      448,
+      566
+    ],
+    "tags": [
+      "ambrominas leaf",
+      "angelica root",
+      "blaestonberry blossom",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "crimson dragonstalk",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "flathead mushroom",
+      "fresh cilantro",
+      "fresh lemongrass",
+      "fuzzy peach",
+      "genkew mushroom",
+      "green pear",
+      "honeysuckle vine",
+      "huckleberries",
+      "ironfern root",
+      "leek",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "mountain dryad",
+      "nettle leaf",
+      "nightbloom blossom",
+      "oak twig",
+      "red cherries",
+      "rose-marrow root",
+      "shallot",
+      "sky-blue delphinuris",
+      "slender twig",
+      "soft white mushroom",
+      "sprig of alyssum",
+      "sprig of amaranth",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of jasmine",
+      "sprig of larkspur",
+      "sprig of mistletoe",
+      "sprig of mournbloom",
+      "sprig of rosemary",
+      "sprig of wild lilac",
+      "sprig of wild phlox",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "stalk of monkeyflower",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white lily",
+      "wild pansy blossom",
+      "wild pink geranium",
+      "wild sage",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "woad leaves",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      14200102
+    ]
+  }
+}

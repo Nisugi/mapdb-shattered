@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21375,
+    "title": [
+      "[Dark Cavern]"
+    ],
+    "description": [
+      "The tunnel splits off into a myriad of different winding corridors here, each appearing no different from the other.  There are wide, straight marks in the dusty floor leading off into a few of the twisting passageways.  Dark splotches accompany the trailing marks, nearly concealed by the color of the dirt they stain."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, west, northwest"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "21370": "west"
+    },
+    "timeto": {
+      "21370": 0.2
+    }
+  }
+}

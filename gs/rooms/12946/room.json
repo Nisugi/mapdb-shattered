@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12946,
+    "title": [
+      "[Velathae, Banker's Wey]"
+    ],
+    "description": [
+      "A darkly stained, non-functional stone fountain rests at the back of the small cul-de-sac, marking the end of the road.  Small display stands line the edge of the street, growing more densely compacted the closer they are to the village bank."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "wayto": {
+      "12945": "east"
+    },
+    "timeto": {
+      "12945": 0.2
+    }
+  }
+}

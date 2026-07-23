@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20823,
+    "title": [
+      "[Dread Lord's Suite, Workshop]"
+    ],
+    "description": [
+      "This room is clearly utilitarian in design and usage.  Cluttered wooden tables line the walls, interspersed with bookshelves of various sizes and shapes.  Alchemical tools adorn some of the tables, while others hold flawed gems, or piles of parchment.  A large chandelier is suspended from the ceiling, lit with bright yellow flames that cast a bright light across the entire space."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20822": "east",
+      "20824": "west",
+      "20828": "north"
+    },
+    "timeto": {
+      "20822": 0.2,
+      "20824": 0.2,
+      "20828": 0.2
+    }
+  }
+}

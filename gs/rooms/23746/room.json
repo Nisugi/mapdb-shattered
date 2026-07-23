@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23746,
+    "title": [
+      "[Dark Grotto, Long Stairway]"
+    ],
+    "description": [
+      "Huge steps have been carved into the stone wall of the cavern forming a stairway of gigantic proportions.  No creature that you have ever seen has had the size or length of leg to negotiate stairs of this size.  Looking out over the cavern far below, you can see tall spires of stone that look like small splinters of rock from this distance."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "23745": ";e waitrt?; 8.times { if standing?; break; else; fput 'stand'; sleep 0.2; waitrt?; end }; move 'down'; sleep 0.2; waitrt?; 8.times { if standing?; break; else; fput 'stand'; sleep 0.2; waitrt?; end }; waitrt?",
+      "23747": ";e waitrt?; 8.times { if standing?; break; else; fput 'stand'; sleep 0.2; waitrt?; end }; move 'up'; sleep 0.2; waitrt?; 8.times { if standing?; break; else; fput 'stand'; sleep 0.2; waitrt?; end }; waitrt?"
+    },
+    "timeto": {
+      "23745": ";e if Spell['Haste'].active?; (15 * [((80 - ([Spells.majorelemental,Stats.level].min/5) - (Skills.elair/5)) / 100.0), 0.4].max).floor + 0.2; else; 15.2; end",
+      "23747": ";e if Spell['Haste'].active?; (15 * [((80 - ([Spells.majorelemental,Stats.level].min/5) - (Skills.elair/5)) / 100.0), 0.4].max).floor + 0.2; else; 15.2; end"
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      1000,
+      569,
+      1012,
+      580
+    ],
+    "tags": [
+      "set desc on; peer up =~ /^Huge steps .* Details of the cavern floor far below are lost in the shadowy distance./"
+    ],
+    "uid": [
+      94033
+    ]
+  }
+}

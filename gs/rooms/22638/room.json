@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22638,
+    "title": [
+      "[Carrack, Main Deck]"
+    ],
+    "description": [
+      "A flock of seagulls whirls high above a wooden mast overhead, one occasionally diving toward the water below.  A constant breeze ripples both the sea and the fabric of a rectangular sail, the rigging moving rhythmically back and forth above some cannons on either side of the deck.  An overturned bucket serving as a makeshift stool sits in front of a fishing pole abandoned against a slender gangplank."
+    ],
+    "paths": [
+      "Obvious paths: east, west, up, down"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22639": "west",
+      "22640": "down",
+      "22642": "up",
+      "22644": "east"
+    },
+    "timeto": {
+      "22639": 0.2,
+      "22640": 0.2,
+      "22642": 0.2,
+      "22644": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      355,
+      598,
+      371,
+      614
+    ],
+    "uid": [
+      -7117030
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19058,
+    "title": [
+      "[Cavernhold, Marina]"
+    ],
+    "description": [
+      "This is the western shore of the large underground lake.  A large assortment of hardware is scattered about the area.  Coils of rope and heavy line hang from hooks on the walls.  Pulleys and shackles can be seen in the many crates that rest against the several stone workbenches that sit in darkened recesses.  This room is obviously used to maintain the small fleet of tiny boats that make up the Gnoll fishing flotilla."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19056": "southeast",
+      "19057": "go boat",
+      "19065": "northeast"
+    },
+    "timeto": {
+      "19056": 0.2,
+      "19057": 0.2,
+      "19065": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      265,
+      621,
+      277,
+      633
+    ]
+  }
+}

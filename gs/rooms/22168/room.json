@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 22168,
+    "title": [
+      "[Rapids]"
+    ],
+    "description": [
+      "Small waves crash into jagged rocks protruding from the surface of the water.  The shore narrows, drastically increasing the pace of the water for short, waterfall-like drops.  The foliage grows denser overhead, tropical fronds increasingly prevalent amongst the verdant trees clustering the banks."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22169": ";e wait_until{Map.current.id != 22168}"
+    },
+    "timeto": {
+      "22169": 3.5
+    },
+    "tags": [
+      "aloeas stem",
+      "alpine violet",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "stalk of cattail",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "wild gooseberry"
+    ],
+    "uid": [
+      7138302
+    ]
+  }
+}

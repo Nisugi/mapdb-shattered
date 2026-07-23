@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22819,
+    "title": [
+      "[Vigil's End, Legion Lane]"
+    ],
+    "description": [
+      "Almost nothing man-made has survived here, the buildings merely empty, broken shells of their former selves.  Virid moss patches and blooming ivy climb over the scorched stones of the crumbling homes as nature reclaims its territory.  The stench of decaying flesh suffocates any delicate notes from the surrounding verdure, emanating from an enormous, blood red corpse flower blossoming in the half-shattered carapace of a bisected two-story house."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22818": "west",
+      "22820": "east",
+      "23503": "go two-story house"
+    },
+    "timeto": {
+      "22818": 0.2,
+      "22820": 0.2,
+      "23503": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1128,
+      334,
+      1151,
+      356
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083091
+    ]
+  }
+}

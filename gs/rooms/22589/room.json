@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22589,
+    "title": [
+      "[North 'Haven Quay, Gold Pier]"
+    ],
+    "description": [
+      "Several coils of rope, thicker than an ogre's thigh, rest at the base of each ironwood support post on the oak and fel pier.  Numerous docking slips provide ample portage, their thick cork padding painted with ebon krakens wrapping myriad tentacles about them.  Strung from the driftwood and rope railings is a carved sign reading, \"North 'Haven Quay, Gold Pier - Slips 11-15.\""
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "22588": "east",
+      "22590": "west"
+    },
+    "timeto": {
+      "22588": 0.2,
+      "22590": 0.2
+    },
+    "uid": [
+      7124018
+    ]
+  }
+}

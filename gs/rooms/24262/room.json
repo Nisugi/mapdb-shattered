@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24262,
+    "title": [
+      "[Crystalline Depths, Bridge]"
+    ],
+    "description": [
+      "The spongiform stone of the bridge is the color of turmeric, and there is a pronounced tilt to its length that makes it difficult to traverse.  Its shadow spreads over a bubbling hot spring with a skim of outlandish color, strange pinks and pastel greens mingling with startling blues.  Clouds of vapor hang in unsavory shreds over the water, so thick as to be nearly opaque.  They carry a strong mineral smell that overpowers the acrid stench blanketing the basin."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24263": "southwest",
+      "24261": "northeast"
+    },
+    "timeto": {
+      "24263": 0.2,
+      "24261": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      451,
+      477,
+      481,
+      505
+    ],
+    "uid": [
+      13041309
+    ]
+  }
+}

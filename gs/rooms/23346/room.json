@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23346,
+    "title": [
+      "[A Dank Tunnel]"
+    ],
+    "description": [
+      "The tunnel seems to dead end here.  The sounds of someone moving can be heard overhead.  A large stack of empty crates has been piled against the wall.  In the ceiling above the stacked crates is a rusty grating."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "23344": "northeast",
+      "23347": "go grating"
+    },
+    "timeto": {
+      "23344": 0.2,
+      "23347": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      188,
+      786,
+      227,
+      823
+    ],
+    "uid": [
+      264037
+    ]
+  }
+}

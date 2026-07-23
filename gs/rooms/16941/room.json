@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16941,
+    "title": [
+      "[Wizard Guild, Cauldrons]"
+    ],
+    "description": [
+      "Several training rooms completely equipped with cauldrons, beakers, measures, and other supplies, are accessible around the perimeter of this room, their arched entryways carefully positioned so that no room looks directly into the entrance of another.  A large elemental rune is carved above each archway.  Rippling in each entryway, the air wavers and dances, as if thicker in the archways than elsewhere."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "16939": "go arch",
+      "18749": "go cauldrons"
+    },
+    "timeto": {
+      "16939": 0.2,
+      "18749": 0.2
+    },
+    "image": "TI-Wizard-Guild.gif",
+    "image_coords": [
+      127,
+      155,
+      179,
+      207
+    ]
+  }
+}

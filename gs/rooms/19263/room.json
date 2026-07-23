@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19263,
+    "title": [
+      "[Feywrot Mire, Miner's Mark]"
+    ],
+    "description": [
+      "Meandering by with sluggish gurgling, the brackish water is filled with a thick, reddish-black muddy sludge reminiscent of coagulated blood.  A slight current pulls the mire around black gum trees and further out into the swamp, cutting a swath of deep color across the water's surface.  Surrounded by golden trumpet pitcher plants, a small wooden slab sticks out of one of the more solid lumps of shoreline."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19260": "east",
+      "19264": "go stronghold",
+      "19266": "west"
+    },
+    "timeto": {
+      "19260": 0.2,
+      "19264": 0.2,
+      "19266": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      702,
+      23,
+      738,
+      58
+    ]
+  }
+}

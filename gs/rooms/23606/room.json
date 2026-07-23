@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23606,
+    "title": [
+      "[Endeltime Estates, Mawk Street]"
+    ],
+    "description": [
+      "Tall briar patches block the view of several rundown homes, the wickedly curved thorns creating a curtain of claw-like appendages across the path.  Fresh splatters of inky black ichor drip from the shrubs, the prickly ends dangling scraps of cloth and bits of unidentifiable flesh."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23605": "west",
+      "23607": "east"
+    },
+    "timeto": {
+      "23605": 0.2,
+      "23607": 0.2
+    },
+    "uid": [
+      8086035
+    ]
+  }
+}

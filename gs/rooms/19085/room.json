@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19085,
+    "title": [
+      "[Cavernhold, Inside Hut]"
+    ],
+    "description": [
+      "The inside of the hut is simple and quite barren.  A few sticks of crude furniture are scattered about the room and an old map hangs on the back wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19084": "out"
+    },
+    "timeto": {
+      "19084": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      946,
+      393,
+      958,
+      405
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 16301,
+    "title": [
+      "[Boreas Hills, Etesian Terrace]"
+    ],
+    "description": [
+      "Water trickles down from the mountain above, gently cascading into a pond here before continuing its way through the hills in the form of a small stream.  Houses sit around the pond, small paths leading from them to the main road.  A small wooden bridge continues the roadway over the stream.",
+      "Water trickles down from the mountain above, gently cascading into a pond here before continuing its way through the hills in the form of a small stream.  Houses sit around the pond, small paths leading from them to the main road.  A small wooden bridge continues the roadway over the stream, lamps strung along it to light the way."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "wayto": {
+      "16142": "southeast",
+      "16302": "west"
+    },
+    "timeto": {
+      "16142": 0.2,
+      "16302": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1005,
+      214,
+      1015,
+      224
+    ],
+    "tags": [
+      "furrier",
+      "luckbloom blossom"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 4005,
+    "title": [
+      "[Griffin's Keen, Inner Trail]"
+    ],
+    "description": [
+      "Billowing snow tumbles down the mountainside carried on the shrieking wind.  The frozen carcass of a mountain rolton lies wedged into the crease formed where the trail meets the mountainside.  Even through the layers of ice you can see the matted coat has been torn into ragged strips."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "wayto": {
+      "4004": "down",
+      "4006": "up"
+    },
+    "timeto": {
+      "4004": 0.2,
+      "4006": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      744,
+      291,
+      754,
+      301
+    ]
+  }
+}

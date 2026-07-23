@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16320,
+    "title": [
+      "[Boreas Ridge, Zephyr Lane]"
+    ],
+    "description": [
+      "The path begins to ascend the ridge steeply here, layered grooves in the shale bricks providing traction in inclement weather.  Bushes and shrubs hide small gates of iron, steel, and wood that lead to the manors beyond.",
+      "The path begins to ascend the ridge steeply here, layered grooves in the shale bricks providing traction in inclement weather.  Bushes and shrubs hide small, latern-illuminated gates of iron, steel, and wood that lead to the manors beyond."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "wayto": {
+      "16319": "southwest",
+      "16321": "northeast"
+    },
+    "timeto": {
+      "16319": 0.2,
+      "16321": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1065,
+      135,
+      1075,
+      145
+    ]
+  }
+}

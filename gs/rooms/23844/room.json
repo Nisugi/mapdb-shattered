@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23844,
+    "title": [
+      "[Moonsedge, Old Road]"
+    ],
+    "description": [
+      "Through a break in the snow-dusted boughs of a great spruce, the silhouette of a castle at the top of the hills is black against a halo of moonlight.  Old and grim, the fortress looks down on a small city from its lofty perch.  Atop the walls of the city, faded crimson pennants fly, bearing the sigil of a briar sprig against a rising charcoal moon."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23783": "northeast",
+      "23845": "south"
+    },
+    "timeto": {
+      "23783": 0.2,
+      "23845": 0.2
+    },
+    "image": "imt-Road_to_Moonsedge-1668377644.png",
+    "image_coords": [
+      843,
+      1269,
+      889,
+      1315
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11"
+    ],
+    "uid": [
+      4577002
+    ]
+  }
+}

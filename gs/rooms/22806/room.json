@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22806,
+    "title": [
+      "[Icebriar Lake, Icewild Hall]"
+    ],
+    "description": [
+      "A dark stone hall sits back from the frozen lake, a crescent of matching stone cottages almost buried in the snow banks along the shore.  The south shore of the lake is engulfed by a dark forest of cedars and briars, the cobblestone path ending at a dark briar arch leading deeper within.  Several hedge animals cover the snow-blanketed ground between the dark forest and the hall."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22801": "northeast",
+      "22809": "go arch",
+      "23056": "go carriage house",
+      "23075": "go silver-bound doors",
+      "23109": "go silver gate"
+    },
+    "timeto": {
+      "22801": 0.2,
+      "22809": 0.2,
+      "23056": 0.2,
+      "23075": 0.2,
+      "23109": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1089,
+      205,
+      1111,
+      225
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083078
+    ]
+  }
+}

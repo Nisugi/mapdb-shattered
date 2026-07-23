@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4828,
+    "title": [
+      "[Gyldemar Green, Forest]"
+    ],
+    "description": [
+      "The density of the woods lessens slightly here and a clearing is visible to the west.  Most of the surrounding hillsides can be seen quite clearly.  A deep bed of brown pine needles blankets the area, muffling all sounds."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4827": "east",
+      "4829": "west"
+    },
+    "timeto": {
+      "4827": 0.2,
+      "4829": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      118,
+      291,
+      126,
+      299
+    ],
+    "tags": [
+      "some angelica root"
+    ]
+  }
+}

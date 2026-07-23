@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21099,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "A ruined catapult sits crookedly in a makeshift trench dug out upon the left side of the road, the rusted bolts jutting out in random bent angles.  Just a few feet away from the contraption is an oversized granite boulder, the rock sitting upon the skeletal remains of an equally large beast."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21097": "south",
+      "21106": "north"
+    },
+    "timeto": {
+      "21097": 0.2,
+      "21106": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      142,
+      901,
+      156,
+      917
+    ]
+  }
+}

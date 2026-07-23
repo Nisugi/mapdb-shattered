@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20932,
+    "title": [
+      "[Dollhouse, Bedroom]"
+    ],
+    "description": [
+      "Flanked by round tables topped in vases, a four-poster bed fitted with a gauzy canopy occupies one corner of the seafoam green-painted room.  A steel-edged storage locker at its foot is filled to overflowing with shoes, while a painted oak wardrobe opposite it stands open displaying belts, aprons, and girdles for all to see.  Near the entry, a chest of drawers holds a motley variety of pouches, quivers, kits, and tankards."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20930": "out",
+      "20934": "east"
+    },
+    "timeto": {
+      "20930": 0.2,
+      "20934": 0.2
+    }
+  }
+}

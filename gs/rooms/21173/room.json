@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21173,
+    "title": [
+      "[Reim Castle, Royal Chambers]"
+    ],
+    "description": [
+      "A carved steel door leads to the east wing of the castle.  The walls of this wing are painted a pristine ivory with decorative golden scrollwork gracing the top edges.  A row of wrought bronze candelabras burn with an ethereal light, their heatless flicker casting shadows on the walls.  Tiles of alternating exotic metals line the patterned floor of the entryway."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21172": "go door",
+      "21175": "north"
+    },
+    "timeto": {
+      "21172": 0.2,
+      "21175": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      374,
+      309,
+      387,
+      321
+    ]
+  }
+}

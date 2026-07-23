@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20912,
+    "title": [
+      "[Delirium Giftshop, Front Room]"
+    ],
+    "description": [
+      "A stuffed pony, outfitted with a brushed leather saddle and secured to a curved wooden base, rocks back and forth as visitors pass through this fancifully decorated entryway.  Long streamers of vividly colored satin hang from the ceiling, some dangling tiny crystalline spheres that spin slowly.  A green and white striped curtain drapes across a wide opening, and a wire basket hangs nearby on the wall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20910": "out",
+      "20913": "go curtain"
+    },
+    "timeto": {
+      "20910": 0.2,
+      "20913": 0.2
+    }
+  }
+}

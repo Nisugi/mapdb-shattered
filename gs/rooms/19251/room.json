@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19251,
+    "title": [
+      "[Feywrot Mire, Eastern Walkway]"
+    ],
+    "description": [
+      "Pilings as thick as an average man's waist support the weathered planking of the walkway.  The black water beneath is glassy enough to see a clear reflection if you lean over the side.  Strangely enough, the eyes blinking back at you do not appear to be your own."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19221": "west",
+      "19252": "east"
+    },
+    "timeto": {
+      "19221": 0.2,
+      "19252": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1170,
+      381,
+      1208,
+      420
+    ]
+  }
+}

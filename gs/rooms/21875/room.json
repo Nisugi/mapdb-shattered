@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21875,
+    "title": [
+      "[Eastern Harbor, Sandy Peninsula]"
+    ],
+    "description": [
+      "Golden sunlight warms the air, which is heavy and balmy from the rise and fall of the surf that separates the glittering sands of the beach from the roped-off swimming area.  Umbrellas dot the coast, their vibrant silken expanses offering shade to the blankets set beneath them.  Beach grass-riddled dunes create a barrier between the sprawling streets of the shopping district and the beach, while a sandy pathway accommodates the foot traffic."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21874": "go pathway",
+      "21878": "go dune",
+      "21887": "southeast"
+    },
+    "timeto": {
+      "21874": 0.2,
+      "21878": 0.2,
+      "21887": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      4172,
+      2025,
+      4202,
+      2054
+    ],
+    "uid": [
+      3223023
+    ]
+  }
+}

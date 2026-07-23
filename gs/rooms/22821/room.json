@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22821,
+    "title": [
+      "[Vigil's End, Legion Lane]"
+    ],
+    "description": [
+      "Evenly spaced along the eerily quiet road, lampposts with cracked glass panes fail to provide any warm illumination.  The only vibrancy in this dark place comes from the burnt orange oxidization enveloping the iron bars in the sparse windows of a sturdy grime-smeared jail.  A bearded axe is buried deep in a stained execution block atop the platform of a wooden gallows.  From the weathered wood crossbeam, a trio of nooses hangs over the open trap door."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22820": "west",
+      "22822": "east"
+    },
+    "timeto": {
+      "22820": 0.2,
+      "22822": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1205,
+      334,
+      1227,
+      355
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083093
+    ]
+  }
+}

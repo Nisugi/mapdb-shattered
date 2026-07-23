@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 11700,
+    "title": [
+      "[Marsh Keep, West Wall]"
+    ],
+    "description": [
+      "The earthen barriers protecting the keep from the surrounding marshes rise higher and wider as they run parallel to the west wall of the keep.  Little vegetation grows upon them, but the shallow valley between them and the wall is filled with marsh grass accompanied by large pools of collected rain water.  Muddy tracks lead down and back to the pools of water, and then further to the south down the pathway."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11699": "south",
+      "11701": "north"
+    },
+    "timeto": {
+      "11699": 0.2,
+      "11701": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      348,
+      400,
+      358,
+      410
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "bright red cranberry",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some angelica root",
+      "some mistweed",
+      "some pennyroyal stem",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      376030
+    ]
+  }
+}

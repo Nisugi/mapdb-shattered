@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21069,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Empty stalls, vacated booths, and unfilled vegetable stands line both sides of the lane outside the plaza, remnants of a once-grand bazaar.  Laying in the middle of the cobblestones is a painted tin can next to a pair of forgotten sticks.  Carts and wagons, with no beasts to pull them, are parked in an open, grassy patch to the south."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21068": "west",
+      "21070": "go plaza",
+      "21072": "east"
+    },
+    "timeto": {
+      "21068": 0.2,
+      "21070": 0.2,
+      "21072": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      704,
+      869,
+      716,
+      882
+    ]
+  }
+}

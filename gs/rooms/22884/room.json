@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22884,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "Underfoot, the ground grows softer with every step and leads deeper into the mists that obscure visibility at any point further than an arm's length.  Shed by the pendant lanterns set along the fence posts, their amber light is transformed into warm but hazy clouds that lend some manner of comfort if not any aid to sight at all."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22882": "northwest",
+      "22886": "southeast"
+    },
+    "timeto": {
+      "22882": 0.2,
+      "22886": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      641,
+      304,
+      663,
+      327
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083178
+    ]
+  }
+}

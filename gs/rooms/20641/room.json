@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20641,
+    "title": [
+      "[Bloodriven Bowery, Front]"
+    ],
+    "description": [
+      "Muddy light filters in from the grime-caked windows and lanterns in the front of the tiny shop, and the scent of wood shavings and oil lingers heavily in the air.  Several crates and barrels are stacked up against one wall, while a pair of mannequins display wares on the other side of the room.  A moth-eaten curtained partition leads further into the shop."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20640": "out",
+      "20646": "north"
+    },
+    "timeto": {
+      "20640": 0.2,
+      "20646": 0.2
+    },
+    "uid": [
+      8212502
+    ]
+  }
+}

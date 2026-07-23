@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 2326,
+    "title": [
+      "[Cleric Guild, Courtyard]"
+    ],
+    "description": [
+      "A thin spire of pure ice ascends toward the heavens, its narrow spiked peak glittering with reflected sunlight.  Two tall modwir trees flank the enormous structure, their needle-covered branches dusted with a heavy coating of snow.  Small grey rocks peek out from the layer of white upon the ground, marking two paths that lead to the large tower and off to a smaller building situated near the southeastern wall.",
+      "A thin spire of pure ice ascends toward the heavens, its narrow spiked peak glittering with pale moonlight.  Two tall modwir trees flank the enormous structure, their needle-covered branches dusted with a heavy coating of snow.  Small grey rocks peek out from the layer of white upon the ground, marking two paths that lead to the large tower and off to a smaller building situated near the southeastern wall."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2319": "go gate",
+      "2327": "southeast",
+      "18650": "go tower"
+    },
+    "timeto": {
+      "2319": 0.2,
+      "2327": 0.2,
+      "18650": ";e Char.prof == 'Cleric' ? 0.2 : nil"
+    },
+    "image": "imt-cleric_guild-1275420218.png",
+    "image_coords": [
+      452,
+      383,
+      498,
+      429
+    ],
+    "tags": [
+      "clericguild",
+      "meta:mapcategory:Guilds",
+      "meta:mapcategory:Icemule Trace",
+      "meta:mapname:Icemule Trace - Cleric Guild",
+      "meta:mapshortname:Cleric Guild (Icemule)"
+    ],
+    "uid": [
+      670011
+    ]
+  }
+}

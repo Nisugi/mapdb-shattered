@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 23128,
+    "title": [
+      "[The Witching House, Laboratory]"
+    ],
+    "description": [
+      "A shallow set of steps lead down into the laboratory, its surroundings less bland than one might expect of an underground room.  The walls are lined with ebonwood panels, with an embroidered silk tapestry decorating one large area, while an ebonwood apothecary cabinet dominates nearly the entirety of the back wall.  Opposite the cabinet is a sturdy glass-topped worktable and a long silver-wrought shelf hung high enough above to accommodate all of the alchemical tools beneath.  Between the end of the worktable and the steps that lead out is a round side table with a a black parchment note scribed in silver ink propped atop it."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23127": "go steps",
+      "23534": "north",
+      "23535": "south",
+      "23536": ";e fput 'search';waitrt?;move ('go black arch')"
+    },
+    "timeto": {
+      "23127": 0.2,
+      "23534": 0.2,
+      "23535": 0.2,
+      "23536": 5.0
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084605
+    ]
+  }
+}

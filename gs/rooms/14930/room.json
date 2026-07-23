@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 14930,
+    "title": [
+      "[Contemplation Canyon, Trail]"
+    ],
+    "description": [
+      "Rushing water from nearby Gladiator Falls creates a soft roar, muffled by a baffle of tall, speckled alders lining this well-worn trail.  Pale violet lady slippers flourish at the base of the taller trees, their delicate blossoms gently shivering at the slightest breeze.  The trail splits here, with part of the path heading southwest to the waterfall."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14929": "east",
+      "14931": "southwest",
+      "14933": "north"
+    },
+    "timeto": {
+      "14929": 0.2,
+      "14931": 0.2,
+      "14933": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      999,
+      664,
+      1023,
+      689
+    ],
+    "uid": [
+      101124
+    ]
+  }
+}

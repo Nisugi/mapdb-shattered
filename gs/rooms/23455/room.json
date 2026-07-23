@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 23455,
+    "title": [
+      "[Training Cauldron]"
+    ],
+    "description": [
+      "Tucked away amid the sandstone columns of this cavern, this small alcove is dominated by an enormous cast iron cauldron that hangs from a heavy hook set in the ceiling.  The distant drip of water in the distance marks the passing of time."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23454": "out"
+    },
+    "timeto": {
+      "23454": 0.2
+    },
+    "tags": [
+      "sorcerer alchemy training cauldron"
+    ],
+    "uid": [
+      667041
+    ]
+  }
+}

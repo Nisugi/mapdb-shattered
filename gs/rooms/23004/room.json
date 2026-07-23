@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23004,
+    "title": [
+      "[Town Hall, Hallway]"
+    ],
+    "description": [
+      "Shadows pool upon the landing, causing the eastern and western passages to be shrouded in darkness.  Doorways fashioned of clotted spiderwebs make it impossible to progress further in any direction that isn't down a balustered ebonwood staircase."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23002": "go ebonwood staircase"
+    },
+    "timeto": {
+      "23002": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084005
+    ]
+  }
+}

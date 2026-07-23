@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 8448,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "The path widens a bit here, and curves around an outcropping, overlooking a steep slope.  Part of the path has crumbled away.  It looks like there must have been a rockslide here some time in the past.  Looking over the side, you see a jumble of rocks and boulders piled up far below."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8447": "east",
+      "8449": "southwest"
+    },
+    "timeto": {
+      "8447": 0.2,
+      "8449": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      518,
+      749,
+      528,
+      759
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:dark shambler",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      16063
+    ]
+  }
+}

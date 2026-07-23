@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19368,
+    "title": [
+      "[A Putrid Yellow Tent]"
+    ],
+    "description": [
+      "A rancid odor, befitting the visual decor, permeates the interior of this tent. A wooden box sits on the floor to the immediate right of the yellow tent flap.  Over in the far left corner, a iron box rests comfortably amidst a pile of dirty laundry."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19366": "go flap"
+    },
+    "timeto": {
+      "19366": 0.2
+    }
+  }
+}

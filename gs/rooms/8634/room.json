@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 8634,
+    "title": [
+      "[Wehnimer's, Shop Cellar]"
+    ],
+    "description": [
+      "Wrought iron candelabras occupy opposite corners of the room, casting a series of flickering shadows along the ceiling and walls.  Multicolored throw rugs patterned with interlocking spheres are scattered throughout the basement.  An oddly shaped table and a single ladder-back chair rest in the far corner of the room near an old pot-bellied stove."
+    ],
+    "paths": [
+      "Obvious exits: north, up"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8633": "up",
+      "8635": "north"
+    },
+    "timeto": {
+      "8633": 0.2,
+      "8635": 0.2
+    },
+    "tags": [
+      "chronomage"
+    ],
+    "uid": [
+      112013
+    ]
+  }
+}

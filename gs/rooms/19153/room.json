@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 19153,
+    "title": [
+      "[Forest Path]"
+    ],
+    "description": [
+      "The ground is dark and wet, as patches of thick peat are scattered across the area.  Rotting vegetation can be seen in the dense muck under the bridge leading further into the swamp, which has a large wooden sign displayed before the entryway."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19146": "southeast",
+      "19151": "southwest",
+      "19154": "go bridge",
+      "19155": "go wagon",
+      "19156": "go red tent",
+      "19157": "go dark tent"
+    },
+    "timeto": {
+      "19146": 0.2,
+      "19151": 0.2,
+      "19154": 0.2,
+      "19155": 0.2,
+      "19156": 0.2,
+      "19157": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      631,
+      815,
+      667,
+      851
+    ]
+  }
+}

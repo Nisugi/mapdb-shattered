@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 8044,
+    "title": [
+      "[Aillidh Brae, Vale]"
+    ],
+    "description": [
+      "An old rock slide has deposited its remains all across the valley floor.  Rocks of all sizes are strewn everywhere, making hiking quite difficult.  A crevice gapes like a jagged wound in the otherwise pristine hillside."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Liath Bheinn and Aillidh Brae",
+    "wayto": {
+      "8041": "northeast",
+      "8043": "northwest",
+      "8045": "climb crevice"
+    },
+    "timeto": {
+      "8041": 0.2,
+      "8043": 0.2,
+      "8045": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      978,
+      1084,
+      988,
+      1094
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:grey orc",
+      "creature:manticore",
+      "creature:thrak",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "handful of elderberries",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4250021
+    ]
+  }
+}

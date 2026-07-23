@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 605,
+    "title": [
+      "[Ta'Illistim, Glimaer Wey]"
+    ],
+    "description": [
+      "The cobblestoned wey continues to curve in snake-like fashion, winding its way among the almost gardenlike setting.  A birdbath stands beneath a small grove of nearby trees, the moonlight reflecting a silvery sheen upon the watery surface of the bowl.",
+      "The cobblestoned wey continues to curve in snake-like fashion, winding its way among the almost gardenlike setting.  A birdbath stands beneath a small grove of nearby trees, its denizens alternatively splashing and chasing one another away from the water-filled bowl."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "211": "west",
+      "604": "south"
+    },
+    "timeto": {
+      "211": 0.2,
+      "604": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      638,
+      677,
+      658,
+      698
+    ],
+    "uid": [
+      13100084
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20229,
+    "title": [
+      "[New Look, Short and Tall]"
+    ],
+    "description": [
+      "Here inside the tent, the light wicker frame that provides support is just visible between the wool blankets used to help muffle sound.  A massive apparatus bearing a strong resemblance to a stretching rack is dwarfed only by a device whose purpose seems to involve a great deal of crushing and compacting.  Stuck into the ground is a tall pole marked off at intervals with red paint."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20228": "west",
+      "20233": "southeast",
+      "20234": "northeast"
+    },
+    "timeto": {
+      "20228": 0.2,
+      "20233": 0.2,
+      "20234": 0.2
+    },
+    "uid": [
+      9006428
+    ]
+  }
+}

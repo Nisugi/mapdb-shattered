@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22441,
+    "title": [
+      "[Summit Academy, North Ellipse]"
+    ],
+    "description": [
+      "Snow-dusted firs grow along the curved stone paths that encircle the commons.  Smoke swirls from the chimney atop a two-story grey stone building, while its windows glow warmly as firelight shines from behind their frosted panes."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22439": "southeast",
+      "22442": "go building",
+      "22443": "southwest",
+      "22449": "south"
+    },
+    "timeto": {
+      "22439": 0.2,
+      "22442": 0.2,
+      "22443": 0.2,
+      "22449": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      408,
+      277,
+      460,
+      328
+    ],
+    "uid": [
+      8211302
+    ]
+  }
+}

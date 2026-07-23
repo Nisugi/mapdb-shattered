@@ -1,0 +1,90 @@
+{
+  "room": {
+    "id": 3563,
+    "title": [
+      "[Thanatoph, Stone Valley]"
+    ],
+    "description": [
+      "Winding to the southeast, the trail is choked by underbrush only to reappear again gasping for life some distance away.  Nearly tripping over a marmot hole, you stumble upon some bear droppings.  The stench is unbearable and you are forced to choke back your last meal."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, northwest, up"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3562": "northwest",
+      "3564": "southeast",
+      "3624": "southwest",
+      "3825": "up"
+    },
+    "timeto": {
+      "3562": 0.2,
+      "3564": 0.2,
+      "3624": 0.2,
+      "3825": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      140,
+      701,
+      150,
+      711
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "blackberries",
+      "bloodwood twig",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "creature:mountain lion",
+      "creature:red bear",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "golden apricot",
+      "green pear",
+      "haphip root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "pothinir grass",
+      "red cherries",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some murkweed",
+      "some pothinir grass",
+      "some tree bark",
+      "some woth flower",
+      "sprig of wild lilac",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower"
+    ],
+    "uid": [
+      4291004
+    ]
+  }
+}

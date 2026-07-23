@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 3772,
+    "title": [
+      "[Upper Dragonsclaw, Slopes]"
+    ],
+    "description": [
+      "The western rim of the boulder casts a long shadow, causing you to sense a fleeting chill.  The cool mountain breeze and the elevation reinforce that feeling, but it soon passes as you linger to admire the breathtaking scenery here."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "3771": "northeast",
+      "3773": "southeast"
+    },
+    "timeto": {
+      "3771": 0.2,
+      "3773": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      39,
+      900,
+      49,
+      910
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:hobgoblin",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      8003
+    ]
+  }
+}

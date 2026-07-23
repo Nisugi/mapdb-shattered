@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18923,
+    "title": [
+      "[Head Over Heels, Boots]",
+      "[Head Over Heels, Slippers]"
+    ],
+    "description": [
+      "Polished mahogany planks create a pleasant contrast to the vividly-hued hunting and feasting themed tapestries mounted on the walls.  One tapestry nearly covers the entirety of a narrow portal.  Discreet glass-shaded lanterns provide a constant, if flickering, illumination to appreciate the woven details.  Set in the middle of the otherwise empty floor is a brass-trimmed box with a display boot resting upon it.",
+      "The chamber is small, but elegantly appointed with cast bronze sconces and woven tapestries, each hanging depicting a scene in a garden-set party.  One tapestry nearly obscures a tall portal.  Set in the middle of the room, alone, is a bronze-trimmed box with a display slipper resting upon it."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18825": "go portal"
+    },
+    "timeto": {
+      "18825": 0.2
+    }
+  }
+}

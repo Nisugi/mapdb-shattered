@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 2414,
+    "title": [
+      "[Commerce Burrow, Trader's Way]"
+    ],
+    "description": [
+      "An enticing aroma wafts in from the south as several large groups of chattering halflings head off in that direction.  To the east, the road turns into a narrow alley."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2413": "south",
+      "2415": "east",
+      "2421": "north",
+      "3397": "go tent"
+    },
+    "timeto": {
+      "2413": 0.2,
+      "2415": 0.2,
+      "2421": 0.2,
+      "3397": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      672,
+      1143,
+      708,
+      1179
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042316
+    ]
+  }
+}

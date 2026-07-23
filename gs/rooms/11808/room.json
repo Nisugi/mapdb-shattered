@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11808,
+    "title": [
+      "[Ta'Faendryl Approach]"
+    ],
+    "description": [
+      "A few hardy swamp grasses form mounds of tight vegetation atop the black mud plain.  Their thin, dusty yellow-green blades indicate that they need very little in the way of nutrients to survive, and their shallow, wide roots are able to tolerate the consistently wet conditions.  Grey biting flies flit among the grasses, examining them for signs of some animal from which to drink blood.   Moving along quickly seems to help keep the flies at bay."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11807": "west",
+      "11809": "northeast"
+    },
+    "timeto": {
+      "11807": 0.2,
+      "11809": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      489,
+      1078,
+      499,
+      1088
+    ],
+    "tags": [
+      "some pothinir grass",
+      "some wingstem root"
+    ],
+    "uid": [
+      17000005
+    ]
+  }
+}

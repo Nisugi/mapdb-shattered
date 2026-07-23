@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19239,
+    "title": [
+      "[From Hair to There, Entry]"
+    ],
+    "description": [
+      "Whitewashed walls stenciled with flower and leaves are complemented by layered russet drapes, and lightly glowing frosted glass lanterns supply a constant source of dim light.  A small fireplace piled with logs provides enough warmth to give the wagon a cozy, warm feel."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19237": "out",
+      "19423": "east"
+    },
+    "timeto": {
+      "19237": 0.2,
+      "19423": 0.2
+    }
+  }
+}

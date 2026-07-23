@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11979,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "The velvet dark shadows of the trees seem to converge and tremble as the path winds through and around them.  The brush bristles with tell-tale signs of life, chirping insects singing a night song from the leaf-littered woods floor.",
+      "The light-dappled shadows of the trees seem to converge and tremble as the path winds through and around them.  The woods bristle with tell-tale signs of life, chirping birds singing throatily from the leafy canopy overhead."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11978": "south",
+      "11980": "northwest"
+    },
+    "timeto": {
+      "11978": 0.2,
+      "11980": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      251,
+      493,
+      261,
+      503
+    ],
+    "tags": [
+      "some angelica root",
+      "some tree bark",
+      "tkaro root"
+    ],
+    "uid": [
+      17002305
+    ]
+  }
+}

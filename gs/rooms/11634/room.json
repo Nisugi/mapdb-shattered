@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 11634,
+    "title": [
+      "[Miasmal Forest]"
+    ],
+    "description": [
+      "Spiky-leafed plants dot the marshy ground on either side of the pathway.  Scattered amid the deformed trees, partially hidden by the thick fog, are some small, dead trees that have been stripped of their limbs and bark.  To the north, a stubby hillock rises above the fog."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11633": "east",
+      "11635": "north"
+    },
+    "timeto": {
+      "11633": 0.2,
+      "11635": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      499,
+      456,
+      509,
+      466
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003043
+    ]
+  }
+}

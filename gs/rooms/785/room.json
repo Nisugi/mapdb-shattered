@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 785,
+    "title": [
+      "[Whistler's Pass, Tunnel]"
+    ],
+    "description": [
+      "The darkened tunnels twist, turn, and double back upon themselves, leaving you unsure whether you are making progress through the mountain or merely returning to where you began.  This labyrinthine structure has obviously been created deliberately, perhaps to frustrate an invasion through the pass.  Each of the seemingly infinite corners represents an ideal location for ambush."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "784": ";e while checkpaths('north'); move 'east'; move 'north'; end",
+      "786": ";e while checkpaths('south'); move 'south'; move 'west'; end"
+    },
+    "timeto": {
+      "784": 0.4,
+      "786": 0.4
+    }
+  }
+}

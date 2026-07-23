@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21122,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "The scent of hot metal and flesh combines with the dry, dust-filled air to stifling heights, making it difficult to walk down this stretch of road.  Skeletal remains lay half-buried within the blood-soaked mud, weaponry still firmly clutched in flesh-robbed hands."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21120": "south",
+      "21128": "north"
+    },
+    "timeto": {
+      "21120": 0.2,
+      "21128": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      374,
+      901,
+      387,
+      913
+    ]
+  }
+}

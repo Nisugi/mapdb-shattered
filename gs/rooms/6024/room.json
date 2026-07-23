@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 6024,
+    "title": [
+      "[Yander's Farm, Farmland Road]"
+    ],
+    "description": [
+      "A wide, rutted road runs southwest between two culverts.  The road also continues to the southeast.",
+      "A wide, rutted road runs southwest between two culverts.  The road displays indentations from the passage of wheels, and few weeds attempt to grow in these indentations.  The road also continues to the southeast, though the ground appears harder there and the indentations are not nearly as noticeable.  A circular brick well sits to the east, surrounded by weeds and petunias.  A flowing wheat field extends to the northwest, and rocks are stacked in the culvert to allow access to the field."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, southwest"
+    ],
+    "location": "Yander's Farm",
+    "wayto": {
+      "6023": "east",
+      "6041": "southwest",
+      "6073": "go rocks",
+      "10488": "southeast"
+    },
+    "timeto": {
+      "6023": 0.2,
+      "6041": 0.2,
+      "6073": 0.2,
+      "10488": 0.2
+    },
+    "image": "en-victory-1264234799.png",
+    "image_coords": [
+      645,
+      400,
+      655,
+      410
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some mistweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14005017
+    ]
+  }
+}

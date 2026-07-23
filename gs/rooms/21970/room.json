@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21970,
+    "title": [
+      "[Hinterwilds, Boreal Forest]"
+    ],
+    "description": [
+      "Hardpack gives way to a well-worn dirt trail that bends toward the east, from whence the tantalizing promise of woodsmoke and cooking meat beckons.  To either side of the walk, great trees have been reduced to stumps too even to be the work of nature.  The divide in the canopy overhead provides a clear view of the aurora's radiant splendor.  Its regal blues, sunny golds, and alien greens bathe the surroundings in a wondrous display of gentle light."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21968": "southwest",
+      "21971": "northwest",
+      "21973": "west",
+      "21974": "east"
+    },
+    "timeto": {
+      "21968": 0.2,
+      "21971": 0.2,
+      "21973": 0.2,
+      "21974": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1045,
+      1107,
+      1061,
+      1123
+    ],
+    "uid": [
+      7503117
+    ]
+  }
+}

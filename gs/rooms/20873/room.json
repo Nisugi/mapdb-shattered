@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20873,
+    "title": [
+      "[North Shore, Bluffs]"
+    ],
+    "description": [
+      "The pounding surf below crashes up against the cliff, spraying water up the sides.  From up here the large waves rolling in below look small.  A few shrubs have managed to take root along the craggy clay edge."
+    ],
+    "paths": [
+      "Obvious paths: north, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20872": "north",
+      "20874": "down"
+    },
+    "timeto": {
+      "20872": 0.2,
+      "20874": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      592,
+      804,
+      610,
+      822
+    ],
+    "uid": [
+      700315
+    ]
+  }
+}

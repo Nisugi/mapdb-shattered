@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 2732,
+    "title": [
+      "[Top of the World, Frozen Tundra]"
+    ],
+    "description": [
+      "The mountain appears to descend and meet the tundra to the northeast, but the whirling storms make it impossible to see clearly.  The slopes appear not as steep there, on the southern face."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest, west"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2727": "north",
+      "2731": "west",
+      "2733": "south",
+      "2734": "southwest"
+    },
+    "timeto": {
+      "2727": 0.2,
+      "2731": 0.2,
+      "2733": 0.2,
+      "2734": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      846,
+      714,
+      856,
+      724
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some angelica root",
+      "some arctic moss",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561015
+    ]
+  }
+}

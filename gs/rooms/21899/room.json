@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21899,
+    "title": [
+      "[Cobbling Warehouse, Corridor]"
+    ],
+    "description": [
+      "Flanked by arches that lead into offices, the corridor terminates at a wall that is occupied by an enormous window.  Frosted glass orbs are fitted into the flat surface of the ceiling, their golden light pooling in little circles upon the polished teak floors."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21894": "south",
+      "21900": "west",
+      "21901": "east"
+    },
+    "timeto": {
+      "21894": 0.2,
+      "21900": 0.2,
+      "21901": 0.2
+    },
+    "uid": [
+      4058009
+    ]
+  }
+}

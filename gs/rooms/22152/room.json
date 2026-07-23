@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22152,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "The hallway veers around a gap where the rock has given way, leaving a pit that opens into endless blackness below.  The stone at the edge of the pit is scored and smeared with dried blood."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22151": "northwest",
+      "22153": "northeast"
+    },
+    "timeto": {
+      "22151": 0.2,
+      "22153": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      321,
+      638,
+      337,
+      653
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503443
+    ]
+  }
+}

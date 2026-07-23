@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 7714,
+    "title": [
+      "[Caverns, Tunnel Intersection]"
+    ],
+    "description": [
+      "The tunnel branches off into three different directions here, and bits of broken pottery and wood litter the stone floor, left by some long-ago inhabitants or explorers.  A series of etched figures, their fluid shapes depicting sea creatures and other strange forms, are carved into the limestone walls."
+    ],
+    "paths": [
+      "Obvious exits: east, south, northwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7712": "east",
+      "7713": "south",
+      "7725": "northwest"
+    },
+    "timeto": {
+      "7712": 0.2,
+      "7713": 0.2,
+      "7725": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      326,
+      1335,
+      336,
+      1345
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:lesser shade",
+      "creature:pale crab",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2163608
+    ]
+  }
+}

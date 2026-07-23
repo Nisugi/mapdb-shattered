@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 7150,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "This dark, cavernous room smells like a slaughterhouse.  Bodies in varying states of extended decomposition, from mummies to bare bones, litter the floor.  A dim light comes from a pot set high on the wall.  There is a dark hole in the roof, high above your head, far out of reach.  Gloomy passages lead away in three directions.",
+      "This dark, cavernous room smells like a slaughterhouse.  Bodies in varying states of extended decomposition, from mummies to bare bones, litter the floor.  A dim light comes from a pot set high on the wall.  There is a dark hole in the wall here, which seems to lead upwards while gloomy passages lead away in three directions."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, south"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7045": ";e move 'south'\nmove 'north'\nmove 'go hole'",
+      "7148": "northeast",
+      "7149": "north",
+      "7151": "south"
+    },
+    "timeto": {
+      "7045": 0.2,
+      "7148": 0.2,
+      "7149": 0.2,
+      "7151": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      872,
+      555,
+      882,
+      565
+    ],
+    "uid": [
+      41001
+    ]
+  }
+}

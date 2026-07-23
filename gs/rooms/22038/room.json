@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22038,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "Snatching roots stretch like talons from the high, rough-hewn walls bordering the corridor.  Snowmelt forms puddles on the slick stone floor, making the footing treacherous.  The moisture has eaten at iron sconces on the walls, grinding them down to rust and warped metal, and the torches within have long since mouldered past the point of uselessness."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22037": "east",
+      "22039": "northwest"
+    },
+    "timeto": {
+      "22037": 0.2,
+      "22039": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      402,
+      517,
+      418,
+      532
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503436
+    ]
+  }
+}

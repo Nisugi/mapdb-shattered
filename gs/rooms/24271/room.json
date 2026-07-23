@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24271,
+    "title": [
+      "[Crystalline Depths, Terrace]"
+    ],
+    "description": [
+      "Chrysalises crowd the surface of the terrace in ghastly clumps.  Their coriaceous surfaces are sheened with slimy moisture, and swollen larvae swarm among them mindlessly.  Illumination from nearby growths of crystal filters through the vaporous gloom, turning the quivering pods into obscene shadows."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24265": "west",
+      "24263": "north"
+    },
+    "timeto": {
+      "24265": 0.2,
+      "24263": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      403,
+      575,
+      431,
+      604
+    ],
+    "uid": [
+      13041311
+    ]
+  }
+}

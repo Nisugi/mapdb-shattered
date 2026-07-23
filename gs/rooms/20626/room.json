@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20626,
+    "title": [
+      "[Under the Counter]"
+    ],
+    "description": [
+      "The clean floor is comprised of octagonal clay tiles, each one painted with some type of glass or bottle.  A chandelier hangs over the counter, casting its light over the area."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20625": "go door",
+      "20665": "east"
+    },
+    "timeto": {
+      "20625": 0.2,
+      "20665": 0.2
+    }
+  }
+}

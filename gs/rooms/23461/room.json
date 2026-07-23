@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23461,
+    "title": [
+      "[Sorcerer Guild, Tunnel]"
+    ],
+    "description": [
+      "Running along the center of the tunnel is a row of potted, luminescent toadstools.  The fungi cast a cheerful white light, illuminating a pair of pale blue granite doors and the grey marble door standing across the way."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23460": "south",
+      "23464": "go doors",
+      "23467": "go grey door"
+    },
+    "timeto": {
+      "23460": 0.2,
+      "23464": 0.2,
+      "23467": 0.2
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      762,
+      182,
+      802,
+      220
+    ],
+    "uid": [
+      668003
+    ]
+  }
+}

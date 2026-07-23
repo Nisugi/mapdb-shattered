@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20678,
+    "title": [
+      "[Duskruin Arena, Entrance]"
+    ],
+    "description": [
+      "A long row of crossbows line the upper wall over evenly spaced suits of armor that line the passageway, each positioned to hold its weapon as if on guard duty.  The hall curves with the arch of the inner arena, burning iron sconces lighting the way."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20671": "west",
+      "20694": "northeast"
+    },
+    "timeto": {
+      "20671": 0.2,
+      "20694": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1545,
+      592,
+      1574,
+      623
+    ],
+    "uid": [
+      8213013
+    ]
+  }
+}

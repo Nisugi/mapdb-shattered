@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19295,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "A large fallen tree lays beside the path, swathed in a blanket of feathery, tendriled moss.  All along its now horizontal bulk, silk ribbons of silver and green are entwined with the moss draped branches, and tiny bells dangle from each ribbon's bow.  A cutout of a painted wooden rolton looms on the other side of the path near a basket of rolton tails and an unshaven huckster."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19224": "south",
+      "19296": "go structure",
+      "19297": "northwest"
+    },
+    "timeto": {
+      "19224": 0.2,
+      "19296": 0.2,
+      "19297": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      847,
+      311,
+      883,
+      347
+    ]
+  }
+}

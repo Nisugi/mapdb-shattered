@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20699,
+    "title": [
+      "[Duskruin Arena, Descent]"
+    ],
+    "description": [
+      "Sloping downward into the mountainside, the dim tunnel ends at an expansive stone archway that serves as the entrance to a bright chamber beyond. To one side, another tunnel appears to have once been started, but never finished, leaving deep gouges in the walls."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20673": "southeast",
+      "20700": "go archway"
+    },
+    "timeto": {
+      "20673": 0.2,
+      "20700": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1363,
+      321,
+      1378,
+      334
+    ],
+    "uid": [
+      8213016
+    ]
+  }
+}

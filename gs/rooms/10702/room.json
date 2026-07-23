@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 10702,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "An elaborate gate made of bone is set into the outer wall.  Now sealed by a fused lock, the gate looks out on a short path leading to a now collapsed bridge.  The water quickens through the smaller channel formed by the bridge remains.  Moonlight filters through the gate, casting a shadowy image of the gate on the grey ground.",
+      "An elaborate gate made of bone is set into the outer wall.  Now sealed by a fused lock, the gate looks out on a short path leading to a now collapsed bridge.  The water quickens through the smaller channel formed by the bridge remains."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10701": "south",
+      "10703": "northeast"
+    },
+    "timeto": {
+      "10701": 0.2,
+      "10703": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      353,
+      61,
+      365,
+      73
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some bur-clover root",
+      "some motherwort",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011022
+    ]
+  }
+}

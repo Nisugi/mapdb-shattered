@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 1504,
+    "title": [
+      "[Solhaven, Eastbridge Lane]"
+    ],
+    "description": [
+      "Paired temple gates stand on either side of the street, the gate to the east bearing the silver clenched fist of Kai and the gate to the west bearing the silver sword of Ronan.  Flanking Eastbridge Lane, the two temples guard the roadway from the bridge and the temples of Lornon south of the canal."
+    ],
+    "paths": [
+      "Obvious paths: north, south",
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "1470": "north",
+      "1503": "south",
+      "1600": "west",
+      "13314": ";e move 'go crimson gate'",
+      "17053": ";e move 'go black gate'"
+    },
+    "timeto": {
+      "1470": 0.2,
+      "1503": 0.2,
+      "1600": 0.2,
+      "13314": 0.2,
+      "17053": 0.2
+    },
+    "image": "vo-solhaven-1263764670.png",
+    "image_coords": [
+      1063,
+      828,
+      1087,
+      852
+    ],
+    "uid": [
+      4209069
+    ]
+  }
+}

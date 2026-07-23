@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22971,
+    "title": [
+      "[Gleyminn Anni River, Cavern]"
+    ],
+    "description": [
+      "A curtain of vines partially conceals a yawning cave mouth along the northwestern edge of a tenebrous cavity.  Labyrinthine tunnels branch off in various directions, the watery chambers unlit by golden sunshine or silvery moonbeam.  Lanterns placed into rocky recesses light the way through a navigable passage via watercraft."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "wayto": {
+      "22970": ";e dothistimeout 'push northwest',5,/you push|you can't push/i;waitrt?",
+      "22972": ";e dothistimeout 'push south',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22970": 2.2,
+      "22972": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1137,
+      799,
+      1158,
+      821
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083402
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19931,
+    "title": [
+      "[Sanctum of Scales, Columns]"
+    ],
+    "description": [
+      "The chamber opens up into a huge columned hall with a series of faceted domed ceilings.  Overhead, the radiance of the moons streams through the glass, sending innumerable platinum specks scattering across the tiled stonework floor.  A small desert ironwood ironwood panel rests inside of a niche embracing the pale sandstone walls.",
+      "The chamber opens up into a huge columned hall with a sequence of faceted domed ceilings.  Overhead, the searing desert sun blazes through the glass, sending innumerable coppery specks scattering across the tiled stonework floor.  A small desert ironwood panel rests inside of a niche embracing the pale sandstone walls."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southeast, west"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19926": "southeast",
+      "19932": "west",
+      "19935": "east",
+      "19936": "north"
+    },
+    "timeto": {
+      "19926": 0.2,
+      "19932": 0.2,
+      "19935": 0.2,
+      "19936": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      628,
+      151,
+      641,
+      164
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 21518,
+    "title": [
+      "[Adventurer's Guild, Entry]"
+    ],
+    "description": [
+      "Sturdy oak pillars support this structure, though they appear to have been added at some point, as the outer framework of the building seems far more weathered and salt-stained.  A large statue of a one-eyed dwarf dominates the center of the space, and a circular bench runs around the perimeter of its base."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest, out"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21517": "out",
+      "21748": "northwest",
+      "21749": "northeast",
+      "21750": "north"
+    },
+    "timeto": {
+      "21517": 0.2,
+      "21748": 0.2,
+      "21749": 0.2,
+      "21750": 0.2
+    },
+    "image_coords": [
+      339,
+      374,
+      353,
+      386
+    ],
+    "uid": [
+      7118461
+    ]
+  }
+}

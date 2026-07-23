@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 9990,
+    "title": [
+      "[Yegharren Valley, Ravine]"
+    ],
+    "description": [
+      "A lone tree protrudes from a ledge some distance above, its twisted form, grown from a fallen seed many years ago, casting an uneven shadow over the ravine.  A huge pile of fallen rocks blocks the ravine to the west, its sharp and unstable edges forming a treacherous obstacle.",
+      "A lone tree protrudes from a ledge some distance above, its twisted form, grown from a fallen seed many years ago, casting a ghostly shadow in the moonlight.  A huge pile of fallen rocks blocks the ravine to the west, its sharp and unstable edges forming a treacherous obstacle."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "9989": "climb rocks",
+      "9991": "east"
+    },
+    "timeto": {
+      "9989": 0.2,
+      "9991": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      1155,
+      598,
+      1165,
+      608
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      13036104
+    ]
+  }
+}

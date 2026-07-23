@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 7145,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Strands of spider web brush your face, and something with lots of legs scuttles across your chest, disappearing into the shadows.  Looking up, you see that the corner is fuzzy grey with webs.  Half a dozen lumpy blobs are wrapped in silk and hanging from the webs."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7137": "north",
+      "7144": "west"
+    },
+    "timeto": {
+      "7137": 0.2,
+      "7144": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      1028,
+      553,
+      1038,
+      563
+    ],
+    "tags": [
+      "creature:kiramon defender",
+      "creature:kiramon worker",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      41023
+    ]
+  }
+}

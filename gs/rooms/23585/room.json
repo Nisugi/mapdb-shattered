@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23585,
+    "title": [
+      "[Endeltime Estates, Maudel Lane]"
+    ],
+    "description": [
+      "A gnarled copse of witchwood trees crowd the dust-covered walkway, their branches choked by red-stained vines hovering just above a set of ruined houses.  Thin curtains of brittle cobwebs extend from limb to limb, decorated in silk-wrapped shells of insects long extinguished."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23584": "west",
+      "23586": "east"
+    },
+    "timeto": {
+      "23584": 0.2,
+      "23586": 0.2
+    },
+    "uid": [
+      8086014
+    ]
+  }
+}

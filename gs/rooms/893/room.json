@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 893,
+    "title": [
+      "[Whistler's Pass, Tunnel]"
+    ],
+    "description": [
+      "Pale moonlight filters in from a roughly oval opening in the tunnel wall.  Gusts of chill, mountain air and the fresh scent of forest growth enter through the tunnel opening, quickly dissipating in the stale air of the interior.  Over twelve feet in height, the opening appears large enough for use by even the largest of giantkin.",
+      "Hazy sunlight filters in from a roughly oval opening in the tunnel wall.  Gusts of chill, mountain air and the fresh scent of forest growth enter through the tunnel opening, quickly dissipating in the stale air of the interior.  Over twelve feet in height, the opening appears large enough for use by even the largest of giantkin."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "892": "go opening",
+      "894": "southeast"
+    },
+    "timeto": {
+      "892": 0.2,
+      "894": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      580,
+      93,
+      590,
+      103
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "white hook mushroom",
+      "wingstem root"
+    ],
+    "uid": [
+      13015080
+    ]
+  }
+}

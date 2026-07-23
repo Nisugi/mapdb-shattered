@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22186,
+    "title": [
+      "[Widow's Beach, Sandbar]"
+    ],
+    "description": [
+      "The sandbar continues outward, the way at times partially submerged and treacherous.  Attempting to thrive in their mostly moist environment, assorted plants thrust upwards toward the sky.  A large atoll crests the waterline in the distance."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22185": "south",
+      "22187": "northeast"
+    },
+    "timeto": {
+      "22185": 0.2,
+      "22187": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      189,
+      634,
+      220,
+      664
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138005
+    ]
+  }
+}

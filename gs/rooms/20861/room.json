@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20861,
+    "title": [
+      "[North Shore, Beach]"
+    ],
+    "description": [
+      "High-banked dunes of light colored sand provide beachgoers private little spots to escape prying eyes. Choppy waves splash against the shore.  Warm trade winds blow bits of sand back from the sea's edge.",
+      "High-banked dunes provide beachgoers private little moonlit niches to escape prying eyes. Choppy waves splash against the shore.  Warm trade winds blow bits of sand back from the sea's edge."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "20860": "west",
+      "20862": "east"
+    },
+    "timeto": {
+      "20860": 0.2,
+      "20862": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      521,
+      697,
+      540,
+      715
+    ],
+    "uid": [
+      700305
+    ]
+  }
+}

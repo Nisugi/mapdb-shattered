@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 8851,
+    "title": [
+      "[Goblin Road, Cul-de-sac]"
+    ],
+    "description": [
+      "A dog yelps from someone's back yard, keeping up his barking until a half-dozen neighborhood mutts join in the chorus.  A stone bench circles a small tree in the center of the cul-de-sac, providing a shady place to chat amid the cobblestones and dust.  The mouthwatering aroma of roasting meat wafts from a nearby window."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8846": "west"
+    },
+    "timeto": {
+      "8846": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      144,
+      685,
+      164,
+      705
+    ],
+    "uid": [
+      701351
+    ]
+  }
+}

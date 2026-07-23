@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12479,
+    "title": [
+      "[Pebble Court, Geode Lane]"
+    ],
+    "description": [
+      "A group of mixed dwarven and giantman children sit in a circle on the grass by the side of the road.  One runs around, kicking each of the others in turn, yelling something that sounds like \"Dwarf, dwarf, elf!\"  A chase ensues."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "12478": "north",
+      "12483": "south"
+    },
+    "timeto": {
+      "12478": 0.2,
+      "12483": 0.2
+    },
+    "image": "ti-rr-homes-1264234799.png",
+    "image_coords": [
+      82,
+      861,
+      100,
+      879
+    ],
+    "uid": [
+      703071
+    ]
+  }
+}

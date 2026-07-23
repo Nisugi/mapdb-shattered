@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10749,
+    "title": [
+      "[Cleric Guild, Stone Path]"
+    ],
+    "description": [
+      "Irregularly shaped stones pave the short road that leads to an expansive bronze gate.  Delicate tendrils of ivy caress the metal, winding through the pattern of interlocking squares.  Just beyond the gate, a glimpse of tall alabaster columns can be seen through the greenery."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "4803": "go path"
+    },
+    "timeto": {
+      "4803": 0.2
+    },
+    "image": "en-cleric_guild-1340756524.png",
+    "image_coords": [
+      12,
+      442,
+      50,
+      480
+    ],
+    "tags": [
+      "clericguild",
+      "meta:mapcategory:Elven Nations",
+      "meta:mapcategory:Guilds",
+      "meta:mapname:Elven Nations - Ta'Illistim Cleric Guild",
+      "meta:mapshortname:Cleric Guild (Ta'Illistim)"
+    ],
+    "uid": [
+      676002
+    ]
+  }
+}

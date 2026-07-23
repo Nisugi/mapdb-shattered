@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 1301,
+    "title": [
+      "[Zeltoph's Base]"
+    ],
+    "description": [
+      "Unprotected by any rock formations, the trail above the treeline is windswept and cold.  Racing along the face of the mountain, vicious gusts tug at the scant gorse bushes growing tightly against the rocks."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1300": "west",
+      "1302": "southwest"
+    },
+    "timeto": {
+      "1300": 0.2,
+      "1302": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      364,
+      261,
+      374,
+      271
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:greater orc",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      2131044
+    ]
+  }
+}

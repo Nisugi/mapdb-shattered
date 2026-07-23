@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19326,
+    "title": [
+      "[The Bearded Dome]"
+    ],
+    "description": [
+      "Thick green moss blankets most of the boulders and smaller rocks in the nearby vicinity.  The path terminates at a small thatched-roof hut that is partially obscured by a tall shrubs and leafy trees.  A roughly carved totem depicting a bearded humanoid stands guard over the structure."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19325": "southwest",
+      "19327": "go hut"
+    },
+    "timeto": {
+      "19325": 0.2,
+      "19327": 0.2
+    }
+  }
+}

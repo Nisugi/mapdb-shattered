@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 3343,
+    "title": [
+      "[Magical Burrow, Apparition Way]"
+    ],
+    "description": [
+      "Lights flicker behind curtained windows, drifting to and fro before winking out leaving a black void.  A few houses lining the street are painted with strange mystical symbols in bright colors, while others have unusual machines and tools sitting in their yards."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3342": "northwest",
+      "3344": "east",
+      "8917": "northeast"
+    },
+    "timeto": {
+      "3342": 0.2,
+      "3344": 0.2,
+      "8917": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      199,
+      574,
+      219,
+      594
+    ],
+    "uid": [
+      705170
+    ]
+  }
+}

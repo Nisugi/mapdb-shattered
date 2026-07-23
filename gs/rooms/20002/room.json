@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20002,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Crushed leaves and broken grasses mark the passage of beasts, demarcating the line between the interior of the rainforest and the rest of the island.  Banyan, rosewood, and teak tower into the sky, hung with liana vines suspended downward from the limbs above.  Closer to the earth, ferns cluster.  The smell is damp and musty, ripe with the odor of decaying vegetation, a testament to the constant regeneration of the deep forest."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20000": "west",
+      "20003": "go pathway",
+      "20015": "southwest",
+      "20016": "southeast"
+    },
+    "timeto": {
+      "20000": 0.2,
+      "20003": 0.2,
+      "20015": 0.2,
+      "20016": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1301,
+      180,
+      1319,
+      201
+    ]
+  }
+}

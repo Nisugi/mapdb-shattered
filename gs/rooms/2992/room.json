@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 2992,
+    "title": [
+      "[A Winding Path]",
+      "[Abbey Approach, Winding Path]"
+    ],
+    "description": [
+      "The stone pathway continues around a bend in the mountainside.  The drop-off at the edge of the pathway is abrupt, although the pathway itself still seems intact."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "2933": "northeast",
+      "2993": "southeast"
+    },
+    "timeto": {
+      "2933": 0.2,
+      "2993": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      665,
+      896,
+      675,
+      906
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "buckthorn berry",
+      "calamintha blossom",
+      "crowberry",
+      "cuctucae berry",
+      "handful of snowberries",
+      "ironfern root",
+      "lingonberry",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-10",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snowberries",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some tundra grass",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wingstem root",
+      "winter rose"
+    ],
+    "uid": [
+      4132006
+    ]
+  }
+}

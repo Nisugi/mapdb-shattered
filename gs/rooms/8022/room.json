@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8022,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "This dark, narrow tunnel smells from the remains of small creatures that have crawled in here to die.  The walls are covered with a slimy residue that also has an unpleasant odor."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "4301": "go chute"
+    },
+    "timeto": {
+      "4301": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      597,
+      655,
+      607,
+      665
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:manticore",
+      "creature:thrak",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      20029
+    ]
+  }
+}

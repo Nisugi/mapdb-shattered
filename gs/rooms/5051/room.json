@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 5051,
+    "title": [
+      "[Vornavis, Ruins]"
+    ],
+    "description": [
+      "Dense brush crowds the cliff edge to the south, but here an expanse of ancient paving stones chokes out all but a few saplings and lines of weeds that have managed to take root in the seams.  Further to the north, single blocks of stone and the tumbled remains of buildings peek through the scrub and tall grasses."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the holdings of Vornavis",
+    "wayto": {
+      "4626": "east",
+      "5050": "west"
+    },
+    "timeto": {
+      "4626": 0.2,
+      "5050": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      791,
+      383,
+      801,
+      393
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      2130020
+    ]
+  }
+}

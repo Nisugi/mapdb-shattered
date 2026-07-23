@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 16299,
+    "title": [
+      "[Hummingbird Pond, Bridgeover]"
+    ],
+    "description": [
+      "The lane dog-legs, edging the triangular courtyard.  Competing ovens within the cluster of homes lining the road send out aromas that would coax the most satiated mouth to water.  Groups of halflings stroll through the gardens, stopping to greet friends and admire the manicured grounds."
+    ],
+    "paths": [
+      "Obvious paths: north, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16297": "north",
+      "16298": "northwest"
+    },
+    "timeto": {
+      "16297": 0.2,
+      "16298": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1109,
+      692,
+      1127,
+      710
+    ],
+    "tags": [
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701318
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 9246,
+    "title": [
+      "[Northern Caravansary, West Wall]"
+    ],
+    "description": [
+      "A nonagonal tent with alternating black and white panels stands here, a little too close to the beast pens for the comfort of anyone with a normal sense of smell."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9245": "north",
+      "9247": "south",
+      "9270": "go tent"
+    },
+    "timeto": {
+      "9245": 0.2,
+      "9247": 0.2,
+      "9270": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      36,
+      408,
+      46,
+      418
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4746013
+    ]
+  }
+}

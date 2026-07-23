@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19759,
+    "title": [
+      "[Empath Guild, Courtyard]"
+    ],
+    "description": [
+      "Ornamental fruit trees flank the large glass-paned doors that lead into the hall.  A pair of marble benches rest beneath the shady arbor.  Nearly obscured by the trees is a small greenhouse, its steamed windows a stark contrast to the vivid colors of the courtyard."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19758": "go doors",
+      "19773": "northeast",
+      "19776": "southeast"
+    },
+    "timeto": {
+      "19758": 0.2,
+      "19773": 0.2,
+      "19776": 0.2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18815,
+    "title": [
+      "[Spitfire, Ship's Wheel]"
+    ],
+    "description": [
+      "The grand ship's wheel is a beauty, inlaid teak, modwir and maoral woods creating a complex pattern around the circumference.  Each of the wheel's spokes is tipped with a semi-precious stone, alternating amethysts, dreamstones and moonstones.  A glance inside the binnacle box, which supports the wheel, reveals a ship's compass and brass binnacle lamp.  The binnacle bell mounted on top of the box shines in the light, its pristine polish a testament to the care lavished on this vessel."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18772": "northwest",
+      "18799": "northeast"
+    },
+    "timeto": {
+      "18772": 0.2,
+      "18799": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      89,
+      674,
+      126,
+      711
+    ]
+  }
+}

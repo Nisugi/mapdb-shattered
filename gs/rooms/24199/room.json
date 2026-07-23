@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24199,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "The tireless dripping of subterranean water, brackish and cold, has worn rivulets out of the floor as it approaches a low cliffside descending to a lower portion of the cavern.  Little pools ripple with each falling droplet, none deeper than a handspan.  The water lends a faint mineral tang to the air that is sweetened by the unpleasant perfume of rot drifting from somewhere nearby."
+    ],
+    "paths": [
+      "Obvious exits: northwest, down"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24200": "down",
+      "24197": "northwest"
+    },
+    "timeto": {
+      "24200": 0.2,
+      "24197": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1597,
+      369,
+      1624,
+      394
+    ],
+    "uid": [
+      13041007
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 6201,
+    "title": [
+      "[Labyrinth, The Unending Path]"
+    ],
+    "description": [
+      "The pungent stench of decay has settled on this section of the tunnel, but its source remains hidden.  The path begins to decline steeply, heading deeper into the heart of the darkness."
+    ],
+    "paths": [
+      "Obvious exits: east, southeast",
+      "Obvious exits: southeast, west",
+      "Obvious exits: north, southeast",
+      "Obvious exits: northeast, southeast",
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "The Hidden Plateau",
+    "wayto": {
+      "6200": "southeast",
+      "6202": ";e move (XMLData.room_exits - [ 'southeast' ]).first"
+    },
+    "timeto": {
+      "6200": 0.2,
+      "6202": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      843,
+      302,
+      877,
+      336
+    ],
+    "tags": [
+      "black hook mushroom",
+      "creature:minotaur magi",
+      "creature:minotaur warrior",
+      "withered black mushroom"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 7350,
+    "title": [
+      "[Shadow Plain]"
+    ],
+    "description": [
+      "A muddy wallow covers most of the side of a small slope.  The deep muck is difficult to move through, making sucking noises as you labor on."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7349": "northwest",
+      "7351": "northeast",
+      "7369": "southeast",
+      "7371": "southwest"
+    },
+    "timeto": {
+      "7349": 0.2,
+      "7351": 0.2,
+      "7369": 0.2,
+      "7371": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1200,
+      916,
+      1208,
+      924
+    ],
+    "tags": [
+      "black-tipped wyrm thorn",
+      "creature:night mare",
+      "creature:shadow steed",
+      "longgrass",
+      "meta:forage-sensed:day:2022-09",
+      "petrified shadowstalk",
+      "some longgrass",
+      "some petrified shadowstalk",
+      "wyrm thorn"
+    ],
+    "uid": [
+      2160004
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 6247,
+    "title": [
+      "[Labyrinth, The Forge]"
+    ],
+    "description": [
+      "Stone pillars support the ceiling above, the wide girths strangled by dark vines.  Rusted and broken weapons, long since discarded, lie scattered haphazardly about the cobblestone floor."
+    ],
+    "paths": [
+      "Obvious exits: south",
+      "Obvious exits: northwest",
+      "Obvious exits: north",
+      "Obvious exits: northeast",
+      "Obvious exits: east",
+      "Obvious exits: southeast",
+      "Obvious exits: southwest",
+      "Obvious exits: west",
+      "Obvious exits: northwest"
+    ],
+    "location": "The Hidden Plateau",
+    "wayto": {
+      "6200": "go archway",
+      "6239": ";e move XMLData.room_exits.first"
+    },
+    "timeto": {
+      "6200": 0.2,
+      "6239": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      943,
+      501,
+      979,
+      537
+    ],
+    "tags": [
+      "black hook mushroom",
+      "creature:minotaur magi",
+      "creature:minotaur warrior",
+      "withered black mushroom"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3756,
+    "title": [
+      "[Thanatoph, Eastern Slope]"
+    ],
+    "description": [
+      "The trail continues to wrap itself around the mountain, collaring the eastern peak.  The peak looms directly above you, just out of reach from the trail.  Sheer stone walls make the climb to the peak from here impossible, but you can make out a narrow winding trail that reaches the peak to the southeast."
+    ],
+    "paths": [
+      "Obvious paths: southeast, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3731": "down",
+      "3755": "southeast"
+    },
+    "timeto": {
+      "3731": 0.2,
+      "3755": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      482,
+      859,
+      492,
+      869
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:mountain lion",
+      "creature:red bear",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4291043
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24364,
+    "title": [
+      "[A Dark Tunnel, Staircase]"
+    ],
+    "description": [
+      "It is very dark and cold here, and the steep stairs underfoot are very slippery."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24365": "go stairs",
+      "24360": "down"
+    },
+    "timeto": {
+      "24365": 0.2,
+      "24360": 0.2
+    },
+    "uid": [
+      13018024
+    ]
+  }
+}

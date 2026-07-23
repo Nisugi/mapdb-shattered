@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 20584,
+    "title": [
+      "[Bloodriven Village, Gloam Pike]"
+    ],
+    "description": [
+      "The dense conifer forests to the west serve as backdrop to the three-story buildings lining the cobblestone road.  Torches stand in iron holders that are precariously mounted into the cracked plaster, their black smoke staining the facades."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20581": "east",
+      "20586": "go stone shop",
+      "20635": "north",
+      "24184": "wooden building"
+    },
+    "timeto": {
+      "20581": 0.2,
+      "20586": 0.2,
+      "20635": 0.2,
+      "24184": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      572,
+      711,
+      601,
+      741
+    ],
+    "uid": [
+      8214521
+    ]
+  }
+}

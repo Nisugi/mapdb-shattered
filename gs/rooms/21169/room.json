@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21169,
+    "title": [
+      "[Reim Castle, West Wing]"
+    ],
+    "description": [
+      "Some tables, carved from mahogany, complement low wooden benches sitting next to them.  Atop each table is a collection of neatly stacked playing cards accompanied by a pile of colorful chips.  The crimson carpet ends here, while polished planks of knotted and burled hardwood continue onward towards the servants chambers."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21168": "north",
+      "21170": "southwest"
+    },
+    "timeto": {
+      "21168": 0.2,
+      "21170": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      241,
+      372,
+      255,
+      386
+    ]
+  }
+}

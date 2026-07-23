@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 701,
+    "title": [
+      "[Ta'Illistim, Sylvar Wey]"
+    ],
+    "description": [
+      "The nearby belltower dominates the view from the wey, its lapis-tiled spire sparkling in the moonlight.  A merchant's cart, its linen canopy folded down, is packed up for the night.",
+      "The nearby belltower dominates the view from the wey, its lapis-tiled spire sparkling in the day's light.  A merchant nearby sells brightly colored ribbons from her cart, occasionally calling out her wares in a musical voice."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "700": "southwest",
+      "702": "northeast"
+    },
+    "timeto": {
+      "700": 0.2,
+      "702": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      1186,
+      262,
+      1208,
+      282
+    ],
+    "uid": [
+      13100061
+    ]
+  }
+}

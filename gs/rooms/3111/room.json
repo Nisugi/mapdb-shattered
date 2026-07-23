@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3111,
+    "title": [
+      "[Abandoned Farm, Yard]"
+    ],
+    "description": [
+      "The ravine has swallowed up the remains of the wooden fencing, while its companion brambles rear up to climb the lowest branches of the trees at the edge of the yard."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3110": "southeast"
+    },
+    "timeto": {
+      "3110": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      756,
+      408,
+      766,
+      418
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4124031
+    ]
+  }
+}

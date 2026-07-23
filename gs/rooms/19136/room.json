@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19136,
+    "title": [
+      "[Albatross, Captain's Lounge]"
+    ],
+    "description": [
+      "Plush carpeting, dim lighting, and a low ceiling create an atmosphere of cozy sophistication.  A dark leather couch and a pair of wingback chairs cluster together to allow for intimate conversations away from the hustle and bustle of the rest of the riverboat.  Rosewood and mahogany doors are barely visible along the tapestry-covered walls."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19134": "north",
+      "19141": "go door"
+    },
+    "timeto": {
+      "19134": 0.2,
+      "19141": 0.2
+    },
+    "image": "albatross-1310186668.png",
+    "image_coords": [
+      432,
+      247,
+      467,
+      282
+    ]
+  }
+}

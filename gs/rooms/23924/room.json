@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23924,
+    "title": [
+      "[Moonsedge Castle, Study]"
+    ],
+    "description": [
+      "Beneath heavily curtained windows, a writing desk is scattered with letters.  Atop it, a heavy brass stamp lies on its side, still caked with grey-swirled crimson wax.  Candles burn in nooks and in several clusters on the stone floor but not in sufficient numbers to raise the illumination beyond a wavering golden glow."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23923": "east"
+    },
+    "timeto": {
+      "23923": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      1047,
+      228,
+      1067,
+      246
+    ],
+    "uid": [
+      4577249
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19075,
+    "title": [
+      "[Cavernhold, Hidden Beach]"
+    ],
+    "description": [
+      "This is a small beach on the eastern shore of a fast moving underground stream that gushes out of the rock face north of you and underneath a simple wooden bridge.  To the south can be heard the low, almost unearthly, rumble of a great waterfall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19074": "go recess",
+      "19086": "go bridge"
+    },
+    "timeto": {
+      "19074": 0.2,
+      "19086": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1158,
+      787,
+      1169,
+      799
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 1019,
+    "title": [
+      "[Western DragonSpine, Slope]"
+    ],
+    "description": [
+      "The air is bitterly cold and dry.  The edges of the dull grey clouds above shimmer bright silver, reflecting the moonlight.  Grass taking root in patches of dirt rustles softly as the strong breeze constantly blows around the mountain.  The uneven rock face and small ledge are noticeably smoothed by the sand and dirt that ride the unrelenting wind.",
+      "The air is cold and dry.  Grass taking root in patches of dirt rustles softly as the strong breeze constantly blows around the mountain.  Clouds created by the high peaks of the mountain range drift slowly through the sky.  The uneven rock face and small ledge are noticeably smoothed by the sand and dirt that ride the unrelenting wind."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "between Wehnimer's Landing and Zul Logoth",
+    "wayto": {
+      "1018": "northwest",
+      "1020": "climb crevice"
+    },
+    "timeto": {
+      "1018": 0.2,
+      "1020": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1364,
+      372,
+      1374,
+      382
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:centaur",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13002013
+    ]
+  }
+}

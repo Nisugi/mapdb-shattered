@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21881,
+    "title": [
+      "[Eastern Harbor, Pier One]"
+    ],
+    "description": [
+      "Bright violet canopies striped with grey are anchored to the tall pilings of the pier and sporadically bounce in the slight breeze that occasionally rises from off of the harbor.  Strung along the length of the fabric, tiny orbs glitter in the bright light of the day and reflect the light into rainbow swirls upon the whitewashed wood of the pier.  Descending towards a dock, a pair of smooth wooden steps slips through an arch hung with an elegant painted sign and is flanked by smooth wooden railings."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21879": "northeast",
+      "21882": "go steps",
+      "21883": "south"
+    },
+    "timeto": {
+      "21879": 0.2,
+      "21882": 0.2,
+      "21883": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3472,
+      2301,
+      3506,
+      2332
+    ],
+    "uid": [
+      3223015
+    ]
+  }
+}

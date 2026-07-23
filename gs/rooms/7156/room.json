@@ -1,0 +1,83 @@
+{
+  "room": {
+    "id": 7156,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The wide trail swings back to the northwest here.  From the north, you can hear the sound of crashing water.  A smaller path leads in that direction."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1287": "southwest",
+      "7157": "northeast"
+    },
+    "timeto": {
+      "1287": 0.2,
+      "7157": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1034,
+      429,
+      1044,
+      439
+    ],
+    "tags": [
+      "acantha leaf",
+      "blackberries",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bright red cranberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "cinnamon bark",
+      "creature:cockatrice",
+      "creature:lesser orc",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "slender twig",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some murkweed",
+      "some tree bark",
+      "some woth flower",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "striped heart mushroom",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "walnuts",
+      "white passionflower",
+      "wild chokecherry",
+      "wild orchid",
+      "willow twig",
+      "withered black mushroom",
+      "woth flower",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      15016
+    ]
+  }
+}

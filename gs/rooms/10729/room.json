@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 10729,
+    "title": [
+      "[Plains of Bone, Virktoth's Path]"
+    ],
+    "description": [
+      "To the west, a grand stairway begins to circle the hill.  Formed from the very earth, the steps are smooth like glass.  The grey earth of the hill crumbles with the slightest touch.  The steps are treacherous in the darkness.",
+      "To the west, a grand stairway begins to circle the hill.  Formed from the very earth, the steps are smooth like glass.  The grey earth of the hill crumbles with the slightest touch."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10707": "go breach",
+      "10730": "west"
+    },
+    "timeto": {
+      "10707": 0.2,
+      "10730": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      569,
+      113,
+      580,
+      123
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011023
+    ]
+  }
+}

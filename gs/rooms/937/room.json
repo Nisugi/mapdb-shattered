@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 937,
+    "title": [
+      "[Whistler's Pass, Tunnel]"
+    ],
+    "description": [
+      "The tunnel opens up suddenly as the ground drops away into a deep gorge below.  Rushing water rumbles down the gorge, the sound thundering in the tunnel's mouth and bouncing off the stone walls endlessly.  A rope bridge extends across the gorge, to a ledge just visible at the bridge's far end."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "936": "north",
+      "938": "go bridge"
+    },
+    "timeto": {
+      "936": 0.2,
+      "938": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      344,
+      806,
+      354,
+      816
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "mountain dryad",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13015036
+    ]
+  }
+}

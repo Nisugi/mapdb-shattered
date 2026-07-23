@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 18710,
+    "title": [
+      "[Catacombs, Office]"
+    ],
+    "description": [
+      "An intricately made brass and jade cauldron rests in the far corner of this room, emitting a blazing fire which, oddly, seems to give off no heat or smoke.  Directly in the center of the floor stands a masterfully carved black willow desk bearing three neatly stacked piles of papers, each held down with huge pieces of pale blue moonstone shaped into five-pointed stars.  On the back wall, a tapestry made from silk damask depicts scenes of nature."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "18709": "out"
+    },
+    "timeto": {
+      "18709": 0.2
+    }
+  }
+}

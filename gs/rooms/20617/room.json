@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20617,
+    "title": [
+      "[The Mar and Scar, Threshold]"
+    ],
+    "description": [
+      "Iron sconces line the stone walls, barely illuminating the narrow entryway.  Within the center of the room, a glass-topped red marble counter is draped with a cloth that spills out toward the floor.  A dark beaded curtain on the northern wall leads toward the back of the structure, while two passageways fork off around the curtain."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20615": "out",
+      "20618": "go curtain",
+      "20660": "northwest",
+      "20661": "northeast"
+    },
+    "timeto": {
+      "20615": 0.2,
+      "20618": 0.2,
+      "20660": 0.2,
+      "20661": 0.2
+    },
+    "uid": [
+      8212522
+    ]
+  }
+}

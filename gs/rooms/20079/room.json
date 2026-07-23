@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 20079,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Branches from a giant banyan tree to the southwest dominate the canopy ceiling, tying the upper level of vegetation together.  Very little light breaks through the woven roof and thick mist that shelters the forest.   Underneath, the ground is littered with debris dropped from above."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20006": "southwest"
+    },
+    "timeto": {
+      "20006": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1301,
+      500,
+      1320,
+      519
+    ]
+  }
+}

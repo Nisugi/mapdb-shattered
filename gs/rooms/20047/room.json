@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20047,
+    "title": [
+      "[Circle of Trees, Ground Level]"
+    ],
+    "description": [
+      "A teak tree rises up into the misty canopy above, its highest branches lost in the tangle of those of the neighboring trees.  Overgrowing the trunk, a layer of vines reaches all the way down to the forest floor and creeps into the nearby vegetation.  Ferns dot the landscape and the trail is lost for a moment before picking up again to either side."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20048": "go vines",
+      "20049": "go wagon",
+      "20050": "go pavilion",
+      "20051": "west"
+    },
+    "timeto": {
+      "20048": 0.2,
+      "20049": 0.2,
+      "20050": 0.2,
+      "20051": 0.2
+    }
+  }
+}

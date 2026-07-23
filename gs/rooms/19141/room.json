@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19141,
+    "title": [
+      "[Albatross, Dragon's Bones]"
+    ],
+    "description": [
+      "Candles flicker along the walls in alternating hunter green and crimson red crystal holders, casting a dim glow about the room.  A long table carved in a dragon motif dominates the chamber.  Hanging on the wall is a large poster flanked by a sign and a payoff chart."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19136": "out"
+    },
+    "timeto": {
+      "19136": 0.2
+    }
+  }
+}

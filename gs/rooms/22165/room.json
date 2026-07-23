@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 22165,
+    "title": [
+      "[Widowmaker's Road, Rapids]"
+    ],
+    "description": [
+      "Freshly hewn logs speed down the waters as they splash against the edge.  A small, slippery platform extends out over the waters, offering a place to attempt to jump onto the speeding projectiles.  A large warning sign is set precariously next to the rapids."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Widowmaker's Road",
+    "wayto": {
+      "21631": "south",
+      "22166": "jump"
+    },
+    "timeto": {
+      "21631": 0.2,
+      "22166": 0.2
+    },
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7119117
+    ]
+  }
+}

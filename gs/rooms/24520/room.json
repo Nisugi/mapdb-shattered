@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24520,
+    "title": [
+      "[Raining Caves, Rickety Bridge]"
+    ],
+    "description": [
+      "Bouncing with unbridled motion, this fragile link between the west ledge and north ledge quickly becomes a lifebuoy, evidenced by the haggard condition of the once-thick ropes that serve as railings.  An echoing drip-drop sound serves only to distract from the inability to see clearly in this mist-laden area of the cavern.  Slick walls glisten despite sufficient lighting, mostly due to silvery blue flecks imbedded into the stone."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24519": "go north ledge",
+      "24521": "go west ledge"
+    },
+    "timeto": {
+      "24519": 0.2,
+      "24521": 0.2
+    },
+    "uid": [
+      13150103
+    ]
+  }
+}

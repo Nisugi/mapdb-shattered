@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 10697,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "A tangle of now dry brambles climb up the corner of the outer wall.  The vines seem to have fought each other in their ascent of the wall.  The vines have wormed their way into every available crack, using their new holds to further their journey upwards.  Moonlight throws the corner into shadow, adding a sinister look to the brambles.",
+      "A tangle of now dry brambles climb up the corner of the outer wall.  The vines seem to have fought each other in their ascent of the wall.  The vines have wormed their way into every available crack, using their new holds to further their journey upward."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10696": "east",
+      "10698": "northwest"
+    },
+    "timeto": {
+      "10696": 0.2,
+      "10698": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      387,
+      327,
+      397,
+      338
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some angelica root",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011017
+    ]
+  }
+}

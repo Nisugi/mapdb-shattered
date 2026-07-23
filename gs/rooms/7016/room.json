@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 7016,
+    "title": [
+      "[Castle Darkstone, Parapet]"
+    ],
+    "description": [
+      "A large section of the wall has collapsed here, and the parapet along with it, perhaps due to enemy sabotage.  Although the wall is intact further to the west from here, further travel in that direction is quite impossible from here.  To the west lies the northwest guardtower."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7015": "west"
+    },
+    "timeto": {
+      "7015": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      331,
+      322,
+      341,
+      332
+    ],
+    "tags": [
+      "creature:stone gargoyle",
+      "meta:forage-sensed:day:2022-09",
+      "some acantha leaf"
+    ],
+    "uid": [
+      45159
+    ]
+  }
+}

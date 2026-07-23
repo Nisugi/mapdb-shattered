@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14820,
+    "title": [
+      "[Halcyon Hills, Lakefront]"
+    ],
+    "description": [
+      "The trees around you are thinner here, and you find yourself standing before a large, tranquil lake.  Bright silvery moonlight dances beautifully upon the water.  Several candles can be seen floating in the distance, their pale flames barely visible.  The shrill cry of a bird suddenly pierces the silence as it flies by with a large silvery fish in its beak.",
+      "The trees around you are thinner here, and find yourself standing before a large, tranquil lake.  Bright crimson sunlight dances beautifully upon the water.  Several candles can be seen floating in the distance, their pale flames barely visible.  The shrill cry of a bird suddenly pierces the silence as it flies by with a large silvery fish in its beak."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14817": "north",
+      "14821": "northeast"
+    },
+    "timeto": {
+      "14817": 0.2,
+      "14821": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      171,
+      761,
+      244,
+      808
+    ],
+    "uid": [
+      101011
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19049,
+    "title": [
+      "[Cavernhold, Corridor]"
+    ],
+    "description": [
+      "This long and narrow corridor runs roughly southeast to northwest.  It is dimly lit by clumps of a strange glowing fungus that grow on the walls and ceiling."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19048": "northwest",
+      "19050": "southeast"
+    },
+    "timeto": {
+      "19048": 0.2,
+      "19050": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      644,
+      1156,
+      653,
+      1167
+    ]
+  }
+}

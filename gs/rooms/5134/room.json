@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 5134,
+    "title": [
+      "[Vornavian Coast, Caverns]"
+    ],
+    "description": [
+      "The floor here, which has been polished to a smooth sheen, shows fine cracks through the surface.  Dust and sand collect in the corners of the hallway.  Huge stone panels carved into the walls depict a story."
+    ],
+    "paths": [
+      "Obvious exits: north, east, southwest"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5133": "southwest",
+      "5135": "east",
+      "5136": "north"
+    },
+    "timeto": {
+      "5133": 0.2,
+      "5135": 0.2,
+      "5136": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      266,
+      792,
+      276,
+      802
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red vornalite mushroom",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4202166
+    ]
+  }
+}

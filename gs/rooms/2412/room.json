@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 2412,
+    "title": [
+      "[Icemule Trace, South Road]"
+    ],
+    "description": [
+      "Several groups of adventurers jostle past you on their way through the South Gate.  The sounds of laughter from the west remind you of the inns and taverns back home.  You notice that the lowest part of the wall is darker stone than the top, a sign that this fortification was raised at some point in the past."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2411": "north",
+      "2413": "east",
+      "2486": "go gate",
+      "3438": "west"
+    },
+    "timeto": {
+      "2411": 0.2,
+      "2413": 0.2,
+      "2486": 0.2,
+      "3438": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      582,
+      1229,
+      618,
+      1265
+    ],
+    "tags": [
+      "advpickup",
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042225
+    ]
+  }
+}

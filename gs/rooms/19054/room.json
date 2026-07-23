@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19054,
+    "title": [
+      "[Cavernhold, Brewery]"
+    ],
+    "description": [
+      "This part of the chamber is used to make mushroom wine.  The brewery has a large press, cauldrons for boiling the mushrooms, filters, barrels and casks."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest, west, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "18993": "southwest",
+      "19055": "northwest",
+      "19062": "west",
+      "19063": "north"
+    },
+    "timeto": {
+      "18993": 0.2,
+      "19055": 0.2,
+      "19062": 0.2,
+      "19063": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      368,
+      690,
+      381,
+      701
+    ]
+  }
+}

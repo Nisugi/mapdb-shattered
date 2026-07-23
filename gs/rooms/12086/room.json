@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 12086,
+    "title": [
+      "[Old Ta'Faendryl, Northeast]"
+    ],
+    "description": [
+      "A huge, gnarled oak tree has forced its way over the crumbling remnants of the city wall.  It sits enthroned atop the mound of its fallen enemy with branches spread in exultant glory.  Oaken descendants cluster about it, like children at a grandsire's knee, creating a barrier as impenetrable as the conquered wall."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12083": "west",
+      "22467": "climb tree"
+    },
+    "timeto": {
+      "12083": 0.2,
+      "22467": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      869,
+      253,
+      879,
+      263
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some acantha leaf",
+      "some basal moss",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root",
+      "wild orchid",
+      "wood violet"
+    ],
+    "uid": [
+      17004109
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7057,
+    "title": [
+      "[Darkstone, Tunnel]"
+    ],
+    "description": [
+      "A narrow tunnel runs like a gash through the natural rock, intersecting here with a carved, dirt passage that leads off to the west. The passage slopes steeply upwards, and the jagged rocks provide a precarious foothold at best."
+    ],
+    "paths": [
+      "Obvious exits: west, up"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7056": "west",
+      "7058": "up"
+    },
+    "timeto": {
+      "7056": 0.2,
+      "7058": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      404,
+      791,
+      414,
+      801
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42521
+    ]
+  }
+}

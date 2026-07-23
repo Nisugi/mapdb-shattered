@@ -1,0 +1,95 @@
+{
+  "room": {
+    "id": 10869,
+    "title": [
+      "[River's Rest, Pavilion Grove]"
+    ],
+    "description": [
+      "A small, open-air pavilion stands near the center of a clearing in a grove of fragrant persimmon trees.  Tall columns of green riverstone are topped with a dome painted deep blue.  Ivy grows profusely in the narrow spaces between the columns, creating a leafy wall that conceals the interior of the pavilion.  Moonlight glints off something metallic behind the ivy.",
+      "A small, open-air pavilion stands near the center of a clearing in a grove of fragrant persimmon trees.  Tall columns of green riverstone are topped with a dome painted deep blue.  Ivy grows profusely in the narrow spaces between the columns, creating a leafy wall that conceals the interior of the pavilion.  Sunlight glints off something metallic behind the ivy."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the town of River's Rest",
+    "wayto": {
+      "10868": "east",
+      "10996": "go pavilion"
+    },
+    "timeto": {
+      "10868": 0.2,
+      "10996": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2527,
+      769,
+      2565,
+      806
+    ],
+    "tags": [
+      "acantha leaf",
+      "ambrominas leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red teaberry",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "flaeshorn berry",
+      "flaming violet",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of oats",
+      "heath aster",
+      "huckleberries",
+      "Imaera's Lace",
+      "ironfern root",
+      "luckbloom blossom",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "purple eggplant",
+      "raspberries",
+      "red clover blossom",
+      "rose-marrow root",
+      "round white eggplant",
+      "small daisy",
+      "small dandelion",
+      "small flower",
+      "small rose",
+      "small violet",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some murkweed",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "sprig of thanot",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "wavepetal blossom",
+      "white clover blossom",
+      "white lily",
+      "wild chokecherry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "wiregrass",
+      "withered black mushroom",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2101055
+    ]
+  }
+}

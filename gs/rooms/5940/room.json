@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 5940,
+    "title": [
+      "[Catacombs, Balcony]"
+    ],
+    "description": [
+      "Thick, clear slimy stuff covers both walls and floor in the room.",
+      "Thick, clear slimy stuff covers both walls and floor in the room.  A strange green glow seems to emanate eerily from within the unknown substance which illuminates this chamber.  Peering closely within the green slime, the fossilized remains of insects are visible.  Stone steps leading to a balcony, with skulls carefully placed in each corner, stand at the back of this room."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "5939": "northeast",
+      "5941": "southwest"
+    },
+    "timeto": {
+      "5939": 0.2,
+      "5941": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      149,
+      847,
+      155,
+      855
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14009025
+    ]
+  }
+}

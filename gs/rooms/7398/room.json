@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 7398,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "Darkness prevails as the tunnel winds deeper into the ground to the west.  A fair incline to the northeast is curiously marked with small clods of dirt and clay."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7397": "northeast",
+      "7434": "west"
+    },
+    "timeto": {
+      "7397": 0.2,
+      "7434": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1362,
+      190,
+      1372,
+      200
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss",
+      "some cave moss"
+    ],
+    "uid": [
+      2158002
+    ]
+  }
+}

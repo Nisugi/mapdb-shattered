@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 23869,
+    "title": [
+      "[Moonsedge, Ash Row]"
+    ],
+    "description": [
+      "Dried leaves whisper a dry susurrus as they skitter trepidatiously past shuttered businesses and boarded homes to either side of the street.  The shadows of the ash trees planted in loamy beds along the center of the row stretch long and strange in the moonlight.  Their leaves have almost filled the bed of a wagon that sits unattended in the middle of the roadway, forlornly dangling broken leather straps that ought to be attached to horses or mules."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, south, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23857": "west",
+      "23868": "south",
+      "23870": "north",
+      "23873": "southeast"
+    },
+    "timeto": {
+      "23857": 0.2,
+      "23868": 0.2,
+      "23870": 0.2,
+      "23873": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      437,
+      220,
+      457,
+      244
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577013
+    ]
+  }
+}

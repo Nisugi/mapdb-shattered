@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7234,
+    "title": [
+      "[Under Crypt, Tunnels]"
+    ],
+    "description": [
+      "Icicles have begun to form here from moisture dripping down from the graveyard above. Rather than the pure white of water, these are tinged with a faint red that makes you shudder at the thought of their source."
+    ],
+    "paths": [
+      "Obvious exits: north, south, southwest, northwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7228": "northwest",
+      "7230": "north",
+      "7232": "southwest",
+      "7233": "south"
+    },
+    "timeto": {
+      "7228": 0.2,
+      "7230": 0.2,
+      "7232": 0.2,
+      "7233": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      796,
+      532,
+      806,
+      542
+    ],
+    "tags": [
+      "cave moss",
+      "creature:arch wight",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "some cave moss",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18204
+    ]
+  }
+}

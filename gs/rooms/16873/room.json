@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16873,
+    "title": [
+      "[Cort's Emporium, Containers]"
+    ],
+    "description": [
+      "An enormous number of tables, most crafted from metal and the rest created from imported woods, stand side by side against the southern wall.  A small sign propped up on each table notes what materials were used and the name of the artisan that crafted the piece.  A sturdy cart stands by to help transport the customer purchases."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "wayto": {
+      "16870": "west",
+      "16872": "north",
+      "16874": "east"
+    },
+    "timeto": {
+      "16870": 0.2,
+      "16872": 0.2,
+      "16874": 0.2
+    }
+  }
+}

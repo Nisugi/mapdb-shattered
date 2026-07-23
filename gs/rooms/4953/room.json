@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 4953,
+    "title": [
+      "[Seethe Naedal, Winding Path]"
+    ],
+    "description": [
+      "The gravel covered path veers to the west to avoid a cluster of trees.  Tall grasses surround a fallen tree, a charred victim of a lightning strike.  Nearby, a pebble-lined stream winds its way through the tall grass like a snake.  Centered in the stream is a stepping stone aligned with the path.",
+      "The gravel covered path veers to the west to avoid a cluster of trees.  Tall grasses surround a fallen tree, a charred victim of a lightning strike.  Nearby, a pebble-lined stream crosses the path then continues to wind its way through the tall grass like a snake.  Reflected in the stream is the wavery image of a moon above.  Centered in the stream is a stepping stone aligned with the path."
+    ],
+    "paths": [
+      "Obvious paths: west, down"
+    ],
+    "location": "Seethe Naedal",
+    "wayto": {
+      "4952": "down",
+      "4954": "west"
+    },
+    "timeto": {
+      "4952": 0.2,
+      "4954": 0.2
+    },
+    "image": "en-sapphire-1658723758.png",
+    "image_coords": [
+      1366,
+      682,
+      1374,
+      690
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "crimson dragonstalk",
+      "golden aster",
+      "ironfern root",
+      "juicy plum",
+      "mountain dryad",
+      "pepperthorn root",
+      "small apple",
+      "small dandelion",
+      "sprig of columbine",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of monkeyflower",
+      "wild pink geranium",
+      "wild sage",
+      "yellow primrose"
+    ],
+    "uid": [
+      13025007
+    ]
+  }
+}

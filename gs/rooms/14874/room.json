@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 14874,
+    "title": [
+      "[Arboretum, Path]"
+    ],
+    "description": [
+      "Flowering shrubs of all sorts are intermixed with verdant evergreen bushes to create a balanced palette of color to be enjoyed by those wandering the wide dirt path.  Stately oaks and elms fill the open places a bit farther back from the trail, and a glimpse of what looks like a fruit orchard can be seen in the distance."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14870": "west",
+      "14875": "southeast",
+      "14876": "northeast"
+    },
+    "timeto": {
+      "14870": 0.2,
+      "14875": 0.2,
+      "14876": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      651,
+      472,
+      676,
+      497
+    ],
+    "uid": [
+      101084
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 20262,
+    "title": [
+      "[Caligos Isle, Landing]",
+      "[Caligos Isle, Rockslide]"
+    ],
+    "description": [
+      "A naturally steep embankment connecting the island slope with the shoreline has been made safe for visitors with the addition of a sturdily constructed egress of pine planking and some carved stone steps leading down towards the sea, complete with handrailings and lanterns for nightime travel.  Steep cliffs rise to the inland areas, though a heavy, silvery grey fog obscures what lies above.  Narrow pathways of broken stones to the east and west lead off toward the rest of the island.",
+      "A naturally steep embankment connecting the island slope with the shoreline has been made safe for visitors with the addition of a sturdily constructed egress of pine planking and some carved stone steps leading down towards the sea.  Bright lanterns swaying in the sea breezes provide the only respite from the encompassing darkness.  Steep cliffs rise to the inland areas, though the blackness of night obscures what lies above.  Narrow, broken stone pathways to the east and west lead off toward the rest of the island.",
+      "The sloping pathway abruptly ends in a pile of broken rock and sediment.  A rusty copper trident juts out of the debris, broken and mangled from the sheer force of the rockslide.  Where once there was a solid crag, there is now a steep and narrow gully that cuts into the mountainous terrain in a direct line upward.",
+      "The sloping pathway abruptly ends in a pile of broken rock and sediment.  Barely visible in the dim light, a rusty copper trident juts out of the debris, broken and mangled from the sheer force of the rockslide.  Where once there was a solid crag, there is now a steep and narrow gully that cuts into the mountainous terrain in a direct line upward."
+    ],
+    "paths": [
+      "Obvious paths: east, west",
+      "Obvious paths: north, south"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20261": "go steps",
+      "20263": "go tent",
+      "20266": "west",
+      "20274": "east",
+      "20373": "south",
+      "20382": "north"
+    },
+    "timeto": {
+      "20261": 0.2,
+      "20263": 0.2,
+      "20266": 0.2,
+      "20274": 0.2,
+      "20373": 0.2,
+      "20382": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      272,
+      596,
+      285,
+      609
+    ]
+  }
+}

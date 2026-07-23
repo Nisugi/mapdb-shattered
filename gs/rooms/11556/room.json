@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 11556,
+    "title": [
+      "[Maelstrom Bay, Rocky Beach]"
+    ],
+    "description": [
+      "The narrow inlet is sheltered from the large swells and waves of Maelstrom Bay by a rocky reef.  The beach is comprised of small black and grey stones.  The gentle action of the waves washing up on the beach creates a continuous rattle as the stones abrade each other.  Moonlight glints off the stony beach, making it seem to sparkle.  Tall bluffs and cliffs rise to the east.  A much-battered ship...a carrack of krolvin design...is careened awkwardly on the beach.",
+      "The narrow inlet is sheltered from the large swells and waves of Maelstrom Bay by a rocky reef.  The beach is comprised of small black and grey stones.  The gentle action of the waves washing up on the beach creates a continuous rattle as the stones abrade each other.  The sun glints off the stony beach, making it seem to sparkle.  Tall bluffs and cliffs rise to the east.  A much-battered ship...a carrack of krolvin design...is careened awkwardly on the beach."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Shattered Moors",
+    "wayto": {
+      "11555": "east",
+      "11557": ";e empty_hands\nmove 'climb mast'\nfill_hands"
+    },
+    "timeto": {
+      "11555": 0.2,
+      "11557": 0.6
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      131,
+      829,
+      141,
+      839
+    ],
+    "tags": [
+      "acantha leaf",
+      "banana leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "calamia fruit",
+      "creature:krolvin corsair",
+      "creature:krolvin slaver",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of blueberries",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small coconut",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      420001
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19042,
+    "title": [
+      "[Cavernhold, Main Hall]"
+    ],
+    "description": [
+      "This is the southern end of a large, and very dark, chamber.  The dim light cast by the several growths of odd fungus that cling tenaciously to the ceiling of this room does little to illuminate the area."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, south, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19035": "northwest",
+      "19043": "north",
+      "19044": "south",
+      "19048": "northeast"
+    },
+    "timeto": {
+      "19035": 0.2,
+      "19043": 0.2,
+      "19044": 0.2,
+      "19048": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      580,
+      1155,
+      591,
+      1167
+    ]
+  }
+}

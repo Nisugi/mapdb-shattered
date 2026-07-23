@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23326,
+    "title": [
+      "[Sewage Drain]"
+    ],
+    "description": [
+      "An open iron grate unsucessfully bars the path forward, its hinges long since shattered by some heavy object.  A glance out of the opening reveals a fairly substantial drop to the alley below, however."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "5916": "go grate",
+      "23325": "south"
+    },
+    "timeto": {
+      "5916": 0.2,
+      "23325": 0.2
+    },
+    "image": "en-vaalor-rogue-guild.png",
+    "image_coords": [
+      1016,
+      843,
+      1055,
+      881
+    ],
+    "uid": [
+      267105
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 3665,
+    "title": [
+      "[Gatehouse]"
+    ],
+    "description": [
+      "On either side of the gatehouse runs the cobblestone street to the tall, wrought iron gates that protect it.  The small gatehouse has been painted in a muted yellow hue and tiled in terra cotta.  Two guards man the entrance to the town, their demeanor a distant politeness as they nod to passersby.",
+      "Flanked on the east and west by guard towers, the small gatehouse stands silent sentry over the tall wrought iron gates that separate the encroaching jungle from the cobblestone streets of the town.  Painted in muted hues of yellow and crowned with terracotta tiles, the tiny structure provides shelter for a pair of guards that stand rigidly at attention."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "wayto": {
+      "3664": "north",
+      "3666": "east",
+      "3667": "west",
+      "17518": "go gates"
+    },
+    "timeto": {
+      "3664": 0.2,
+      "3666": 0.2,
+      "3667": 0.2,
+      "17518": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2772,
+      2161,
+      2810,
+      2198
+    ]
+  }
+}

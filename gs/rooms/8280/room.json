@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 8280,
+    "title": [
+      "[Lower Trollfang, Forest]"
+    ],
+    "description": [
+      "Dark, straight stands of pine trees close in around you, instilling a sense of claustrophobia and dread.  The dense canopy of the pine forest filters out any natural light, shading all in perpetual gloom.  A rough path leads east, where the trees seem to thin out slightly."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8279": "west",
+      "8281": "go path"
+    },
+    "timeto": {
+      "8279": 0.2,
+      "8281": 0.2
+    },
+    "image": "wl-spider_temple-1264234799.png",
+    "image_coords": [
+      881,
+      1387,
+      891,
+      1397
+    ],
+    "tags": [
+      "banana leaf",
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of blueberries",
+      "handful of currants",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some acantha leaf",
+      "some calamia fruit",
+      "some haphip root",
+      "some motherwort",
+      "some torban leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      12051
+    ]
+  }
+}

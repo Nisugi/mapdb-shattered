@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 19724,
+    "title": [
+      "[Solano Hall, Water Garden]"
+    ],
+    "description": [
+      "Emerging from a hole in the wall, the descent of the waterfall slows abruptly, caught on ledges that jut from the wall, before flowing to the floor.  Rivulets wander through fine crevices, feeding pale toadstools, mushrooms, moss, and fungus, while a serpentine bench winds throughout.  Though white is the primary plant color, all the hues of the rainbow appear in speckles, resembling dollops of whipped cream dotted with jellied candies.  The rivulets join near an octagonal stone receptacle to plunge into a hole in the floor."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "19720": "east",
+      "19725": "west"
+    },
+    "timeto": {
+      "19720": 0.2,
+      "19725": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      2668,
+      753,
+      2811,
+      814
+    ],
+    "uid": [
+      4002408
+    ]
+  }
+}

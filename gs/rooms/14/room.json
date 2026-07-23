@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 14,
+    "title": [
+      "[Ta'Illistim, Erissian Var]"
+    ],
+    "description": [
+      "A small blue slate-clad manor house sits back from the var, apparently enjoying a second life as a shop judging from the small mithglin sign posted on the front steps.  Sweet-smelling fruit trees frame the manor's rough-hewn slate facade.  Tiny glaesine globes mounted on small iron stakes cast a gentle glow across the area.",
+      "A small blue slate-clad manor house sits back from the var, apparently enjoying a second life as a shop judging from the small mithglin sign posted on the front steps.  Sweet-smelling fruit trees frame the manor's rough-hewn slate facade."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13": "west",
+      "15": "east",
+      "13237": "go house"
+    },
+    "timeto": {
+      "13": 0.2,
+      "15": 0.2,
+      "13237": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      632,
+      547,
+      653,
+      568
+    ],
+    "tags": [
+      "boutique"
+    ],
+    "uid": [
+      13100088
+    ]
+  }
+}

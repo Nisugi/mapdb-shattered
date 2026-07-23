@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24234,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "The passage winds around a tiered rock formation that forms a natural series of jutting limestone shelves.  Water bubbles up from the topmost tier, hissing and spitting a fine mist at erratic intervals, and sloshes over into the lower shelves.  Colorful mineral deposits trail in layered streaks down the stone, bracketing thin streams of noxious water that diffuse across the tunnel floor."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24222": "southwest",
+      "24235": "north"
+    },
+    "timeto": {
+      "24222": 0.2,
+      "24235": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1190,
+      314,
+      1220,
+      340
+    ],
+    "uid": [
+      13041124
+    ]
+  }
+}

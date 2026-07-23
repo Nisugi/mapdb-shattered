@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21809,
+    "title": [
+      "[Czeroth Labyrinth, Cavity]"
+    ],
+    "description": [
+      "Irregular angles have been carved through ebon granite deep below the DragonSpine in search of some unseen precious material.  Rocky debris litters the floor of this cavity as it twists deep below the surface increasing the treacherousness of its footing.  Claustrophobic darkness envelops the cramped area."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "9607": "go crev",
+      "21400": "northeast"
+    },
+    "timeto": {
+      "9607": 0.2,
+      "21400": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      5,
+      241,
+      30,
+      270
+    ],
+    "tags": [
+      "meta:mapcategory:Zul Logoth",
+      "meta:mapname:Zul Logoth - Czeroth Labyrinth",
+      "meta:mapshortname:Czeroth Labyrinth"
+    ],
+    "uid": [
+      13007201
+    ]
+  }
+}

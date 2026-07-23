@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 7006,
+    "title": [
+      "[Castle Darkstone, Outer Ward]"
+    ],
+    "description": [
+      "This space lies in between the inner and outer curtain walls of the castle.  The air here is damp and cold, and the wind blows constantly.  Ominous scratches in the inner curtain wall make you wonder if the castle really is abandoned.  To the east is the northeast guardtower, and to the outer ward continues to the west."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7005": "west",
+      "7007": "east"
+    },
+    "timeto": {
+      "7005": 0.2,
+      "7007": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      595,
+      375,
+      605,
+      385
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:lesser stone gargoyle",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45112
+    ]
+  }
+}

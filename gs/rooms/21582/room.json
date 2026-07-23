@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 21582,
+    "title": [
+      "[Kraken's Fall, South Arm Road]"
+    ],
+    "description": [
+      "Starlight spills across the roof of a tall oak warehouse that dominates the cobblestone road, the structure quiet and dark save for a single lantern that can be glimpsed from one of the windows.  Piles of wooden planks, oilcloth bundled packages, and various crates surround the building, though the entry is left clear and free of debris.  Flaeshorn vines mingle with morning glories around a wrought iron lamppost whose lanterns has been shattered by the invasion of the showy tendrils."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21567": "west",
+      "21579": "north",
+      "21580": "south",
+      "21583": "go warehouse",
+      "21584": "east"
+    },
+    "timeto": {
+      "21567": 0.2,
+      "21579": 0.2,
+      "21580": 0.2,
+      "21583": 0.2,
+      "21584": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      604,
+      373,
+      618,
+      386
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118224
+    ]
+  }
+}

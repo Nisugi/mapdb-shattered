@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 1260,
+    "title": [
+      "[Zul Logoth, Marcasite Tunnel]"
+    ],
+    "description": [
+      "Smooth granite walls taper into a narrow passageway.  Through the tunnel visible ahead, mining carts careen past upon a set of metal rails, screeching and whining their way under the DragonSpine.  Several dwarves move about the tunnel, efficiently getting passengers loaded and keeping the carts moving along."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "994": "west",
+      "1261": ";e dothistimeout 'buy ticket', 5, /^You already bought a ticket.$|^The dwarf .*You now have passage/; bug = true; 300.times { sleep 0.1; if clear.any? { |line| line =~ /^You hastily enter the mining cart./ }; bug = false; break; end }; unless bug; 3600.times { sleep 0.1; break if clear.any? { |line| line =~ /^You hastily exit the cart/ } }; end"
+    },
+    "timeto": {
+      "994": 0.2,
+      "1261": 180.0
+    },
+    "tags": [
+      "silver-cost:1261:1000"
+    ]
+  }
+}

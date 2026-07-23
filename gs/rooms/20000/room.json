@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20000,
+    "title": [
+      "[Monsoon Jungle, Canopy Approach]"
+    ],
+    "description": [
+      "The onset of the jungle wilderness is sudden, making the nearby existence of civilization seem a fantastical concept.  Green dominates the entirety of the rainforest setting, with a thick leaf canopy formed by the verdant growth of tall trees filtering any light into that color as well.  The drone of insects provides a subtle natural music, low and buzzing.  In the distance a haze of fog nearly obscures the view of the coast."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, down"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "19989": "down",
+      "20001": "southeast",
+      "20002": "east"
+    },
+    "timeto": {
+      "19989": 0.2,
+      "20001": 0.2,
+      "20002": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1061,
+      180,
+      1080,
+      199
+    ]
+  }
+}

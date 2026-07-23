@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21086,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "Prickly shrubs camouflage a large hole in one side of a cramped, one-room jail cell with iron bars fitted across the windows.  Cater-cornered to some sturdy, wooden stocks, a rough-hewn oak platform supports a podium hung with a faded banner.  A well-traveled path leads away from the square and into a thick copse of trees at the bottom of a steep hillside."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21073": "west",
+      "21080": "south"
+    },
+    "timeto": {
+      "21073": 0.2,
+      "21080": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      736,
+      802,
+      749,
+      814
+    ]
+  }
+}

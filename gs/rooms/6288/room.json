@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6288,
+    "title": [
+      "[Dirt Mines, Dark Tunnel]"
+    ],
+    "description": [
+      "The air is thick with the scent of earth and the walls are warm and crumbly to the touch.  A few rickety timbers prop up the ceiling and walls where the earth seems to long to embrace itself again, along with any surface creatures foolish enough to stand in the way."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "6287": "southwest",
+      "6289": "north"
+    },
+    "timeto": {
+      "6287": 0.2,
+      "6289": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      256,
+      165,
+      266,
+      175
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant rat",
+      "creature:kobold",
+      "creature:rabid squirrel",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pothinir grass",
+      "some bur-clover root",
+      "some cave moss",
+      "some pothinir grass",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      372006
+    ]
+  }
+}

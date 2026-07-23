@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 11332,
+    "title": [
+      "[Citadel, Gardens]"
+    ],
+    "description": [
+      "A tall oak tree stands near the wall, its upper limbs reaching out to the top of the stone.  Smaller trees, mostly fruit trees dwarfed by its size, surround the oak like children protected by its shadow."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11331": "northeast",
+      "11333": "southeast"
+    },
+    "timeto": {
+      "11331": 0.2,
+      "11333": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1006,
+      902,
+      1016,
+      912
+    ],
+    "tags": [
+      "bunch of wild grapes",
+      "creature:greater ghoul",
+      "creature:zombie rolton",
+      "dark pink rain lily",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "fragrant white lily",
+      "genkew mushroom",
+      "handful of blueberries",
+      "handful of elderberries",
+      "handful of walnuts",
+      "kylan berry",
+      "oxblood lily",
+      "slender twig",
+      "small wild rose",
+      "some acantha leaf",
+      "some alder bark",
+      "some angelica root",
+      "some basal moss",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some torban leaf",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "trollfear mushroom",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      2102053
+    ]
+  }
+}

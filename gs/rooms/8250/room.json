@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 8250,
+    "title": [
+      "[Wolves' Den, Bedchamber]"
+    ],
+    "description": [
+      "The collapsed remains of a double bed lie next to a small table.  The air is still and cold."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Wolves' Den",
+    "wayto": {
+      "8235": "out"
+    },
+    "timeto": {
+      "8235": 0.2
+    },
+    "uid": [
+      390029
+    ]
+  }
+}

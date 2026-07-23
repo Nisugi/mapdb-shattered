@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 19591,
+    "title": [
+      "[Cleric Guild, Master's Hall]"
+    ],
+    "description": [
+      "Cleverly designed to take advantage of the native heat inevitably given off by the walls, a narrow planter defines a rectangle in the middle of the room.  Within the rectangle's confines the temperature drops noticeably, allowing the hierophants to await their students in comfort."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19580": "east",
+      "19601": "north"
+    },
+    "timeto": {
+      "19580": 0.2,
+      "19601": 0.2
+    },
+    "tags": [
+      "cleric alchemy masters"
+    ]
+  }
+}

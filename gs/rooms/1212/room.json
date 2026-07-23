@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 1212,
+    "title": [
+      "[Upper Trollfang, Winding Trees]"
+    ],
+    "description": [
+      "Harsh gusts of wind cut through the trees causing you to shiver not only from the cold but from the shrill eerie music in the air.  Several stalwart modwirs seem to be the source of the songs for they stand against the fast moving air, vibrating in defiance.  Somewhere in the distance, you hear a bell clanking along with the singing trees."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1211": "west",
+      "1213": "southeast"
+    },
+    "timeto": {
+      "1211": 0.2,
+      "1213": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      760,
+      952,
+      770,
+      962
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "creature:tree spirit",
+      "ephlox moss",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "some ephlox moss",
+      "some wolifrew lichen",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      2123003
+    ]
+  }
+}

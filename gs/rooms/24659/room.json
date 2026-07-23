@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24659,
+    "title": [
+      "[Maintenance Room]"
+    ],
+    "description": [
+      "Walls of pegboards dominate this workshop, each one overflowing with tools, spare parts, and half-assembled contraptions.  Exposed insulation covers the ceiling in a patchwork of off-white tufts, lending a makeshift, industrial atmosphere.  Power outlets dot nearly every surface, from waist-level panels to overhead strips.  In the center, a Healbot Charging Station 3000 stands apart, requiring no cable or socket -- its wireless technology renders the surrounding tangle of cords almost obsolete."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "24655": "out"
+    },
+    "timeto": {
+      "24655": 0.2
+    },
+    "uid": [
+      13040110
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20152,
+    "title": [
+      "[Cloud Forest, Glow Worm Gully]"
+    ],
+    "description": [
+      "Thick, verdant tree ferns line the upper edge of this dank gully.  Both thick earth banks lean over, creating a dark, cave-like area.  Long strings of glowworms hang from above, giving off a soft luminescent light.  Tiny fungus gnats fly about from place to place, occasionally getting caught in the sticky threads.  The moist dirt easily gives way underfoot, releasing the scent of decomposing greenery."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20151": "southeast",
+      "20161": "east"
+    },
+    "timeto": {
+      "20151": 0.2,
+      "20161": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      760,
+      1600,
+      781,
+      1620
+    ]
+  }
+}

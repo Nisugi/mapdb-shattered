@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 16744,
+    "title": [
+      "[Aradhul Road, Forest Trail]"
+    ],
+    "description": [
+      "Tall trees press in on the narrow trail, threatening to overtake it and return the forest to its completely natural state.  Enough light filters through the thick canopy of leaves, branches, and vines to aid in the growth of dense greenery that carpets the forest floor."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16743": "northeast",
+      "16745": "south",
+      "21366": "go fog"
+    },
+    "timeto": {
+      "16743": 0.2,
+      "16745": 0.2,
+      "21366": 0.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      652,
+      708,
+      680,
+      731
+    ]
+  }
+}

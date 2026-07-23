@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 16820,
+    "title": [
+      "[Castle Dungeons, Cell]"
+    ],
+    "description": [
+      "You find yourself in a small cell.  A sleeping pallet that is ten feet long lays along the north wall covered with straw now decomposed and black.  Lying in the corner you see a battered, oversize iron cup and plate.  A sudden flare from the torch in the hall highlights something reddish on the wall."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "16814": "south"
+    },
+    "timeto": {
+      "16814": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      573,
+      352,
+      583,
+      362
+    ],
+    "tags": [
+      "creature:phantasma",
+      "creature:skeletal lord",
+      "creature:skeletal warhorse",
+      "creature:spectral monk"
+    ]
+  }
+}

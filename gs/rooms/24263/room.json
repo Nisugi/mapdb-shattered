@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24263,
+    "title": [
+      "[Crystalline Depths, Terrace]"
+    ],
+    "description": [
+      "Clouds of mephitic vapor whisk over the exotic stone of the raised terrace, but do not seem to disturb the churning mass of kiramon larvae swarming its surface.  Most of the distended bodies are as pale as a fish's belly, but a few are the color of dried blood or burnt umber.  They leave trails of translucent sludge behind that slicks the stones as they wriggle.  Their evident source is a forest of dry and cracked wax chambers below the terrace."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24264": "west",
+      "24271": "south",
+      "24262": "northeast"
+    },
+    "timeto": {
+      "24264": 0.2,
+      "24271": 0.2,
+      "24262": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      399,
+      529,
+      431,
+      555
+    ],
+    "uid": [
+      13041310
+    ]
+  }
+}

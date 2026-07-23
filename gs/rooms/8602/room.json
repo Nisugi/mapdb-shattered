@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 8602,
+    "title": [
+      "[Krag Slopes, Dark Cave]"
+    ],
+    "description": [
+      "Within the breach, an odious smell makes breathing a supreme effort.  A half-eaten carcass of some undistinguishable animal protrudes from a recess on the far wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6125": "go breach",
+      "8603": "go recess"
+    },
+    "timeto": {
+      "6125": 0.2,
+      "8603": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1501,
+      360,
+      1537,
+      396
+    ],
+    "tags": [
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      495021
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 11529,
+    "title": [
+      "[Reef, Submerged Passageway]"
+    ],
+    "description": [
+      "Several inches of water cover the floor of this tall, narrow grotto formed in the coral reef.  The sun filters through cracks overhead and reflects off the water, casting strange shadows that dance on the water as it ebbs and flows.  Small fish flash among the pink and orange coral like living darts.  The grotto extends north."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Ruined Tower",
+    "wayto": {
+      "11477": ";e empty_hands\nmove 'go opening'",
+      "11528": "north"
+    },
+    "timeto": {
+      "11477": 0.2,
+      "11528": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      900,
+      1090,
+      910,
+      1100
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:hisskra chieftain",
+      "creature:hisskra warrior",
+      "creature:water wyrd",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      305001
+    ]
+  }
+}

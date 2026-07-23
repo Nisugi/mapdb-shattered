@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 357,
+    "title": [
+      "[East Row, Holly Road]"
+    ],
+    "description": [
+      "The profusion of holly hedges to the east and west come to an abrupt halt, held at bay by four gaudy, miniature spinewood tree replicas in ceramic pots.  Uncharacteristically, the intersection is paved in cobblestones, creating a courtyard effect out of the area."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "353": "north",
+      "359": "west",
+      "360": "east",
+      "361": "south"
+    },
+    "timeto": {
+      "353": 0.2,
+      "359": 0.2,
+      "360": 0.2,
+      "361": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1423,
+      118,
+      1433,
+      128
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731024
+    ]
+  }
+}

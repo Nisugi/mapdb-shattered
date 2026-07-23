@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 22795,
+    "title": [
+      "[Moorlyn]"
+    ],
+    "description": [
+      "Floating lazily from the east, dying embers fall to the ground and release an unsettling whisper of hisses that lingers in the air.  A wooden fleet lies in wait behind a row of monstrous golden curls willow trees, their coiled and lengthy appendages swaying relentlessly in search of unsuspecting prey but receding at the first sign of defeat.  Dangling from a low-hanging limb, a rusted placard creaks noisily with each bend."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22794": "west",
+      "22796": "east",
+      "23105": "go painted wagon",
+      "23550": "go gold-trimmed wagon"
+    },
+    "timeto": {
+      "22794": 0.2,
+      "22796": 0.2,
+      "23105": 0.2,
+      "23550": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1148,
+      710,
+      1171,
+      730
+    ],
+    "tags": [
+      "amber-hued mushroom",
+      "auroral starflowers",
+      "cerulean starflowers",
+      "dark cyan mistbloom",
+      "deep plum direbloom",
+      "fairy's skirt mushroom",
+      "gold-cored ruby starflowers",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "misty pink dreamphlox",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "pearly green vine",
+      "pink and violet mushroom",
+      "rainbow-striped mushroom",
+      "red pincushion moss",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "spectral violet dreamphlox",
+      "tangerine mushroom",
+      "teal pincushion moss",
+      "turquoise vine",
+      "violet-tipped starflowers",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083067
+    ]
+  }
+}

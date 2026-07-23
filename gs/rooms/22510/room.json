@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22510,
+    "title": [
+      "[The Gilded Gladiator, Protect]"
+    ],
+    "description": [
+      "Several half-bust displays stand tall on the counters flanking the walkway deeper into the shop, their shorn necks adorned with a variety of metals and gems of remarkably quality.  Over one counter is a row of yew pegs and a line of filigreed hooks over the other, while a silver-framed round mesh display sits on a pedestal atop the second marble top.  A gold-framed vellum sign stands stoically at the end of one counter."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22507": "south",
+      "22511": "north"
+    },
+    "timeto": {
+      "22507": 0.2,
+      "22511": 0.2
+    },
+    "uid": [
+      8212313
+    ]
+  }
+}

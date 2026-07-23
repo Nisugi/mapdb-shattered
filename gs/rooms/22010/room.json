@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 22010,
+    "title": [
+      "[Hinterwilds, Hoarbriar]"
+    ],
+    "description": [
+      "Great brambles grow to either side of the poorly marked path through the thick briar.  Their snatching thorns are brittle and coated with a sheen of ice that makes them look like fanciful confections of crystal, but their bite is as cruel as that of the knifing gale.  A few iceblossoms peek from within the tangled growth as if taunting from their spiked sanctuaries."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21997": "northeast",
+      "22011": "southwest",
+      "22013": "south",
+      "22017": "southeast"
+    },
+    "timeto": {
+      "21997": 0.2,
+      "22011": 0.2,
+      "22013": 0.2,
+      "22017": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      861,
+      920,
+      876,
+      936
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503147
+    ]
+  }
+}

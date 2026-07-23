@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22285,
+    "title": [
+      "[Roughened Path]"
+    ],
+    "description": [
+      "Wrought iron baskets set upon sturdy poles hold aloft burning thistle, thatch, and wood, the fiery mixture providing ample lighting along the muddy track.  Brisk arctic winds whip through the open glade to the east and southeast, setting the colorful pennants that line the track to snapping and causing the illuminating fires to gutter and hiss.  Silvery moonlight paints the faces of the fresh stumps that dot the landscape to create a sea of mini-moons in the snow and grass."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22280": "northeast",
+      "22286": "go boutique",
+      "22287": "go tent",
+      "22288": "go pavilion",
+      "22289": "southwest"
+    },
+    "timeto": {
+      "22280": 0.2,
+      "22286": 0.2,
+      "22287": 0.2,
+      "22288": 0.2,
+      "22289": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      296,
+      744,
+      338,
+      787
+    ],
+    "uid": [
+      8208702
+    ]
+  }
+}

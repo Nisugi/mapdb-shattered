@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 20151,
+    "title": [
+      "[Cloud Forest, High Crag]"
+    ],
+    "description": [
+      "Thick layers of vegetation cover the base of this steep, rugged mass of rock, making movement difficult over the hidden terrain.  Several trees with scaly bark stretch outward, leaning over the sharp descent to the forest below.  Only rare breezes blow through the area, giving an occasional moment's relief from the stifling heat of the humid forest."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southwest, west, northwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20150": "northeast",
+      "20152": "northwest",
+      "20153": "west",
+      "20159": "southwest",
+      "20161": "north"
+    },
+    "timeto": {
+      "20150": 0.2,
+      "20152": 0.2,
+      "20153": 0.2,
+      "20159": 0.2,
+      "20161": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      840,
+      1679,
+      861,
+      1698
+    ]
+  }
+}

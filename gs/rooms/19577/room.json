@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19577,
+    "title": [
+      "[Cleric Guild, Prayer Room]"
+    ],
+    "description": [
+      "The walls, floor, and ceiling of the chamber are formed entirely from rainbow glaes.  The glaes shimmers about you like a sphere of magic, miraculous in its perfection.  Small statues wrought in colored glaes have been set into the walls, each a representation of one of the deities of Liabo."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19576": "southeast",
+      "19578": "northwest"
+    },
+    "timeto": {
+      "19576": 0.2,
+      "19578": 0.2
+    }
+  }
+}

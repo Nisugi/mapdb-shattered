@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18208,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "Serious and stately, this part of the garden is decorated with a number of fine statues, each of them depicting a scene from Elanthian history and mythology.  A black obsidian monolith catches your attention, as much for its striking beauty as for it being so different from the other elegant works here."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "wayto": {
+      "18207": "northwest",
+      "18209": "southeast"
+    },
+    "timeto": {
+      "18207": 0.2,
+      "18209": 0.2
+    },
+    "uid": [
+      312005
+    ]
+  }
+}

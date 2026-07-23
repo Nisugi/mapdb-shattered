@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20997,
+    "title": [
+      "[Phoen's Sunset]"
+    ],
+    "description": [
+      "Sunstone slabs stand at attention, defining the perimeter of this shrine.  The west side opens onto the entrance walkway and an unhindered view of the sun when it sets over the rampart walls.  Copper braziers have been placed at three of the four compass points, the exception being the west, where a red-flecked sunstone altar stands."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20996": "go walkway"
+    },
+    "timeto": {
+      "20996": 0.2
+    }
+  }
+}

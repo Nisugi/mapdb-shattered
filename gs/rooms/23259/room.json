@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23259,
+    "title": [
+      "[Clovertooth Hall, Upper Gallery]"
+    ],
+    "description": [
+      "From the eastern portion of the upper gallery, the features of the dark riverstone statue in the center of the lobby below are difficult to discern.  A broad runner of heavy blue wool with a silver border follows the curve of the pathway, proceeding past the cedar door to the town censor's office.  Nooks in the walls hold vases full of edelweiss and resting poppy, lending a splash of color to the pale stone walls."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23258": "southwest",
+      "23260": "northwest",
+      "23263": "go door"
+    },
+    "timeto": {
+      "23258": 0.2,
+      "23260": 0.2,
+      "23263": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      776,
+      986,
+      864,
+      1076
+    ],
+    "uid": [
+      4043044
+    ]
+  }
+}

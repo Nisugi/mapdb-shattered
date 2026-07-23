@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 4452,
+    "title": [
+      "[Topaz Level, Infirmary]"
+    ],
+    "description": [
+      "Two simple cots lined up next to each other provide the only comfort for the sick or infirm.  A hastily built wooden case holds a few common herbs and poultices, but clearly this area wasn't designed for anything more than the occasional burn or bruise."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "4444": "west",
+      "4449": "go open"
+    },
+    "timeto": {
+      "4444": 0.2,
+      "4449": 0.2
+    }
+  }
+}

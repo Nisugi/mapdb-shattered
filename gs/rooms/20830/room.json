@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20830,
+    "title": [
+      "[Collarly Love]"
+    ],
+    "description": [
+      "Moonlight fills the small room of stone, cutting through the shadows and bringing cool night air.  A few scarred oak chairs are scattered about, each one topped with colorful cloth cushions.  A placard is attached to a hook on one of the walls."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20818": "west"
+    },
+    "timeto": {
+      "20818": 0.2
+    }
+  }
+}

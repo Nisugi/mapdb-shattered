@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 22208,
+    "title": [
+      "[Atoll, Vermilion Grotto]"
+    ],
+    "description": [
+      "Primitive shapes are carved into the wall, each accented with glowing fungus.  A red crystal rests within a small pool of water in the center of the grotto.  The surrounding air is damp and heavy, making it difficult to breathe."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22207": "out",
+      "24524": "north"
+    },
+    "timeto": {
+      "22207": 0.2,
+      "24524": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      431,
+      189,
+      461,
+      219
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blackened moss",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "green lichen",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "sponge mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      7138117
+    ]
+  }
+}

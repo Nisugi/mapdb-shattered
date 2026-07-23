@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 1370,
+    "title": [
+      "[Stoneharrow Swale]"
+    ],
+    "description": [
+      "Like giant teeth protruding from the tall grass, the jagged remains of a massive stone wall stretch into the mist on either hand.  The trail continues north between a pair of shattered columns that once formed a gateway in the ancient wall."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Central Caravansary",
+    "wayto": {
+      "1369": "go columns",
+      "1371": "up"
+    },
+    "timeto": {
+      "1369": 0.2,
+      "1371": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      878,
+      378,
+      888,
+      388
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some valerian root",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4748201
+    ]
+  }
+}

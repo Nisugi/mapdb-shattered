@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 11035,
+    "title": [
+      "[A Silent Path, Cave]"
+    ],
+    "description": [
+      "Distant sounds of a waterfall echo softly in this ancient grotto.  A crystal clear pool feeds from a fissure, then narrows into a small creek disappearing under some ivory-colored flowstone along the floor of the cavern.  Eerie fluoresence streaking the walls glows a sickly yellow-green, just enough to make out an easterly passage."
+    ],
+    "paths": [
+      "Obvious paths: east, out"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "11034": "out",
+      "11036": "east"
+    },
+    "timeto": {
+      "11034": 0.2,
+      "11036": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2761,
+      1464,
+      2784,
+      1487
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "handful of pinenuts",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "pine cone",
+      "pine needles",
+      "pink rain lily",
+      "slender twig",
+      "soft white mushroom",
+      "some calamia fruit",
+      "stalk of bluebells",
+      "sticks",
+      "sunburst blossom",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      5000100
+    ]
+  }
+}

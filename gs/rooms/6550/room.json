@@ -1,0 +1,66 @@
+{
+  "room": {
+    "id": 6550,
+    "title": [
+      "[Shores of Lough Ne'halin]"
+    ],
+    "description": [
+      "Fog floats lazily, hanging over the water like a wraith, curling gently in some unfelt breeze.  Luxuriant grass crowds the path, stalks pushed back by the passage of unknown creatures."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Noralgar Forest",
+    "wayto": {
+      "6549": "east",
+      "6551": "north"
+    },
+    "timeto": {
+      "6549": 0.2,
+      "6551": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      933,
+      913,
+      943,
+      923
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:mountain troll",
+      "creature:puma",
+      "creature:spotted leaper",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4286057
+    ]
+  }
+}

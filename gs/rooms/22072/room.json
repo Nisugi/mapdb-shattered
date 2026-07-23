@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 22072,
+    "title": [
+      "[Fjallarhaart, Monument]"
+    ],
+    "description": [
+      "Rising high into the sky, carved cloak unfurled in the breeze, a great stone statue stands grim watch over the death and decay that has consumed the village.  Chunks of its disembodied arms lay amidst the dry red embergrass and fresh-fallen snowbanks.  Before the statue is the cool remnants of a bonfire, with shattered earthenware and spilled blood the only hints to the grotesque bacchanals that must have transpired in its warmth."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22009": "south",
+      "22071": "northeast",
+      "22074": "north"
+    },
+    "timeto": {
+      "22009": 0.2,
+      "22071": 0.2,
+      "22074": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      201,
+      799,
+      217,
+      815
+    ],
+    "tags": [
+      "arctic moss",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "ironfern root",
+      "lingonberry",
+      "rockberry",
+      "sunburst blossom",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      7503323
+    ]
+  }
+}

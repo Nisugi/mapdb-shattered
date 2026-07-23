@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11897,
+    "title": [
+      "[Basilica, Central Nave]"
+    ],
+    "description": [
+      "A huge obsidian throne rests in the center of the long rectangular hallway.  The floor beneath the throne is tiled in polished red marble streaked with ebony black lines.  Shadowed anterooms can be seen behind the columns that flank both sides of the hallway and arches open off each end."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11895": "east",
+      "11898": "north",
+      "11899": "south",
+      "11900": "west"
+    },
+    "timeto": {
+      "11895": 0.2,
+      "11898": 0.2,
+      "11899": 0.2,
+      "11900": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      1186,
+      869,
+      1196,
+      879
+    ],
+    "uid": [
+      17001102
+    ]
+  }
+}

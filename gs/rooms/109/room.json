@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 109,
+    "title": [
+      "[Masked Hills, Hairline Ridge]"
+    ],
+    "description": [
+      "A deep depression has been worn into the bare rock of the trail.  Dirt, dried leaves, pebbles, and other detritus have filled it in for the most part."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "108": "south",
+      "110": ";e multifput 'push jewel carv', 'push skull carv', 'push griff carv', 'push crown carv', 'push trian carv'\nwaitrt?\nfput \"stand\"",
+      "1778": "northeast"
+    },
+    "timeto": {
+      "108": 0.2,
+      "110": 3.0,
+      "1778": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      474,
+      547,
+      484,
+      557
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13301171
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21406,
+    "title": [
+      "[Abbey Chapel]"
+    ],
+    "description": [
+      "Ornate doors of heavy bronze muffle sounds from outside of the chapel, a long chamber with a low maple ceiling that has fanciful patterns of leaves and rosettes carved into its surface.  Framed on either side by pews of sturdy spruce, a walk proceeds to the east.  A thickly balustraded stair along the northern wall spirals up into a small loft."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21405": "go doors",
+      "21407": "go stair",
+      "21412": "east"
+    },
+    "timeto": {
+      "21405": 0.2,
+      "21407": 0.2,
+      "21412": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      830,
+      307,
+      882,
+      358
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4132044
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22356,
+    "title": [
+      "[Goin' Stag, Showroom]"
+    ],
+    "description": [
+      "Hanging from the support rafters above, a dented copper lantern brightens the small area.  Strips of burlap and canvas cover the floor hiding the bare dirt below.  A series of boxes and crates are placed about the room to show off the items for sale."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": false,
+    "wayto": {
+      "22355": "go archway"
+    },
+    "timeto": {
+      "22355": 0.2
+    },
+    "uid": [
+      8209332
+    ]
+  }
+}

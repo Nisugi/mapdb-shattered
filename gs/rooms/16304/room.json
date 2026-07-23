@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16304,
+    "title": [
+      "[Boreas Hills, Sundowner Way]"
+    ],
+    "description": [
+      "The road continues to slope upwards, gently curving to the northeast.  A cascade of rocks has tumbled down from the mountain above, and several small bushes and plants have begun to take hold amongst them.",
+      "The road continues to slope upwards, gently curving to the northeast.  A cascade of rocks has tumbled down from the mountain above, and several small bushes and plants have begun to take hold amongst them.  The moonlight throws the rocks into sharp contrast to the surrounding landscape."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "wayto": {
+      "16302": "south",
+      "16305": "northwest"
+    },
+    "timeto": {
+      "16302": 0.2,
+      "16305": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      985,
+      195,
+      995,
+      205
+    ],
+    "tags": [
+      "luckbloom blossom"
+    ]
+  }
+}

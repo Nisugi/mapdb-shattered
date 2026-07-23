@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21130,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "A duo of wrought iron gargoyles stand watch high above a towering gate, their onyx-inset eyes glinting alongside the fiery torches set beneath them, engulfing the pair in red-orange flames.  Steel-headed pikes and shattered arrows lay broken along the fortified stone walls, piled high alongside several yellowed skulls of various origins.  A faded oriflamme lays shredded across the metal gate, the elaborate embroidery stained in black and red."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21129": "south",
+      "21131": "go gate",
+      "21132": "east"
+    },
+    "timeto": {
+      "21129": 0.2,
+      "21131": 0.2,
+      "21132": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      834,
+      420,
+      848
+    ]
+  }
+}

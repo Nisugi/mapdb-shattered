@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22470,
+    "title": [
+      "[Caligae of the Colossus, Deck]"
+    ],
+    "description": [
+      "Dark-stained teak has been covered in a faint dusting of snow, the undisturbed flurries glinting in the ambient light across the wood.  Garland-strung copper fixtures outline the gangway where the gangplank descends to the dock below.  Hung along the solid railings to either side of the entry are a series of round shields, the armor adorned with ribbon-tied wreaths."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west, northwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22469": "go gangplank",
+      "22486": "northwest",
+      "22498": "west",
+      "22501": "south",
+      "22502": "north"
+    },
+    "timeto": {
+      "22469": 0.2,
+      "22486": 0.2,
+      "22498": 0.2,
+      "22501": 0.2,
+      "22502": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      360,
+      702,
+      390,
+      731
+    ],
+    "uid": [
+      8214702
+    ]
+  }
+}

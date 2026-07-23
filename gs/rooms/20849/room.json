@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 20849,
+    "title": [
+      "[Grey Wind Manor, Landing]"
+    ],
+    "description": [
+      "The landing offers a prime view of the first story below, as well as a glance down at the top of the massive crystal tablet that just barely falls short of topping out at the same level as the second story.  Fixed into the far wall is a rectangular shaped portal filled with swirling grey mist."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Grey Wind Manor",
+    "wayto": {
+      "20848": "go staircase"
+    },
+    "timeto": {
+      "20848": 0.2
+    },
+    "uid": [
+      11000004
+    ]
+  }
+}

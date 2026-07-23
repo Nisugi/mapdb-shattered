@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 1042,
+    "title": [
+      "[Glo'antern Moor]"
+    ],
+    "description": [
+      "Something has disturbed the grasses at this point in the trail, and although the way is obvious to the west, it is totally indiscernible in the other direction.  The heavy mists do not help matters, limiting vision to twenty yards at best, and the wet grass seems to be especially tall all around.  A dark obsidian boulder perhaps ten feet high sits nearby, its surface scarred and deeply gouged by implements unknown."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1041": ";e move 'climb boulder'\nfput 'look trail'\ndir = matchfindword \"You peer into the mist and see that the trail heads off to the ?\"\nmove 'down'\nsleep 5 if running?('agoto')\nmove dir",
+      "1043": "west",
+      "1265": "climb boulder"
+    },
+    "timeto": {
+      "1041": 3.0,
+      "1043": 0.2,
+      "1265": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1172,
+      477,
+      1182,
+      487
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:centaur",
+      "cuctucae berry",
+      "fairy primrose",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13001070
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19671,
+    "title": [
+      "[Mistral Hall, Porch]"
+    ],
+    "description": [
+      "The front, rounded wall of the semi-circular room is crafted from fine fishing nets stretched taut within a driftwood frame that also houses the entry door.  Standing against the flat back wall is a weathered grey table, while a carved wooden sign hangs above.  A white archway leads to the other half of the bottom level, while a set of narrow stairs heads upward through a rectangular hole in the ceiling.  Water lapping against the pilings below provides a soft, rhythmic sound, and the sea breezes permeate this open room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "19670": "go door",
+      "19672": "go stairs",
+      "19674": "go archway"
+    },
+    "timeto": {
+      "19670": 0.2,
+      "19672": 0.2,
+      "19674": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      3918,
+      1120,
+      4045,
+      1174
+    ],
+    "uid": [
+      4002303
+    ]
+  }
+}

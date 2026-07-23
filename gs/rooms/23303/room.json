@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23303,
+    "title": [
+      "[Mistydeep, Sorcerer's Isle]"
+    ],
+    "description": [
+      "Rising from a thick section of forest at the island's core, what first appeared to be a startlingly uniform rock pillar can now be seen as a colossal hexagonal tower.  Six smaller turrets, each staggered at a different height around its circumference, peer eerily outward.  The woodlands here are wild and dense, with animal signs all around, yet the air is unnaturally silent.  Even the Mistydeep seems muted, as if preserving some long-forgotten secret."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, southeast, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23301": "swim north",
+      "23302": "swim northeast",
+      "23305": "swim southeast",
+      "23317": "swim down"
+    },
+    "timeto": {
+      "23301": 0.2,
+      "23302": 0.2,
+      "23305": 0.2,
+      "23317": 0.5
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1163,
+      812,
+      1181,
+      831
+    ],
+    "uid": [
+      14117016
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20296,
+    "title": [
+      "[Wrap Yourself]"
+    ],
+    "description": [
+      "Forgoing carpet, the smooth ebonwood floors are left bare to complement the wood's natural beauty.  A collection of male mannequins are placed about the room and darkened silver sconces provide lightining for the variety of wares on display.  An archway leads to a parlor in the back."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20295": "go hallway"
+    },
+    "timeto": {
+      "20295": 0.2
+    }
+  }
+}

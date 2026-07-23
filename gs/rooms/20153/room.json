@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20153,
+    "title": [
+      "[Cloud Forest, Still Pond]"
+    ],
+    "description": [
+      "Free from the constant cleansing thrust of a tidal current, the water of the pond abounds with a wide variety of aquatic life.  Golden and jungle perch share the liquid environment with short-finned eels, and freshwater algae produce colorful surface patches.  Deep croaks and high-pitched ribbits resound from beneath the shade of fruit-laden lilly-pilly trees.  The pond serves as a favored spot for the larger wildlife of the surrounding jungle to pause for a quiet drink."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20151": "east",
+      "20154": "southwest",
+      "20161": "northeast"
+    },
+    "timeto": {
+      "20151": 0.2,
+      "20154": 0.2,
+      "20161": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      759,
+      1680,
+      780,
+      1699
+    ]
+  }
+}

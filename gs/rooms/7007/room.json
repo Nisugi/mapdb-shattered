@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 7007,
+    "title": [
+      "[Castle Darkstone, Outer Ward]"
+    ],
+    "description": [
+      "This corner of the outer keep is below the northeast tower, which has ominous black streaks starting above each arrow-loop.  Several rocks from fallen parts of the walls are scattered about here, causing you to look up from time to time with concern.  The squat outer curtain guardtower stands before you."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7006": "west",
+      "7008": "south",
+      "7009": "go guardtower"
+    },
+    "timeto": {
+      "7006": 0.2,
+      "7008": 0.2,
+      "7009": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      622,
+      375,
+      632,
+      385
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "creature:lesser stone gargoyle",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wingstem root",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      45113
+    ]
+  }
+}

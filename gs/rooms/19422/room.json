@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19422,
+    "title": [
+      "[The Secluded Smith, Big]"
+    ],
+    "description": [
+      "Stacks of crates fill most of the area, and the smell of metal is prominent.  A large iron weapon rack rests against the clutter, displaying a selection of wares."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19240": "west"
+    },
+    "timeto": {
+      "19240": 0.2
+    }
+  }
+}

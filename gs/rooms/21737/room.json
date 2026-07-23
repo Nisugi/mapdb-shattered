@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21737,
+    "title": [
+      "[Limestone Cave, Amber Gallery]"
+    ],
+    "description": [
+      "Striated among the layered beds of soft white to pale grey limestone are deposits of fossilized trees.  Interspersed within the layered mosaic are droplets and formations of ancient tree resins.  By torchlight, the amber glows from a soft yellow, almost white, to a brilliant golden hue dispersed across the walls and floor.  Hidden within a few tear-shaped droplets are tiny spiders and a couple of ants, trapped for all time as inclusions within the precious baubles."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21736": "southeast",
+      "21738": "southwest"
+    },
+    "timeto": {
+      "21736": 0.2,
+      "21738": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      793,
+      480,
+      805,
+      492
+    ],
+    "uid": [
+      7127023
+    ]
+  }
+}

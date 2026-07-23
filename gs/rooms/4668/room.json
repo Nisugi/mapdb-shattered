@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 4668,
+    "title": [
+      "[Haegan's Weaponry]"
+    ],
+    "description": [
+      "Recent renovations are apparent in this small shop, from the new tile floor to a rather pristine wood-paneled walls.  The tang of metal and faint scent of oil linger in the air, drifting over from the neighboring forge.  A small burnished counter stands before several organized racks that display the numerous weapons for sale."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Cysaegir",
+    "wayto": {
+      "4666": "out"
+    },
+    "timeto": {
+      "4666": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      661,
+      485,
+      686,
+      509
+    ],
+    "tags": [
+      "no forageables",
+      "weaponshop"
+    ],
+    "uid": [
+      14051001
+    ]
+  }
+}

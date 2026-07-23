@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20501,
+    "title": [
+      "[New Look, Nasal Sculpting]"
+    ],
+    "description": [
+      "This small corner has been festively decorated with sketches of noses, illustrating a wide variety of shapes and sizes.  The cheeriness is broken, however, by the display of instruments used to achieve these many effects.  A chest full of neatly-rolled bandages and a basket of brown eggs sit at the ready."
+    ],
+    "paths": [
+      "Obvious exits: southwest, west"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "20496": "southwest",
+      "20497": "west"
+    },
+    "timeto": {
+      "20496": 0.2,
+      "20497": 0.2
+    },
+    "uid": [
+      9006331
+    ]
+  }
+}

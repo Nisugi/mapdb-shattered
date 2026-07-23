@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19871,
+    "title": [
+      "[Sorcerer Guild, Alchemic Room]"
+    ],
+    "description": [
+      "Moonlight slants through the driftwood-framed windows that break up the stark white monotony of the limestone walls.  Orderly rows of alchemy devices placed upon a white-washed oak workbench gleam in the golden light and provide ample illumination for the tiny alcove.  A dark ebon curtain is framed by brass lanterns, which currently burn brightly."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "19870": "southeast"
+    },
+    "timeto": {
+      "19870": 0.2
+    },
+    "image": "vo-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      40,
+      602,
+      80,
+      642
+    ],
+    "tags": [
+      "sorcerer alchemy workshop"
+    ],
+    "uid": [
+      664032
+    ]
+  }
+}

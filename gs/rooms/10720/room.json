@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 10720,
+    "title": [
+      "[Plains of Bone, Boneyard]"
+    ],
+    "description": [
+      "A lone sapling resides here, centered in a small field.  In the Bone Plains, it is the only green vegetation.  The young tree seems to radiate life from itself amid the desolation that encompasses it.  Dead grass crunches underfoot, dried enough to ignite with little effort.  Chill winds blow bits of dead grass around in small swirls.",
+      "A lone sapling resides here, centered in a small field.  In the Bone Plains, it is the only green vegetation.  The young tree seems to radiate life from itself amid the desolation that encompasses it.  Dead grass crunches underfoot, dried enough to ignite with little effort."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10719": "northwest",
+      "10721": "southeast"
+    },
+    "timeto": {
+      "10719": 0.2,
+      "10721": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      698,
+      97,
+      707,
+      107
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some motherwort",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011054
+    ]
+  }
+}

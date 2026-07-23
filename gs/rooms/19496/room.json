@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19496,
+    "title": [
+      "[Black Banyan, Easterly Limb]"
+    ],
+    "description": [
+      "The banyan's trunk is pierced by a dark pocket which forms a natural doorway to its interior, akin to an arch, but of bark and growing wood.  On either side are strung some heavy cast bronze bells.  The extended limb in front of the arch is a smoothed, worn pathway."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19185": "go pocket",
+      "19497": "east"
+    },
+    "timeto": {
+      "19185": 0.2,
+      "19497": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1243,
+      821,
+      1279,
+      857
+    ]
+  }
+}

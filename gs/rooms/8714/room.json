@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 8714,
+    "title": [
+      "[Cothinar Gardens, Garden Wall]"
+    ],
+    "description": [
+      "An ancient maple tree shades the stone wall that bounds the central gardens, its seed pods scattering on the cobblestone cul-de-sac.  Beds of white and orange lilies and golden marigolds line the wall, and a stone gate leads into the garden."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8711": "west",
+      "8713": "north",
+      "14639": "go gate"
+    },
+    "timeto": {
+      "8711": 0.2,
+      "8713": 0.2,
+      "14639": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      932,
+      420,
+      950,
+      438
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "pale yellow daffodil",
+      "rose-marrow root",
+      "small pumpkin",
+      "soft white mushroom",
+      "some cactacae spine",
+      "some calamia fruit",
+      "some lettuce",
+      "some sovyn clove",
+      "sprig of Imaera's Lace",
+      "sprig of lavender",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      701118
+    ]
+  }
+}

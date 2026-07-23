@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11274,
+    "title": [
+      "[Zoo, Cage Area]"
+    ],
+    "description": [
+      "You face an empty cage, its door open and broken, dangling by one hinge.  The door swings slowly back and forth in the wind, creating a sound like fingernails on slate.  A rock path winds westward, up into the aquarium."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11273": "west",
+      "11275": "east",
+      "11288": "north"
+    },
+    "timeto": {
+      "11273": 0.2,
+      "11275": 0.2,
+      "11288": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      562,
+      788,
+      572,
+      798
+    ],
+    "tags": [
+      "creature:crocodile",
+      "creature:monkey"
+    ],
+    "uid": [
+      377058
+    ]
+  }
+}

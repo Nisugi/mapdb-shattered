@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11849,
+    "title": [
+      "[Old Ta'Faendryl, Market Road]"
+    ],
+    "description": [
+      "Breaks in the wall lining the road reveal the four-sided courtyards of once-elegant homes that are now completely overrun with vegetation.  Tree roots snake from beneath the remaining walls in twisted, furrowed humps - mute evidence of the destructive forces contributing to the decay of the city."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11846": "north",
+      "11848": "south"
+    },
+    "timeto": {
+      "11846": 0.2,
+      "11848": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      676,
+      728,
+      686,
+      738
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      17004023
+    ]
+  }
+}

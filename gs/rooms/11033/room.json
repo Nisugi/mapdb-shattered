@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 11033,
+    "title": [
+      "[South River Road, Waterfall]"
+    ],
+    "description": [
+      "The waterfall violently empties into the Tempest River here, tossing up billowing clouds of water vapor.  The moonlight glints off each individual droplet, filling the air with dancing pulses of light.  One might think it relaxing if it weren't for the deafening roar of the waterfall filling your ears.  Peeking out from behind the falls you see some stone steps carved into the face of the cliff, leading upward to the plateau above.  A road also follows alongside the river to the southwest.",
+      "The waterfall violently empties into the Tempest River here, tossing up billowing clouds of water vapor.  The sunlight glints off each individual droplet, filling the air with dancing pulses of light.  One might think it relaxing if it weren't for the deafening roar of the waterfall filling your ears.  Peeking out from behind the falls you see some stone steps carved into the face of the cliff, leading upward to the plateau above.  A road also follows alongside the river to the southwest."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "11032": "southwest",
+      "11034": "go steps",
+      "11044": "go path"
+    },
+    "timeto": {
+      "11032": 0.2,
+      "11034": 0.2,
+      "11044": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2683,
+      1479,
+      2721,
+      1517
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "banana leaf",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2104015
+    ]
+  }
+}

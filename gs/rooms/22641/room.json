@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 22641,
+    "title": [
+      "[Carrack, Captain's Quarters]"
+    ],
+    "description": [
+      "Sunlight filters through a large, glass-paned window, illuminating a tattered map spread out on a wooden table in the center of the cabin.  A logbook lies open on a straw bed near a wooden chair piled with freshly laundered garments.  Nautical charts are tacked to the wood-paneled walls, all scribbled with illegible handwriting, one drawn with a giant sea monster."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Ships",
+    "wayto": {
+      "22639": "out"
+    },
+    "timeto": {
+      "22639": 0.2
+    },
+    "image": "osa-ships-1649101574.jpg",
+    "image_coords": [
+      275,
+      557,
+      289,
+      572
+    ],
+    "uid": [
+      -7117033
+    ]
+  }
+}

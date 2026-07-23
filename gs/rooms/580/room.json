@@ -1,0 +1,95 @@
+{
+  "room": {
+    "id": 580,
+    "title": [
+      "[Blighted Forest]"
+    ],
+    "description": [
+      "As the path threads its way through the trees, the sound of a creek can be heard nearby.  Ferns stand taller than a halfling on all sides, their thick fronds blocking any glimpse of the source of the water's song.  Rocks emerge from the carpet of leaves here and there, like bald-headed earth elementals peeking up from the verdure to see who is passing."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Blighted Forest",
+    "wayto": {
+      "579": "southwest",
+      "581": "southeast"
+    },
+    "timeto": {
+      "579": 0.2,
+      "581": 0.2
+    },
+    "image": "en-tower-1264234799.png",
+    "image_coords": [
+      437,
+      740,
+      447,
+      750
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "silver-edged fern",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some angelica root",
+      "some brostheras grass",
+      "some haphip root",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of burdock",
+      "stalk of goldenrod",
+      "stick",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yew twig"
+    ],
+    "uid": [
+      13020047
+    ]
+  }
+}

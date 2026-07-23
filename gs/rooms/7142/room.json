@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 7142,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Your footsteps echo off of the bare walls, floor and ceiling.  Some trick of acoustics seems to send sounds to this corridor from all over the area.  The faint sounds of water dripping and rats chittering breeze by your awareness, along with the more ominous sound of shuffling footsteps."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7141": "north",
+      "7143": "south"
+    },
+    "timeto": {
+      "7141": 0.2,
+      "7143": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      976,
+      527,
+      986,
+      537
+    ],
+    "tags": [
+      "creature:kiramon defender",
+      "creature:kiramon worker",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      41028
+    ]
+  }
+}

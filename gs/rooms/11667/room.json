@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 11667,
+    "title": [
+      "[Oteska's Haven, Shanty]"
+    ],
+    "description": [
+      "Rows of primitive bunk beds line two of the walls.  The remains of old footlockers are strewn around the room in chaotic disarray.  Mold grows in the grooves between the wide plank floorboards.  The smell of woodrot and fungus pervades the room.  A set of crude steps lead up through a small trapdoor in ceiling."
+    ],
+    "paths": [
+      "Obvious exits: up, out"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11666": "out"
+    },
+    "timeto": {
+      "11666": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      5004053
+    ]
+  }
+}

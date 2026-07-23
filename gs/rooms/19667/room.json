@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19667,
+    "title": [
+      "[Ta'Vaalor Room]"
+    ],
+    "description": [
+      "Crimson walls surround this small alcove off the central nexus to the west.  The focal point of the space is a swirling red and gold portal framed by an oval of wrought silver.  Intricate wyverns have been etched into the metal, their sinuous lengths intertwined, creating a complex scrollwork pattern.  A mild breeze swirls around the area, scented of the flora of Ta'Vaalor."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "19660": "west",
+      "19709": "go portal"
+    },
+    "timeto": {
+      "19660": 0.2,
+      "19709": 0.2
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8065,
+    "title": [
+      "[Liath Bheinn, Ledge]"
+    ],
+    "description": [
+      "A small ledge is cut into the steep, west-facing mountainside.  The ledge is filled with rocks of all sizes, and more tumble down every so often."
+    ],
+    "paths": [
+      "Obvious paths: north, down"
+    ],
+    "location": "Liath Bheinn and Aillidh Brae",
+    "wayto": {
+      "8063": "down",
+      "8066": "north",
+      "8067": "climb mountainside"
+    },
+    "timeto": {
+      "8063": 0.2,
+      "8066": 0.2,
+      "8067": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1241,
+      953,
+      1251,
+      963
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:humpbacked puma",
+      "creature:mountain ogre",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4250069
+    ]
+  }
+}

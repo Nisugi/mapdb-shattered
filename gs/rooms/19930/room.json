@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19930,
+    "title": [
+      "[Sanctum of Scales, Courtyard]"
+    ],
+    "description": [
+      "Lurking at the end of the spiraling floor motif is an enormous brass serpent head, its fanged maw agape and saucer-like eyes flickering with viridian and malachite undertones.  The retaining wall of the yard is bare, except for the long and curving shadows cast by the serpent's fangs."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19929": "southeast"
+    },
+    "timeto": {
+      "19929": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      759,
+      216,
+      773,
+      233
+    ]
+  }
+}

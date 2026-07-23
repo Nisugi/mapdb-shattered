@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23123,
+    "title": [
+      "[The Gnome Depot, Entry]"
+    ],
+    "description": [
+      "Framed and hung from the dirt-packed walls are several elaborately drawn illustrations of various contraptions, their faded and smudged water-damaged lines reinforced with newer blue ink.  The wooden floor creaks with the slightest movement, tainting the hypnotic sound of the gears moving in perfect cadence within the large haon clock against the back wall.  Directly across from an elaborate system of roots stands a neatly stocked spacious cabinet."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22808": "go roots",
+      "23124": "north"
+    },
+    "timeto": {
+      "22808": 0.2,
+      "23124": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084561
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11380,
+    "title": [
+      "[Citadel, Hallway]"
+    ],
+    "description": [
+      "Bare stone shows through gaps where the paneling has been ripped from the walls.  Some malevolent force or creature appears to have caused this damage, rather than time itself.  Claw and weapon marks score the granite walls where the paneling was destroyed."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11379": "west",
+      "11381": "east",
+      "11382": "north"
+    },
+    "timeto": {
+      "11379": 0.2,
+      "11381": 0.2,
+      "11382": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      323,
+      1344,
+      333,
+      1354
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377030
+    ]
+  }
+}

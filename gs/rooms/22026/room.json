@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22026,
+    "title": [
+      "[Angargreft, Descent]"
+    ],
+    "description": [
+      "Huge, ruddy stone steps descend into unleavened darkness, framed on either side by high walls of the same rust-colored rock.  Dim light from the fane's entrance illuminates primitive paintings on the distant ceiling, revealing rudimentary scenes of battle and conquest.  The steps are slightly damp and tacky."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22025": "go steps",
+      "22036": "north"
+    },
+    "timeto": {
+      "22025": 0.2,
+      "22036": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      820,
+      509,
+      836,
+      524
+    ],
+    "uid": [
+      7503433
+    ]
+  }
+}

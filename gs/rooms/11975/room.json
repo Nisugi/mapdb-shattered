@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 11975,
+    "title": [
+      "[Stone Building, Attic Loft]"
+    ],
+    "description": [
+      "Piles of straw and dried grass completely cover the floor of the upper story of the stone building.  The exposed wooden beams and slanted roof of the barn form a low ceiling overhead.  A ladder descends down to the floor below."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11974": "down"
+    },
+    "timeto": {
+      "11974": 0.2
+    },
+    "uid": [
+      17002335
+    ]
+  }
+}

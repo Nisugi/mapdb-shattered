@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 21546,
+    "title": [
+      "[Wandering Eye Market, Wagon Top]"
+    ],
+    "description": [
+      "Surrounded by a steel railing, the wagon's roof is spacious and affords a panoramic view of the Wandering Eye Market.  Positioned side-by-side, a large wastebasket and a sturdy wooden table rest along the eastern edge, the railing rising above them by several handspans.  A ladder bolted to one side provides easy egress to the cobblestones below."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21545": "down"
+    },
+    "timeto": {
+      "21545": 0.2
+    },
+    "tags": [
+      "locksmith pool"
+    ],
+    "uid": [
+      7118379
+    ]
+  }
+}

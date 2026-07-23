@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18810,
+    "title": [
+      "[Spitfire, Coach House Hatch]"
+    ],
+    "description": [
+      "A maoral hatchcover stands open, revealing a carpeted stairway leading down to the coach house cabins.  Down the side of the coach house, a row of round life-buoys hang, each one bordered with rope and bearing an insignia of a tart over crossed bones."
+    ],
+    "paths": [
+      "Obvious paths: east, west, down"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18772": "west",
+      "18799": "east",
+      "18811": "down"
+    },
+    "timeto": {
+      "18772": 0.2,
+      "18799": 0.2,
+      "18811": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      88,
+      529,
+      124,
+      565
+    ]
+  }
+}

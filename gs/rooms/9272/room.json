@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 9272,
+    "title": [
+      "[Finders-Sellers Pawnshop]"
+    ],
+    "description": [
+      "Wooden bins are lined up along the canvas partition behind Brenteera Zule's counter.  Silvers paid out come from a small chest resting in her lap, and each item pawned gets tossed into the appropriate bin without her eyes leaving the counter in front of her."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9248": "out"
+    },
+    "timeto": {
+      "9248": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pawnshop"
+    ],
+    "uid": [
+      4746107
+    ]
+  }
+}

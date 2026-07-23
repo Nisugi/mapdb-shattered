@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 2438,
+    "title": [
+      "[Clovertooth Hall, Bondsman]"
+    ],
+    "description": [
+      "Two halfling guards in matching uniforms flank each end of a long marble counter behind which sits another gleefully counting his coins.  Marking the center of the counter is a shiny silver-plated sign."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2430": "go door"
+    },
+    "timeto": {
+      "2430": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      392,
+      1180,
+      484,
+      1272
+    ],
+    "tags": [
+      "clerk",
+      "debt"
+    ],
+    "uid": [
+      4043042
+    ]
+  }
+}

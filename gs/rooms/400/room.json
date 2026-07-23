@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 400,
+    "title": [
+      "[First Elanith Bank, Teller]"
+    ],
+    "description": [
+      "Most of the teller windows that line this room are missing the gates and gratings that once secured them.  Impatient clients stand at one of the two intact windows, waiting to get the attention of the tellers on the other side."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "399": "go arch"
+    },
+    "timeto": {
+      "399": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      196,
+      617,
+      232,
+      653
+    ],
+    "tags": [
+      "bank",
+      "urchin guide bank",
+      "urchin-access"
+    ],
+    "uid": [
+      2005
+    ]
+  }
+}

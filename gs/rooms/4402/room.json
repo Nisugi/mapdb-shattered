@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4402,
+    "title": [
+      "[Bloodriven Village, Bailey Park]"
+    ],
+    "description": [
+      "The scent of oil mixes with that of pine in front of a narrow storefront.  The bear pelt mat before it is stained and matted.  From the east come sounds of clicking and clacking, so consistant as to almost be a chant.  The wall bordering the road is stained in one place with a few dark red-brown handprints."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "3993": "west",
+      "4471": "east"
+    },
+    "timeto": {
+      "3993": 0.2,
+      "4471": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1224,
+      984,
+      1254,
+      1011
+    ],
+    "uid": [
+      8214510
+    ]
+  }
+}

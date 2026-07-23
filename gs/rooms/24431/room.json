@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24431,
+    "title": [
+      "[Giant's Ridge, Rocky Ledge]"
+    ],
+    "description": [
+      "With barely enough space to take a deep breath, this thin ledge, which continues across the mountain face and hangs on the precipice of tragedy, supports travelers as they precariously shuffle from one side to the other.  An up close and personal view of the mountain face shows unnoticed or perhaps forgotten details about the aged granite.  The trail appears safely reachable with a fairly effortless leap, but the trek to the south appears a bit more grueling, especially given the weather conditions."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24430": "climb trail",
+      "24440": "shuffle ledge"
+    },
+    "timeto": {
+      "24430": 0.2,
+      "24440": 0.2
+    },
+    "uid": [
+      13150205
+    ]
+  }
+}

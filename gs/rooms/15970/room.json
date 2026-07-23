@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 15970,
+    "title": [
+      "[Pinefar Preserve, Bluff Walk]"
+    ],
+    "description": [
+      "Trails wind up and down through the drifts of snow mantling the bluff, the routes circling around trees and skirting large boulders.  Cottages sit along the way, their brightly painted shutters adding merry splashes of color to the white, green and grey palette of the mountains.  Wood smoke mingles with the spicy pine perfume in a heady incense."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "the Pinefar Trading Post",
+    "wayto": {
+      "15964": "southeast",
+      "15971": "southwest",
+      "15975": "northeast"
+    },
+    "timeto": {
+      "15964": 0.2,
+      "15971": 0.2,
+      "15975": 0.2
+    },
+    "uid": [
+      707065
+    ]
+  }
+}

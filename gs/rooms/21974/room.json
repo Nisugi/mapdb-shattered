@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21974,
+    "title": [
+      "[Ojandhaart, Approach]"
+    ],
+    "description": [
+      "The dirt roadway proceeds beneath a monumental arch of white granite, the surface of which is roughly carved with an arcing spray of runes.  Holly climbs the base pillars, its bright red berries a stark contrast to the pallor of the stone.  Beyond, smoke rises from the high roofs of buildings made from raw timber and rough-hewn stone.  All of the buildings are several times the height of a tall man."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21970": "west",
+      "21975": "go arch"
+    },
+    "timeto": {
+      "21970": 0.2,
+      "21975": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1087,
+      1107,
+      1102,
+      1123
+    ],
+    "uid": [
+      7503118
+    ]
+  }
+}

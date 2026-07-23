@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22056,
+    "title": [
+      "[Angargreft, Pits of the Dead]"
+    ],
+    "description": [
+      "The corridor opens into a wide cavern with a sinkhole full of sluggish, frothing blood at its heart.  It is fed by a steady drip of sanguine fluid from the rock ceiling, a jagged snarl of red-smeared stalactites and cragged stone.  Despite the frigid air, the blood hisses and steams, filling the air with a vile tang and strange humidity."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, southwest, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22055": "southwest",
+      "22057": "west",
+      "22058": "southeast",
+      "22059": "northeast"
+    },
+    "timeto": {
+      "22055": 0.2,
+      "22057": 0.2,
+      "22058": 0.2,
+      "22059": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      483,
+      357,
+      498,
+      371
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503462
+    ]
+  }
+}

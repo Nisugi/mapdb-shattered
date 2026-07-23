@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 22013,
+    "title": [
+      "[Hinterwilds, Hoarbriar]"
+    ],
+    "description": [
+      "A hare's tracks dart across the feeble trail through the tangled briar, pursued by the footfalls of something much larger and more predatory.  Both sets of prints vanish into the bloodthirsty underbrush, which gleams threateningly from beneath its coat of glassy ice.  A few clumps of niveous fur suggest that the aggressor was a hungry canine."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22010": "north",
+      "22011": "west",
+      "22012": "south",
+      "22016": "southeast",
+      "22017": "east"
+    },
+    "timeto": {
+      "22010": 0.2,
+      "22011": 0.2,
+      "22012": 0.2,
+      "22016": 0.2,
+      "22017": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      862,
+      960,
+      877,
+      975
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503149
+    ]
+  }
+}

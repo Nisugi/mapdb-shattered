@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 5655,
+    "title": [
+      "[Warrens]"
+    ],
+    "description": [
+      "A few gigantic mushrooms have sprouted along the ceiling, and from their immense size, it's apparent that the climate of the warrens is contributing greatly to their growth.  A faint glow emanates from several of the mushrooms, evidently an odd side effect of a thick green moss that has attached itself to them in parasitic fashion."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5251": "southwest",
+      "5649": "northeast"
+    },
+    "timeto": {
+      "5251": 0.2,
+      "5649": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      710,
+      767,
+      720,
+      777
+    ],
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4006006
+    ]
+  }
+}

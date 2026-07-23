@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 4764,
+    "title": [
+      "[Outpost, Grassy Clearing]"
+    ],
+    "description": [
+      "A haggard oak rises from the grassy clearing, its branches heavy with brittle leaves which crackle in the slight breeze.  Affixed to woven cords which dangle from its limbs, circular objects ranging from the size of a small buckler to the length of a kite shield sway back and forth with the movement of the tree."
+    ],
+    "paths": [
+      "Obvious paths: east, south, southwest"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4763": "go grass",
+      "4769": "southwest",
+      "4770": "east",
+      "4771": "south"
+    },
+    "timeto": {
+      "4763": 0.2,
+      "4769": 0.2,
+      "4770": 0.2,
+      "4771": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      835,
+      1368,
+      843,
+      1376
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13031051
+    ]
+  }
+}

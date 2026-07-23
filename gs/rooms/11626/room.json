@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 11626,
+    "title": [
+      "[Miasmal Forest, Slough]"
+    ],
+    "description": [
+      "The quagmire on either side of the boggy pathway is filled with rot-blackened willows, bare-branched grey birches and bark-damaged monirs.  Tall brown grass has been trodden into the muck beside the path.  Somewhere nearby, hidden by the ash-grey fog, can be heard the trickle of creek water."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11625": "northwest",
+      "11627": "northeast"
+    },
+    "timeto": {
+      "11625": 0.2,
+      "11627": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      716,
+      667,
+      726,
+      677
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog troll",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003016
+    ]
+  }
+}

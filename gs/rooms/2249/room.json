@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2249,
+    "title": [
+      "[Glaes Vein]"
+    ],
+    "description": [
+      "The corridor ends.  Abruptly, it simply melts away at the foot of a huge wall of metal so dark, the thing seems to absorb what little light exists in the gloom.  The metal is banded with rows of studs, each one incised with a strange device, and it is embraced on all sides by solid glaes, as though the mountain was forged to support it."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2248": "south",
+      "2250": ";e fput 'search'\nmove 'go door'"
+    },
+    "timeto": {
+      "2248": 0.2,
+      "2250": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      250,
+      750,
+      260,
+      760
+    ],
+    "uid": [
+      3051018
+    ]
+  }
+}

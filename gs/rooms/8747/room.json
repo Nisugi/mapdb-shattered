@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 8747,
+    "title": [
+      "[Paupers, Dark Landing]"
+    ],
+    "description": [
+      "The air in this dark, cramped room is cool and musty.  Tattered cobwebs hang in the corners of the ceiling.  The narrow wooden stairs look rather rickety."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "7990": "go curtain"
+    },
+    "timeto": {
+      "7990": 0.2
+    }
+  }
+}

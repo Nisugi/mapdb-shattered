@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21208,
+    "title": [
+      "[Reim Castle, Narrow Ledge]"
+    ],
+    "description": [
+      "A narrow catwalk fastened to the side of the castle wall by iron chains wobbles with each errant breeze.  A narrow window leads back into the royal chambers of the castle.  A windy vortex swirls dangerously close to the edge, a visible torrent of wind leading away."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21207": "go window"
+    },
+    "timeto": {
+      "21207": 0.2
+    }
+  }
+}

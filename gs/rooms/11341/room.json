@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 11341,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The only thing of interest is the small amount of rubble cluttering up this otherwise nondescript pathway.  The path rolls gently in a circle to the southeast and southwest."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11340": "southwest",
+      "11342": "southeast"
+    },
+    "timeto": {
+      "11340": 0.2,
+      "11342": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      655,
+      1226,
+      665,
+      1236
+    ],
+    "tags": [
+      "creature:bone golem",
+      "creature:firephantom"
+    ],
+    "uid": [
+      2102006
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22849,
+    "title": [
+      "[Innocent's End, The Outdoorsman]"
+    ],
+    "description": [
+      "A circular pond splits the chalk-covered cobblestone road, the vibrant blue waters covered in emerald lilypads and toy boats folded from wax-sealed parchment.  The faint sounds of quacking emanate between the confectionary-covered hedges along the walkway, followed by rustling that causes the nearby swings to sway from their branch-hung perches."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22847": "northwest",
+      "22851": "southeast"
+    },
+    "timeto": {
+      "22847": 0.2,
+      "22851": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1035,
+      917,
+      1055,
+      939
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083121
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 24647,
+    "title": [
+      "[Seethe Naedal, Transportation]"
+    ],
+    "description": [
+      "Rough wooden paneling lines the walls of the cabin, the tight knots in the slabs creating natural patterns.  Several wrought iron lanterns hang from the ceiling, shedding a soft light across the room.  Centered on the floor is a thick, wool carpet with a large padded chair resting behind a wide maple desk.  A pair of maps are hung by the door with details of various trails and tracks."
+    ],
+    "paths": [
+      "Obvious paths: east, out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24645": "out",
+      "24648": "east",
+      "22154": ";e UserVars.mapdb_hinterwilds_location = 'EN';multifput 'inquire','order 1','order confirm';waitfor 'With a groan and a creak, the caravan comes to a stop.'"
+    },
+    "timeto": {
+      "24645": 0.2,
+      "24648": 0.2,
+      "22154": 3600
+    },
+    "tags": [
+      "silver-cost:22154:3000"
+    ],
+    "uid": [
+      13205201
+    ]
+  }
+}

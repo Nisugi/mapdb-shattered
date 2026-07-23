@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2413,
+    "title": [
+      "[Commerce Burrow, Trader's Way]"
+    ],
+    "description": [
+      "Trader's Way comes to a sharp corner here, in front of a marvelously grand bakery.  Painted bright pink, the front of the shop is decorated with numerous tiny windows outlined with white shutters.  A polished silver plaque hangs next to the door."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2412": "west",
+      "2414": "north",
+      "2419": "go shop"
+    },
+    "timeto": {
+      "2412": 0.2,
+      "2414": 0.2,
+      "2419": 0.2
+    },
+    "image": "imt-icemule-1474811966.png",
+    "image_coords": [
+      672,
+      1231,
+      708,
+      1267
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed:night:2022-09"
+    ],
+    "uid": [
+      4042321
+    ]
+  }
+}

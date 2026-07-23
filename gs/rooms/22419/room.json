@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22419,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Silvery light and shadows dance across the high grasses of the small clearing where multiple trails scatter in various directions.  Twisting its way through the aspen roots and tumbling mounds of vegetation, a burbling brook bubbles up from beneath the damp ground and cuts a singular path to the southwest before disappearing again.  A conical tent of sky blue silk emblazoned with a silver ram sits in a flat section of ground that is free of mud and snow."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22266": "south",
+      "22416": "east",
+      "22420": "go tent",
+      "22421": "west",
+      "22425": "northeast",
+      "22428": "north"
+    },
+    "timeto": {
+      "22266": 0.2,
+      "22416": 0.2,
+      "22420": 0.2,
+      "22421": 0.2,
+      "22425": 0.2,
+      "22428": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      368,
+      455,
+      410,
+      497
+    ],
+    "uid": [
+      8208709
+    ]
+  }
+}

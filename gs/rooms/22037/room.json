@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 22037,
+    "title": [
+      "[Angargreft, Pit Nexus]"
+    ],
+    "description": [
+      "A crumbling red stone maw in the southern wall opens onto a vast nexus of cavernous catacombs.  Flickering blue torchlight beckons from the vast aperture, the distant light casting the intersection into starker shadow.  Wide tunnels branch off in each of the cardinal directions, suggesting that the construction is not natural, but the walls, ground, and ceiling are rough natural stone shot through with vast ruddy veins of ore."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22036": "go maw",
+      "22038": "west",
+      "22044": "south",
+      "22047": "east",
+      "22048": "north"
+    },
+    "timeto": {
+      "22036": 0.2,
+      "22038": 0.2,
+      "22044": 0.2,
+      "22047": 0.2,
+      "22048": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      443,
+      517,
+      458,
+      533
+    ],
+    "tags": [
+      "ironfern root"
+    ],
+    "uid": [
+      7503435
+    ]
+  }
+}

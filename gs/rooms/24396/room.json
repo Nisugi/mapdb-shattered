@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24396,
+    "title": [
+      "[Rocky Trail]"
+    ],
+    "description": [
+      "A wide crevice splits the large rock formation midway down to the forest floor.  The trail narrows and turns sharply along the rock, and it becomes difficult to see what lies around the bend."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24397": "go crevice",
+      "24398": "northwest",
+      "24395": "southwest"
+    },
+    "timeto": {
+      "24397": 0.2,
+      "24398": 0.2,
+      "24395": 0.2
+    },
+    "uid": [
+      13018044
+    ]
+  }
+}

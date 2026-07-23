@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22129,
+    "title": [
+      "[Angargreft, Berserker's End]"
+    ],
+    "description": [
+      "Along the southern verge of the fane's rooftop plaza, an enormous obsidian altar is framed by two tall runestones of feldspar and volcanic rock.  Shriveled viscera still drape it, desiccated to the point of mummification by the dry and icy air.  A pool of blood fills a crescent depression cradling the rear of the altar, frothing and sloshing as if alive."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22127": "northeast",
+      "22130": "west"
+    },
+    "timeto": {
+      "22127": 0.2,
+      "22130": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      650,
+      227,
+      666,
+      243
+    ],
+    "uid": [
+      7503496
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4530,
+    "title": [
+      "[ArmorWorks - Brigandine]"
+    ],
+    "description": [
+      "Wide bands of light-colored stone provide eye-catching contrast against the more prominent dull grey stone walls in this area.  Pebbles of various sizes are strewn about most of the floor, making it a bit of a challenge to walk about."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "4529": "west"
+    },
+    "timeto": {
+      "4529": 0.2
+    }
+  }
+}

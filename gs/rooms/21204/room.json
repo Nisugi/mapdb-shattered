@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21204,
+    "title": [
+      "[Reim Castle, East Wing]"
+    ],
+    "description": [
+      "A portion of the hallway veers left, while the other dead ends into a carved gold door.  Cascading over an arched window is a series of looping red curtains that are held back by lengths of golden rope.  Softly burning ethereal candles are affixed to either side of the door, illuminating the chamber."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21174": "south",
+      "21205": "northeast"
+    },
+    "timeto": {
+      "21174": 0.2,
+      "21205": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      308,
+      419,
+      322
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21369,
+    "title": [
+      "[Dark Cavern]"
+    ],
+    "description": [
+      "Cool, moist drafts flow in from the north every few moments, the soft currents lending a deep chill to the air.  A single lit torch flickers above, the flame casting wavering shadows upon the encroaching walls of the chamber.  Large stalactites loom overhead, the craggy rock formations releasing tiny droplets of water to collect in shallow pools within the bare, lifeless earth."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "21368": "southwest",
+      "21370": "north"
+    },
+    "timeto": {
+      "21368": 0.2,
+      "21370": 0.2
+    }
+  }
+}

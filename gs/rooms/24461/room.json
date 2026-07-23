@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24461,
+    "title": [
+      "[Thunder Plateau, Griffin Path]"
+    ],
+    "description": [
+      "Unrelenting weather has a cruel effect on this area, leaving the muddy ground slick in areas where the rocks have shifted, and the rocky ground dangerous where moss and mildew have taken residence.  A precipitous rockface leading to a western plateau appears formidable, while the southern trail, lined with broken shells and cracked eggs, appears much more stable."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24459": "climb rockface",
+      "24463": "south"
+    },
+    "timeto": {
+      "24459": 0.2,
+      "24463": 0.2
+    },
+    "uid": [
+      13150307
+    ]
+  }
+}

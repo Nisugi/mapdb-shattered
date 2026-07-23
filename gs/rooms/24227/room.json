@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24227,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Overlapping layers of white travertine spill outward in concentric circles from a branching array of cracks in the concave tunnel wall, chasing the curve of the passage with a scalloped contrast to the darker granite.  Warm water silently wells from the cracks, dribbling down the rippled stone and leaving years of streaky discoloration in its wake."
+    ],
+    "paths": [
+      "Obvious exits: southeast, west"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24220": "west",
+      "24228": "southeast"
+    },
+    "timeto": {
+      "24220": 0.2,
+      "24228": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1243,
+      463,
+      1273,
+      491
+    ],
+    "uid": [
+      13041109
+    ]
+  }
+}

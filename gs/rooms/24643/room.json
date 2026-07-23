@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24643,
+    "title": [
+      "[Seethe Naedal, Rocky Trail]"
+    ],
+    "description": [
+      "Tall spindly pine trees grow along side the narrow trail as it twists about through a series of hairpin turns.  The air is noticeably colder with the wind picking up speed as it blows across the mountainside.  Bits of rock and stone mar the way creating unsteady footing."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "24642": "southeast",
+      "24644": "north"
+    },
+    "timeto": {
+      "24642": 0.2,
+      "24644": 0.2
+    },
+    "uid": [
+      13205005
+    ]
+  }
+}

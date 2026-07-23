@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19146,
+    "title": [
+      "[Forest Path]"
+    ],
+    "description": [
+      "A moss-covered stone building stands nestled in a grove of wyrmwood trees, which displays a dilapidated wooden sign just above the stone grey arch.  Positioned in a sweeping arc, several benches rest, offering a scenic view of the swamp ahead."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19147": "go building",
+      "19149": "southwest",
+      "19152": "go shack",
+      "19153": "northwest"
+    },
+    "timeto": {
+      "19147": 0.2,
+      "19149": 0.2,
+      "19152": 0.2,
+      "19153": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      679,
+      864,
+      715,
+      900
+    ]
+  }
+}

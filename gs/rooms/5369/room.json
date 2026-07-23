@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 5369,
+    "title": [
+      "[Noman's Land, Cave]"
+    ],
+    "description": [
+      "Some crude, oversize reed torches provide a flickering light, which dances off the rough rock walls.  The smells of smoke, mud and carrion blend into an unpleasant melange.  From somewhere to the south, a low grumble echoes through the cavern."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "Noman's Land",
+    "wayto": {
+      "5368": "northeast",
+      "5370": "south"
+    },
+    "timeto": {
+      "5368": 0.2,
+      "5370": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      161,
+      611,
+      171,
+      621
+    ],
+    "tags": [
+      "cyclops",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4600011
+    ]
+  }
+}

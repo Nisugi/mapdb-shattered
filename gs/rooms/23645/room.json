@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23645,
+    "title": [
+      "[Bittermere Woods Gardens]"
+    ],
+    "description": [
+      "Sprouted with crimson-capped toadstools and blanketed in verdant mosses, a fallen tree bridges the breadth of the creek, powdery decay spilling onto the path from one jagged end.  A low mist hangs above the steadily flowing water and creeps over the root-threaded banks.  Slowly, it twines around the scattered, multicolored inflorescences flourishing within the adjacent verdure."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "wayto": {
+      "23644": "west",
+      "23648": "southeast"
+    },
+    "timeto": {
+      "23644": 0.2,
+      "23648": 0.2
+    },
+    "uid": [
+      8086315
+    ]
+  }
+}

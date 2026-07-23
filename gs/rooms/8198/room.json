@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 8198,
+    "title": [
+      "[Sea Caverns, Massive Chamber]"
+    ],
+    "description": [
+      "This chamber is vast, and the far walls are barely visible in the flickering light from the fire-pit in the center.  A ring of spears surrounds the fire, each topped by a small, fanged skull.  A wide passage leads off to the north, and there's a small opening low on the eastern wall."
+    ],
+    "paths": [
+      "Obvious exits: north, south, west"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8197": "west",
+      "8199": "north",
+      "8201": "go opening",
+      "8202": "south"
+    },
+    "timeto": {
+      "8197": 0.2,
+      "8199": 0.2,
+      "8201": 0.2,
+      "8202": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      526,
+      104,
+      536,
+      114
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some cave moss",
+      "some wingstem root",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391005
+    ]
+  }
+}

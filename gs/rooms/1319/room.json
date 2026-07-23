@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 1319,
+    "title": [
+      "[Plateau, Flynth River]"
+    ],
+    "description": [
+      "Fallen leaves covering the ground cavort in the breeze, resting again as the wind dies down.  The trees hide the north-south trail from the moons' gaze overhead, where the river gently curves towards the trail forming a wide bank.",
+      "Fallen leaves covering the ground cavort in the breeze, resting again as the wind dies down.  The trees shade the north-south trail from the fierce sun overhead, where the river gently curves towards the trail forming a wide bank."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "1318": "north",
+      "1320": "south",
+      "9311": "west"
+    },
+    "timeto": {
+      "1318": 0.2,
+      "1320": 0.2,
+      "9311": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      105,
+      636,
+      115,
+      646
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:urgh",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wolifrew lichen",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2131019
+    ]
+  }
+}

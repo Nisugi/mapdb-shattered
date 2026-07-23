@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20074,
+    "title": [
+      "[Monsoon Jungle, Ceiba Glade]"
+    ],
+    "description": [
+      "Rising in majestic splendor, a huge ceiba tree towers over the river.  Its trunk is quite wide, anchoring into the ground with low, buttressed roots.  Vibrant white and pink flowers bloom in the canopy, attracting birds and insects with their color and fragrance. The fresh scent of sea air drifts in from the east, giving evidence of the ocean beyond the jungle."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, west"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20065": "west",
+      "20075": "north",
+      "20076": "southeast"
+    },
+    "timeto": {
+      "20065": 0.2,
+      "20075": 0.2,
+      "20076": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1540,
+      661,
+      1562,
+      679
+    ]
+  }
+}

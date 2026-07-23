@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 14859,
+    "title": [
+      "[Halcyon Hills, Chorus of Ferns]"
+    ],
+    "description": [
+      "Colossal ferns line both sides of the shadowy path, their waving fronds speckled and intricately scalloped.  In this part of the wood, the deciduous oaks, ash, and maples are giving way to an encroachment of pines and cypress.  A chorus of tree frogs and crickets fill the night with their raucous songs.",
+      "Colossal ferns line both sides of the path, their waving fronds speckled and intricately scalloped.  In this part of the wood, the deciduous oaks, ash, and maples are giving way to an encroachment of pines and cypress."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14856": "southwest",
+      "14860": "north"
+    },
+    "timeto": {
+      "14856": 0.2,
+      "14860": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      315,
+      219,
+      387,
+      267
+    ],
+    "uid": [
+      101031
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 2058,
+    "title": [
+      "[Teras Isle, Old Road]"
+    ],
+    "description": [
+      "An ancient cobblestone road runs down a raised embankment toward the south end of the island.  The stones were once perfectly set so that a wagon must have passed over as if on a single sheet of stone.  But time unmakes all mortal labor, and no backs have toiled here for many seasons."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2057": "north",
+      "2059": "south"
+    },
+    "timeto": {
+      "2057": 0.2,
+      "2059": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      598,
+      457,
+      608,
+      467
+    ],
+    "tags": [
+      "genkew mushroom",
+      "small daisy",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wiregrass",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      3009008
+    ]
+  }
+}

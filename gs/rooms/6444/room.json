@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 6444,
+    "title": [
+      "[Abandoned Mine, Diggings]"
+    ],
+    "description": [
+      "Broken and rusted tools lie scattered on the ground surrounding a large hole at the end of the tunnel.  It appears as if those who worked this mine had decided to start a vertical shaft here."
+    ],
+    "paths": [
+      "Obvious exits: east, down"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6442": "east",
+      "6445": "down"
+    },
+    "timeto": {
+      "6442": 0.2,
+      "6445": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      1151,
+      163,
+      1161,
+      173
+    ],
+    "tags": [
+      "cave moss",
+      "creature:krolvin mercenary",
+      "creature:krolvin warfarer",
+      "creature:krolvin warrior",
+      "creature:puma",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      93075
+    ]
+  }
+}

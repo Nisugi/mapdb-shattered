@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 23415,
+    "title": [
+      "[Sorcerer Guild, Magic Workroom]"
+    ],
+    "description": [
+      "Torches mounted on brass poles hazily illuminate this testing room.  The walls, ceiling and floor are made from planks of sanded birch, but the wet floor planks are spread half an inch apart, perhaps to let something pass between them.  Several small cages line the west wall, a large cage sits next to the east wall, and an open cage resides against the north wall.  The odor of drenched wood somewhat masks the lesser stench of animal ordure."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "23414": "south",
+      "23416": "go open cage",
+      "23421": "go door",
+      "23429": "northeast"
+    },
+    "timeto": {
+      "23414": 0.2,
+      "23416": 0.2,
+      "23421": 0.2,
+      "23429": 0.2
+    },
+    "image": "rr-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      642,
+      322,
+      681,
+      358
+    ],
+    "tags": [
+      "sorcerer guild workshop",
+      "workshop"
+    ],
+    "uid": [
+      663009
+    ]
+  }
+}

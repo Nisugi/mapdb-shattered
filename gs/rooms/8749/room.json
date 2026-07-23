@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 8749,
+    "title": [
+      "[Paupers, Diving Tower]"
+    ],
+    "description": [
+      "The very tall, very rickety wooden ladder sways considerably under your weight.  Below you the pool looks very, very small."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "8750": "climb ladder"
+    },
+    "timeto": {
+      "8750": 0.2
+    }
+  }
+}

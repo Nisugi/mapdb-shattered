@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21739,
+    "title": [
+      "[Limstone Cave, Slimy Ascent]"
+    ],
+    "description": [
+      "A nauseating stench permeates the fetid air in this section of the cavern.  Algae mats and a layer of black mold make the steep pathways here treacherous.  Only a few widespaced handholds carved into the limestone surround make the return climb to the higher levels possible.  A bright and glittering light to the southeast makes a vague promise of a more inviting environment."
+    ],
+    "paths": [
+      "Obvious exits: southeast, up"
+    ],
+    "location": "Rocky Shoals",
+    "wayto": {
+      "21738": "up",
+      "21742": "southeast"
+    },
+    "timeto": {
+      "21738": 0.2,
+      "21742": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      746,
+      557,
+      754,
+      565
+    ],
+    "uid": [
+      7127029
+    ]
+  }
+}

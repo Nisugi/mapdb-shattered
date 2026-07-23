@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19024,
+    "title": [
+      "[Cavernhold, Rutted Intersection]"
+    ],
+    "description": [
+      "The floor of this intersection has been rutted by traffic that apparently is coming from the north and moving along the southwest passage.  The smell of sawdust comes from the room to the south."
+    ],
+    "paths": [
+      "Obvious exits: north, south, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19023": "southwest",
+      "19025": "south",
+      "19030": "north"
+    },
+    "timeto": {
+      "19023": 0.2,
+      "19025": 0.2,
+      "19030": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1001,
+      675,
+      1011,
+      686
+    ]
+  }
+}

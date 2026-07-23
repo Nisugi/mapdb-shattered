@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2044,
+    "title": [
+      "[Greymist Wood]"
+    ],
+    "description": [
+      "The trail winds through a dense patch of heliconia flourishing in the moonlight at the forest's edge.  The plants raise large, elongated leaves like paddles plying the greenish luminescence.  Swarms of bats circle and dive overhead, feeding on an abundance of flying insects crowding the air above the heliconias' blooms.",
+      "The trail winds through a dense patch of heliconia flourishing in the abundant light at the forest's edge.  The plants raise large, elongated leaves like paddles plying the luminescence.  Swarms of hummingbirds continually circle the heliconias' brightly-colored flowers, their own iridescence rivaling that of the blooms."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west"
+    ],
+    "location": "Greymist Woods",
+    "wayto": {
+      "2042": "southwest",
+      "2043": "west",
+      "2045": "southeast"
+    },
+    "timeto": {
+      "2042": 0.2,
+      "2043": 0.2,
+      "2045": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      177,
+      207,
+      187,
+      217
+    ],
+    "tags": [
+      "stick"
+    ],
+    "uid": [
+      3022011
+    ]
+  }
+}

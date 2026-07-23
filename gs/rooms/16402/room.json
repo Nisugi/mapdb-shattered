@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16402,
+    "title": [
+      "[The Lighthouse]"
+    ],
+    "description": [
+      "Standing before you is the newly renovated lighthouse.  The lighthouse has been fashioned from the timbers of several large ships that have met their fate by either grounding on sand bars or even worse, meeting the dreaded reef.  The smell of salted air flows inland from the mouth of the bay as a few pelicans glide slowly out to sea.  A heavy polished door with the Mist Harbor emblem carved into it serves as the entrance."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "16401": "southeast",
+      "16403": "go door"
+    },
+    "timeto": {
+      "16401": 0.2,
+      "16403": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2352,
+      342,
+      2391,
+      373
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20045,
+    "title": [
+      "[About Face, Workshop]"
+    ],
+    "description": [
+      "Beads of colorful glass have been wound around the surrounding branches, highlighting the myriad of faces carved into the wood.  A small square rug is blanked by a pair of short worktables that house a number of jewelry-making tools."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20039": "go walkway"
+    },
+    "timeto": {
+      "20039": 0.2
+    }
+  }
+}

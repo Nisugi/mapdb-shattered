@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22965,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "A massive stone monolith peeks above a dense fog bank on the western shore, the rock topped with an empty nest like a small, shabby hat.  The turbid river bubbles here and there as it winds away gently to the southwest.  Hazy shapes along the eastern bank resemble a veritable army of treekin druids, the thickening patches of fog serving as their beards."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22913": "go shore",
+      "22964": "push southwest",
+      "22966": "push northeast"
+    },
+    "timeto": {
+      "22913": 0.2,
+      "22964": 0.2,
+      "22966": 4.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      944,
+      723,
+      967,
+      744
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083396
+    ]
+  }
+}

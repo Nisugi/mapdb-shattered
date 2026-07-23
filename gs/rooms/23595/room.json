@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23595,
+    "title": [
+      "[Endeltime Estates, Mawk Street]"
+    ],
+    "description": [
+      "A murder of jet-eyed crows gaze down from a skeletal branch, the arboreal form rotting from within, its exposed trunk covered in greyish green fungi.  Overshadowed by the large tree is a pair of grass-engulfed houses, the wood planks consumed by the familiar pungent mold."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23594": "west",
+      "23596": "east"
+    },
+    "timeto": {
+      "23594": 0.2,
+      "23596": 0.2
+    },
+    "uid": [
+      8086024
+    ]
+  }
+}

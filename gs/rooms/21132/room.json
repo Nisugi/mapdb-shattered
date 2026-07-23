@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21132,
+    "title": [
+      "[Reim Settlement, Wind Tunnel]"
+    ],
+    "description": [
+      "Gusts of dust and clay encircle a windy vortex, obscuring the view of most of the area.  What little is left of the surrounding foliage has bent towards the vortex in submission, leaving their thick, gnarled roots heaved upwards from the dry ground."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21065": "go vortex",
+      "21130": "west"
+    },
+    "timeto": {
+      "21065": 0.2,
+      "21130": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      440,
+      836,
+      454,
+      849
+    ]
+  }
+}

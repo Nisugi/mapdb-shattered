@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7959,
+    "title": [
+      "[Burrows, Storage]"
+    ],
+    "description": [
+      "The room is a haven of chaos.  A sad attempt at shelves hangs from the back wall, with oddities like bits of rope, broken swords, half a table, and other things you cannot identify stored in every dirty nook and cranny.  Even the spider spinning a web in the corner looks disgusted at the mess."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Melgorehn's Valley",
+    "wayto": {
+      "7956": "north"
+    },
+    "timeto": {
+      "7956": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      763,
+      512,
+      773,
+      522
+    ],
+    "tags": [
+      "cave moss",
+      "creature:greater burrow orc",
+      "ironfern root",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      2148036
+    ]
+  }
+}

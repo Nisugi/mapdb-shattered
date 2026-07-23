@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 12083,
+    "title": [
+      "[Old Ta'Faendryl, Northeast]"
+    ],
+    "description": [
+      "Oak trees cluster together around a thin path leading out in three directions.  They weave a dark canopy of leaves overhead, blocking the light of the stars overhead.  The trees appear to thin out somewhat toward the west.",
+      "Oak trees cluster together around a thin path leading out in three directions.  They weave a dark canopy of leaves overhead, blocking the light of the sun overhead.  The trees appear to thin out somewhat toward the west."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12082": "west",
+      "12084": "south",
+      "12086": "east"
+    },
+    "timeto": {
+      "12082": 0.2,
+      "12084": 0.2,
+      "12086": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      839,
+      252,
+      849,
+      262
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some acantha leaf",
+      "some basal moss",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some calamia fruit",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root",
+      "wild orchid"
+    ],
+    "uid": [
+      17004108
+    ]
+  }
+}

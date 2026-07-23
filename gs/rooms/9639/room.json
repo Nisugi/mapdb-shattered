@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 9639,
+    "title": [
+      "[Temple, Bath]"
+    ],
+    "description": [
+      "The bath has apparently been built over a natural hot spring, its murky waters steaming hot but not quite to the point of discomfort.  The cloyingly strong smell of incense doesn't quite conceal the faint mineral tang in the air."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "9638": "go steps"
+    },
+    "timeto": {
+      "9638": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      587,
+      651,
+      597,
+      661
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      2191020
+    ]
+  }
+}

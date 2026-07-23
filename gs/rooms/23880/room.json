@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 23880,
+    "title": [
+      "[Moonsedge, Guard Tower]"
+    ],
+    "description": [
+      "Partially open to the air, the watchtower looks out over the rolling woodland.  Its broad, open windows provide sightlines that stretch as far as the inhabited cove far across the Olbin's river delta, though the details of the cove are swathed in the night's shadows.  The lights of the port city beckon brightly despite the hour."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23852": "down"
+    },
+    "timeto": {
+      "23852": 0.2
+    },
+    "uid": [
+      4577052
+    ]
+  }
+}

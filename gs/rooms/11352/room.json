@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 11352,
+    "title": [
+      "[Citadel, Walkway]"
+    ],
+    "description": [
+      "It seems as bright as day here as the rocks beneath your feet give off a bright red glow, as well as a considerable amount of heat.  A fog seems to have permanently settled over this room, perhaps caused by the heat continually forcing moisture from the surrounding plants that make up the archway overhead."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11351": "southeast",
+      "11353": "northeast"
+    },
+    "timeto": {
+      "11351": 0.2,
+      "11353": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      152,
+      1446,
+      162,
+      1456
+    ],
+    "tags": [
+      "creature:firephantom"
+    ],
+    "uid": [
+      2102067
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12392,
+    "title": [
+      "[Golvern Street]"
+    ],
+    "description": [
+      "Several burros are tied to a long modwir post just off the side of the street.  Though most doze peaceably, one pair of the beasts nips and snorts at each other.  The clacks of their hooves off the cobblestones echo off the tunnel walls.  Dwarves wander by on their way in and out of various shops and small homes."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1949": "east",
+      "12393": "west"
+    },
+    "timeto": {
+      "1949": 0.2,
+      "12393": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      1302,
+      345,
+      1332,
+      375
+    ],
+    "uid": [
+      3001040
+    ]
+  }
+}

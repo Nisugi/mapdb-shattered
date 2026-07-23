@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 8430,
+    "title": [
+      "[Thanatoph Bowels, Cavern]"
+    ],
+    "description": [
+      "Unlike many of the earthen tunnels near this cavern that appear to be natural in origin, there is clear evidence that this well hidden area is man-made.  A pile of perfectly square stones has been neatly stacked along one wall, each of them placed with complete precision."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the bowels of Thanatoph",
+    "wayto": {
+      "8419": "west",
+      "8425": "south",
+      "8426": "east",
+      "8427": "climb ledge",
+      "8428": "north"
+    },
+    "timeto": {
+      "8419": 0.2,
+      "8425": 0.2,
+      "8426": 0.2,
+      "8427": 0.2,
+      "8428": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      1293,
+      699,
+      1303,
+      709
+    ],
+    "tags": [
+      "cave moss",
+      "creature:earth elemental",
+      "creature:faceless clay being",
+      "creature:greater earth elemental",
+      "creature:greater krynch",
+      "creature:illoke elder",
+      "creature:illoke jarl",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4293044
+    ]
+  }
+}

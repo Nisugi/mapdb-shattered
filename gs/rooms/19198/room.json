@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 19198,
+    "title": [
+      "[Lovely Lacings]"
+    ],
+    "description": [
+      "Thick curtains of amethyst velvet are draped from ebonwood partitions, creating the ceiling and walls of this pavilion.  Electrum sconces are bolted to the wooden supports, softly illuminating dozens of lengths of fabric suspended from above.  A small parchment sign is propped up on an electrum-gilded ebonwood table that sits at the center of the room."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west, out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19196": "out",
+      "19411": "west",
+      "19412": "south",
+      "19413": "east",
+      "19414": "north"
+    },
+    "timeto": {
+      "19196": 0.2,
+      "19411": 0.2,
+      "19412": 0.2,
+      "19413": 0.2,
+      "19414": 0.2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 17582,
+    "title": [
+      "[Western Harbor, Entry]"
+    ],
+    "description": [
+      "Sunlight glints upon the cobbles of the street as it narrows slightly into a winding pathway that leads through the dunes.  Here and there persistent sea grass breaks through the stones in an attempt to reclaim their birthright.  An enormous ivory arch, crafted from the jawbone of a seathrak, houses an oak sign at its peak.",
+      "Moonlight and dew glisten upon the cobbles of the street as it narrows slightly into a winding pathway that leads through the dunes.  Here and there persistent sea grass breaks through the stones in an attempt to reclaim their birthright.  An enormous ivory arch, crafted from the jawbone of a seathrak, houses an oak sign at its peak."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "wayto": {
+      "17581": "east",
+      "17583": "northwest"
+    },
+    "timeto": {
+      "17581": 0.2,
+      "17583": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      1791,
+      1461,
+      1824,
+      1497
+    ]
+  }
+}

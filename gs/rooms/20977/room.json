@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20977,
+    "title": [
+      "[The Path to Enlightenment]"
+    ],
+    "description": [
+      "Twin pools of water lap gently at the soil on either side of the path, joined by a tiny trickle of water that cuts across the walkway.  Smooth stepping stones have been placed in the shallow water to allow easy passage over the watercourse.  Brilliantly colored koi swim lazily through the pools."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20976": "southwest",
+      "20978": "northeast"
+    },
+    "timeto": {
+      "20976": 0.2,
+      "20978": 0.2
+    }
+  }
+}

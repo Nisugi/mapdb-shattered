@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 345,
+    "title": [
+      "[East Row, Pine Point]"
+    ],
+    "description": [
+      "The road dips down here, following the natural curvature of the land.  As a result, the pines growing in the area are tilted somewhat askew."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "344": "west",
+      "346": "east"
+    },
+    "timeto": {
+      "344": 0.2,
+      "346": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1371,
+      39,
+      1381,
+      49
+    ],
+    "tags": [
+      "some acantha leaf"
+    ],
+    "uid": [
+      731037
+    ]
+  }
+}

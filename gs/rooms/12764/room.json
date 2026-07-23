@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 12764,
+    "title": [
+      "[Basalt Plateau, Ravine's Edge]"
+    ],
+    "description": [
+      "A trail follows the bottom of a steep incline.  The jumble of rocks cloaking the slope above makes the track hazardous, and here and there, boulders fallen from above obstruct its progress.  On the narrow shelf's north shoulder, the ground falls into a deep ravine, its bottom lost in darkness.",
+      "A trail follows the bottom of a steep incline.  The jumble of rocks cloaking the slope above makes the track hazardous, and here and there, boulders fallen from above obstruct its progress.  On the narrow shelf's north shoulder, the ground falls into a deep ravine, its bottom lost in shadow."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2172": "climb slope",
+      "12765": "southeast",
+      "12766": "west"
+    },
+    "timeto": {
+      "2172": 0.2,
+      "12765": 0.2,
+      "12766": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1236,
+      89,
+      1246,
+      99
+    ],
+    "tags": [
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3052023
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 6025,
+    "title": [
+      "[Yander's Farm, Barn]"
+    ],
+    "description": [
+      "Directly eastward, the wide, sturdy side of a well-built barn rises into the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest, northwest"
+    ],
+    "wayto": {
+      "6013": "southeast",
+      "6024": "northwest",
+      "6026": "southwest"
+    },
+    "timeto": {
+      "6013": 0.2,
+      "6024": 0.2,
+      "6026": 0.2
+    }
+  }
+}

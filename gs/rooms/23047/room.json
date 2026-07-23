@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23047,
+    "title": [
+      "[Constabulary, Entry]"
+    ],
+    "description": [
+      "Large cobbled stones plastered with stucco form the walls of this windowless room, while thick iron bars create a barrier between the common area and that of the detention area.  Rough wooden benches form a loose waiting area in front of a baluster-surrounded counter where moldy and dust-covered papers are stacked in orderly piles.  Stretching along the eastern wall, a set of stairs rises to towards the second floor but sharply turns towards the north as it disappears around a corner."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22765": "out",
+      "23048": "go stairs"
+    },
+    "timeto": {
+      "22765": 0.2,
+      "23048": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084076
+    ]
+  }
+}

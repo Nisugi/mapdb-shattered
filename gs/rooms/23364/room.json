@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 23364,
+    "title": [
+      "[Miasmal Forest, Ghostly Trees]"
+    ],
+    "description": [
+      "Rotting reeds and marsh grasses mix with the turbid water to befoul the air with a noxious stench.  The sickly trees rising from the miasma look like skeletal figures reaching into the befouled mist.  The trails disappear into the thick chalky mist."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast, southwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11649": ";e move 'north'\nif checkpaths == [ 'ne', 's', 'nw' ]\nmove 'northwest'\nmove 'west'\nelse\nmove 'north'\nmove 'north'\nmove 'northeast'\nend",
+      "16124": "southwest"
+    },
+    "timeto": {
+      "11649": 0.2,
+      "16124": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      801,
+      447,
+      812,
+      457
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "murdroot",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "spider lily",
+      "stalk of cattail",
+      "talneo root",
+      "trollfear mushroom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      5004017
+    ]
+  }
+}

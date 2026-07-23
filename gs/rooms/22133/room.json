@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22133,
+    "title": [
+      "[Angargreft, Burrow]"
+    ],
+    "description": [
+      "The fleshless remains of a gigas skeleton are scattered across the rough ground of the burrow, the bones eaten away in places and sucked clean of marrow.  Lengths of goopy wormsilk cling to the bones like a poorly made robe, their phosphorescence casting strange shadows around the remains.  Nearby, a huge spear with a broken obsidian tip lies tangled in the radiant gunk."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22131": "northeast",
+      "22132": "north",
+      "22134": "southeast",
+      "22135": "east"
+    },
+    "timeto": {
+      "22131": 0.2,
+      "22132": 0.2,
+      "22134": 0.2,
+      "22135": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      740,
+      228,
+      755,
+      243
+    ],
+    "uid": [
+      7503483
+    ]
+  }
+}

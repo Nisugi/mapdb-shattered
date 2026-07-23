@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 14976,
+    "title": [
+      "[Ravenswood, Winding Path]"
+    ],
+    "description": [
+      "A wrought-iron fence bounds the area to the north, bordered by a grove of fel trees, their branches casting flickering shadows on the dark soil of the path.  Patches of deep green grass surround the cottages set between the trees, nurtured by the rich soil."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14971": "west",
+      "14977": "southeast"
+    },
+    "timeto": {
+      "14971": 0.2,
+      "14977": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      914,
+      212,
+      932,
+      230
+    ],
+    "tags": [
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      701208
+    ]
+  }
+}

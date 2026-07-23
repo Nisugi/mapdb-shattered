@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21215,
+    "title": [
+      "[Temple of Tentacles]"
+    ],
+    "description": [
+      "Blackened walls visibly wet with a strange fluid stretch in a full circle from the entrance of the shop.  Thick, tentacle-like appendages are hung from each like a curtain over each of the tunnels leading deeper into the temple.  Much like the walls, the floors are squishy and sticky with small sanguine colored pools strewn about.  A pair of black candles illuminate a rusted iron table in the center."
+    ],
+    "paths": [
+      "Obvious exits: down, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20577": "out",
+      "21216": "go purple-hued tunnel",
+      "21217": "go green-hued tunnel",
+      "21218": "go silver-hued tunnel",
+      "21235": "down"
+    },
+    "timeto": {
+      "20577": 0.2,
+      "21216": 0.2,
+      "21217": 0.2,
+      "21218": 0.2,
+      "21235": 0.2
+    },
+    "uid": [
+      8212422
+    ]
+  }
+}

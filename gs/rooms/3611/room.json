@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3611,
+    "title": [
+      "[Frosted Tart Table]"
+    ],
+    "description": [
+      "Flecks of frosting cover the chairs and floor around the circular oak table.  In the center of the table, a bored would-be artist left his mark by carving an overstuffed, frosted tart."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3408": "out"
+    },
+    "timeto": {
+      "3408": 0.2
+    }
+  }
+}

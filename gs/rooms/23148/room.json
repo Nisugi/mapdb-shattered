@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 23148,
+    "title": [
+      "[Quinton Manse, Eastern Nook]"
+    ],
+    "description": [
+      "Wrapped in a towering ebonwood bookcases, the nook is a somewhat private booth covered in decorative rugs that complement the floral-patterned walls.  Though no windows are present, lighting is not an issue as wall sconces housing frosted globes are prevalent in this area.  A small sign offers information for the curious."
+    ],
+    "paths": [
+      "Obvious exits: west, northwest",
+      "Obvious exits: west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23147": "west"
+    },
+    "timeto": {
+      "23147": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084685
+    ]
+  }
+}

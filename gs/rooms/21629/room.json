@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21629,
+    "title": [
+      "[Hornwort Cavern, Approach]"
+    ],
+    "description": [
+      "A jagged pathway from below winds through a series of towering rocks, ending abruptly at the open maw of an enormous cavern.  Tall trees draped with thorny vines grow to either side of the cave entrance.  Lush greenery, a cascading waterfall, and the red-orange glow of molten rock can be seen beside large promontories jutting from the mountain above the cave.  The earthy fragrance of the forest blends harmoniously with the gentle breeze of salty sea air."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21628": "go rocks",
+      "21630": "go entrance"
+    },
+    "timeto": {
+      "21628": 0.2,
+      "21630": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      197,
+      284,
+      211,
+      296
+    ],
+    "uid": [
+      7131001
+    ]
+  }
+}

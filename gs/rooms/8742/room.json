@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 8742,
+    "title": [
+      "[West Bank, Dock Street]"
+    ],
+    "description": [
+      "The street ends in a cul-de-sac, surrounded by neat trimmed hedges and freshly-painted houses.  The cobblestones form a circular pattern around a pedestal on which stands a statue of a human sailor, hoisting his gear as he extends an eternal salute to the passing ships on the river below."
+    ],
+    "paths": [
+      "Obvious paths: north, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8741": "north",
+      "8743": "down"
+    },
+    "timeto": {
+      "8741": 0.2,
+      "8743": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      946,
+      982,
+      964,
+      1000
+    ],
+    "uid": [
+      701412
+    ]
+  }
+}

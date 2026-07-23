@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 2081,
+    "title": [
+      "[Teras Isle, Fhorian Village]"
+    ],
+    "description": [
+      "The ominous, dark forest that surrounds the village looms close here. Towering trees twist and writhe in deformed agony, seemingly poised to invade the now desolate village."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, west"
+    ],
+    "location": "the Fhorian Village",
+    "wayto": {
+      "2080": "west",
+      "2082": "east",
+      "2084": "southeast",
+      "12633": "go shed",
+      "12635": "go smithy"
+    },
+    "timeto": {
+      "2080": 0.2,
+      "2082": 0.2,
+      "2084": 0.2,
+      "12633": 0.2,
+      "12635": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      409,
+      766,
+      419,
+      776
+    ],
+    "tags": [
+      "red heliconia",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some haphip root",
+      "some tree bark",
+      "some woth flower",
+      "yellow heliconia"
+    ],
+    "uid": [
+      3030218
+    ]
+  }
+}

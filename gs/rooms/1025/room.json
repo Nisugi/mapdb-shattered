@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 1025,
+    "title": [
+      "[Western DragonSpine, Slope]"
+    ],
+    "description": [
+      "The thin ledge slowly disappears against the mountain towards the northwest, leaving the ledge to the southeast or the sheer rock cliff leading upward the only directions of travel.  The damp, cold air creates a raw atmosphere, its heavy mist blanketing the area.  Green and brown moss clings to many of the jagged rocks forming the ledge and wall of the mountain."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "between Wehnimer's Landing and Zul Logoth",
+    "wayto": {
+      "1024": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'climb cliff'",
+      "1026": "southeast"
+    },
+    "timeto": {
+      "1024": 0.2,
+      "1026": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1294,
+      338,
+      1304,
+      348
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:centaur",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13002007
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24439,
+    "title": [
+      "[Stormpeak Base, Shimmer Valley]"
+    ],
+    "description": [
+      "The moon is rarely given substantial opportunity to peek through the persistant cloud cover, but when the moment arises and the distant lake's surface is pierced, thousands of miniscule pinpoints of light are projected along the ground, twinkling and shimmering like brilliant stars in a clear night sky.  Smaller rocks and piles of rubble take a secondary position to much larger boulders, and reliance on a pre-cleared trail becomes necessary, as deviation from the pathway becomes treacherous and unreliable."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24438": "west",
+      "24433": "east"
+    },
+    "timeto": {
+      "24438": 0.2,
+      "24433": 0.2
+    },
+    "uid": [
+      13150013
+    ]
+  }
+}

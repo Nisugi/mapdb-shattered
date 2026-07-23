@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 5409,
+    "title": [
+      "[Ruined Courtyard]"
+    ],
+    "description": [
+      "The massive tower looms over you, its spire clawing toward the the sky.  There is something very odd about the structure however,  and while it is difficult to tell from this distance, the material used to construct the tower does not look like ordinary stone."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Bonespear Tower",
+    "wayto": {
+      "5394": "south",
+      "5411": "north"
+    },
+    "timeto": {
+      "5394": 0.2,
+      "5411": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1225,
+      959,
+      1235,
+      969
+    ],
+    "tags": [
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of blueberries",
+      "handful of currants",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      319010
+    ]
+  }
+}

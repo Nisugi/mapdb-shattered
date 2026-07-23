@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 4838,
+    "title": [
+      "[Gyldemar Green, Camp]"
+    ],
+    "description": [
+      "Surrounded by thick thanot shrubs and tall pines, this area is cut off from the rest of the camp.  A putrid odor comes from a pile of leaves and pine needles at the base of a tall tanik tree.  The fetid odor is strong enough to cause eyes to tear."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "wayto": {
+      "4837": "southeast"
+    },
+    "timeto": {
+      "4837": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      144,
+      237,
+      152,
+      245
+    ],
+    "tags": [
+      "tkaro root"
+    ]
+  }
+}

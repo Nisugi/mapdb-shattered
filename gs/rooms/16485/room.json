@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 16485,
+    "title": [
+      "[Guildmaster's Office]"
+    ],
+    "description": [
+      "The office is small, but well-appointed in contrast to the rough stone of the building outside.  Rich paneling in a variety of exotic woods covers the walls, hung with fine tapestries and paintings from all corners of Elanthia.  A large polished ebony desk, carved around its edges with elaborate symbols of the Arkati, dominates the room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16468": "go archway"
+    },
+    "timeto": {
+      "16468": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      976,
+      712,
+      1014,
+      749
+    ],
+    "tags": [
+      "rogue guild guildmaster",
+      "rogue guild master"
+    ],
+    "uid": [
+      261035
+    ]
+  }
+}

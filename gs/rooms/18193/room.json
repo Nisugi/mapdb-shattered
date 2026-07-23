@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18193,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "A small stream flows across the path with only two unsteady looking foot stones set in the water to allow crossing.  Beneath the surface, numerous gold and silvery fish dart about exploring their watery abode."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "wayto": {
+      "18192": "south",
+      "18194": "north"
+    },
+    "timeto": {
+      "18192": 0.2,
+      "18194": 0.2
+    },
+    "uid": [
+      312020
+    ]
+  }
+}

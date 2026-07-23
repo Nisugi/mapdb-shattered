@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 9044,
+    "title": [
+      "[Vornavis, Wooded Plains]"
+    ],
+    "description": [
+      "The dead stillness and the lack of any breeze makes the woods strangely silent.  No birds chirp, no animals scurry, and no leaves rustle through this silent section of woods.  Compared to the quiet of the surrounding woods, travelers seem to crash along the road in a clamor."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the plains of Vornavis",
+    "wayto": {
+      "9043": "east",
+      "9045": "west"
+    },
+    "timeto": {
+      "9043": 0.2,
+      "9045": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      481,
+      88,
+      489,
+      96
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "bloodwood twig",
+      "broken twig",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "nightbloom blossom",
+      "slender twig",
+      "small wild rose",
+      "stick",
+      "sticks",
+      "tree bark",
+      "twisted twig"
+    ],
+    "uid": [
+      4212212
+    ]
+  }
+}

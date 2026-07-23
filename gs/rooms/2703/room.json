@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 2703,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "The great glacier grinds its way down the canyon, pulverizing rock and mountain alike.  An icy slope serves as the leading edge to the mighty frozen river inching its way towards the flats of the polar cap.  Deep tracks in the permafrost hint at creatures eking out an existence in this bitter climate."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2702": "northeast",
+      "2704": "climb slope"
+    },
+    "timeto": {
+      "2702": 0.2,
+      "2704": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      669,
+      447,
+      679,
+      457
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some angelica root",
+      "some arctic moss",
+      "some red lichen",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561107
+    ]
+  }
+}

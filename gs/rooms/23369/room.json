@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 23369,
+    "title": [
+      "[Dusty Tunnel]"
+    ],
+    "description": [
+      "Dust hangs heavily in the air, lending it a musty scent tinged with ash.  The western end of the tunnel terminates in a rough rockface, while more smoothly hewn stone walls extend away from it in the opposite direction.  Inset into the ceiling is a wooden trapdoor with no visible means of opening."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Forgotten Vineyard",
+    "wayto": {
+      "23370": "east"
+    },
+    "timeto": {
+      "23370": 0.2
+    },
+    "image": "vo-forgotten_vineyard-1653511567.png",
+    "image_coords": [
+      303,
+      1501,
+      351,
+      1550
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "red vornalite mushroom",
+      "soft white mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4225002
+    ]
+  }
+}

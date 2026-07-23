@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 362,
+    "title": [
+      "[East Row, Monir Road]"
+    ],
+    "description": [
+      "A trio of stunted monir trees grow here, one to the south and two to the north.  The road to the east and west is paved with simple brown cobblestones, and not a one is missing.  The way is easy and clean, indicating recent renovations of the area."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "340": "west",
+      "363": "east"
+    },
+    "timeto": {
+      "340": 0.2,
+      "363": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1368,
+      145,
+      1378,
+      155
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731017
+    ]
+  }
+}

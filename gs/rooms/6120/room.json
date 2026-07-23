@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 6120,
+    "title": [
+      "[Krag Slopes]"
+    ],
+    "description": [
+      "A worn mountain trail climbs up the side of the slope.  Sparse patches of vegetation testify to the harsh conditions of this rocky mountainside.  A deep chasm yawns to the north, its depths lost in the darkness as it seems to swallow the dim light that manages its way past the towering heights to the south."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6119": ";e move 'jump chasm'; waitrt?",
+      "6121": "southwest"
+    },
+    "timeto": {
+      "6119": 0.2,
+      "6121": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1709,
+      26,
+      1745,
+      62
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495002
+    ]
+  }
+}

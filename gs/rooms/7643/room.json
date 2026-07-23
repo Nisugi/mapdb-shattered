@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 7643,
+    "title": [
+      "[Beach Area, Dock Piling]"
+    ],
+    "description": [
+      "You manage to make it this far, clinging to the sour smelling wood, your fingers digging splinters out of the piling.  Above you is the relative safety of the dock.  Below you is a slimy wooden platform largely covered with odd growths."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7642": "up",
+      "7644": "down"
+    },
+    "timeto": {
+      "7642": 0.2,
+      "7644": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      276,
+      331,
+      286,
+      341
+    ],
+    "tags": [
+      "broken twig",
+      "creature:spectral fisherman",
+      "meta:forage-sensed:day:2022-09",
+      "strand of seaweed"
+    ],
+    "uid": [
+      84207
+    ]
+  }
+}

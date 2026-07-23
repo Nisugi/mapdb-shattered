@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18049,
+    "title": [
+      "[Wizard Guild, Library Alcove]"
+    ],
+    "description": [
+      "This small alcove off the main library appears to be dedicated to holding rare or dangerous volumes.  The bookcases here are mostly secured behind heavy vaalor-banded doors, the thick metal mesh allowing only cursory glimpses of the tomes secured within."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "18048": "go door"
+    },
+    "timeto": {
+      "18048": 0.2
+    }
+  }
+}

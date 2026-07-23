@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19154,
+    "title": [
+      "[Feywrot Mire, Duckweed Haven]"
+    ],
+    "description": [
+      "A partially beached shanty boat is anchored to the shoreline with sturdy hemp lines.  Its painted facade is a patchwork of faded mint green and exposed metal.  The floating plantlife surrounding it appears to have not been disturbed for quite some time, with tiny shoots and runners wending their way into crevices near the vessel's waterline.  The available light reveals at least a dozen pairs of eyes within the floating duckweed.  Heading south, a rickety bridge heads toward an ebon gate."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19153": "go bridge",
+      "19159": "climb path",
+      "19160": "west",
+      "19168": "east"
+    },
+    "timeto": {
+      "19153": 0.2,
+      "19159": 0.2,
+      "19160": 0.2,
+      "19168": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      629,
+      744,
+      667,
+      779
+    ]
+  }
+}

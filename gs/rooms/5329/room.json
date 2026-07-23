@@ -1,0 +1,94 @@
+{
+  "room": {
+    "id": 5329,
+    "title": [
+      "[Vornavian Coast, The Lake]"
+    ],
+    "description": [
+      "The road continues around the lake to the east and west here, and is joined by a path that runs out of the forest down from the southeast.  Trees overhead sway in the breeze that blows steadily from the west.",
+      "The road continues around the lake to the east and west here, and is joined by a path that runs out of the forest down from the southeast.  Trees overhead sway in the breeze that blows steadily from the west.  Bird calls echo through the forest."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5328": "west",
+      "5330": "east",
+      "5331": "go path"
+    },
+    "timeto": {
+      "5328": 0.2,
+      "5330": 0.2,
+      "5331": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      1176,
+      713,
+      1186,
+      723
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "creature:centaur",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "nightbloom blossom",
+      "oak twig",
+      "oxblood lily",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some torban leaf",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "trollfear mushroom",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4218117
+    ]
+  }
+}

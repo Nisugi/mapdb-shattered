@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 15527,
+    "title": [
+      "[Ascaris' Magic Shoppe]",
+      "[Ascaris' Weaponry]"
+    ],
+    "description": [
+      "Enclosed by plain wooden walls, the shop features a large potted fern in the center of its mahogany floor.  An intricate knot-worked wall-hanging hangs under the arched ceiling.  Right near the front is a carved oak table and a gold-veined black marble counter."
+    ],
+    "paths": [
+      "Obvious exits: out",
+      "Obvious exits: northeast, out"
+    ],
+    "wayto": {
+      "10443": "out",
+      "17346": "northeast"
+    },
+    "timeto": {
+      "10443": 0.2,
+      "17346": 0.2
+    }
+  }
+}

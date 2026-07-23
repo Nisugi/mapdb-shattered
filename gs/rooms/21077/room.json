@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21077,
+    "title": [
+      "[Reim Settlement, Weapon Shop]"
+    ],
+    "description": [
+      "Heavy lanterns suspended from thick chains hang from a tall ceiling illuminating display cases filled with dusty weapons on a wall.  Across from a metal workbench, bins filled with arrowheads, small knives, and other supplies are lined up in front of a long counter."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21076": "out"
+    },
+    "timeto": {
+      "21076": 0.2
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22985,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "The river flows on peacefully, a few bubbles breaking the darksome surface along the shoreline.  The trees become taller, their trunks more sizable and their limbs more widespread.  Spikes of sharp-tipped rushes edge the hazy waters beneath a small spring on the bank pouring down into the river."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "wayto": {
+      "22984": ";e dothistimeout 'push west',5,/you push|you can't push/i;waitrt?",
+      "22986": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22984": 4.2,
+      "22986": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1407,
+      723,
+      1428,
+      746
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083416
+    ]
+  }
+}

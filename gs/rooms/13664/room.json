@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 13664,
+    "title": [
+      "[Tsalim's General Store]"
+    ],
+    "description": [
+      "An ancient battered tower shield hangs on one of the plain wooden walls, and an uneven wooden ceiling rises overhead.  A pile of unmarked crates sits in one corner of a rough monir floor.  There is an engraved pine case on one side of the shop and a gold-veined black marble counter on the other."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "13612": "west"
+    },
+    "timeto": {
+      "13612": 0.2
+    }
+  }
+}

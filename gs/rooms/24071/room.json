@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24071,
+    "title": [
+      "[Garden of the Elements, Air]"
+    ],
+    "description": [
+      "Cold air from the southwest clashes with warm air from the southeast, the combination filling the lush garden with an odd mixture of mist that is enhanced by the travertine steam vents that rise in a curtain along the northern edges.  Verdant mistweed forms a bright groundcover, while pot-bellied pitcher plants and spotted cobra lilies encircle a series of glowing mineral pools that cascade down the garden's high slopes.  The humid air is alive with small and large jewel-toned insects, their zipping bodies and rapidly moving wings filling the air with a soft buzz."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, southwest"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24070": "southwest",
+      "24072": "southeast",
+      "24073": "south"
+    },
+    "timeto": {
+      "24070": 0.2,
+      "24072": 0.2,
+      "24073": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      917,
+      336,
+      943,
+      361
+    ],
+    "uid": [
+      7110219
+    ]
+  }
+}

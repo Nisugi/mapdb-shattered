@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 3757,
+    "title": [
+      "[Lower Trollfang, Journey]"
+    ],
+    "description": [
+      "The dirt path ends here.  From this vantage point, you look out over the river and plain which stretch for countless miles south.  Carried from there on a warm breeze, you hear the faint whisperings of secrets waiting to be revealed, treasures to be found, and adventure to had, and the darker promise of death to the unwary and the unprepared."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "3608": "north",
+      "3758": "southwest",
+      "7966": "go path"
+    },
+    "timeto": {
+      "3608": 0.2,
+      "3758": 0.2,
+      "7966": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      977,
+      173,
+      987,
+      183
+    ],
+    "tags": [
+      "bur-clover root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some bur-clover root",
+      "some wingstem root",
+      "strand of seaweed",
+      "wingstem root"
+    ],
+    "uid": [
+      9018
+    ]
+  }
+}

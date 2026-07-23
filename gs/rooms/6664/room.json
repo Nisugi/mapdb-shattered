@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 6664,
+    "title": [
+      "[Monastery, Dark Passage]"
+    ],
+    "description": [
+      "Two faceted crystal spheres hang in mid air, to either side of a set of intricately carved haon double doors, casting an eerie yellow light across the passage.  Shadows dance around the rough grey carpeting before leaping onto the wall and taking rest upon the ceiling as the light chases them around the room.  The faint smell of sulphur and rose petals drifts through the air."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "6662": "north"
+    },
+    "timeto": {
+      "6662": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      385,
+      1237,
+      395,
+      1247
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:elder vruul",
+      "creature:greater vruul",
+      "creature:hooded figure",
+      "creature:large black cat",
+      "creature:nightmare steed",
+      "creature:sheruvian harbinger",
+      "creature:sheruvian initiate",
+      "creature:sheruvian monk",
+      "creature:sheruvian warlock"
+    ],
+    "uid": [
+      487025
+    ]
+  }
+}

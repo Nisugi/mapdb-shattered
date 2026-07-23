@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 1053,
+    "title": [
+      "[Glo'antern Moor]"
+    ],
+    "description": [
+      "Any attempt at progress to the northeast is blocked by a large furrow, maybe fifty feet across, which runs in a general northwest/southeast direction.  Large amounts of dirt are piled up on either side of the furrow.  Although the sides of the furrow are crumbly and footing treacherous, it is possible to see that the furrow is quite deep, its bottom shrouded in darkness.  The trail moves off to the southwest in one direction, and veers to the southeast in the other."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1052": "southeast",
+      "1054": "southwest"
+    },
+    "timeto": {
+      "1052": 0.2,
+      "1054": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      981,
+      512,
+      991,
+      522
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "bright red teaberry",
+      "creature:centaur",
+      "cuctucae berry",
+      "fairy primrose",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13001059
+    ]
+  }
+}

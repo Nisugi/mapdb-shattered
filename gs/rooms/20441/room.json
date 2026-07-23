@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20441,
+    "title": [
+      "[Once from a Soul, Foci]"
+    ],
+    "description": [
+      "Perpetual and pervasive, the roaring sound of the ocean striking stone is thunderously loud as it tumbles over the shale walls and heralds an ambient breeze that plucks at the tattered fabric of tapestries draped from high rafters.  Wrought iron cages bind fitful torches in place, the constantly moving flames creating dancing shadows throughout the dank space.  Antiquated chairs surround a trivial firepit burrowed deep into the gravel and sand-covered floor, while a warped and waterlogged cupboard occupies a small space on the eastern wall."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, south, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20375": "south",
+      "20442": "northwest",
+      "20443": "northeast",
+      "20444": "north"
+    },
+    "timeto": {
+      "20375": 0.2,
+      "20442": 0.2,
+      "20443": 0.2,
+      "20444": 0.2
+    }
+  }
+}

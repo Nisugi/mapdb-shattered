@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6115,
+    "title": [
+      "[Twin Canyons, Western Canyon]"
+    ],
+    "description": [
+      "Jagged rocks protrude from the floor as wisps of steam dance in the swirling air.  The cold night air causes the steam to crystallize, making the air shimmer with dancing sparkles as the ice reflects the silvery night sky.  The floor is pitted and cracked and extremely hot causing the water dripping off the southern wall to hiss as it evaporates on impact.  The sounds of hissing steam overwhelm all others and deafen the echoes present in the rest of the canyon."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Wehntoph",
+    "wayto": {
+      "6114": "east",
+      "6116": "west",
+      "14724": "north"
+    },
+    "timeto": {
+      "6114": 0.2,
+      "6116": 0.2,
+      "14724": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      358,
+      1382,
+      368,
+      1392
+    ],
+    "tags": [
+      "creature:nasty little gremlin",
+      "creature:slimy little grub"
+    ]
+  }
+}

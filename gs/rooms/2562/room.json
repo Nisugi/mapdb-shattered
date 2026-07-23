@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 2562,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "To the north and northeast, you can barely see the outline of several towering mountain peaks.  The blasts of wind from that area are even colder than the rest, and are laden with sharp crystals of ice."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2561": "east",
+      "2563": "northwest"
+    },
+    "timeto": {
+      "2561": 0.2,
+      "2563": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      973,
+      483,
+      983,
+      493
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153011
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24395,
+    "title": [
+      "[Rocky Trail]"
+    ],
+    "description": [
+      "The trail begins to curve around a large rock outcropping that rises taller than the tops of the trees.  Gravel crunches underfoot and the wind continues to howl high overhead."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24393": "southwest",
+      "24396": "northeast"
+    },
+    "timeto": {
+      "24393": 0.2,
+      "24396": 0.2
+    },
+    "uid": [
+      13018043
+    ]
+  }
+}

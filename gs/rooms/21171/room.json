@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21171,
+    "title": [
+      "[Reim Castle, Kitchen]"
+    ],
+    "description": [
+      "An assortment of burners sit atop small metal crates, an ethereal flame still emitting from their center.  In the center of the kitchen, a massive wooden U-shaped counter is covered in assorted spices, cutting boards, and food preparation stations.  The lacquered floorboards are covered with various rust-like stains and dirt smudges."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21170": "southeast",
+      "21200": "north"
+    },
+    "timeto": {
+      "21170": 0.2,
+      "21200": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      176,
+      374,
+      189,
+      388
+    ]
+  }
+}

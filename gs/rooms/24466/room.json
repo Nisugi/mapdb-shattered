@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24466,
+    "title": [
+      "[Thunder Plateau, Krag Tunnel]"
+    ],
+    "description": [
+      "Dark and dank, the perpetual moisture leaves water droplets that glisten and shimmer along the tunnel walls and drip downward, silvery blue lines embellishing the surrounding walls from one end to the other.  Claw-like gouges in the stone walls sever the shiny blue drip lines, especially surrounding a squat opening, and a bespatter of a thick, dark-colored liquid stains the ground.  The tunnel makes an extreme northeast rise toward the exit."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24467": "go opening",
+      "24468": "west",
+      "24465": "northeast"
+    },
+    "timeto": {
+      "24467": 0.2,
+      "24468": 0.2,
+      "24465": 0.2
+    },
+    "uid": [
+      13150311
+    ]
+  }
+}

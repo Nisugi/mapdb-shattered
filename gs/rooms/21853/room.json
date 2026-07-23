@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21853,
+    "title": [
+      "[Eastern Harbor, Sea Turtle Lane]"
+    ],
+    "description": [
+      "Resting upon the northern edge of the cobblestone street, the dainty little cottage has enormous windows and a slanted roof of terra cotta tiles.  Lanterns dangling from their perches on wrought iron posts reflect the sunlight in prismatic sprays across the lawns surrounding the dwelling, while a small fence encircling the property attempts to confine the dozens of lush, exotic flowers and has an elegant white sign bolted to its pickets."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21850": "east",
+      "21854": "go cottage",
+      "21856": "west"
+    },
+    "timeto": {
+      "21850": 0.2,
+      "21854": 0.2,
+      "21856": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3752,
+      1606,
+      3783,
+      1633
+    ],
+    "uid": [
+      3223006
+    ]
+  }
+}

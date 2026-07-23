@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16424,
+    "title": [
+      "[Rogue Guild, A Dark Niche]"
+    ],
+    "description": [
+      "This shadowed corner, set in an oddly angled wall behind a tapestry, contains only two plain chairs and a small niche in the wall.  The stone walls are chilly, and the shadows are deep."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16423": "out"
+    },
+    "timeto": {
+      "16423": 0.2
+    },
+    "uid": [
+      261007
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 395,
+    "title": [
+      "[Moot Hall, Landing]"
+    ],
+    "description": [
+      "You are on the landing of the second story of the Moot Hall.  The dust on the bannister and the cobwebs in the corner of the room indicate this part of the building does not see many visitors, in spite of what the sign on the varnished modwir door here says."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "387": "go staircase",
+      "396": "east",
+      "1243": "go office",
+      "7976": "go modwir door"
+    },
+    "timeto": {
+      "387": 0.2,
+      "396": 0.2,
+      "1243": 0.2,
+      "7976": 0.2
+    },
+    "image": "wl-moot_hall-1486755929.png",
+    "image_coords": [
+      421,
+      495,
+      561,
+      555
+    ],
+    "uid": [
+      2024
+    ]
+  }
+}

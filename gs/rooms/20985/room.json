@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20985,
+    "title": [
+      "[Koar's Cavern]"
+    ],
+    "description": [
+      "Glittering quartz dots all the walls of this small cavern, making it brighter through their reflection of the small fire in the brazier in the cavern's center.  The only exit is the walkway, and the air is hot and muggy, eddying about.  A small black marble slab sits next to the brazier and a small backless bench sits opposite the cavern's opening to the walkway."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "20984": "go walkway"
+    },
+    "timeto": {
+      "20984": 0.2
+    }
+  }
+}

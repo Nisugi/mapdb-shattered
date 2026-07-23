@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7433,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "The tunnel turns sharply to the east despite the mole-inviting soft clay walls along the west side.  Small grey pebbles on the ground beneath your feet help to accent the sound of your footsteps."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7432": "southeast",
+      "7434": "northeast"
+    },
+    "timeto": {
+      "7432": 0.2,
+      "7434": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1309,
+      217,
+      1319,
+      227
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158004
+    ]
+  }
+}

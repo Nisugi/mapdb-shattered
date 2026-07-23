@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23264,
+    "title": [
+      "[Mayor's Office, Reception]"
+    ],
+    "description": [
+      "Brightly lit by crystal-globed candles atop a caribou antler chandelier, the room is enclosed in walls of lacquered pine.  Facing a blackened rock fireplace, a waiting couch of dark suede sits with its back to an imposing angular oak desk with neatly organized parchments atop it.  A prim sylvankind secretary is seated behind the desk, which is positioned so that she can watch the entrance, visitors, and a riveted hoarbeam door leading to the mayor's office."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "23260": "go arch",
+      "23265": "go door",
+      "23266": "west"
+    },
+    "timeto": {
+      "23260": 0.2,
+      "23265": 0.2,
+      "23266": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      582,
+      604,
+      680,
+      690
+    ],
+    "uid": [
+      4043049
+    ]
+  }
+}

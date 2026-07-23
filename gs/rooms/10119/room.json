@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 10119,
+    "title": [
+      "[Lake of Fear, South Dock]"
+    ],
+    "description": [
+      "Water laps about the pilings that hold up the greying surface of the wooden dock, the only sound to be heard across the eerily silent lake.  A thick coil of rope lies at the edge of the dock, waiting for the next boat to arrive.  A small wooden sign is tacked to the dock's sturdy railing.",
+      "Water laps about the pilings that hold up the greying surface of the wooden dock, the only sound to be heard across the dark and eerily silent lake.  A thick coil of rope lies at the edge of the dock, waiting for the next boat to arrive.  A small wooden sign is tacked to the dock's sturdy railing."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Lake of Fear",
+    "wayto": {
+      "10117": ";e move 'go gangplank'\nif Room.current.id == 10119\necho 'Waiting for ferry... '\nwaitfor 'An elven crewmember scrambles back onto the boat and lowers the gangplank.'\nmove 'go gangplank'\nend\nwaitfor 'An elven crewmember scrambles back onto the boat and lowers the gangplank.'\nmove 'out'",
+      "10120": "south"
+    },
+    "timeto": {
+      "10117": 300.0,
+      "10120": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      666,
+      237,
+      676,
+      247
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      14001002
+    ]
+  }
+}

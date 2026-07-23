@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 12524,
+    "title": [
+      "[Riverbank, Rocky Shore]"
+    ],
+    "description": [
+      "The river laps up against great grey and black rocks strewn about the shore.  Small birds flit about them and squabble like aging healers.  Someone has left a fishing pole propped up against a folding wooden chair."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "12517": "northeast",
+      "12525": "south"
+    },
+    "timeto": {
+      "12517": 0.2,
+      "12525": 0.2
+    },
+    "image": "ti-rr-homes-1264234799.png",
+    "image_coords": [
+      146,
+      481,
+      164,
+      499
+    ],
+    "uid": [
+      703213
+    ]
+  }
+}

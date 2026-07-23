@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12788,
+    "title": [
+      "[Depths of V'Tull, Lower Eye]"
+    ],
+    "description": [
+      "The air appears to be a little cooler here.  The glassy molten walls seem thicker, although you can detect spots where the density varies from color.  You can almost sense the flow of lava pulsing behind the scorched rock, judging from the discoloration on the surface of the wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "2214": ";e fput 'search'\nmove 'go crack'"
+    },
+    "timeto": {
+      "2214": 0.2
+    }
+  }
+}

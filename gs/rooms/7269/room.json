@@ -1,0 +1,69 @@
+{
+  "room": {
+    "id": 7269,
+    "title": [
+      "[Wormwood Slough, Mire]"
+    ],
+    "description": [
+      "Higher ground to the north and south promises a respite from the sucking mud, but not from the stench of corruption that pervades the air.  Blighted trees provide little shade and less color, their limbs and leaves greyed with a coating of the same mud that fills the depression."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7264": "east",
+      "7268": "north",
+      "7270": "west",
+      "7271": "south"
+    },
+    "timeto": {
+      "7264": 0.2,
+      "7268": 0.2,
+      "7270": 0.2,
+      "7271": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      81,
+      613,
+      91,
+      623
+    ],
+    "tags": [
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "creature:greater spider",
+      "golden hook mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murkweed",
+      "pink clover blossom",
+      "pothinir grass",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some pothinir grass",
+      "spotted heart mushroom",
+      "sprig of Imaera's Lace",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "wild chokecherry",
+      "wingstem root",
+      "wintergreen leaf",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      2162004
+    ]
+  }
+}

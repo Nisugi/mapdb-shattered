@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 10459,
+    "title": [
+      "[Guardian Keep, Outer Wall]"
+    ],
+    "description": [
+      "Scattered pavilions and tents dot the sunlit grassy area under the protective eye of a pair of guards stationed at the base of the tall southern wall.  Many well-used paths have been worn into the landscape by the merchants and travelers traversing the grassy sward.",
+      "Scattered pavilions and tents dot the moonlit grassy area under the protective eye of a pair of guards stationed at the base of the tall southern wall.  Many well-used paths have been worn into the landscape by the merchants and travelers traversing the grassy sward."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "wayto": {
+      "10456": "east",
+      "10457": "north",
+      "10462": "west",
+      "13574": "go brocade tent",
+      "13577": "go pavillion",
+      "13578": "go silk tent",
+      "13579": "go pavilion"
+    },
+    "timeto": {
+      "10456": 0.2,
+      "10457": 0.2,
+      "10462": 0.2,
+      "13574": 0.2,
+      "13577": 0.2,
+      "13578": 0.2,
+      "13579": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some mistweed",
+      "some sovyn clove",
+      "some wheat grass",
+      "sprig of columbine",
+      "sunburst blossom"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "room": {
+    "id": 7184,
+    "title": [
+      "[Graveyard]"
+    ],
+    "description": [
+      "The soft loam of the trail is cushioned by fallen leaves.  The crest of a broad moundlike formation is silhouetted against the sky to the northeast, its slopes carpeted with purple heather and pink-flowering salorisa shrubs.  The ghostly grey visage of a granite crypt haunts the southwest horizon."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7171": "go trail",
+      "7185": "northeast"
+    },
+    "timeto": {
+      "7171": 0.2,
+      "7185": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      367,
+      533,
+      377,
+      543
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "angelica root",
+      "blue whortleberry",
+      "bright red cranberry",
+      "creature:hobgoblin",
+      "creature:lesser mummy",
+      "creature:phantom",
+      "creature:revanent",
+      "cuctucae berry",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "meta:forage-sensed:night:2022-10",
+      "murdroot",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "small wild rose",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "stalk of chicory",
+      "sweetfern stalk",
+      "valerian root",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      18018
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 12069,
+    "title": [
+      "[Lake, North Shore]"
+    ],
+    "description": [
+      "A huge granite boulder blocks passage to the east.  Along the lake front water washes in foamy ripples, dragging at dried grass and flower petals blown to the shore from the surrounding meadow."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12068": "west",
+      "12072": "go lake",
+      "12073": "north"
+    },
+    "timeto": {
+      "12068": 0.2,
+      "12072": 0.2,
+      "12073": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      700,
+      254,
+      710,
+      264
+    ],
+    "tags": [
+      "bright red cranberry",
+      "wild chokecherry"
+    ],
+    "uid": [
+      17004103
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20521,
+    "title": [
+      "[Caligos Isle, Ravaged Village]"
+    ],
+    "description": [
+      "Cutting a straight, wide line through the untamed grasses, the black sand pathway is lightened by bright white shells to the northwest and north, but darkens as it angles towards the sound of crashing waves.  Dried-out seaweed, splintered driftwood, and sturdy foundation stones lie scattered about the area indicating that habitats once stood here.  A heavy breeze passes through the area, carrying with it the dampness of the ocean."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, south, northwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20520": "south",
+      "20522": "northwest",
+      "20523": "northeast",
+      "20535": "north"
+    },
+    "timeto": {
+      "20520": 0.2,
+      "20522": 0.2,
+      "20523": 0.2,
+      "20535": 0.2
+    }
+  }
+}

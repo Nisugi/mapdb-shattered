@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23194,
+    "title": [
+      "[East Docks, Walkway]"
+    ],
+    "description": [
+      "Nestled in a circular clearing at the end of the walkway are a rough oak building and a dark modwir shop.  Uneven stacks of boards and other shipbuilding supplies are piled up between the two structures.  Colorful patches of wildflowers sprout up between the materials.  Several twisted trees grow about the area, their full canopies providing shade from the hot sun above.",
+      "Nestled in a circular clearing at the end of the walkway are a rough oak building and a dark modwir shop.  Uneven stacks of boards and other shipbuilding supplies are piled up between the two structures.  Colorful patches of wildflowers sprout up between the materials.  Several twisted trees grow about the area, their full canopies allow bits of moonlight to filter through."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Elven Nations Port",
+    "wayto": {
+      "23185": "go building",
+      "23186": "go shop",
+      "23193": "south"
+    },
+    "timeto": {
+      "23185": 0.2,
+      "23186": 0.2,
+      "23193": 0.2
+    },
+    "image": "en-ta_vaalor_port-1662946910.png",
+    "image_coords": [
+      767,
+      293,
+      785,
+      310
+    ],
+    "uid": [
+      7136091
+    ]
+  }
+}

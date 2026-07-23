@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 270,
+    "title": [
+      "[Wehnimer's, Stormarm St.]"
+    ],
+    "description": [
+      "This street cuts a wide path north and south between the north wall and the center of the Landing.  Low, grey stone buildings and nondescript sheds loom to the south and east, and towards the central square the view is more pleasant and varied."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "266": "north",
+      "271": "south",
+      "8860": "go alley"
+    },
+    "timeto": {
+      "266": 0.2,
+      "271": 0.2,
+      "8860": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      738,
+      264,
+      774,
+      300
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7027
+    ]
+  }
+}

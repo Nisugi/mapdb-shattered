@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 8755,
+    "title": [
+      "[Liabo Circle, Koar's Way]"
+    ],
+    "description": [
+      "The trees are neatly trimmed and of equal height, slightly taller than the large wood-and-stone homes lining this serene street.  No raucous noises disturb the air.  Even the cobblestones look polished."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "258": "go gate",
+      "8756": "southeast",
+      "8766": "north"
+    },
+    "timeto": {
+      "258": 0.2,
+      "8756": 0.2,
+      "8766": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      451,
+      1226,
+      469,
+      1244
+    ],
+    "uid": [
+      701051
+    ]
+  }
+}

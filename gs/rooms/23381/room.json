@@ -1,0 +1,84 @@
+{
+  "room": {
+    "id": 23381,
+    "title": [
+      "[Overgrown Ruins, Bramble]"
+    ],
+    "description": [
+      "The thick bramble surrounds and extends across the roughly cut path.  Thick, sharp thorns cover the branches and vines that lay in every direction.  Despite having been cut back, the bramble gives the impression of only being temporarily pushed back."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Forgotten Vineyard",
+    "wayto": {
+      "5350": "go gap",
+      "23375": "east"
+    },
+    "timeto": {
+      "5350": 0.2,
+      "23375": 0.2
+    },
+    "image": "vo-forgotten_vineyard-1653511567.png",
+    "image_coords": [
+      301,
+      1002,
+      352,
+      1051
+    ],
+    "tags": [
+      "acantha leaf",
+      "alder bark",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "kylan berry",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pink rain lily",
+      "red vornalite mushroom",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "yew twig"
+    ],
+    "uid": [
+      4225014
+    ]
+  }
+}

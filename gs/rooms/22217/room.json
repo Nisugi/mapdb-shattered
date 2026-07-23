@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22217,
+    "title": [
+      "[Ruins, Barrier Dais]"
+    ],
+    "description": [
+      "Seemingly floating just above the water, this circular dais contains assorted altars positioned around a red barrier, each with an offering placed on top.  A profusion of massive stone platforms covered in ruins spread out above the inner lagoon, while the red barrier shimmers with light, providing a way back to the atoll."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22215": "go barrier",
+      "22218": "south"
+    },
+    "timeto": {
+      "22215": 0.2,
+      "22218": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      666,
+      333,
+      696,
+      361
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138201
+    ]
+  }
+}

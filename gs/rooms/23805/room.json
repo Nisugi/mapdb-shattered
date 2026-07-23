@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23805,
+    "title": [
+      "[Frostmain Docks, Snowy Pier]"
+    ],
+    "description": [
+      "Snow occludes most of the pier's planking, making the expanse of wood difficult to navigate.  Glimpses of the planks between drifts of snow suggest that there are cracks and treacherous gaps waiting beneath the white blanket.  One of the pilings to the east of the pier has collapsed into the water, finally having lost its battle with the waves."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23804": "south",
+      "23806": "north"
+    },
+    "timeto": {
+      "23804": 0.2,
+      "23806": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2136,
+      604,
+      2222,
+      683
+    ],
+    "uid": [
+      7133023
+    ]
+  }
+}

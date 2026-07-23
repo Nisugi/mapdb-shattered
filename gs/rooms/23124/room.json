@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23124,
+    "title": [
+      "[The Gnome Depot, Cognition]"
+    ],
+    "description": [
+      "The large, gear-shaped chandelier bounces light off of the bronze door, bathing the room in a dark golden hue.  A dark-stained rowan armoire looms in the far end of the room, casting a shadow in the corner.  Covering the eastern wall is a tapestry depicting a Burghal gnome holding a small trinket."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23123": "south",
+      "23532": "go bronze door"
+    },
+    "timeto": {
+      "23123": 0.2,
+      "23532": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084562
+    ]
+  }
+}

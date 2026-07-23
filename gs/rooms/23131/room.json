@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 23131,
+    "title": [
+      "[House of Twilight]"
+    ],
+    "description": [
+      "Curls of once decadent wallpaper are abandoning the wall in several places, leaving bare wood beneath, and cobwebs span every corner.  An archway, staircase, and door at the rear of the foyer are roped off, but a lintel-capped mistwood door stands open off to the side, framed on one side by a repurposed coat rack laden with harnesses and an old nail barrel with a plank top on the other.  A hastily written note is attached to the barrel, a small sign is attached to the rack, and a very large parchment notice hangs directly above a massive hole in the floor."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22767": "out",
+      "22958": "go hole",
+      "23539": "go mistwood door"
+    },
+    "timeto": {
+      "22767": 0.2,
+      "22958": 0.2,
+      "23539": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084613
+    ]
+  }
+}

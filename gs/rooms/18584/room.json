@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 18584,
+    "title": [
+      "[The Write Stop, Western Wing]"
+    ],
+    "description": [
+      "Along the western wall of the wagon, a small fel table sits by a spacious ebonwood shelf.  A pile of dirt has been swept up into the corner of the wagon, as if someone tried to tidy up the room, but failed to complete the task."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "wayto": {
+      "18402": "southeast"
+    },
+    "timeto": {
+      "18402": 0.2
+    }
+  }
+}

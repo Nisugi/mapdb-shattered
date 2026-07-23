@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23075,
+    "title": [
+      "[Icewild Hall, Foyer]"
+    ],
+    "description": [
+      "The long, dark length of the Hall is punctuated here and there with floating globes of blue-lit glass.  A white carpet, its edges bound in silver wire, runs the length of the room, filling the space between a pair of large wooden doors and a glassy marble-keystoned arch.  Between the two portals, there is little furniture, though the bubbles of blue light do illuminate several pieces of statuary."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22806": "go doors",
+      "23076": "go marble arch"
+    },
+    "timeto": {
+      "22806": 0.2,
+      "23076": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084246
+    ]
+  }
+}

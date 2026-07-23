@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 2272,
+    "title": [
+      "[Abandoned Mine]"
+    ],
+    "description": [
+      "Thick clouds of dust swirl up from the ground as a draft blasts through from the north, carrying with it a faint, musky odor.  Odd clicking and skittering sounds echo off the rocky ceiling, vibrating the jagged walls enough to loosen a small avalanche of dusty pebbles."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the Abandoned Mine",
+    "wayto": {
+      "2265": "north",
+      "2271": "south"
+    },
+    "timeto": {
+      "2265": 0.2,
+      "2271": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      495,
+      1002,
+      503,
+      1010
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "red trafel mushroom",
+      "some cave moss",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      3005006
+    ]
+  }
+}

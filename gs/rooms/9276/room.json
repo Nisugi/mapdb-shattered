@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 9276,
+    "title": [
+      "[Imaera's Bounty Herbalist Tent]"
+    ],
+    "description": [
+      "Hanging bunches of drying herbs force all but the shortest customers to stoop.  Appearing quite at home among the dangling obstacles, Marijon Pestlethwaite hums quietly as she works her way through the tent, checking the bundles, taking some down and hanging others up to dry."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Northern Caravansary",
+    "wayto": {
+      "9252": "out"
+    },
+    "timeto": {
+      "9252": 0.2
+    },
+    "tags": [
+      "bur-clover root",
+      "herbalist",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4746124
+    ]
+  }
+}

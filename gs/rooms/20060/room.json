@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20060,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "Giant rosewoods tower above, their branches tightly entwined to create a thick canopy.  The very tops of each tree are obscured by the leafy beeches that stand just below.  Orchids, and other less beautiful blossoms, grow high up on the trunks of many of the trees."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20006": "northwest",
+      "20059": "southeast"
+    },
+    "timeto": {
+      "20006": 0.2,
+      "20059": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1301,
+      661,
+      1321,
+      679
+    ]
+  }
+}

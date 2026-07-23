@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 7750,
+    "title": [
+      "[Mossy Caverns]"
+    ],
+    "description": [
+      "You notice the surrounding moss fields seem well tended.  Water slowly pumps out of small fissures in the ground and flows into several irrigation channels.  The trail continues east and west."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7749": "west",
+      "7751": "east"
+    },
+    "timeto": {
+      "7749": 0.2,
+      "7751": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      921,
+      1317,
+      931,
+      1327
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "cave moss",
+      "creature:dark vysan",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "some cave moss",
+      "some pothinir grass",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4381012
+    ]
+  }
+}

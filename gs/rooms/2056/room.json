@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 2056,
+    "title": [
+      "[Teras Isle, Grasslands]"
+    ],
+    "description": [
+      "Low sloping hills stretch away from the river in all directions, rampant with tall clumps of grass.  Given the slightest excuse, flocks of birds break from hidden nests and wheel across the night sky, settling again like gently falling snow.  To the north, the land slopes quickly upward to the lower slopes of V'Tull.",
+      "Low sloping hills stretch away from the river in all directions, rampant with tall yellow and green clumps of grass.  Given the slightest excuse, flocks of pure white birds break from hidden nests and wheel across the sky, settling again like gently falling snow.  To the north, the land slopes quickly upward to the lower slopes of V'Tull.",
+      "Low sloping hills stretch away from the river in all directions, rampant with tall clumps of grass.  Given the slightest excuse, flocks of birds break from hidden nests and wheel across the night sky, settling again like gently falling snow.  To the north, the land slopes quickly upward to the lower slopes of V'tull."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the old Logging Road",
+    "wayto": {
+      "2055": "go bridge",
+      "2057": "south",
+      "12585": "east"
+    },
+    "timeto": {
+      "2055": 0.2,
+      "2057": 0.2,
+      "12585": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      598,
+      377,
+      608,
+      387
+    ],
+    "tags": [
+      "small daisy",
+      "small wild rose",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some wiregrass",
+      "trollfear mushroom",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      3009005
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7749,
+    "title": [
+      "[Mossy Caverns]"
+    ],
+    "description": [
+      "To the east, a massive cavern opens before you.  To the north and south someone has planted rows of glowing moss, which stretch off into the distance.  A well-used trail runs east through the glowing fields.  To the northwest, you see a tunnel opening in the cavern wall."
+    ],
+    "paths": [
+      "Obvious exits: east, northwest"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7748": "northwest",
+      "7750": "east"
+    },
+    "timeto": {
+      "7748": 0.2,
+      "7750": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      867,
+      1317,
+      877,
+      1327
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "cave moss",
+      "creature:dark vysan",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "some pothinir grass",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4381011
+    ]
+  }
+}

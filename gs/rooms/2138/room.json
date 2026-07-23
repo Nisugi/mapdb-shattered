@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2138,
+    "title": [
+      "[Lava Flows, Narrow Span]"
+    ],
+    "description": [
+      "A narrow span of black rock arcs over the valley's main lava channel to the southern side."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2136": "northwest",
+      "2139": "east",
+      "12763": "go rock"
+    },
+    "timeto": {
+      "2136": 0.2,
+      "2139": 0.2,
+      "12763": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1184,
+      543,
+      1194,
+      553
+    ],
+    "tags": [
+      "blue poppy",
+      "pepperthorn root"
+    ],
+    "uid": [
+      3050021
+    ]
+  }
+}

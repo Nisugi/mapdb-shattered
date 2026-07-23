@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21671,
+    "title": [
+      "[Black Weald, Clearcut]"
+    ],
+    "description": [
+      "A circle of severed stumps dominates the landscape, with only some spindly saplings and ground-hugging shrubs lending traces of greenery to the space.  The average diameter of the stumps is over four feet, indicating true giants were felled here.  Overhead, a few semi-wilted vines drape from the narrow-trunked, immature trees along the perimeter."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "Black Weald",
+    "wayto": {
+      "21626": "south",
+      "21672": "northwest",
+      "21682": "northeast"
+    },
+    "timeto": {
+      "21626": 0.2,
+      "21672": 0.2,
+      "21682": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      527,
+      185,
+      539,
+      198
+    ],
+    "uid": [
+      7130002
+    ]
+  }
+}

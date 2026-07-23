@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 9403,
+    "title": [
+      "[Zul Logoth, A Damp Hole]"
+    ],
+    "description": [
+      "Pieces of rock continuously slide down the sides of this crudely dug hole.  Pickaxe markings form gouges along the top edge of the hole, marking the ridge of stone that rims it."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the tunnels and caverns of Zul Logoth",
+    "wayto": {
+      "1011": "out",
+      "20239": ";e move 'go rift'; UserVars.shattered_nexus_exit = '9403'",
+      "24341": "go tunnel"
+    },
+    "timeto": {
+      "1011": 0.2,
+      "20239": 0.2,
+      "24341": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      316,
+      635,
+      336,
+      655
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13006051
+    ]
+  }
+}

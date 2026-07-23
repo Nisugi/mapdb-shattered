@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21823,
+    "title": [
+      "[Czeroth Labyrinth, Tunnel]"
+    ],
+    "description": [
+      "The path here is clear of rubble as it slants slightly against the odd geometry of the inner faces of solid rock.  Sharp cracks show where material was extruded from the surrounding stone.  A narrow crevice filled with jagged protrusions leads upwards at an awkward angle."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, up"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21820": "northwest",
+      "21822": "up",
+      "21825": "northeast"
+    },
+    "timeto": {
+      "21820": 0.2,
+      "21822": 0.2,
+      "21825": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      547,
+      244,
+      571,
+      265
+    ],
+    "uid": [
+      13007209
+    ]
+  }
+}

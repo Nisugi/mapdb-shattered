@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7413,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "Narrowing to almost single-file width, the tunnel bends slightly from the east to the southwest.  As you walk through you become covered with a chalky-white paste that coats the walls here."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7412": "east",
+      "7414": "southwest"
+    },
+    "timeto": {
+      "7412": 0.2,
+      "7414": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1152,
+      56,
+      1162,
+      66
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158028
+    ]
+  }
+}

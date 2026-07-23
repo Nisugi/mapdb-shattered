@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19050,
+    "title": [
+      "[Cavernhold, East Guard Chamber]"
+    ],
+    "description": [
+      "A yawning chasm breaches the floor of this nearly circular chamber.  Spanning the deep crevice is a tiny suspension bridge which leads to a well fortified guard chamber on the other side.  In the dim light cast by flickering torches mounted on the far wall you notice the fleeting gray shades of several gnollish sentinels."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19049": "northwest",
+      "19051": "go bridge"
+    },
+    "timeto": {
+      "19049": 0.2,
+      "19051": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      676,
+      1189,
+      689,
+      1200
+    ]
+  }
+}

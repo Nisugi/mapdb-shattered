@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18202,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "The light along the path suddenly diminishes as if the night had descended to rest in this very spot but despite the sudden darkness, you feel as though nothing could ever cause you harm in this place.  Fresh hoof tracks mark the edge of the path."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "wayto": {
+      "18201": "east",
+      "18203": "southwest"
+    },
+    "timeto": {
+      "18201": 0.2,
+      "18203": 0.2
+    },
+    "uid": [
+      312011
+    ]
+  }
+}

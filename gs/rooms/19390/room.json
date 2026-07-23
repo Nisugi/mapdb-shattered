@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19390,
+    "title": [
+      "[The Goblin Oddity, The Rolton]"
+    ],
+    "description": [
+      "Boxes and crates are piled on top of each other, cluttering the small room.  Nestled into the northern wall is a bent iron cage housing a multi-horned tusked rolton.  A fierce smell emits from the rolton's cage.  A large sign hanging over the cage reads, \"Wolton bites!  Eats fingurs.\""
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19304": "west",
+      "19389": "east"
+    },
+    "timeto": {
+      "19304": 0.2,
+      "19389": 0.2
+    }
+  }
+}

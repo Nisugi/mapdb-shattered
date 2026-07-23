@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 10709,
+    "title": [
+      "[Plains of Bone, Outer Circle]"
+    ],
+    "description": [
+      "Several sconces line this section of the inner wall.  Two of the sconces still hold torches, both in need of replacement that would be useful in the dark.  Sharpened bones cap both walls, serving as deterrents to climbing either wall.",
+      "Several sconces line this section of the inner wall.  A few have become homes for families of birds.  Two of the sconces still hold torches, both in need of replacement.  Sharpened bones cap both walls, serving as deterrents to climbing either wall."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Plains of Bone",
+    "wayto": {
+      "10708": "north",
+      "10710": "south"
+    },
+    "timeto": {
+      "10708": 0.2,
+      "10710": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      600,
+      111,
+      611,
+      120
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:bone golem",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some mistweed",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      14011007
+    ]
+  }
+}

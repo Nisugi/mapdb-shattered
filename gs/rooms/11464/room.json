@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 11464,
+    "title": [
+      "[Maelstrom Bay, Bottom]"
+    ],
+    "description": [
+      "To the west a coral reef grows out of the golden sand of the bay floor.  A large colony of spiral gilled tube worms has attached itself to the coral.  The wreck of a small coastal cutter lies on its side.  The tracks of crabs and lobsters lead in and out of the wreck."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, up"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11460": ";e move 'swim southeast'; waitrt?",
+      "11463": ";e move 'swim south'; waitrt?",
+      "11465": ";e move 'swim up'; waitrt?",
+      "11467": ";e move 'swim east'; waitrt?",
+      "11471": ";e move 'swim northeast'; waitrt?",
+      "11473": ";e move 'swim north'; waitrt?",
+      "11482": "go cutter"
+    },
+    "timeto": {
+      "11460": 2.0,
+      "11463": 2.0,
+      "11465": 3.0,
+      "11467": 2.0,
+      "11471": 2.0,
+      "11473": 2.0,
+      "11482": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      922,
+      1234,
+      932,
+      1244
+    ],
+    "uid": [
+      304223
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 10555,
+    "title": [
+      "[Lunule Weald, Knoll]"
+    ],
+    "description": [
+      "Dead leaves and grass surround a large boulder set in the middle of the path.  The face of the boulder has been painted with odd symbols, figures and letters.  Several of the symbols resemble crescent moons, though they appear misshapen."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10546": "northeast",
+      "10547": "go boulder",
+      "10554": "northwest"
+    },
+    "timeto": {
+      "10546": 0.2,
+      "10547": 0.2,
+      "10554": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      549,
+      1616,
+      560,
+      1627
+    ],
+    "tags": [
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of blueberries",
+      "handful of currants",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      14016018
+    ]
+  }
+}

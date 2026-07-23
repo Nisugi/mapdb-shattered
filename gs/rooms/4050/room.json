@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 4050,
+    "title": [
+      "[Elaraeyn's Boutique]"
+    ],
+    "description": [
+      "All sorts of accessories in the way of belts, headwear, and fashionable jewelry can be found on this side of the shop."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "1245": "southeast",
+      "4049": "northeast",
+      "4051": "west"
+    },
+    "timeto": {
+      "1245": 0.2,
+      "4049": 0.2,
+      "4051": 0.2
+    },
+    "uid": [
+      4321002
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 20247,
+    "title": [
+      "[Basalt Cliff, Approach]"
+    ],
+    "description": [
+      "This long barren slope of the volcano rises above the island, surrounded by a deep blue ocean.  The terrain is rocky and devoid of plant life, with the occasional boulder standing sentinel along the arduous climb.  Grooves in the earth from rainwater and lava flows branch out down the slope to meet the vegetation at the edge of the jungle below."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "12580": ";e empty_hands;loop { result = dothistimeout 'climb rockslide', 3, /reaching the (?:top|bottom) (?:without much trouble|in no time at all).|barely breaking a sweat before you reach the (?:top|bottom).|You catch yourself just barely, scrambling back to where you started./;waitrt?;sleep 0.1;break if result =~ /reaching the (?:top|bottom) (?:without much trouble|in no time at all).|barely breaking a sweat before you reach the (?:top|bottom)./};fill_hands",
+      "20723": "north"
+    },
+    "timeto": {
+      "12580": 0.2,
+      "20723": 0.2
+    },
+    "image": "ti-feyrie-1599500894.png",
+    "image_coords": [
+      102,
+      431,
+      125,
+      456
+    ],
+    "tags": [
+      "meta:mapcategory:Teras Isle",
+      "meta:mapname:Teras Isle - F'Eyrie",
+      "meta:mapshortname:F'Eyrie",
+      "pepperthorn root",
+      "stalk of drakefern",
+      "yellow primrose"
+    ],
+    "uid": [
+      3023101
+    ]
+  }
+}

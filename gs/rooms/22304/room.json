@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22304,
+    "title": [
+      "[Jousting Fields, Viewing Stands]"
+    ],
+    "description": [
+      "The ceiling of the hastily erected structure has been strung with alternating pennants of silver and plum, each piece embroidered with the simple image of a rearing dragon.  The air is filled with the din of clashing metal, cheers of the crowd, and chatter of the market behind the wood-framed stands, the ruckus an orchestra of sound echoing throughout.  Tree stumps and benches provide seating for observers, although the trampled grass below suggests that most prefer to stand for the event."
+    ],
+    "paths": [
+      "Obvious paths: west, down"
+    ],
+    "location": false,
+    "wayto": {
+      "22303": "down",
+      "22385": "west"
+    },
+    "timeto": {
+      "22303": 0.2,
+      "22385": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      803,
+      671,
+      845,
+      711
+    ],
+    "uid": [
+      8208722
+    ]
+  }
+}

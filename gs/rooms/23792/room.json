@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23792,
+    "title": [
+      "[Frostmain Docks, Old Pier]"
+    ],
+    "description": [
+      "A sense of great age pervades the wood and steel working desperately to hold the pier together against the restless thrashing of the cold tide.  The visible nails are pocked with corrosion where they have not surrendered to rust.  Creaking and groaning, the pilings sway with the ebb and flow of the water."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23791": "south",
+      "23793": "north"
+    },
+    "timeto": {
+      "23791": 0.2,
+      "23793": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      1884,
+      472,
+      1963,
+      558
+    ],
+    "uid": [
+      7133016
+    ]
+  }
+}

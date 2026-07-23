@@ -1,0 +1,59 @@
+{
+  "room": {
+    "id": 12058,
+    "title": [
+      "[Old Ta'Faendryl, North]"
+    ],
+    "description": [
+      "A dense growth of shrubs forms a cozy thicket snuggled up to the crumbling, sinking remains of the city wall.  Scuffed dirt and disturbed drifts of leaves suggest that some wild creature has chosen the thicket as its home."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south, southwest, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "12057": "west",
+      "12059": "east",
+      "12061": "southwest",
+      "12062": "south",
+      "12063": "southeast"
+    },
+    "timeto": {
+      "12057": 0.2,
+      "12059": 0.2,
+      "12061": 0.2,
+      "12062": 0.2,
+      "12063": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      592,
+      227,
+      602,
+      237
+    ],
+    "tags": [
+      "crimson dragonstalk",
+      "fennel bulb",
+      "handful of mustard seeds",
+      "handful of raspberries",
+      "honeysuckle vine",
+      "juicy plum",
+      "nettle leaf",
+      "rose-marrow root",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some angelica root",
+      "some barley grass",
+      "some sovyn clove",
+      "sprig of mournbloom",
+      "tarweed plant",
+      "wild chokecherry",
+      "wild orchid",
+      "wood violet"
+    ],
+    "uid": [
+      17004114
+    ]
+  }
+}

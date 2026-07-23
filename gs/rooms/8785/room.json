@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 8785,
+    "title": [
+      "[Tiger Court Lane]"
+    ],
+    "description": [
+      "Oak trees stand on both sides of the lane, their leafy branches arching above the stones.  A sleek grey cat paces back and forth across the branches as if waiting to pounce on something below.  Fallen oak leaves scatter as the breeze kicks up, swirling in circles around the trunks."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8784": "east",
+      "8786": "west"
+    },
+    "timeto": {
+      "8784": 0.2,
+      "8786": 0.2
+    },
+    "image": "wl-homes-1-1264234799.png",
+    "image_coords": [
+      236,
+      1208,
+      254,
+      1226
+    ],
+    "tags": [
+      "tkaro root"
+    ],
+    "uid": [
+      700253
+    ]
+  }
+}

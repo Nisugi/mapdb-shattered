@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24239,
+    "title": [
+      "[Seething Crescent, Chute]"
+    ],
+    "description": [
+      "Ropy threads of clotted silk, unlovely and mottled in hues of mustard and rust, droop from the mouth of a slick stone chute climbing to the warrens above.  Brackish water trickles from the aperture, trailing down the strands to patter on the spongy ground.  Its mineral scent is almost lost in the stifling sharpness of vinegar wafting by in noxious billows.  To the south, the tunnel wall gapes to reveal a sprawling an alien monument at the base of the grotto, the edifice centered around a vast crystal."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24238": "go chute",
+      "24242": "northeast"
+    },
+    "timeto": {
+      "24238": 0.2,
+      "24242": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      581,
+      520,
+      613,
+      553
+    ],
+    "uid": [
+      13041230
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "room": {
+    "id": 21326,
+    "title": [
+      "[Red Forest, Inner Weald]"
+    ],
+    "description": [
+      "Patches of unsightly greenish-brown moss thrive here, coating the ground and trunks of nearby trees.  An enclosure of barbed vines has grown along the area, the vestiges of several unidentifiable creatures trapped within their bristly embrace."
+    ],
+    "paths": [
+      "Obvious paths: southeast, south, northwest"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "21325": "northwest",
+      "21327": "south",
+      "21328": "southeast"
+    },
+    "timeto": {
+      "21325": 0.2,
+      "21327": 0.2,
+      "21328": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      534,
+      76,
+      546,
+      90
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some tree bark",
+      "some wolifrew lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480227
+    ]
+  }
+}

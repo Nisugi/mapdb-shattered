@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 17746,
+    "title": [
+      "[Stronghold, Storage Room]"
+    ],
+    "description": [
+      "Broken containers litter the floor of the storage room, the debris consisting of wooden planks as well as pieces of stone.  Large piles have been heaped against the walls, forming a rugged landscape that slopes down to a valley where the path winds between them.  Little light intrudes here, adding to the illusion of a mountainous terrain."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "3595": ";e unless (move 'go door'); echo 'Waiting for the door to open... '; waitfor 'You hear a soft click from the door and it suddenly flies open.'; move 'go door'; end"
+    },
+    "timeto": {
+      "3595": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      650,
+      524,
+      660,
+      534
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ]
+  }
+}

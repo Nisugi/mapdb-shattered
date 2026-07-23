@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 20234,
+    "title": [
+      "[New Look, Distinctive Marks]"
+    ],
+    "description": [
+      "The strange emptiness of this portion of the tent gives it an even more ominous feel.  The only object is an upright wooden box just large enough to contain one person.  Its narrow door latches solidly on the outside."
+    ],
+    "paths": [
+      "Obvious exits: south, southwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "20229": "southwest",
+      "20233": "south"
+    },
+    "timeto": {
+      "20229": 0.2,
+      "20233": 0.2
+    },
+    "uid": [
+      9006432
+    ]
+  }
+}

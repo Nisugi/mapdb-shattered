@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20838,
+    "title": [
+      "[Ravenswood, Streambank]"
+    ],
+    "description": [
+      "Rounded stones half-buried in the mossy streambank mark the locations of ancient graves concealed by centuries of dirt and fallen leaves.  The forest is dark and impassable to the south, and candlelight flickers from the windows of small homes nestled among the willows."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14984": "go footbridge",
+      "20839": "west"
+    },
+    "timeto": {
+      "14984": 0.2,
+      "20839": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1056,
+      377,
+      1075,
+      396
+    ],
+    "uid": [
+      701214
+    ]
+  }
+}

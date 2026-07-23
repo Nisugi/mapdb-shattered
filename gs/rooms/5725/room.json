@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 5725,
+    "title": [
+      "[Slim Jyhm's, Picks 'n Such]"
+    ],
+    "description": [
+      "Narrow and windowless, this room isn't much more than a closet.  A lantern hangs low over the single showcase and an attentive half-elven fellow stands behind it, offering information and prices to those that ask."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the free port of Solhaven",
+    "wayto": {
+      "5724": "south"
+    },
+    "timeto": {
+      "5724": 0.2
+    },
+    "uid": [
+      4740308
+    ]
+  }
+}

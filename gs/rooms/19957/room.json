@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19957,
+    "title": [
+      "[Sanctum Tower, Second Floor]"
+    ],
+    "description": [
+      "The ceiling is ravaged by a number of warped apertures that spill linear bands of moonlight over the tawny sandstone floor.  A broad squared hollow is worked into the inner wall, displaying choice pieces of ahdmir blue-glazed pottery.  In a tragic outcome, some of the artworks have been smashed to nothing more than a gritty dust.",
+      "The ceiling is ravaged by a number of warped apertures that spill linear bands of sunlight over the tawny sandstone floor.  A broad squared hollow is worked into the inner wall, displaying choice pieces of ahdmir blue-glazed pottery.  In a tragic outcome, some of the artworks have been smashed to nothing more than a gritty dust."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19952": "northeast",
+      "19958": "south"
+    },
+    "timeto": {
+      "19952": 0.2,
+      "19958": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      102,
+      251,
+      114,
+      263
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 5830,
+    "title": [
+      "[Timmorain Road]"
+    ],
+    "description": [
+      "A vibrant deciduous forest presses toward the waters of the Mistydeep River, leaving scant room for passage between the trees and the riverbank.  Cutting into the forest to the northeast, a well-maintained cobblestone road provides sure footing for travelers wishing to venture that direction, while a massive limestone bridge leads southwest, out over the river's waters toward an impressive city."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "Timmorain Road",
+    "wayto": {
+      "5829": "go bridge",
+      "5831": "northeast",
+      "23323": ";e fput 'search'; move 'go trail'"
+    },
+    "timeto": {
+      "5829": 0.2,
+      "5831": 0.2,
+      "23323": 1.0
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      385,
+      1001,
+      397,
+      1013
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      14003001
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21763,
+    "title": [
+      "[Kraken's Fall, Second Pier]"
+    ],
+    "description": [
+      "Lapping waves create a rhythmic sound as they slap against the support posts of the pier, the resulting spray slicking the edges of the pier's wooden floorboards.  Black rope is woven tightly about the tall tie pilings that decorate the western and eastern sides, the U-shaped clamps used to bind them to the pier clinking and clacking with the sway of the tide.  Crisp white letters adorn a black board, the concise script proclaiming \"Pier 2 - Slips 16-20."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21762": "north",
+      "21764": "south"
+    },
+    "timeto": {
+      "21762": 0.2,
+      "21764": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      406,
+      703,
+      418,
+      717
+    ],
+    "uid": [
+      7118253
+    ]
+  }
+}

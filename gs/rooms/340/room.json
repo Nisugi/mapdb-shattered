@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 340,
+    "title": [
+      "[East Row, Monir Road]"
+    ],
+    "description": [
+      "A pair of monir line the road, one to the west and the other to the southeast.  Some holly bushes are visible to the north, though they seem scraggly even from here.  The way east is wide and paved with cobblestones, a drastic improvement in comparison to the other roads of the area."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "339": "south",
+      "341": "north",
+      "362": "east"
+    },
+    "timeto": {
+      "339": 0.2,
+      "341": 0.2,
+      "362": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1344,
+      142,
+      1350,
+      150
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731016
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 16401,
+    "title": [
+      "[Lighthouse Path]"
+    ],
+    "description": [
+      "A path leads steadily up this grassy hill towards the lighthouse.  About halfway up the path rests a sheltered bench, a brass plaque embedded in the middle of the backrest.  The view from here is spectacular, allowing one to see out across the bay all the way to the ocean."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "16400": "southeast",
+      "16402": "northwest",
+      "20745": "go pathway"
+    },
+    "timeto": {
+      "16400": 0.2,
+      "16402": 0.2,
+      "20745": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2493,
+      485,
+      2524,
+      512
+    ],
+    "tags": [
+      "acantha leaf",
+      "black peppercorn",
+      "blackened moss",
+      "bur-clover root",
+      "cardamom",
+      "cumin seeds",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "star anise",
+      "vanilla bean",
+      "wingstem root"
+    ],
+    "uid": [
+      3201203
+    ]
+  }
+}

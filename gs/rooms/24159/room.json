@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24159,
+    "title": [
+      "[Liabo, Sea of Transcendence]"
+    ],
+    "description": [
+      "Soft and ethereal, the protective dome of energy that arcs above the enormous lunar basin ripples with pale blue energy as it rises from the golden tiles that encircle the area.  Beyond the tenebrous light of arcane forces, the sky is an infinite void that is interrupted by startlingly bright starlight that ranges in hue from pure white to yellow and orange.  Nearer at hand, the smooth tiles are interrupted by an illuminated teleportation disk recessed into their smooth bodies."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the surface of Liabo",
+    "wayto": {
+      "24052": "go teleportation disk",
+      "24160": "northeast",
+      "24163": "northwest"
+    },
+    "timeto": {
+      "24052": 0.2,
+      "24160": 0.2,
+      "24163": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1471,
+      1393,
+      1485,
+      1405
+    ],
+    "uid": [
+      7112001
+    ]
+  }
+}

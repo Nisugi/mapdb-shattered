@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3869,
+    "title": [
+      "[Heleconia Way]"
+    ],
+    "description": [
+      "A large palm tree with a weatherworn wooden sign tacked to it rises above the intersection here and bows out, its fronds blocking the view of the sun.  A well-beaten path leads off to the northeast toward a two-story sandstone building with a terracotta tile roof."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south, west"
+    ],
+    "wayto": {
+      "3868": "south",
+      "3870": "west",
+      "3871": "northeast",
+      "3872": "north",
+      "12265": "east",
+      "16476": "go bungalow",
+      "16477": "go shop",
+      "16478": "go cottage",
+      "16479": "go outpost",
+      "16480": "go storefront"
+    },
+    "timeto": {
+      "3868": 0.2,
+      "3870": 0.2,
+      "3871": 0.2,
+      "3872": 0.2,
+      "12265": 0.2,
+      "16476": 0.2,
+      "16477": 0.2,
+      "16478": 0.2,
+      "16479": 0.2,
+      "16480": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1160,
+      610,
+      1170,
+      620
+    ],
+    "tags": [
+      "murdroot",
+      "some acantha leaf"
+    ]
+  }
+}

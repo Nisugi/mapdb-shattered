@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19818,
+    "title": [
+      "[Potion Garden]"
+    ],
+    "description": [
+      "Powdered herbs, beakers, bottles and other paraphernalia lie scattered among potted chrysanthemums, violas, pansies, and carnations on long tables.  The dirt floor is littered with plant cuttings and fertilizer, and it is difficult to tell if this room is used more for preparing potions or for growing plants.  Several long, thick strips of glass allow moonlight through the ceiling, and blazing torches hang near hot iron pipes in each corner.  The scent of pollen mixed with manure fills the humid air."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "19817": "south",
+      "19819": "west",
+      "19820": "east"
+    },
+    "timeto": {
+      "19817": 0.2,
+      "19819": 0.2,
+      "19820": 0.2
+    }
+  }
+}

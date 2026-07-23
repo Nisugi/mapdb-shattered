@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 364,
+    "title": [
+      "[East Row, Monir Road]"
+    ],
+    "description": [
+      "The massive, hulking posts of the fortifications to the east are reinforced with large stakes of monir, as if the wall here was once a weak point.  To the west, a variety smaller monir trees line the roadway, their boughs braced upon one another in a natural, arching motion."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "361": "west"
+    },
+    "timeto": {
+      "361": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1449,
+      145,
+      1459,
+      155
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some sovyn clove"
+    ],
+    "uid": [
+      731020
+    ]
+  }
+}

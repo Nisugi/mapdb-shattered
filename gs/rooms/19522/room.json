@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19522,
+    "title": [
+      "[Haunted Pass, Weeping Willow]"
+    ],
+    "description": [
+      "Standing before the pass, a majestic-looking weeping willow prevents further traveling into the woods.  The tree's trunk is barely visible through its thick, elongated leaves, however, the surface of the bark is quite dark.  Several orange and purple flowers sprout throughout the willow's foliage.  An opening at the base of the trunk leads under the tree and appears is wide enough for travel."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19521": "go opening",
+      "19523": "southwest"
+    },
+    "timeto": {
+      "19521": 0.2,
+      "19523": 0.2
+    }
+  }
+}

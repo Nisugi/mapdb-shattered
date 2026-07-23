@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19507,
+    "title": [
+      "[Feymist Cemetery, Gated Entry]"
+    ],
+    "description": [
+      "Tall iron fencing, which is covered in bramble and dried-out vines, stands before the southern border of the cemetery.  The only means to travel between the fencing is a rusted-out iron gate.  Murky puddles of water have been filled into the recently dug holes, each puddle reeking of sewage."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "the Feymist Cemetery",
+    "wayto": {
+      "19506": "go gate",
+      "19509": "northwest",
+      "19511": "northeast",
+      "19512": "north"
+    },
+    "timeto": {
+      "19506": 0.2,
+      "19509": 0.2,
+      "19511": 0.2,
+      "19512": 0.2
+    }
+  }
+}

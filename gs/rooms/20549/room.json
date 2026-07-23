@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 20549,
+    "title": [
+      "[Caligos Isle, Whacky Eels]"
+    ],
+    "description": [
+      "Dangling above a craggy entry, a rough painted oak sign swings in the ambient breeze and is illuminated by caged torches anchored to the roughened walls.  Water splashes out of nine holes drilled into the uneven ground at the center of the chamber, the salty eruptions missing the nearby table, chest, and wooden stick.  Wandering to and fro, a small gap-toothed kid picks up broken bits of wood, debris, and other refuse from the area and drops them in a deep sand-filled crag near the back of the cavern."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, northwest, up"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20546": "up",
+      "20567": "northwest",
+      "20568": "southeast",
+      "20569": "northeast"
+    },
+    "timeto": {
+      "20546": 0.2,
+      "20567": 0.2,
+      "20568": 0.2,
+      "20569": 0.2
+    }
+  }
+}

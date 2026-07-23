@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 2734,
+    "title": [
+      "[Top of the World, Frozen Tundra]"
+    ],
+    "description": [
+      "The mountain is clearly visible through a break in the storms, though the biting winds remain.  It looms as a massive tower of rock and ice, sitting to the northeast beyond the sea of white."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest, northwest"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2731": "northwest",
+      "2732": "northeast",
+      "2733": "east",
+      "2735": "southwest"
+    },
+    "timeto": {
+      "2731": 0.2,
+      "2732": 0.2,
+      "2733": 0.2,
+      "2735": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      819,
+      743,
+      829,
+      753
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some angelica root",
+      "some daggit root",
+      "some pennyroyal stem",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561013
+    ]
+  }
+}

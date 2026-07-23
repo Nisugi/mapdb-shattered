@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 17963,
+    "title": [
+      "[Rogue Guild, Billiard Room]"
+    ],
+    "description": [
+      "A large billiard table takes up most of the available space at this end of the lounge.  A rack of cues sits along one wall and a brass scorekeeping device hangs on another.  Large curtain covered windows look out onto an overgrown courtyard, filling the room with subdued moonlight.",
+      "A large billiard table takes up most of the available space at this end of the lounge.  A rack of cues sits along one wall and a brass scorekeeping device hangs on another.  Large curtain covered windows look out onto an overgrown courtyard, filling the room with bright sunlight."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17937": "east"
+    },
+    "timeto": {
+      "17937": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      955,
+      679,
+      994,
+      718
+    ],
+    "tags": [
+      "rogue guild window"
+    ],
+    "uid": [
+      264005
+    ]
+  }
+}

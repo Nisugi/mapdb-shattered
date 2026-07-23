@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 9323,
+    "title": [
+      "[Zortahg's Spine, Neck]"
+    ],
+    "description": [
+      "Submerged in a sea of fog, the world loses all of its sharp edges -- sounds and colors are muffled, and droplets of moisture form and give smooth surfaces a studded, satin sheen."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Central Caravansary",
+    "wayto": {
+      "9322": "west",
+      "9324": "east"
+    },
+    "timeto": {
+      "9322": 0.2,
+      "9324": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      809,
+      739,
+      819,
+      749
+    ],
+    "tags": [
+      "creature:large ogre",
+      "meta:forage-sensed:day:2022-09",
+      "no-spirit-guide"
+    ],
+    "uid": [
+      4748006
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 15608,
+    "title": [
+      "[The Feystone Inn, Tavern]"
+    ],
+    "description": [
+      "The rough-hewn wooden floor is strewn with stale rushes and bits of half-eaten food.  The air is thick with the smoke from cigars and pipes.  The tavern room is crowded with all manner of rough-looking elves, a few dark elves and dwarves mixed in for good measure."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "9920": "go door"
+    },
+    "timeto": {
+      "9920": 0.2
+    },
+    "uid": [
+      13116003
+    ]
+  }
+}

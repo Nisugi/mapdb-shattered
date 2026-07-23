@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23113,
+    "title": [
+      "[The Ghostly Lotus]"
+    ],
+    "description": [
+      "Dimly lit by dusty lanterns, the tiny room is split in twain by a bead and bone curtain, its floor littered with bits of straw and chicken feathers that drift down from the thatched roof.  A rickety apothecary cabinet perches on the uneven and warped wooden floor, a scuffed wattle chest crowding at its clawed feet.  In perhaps an effort to cheer up the room, a chipped vase of mournblooms sits next to a bright orange notice."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "22809": "out",
+      "23114": "go curtain"
+    },
+    "timeto": {
+      "22809": 0.2,
+      "23114": 0.2
+    },
+    "uid": [
+      8084512
+    ]
+  }
+}

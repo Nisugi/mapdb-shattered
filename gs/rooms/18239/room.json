@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 18239,
+    "title": [
+      "[Training Garden]"
+    ],
+    "description": [
+      "The acre of lawn extends both north and west, bordered by tall thick hedges with southern, southeastern, and eastern exits.  Chestnut and walnut trees shade several sections of the area.  Quiet instruction, often punctuated by the ring of metal on metal, takes place under several trees, with the focus appearing to be the improvement of physical and combat abilities.  In contrast to the rounded deciduous trees, two upright sugar pines stand near the western hedge, with a long table under each pine."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18230": "southeast",
+      "18254": "south",
+      "18979": "east"
+    },
+    "timeto": {
+      "18230": 0.2,
+      "18254": 0.2,
+      "18979": 0.2
+    },
+    "image": "wl-empath_guild-1305919234.png",
+    "image_coords": [
+      345,
+      165,
+      383,
+      200
+    ]
+  }
+}

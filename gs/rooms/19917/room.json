@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 19917,
+    "title": [
+      "[Sea of Fire, Sanctum Gates]"
+    ],
+    "description": [
+      "Black ora gates and high walls of sandstone erupt from the untamed desert, heralding a high spire with a wide compound at its base.  An immense serpent of bronze and copper clings to the tower, climbing up toward a windowed dome at its zenith.  Lights burn within, throwing back the darkness through windows of stained glass, and a faint odor of decay lingers on the frigid wind.",
+      "Black ora gates and high walls of sandstone erupt from the untamed desert, heralding a high spire with a wide compound at its base.  An immense serpent of bronze and copper clings to the tower, climbing up toward a windowed dome at its zenith.  Sunlight reflects off of windows of stained glass, and its heat awakens a faint odor of decay from the entire place."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19912": "south",
+      "19918": "go gate"
+    },
+    "timeto": {
+      "19912": 0.2,
+      "19918": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      660,
+      282,
+      674,
+      297
+    ]
+  }
+}

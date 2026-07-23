@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 22450,
+    "title": [
+      "[Ostwicke Hall, Auditorium]"
+    ],
+    "description": [
+      "The vast hall is filled with dozens of seats.  To the front, open velvet curtains frame a large stage perfect for performances, meetings, or lecturing large groups.  Overhead, crystal teardrops dangle from brass chandeliers.  The entrance to a small office stands discretely at the back of the hall."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22438": "out",
+      "22451": "go office",
+      "22453": "go stage"
+    },
+    "timeto": {
+      "22438": 0.2,
+      "22451": 0.2,
+      "22453": 0.2
+    },
+    "image": "Spire_Grounds_5117.png",
+    "image_coords": [
+      583,
+      185,
+      631,
+      235
+    ],
+    "uid": [
+      8211316
+    ]
+  }
+}

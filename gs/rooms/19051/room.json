@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19051,
+    "title": [
+      "[Cavernhold, Guard Post]"
+    ],
+    "description": [
+      "This narrow ledge lies between a deep chasm to the west and a high wall that blocks further passage to the east.  Spanning the chasm is a narrow suspension bridge."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19050": "go bridge",
+      "19052": "go staircase"
+    },
+    "timeto": {
+      "19050": 0.2,
+      "19052": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1043,
+      1187,
+      1056,
+      1199
+    ]
+  }
+}

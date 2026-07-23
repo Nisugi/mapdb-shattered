@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22984,
+    "title": [
+      "[Gleyminn Anni River]"
+    ],
+    "description": [
+      "The placid river seems to be barely moving along this stretch, the drab, tree-lined scenery unchanging.  Tall reeds poke up out of the water along the riverbanks, the aquatic grasses normally home to any number of mammals, but this bed is devoid of life.  Two relatively large boulders have been rolled close to the water's edge, one painted with an illegible rune."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "wayto": {
+      "22983": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "22985": ";e dothistimeout 'push east',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22983": 4.2,
+      "22985": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1370,
+      721,
+      1390,
+      743
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083415
+    ]
+  }
+}

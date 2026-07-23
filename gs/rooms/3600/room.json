@@ -1,0 +1,97 @@
+{
+  "room": {
+    "id": 3600,
+    "title": [
+      "[Courtyard]"
+    ],
+    "description": [
+      "A well maintained and healthy garden occupies the entirety of the courtyard.  The air here is cool and crisp, though the sun's strong rays beat back any feelings of cold.  In the center of the garden is a natural spring bubbling up several inches above the surface of the encircling pool of crystal clear water.  A large stone and iron gate blocks the entrance to the monastery flanked by a statue of a woman carrying a crystal staff and a set of crystalline keys facing a second statue of a kneeling young man bedecked in battle-worn black chain armor.",
+      "A well maintained and healthy garden occupies the entirety of the courtyard.  The air here is cool and crisp, but the bulk of the monastery shelters you from wind and makes the air bracing instead of chilling.  In the center of the garden is a natural spring bubbling up several inches above the surface of the encircling pool of crystal clear water.  A large stone and iron gate blocks the entrance to the monastery flanked by a statue of a woman carrying a crystal staff and a set of crystalline keys facing a second statue of a kneeling young man bedecked in battle-worn black chain armor."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "1213": ";e fput 'unhide' if invisible?; 8.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Graveyard|Darkstone, Dungeon|Upper Trollfang, Winding Trees|Castle Varunar, Great Hall|Monastery, Misty Chamber|Pentagram Chamber|Coastal Cliffs, Cemetery)/; if result == '[Upper Trollfang, Winding Trees]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "3601": "west",
+      "3629": "go spring",
+      "3683": ";e move 'go gate'",
+      "3686": ";e fput 'unhide' if invisible?; 8.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Graveyard|Darkstone, Dungeon|Upper Trollfang, Winding Trees|Castle Varunar, Great Hall|Monastery, Misty Chamber|Pentagram Chamber|Coastal Cliffs, Cemetery)/; if result == '[Darkstone, Dungeon]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "4141": ";e fput 'unhide' if invisible?; 8.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Graveyard|Darkstone, Dungeon|Upper Trollfang, Winding Trees|Castle Varunar, Great Hall|Monastery, Misty Chamber|Pentagram Chamber|Coastal Cliffs, Cemetery)/; if result == '[Graveyard]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "6505": ";e fput 'unhide' if invisible?; 8.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Graveyard|Darkstone, Dungeon|Upper Trollfang, Winding Trees|Castle Varunar, Great Hall|Monastery, Misty Chamber|Pentagram Chamber|Coastal Cliffs, Cemetery)/; if result == '[Monastery, Misty Chamber]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "6615": ";e fput 'unhide' if invisible?; 8.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Graveyard|Darkstone, Dungeon|Upper Trollfang, Winding Trees|Castle Varunar, Great Hall|Monastery, Misty Chamber|Pentagram Chamber|Coastal Cliffs, Cemetery)/; if result == '[Pentagram Chamber]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "7673": ";e fput 'unhide' if invisible?; 8.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Graveyard|Darkstone, Dungeon|Upper Trollfang, Winding Trees|Castle Varunar, Great Hall|Monastery, Misty Chamber|Pentagram Chamber|Coastal Cliffs, Cemetery)/; if result == '[Coastal Cliffs, Cemetery]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }",
+      "14072": ";e fput 'unhide' if invisible?; 8.times { result = dothistimeout 'symbol of seeking', 3, /^\\[(?:Graveyard|Darkstone, Dungeon|Upper Trollfang, Winding Trees|Castle Varunar, Great Hall|Monastery, Misty Chamber|Pentagram Chamber|Coastal Cliffs, Cemetery)/; if result == '[Castle Varunar, Great Hall]'; dothistimeout 'symbol of seeking confirm', 3, /^Your surroundings blur into a white fog \\. \\. \\./; break; end }"
+    },
+    "timeto": {
+      "1213": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.6; else; nil; end",
+      "3601": 0.2,
+      "3629": 0.2,
+      "3683": 0.2,
+      "3686": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.6; else; nil; end",
+      "4141": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.6; else; nil; end",
+      "6505": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.6; else; nil; end",
+      "6615": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.6; else; nil; end",
+      "7673": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.6; else; nil; end",
+      "14072": ";e if Society.status == 'Order of Voln' and Society.rank == 26 and $go2_use_seeking; 3.6; else; nil; end"
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1163,
+      66,
+      1173,
+      76
+    ],
+    "tags": [
+      "ayana berry",
+      "ayana leaf",
+      "bay leaf",
+      "black peppercorn",
+      "blackberries",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "haphip root",
+      "Imaera's Lace",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-10",
+      "meta:mapcategory:Wehnimer's Landing",
+      "meta:mapname:Wehnimer's Landing - Outside Gates",
+      "meta:mapshortname:Outside Gates",
+      "motherwort",
+      "nightbloom blossom",
+      "nutmeg",
+      "onion skin",
+      "pink passionflower",
+      "pink peppercorn",
+      "pothinir grass",
+      "purple passionflower",
+      "red passionflower",
+      "soft white mushroom",
+      "some calamia fruit",
+      "some haphip root",
+      "some motherwort",
+      "some pothinir grass",
+      "star anise",
+      "tobacco leaves",
+      "trollfear mushroom",
+      "vanilla bean",
+      "voln",
+      "wavepetal blossom",
+      "white passionflower",
+      "withered black mushroom",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      312033
+    ]
+  }
+}

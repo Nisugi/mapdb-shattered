@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22993,
+    "title": [
+      "[Gleyminn Anni River, Reed Beds]"
+    ],
+    "description": [
+      "The sullen waters flow through the exposed roots of massive trees towering above the river on either side.  Faces have been carved into the smaller trees, their eerie, lopsided grins and slanted eyes seemingly watching the traffic on the river.  From its perch on a rotting stump surrounded by a greenish brown reed bed, a turtle pokes its head from its shell in a slow, monotonous manner."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "wayto": {
+      "22992": ";e dothistimeout 'push south',5,/you push|you can't push/i;waitrt?",
+      "22994": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22992": 3.2,
+      "22994": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1523,
+      568,
+      1545,
+      591
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083424
+    ]
+  }
+}

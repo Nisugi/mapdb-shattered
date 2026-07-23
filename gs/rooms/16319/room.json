@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16319,
+    "title": [
+      "[Boreas Ridge, Zephyr Lane]"
+    ],
+    "description": [
+      "The trees of the ridge rise up to great heights, obscuring all vision of the hills below.  Small bushes of wild thanot are strategically placed around private gates to complete the illusion of a mountain glade.",
+      "The trees of the ridge rise up to great heights, obscuring all vision of the hills below.  Small bushes of wild thanot are strategically placed around private gates to complete the illusion of a mountain glade.  Small lanterns illuminate the surroundings, casting leaping shadows."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "wayto": {
+      "16154": "northwest",
+      "16320": "northeast"
+    },
+    "timeto": {
+      "16154": 0.2,
+      "16320": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1045,
+      155,
+      1055,
+      165
+    ]
+  }
+}

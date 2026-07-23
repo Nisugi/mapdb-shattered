@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12270,
+    "title": [
+      "[Anthurium Way]"
+    ],
+    "description": [
+      "Small blue wildflowers grow among the tall grass and thorn bushes on both sides of the path.  The pungent smell of seawater drifts on the wind as a distant seagull navigates the air currents high above the ground.  A weather beaten sign, its writing illegible, has been discarded alongside the sandy walk.",
+      "Wildflowers grow among the tall grass and thorn bushes on both sides of the path.  The pungent smell of seawater drifts on the wind as a distant seagull navigates the air currents high above the ground."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "12269": "east",
+      "12271": "west",
+      "16371": "go shed",
+      "16552": "go cabana",
+      "16553": "go cottage",
+      "16554": "go bungalow",
+      "16556": "go shop"
+    },
+    "timeto": {
+      "12269": 0.2,
+      "12271": 0.2,
+      "16371": 0.2,
+      "16552": 0.2,
+      "16553": 0.2,
+      "16554": 0.2,
+      "16556": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1140,
+      550,
+      1150,
+      560
+    ]
+  }
+}

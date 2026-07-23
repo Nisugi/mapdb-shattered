@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20055,
+    "title": [
+      "[Monsoon Jungle, Interior]"
+    ],
+    "description": [
+      "The salty smell of the sea perfumes the air, indicating the likely proximity of the ocean.  However, giant cedars stand sentinel around the perimeter here, effectively blocking any view of the nearby waters.  The trees lend their own pungent aroma to the briny tang of the air.  Small white flowers grow in delicate sprigs on many branches, while the mostly unripe fruit pods attract the occasional group of macaws to feed."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20052": "southwest",
+      "20053": "south"
+    },
+    "timeto": {
+      "20052": 0.2,
+      "20053": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1541,
+      260,
+      1560,
+      280
+    ]
+  }
+}

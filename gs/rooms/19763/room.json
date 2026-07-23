@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19763,
+    "title": [
+      "[Empath Guild]"
+    ],
+    "description": [
+      "Rays of silver moonlight filter through the glass-paned doors leading to the hall's inner courtyard.  Opposite the doors, book-lined shelves are visible beyond a marble archway.  Hushed voices break the calming silence of this section of the corridor."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19762": "southwest",
+      "19764": "go archway",
+      "19765": "go doors",
+      "19766": "northwest"
+    },
+    "timeto": {
+      "19762": 0.2,
+      "19764": 0.2,
+      "19765": 0.2,
+      "19766": 0.2
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 12698,
+    "title": [
+      "[Ruined Temple, Third Floor]"
+    ],
+    "description": [
+      "Numerous statues have lost their limbs and heads from falling debris due to the collapse of the roof.  The remnants are covered in soot and some crushed beyond recognition.  Tiny shards of colorful pottery lay before a ruined archway in an array of faded blues, greens, and reds."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "the Ruined Temple",
+    "wayto": {
+      "12697": "south",
+      "12699": "northeast",
+      "12700": "northwest"
+    },
+    "timeto": {
+      "12697": 0.2,
+      "12699": 0.2,
+      "12700": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      1097,
+      168,
+      1133,
+      204
+    ],
+    "uid": [
+      3031060
+    ]
+  }
+}

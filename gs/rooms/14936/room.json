@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14936,
+    "title": [
+      "[Forest, Dusty Path]"
+    ],
+    "description": [
+      "Lazily winding between the tall trees is a dusty path covered in footprints and animal tracks.  The muted sounds of birds chirping and the wind rustling in the trees drifts through the area."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14935": "southwest",
+      "14937": "north"
+    },
+    "timeto": {
+      "14935": 0.2,
+      "14937": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      531,
+      173,
+      556,
+      196
+    ],
+    "uid": [
+      101165
+    ]
+  }
+}

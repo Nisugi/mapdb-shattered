@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 4051,
+    "title": [
+      "[Elaraeyn's Boutique]"
+    ],
+    "description": [
+      "The heady scent of mixing essences wafts fragrantly around this section of the boutique.  Several porcelain bowls filled with crushed coloring agents line the back shelf, where a dwarven woman works mixing them."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4050": "east"
+    },
+    "timeto": {
+      "4050": 0.2
+    },
+    "uid": [
+      4321004
+    ]
+  }
+}

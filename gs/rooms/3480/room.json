@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 3480,
+    "title": [
+      "[Deep Freeze, Cave of Ice]"
+    ],
+    "description": [
+      "Something very heavy has trampled through the area, packing snow into the icy ground and making it very slippery.  If it weren't for the feeling of imminent danger, you might actually enjoy spending more time exploring -- as it is, you dare not linger too long."
+    ],
+    "paths": [
+      "Obvious exits: north, south, west"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "3475": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'west'",
+      "3481": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'north'",
+      "3482": ";e if (UserVars.mapdb_ice_mode == 'wait') or ((UserVars.mapdb_ice_mode != 'run') and ((percentencumbrance > 50) or ((Skills.survival < 50) and not Spell['Haste'].active?))); sleep 0.2; echo 'trying not to slip...'; sleep 4; end; move 'south'"
+    },
+    "timeto": {
+      "3475": 0.2,
+      "3481": 0.2,
+      "3482": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      888,
+      688,
+      898,
+      698
+    ],
+    "tags": [
+      "arctic moss",
+      "creature:arctic titan",
+      "creature:cold guardian",
+      "creature:frost giant",
+      "ironfern root"
+    ],
+    "uid": [
+      4044136
+    ]
+  }
+}

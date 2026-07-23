@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 2186,
+    "title": [
+      "[Eye of V'Tull, Lava River]"
+    ],
+    "description": [
+      "Swiftly diving below a crystal ledge in the northwest wall an almost white hot river of lava thrashes within the confines of the rock.  Along the far shore piles of shattered crystal and stone mark a recent cave in caused by the violent forces shaking the mountain."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2185": "northeast"
+    },
+    "timeto": {
+      "2185": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      735,
+      495,
+      743,
+      503
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom",
+      "some cave moss"
+    ],
+    "uid": [
+      3060008
+    ]
+  }
+}

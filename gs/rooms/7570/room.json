@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 7570,
+    "title": [
+      "[Dark Cavern, Tunnels]"
+    ],
+    "description": [
+      "A dim phosphorescence lights the east-west tunnel, and a faint sound of dripping water echoes from somewhere in the distance.  Odd lumps of minerals are imbedded in the dirt walls, showing scratches from unsuccessful attempts to pry them out."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the dark caverns",
+    "wayto": {
+      "7569": "east",
+      "7571": "west"
+    },
+    "timeto": {
+      "7569": 0.2,
+      "7571": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      171,
+      1315,
+      181,
+      1325
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant ant",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      47004
+    ]
+  }
+}

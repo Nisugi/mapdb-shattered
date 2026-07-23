@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 16768,
+    "title": [
+      "[Temple Wyneb, Effluentorium]"
+    ],
+    "description": [
+      "The air is laden with moisture from the broad, sluggish stream coursing along the floor.  Condensation drips from the ceiling and beads the walls."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Temple Wyneb",
+    "wayto": {
+      "16767": "south",
+      "16769": "north"
+    },
+    "timeto": {
+      "16767": 0.2,
+      "16769": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      663,
+      599,
+      673,
+      609
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13300047
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 23500,
+    "title": [
+      "[It's To Pie For, Bakery]"
+    ],
+    "description": [
+      "Their frightful faces flickering with fiery light, carved ghost pumpkins decorate the splintered shelves and dusty corners in festively arranged trios.  A display case stretches out from the maple counter, its glass front shattered over the petrified pies within.  Beside a rusty potbelly stove, taxidermy carrion birds perch on the mantel over a caved-in brick hearth, eternally caught in mid-flight."
+    ],
+    "paths": [
+      "Obvious exits: east, west, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22822": "out",
+      "23501": "east",
+      "23502": "west"
+    },
+    "timeto": {
+      "22822": 0.2,
+      "23501": 0.2,
+      "23502": 0.2
+    },
+    "uid": [
+      8084124
+    ]
+  }
+}

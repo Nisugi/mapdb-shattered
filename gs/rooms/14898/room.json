@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14898,
+    "title": [
+      "[Dome of Memories]"
+    ],
+    "description": [
+      "A grand winding staircase rises up from the forest and leads to an observatory.   Each step is made from crystal clear ice, yet they don't seem to be slippery.  There are no hand rails or walls, but the staircase is wide enough to be quite safe."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14897": "down",
+      "14899": "up"
+    },
+    "timeto": {
+      "14897": 0.2,
+      "14899": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      927,
+      149,
+      951,
+      173
+    ],
+    "uid": [
+      101063
+    ]
+  }
+}

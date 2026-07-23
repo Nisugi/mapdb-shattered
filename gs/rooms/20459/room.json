@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20459,
+    "title": [
+      "[Caligos Isle, Black Sand Beach]"
+    ],
+    "description": [
+      "Sunlight brings out the subtle sheen of the black sand, especially when damp from the tide and continual wash of waves.  Polished volcanic granules from ancient lava deposits mix with the softer grey of basalt to create this slightly tonal beach.  Tiny flecks of green from peridot and red from iron ore add depth to the hue."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20458": "southeast",
+      "20460": "southwest"
+    },
+    "timeto": {
+      "20458": 0.2,
+      "20460": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      605,
+      535,
+      619,
+      548
+    ]
+  }
+}

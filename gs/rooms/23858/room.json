@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 23858,
+    "title": [
+      "[Moonsedge, Bramble Square]"
+    ],
+    "description": [
+      "Bramble topiaries frame a raised city square, urged by their gardeners' dereliction into an overgrown tangle that holds little resemblance to the cultivated shapes they once held.  The brambles cast their gnarled shadows on steps leading down to the streets feeding the square, stretching as far as the foundations of once-prosperous businesses nearby.  Most of the buildings are boarded and barricaded, but a dim countinghouse to the northwest has had its doors torn away, leaving only deformed hinges behind."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23856": "west",
+      "23857": "north",
+      "23859": "go countinghouse",
+      "23862": "south",
+      "23868": "east"
+    },
+    "timeto": {
+      "23856": 0.2,
+      "23857": 0.2,
+      "23859": 0.2,
+      "23862": 0.2,
+      "23868": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      381,
+      285,
+      400,
+      304
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577017
+    ]
+  }
+}

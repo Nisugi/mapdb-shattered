@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 21335,
+    "title": [
+      "[Red Forest, Inner Weald]"
+    ],
+    "description": [
+      "Ominous rustling echoes from deep within the shadows tucked amongst the large trees.  Branches occasionally sway, stirred by an unfelt wind.  The forlorn whimpering of a dying animal can be heard faintly beyond the dark of the woods."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "21333": "north",
+      "21334": "southwest"
+    },
+    "timeto": {
+      "21333": 0.2,
+      "21334": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      599,
+      307,
+      613,
+      320
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480220
+    ]
+  }
+}

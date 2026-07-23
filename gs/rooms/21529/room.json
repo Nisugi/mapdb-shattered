@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21529,
+    "title": [
+      "[Kraken's Fall, Second Pier]"
+    ],
+    "description": [
+      "Stretching like long fingers towards the ocean, the docking structure has five distinct piers that provide ample room for portage.  A large sign provides directions to the various berths, the instructions painted in several colors upon a black background, while a constantly burning lantern rests above.  Three tie pilings border the western edge of the platform, while two more are arranged upon the east."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21527": "go catwalk",
+      "21756": "west",
+      "21761": "south",
+      "21765": "east"
+    },
+    "timeto": {
+      "21527": 0.2,
+      "21756": 0.2,
+      "21761": 0.2,
+      "21765": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      407,
+      605,
+      418,
+      617
+    ],
+    "uid": [
+      7118250
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19028,
+    "title": [
+      "[Cavernhold, Clothworks]"
+    ],
+    "description": [
+      "This part of the chamber is dominated by two looms and three pedal driven spinning wheels.  Piles of shopai fleeces are scattered among the dyeing tubs and machines.  Earthenware pots of foul smelling dye rest on stone shelves."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19027": "southeast"
+    },
+    "timeto": {
+      "19027": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      903,
+      804,
+      916,
+      816
+    ]
+  }
+}

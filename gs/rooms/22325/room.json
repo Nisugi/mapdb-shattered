@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 22325,
+    "title": [
+      "[Grand Stable, West Wing]"
+    ],
+    "description": [
+      "On the north side of the wide alley running the length of the stable, a freshly-constructed low pinewood wall surrounds a damp grey flagstone floor to create a large stall.  Long-handled brushes stand at the ready next to white oak barrels filled with water that line the western wall, while horseshoe picks lay on the flagstones next to a simple red stool resting in the far east corner. Across the alley to the south, two stalls stand side by side."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": false,
+    "wayto": {
+      "22324": "go door",
+      "22396": "go east stall",
+      "22397": "go west stall",
+      "22398": "east"
+    },
+    "timeto": {
+      "22324": 0.2,
+      "22396": 0.2,
+      "22397": 0.2,
+      "22398": 0.2
+    },
+    "uid": [
+      8209132
+    ]
+  }
+}

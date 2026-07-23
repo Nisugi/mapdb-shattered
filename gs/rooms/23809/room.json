@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 23809,
+    "title": [
+      "[Crawling Shore, Lowlands]"
+    ],
+    "description": [
+      "Sand and stone meet in a clash of blacks and greys, the volcanic grit darker by several shades than the sharp bits of shale that have tumbled down the incline to the east.  Though whipped by winds wailing off of the Frostmain's frigid waters, the area is graced by patches of scraggly vegetation, mostly tenacious weeds that have found purchase in crags and furrows in the earth."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Crawling Shore",
+    "climate": "cold, damp",
+    "terrain": "grassland",
+    "wayto": {
+      "23780": "east",
+      "23810": "northwest"
+    },
+    "timeto": {
+      "23780": 0.2,
+      "23810": 0.2
+    },
+    "image": "imt-Road_to_Moonsedge-1668377644.png",
+    "image_coords": [
+      815,
+      912,
+      861,
+      959
+    ],
+    "tags": [
+      "acantha leaf",
+      "wolifrew lichen",
+      "cuctucae berry",
+      "sassafras leaf",
+      "sweetfern stalk",
+      "angelica root",
+      "valerian root",
+      "pennyroyal stem",
+      "soft white mushroom",
+      "withered black mushroom",
+      "blue trafel mushroom",
+      "edelweiss",
+      "winter rose",
+      "wintergreen leaf",
+      "bright red teaberry",
+      "wild strawberry",
+      "stalk of chicory",
+      "bearberries",
+      "sprig of larkspur",
+      "small wild rose",
+      "tundra grass",
+      "wild chokecherry",
+      "bright red cranberry",
+      "golden aster",
+      "frostflower",
+      "cloudberry",
+      "luckbloom blossom",
+      "murdroot",
+      "wavepetal blossom",
+      "ironfern root",
+      "sunburst blossom",
+      "brostheras grass",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2022-11",
+      "white hook mushroom",
+      "meta:forage-sensed:night:2023-01"
+    ],
+    "uid": [
+      4576102
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 901,
+    "title": [
+      "[Whistler's Pass, Crevasse]"
+    ],
+    "description": [
+      "The tight confines of the crevasse allow for very little extraneous movement beyond the sideways shuffling required to continue forward.  The stale, cramped air seems too thin to adequately feed the lungs, and the narrow walls of the fissure impede normal breathing."
+    ],
+    "paths": [
+      "Obvious exits: northeast, out"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "900": ";e move 'northeast'",
+      "902": "out"
+    },
+    "timeto": {
+      "900": 0.2,
+      "902": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      501,
+      218,
+      511,
+      228
+    ],
+    "tags": [
+      "bolmara lichen",
+      "cave moss",
+      "ironfern root",
+      "white hook mushroom",
+      "wingstem root"
+    ],
+    "uid": [
+      13015072
+    ]
+  }
+}

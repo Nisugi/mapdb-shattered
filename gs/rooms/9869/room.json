@@ -1,0 +1,54 @@
+{
+  "room": {
+    "id": 9869,
+    "title": [
+      "[Masked Hills, Saddle Ridge]"
+    ],
+    "description": [
+      "From here you can scramble down to the lower ring of trails or walk along the storm-scoured ridgeline.  Blasted bare by the constant winds, no dirt or even small rocks remain along the path."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, south"
+    ],
+    "location": "the Emerald Forest",
+    "wayto": {
+      "9865": "southeast",
+      "9868": "south",
+      "9870": "north",
+      "9873": "east"
+    },
+    "timeto": {
+      "9865": 0.2,
+      "9868": 0.2,
+      "9870": 0.2,
+      "9873": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      797,
+      764,
+      807,
+      774
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some pennyroyal stem",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13301188
+    ]
+  }
+}

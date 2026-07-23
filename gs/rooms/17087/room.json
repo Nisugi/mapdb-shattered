@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 17087,
+    "title": [
+      "[Blueberry Tart Table]"
+    ],
+    "description": [
+      "This bright blue table is painted up to appear as a giant blueberry tart.  It seems to be calling to you to take a bite."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3408": "out"
+    },
+    "timeto": {
+      "3408": 0.2
+    }
+  }
+}

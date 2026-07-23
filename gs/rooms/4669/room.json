@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 4669,
+    "title": [
+      "[Bulwark, Yard]"
+    ],
+    "description": [
+      "A garden thrives with creeping clematis and blaestonberry covering the walls on this side of the gate.  Crowns of trees stretch high above the walls of thick stone.  Boxwoods shaped into an odd group of creatures stand sentinel on the grounds.  In the dim light of the moon, the topiaries cast menacing shadows across the ground.  Rocks that have been chiseled into their current forms and fit together like puzzle pieces protectively surround beds of flowers in full bloom.",
+      "A veritable garden thrives with creeping clematis and blaestonberry covering the walls on this side of the gate.  Crowns of trees stretch high above the walls of thick stone.  Rays of sunlight pour through the branches, illuminating boxwoods that are shaped into an odd group of creatures that stand sentinel on the grounds.  Rocks that have been chiseled into their current forms and fit together like puzzle pieces protectively surround beds of flowers."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Cysaegir",
+    "wayto": {
+      "4667": "out",
+      "4671": "go walkway"
+    },
+    "timeto": {
+      "4667": 0.2,
+      "4671": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      662,
+      677,
+      686,
+      701
+    ],
+    "uid": [
+      14052001
+    ]
+  }
+}

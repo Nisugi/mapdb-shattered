@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 3341,
+    "title": [
+      "[Magical Burrow, Spectre Square]"
+    ],
+    "description": [
+      "Wrought iron fences surround individual property lines, the detailing on them quite intricate.  The black paint of the houses absorbs all light, turning the structures into inky shadows in dim illumination.  Trailing moss hangs heavily overhead, draped off of low tree branches."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3340": "north",
+      "3342": "east"
+    },
+    "timeto": {
+      "3340": 0.2,
+      "3342": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      128,
+      536,
+      148,
+      556
+    ],
+    "uid": [
+      705168
+    ]
+  }
+}

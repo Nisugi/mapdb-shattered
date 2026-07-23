@@ -1,0 +1,78 @@
+{
+  "room": {
+    "id": 2557,
+    "title": [
+      "[Glatoph, Glacier Chasm]"
+    ],
+    "description": [
+      "The snow blowing from the cliffs above makes it hard to see the half-hidden trail.  Heading upward, the trail widens as you reach the top of the glacier while the other end heads deeper into the chasm."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Icemule Trail",
+    "wayto": {
+      "2556": "down",
+      "2558": "up"
+    },
+    "timeto": {
+      "2556": 0.2,
+      "2558": 0.2
+    },
+    "image": "imt-trail-1264234799.png",
+    "image_coords": [
+      677,
+      802,
+      687,
+      812
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "bolmara lichen",
+      "bright blue iceblossom",
+      "bright green iceblossom",
+      "bright red iceblossom",
+      "calamintha blossom",
+      "creature:ice hound",
+      "crowberry",
+      "edelweiss",
+      "fiery red iceblossom",
+      "golden aster",
+      "ice blue iceblossom",
+      "iceblossoms",
+      "ironfern root",
+      "light red iceblossom",
+      "lingonberry",
+      "orange rowanberry",
+      "pale green iceblossom",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "peach iceblossom",
+      "pennyroyal stem",
+      "pink iceblossom",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "silver iceblossom",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "soft orange iceblossom",
+      "some arctic moss",
+      "some bolmara lichen",
+      "some tundra grass",
+      "some wingstem root",
+      "sprig of edelweiss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wingstem root",
+      "winter rose",
+      "yellow iceblossom"
+    ],
+    "uid": [
+      4044001
+    ]
+  }
+}

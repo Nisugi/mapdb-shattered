@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 16849,
+    "title": [
+      "[Bawdy Bard Inn, Tavern]"
+    ],
+    "description": [
+      "Small humus pots suspended from the ceiling cast donut-shaped pools of light across the stone floor of this cramped tavern.  The scent of pipe tobacco mixes with the odor of stale ale, and a smoky haze envelops the entire room.  Behind a low granite bar, the proprietor gazes out mistrustfully at the patrons gathered at the strangely shaped tables, his eyes darting every so often to the cash box that he keeps within easy reach.  A sign on the bar lists the fare available."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "9481": "go arch"
+    },
+    "timeto": {
+      "9481": 0.2
+    },
+    "uid": [
+      13010013
+    ]
+  }
+}

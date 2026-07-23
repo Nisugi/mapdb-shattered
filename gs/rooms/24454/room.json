@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24454,
+    "title": [
+      "[Giant's Ridge, Upper Trail]"
+    ],
+    "description": [
+      "High walls of granite stretch up to the clouds and shimmer faintly behind scattered opaque veils, the unique bioluminescence becoming more prevalent in their dark grey surroundings.  Blocking the path to the west are enormous boulders that have come to rest atop one another, wedged together perfectly like a completed puzzle.  Few gaps exist between the massive rocks, and it doesn't look like climbing them is an option."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24430": "go gap",
+      "24455": "climb wall",
+      "24453": "down"
+    },
+    "timeto": {
+      "24430": 0.2,
+      "24455": 0.2,
+      "24453": 0.2
+    },
+    "uid": [
+      13150220
+    ]
+  }
+}

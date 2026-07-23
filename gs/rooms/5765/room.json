@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 5765,
+    "title": [
+      "[Stonecutters' Lodge, Reception]"
+    ],
+    "description": [
+      "This large open hall once welcomed visitors and workers alike, though from its current state it appears that no guests have been received in quite some time.  Damp, dark, and uninviting, the room is completely empty of furnishings.  A number of vaulted archways lead into other sections of the lodge."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, northwest"
+    ],
+    "location": "the Mraent Caverns",
+    "wayto": {
+      "5755": "go door",
+      "5766": "northwest",
+      "5767": "north",
+      "5768": "northeast",
+      "5769": "east"
+    },
+    "timeto": {
+      "5755": 0.2,
+      "5766": 0.2,
+      "5767": 0.2,
+      "5768": 0.2,
+      "5769": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      330,
+      45,
+      340,
+      55
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "giant glowing toadstool",
+      "glowing toadstool",
+      "ironfern root",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      13008005
+    ]
+  }
+}

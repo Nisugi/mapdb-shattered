@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 22888,
+    "title": [
+      "[Bittermere Woods]"
+    ],
+    "description": [
+      "A path trodden through the amber grasses leading into the wood widens into a full-fledged trail further along, with the verdure shoved off and tangled at the edges.  Set back amidst the undergrowth and below the towering trees studded with luminescent viridian flat-capped mushrooms and yellow scale lichen is a thatch-roofed rough wooden shack flanked by a flora-choked picket fence."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22766": "go trail",
+      "22890": "southeast",
+      "23661": "go rough shack"
+    },
+    "timeto": {
+      "22766": 0.2,
+      "22890": 0.2,
+      "23661": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1188,
+      14,
+      1211,
+      37
+    ],
+    "tags": [
+      "amber-hued mushroom",
+      "auroral starflowers",
+      "cerulean starflowers",
+      "dark cyan mistbloom",
+      "deep plum direbloom",
+      "fairy's skirt mushroom",
+      "gold-cored ruby starflowers",
+      "inky scorpidium moss",
+      "meta:forage-sensed:day:2022-10",
+      "meta:forage-sensed:night:2022-10",
+      "misty pink dreamphlox",
+      "old man's beard lichen",
+      "pale peach mistbloom",
+      "pearly green vine",
+      "pink and violet mushroom",
+      "rainbow-striped mushroom",
+      "red pincushion moss",
+      "rust scorpidium moss",
+      "scarlet direbloom",
+      "skeletal lace mushroom",
+      "spectral violet dreamphlox",
+      "tangerine mushroom",
+      "teal pincushion moss",
+      "turquoise vine",
+      "violet-tipped starflowers",
+      "yellow scale lichen"
+    ],
+    "uid": [
+      8083243
+    ]
+  }
+}

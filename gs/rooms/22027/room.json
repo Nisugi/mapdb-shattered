@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 22027,
+    "title": [
+      "[Angargreft, Sanguine Grove]"
+    ],
+    "description": [
+      "A coagulating incarnadine pool mars the cold, hard-packed earth nearby, steaming in the frigid air, and it is not alone.  The earth to the west is pocked with craters similarly full of thick crimson fluid.  Their scent, like hot copper, is so thick in the air as to be choking."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22024": "east",
+      "22028": "west",
+      "22031": "southwest"
+    },
+    "timeto": {
+      "22024": 0.2,
+      "22028": 0.2,
+      "22031": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      780,
+      589,
+      795,
+      604
+    ],
+    "tags": [
+      "arctic brambles",
+      "bearberries",
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "crowberry",
+      "ironfern root",
+      "lingonberry",
+      "rockberry",
+      "small wild rose",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      7503406
+    ]
+  }
+}

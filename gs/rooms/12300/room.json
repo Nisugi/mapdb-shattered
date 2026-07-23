@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 12300,
+    "title": [
+      "[Tigerlily and Daisy Avenue]"
+    ],
+    "description": [
+      "Nestled between two smaller cottages is a quaint gabled house.  Intricate scrollwork trims the house, the swirls and waves stained in various rich hues.  Ranging in hues from greens and blues to purples and greys, the tiles of the roof show recent signs of repair.  Sunlight slants across the landing where the entry stands beneath a sign that hangs from a wrought iron bracket.",
+      "Nestled between two smaller cottages is a quaint gabled house.  Intricate scrollwork trims the house, the swirls and waves stained in various rich hues.  Ranging in hues from greens and blues to purples and greys, the tiles of the roof show recent signs of repair.  A frosted globe over the door illuminates the landing, as well as the sign that hangs from a wrought iron bracket."
+    ],
+    "paths": [
+      "Obvious paths: east, south, northwest"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "3635": "south",
+      "12301": "northwest",
+      "12303": "east",
+      "16365": "go house"
+    },
+    "timeto": {
+      "3635": 0.2,
+      "12301": 0.2,
+      "12303": 0.2,
+      "16365": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2490,
+      1040,
+      2531,
+      1081
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      3201037
+    ]
+  }
+}

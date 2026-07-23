@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 17932,
+    "title": [
+      "[A Damp Tunnel]"
+    ],
+    "description": [
+      "The tunnel smells slightly of mildew and seawater.  Moisture seeps from the walls, forming small puddles on the floors.  At the far end, light seeps down from between cracks in a wooden trapdoor."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "17931": "go door",
+      "17933": "go trapdoor"
+    },
+    "timeto": {
+      "17931": 0.2,
+      "17933": 0.2
+    },
+    "image": "vo-rogue_guild-1665112164.png",
+    "image_coords": [
+      1165,
+      680,
+      1203,
+      718
+    ],
+    "uid": [
+      264002
+    ]
+  }
+}

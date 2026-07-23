@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20755,
+    "title": [
+      "[Windfellow Tower, First Floor]"
+    ],
+    "description": [
+      "The staircase flattens out here, winding almost completely around before climbing once more.  A large claw-footed brazier stands off to one side, though it is not lit.  The area is filled with ambient light whose source is unclear, and every noise echoes off the surrounding stone, reverberating around the area."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20752": "go steps",
+      "20756": "go archway",
+      "20757": "go door",
+      "20758": "go staircase",
+      "20803": "northeast"
+    },
+    "timeto": {
+      "20752": 0.2,
+      "20756": 0.2,
+      "20757": 0.2,
+      "20758": 0.2,
+      "20803": 0.2
+    }
+  }
+}

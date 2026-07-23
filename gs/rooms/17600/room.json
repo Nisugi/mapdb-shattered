@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 17600,
+    "title": [
+      "[Scuttlebug Tavern]"
+    ],
+    "description": [
+      "Rough oak planks spread from the entry at one end of the room to the dinghy-shaped bar that is surrounded by stools at the other, their slender surfaces riddled with large and small knots.  High above, a chandelier housing dozens of candles provides ample illumination for each of the various tables that are scattered throughout, while also illuminating the various signs that hang from the rafters.  A rickety staircase leads to the upstairs and connects with a balcony that encircles half of the tavern."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Western Harbor",
+    "wayto": {
+      "17599": "out",
+      "17601": "climb staircase"
+    },
+    "timeto": {
+      "17599": 0.2,
+      "17601": 0.2
+    },
+    "uid": [
+      3216031
+    ]
+  }
+}

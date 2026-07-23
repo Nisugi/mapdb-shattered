@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23117,
+    "title": [
+      "[Shadowplay, Hall]"
+    ],
+    "description": [
+      "Rows of ecru beeswax candles haunt the narrow chamber with ghostly light, accentuating the intricate bas-relief roses snaking over the stone surface of the walls.  A silver-chased mistwood trunk displays its innards enticingly in the dim, flickering glow."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "23116": "north",
+      "23528": "go passage"
+    },
+    "timeto": {
+      "23116": 0.2,
+      "23528": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084522
+    ]
+  }
+}

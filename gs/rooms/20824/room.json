@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20824,
+    "title": [
+      "[Dread Lord's Suite, Workshop]"
+    ],
+    "description": [
+      "This area of the workshop is clearly intended for alchemical research.  Everywhere you look there are beakers and globes of various colored liquid.  The air has a heaviness to it, and the combination of scents in the area are nearly overpowering.  An elaborate cupboard dominates one wall, replete with tiny cubbies, each of which is filled with a different small vial.  Skins filled with liquid hang from pegs on the other wall, each one labeled in a cramped, hard to read script."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20823": "east",
+      "20829": "north"
+    },
+    "timeto": {
+      "20823": 0.2,
+      "20829": 0.2
+    }
+  }
+}

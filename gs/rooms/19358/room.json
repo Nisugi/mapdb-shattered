@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19358,
+    "title": [
+      "[Feywrot Mire, Healer's Tent]"
+    ],
+    "description": [
+      "Blanket-wrapped pallets of dried mosses and lichens serve as the only resting spots for the wounded and infirmed.  Smoldering bundles of herbs waft their smoky tendrils of fragrances from tin bowls, plates, and cups placed beside each makeshift bed."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19357": "out"
+    },
+    "timeto": {
+      "19357": 0.2
+    }
+  }
+}

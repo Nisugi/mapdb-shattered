@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 2005,
+    "title": [
+      "[Greymist Wood]"
+    ],
+    "description": [
+      "Underfoot, the ground is springy and yielding.  Down beneath the heavy fog, a carpet of mushrooms grows between the trees, shining with a faint luminescence in the night's shadows.  The thick mass of branches and vines all but obscures the moons, and from every direction, the sonnets of tree frogs fill the air.  The dark moss covering the trees gives them a regal air, like the velvet lining of a noble's cloak.",
+      "Underfoot, the ground is springy and yielding.  Down beneath the heavy mist, a carpet of mushrooms grows between the trees and in every direction, moss covers the trunks of the majestic mistwoods.  The thick mass of branches and vines all but obscures the sun, and the warm fog forms glistening droplets of dew on every surface.  The glossy moss covering the trees gives them a regal air, like the velvet lining of a noble's cloak."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, south, southwest, west"
+    ],
+    "location": "Greymist Woods",
+    "wayto": {
+      "1998": "southeast",
+      "1999": "south",
+      "2004": "southwest",
+      "2021": "west",
+      "12569": "northeast"
+    },
+    "timeto": {
+      "1998": 0.2,
+      "1999": 0.2,
+      "2004": 0.2,
+      "2021": 0.2,
+      "12569": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      310,
+      287,
+      320,
+      297
+    ],
+    "tags": [
+      "blue passionflower",
+      "ebony twig",
+      "luckbloom blossom",
+      "orange heliconia",
+      "pink heliconia",
+      "red heliconia",
+      "slender twig",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some haphip root",
+      "some pothinir grass",
+      "some talneo root",
+      "some tree bark",
+      "some woth flower",
+      "stick",
+      "white passionflower",
+      "wild gooseberry",
+      "yellow heliconia",
+      "yellow passionflower"
+    ],
+    "uid": [
+      3021003
+    ]
+  }
+}

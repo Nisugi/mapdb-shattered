@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 22225,
+    "title": [
+      "[Ruins, Altar Approach]"
+    ],
+    "description": [
+      "A series of arches lead north toward a slightly raised dais in the center of the ruins.  Originating with something unseen atop the platform, the ground here is stained an unsettling dark red, in stark contrast to the beach visible in the distance with its glistening, white sands."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, west, northwest"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22223": "northwest",
+      "22224": "west",
+      "22226": "northeast",
+      "22228": "east",
+      "22233": "north"
+    },
+    "timeto": {
+      "22223": 0.2,
+      "22224": 0.2,
+      "22226": 0.2,
+      "22228": 0.2,
+      "22233": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      664,
+      489,
+      693,
+      520
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138209
+    ]
+  }
+}

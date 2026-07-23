@@ -1,0 +1,83 @@
+{
+  "room": {
+    "id": 21313,
+    "title": [
+      "[Red Forest, Ring of Mist]"
+    ],
+    "description": [
+      "Bright patches of moss cling to the outer rim of a huge hollowed log that dominates the center of the woodland clearing.  The fragments of a family of rabbits, most half-eaten, can be spotted just within the entry of the fallen tree, indicating a predator left in a hurry, or will be back soon."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Red Forest",
+    "wayto": {
+      "21312": "northwest",
+      "21314": "east"
+    },
+    "timeto": {
+      "21312": 0.2,
+      "21314": 0.2
+    },
+    "image": "red_forest-1260914757.png",
+    "image_coords": [
+      237,
+      274,
+      250,
+      288
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "brostheras grass",
+      "ephlox moss",
+      "fiddlehead fern",
+      "handful of blueberries",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-09",
+      "mistweed",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some ephlox moss",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some valerian root",
+      "some wolifrew lichen",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      480212
+    ]
+  }
+}

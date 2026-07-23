@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22340,
+    "title": [
+      "[Cysaelotar, Nodding Heads]"
+    ],
+    "description": [
+      "Slender pathways are barely visible beneath the blanket of alpine blossoms that nod their heads lazily in the starlight.  Indiscriminately brushing against its neighbors, relatively short evergreen candytufts pay court to purple cowbells to one side and pale primula on the other.  Conversely, stubby yellow helmet flowers cling to the edges of a winding track that meanders up the incline of a nearby mound, while blue-eyed grass and mountain phlox dominates the eastern landscape alongside lichen-covered stones."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22242": "northwest",
+      "22341": "go track",
+      "22345": "go tent",
+      "22346": "go pavilion",
+      "22347": "southeast"
+    },
+    "timeto": {
+      "22242": 0.2,
+      "22341": 0.2,
+      "22345": 0.2,
+      "22346": 0.2,
+      "22347": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1167,
+      670,
+      1210,
+      715
+    ],
+    "uid": [
+      8208751
+    ]
+  }
+}

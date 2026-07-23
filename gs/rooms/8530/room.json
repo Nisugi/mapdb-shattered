@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 8530,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "Winding up over the rolling hills, the path has been located in such a way as to provide you with stunning views of the grassy plains that surround you."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "1292": "north",
+      "8529": "south"
+    },
+    "timeto": {
+      "1292": 0.2,
+      "8529": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      1060,
+      678,
+      1070,
+      688
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:coyote",
+      "creature:forest troll",
+      "creature:goblin",
+      "creature:greater orc",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      16027
+    ]
+  }
+}

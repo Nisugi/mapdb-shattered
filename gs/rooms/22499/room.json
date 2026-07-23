@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22499,
+    "title": [
+      "[Below Deck, Corridor]"
+    ],
+    "description": [
+      "Portholes mark both ends of the long corridor, the verdigris copper standing out on the mahogany walls.  Shield lanterns sway as the boat gently rocks at harbor, casting shadows upon the sparse white oak planks that fashion the floor.  A teak and steel stairway leads to the deck above, while a glossy oak door with a bronze placard reading, \"Pinned and Pleated\" leads deeper inside."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "22498": "go stairway",
+      "22506": "south"
+    },
+    "timeto": {
+      "22498": 0.2,
+      "22506": 0.2
+    },
+    "image": "fest-duskruin-1660957206.png",
+    "image_coords": [
+      300,
+      822,
+      330,
+      851
+    ],
+    "uid": [
+      8214717
+    ]
+  }
+}

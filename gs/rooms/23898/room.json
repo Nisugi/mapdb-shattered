@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23898,
+    "title": [
+      "[Moonsedge Castle, Vomitory]"
+    ],
+    "description": [
+      "The hallway is lined with dark crimson runners that mute the sound of footsteps.  They match the reds of the drapes that hang from the walls, softening the severity of the stone construction.  Portraits of finely dressed women, men, and children hang from the spaces in between the spills of fabric, baubles winking from their throats and hands an ostentatious display of aristocratic wealth.  The carpet leads through an arched opening to the west, passing by an unobtrusive steel door."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23895": "north",
+      "23899": "go door",
+      "23900": "west",
+      "23903": "east"
+    },
+    "timeto": {
+      "23895": 0.2,
+      "23899": 0.2,
+      "23900": 0.2,
+      "23903": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      989,
+      646,
+      1005,
+      668
+    ],
+    "uid": [
+      4577205
+    ]
+  }
+}

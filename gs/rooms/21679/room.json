@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21679,
+    "title": [
+      "[Black Weald, Softwood Stretch]"
+    ],
+    "description": [
+      "Evenly spaced rows of ancient spruce dominate this stretch of forest.  Like soldiers reporting for duty, each stands tall and straight beside its neighbor, bending little even when faced with buffeting winds.  Closely spaced needles cling to sturdy branches and thin, smooth-barked cones hang precariously high in each treetop."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Black Weald",
+    "wayto": {
+      "21678": "east",
+      "21680": "southwest"
+    },
+    "timeto": {
+      "21678": 0.2,
+      "21680": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      560,
+      86,
+      573,
+      99
+    ],
+    "uid": [
+      7130005
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 22012,
+    "title": [
+      "[Hinterwilds, Hoarbriar]"
+    ],
+    "description": [
+      "A frozen pile of spoor sits in the middle of the narrow passage through the briars, the stark bits of bone within suggesting that they are the leavings of a predator.  The sounds of wildlife, already thin and distant in such a forbidding clime, seem muted and distant.  Nearby, a dead fir's jagged stump is scratched and scored with claw marks where it protrudes from the briar."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, southeast, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22011": "northwest",
+      "22013": "north",
+      "22014": "southeast",
+      "22016": "east",
+      "22017": "northeast"
+    },
+    "timeto": {
+      "22011": 0.2,
+      "22013": 0.2,
+      "22014": 0.2,
+      "22016": 0.2,
+      "22017": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      862,
+      1001,
+      877,
+      1016
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "handful of pinenuts",
+      "ironfern root",
+      "manroot stalk",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503152
+    ]
+  }
+}

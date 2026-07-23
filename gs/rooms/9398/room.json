@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 9398,
+    "title": [
+      "[Darbo Phoop's, Used Emporium]"
+    ],
+    "description": [
+      "Along each wall, hand-carved display cases sit undisturbed.  A large marble table claims the center of the room, offering the most prominent wares."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "9396": "west"
+    },
+    "timeto": {
+      "9396": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "reagent shop"
+    ],
+    "uid": [
+      160015
+    ]
+  }
+}

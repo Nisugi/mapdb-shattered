@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 7579,
+    "title": [
+      "[Dark Cavern, Dead End]"
+    ],
+    "description": [
+      "The passage ends suddenly here, blocked by a wall of rubble where the tunnel has collapsed.  The glowing greenish lichen that covers the landslide is well-worn in several places as if someone or something had crawled over it many times, and a slight current of fresh air seems to come from above."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the dark caverns",
+    "wayto": {
+      "292": "climb rubble",
+      "7578": "southeast"
+    },
+    "timeto": {
+      "292": 0.2,
+      "7578": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      64,
+      1182,
+      74,
+      1192
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant ant",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      47010
+    ]
+  }
+}

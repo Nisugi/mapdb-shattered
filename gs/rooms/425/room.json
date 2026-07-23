@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 425,
+    "title": [
+      "[Lower Dragonsclaw, Wooded Hills]"
+    ],
+    "description": [
+      "The narrow trail curls around the side of the hill, swerving to avoid clumps of trees.  The wind is coming up the hill now, and the trees offer little protection to your chilled limbs."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "424": "south",
+      "428": "northwest",
+      "6958": "go trees"
+    },
+    "timeto": {
+      "424": 0.2,
+      "428": 0.2,
+      "6958": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      484,
+      343,
+      494,
+      353
+    ],
+    "tags": [
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:velnalin",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some pennyroyal stem",
+      "some tree bark",
+      "some valerian root",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      9067
+    ]
+  }
+}

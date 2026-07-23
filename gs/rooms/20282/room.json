@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 20282,
+    "title": [
+      "[Caligos Isle, Beachview]"
+    ],
+    "description": [
+      "From this narrow precipice, tiny figures can be glimpsed on the black sand beach below whenever the fog, mist, and pungent steam billow off in a brief, but welcome breeze.  A colony of black coral clings to the base of a rocky overhang.  The sound of waves lapping at the shoreline is punctuated now and then by high-pitched calls of sea birds from above and excited shouts from the beachfront below.",
+      "From this narrow precipice, tiny figures holding torches and lanterns can be glimpsed on the black sand beach below whenever the fog, mist, and pungent steam billow off in a brief, but welcome breeze.  A colony of black coral clings to the base of a rocky overhang.  The tiny lights on the beach, however, pale in comparison to those that can be seen overhead when the fog lifts, exposing the grandeur of the vast, inky black sky."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20277": "west",
+      "20283": "go hut",
+      "20284": "go wagon",
+      "20286": "go tent",
+      "20287": "north",
+      "20464": "go trail"
+    },
+    "timeto": {
+      "20277": 0.2,
+      "20283": 0.2,
+      "20284": 0.2,
+      "20286": 0.2,
+      "20287": 0.2,
+      "20464": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      424,
+      595,
+      436,
+      609
+    ]
+  }
+}

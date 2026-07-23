@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 21935,
+    "title": [
+      "[Hinterwilds, Issenflow Banks]"
+    ],
+    "description": [
+      "Mist enshrouds most the sinuous body of the Issenflow.  The wide, slow river moves just swiftly enough not to have frozen in the intense cold, but thin ice congregates along the dark earthen bank.  Through the fog, glimpses of the far shore suggest an endless expanse of white proceeding into the darkness of sunless twilight."
+    ],
+    "paths": [
+      "Obvious paths: east, west, northwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21932": "go river",
+      "21934": "west",
+      "21936": "east",
+      "21960": "northwest"
+    },
+    "timeto": {
+      "21932": 0.2,
+      "21934": 0.2,
+      "21936": 0.2,
+      "21960": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      765,
+      1147,
+      780,
+      1163
+    ],
+    "tags": [
+      "arctic moss",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503105
+    ]
+  }
+}

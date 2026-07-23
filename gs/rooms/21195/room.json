@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 21195,
+    "title": [
+      "[Reim Settlement, Prison Cell]"
+    ],
+    "description": [
+      "Iron lattice-like bars are bent into the hallway outside from either side of the cell door, as if something ravaged its way out of the cell.  Carved into the moss-covered cobblestone walls are a series of hash marks, the final one painted black and crested with a fingernail."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21194": "go door"
+    },
+    "timeto": {
+      "21194": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      275,
+      704,
+      288,
+      718
+    ]
+  }
+}

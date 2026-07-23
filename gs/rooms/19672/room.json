@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 19672,
+    "title": [
+      "[Mistral Hall, Banquet Hall]"
+    ],
+    "description": [
+      "White driftwood walls climb to a generous height, surrounding this semi-circular room.  Several open porthole windows offer a view of the area below, and allow faint breezes into the hall.   In the center of the room, a long darkly stained table is surrounded by padded wooden chairs.  Several sphere-shaped, green paper lanterns dangle from the ceiling, their light casting a variety of verdant shadows on the floor.  An ascending spiral steps resides near the back wall, and a narrow staircase leads down.  A curved pale blue doorway offers entrance to the next room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "19671": "go staircase",
+      "19673": "go doorway",
+      "19675": "go steps"
+    },
+    "timeto": {
+      "19671": 0.2,
+      "19673": 0.2,
+      "19675": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      3774,
+      992,
+      3906,
+      1050
+    ],
+    "uid": [
+      4002304
+    ]
+  }
+}

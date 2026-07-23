@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 2709,
+    "title": [
+      "[Top of the World, Aenatumgana]"
+    ],
+    "description": [
+      "An immense arch of ice battles to remain standing against the ravages of the wind.  Through the makeshift gateway, the open expanses of the frozen tundra provide little protection from the chilling temperatures.  The treacherous slopes of Mount Aenatumgana tower above the flats, the peak of the gigantic mountain invisible through the blowing sleet and snow.  Two sets of frozen steps, carved out of the mountainside, lead up to the precarious east and west approaches to the summit."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the great mountain Aenatumgana",
+    "wayto": {
+      "2708": "climb west steps",
+      "2710": "climb east steps",
+      "2726": "go arch"
+    },
+    "timeto": {
+      "2708": 0.2,
+      "2710": 0.2,
+      "2726": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      872,
+      636,
+      882,
+      646
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "some angelica root",
+      "some arctic moss",
+      "some daggit root",
+      "some pennyroyal stem",
+      "some red lichen",
+      "some valerian root",
+      "some wyrmwood bark",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      4561101
+    ]
+  }
+}

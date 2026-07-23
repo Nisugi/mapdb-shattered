@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 2946,
+    "title": [
+      "[Abbey Porch]"
+    ],
+    "description": [
+      "Wide steps curve downward from the porch.  At the end of the low balustrade, a stone figurine stands poised, as though ready to leap to the snowy courtyard below."
+    ],
+    "paths": [
+      "Obvious paths: south, down"
+    ],
+    "wayto": {
+      "2945": "south",
+      "2947": "down"
+    },
+    "timeto": {
+      "2945": 0.2,
+      "2947": 0.2
+    },
+    "tags": [
+      "calmintha flower"
+    ]
+  }
+}

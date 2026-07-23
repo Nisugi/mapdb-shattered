@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 8370,
+    "title": [
+      "[Stronghold, Walk of the Shaman]"
+    ],
+    "description": [
+      "Immense outcroppings of stone protrude from the walls in this bend of the corridor, their exteriors as thickly carved with blocky sigils as the smoother sections.  They offer surfaces from which cling a plethora of shadows.  The air has grown cold and clammy, and dust leaps from the gloom each time the coiled passageway shivers in the clutches of successive tremors."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "Stone Valley",
+    "wayto": {
+      "8369": "down",
+      "8371": "up"
+    },
+    "timeto": {
+      "8369": 0.2,
+      "8371": 0.2
+    },
+    "image": "wl-stronghold-1264234799.png",
+    "image_coords": [
+      740,
+      330,
+      750,
+      340
+    ],
+    "tags": [
+      "creature:illoke mystic",
+      "creature:illoke shaman",
+      "creature:stone giant",
+      "creature:stone mastiff"
+    ],
+    "uid": [
+      4292039
+    ]
+  }
+}

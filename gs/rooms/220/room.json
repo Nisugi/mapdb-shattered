@@ -1,0 +1,83 @@
+{
+  "room": {
+    "id": 220,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "You are standing at the northwest corner of the Landing.  The path, which bends to the northeast as it moves along this section of the western wall of the fortified trading post.  To the west can be seen a dark forest while to the south can be seen a rolling plain of high grasses."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, west"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "219": "west",
+      "221": "go path",
+      "419": "south",
+      "6321": "go trail"
+    },
+    "timeto": {
+      "219": 0.2,
+      "221": 0.2,
+      "419": 0.2,
+      "6321": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      629,
+      277,
+      639,
+      287
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:kobold",
+      "creature:rolton",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some motherwort",
+      "some murkweed",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      9008
+    ]
+  }
+}

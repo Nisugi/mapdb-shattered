@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 6117,
+    "title": [
+      "[Twin Canyons, Western Canyon]"
+    ],
+    "description": [
+      "Rising higher and higher, the walls of the canyon leave only a small sliver of the night sky visible overhead.  Falling pebbles create a constant background of echoes that disrupt a continuous chattering noise emanating from cracks in the northeast face of the rock outcrop.  To the south, the steep southern wall of the canyon can be seen as a towering black void against the silver night sky."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, northwest"
+    ],
+    "location": "Wehntoph",
+    "wayto": {
+      "6116": "southeast",
+      "6118": "northwest",
+      "14724": "east",
+      "14725": "north"
+    },
+    "timeto": {
+      "6116": 0.2,
+      "6118": 0.2,
+      "14724": 0.2,
+      "14725": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      305,
+      1355,
+      315,
+      1365
+    ],
+    "tags": [
+      "creature:nasty little gremlin",
+      "creature:slimy little grub"
+    ]
+  }
+}

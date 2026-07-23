@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 1978,
+    "title": [
+      "[Vaalin Street, Temple District]"
+    ],
+    "description": [
+      "This quiet street ends at a gate set into the canyon wall.  The gate is carved of white marble, polished and gleaming with reflected moonlight.  Dwarves in clerical garb wander in and out, and the low, rhythmic sounds of chanting carry to you from inside.",
+      "This quiet street ends at a gate set into the canyon wall.  The gate is carved of white marble, polished and gleaming with reflected light.  Dwarves in clerical garb wander in and out, and the low, rhythmic sounds of chanting carry to you from inside."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "1962": "west",
+      "1979": "go gate"
+    },
+    "timeto": {
+      "1962": 0.2,
+      "1979": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      1122,
+      875,
+      1152,
+      905
+    ],
+    "uid": [
+      3001011
+    ]
+  }
+}

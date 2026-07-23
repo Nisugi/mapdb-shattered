@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24127,
+    "title": [
+      "[And Sew It Goes]"
+    ],
+    "description": [
+      "Two hand-painted porcelain urns flank each side of the boutique's entrance and are filled with bright, blooming peonies that complement the room's simple but elegant decor.  Floor-to-ceiling glass walls give an unhindered view of the adjacent exterior grounds, and a floral curtain with cutwork lace edging hangs over the backroom entry behind a tiered display counter."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24097": "out",
+      "24128": "go floral curtain"
+    },
+    "timeto": {
+      "24097": 0.2,
+      "24128": 0.2
+    },
+    "uid": [
+      7110419
+    ]
+  }
+}

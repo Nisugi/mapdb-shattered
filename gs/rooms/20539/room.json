@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20539,
+    "title": [
+      "[A Moment In Time, Studio]"
+    ],
+    "description": [
+      "Diffused moonlight spills through silk-veiled openings in the ceiling and casts a muted haze against pale crimson, raised panel walls.  Knotty pine shelves lined with paintbrushes, stacks of canvas, and other painting supplies, stretch from the entrance to the back of the studio where a raised platform showcases a couple easels."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20538": "out"
+    },
+    "timeto": {
+      "20538": 0.2
+    }
+  }
+}

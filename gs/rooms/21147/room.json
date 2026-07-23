@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21147,
+    "title": [
+      "[Reim Settlement, Courtyard]"
+    ],
+    "description": [
+      "Stone walls tower above the path leading up to a long stone stairway.  A carved ironwood planter box filled with freshly tilled soil sits by the stairway with a variety of oak-handled garden tools discarded beside it."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21145": "north",
+      "21148": "go stairway"
+    },
+    "timeto": {
+      "21145": 0.2,
+      "21148": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      406,
+      572,
+      420,
+      585
+    ]
+  }
+}

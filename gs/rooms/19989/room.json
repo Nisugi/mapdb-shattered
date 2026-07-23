@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19989,
+    "title": [
+      "[Monsoon Jungle, Hillside Path]"
+    ],
+    "description": [
+      "A thick forest of brown and green bamboo obscures everything but a narrow, graveled path.  Large leaves, half-trampled and rotting, litter the path.  Amid the swaying foliage, the air is scented lightly with salt and an undertone of something wet."
+    ],
+    "paths": [
+      "Obvious paths: up"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "19988": "go path",
+      "19990": "up",
+      "20000": "go passage"
+    },
+    "timeto": {
+      "19988": 0.2,
+      "19990": 0.2,
+      "20000": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      981,
+      260,
+      1000,
+      279
+    ]
+  }
+}

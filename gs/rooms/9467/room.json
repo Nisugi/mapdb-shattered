@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 9467,
+    "title": [
+      "[Mraent Cavern, Schist Tunnel]"
+    ],
+    "description": [
+      "The air grows ever fainter as the tunnel narrows almost to an impassible width.  A well-used rock hammer, its wooden handle splintered from a forceful blow, pins a coat of chain mail to the wall."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "wayto": {
+      "9466": "east",
+      "9468": "west"
+    },
+    "timeto": {
+      "9466": 0.2,
+      "9468": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "red trafel mushroom",
+      "soft white mushroom"
+    ]
+  }
+}

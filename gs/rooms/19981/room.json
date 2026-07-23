@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19981,
+    "title": [
+      "[Sea of Fire, The Hammer's Base]"
+    ],
+    "description": [
+      "The true and incredible scope of the hammer-shaped spire of rock is apparent when viewed from the ragged terrain at its base.  It stretches up into the sky, many times the height of a man, as colorful and beauteous as it is deadly.  Lying amidst the jagged stones is a pile of sun-bleached bones, though whether the remains are an offering or merely evidence of an unwary traveler is unclear."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "the shadow of the Sanctum",
+    "wayto": {
+      "19980": "go spire",
+      "19982": "south"
+    },
+    "timeto": {
+      "19980": 0.2,
+      "19982": 0.2
+    },
+    "image": "sanctum-1474169333.png",
+    "image_coords": [
+      562,
+      448,
+      575,
+      462
+    ]
+  }
+}

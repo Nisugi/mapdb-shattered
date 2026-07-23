@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 12385,
+    "title": [
+      "[Cavern, Entrance]"
+    ],
+    "description": [
+      "The crack opens into a large underground cavern with rock walls.  There is no visible source of light, but something glows faintly in the background.  The glow brightens just enough to illuminate an archway guarded by two statues, a halfling wizard and a giantman warrior."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the town of Kharam-Dzu",
+    "wayto": {
+      "12384": "go crack"
+    },
+    "timeto": {
+      "12384": 0.2
+    },
+    "image": "ti-teras-1264234799.png",
+    "image_coords": [
+      204,
+      43,
+      240,
+      79
+    ],
+    "tags": [
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "some calamia fruit",
+      "some sovyn clove",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      2105001
+    ]
+  }
+}

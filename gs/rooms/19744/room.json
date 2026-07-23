@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 19744,
+    "title": [
+      "[Zephyr Hall, Common Room]"
+    ],
+    "description": [
+      "Highly polished wood floors are covered with woven wool rugs, providing splashes of color in the large, chandelier-lit foyer.  A burled maple doorway resides in the eastern wall, and a sweeping grand staircase leads to the second floor.  In the opposite corner, a dimly lit hallway leads to the interior of the lodge.  Several burnished leather sofas and chairs, facing a low stone hearth, invite rest, while a a wide gold-chased table is placed between them.  Beside the entry doors a small golden depository sits against the darkly paneled wall.",
+      "Highly polished wood floors are covered with woven wool rugs, providing splashes of color in the large, chandelier-lit foyer.  A burled maple doorway resides in the eastern wall, and a sweeping grand staircase leads to the second floor.  In the opposite corner, a dimly lit hallway leads to the interior of the lodge.  Several burnished leather sofas and chairs, facing a low stone hearth, invite rest, while a wide gold-chased table is placed between them.  Beside the entry doors a small golden depository sits against the darkly paneled wall."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19743": "go doors",
+      "19745": "go hallway",
+      "19748": "go staircase",
+      "19752": "go doorway"
+    },
+    "timeto": {
+      "19743": 0.2,
+      "19745": 0.2,
+      "19748": 0.2,
+      "19752": 0.2
+    },
+    "image": "premium_halls-1489980086.png",
+    "image_coords": [
+      1692,
+      986,
+      1817,
+      1039
+    ],
+    "uid": [
+      4002113
+    ]
+  }
+}

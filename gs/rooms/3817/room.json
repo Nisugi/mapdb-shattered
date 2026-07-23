@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 3817,
+    "title": [
+      "[A Deep Mist]"
+    ],
+    "description": [
+      "A wall of dark sinuous mist enfolds itself around you, obscuring your vision.  The cold unwelcome blanket suppresses any hope of spotting a way out."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest"
+    ],
+    "wayto": {
+      "3816": ";e move 'northeast' while checkpaths('west')",
+      "3818": ";e move 'east' while checkpaths('northeast')"
+    },
+    "timeto": {
+      "3816": 0.6,
+      "3818": 0.6
+    },
+    "tags": [
+      "black hook mushroom",
+      "soft white mushroom",
+      "withered black mushroom"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21699,
+    "title": [
+      "[Molskroen Hall, North Hall]"
+    ],
+    "description": [
+      "Framed in ebonwood, a rectangular mirror is mounted on the southern wall, the starlight reflecting off of its smooths surface, while below it cushioned teak benches provide space for quiet repose.  Green shutters frame open, glass-free windows in the northern wall, each providing a view of the streets beyond and bringing cool air into the narrow hallway.  A small cloth-covered table filled with baubles and jewels also houses a driftwood log fitted with scented votives."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21590": "west",
+      "21700": "east"
+    },
+    "timeto": {
+      "21590": 0.2,
+      "21700": 0.2
+    },
+    "uid": [
+      7118502
+    ]
+  }
+}

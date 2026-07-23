@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 11467,
+    "title": [
+      "[Maelstrom Bay, Bottom]"
+    ],
+    "description": [
+      "A pair of tall elkhorn corals stand in the sand of the bay floor like sentinels.  Bluish turtle grass, thick as a lawn, surrounds the coral.  A few grey, egg-sized stones lay scattered in the turtle grass.  Dozens of yellow-striped fish, no bigger than a dwarf's thumb, meander through the thick grasses."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest, up"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11459": ";e move 'swim southeast'; waitrt?",
+      "11460": ";e move 'swim south'; waitrt?",
+      "11463": ";e move 'swim southwest'; waitrt?",
+      "11464": ";e move 'swim west'; waitrt?",
+      "11466": ";e move 'swim up'; waitrt?",
+      "11468": ";e move 'swim east'; waitrt?",
+      "11470": ";e move 'swim northeast'; waitrt?",
+      "11471": ";e move 'swim north'; waitrt?",
+      "11473": ";e move 'swim northwest'; waitrt?"
+    },
+    "timeto": {
+      "11459": 2.0,
+      "11460": 2.0,
+      "11463": 2.0,
+      "11464": 2.0,
+      "11466": 3.0,
+      "11468": 2.0,
+      "11470": 2.0,
+      "11471": 2.0,
+      "11473": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      949,
+      1234,
+      959,
+      1244
+    ],
+    "uid": [
+      304222
+    ]
+  }
+}

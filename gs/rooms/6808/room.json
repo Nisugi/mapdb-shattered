@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 6808,
+    "title": [
+      "[Wehntoph, Northern Slopes]"
+    ],
+    "description": [
+      "The trail runs along the rim of the hill, the ledge narrow and dangerous.  A dislodged rock rolls over the lip of the ledge, and the clattering of its fall can be heard for several moments."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the northern slopes of Wehntoph",
+    "wayto": {
+      "6800": "northwest",
+      "6809": "southeast"
+    },
+    "timeto": {
+      "6800": 0.2,
+      "6809": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      551,
+      1240,
+      561,
+      1250
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:ogre warrior",
+      "creature:puma",
+      "creature:thunder troll",
+      "creature:wind witch",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of blueberries",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "some motherwort",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4302022
+    ]
+  }
+}

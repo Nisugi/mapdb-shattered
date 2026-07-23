@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 11241,
+    "title": [
+      "[Infirmary, Supply Closet]"
+    ],
+    "description": [
+      "The walls of the closet are line with shelves containing the necessities of a well-run infirmary.  Time has worked its effect on the infirmary supplies.  The neat rolls of bandages are brown with rot.  Crisply folded sheets are nests for beetles and other insects.  A foul smell wafts from the jars and crocks of spoiled healing salves."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11240": "north"
+    },
+    "timeto": {
+      "11240": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      219,
+      547,
+      229,
+      557
+    ],
+    "tags": [
+      "creature:rotting krolvin pirate"
+    ],
+    "uid": [
+      377214
+    ]
+  }
+}

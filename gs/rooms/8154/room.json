@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 8154,
+    "title": [
+      "[Hummingbird Pond, South Bank]"
+    ],
+    "description": [
+      "The walk turns, following the pond's kidney-shaped circumference.  A gentle breeze kicks up low swells on the pond's surface, which sparkle in the sunlight.  Diverging from the avenue, a smaller track quickly disappears between two cottages."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "8153": "west",
+      "8155": "northeast",
+      "8156": "southeast"
+    },
+    "timeto": {
+      "8153": 0.2,
+      "8155": 0.2,
+      "8156": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      1002,
+      692,
+      1020,
+      710
+    ],
+    "tags": [
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701311
+    ]
+  }
+}

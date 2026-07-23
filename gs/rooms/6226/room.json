@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 6226,
+    "title": [
+      "[Labyrinth]"
+    ],
+    "description": [
+      "The stone passage continues in several directions with no remarkable changes.  The gentle trickling of running water can be heard coming from somewhere nearby, but the source is elusive in the darkness."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "The Hidden Plateau",
+    "wayto": {
+      "6225": ";e move 'east'",
+      "6227": "west"
+    },
+    "timeto": {
+      "6225": 0.2,
+      "6227": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      910,
+      225,
+      946,
+      261
+    ],
+    "tags": [
+      "creature:minotaur magi",
+      "creature:minotaur warrior",
+      "genkew mushroom",
+      "withered black mushroom"
+    ]
+  }
+}

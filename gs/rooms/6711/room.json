@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6711,
+    "title": [
+      "[Ridge End]"
+    ],
+    "description": [
+      "The ridge continues to the northwest and southwest.  The walls of the mountain rise up to the east, providing some shelter from the biting winds.  You notice a small tuft of fur wedged amongst the rocks.  It looks like some animal has been using this area as its lair."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6710": "southwest",
+      "6712": "northwest"
+    },
+    "timeto": {
+      "6710": 0.2,
+      "6712": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      279,
+      1212,
+      289,
+      1222
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "creature:mountain snowcat",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      2121013
+    ]
+  }
+}

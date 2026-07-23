@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19101,
+    "title": [
+      "[Axe Me a Qestion, Dark Corner]"
+    ],
+    "description": [
+      "Crammed and sparsely furnished, this dark corner is barely lit by a single lantern sitting atop an overturned ale keg.  Netting has been used as a slapdash ceiling that hangs low from years of weathered abuse."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "19100": "northeast"
+    },
+    "timeto": {
+      "19100": 0.2
+    }
+  }
+}

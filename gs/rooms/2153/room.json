@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 2153,
+    "title": [
+      "[Lava Flows, Stone Forest]"
+    ],
+    "description": [
+      "Tall formations of black rock form a small forest of stone here.  Some among them are scarred and battered well above the ground, as if they have been attacked."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2141": "northeast",
+      "2151": "southwest",
+      "2152": "southeast"
+    },
+    "timeto": {
+      "2141": 0.2,
+      "2151": 0.2,
+      "2152": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1263,
+      543,
+      1273,
+      553
+    ],
+    "tags": [
+      "blue poppy",
+      "pepperthorn root",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050025
+    ]
+  }
+}

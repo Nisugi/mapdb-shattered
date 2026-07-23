@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11280,
+    "title": [
+      "[Zoo, Mountain Goat Cage]"
+    ],
+    "description": [
+      "Four large mountain goats make their home amidst the very prolific vegetation that grows here.  A small stream of water runs through, fed by the runoff from the pond in a cage nearby."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11275": "out"
+    },
+    "timeto": {
+      "11275": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      669,
+      789,
+      679,
+      799
+    ],
+    "tags": [
+      "creature:crocodile",
+      "creature:monkey"
+    ],
+    "uid": [
+      377081
+    ]
+  }
+}

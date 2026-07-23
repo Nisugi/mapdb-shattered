@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22170,
+    "title": [
+      "[Rapids]"
+    ],
+    "description": [
+      "The rapids careen toward the logging colony below.  Offering a glimpse of a tropical beach, an opening is visible to the side of the rapids.  A thick branch looms overhead with a single vine that may reach the opening."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22171": ";e fput 'stand' unless standing?;move('jump'); $go2_restart=true",
+      "22167": ";e wait_until{Map.current.id != 22170}"
+    },
+    "timeto": {
+      "22171": 0.2,
+      "22167": 3
+    },
+    "tags": [
+      "aloeas stem",
+      "alpine violet",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "stalk of cattail",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "wild gooseberry"
+    ],
+    "uid": [
+      7138304
+    ]
+  }
+}

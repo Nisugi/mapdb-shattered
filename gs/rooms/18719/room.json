@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 18719,
+    "title": [
+      "[Dark Shrine, Chapel]"
+    ],
+    "description": [
+      "Here, the large round chamber that forms the main body of this dark and dreadful chapel opens onto a passageway that leads to the west.  The huge statue that dominates the center of the chamber faces to the south, its face turned away from you.  To the northeast a large stone chair occupies another part of the chamber, and to the east, beyond the terrible statue, an arch leads out of the chamber."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast, west"
+    ],
+    "location": "the Broken Lands",
+    "wayto": {
+      "18718": "southeast",
+      "18725": "northeast",
+      "23752": "west"
+    },
+    "timeto": {
+      "18718": 0.2,
+      "18725": 0.2,
+      "23752": 0.2
+    },
+    "image": "wl-broken-1264234799.png",
+    "image_coords": [
+      974,
+      249,
+      983,
+      259
+    ],
+    "tags": [
+      "lesser vruul"
+    ],
+    "uid": [
+      94041
+    ]
+  }
+}

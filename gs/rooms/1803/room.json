@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 1803,
+    "title": [
+      "[Wraithenmist, Misty Trail]"
+    ],
+    "description": [
+      "A shimmering patch of lichen grows upon a nearby tree, having covered the tree's bark so thoroughly that it's impossible to discern the tree's species.  The lichen, oddly luminescent, casts a sickly glow across the trail."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Wraithenmist",
+    "wayto": {
+      "1802": "northwest",
+      "1804": "southeast"
+    },
+    "timeto": {
+      "1802": 0.2,
+      "1804": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      490,
+      158,
+      500,
+      168
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red cranberry",
+      "bright red teaberry",
+      "broken twig",
+      "ephlox moss",
+      "fiddlehead fern",
+      "luckbloom blossom",
+      "murdroot",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some angelica root",
+      "some bolmara lichen",
+      "some brostheras grass",
+      "some tree bark",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolifrew lichen",
+      "yew twig"
+    ],
+    "uid": [
+      13027042
+    ]
+  }
+}

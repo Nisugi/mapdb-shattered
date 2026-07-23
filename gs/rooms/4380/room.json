@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 4380,
+    "title": [
+      "[Ruby Level, North Hall]",
+      "[Ruby Level, Central Access]"
+    ],
+    "description": [
+      "This portion of the mine widens quite a bit and is at least twice the span of the passages leading to it.  A pair of gleaming mithril swords hang on the wall, one pointing to the west, the other east.",
+      "Passageways loom in all directions, all heavily fortified with wooden beams and quite secure.  Occasionally a dwarf will wander into view, far more interested in his beard than the strangers in the halls.  A ladder leads back up to ground level."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west",
+      "Obvious exits: north, east, south, west"
+    ],
+    "wayto": {
+      "4373": "west",
+      "4381": "east",
+      "4398": "south",
+      "4403": "west",
+      "4417": "east",
+      "4427": "clim ladd"
+    },
+    "timeto": {
+      "4373": 0.2,
+      "4381": 0.2,
+      "4398": 0.2,
+      "4403": 0.2,
+      "4417": 0.2,
+      "4427": 0.2
+    }
+  }
+}

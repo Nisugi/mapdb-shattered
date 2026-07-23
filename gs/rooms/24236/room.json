@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24236,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Mottled discolorations pattern the rough rock with an abstract mural of rust and violet stains overlaid with streaks of chalky white.  Patches of tacky residue, aglimmer with crystal dust, cling to the rutted floor.  Fragile tendrils tinted a lurid orange cling to the ceiling and waver in the warm air currents pulsing through the passage."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24235": "southeast",
+      "24238": "north"
+    },
+    "timeto": {
+      "24235": 0.2,
+      "24238": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1136,
+      215,
+      1172,
+      246
+    ],
+    "uid": [
+      13041132
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24627,
+    "title": [
+      "[Wyvern Keep, Public Locker]"
+    ],
+    "description": [
+      "A lone candle in a brass candleholder, set on the walnut-paneled wall, softly illuminates this small room.  The thick, red woolen carpet underfoot effectively muffles the sound to provide a quiet place for contemplating the contents of one's locker."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "24626": "go curtain"
+    },
+    "timeto": {
+      "24626": 0.2
+    },
+    "uid": [
+      14104104
+    ]
+  }
+}

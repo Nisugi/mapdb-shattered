@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12259,
+    "title": [
+      "[East Woods, Hollow Tree]"
+    ],
+    "description": [
+      "It is dark and cozy inside the trunk of the tree, the curving wooden walls provide a feeling of warm security against the dangers of the night.  A thick growth of moss has crept within the trunk, forming a soft, spongy carpet the entire length of the hollow space.  An opening at the end of the trunk leads out to the woods."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "11906": ";e move 'crawl opening'; fput 'stand'; waitrt?"
+    },
+    "timeto": {
+      "11906": 0.4
+    }
+  }
+}

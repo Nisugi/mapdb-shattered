@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20806,
+    "title": [
+      "[Heartwarming, Entry Hall]"
+    ],
+    "description": [
+      "The high ceilings of this small room give the false impression of spaciousness.  Various shields, each sporting a completely different coat of arms, are displayed proudly over every wall.  Mismatched flags hanging from short, jutting poles are interspersed randomly among the shields.  Standing torches brightly light the room, and the air is heavy with the rich scent of chocolate."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20803": "go archway"
+    },
+    "timeto": {
+      "20803": 0.2
+    }
+  }
+}

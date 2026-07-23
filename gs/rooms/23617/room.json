@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23617,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "An enormous grey-stained web expands between two worn-down homes, the sticky tendrils clinging to the shattered window frames extending further into the residence.  Web-spun forms can be viewed through the doorways, the engulfed bodies seeping a dark rust-colored liquid into the floorboards below."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23616": "west",
+      "23618": "east"
+    },
+    "timeto": {
+      "23616": 0.2,
+      "23618": 0.2
+    },
+    "uid": [
+      8086046
+    ]
+  }
+}

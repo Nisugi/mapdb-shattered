@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24501,
+    "title": [
+      "[Thunder Plateau]"
+    ],
+    "description": [
+      "Thick cloud cover becomes a navigational hazard at this north end of a rock-hampered path, further obscured by a large plateau that casts its shadow over the barely visible trail.  Sounds of loose stones plumeting down the steep slope mingle with winds and pelting rain in a tympanic symphony.  A thick steel wire overhead stretches into the distance and disappears into the clouds to the south."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24457": "climb slope"
+    },
+    "timeto": {
+      "24457": 0.2
+    },
+    "uid": [
+      13150305
+    ]
+  }
+}

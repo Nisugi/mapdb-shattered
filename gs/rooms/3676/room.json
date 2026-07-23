@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 3676,
+    "title": [
+      "[Cobblestone Path]"
+    ],
+    "description": [
+      "Shops of all types offer up their wares to all who pass along the path.  Everything from potions to figs can be purchased both here and to the west.  The shops here are extremely crowded, with hardly enough room between them to fit a mouse.  Exquisitely crafted ornate signs distinguish the otherwise identical shops from one another."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "wayto": {
+      "3675": "west"
+    },
+    "timeto": {
+      "3675": 0.2
+    },
+    "image": "isle_of_the_four_winds-1264234799.png",
+    "image_coords": [
+      935,
+      894,
+      973,
+      932
+    ]
+  }
+}

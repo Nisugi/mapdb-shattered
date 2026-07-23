@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 4009,
+    "title": [
+      "[Aegenis General Store]"
+    ],
+    "description": [
+      "Torches cast flickering light across the stone walls of this cavernous shop.  The high walls terminate in a vaulted roof high above, fashioned of thick wooden timber.  Various pieces of metalwork hang suspended from the beams above.  A long wooden counter stands before a curtained doorway through which employees occasionally wander."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "186": "out",
+      "4010": "north"
+    },
+    "timeto": {
+      "186": 0.2,
+      "4010": 0.2
+    },
+    "tags": [
+      "general store"
+    ],
+    "uid": [
+      13104001
+    ]
+  }
+}

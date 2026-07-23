@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21676,
+    "title": [
+      "[Black Weald, Spur Road]"
+    ],
+    "description": [
+      "Heavily trampled dirt makes for a dry and dusty road running between Widowmaker's Road and the depths of the forest beyond.  The shed antlers of several large stags are bleached white with age, and a massive skull of ursian origin rests half-buried beneath a fallen oak.  Vicious snarls echo occasionally from the darkness of the surrounding wood."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Black Weald",
+    "wayto": {
+      "21670": "southwest",
+      "21677": "northeast"
+    },
+    "timeto": {
+      "21670": 0.2,
+      "21677": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      595,
+      153,
+      607,
+      166
+    ],
+    "uid": [
+      7130008
+    ]
+  }
+}

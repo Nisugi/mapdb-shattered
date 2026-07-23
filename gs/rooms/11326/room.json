@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11326,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The pathway is completely bare here, offering nothing but a place to walk."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11323": "northeast",
+      "11325": "northwest",
+      "11327": "southwest"
+    },
+    "timeto": {
+      "11323": 0.2,
+      "11325": 0.2,
+      "11327": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      1143,
+      994,
+      1153,
+      1004
+    ],
+    "tags": [
+      "creature:greater ghoul",
+      "creature:zombie rolton"
+    ],
+    "uid": [
+      2102008
+    ]
+  }
+}

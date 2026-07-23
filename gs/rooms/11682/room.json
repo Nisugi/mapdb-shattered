@@ -1,0 +1,77 @@
+{
+  "room": {
+    "id": 11682,
+    "title": [
+      "[Ghastly Swamp, Foggy Path]"
+    ],
+    "description": [
+      "Tendrils of cold, damp fog swirl about the area, reducing visibility to nothing with encompassing walls of white mist, leaving no sign of the pathway underfoot.  Even the surrounding sounds and noises of the swampy area are muted by the fog, creating a stillness that permeates the area."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "the Marsh Keep",
+    "wayto": {
+      "11681": "southeast",
+      "11683": ";e fput 'search'\nmove 'go path'"
+    },
+    "timeto": {
+      "11681": 0.2,
+      "11683": 0.2
+    },
+    "image": "rr-marsh_keep-1266356986.png",
+    "image_coords": [
+      97,
+      1161,
+      107,
+      1171
+    ],
+    "tags": [
+      "alligator lily",
+      "aloeas stem",
+      "black peppercorn",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:gaunt spectral servant",
+      "creature:necrotic snake",
+      "creature:rotting chimera",
+      "cumin seeds",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "nutmeg",
+      "orange heliconia",
+      "pink heliconia",
+      "pink passionflower",
+      "pink peppercorn",
+      "purple passionflower",
+      "red heliconia",
+      "red passionflower",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "some bur-clover root",
+      "spider lily",
+      "stalk of cattail",
+      "star anise",
+      "sunburst blossom",
+      "talneo root",
+      "trollfear mushroom",
+      "vanilla bean",
+      "water chestnut",
+      "wavepetal blossom",
+      "white spider lily",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow heliconia"
+    ],
+    "uid": [
+      376005
+    ]
+  }
+}

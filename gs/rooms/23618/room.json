@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23618,
+    "title": [
+      "[Endeltime Estates, Hakney Downs]"
+    ],
+    "description": [
+      "A small yarn-haired doll lays buried in the muck along the road, its button eyes barely hanging from fragile thread.  A trail of discarded toys and various household sundries leads up to an abandoned three-story house, the facade covered in a macabre veil of blackened smoke marks."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "wayto": {
+      "23617": "west",
+      "23619": "east"
+    },
+    "timeto": {
+      "23617": 0.2,
+      "23619": 0.2
+    },
+    "uid": [
+      8086047
+    ]
+  }
+}

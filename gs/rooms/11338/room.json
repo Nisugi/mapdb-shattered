@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11338,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The smooth ebony wall of the wizard's Citadel rises above you, with no obvious openings.  The grasses growing around the base of the citadel are verdant and a pleasant warmth emanates from the wall."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11327": "northeast",
+      "11339": "south"
+    },
+    "timeto": {
+      "11327": 0.2,
+      "11339": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      601,
+      1141,
+      611,
+      1151
+    ],
+    "tags": [
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      2102002
+    ]
+  }
+}

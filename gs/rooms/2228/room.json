@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2228,
+    "title": [
+      "[Depths of V'Tull, Lower Eye]"
+    ],
+    "description": [
+      "Scattered debris and mud-mixed ash cover the surface.  Dirty water and steam rise upward from it, staining the walls and ceiling.  The heavy, moisture-laden air provides little relief from the intense heat."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2212": "north",
+      "2227": "west"
+    },
+    "timeto": {
+      "2212": 0.2,
+      "2227": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      446,
+      680,
+      456,
+      690
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "daggerstalk mushroom",
+      "some cave moss"
+    ],
+    "uid": [
+      3061038
+    ]
+  }
+}

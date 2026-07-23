@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 21431,
+    "title": [
+      "[Den of Rot, Portal Ring]"
+    ],
+    "description": [
+      "The plateau occupied by the small plaza comes to a jagged end toward the north and looks out into pitch darkness.  Though oppressive, the sodden blackness is not complete.  Here and there, patches of moss glowing unsettling green or striking blue reveal swathes of boggy cavern floor or other vast rock formations in the extreme distance."
+    ],
+    "paths": [
+      "Obvious exits: east, south, west"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21421": "south",
+      "21422": "west",
+      "21430": "east"
+    },
+    "timeto": {
+      "21421": 0.2,
+      "21422": 0.2,
+      "21430": 0.2
+    },
+    "image": "imt-Den of Rot Map-51200901.png",
+    "image_coords": [
+      293,
+      151,
+      337,
+      195
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-10",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4132203
+    ]
+  }
+}

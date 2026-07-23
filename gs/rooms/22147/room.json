@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 22147,
+    "title": [
+      "[Angargreft, Sanguine Grove]"
+    ],
+    "description": [
+      "Uneven light from the aurora ripples across the sky, causing the fane's chill shadow to dance and waver ominously along the cold-hardened ground.  Far above the terrace, the highest tier of the structure is a blocky silhouette with a squared roof supported by high pillars."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22030": "south",
+      "22148": "northeast"
+    },
+    "timeto": {
+      "22030": 0.2,
+      "22148": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      659,
+      509,
+      674,
+      524
+    ],
+    "tags": [
+      "arctic moss",
+      "broken twig",
+      "ironfern root",
+      "sunburst blossom"
+    ],
+    "uid": [
+      7503411
+    ]
+  }
+}

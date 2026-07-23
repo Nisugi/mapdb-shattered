@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 13089,
+    "title": [
+      "[Forest, Snow Sprite Path]"
+    ],
+    "description": [
+      "Frost covers the windows of snow-covered cottages beneath the trees, glistening in crystal patterns with the light that filters through the branches.  Winter wildflowers and iceblossoms poke through the canopy of snow, speckling the sloping ground with bright spots of color."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "13087": "southeast",
+      "13090": "northeast"
+    },
+    "timeto": {
+      "13087": 0.2,
+      "13090": 0.2
+    },
+    "image": "imt-homes-1264234799.png",
+    "image_coords": [
+      55,
+      1190,
+      75,
+      1210
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "crowberry",
+      "frostflower",
+      "frostweed",
+      "handful of pinenuts",
+      "iceblossoms",
+      "ironfern root",
+      "lingonberry",
+      "meta:forage-sensed:night:2022-09",
+      "moonflowers",
+      "orange rowanberry",
+      "pale thornberry",
+      "pennyroyal stem",
+      "pine cone",
+      "pine needles",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "slender twig",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "some tree bark",
+      "some valerian root",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "winter rose",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      704163
+    ]
+  }
+}

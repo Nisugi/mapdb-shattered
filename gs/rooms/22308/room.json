@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22308,
+    "title": [
+      "[Gifts of Atan Irith]"
+    ],
+    "description": [
+      "The noise of the outside world seems to fall away within the confines of this simple, serene tent.  Amid walls of unadorned raw silk, runestaffs hang on display from a simple teak rack and a series of bamboo hooks hanging from the tent's ceiling.  Beside the runestaffs, a finely inked parchment calls your attention."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": false,
+    "wayto": {
+      "22306": "out",
+      "22309": "go flap"
+    },
+    "timeto": {
+      "22306": 0.2,
+      "22309": 0.2
+    },
+    "uid": [
+      8209104
+    ]
+  }
+}

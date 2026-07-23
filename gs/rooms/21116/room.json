@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21116,
+    "title": [
+      "[Reim Settlement, Guard Camp]"
+    ],
+    "description": [
+      "Thick wooden planks lay across the mud-filled trench separating the encampment from the main road, the pieces caked with red-tinged boot prints.  Splintered torches stab out from the ground, a few displaying a number of skeletons hanging skewered upon their jagged ends.  Off to the side of the trench are the remains of a winged beast, punctured by a number of steel-headed pikes."
+    ],
+    "paths": [
+      "Obvious paths: south, out"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21115": "out",
+      "21117": "south"
+    },
+    "timeto": {
+      "21115": 0.2,
+      "21117": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      274,
+      902,
+      287,
+      914
+    ]
+  }
+}

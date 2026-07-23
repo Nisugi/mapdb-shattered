@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 23871,
+    "title": [
+      "[The Ram and Raven, Taproom]"
+    ],
+    "description": [
+      "Windows of stained glass gleam in the moonlight, casting shards of colored radiance on the dusty tables flanking the common room.  The light vaguely illuminates a capacious central bar, behind which kegs of ale have been left to go stale and sour.  An ebony carving hangs above the bar, depicting a raven purchase on the shoulders of a ram."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23870": "out",
+      "23876": "east"
+    },
+    "timeto": {
+      "23870": 0.2,
+      "23876": 0.2
+    },
+    "uid": [
+      4577054
+    ]
+  }
+}

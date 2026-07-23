@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 3727,
+    "title": [
+      "[Ta'Vaalor, Amaranth Gate]"
+    ],
+    "description": [
+      "The towering city gate looms above, its massive edifice built from thick blocks of pale ivory limestone.  Intricate carvings adorn the blocks, each depicting various scenes of battle and occasionally a representation of Koar or Eonak.  City guardsmen flank the gate's opening, inspecting each entrant into the city's vast interior.",
+      "The towering city gate looms above.  Oily burning torches cast flickering light across the carvings, making them appear to writhe against the pale stone.  City guardsmen flank the gate's opening, inspecting each entrant into the city's vast interior.",
+      "The towering city gate looms above, its massive edifice built from thick blocks of pale ivory limestone.  Intricate carvings adorn the blocks, each depicting various scenes of battle and occasionally a representation of Koar or Eonak.  Oily burning torches cast flickering light across the carvings, making them appear to writhe against the pale stone.  City guardsmen flank the gate's opening, inspecting each entrant into the city's vast interior."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the city of Ta'Vaalor",
+    "wayto": {
+      "3483": ";e move 'go gate'",
+      "6104": "northwest"
+    },
+    "timeto": {
+      "3483": 10.0,
+      "6104": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1002,
+      889,
+      1012,
+      899
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables",
+      "some haphip root",
+      "advguard"
+    ],
+    "uid": [
+      14100003
+    ]
+  }
+}

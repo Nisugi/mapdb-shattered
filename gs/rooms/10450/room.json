@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 10450,
+    "title": [
+      "[Guardian Keep, Grassy Sward]"
+    ],
+    "description": [
+      "Sunshine from above warms the grassy sward of this area as the ground slopes up to a hillock to the east.  An old oak planked wagon can be seen here, modified into a makeshift shop for one of the local merchants.  Piles of boxes and other goods have been stacked up along one side of the wagon, allowing for easy access to the merchant's goods.",
+      "Gentle moonlight illuminates the area, making the moderate slope of the hillock to the east quite noticeable.  An old oak planked wagon can be seen here, modified into a makeshift shop for one of the local merchants.  Piles of boxes and other goods have been stacked up along one side of the wagon, allowing for easy access to the merchant's goods."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "10441": "west",
+      "10443": "north",
+      "10449": "east",
+      "10453": "south",
+      "13586": "go shop",
+      "13587": "go watered pavilion",
+      "13588": "go silk tent"
+    },
+    "timeto": {
+      "10441": 0.2,
+      "10443": 0.2,
+      "10449": 0.2,
+      "10453": 0.2,
+      "13586": 0.2,
+      "13587": 0.2,
+      "13588": 0.2
+    },
+    "tags": [
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "small flower",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some mistweed",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom",
+      "wintergreen leaf"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 10148,
+    "title": [
+      "[Fethayl Bog]"
+    ],
+    "description": [
+      "Marsh reeds rise out of the thick, odorous mud, the gnarled stalks forming a small thicket.  Fallen ironwood trees lie scattered about the obscured path, the aged logs covered with ferns and white lichen.  A wooden plank has been placed over a murky pond filled with miniature lily pads, the rickety board making a path through the tall brush to the north.  Swamp roses and magnolia shrubs trim the edge of the pond, creating a diorama of color that contrasts sharply with the surrounding mire."
+    ],
+    "paths": [
+      "Obvious paths: north, east, northwest"
+    ],
+    "location": "Fethayl Bog",
+    "wayto": {
+      "10146": "northwest",
+      "10149": "north",
+      "10150": "east"
+    },
+    "timeto": {
+      "10146": 0.2,
+      "10149": 0.2,
+      "10150": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1284,
+      570,
+      1294,
+      580
+    ],
+    "tags": [
+      "bolmara lichen",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      13038029
+    ]
+  }
+}

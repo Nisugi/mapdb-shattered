@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20420,
+    "title": [
+      "[The Hattery]"
+    ],
+    "description": [
+      "A thick oak beam runs high overhead supporting the roof of the pavilion, with burnished bronze lamps hanging from it on invar chains.  Rich burgundy ramie silks form the interior walls, appearing lustrous and sleek in the flickering lamp light.  A polished cherrywood table stands atop the plush velvet rug in the center of the room."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20416": "out",
+      "20440": "east"
+    },
+    "timeto": {
+      "20416": 0.2,
+      "20440": 0.2
+    }
+  }
+}

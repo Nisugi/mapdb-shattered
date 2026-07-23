@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24174,
+    "title": [
+      "[Liabo, Basin of Tranquility]"
+    ],
+    "description": [
+      "Resembling the cold, austerity of a mountain range trapped in ice, the landscape is awash with hard lines, severe angles, and bright white light where the glow of an arcane dome reflects off of the lunar rock.  Dazzling starlight burns brightly just beyond the protective energies, the winter constellation of the Spire slowly slipping beyond the horizon.  The steady heartbeat-like pulsing of an illuminated teleportation disk fills the air with a low thrumming sound."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the surface of Liabo",
+    "wayto": {
+      "24055": "go teleportation disk",
+      "24175": "northeast",
+      "24178": "northwest"
+    },
+    "timeto": {
+      "24055": 0.2,
+      "24175": 0.2,
+      "24178": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      1612,
+      1279,
+      1627,
+      1292
+    ],
+    "uid": [
+      7115001
+    ]
+  }
+}

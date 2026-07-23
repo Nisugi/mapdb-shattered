@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 5642,
+    "title": [
+      "[Vornavian Coast, Foggy Valley]"
+    ],
+    "description": [
+      "The ground of the path turns to shattered stone here, poking sharply up from the ground.  Footing is difficult on the shifting, sliding rocks.  Clattering stones can be heard to the west."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5641": "west",
+      "5643": "northeast"
+    },
+    "timeto": {
+      "5641": 0.2,
+      "5643": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      956,
+      714,
+      966,
+      724
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4214315
+    ]
+  }
+}

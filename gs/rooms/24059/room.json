@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 24059,
+    "title": [
+      "[Garden of the Planes]"
+    ],
+    "description": [
+      "Bordered in travertine, cobalt, and pink soapstone, several tiered garden beds rise from the pathway's bright red cobblestones towards the garden's high walls.  Red sunflowers nod their dark heads from the upper tiers, while a bed of autumn-hued verbena holds the middle ground.  Coral-hued coneflowers give way to the ruffled spikes of canna buds upon the lowest basin."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east"
+    ],
+    "location": "the Needle of Pentas",
+    "wayto": {
+      "24058": "east",
+      "24060": "north",
+      "24061": "northeast"
+    },
+    "timeto": {
+      "24058": 0.2,
+      "24060": 0.2,
+      "24061": 0.2
+    },
+    "image": "fest-Rings of Lumnis 2022-1649952041.png",
+    "image_coords": [
+      677,
+      982,
+      703,
+      1007
+    ],
+    "uid": [
+      7110204
+    ]
+  }
+}

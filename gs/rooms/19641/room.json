@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19641,
+    "title": [
+      "[Silverwood Manor, Pool]"
+    ],
+    "description": [
+      "Mist hangs over the crystal clear water of this tile-lined pool.  Green ferns cluster at the edges of the pool, some trailing their longest fronds gently on the surface of the water.  Azure and deep green tiles form an underwater mosaic spiral, with the moonlight occasionally glinting off a random tile in a flash of color."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14017": "out"
+    },
+    "timeto": {
+      "14017": 0.2
+    }
+  }
+}

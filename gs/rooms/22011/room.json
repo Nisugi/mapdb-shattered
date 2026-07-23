@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 22011,
+    "title": [
+      "[Hinterwilds, Hoarbriar]"
+    ],
+    "description": [
+      "A few dreary tatters of homespun fabric waft from the talons of the brambles.  Several of the gnarled vines are snapped in places, as if crushed by a great weight.  Droplets of blood cling to the coiling flora, frozen into sanguine jewels that have their own odd, if frightful, beauty."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22010": "northeast",
+      "22012": "southeast",
+      "22013": "east"
+    },
+    "timeto": {
+      "22010": 0.2,
+      "22012": 0.2,
+      "22013": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      821,
+      961,
+      835,
+      976
+    ],
+    "tags": [
+      "angelica root",
+      "broken twig",
+      "daggit root",
+      "feverfern stalk",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "red winterberry",
+      "sassafras leaf",
+      "sticks",
+      "sweetfern stalk",
+      "valerian root",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503148
+    ]
+  }
+}

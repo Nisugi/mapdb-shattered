@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 4286,
+    "title": [
+      "[Hummingbird Pond, Pond Stroll]"
+    ],
+    "description": [
+      "The cobblestone road courts the edge of Hummingbird Pond, then veers deceitfully away to follow the slope of a hummock.  Quaint cottages camp alongside the avenue, sending delectable aromas wafting from open windows."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4285": "northwest",
+      "4287": "northeast"
+    },
+    "timeto": {
+      "4285": 0.2,
+      "4287": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      966,
+      549,
+      984,
+      567
+    ],
+    "tags": [
+      "some murkweed",
+      "some tree bark",
+      "some wiregrass",
+      "stick"
+    ],
+    "uid": [
+      701306
+    ]
+  }
+}

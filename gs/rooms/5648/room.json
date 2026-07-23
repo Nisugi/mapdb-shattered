@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 5648,
+    "title": [
+      "[Warrens]"
+    ],
+    "description": [
+      "From the god-awful stench is this room, it's clear that this is a refuse dump.  Trash fills the entire room and it's impossible to avoid the disgusting garbage littering the floor.  Only a kobold could remain here for any period of time without running for air."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5645": "south"
+    },
+    "timeto": {
+      "5645": 0.2
+    },
+    "image": "vo-foggy_valley-1264234799.png",
+    "image_coords": [
+      762,
+      582,
+      772,
+      592
+    ],
+    "tags": [
+      "bur-clover root",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4006018
+    ]
+  }
+}

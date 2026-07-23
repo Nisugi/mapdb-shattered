@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 10457,
+    "title": [
+      "[Guardian Keep, Grassy Sward]"
+    ],
+    "description": [
+      "A gentle rise gives the impression of being able to overlook the entire area.  In the daylight, the walls of the outer keep can be visibly seen to both the west and south, along with the imposing view of the greater walls of the inner keep to the north.  A winding path of sorts snakes its way between the enterprising merchants who have set up tents on the incline of this small hillock.",
+      "A gentle rise gives the impression of being able to overlook the entire area.  Peering through the moonlight, the walls of the outer keep can be visibly seen to both the west and south, along with the imposing view of the greater walls of the inner keep to the north.  A winding path of sorts snakes its way between the enterprising merchants who have set up tents on the incline of this small hillock."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "wayto": {
+      "10454": "east",
+      "10458": "north",
+      "10459": "south",
+      "10460": "west",
+      "13559": "go simple shop",
+      "13560": "go brocade tent",
+      "18047": "go silk tent"
+    },
+    "timeto": {
+      "10454": 0.2,
+      "10458": 0.2,
+      "10459": 0.2,
+      "10460": 0.2,
+      "13559": 0.2,
+      "13560": 0.2,
+      "18047": 0.2
+    },
+    "tags": [
+      "blue trafel mushroom",
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "nightbloom blossom",
+      "small daisy",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some cactacae spine",
+      "some sovyn clove",
+      "some wheat grass",
+      "sprig of larkspur",
+      "sunburst blossom",
+      "wild strawberry"
+    ]
+  }
+}

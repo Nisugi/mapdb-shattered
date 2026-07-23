@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22347,
+    "title": [
+      "[Cysaelotar, Juniper Umbrellas]"
+    ],
+    "description": [
+      "Fist-sized round stones and large boulders dot the tundra, their wind-swept faces darkened by rust-hued kidney lichen and mist green reindeer moss.  Twisted and gnarled, the ropey trunk of a large juniper rises out of the mottled ground to spread its verdant limbs across the area, the bough clusters resembling clouds that cast similar shadows.  A smooth stone bench rests beneath the ancient tree, the granite it is carved from nearly a perfect match in shade to the berries above it."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": false,
+    "wayto": {
+      "22340": "northwest",
+      "22348": "go geteld",
+      "22349": "go tent",
+      "22351": "northeast"
+    },
+    "timeto": {
+      "22340": 0.2,
+      "22348": 0.2,
+      "22349": 0.2,
+      "22351": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      1241,
+      744,
+      1284,
+      790
+    ],
+    "uid": [
+      8208750
+    ]
+  }
+}

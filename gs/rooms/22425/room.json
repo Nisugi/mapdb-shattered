@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22425,
+    "title": [
+      "[Rumor Woods]"
+    ],
+    "description": [
+      "Uneven stones, greyed with age and smooth from exposure to the mountain winds, are haphazardly stacked to form a low wall along the eastern edge of the aspen glade.  Finger-thin branches from surrounding trees interlock above to create a decorative canopy of crimson, saffron, and golden leaves, which are sparse enough to permit the silvery light to slip through.  Resting to the west of the pathway is a pristine white geteld that has a triangular entry framed in interlocking emerald green embroidery."
+    ],
+    "paths": [
+      "Obvious paths: north, south, southwest, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22416": "south",
+      "22426": "go geteld",
+      "22428": "southwest",
+      "22430": "north"
+    },
+    "timeto": {
+      "22416": 0.2,
+      "22426": 0.2,
+      "22428": 0.2,
+      "22430": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      441,
+      381,
+      482,
+      424
+    ],
+    "uid": [
+      8208706
+    ]
+  }
+}

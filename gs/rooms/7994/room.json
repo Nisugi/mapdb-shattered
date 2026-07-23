@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 7994,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The steep path is covered with small boulders that have fallen from ledges above.  The ground is strewn with rubble that you have no choice but to tread upon.  It shifts beneath your feet as if walking on a concrete marsh."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "7993": "south",
+      "7995": "northeast"
+    },
+    "timeto": {
+      "7993": 0.2,
+      "7995": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      344,
+      656,
+      354,
+      666
+    ],
+    "tags": [
+      "banana leaf",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:goblin",
+      "creature:kobold",
+      "creature:lesser orc",
+      "deep purple shockroot",
+      "elderberries",
+      "fiddlehead fern",
+      "golden buttercup",
+      "handful of currants",
+      "heath aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "rhubarb",
+      "shallot",
+      "small wild rose",
+      "sprig of alyssum",
+      "sprig of larkspur",
+      "stalk of celery",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild strawberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow primrose"
+    ],
+    "uid": [
+      20016
+    ]
+  }
+}

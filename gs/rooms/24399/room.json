@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24399,
+    "title": [
+      "[Rocky Trail, Orchard]"
+    ],
+    "description": [
+      "Away from the tall conifers of the surrounding forest, the temperature is comfortable and the air carries the heady scent of ripe fruit.  In the middle of a group of thriving saplings is a massive tree, its branches heavy with gleaming red clusters of apples."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24398": "south",
+      "24400": "north"
+    },
+    "timeto": {
+      "24398": 0.2,
+      "24400": 0.2
+    },
+    "uid": [
+      13018047
+    ]
+  }
+}

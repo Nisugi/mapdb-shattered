@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12664,
+    "title": [
+      "[Teras Isle, Underwater]"
+    ],
+    "description": [
+      "Strong currents move as if with common poise and purpose, pulling and pushing violently downward.  No light reaches these depths, but the sound of crashing waves is barely audible."
+    ],
+    "wayto": {
+      "12662": ";e Room[12677].wayto['12662'].call",
+      "12677": ";e Room[12662].wayto['12677'].call",
+      "22465": ";e Room[12662].wayto['22465'].call"
+    },
+    "timeto": {
+      "12662": 0.2,
+      "12677": 0.2,
+      "22465": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      1046,
+      792,
+      1066,
+      812
+    ],
+    "uid": [
+      3031005
+    ]
+  }
+}

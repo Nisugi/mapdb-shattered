@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 11965,
+    "title": [
+      "[Old Ta'Faendryl, West Woods]"
+    ],
+    "description": [
+      "Beneath the branches of an oak tree, a little pool of water has collected in a basin formed by a tangle of rock and roots.  A dusting of yellow pollen and fragments of dried, crumpled leaves float on the oily surface of the pool and thick growths of mushrooms sprout around its edge."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11963": "east",
+      "11966": "southwest"
+    },
+    "timeto": {
+      "11963": 0.2,
+      "11966": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      65,
+      492,
+      75,
+      502
+    ],
+    "tags": [
+      "lady slipper blossom",
+      "some acantha leaf",
+      "some angelica root",
+      "some basal moss",
+      "some bolmara lichen",
+      "some calamia fruit",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "tkaro root",
+      "wild chokecherry",
+      "wood violet"
+    ],
+    "uid": [
+      17002325
+    ]
+  }
+}

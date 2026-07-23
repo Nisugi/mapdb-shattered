@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 4602,
+    "title": [
+      "[Griffin's Keen, Inner Trail]"
+    ],
+    "description": [
+      "Water gushes out of a large vertical crack in the rock face, cutting a gash in the trail and falling over the side into the valley below.  Thick, black ice has accumulated high up along the edges of the crack showing just how deep the water can get."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "Griffin's Keen",
+    "wayto": {
+      "4601": "down",
+      "4603": "up",
+      "17008": "climb crack"
+    },
+    "timeto": {
+      "4601": 0.2,
+      "4603": 0.2,
+      "17008": 0.2
+    },
+    "image": "en-skull-1264234799.png",
+    "image_coords": [
+      691,
+      291,
+      701,
+      301
+    ],
+    "tags": [
+      "angelica root",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-08",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      13302146
+    ]
+  }
+}

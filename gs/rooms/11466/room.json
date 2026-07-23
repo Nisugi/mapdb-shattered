@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 11466,
+    "title": [
+      "[Maelstrom Bay, Underwater]"
+    ],
+    "description": [
+      "Light green water above, deep green water below, green water all around.  The shimmering surface of the bay rolls sinuously overhead.  A gentle current presses in from the west."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, southeast, south, southwest, west, northwest, up, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11455": ";e move 'swim up'; waitrt?",
+      "11458": ";e move 'swim southeast'; waitrt?",
+      "11461": ";e move 'swim south'; waitrt?",
+      "11462": ";e move 'swim southwest'; waitrt?",
+      "11465": ";e move 'swim west'; waitrt?",
+      "11467": ";e move 'swim down'; waitrt?",
+      "11469": ";e move 'swim northeast'; waitrt?",
+      "11472": ";e move 'swim north'; waitrt?",
+      "16060": ";e move 'swim east'; waitrt?",
+      "16121": ";e move 'swim northwest'; waitrt?"
+    },
+    "timeto": {
+      "11455": 3.0,
+      "11458": 2.0,
+      "11461": 2.0,
+      "11462": 2.0,
+      "11465": 2.0,
+      "11467": 3.0,
+      "11469": 2.0,
+      "11472": 2.0,
+      "16060": 2.0,
+      "16121": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      788,
+      1234,
+      798,
+      1244
+    ],
+    "uid": [
+      304122
+    ]
+  }
+}

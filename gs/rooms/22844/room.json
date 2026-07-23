@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22844,
+    "title": [
+      "[Innocent's End, The Destroyed]"
+    ],
+    "description": [
+      "The broken hulls of wooden toy boats litter the sandy walkway, their skeletal remains occupied by a scant number of elven-crafted tents huddling by a dwindling fire.  A viscous black liquid forms a near-perfect circle at the center of the neighborhood, the edges smeared by the tentacles of a giant mechanical kraken lashing out from beyond the shoreline.  Flashes of jagged teeth and massive incarnadine wings dart from behind the tents, disappearing quickly in blurry waves."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22843": "west",
+      "22846": "southwest"
+    },
+    "timeto": {
+      "22843": 0.2,
+      "22846": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1228,
+      801,
+      1249,
+      823
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083116
+    ]
+  }
+}

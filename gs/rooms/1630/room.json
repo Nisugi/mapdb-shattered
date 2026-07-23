@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 1630,
+    "title": [
+      "[Moonglae Inn, Cloister]"
+    ],
+    "description": [
+      "A covered walkway paved with dark blue slate is brightly lit by an eahnor oil lamp crafted in the shape of a crescent moon.  A row of tall, grey marble pillars separates the walkway from the skylit atrium beyond.  A hemispherical ceramic planter hangs on the dark greystone wall."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "the Moonglae Inn",
+    "wayto": {
+      "0": "go atrium",
+      "13353": "south",
+      "15653": "west"
+    },
+    "timeto": {
+      "0": 0.2,
+      "13353": 0.2,
+      "15653": 0.2
+    },
+    "image": "en-ta_illistim_buildings.png",
+    "image_coords": [
+      1389,
+      1839,
+      1450,
+      1898
+    ],
+    "uid": [
+      13107009
+    ]
+  }
+}

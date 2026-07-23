@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19562,
+    "title": [
+      "[Albatross, Ballroom]"
+    ],
+    "description": [
+      "An enormous crystal chandelier, shaped like a soaring albatross, hangs from the ceiling by a vaalin chain.  A full band of musicians fills the raised stage at the far end, and the rosewood floor is gleaming with polish."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "19549": "south"
+    },
+    "timeto": {
+      "19549": 0.2
+    },
+    "image": "albatross-1342665555.png",
+    "image_coords": [
+      141,
+      371,
+      161,
+      390
+    ]
+  }
+}

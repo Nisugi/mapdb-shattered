@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 13420,
+    "title": [
+      "[Veythorne Manor, Gardens]"
+    ],
+    "description": [
+      "The thick canopy of the surrounding trees shrouds the northeastern path in utter darkness, not even the light of the sun passing through the shadowy partition of tightly-knit leaves.  A small bridge, crafted of the same pure white cobblestones, arches over a small stream running through the area, its surface chased with intricate eahnor designs.  Long trails of moss hang from the thick branches of the trees arcing overhead, swaying rhythmically every few moments.",
+      "The thick canopy of the surrounding trees shrouds the northeastern path in utter darkness, though brief sparks of wan illumination shine through the shadowy partition of tightly-knit leaves.  A small bridge, crafted of the same pure white cobblestones, arches over a small stream running through the area, its surface chased with intricate eahnor designs.  Long trails of moss hang from the thick branches of the trees arcing overhead, swaying rhythmically every few moments."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south, west"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "13417": "west",
+      "13419": "south",
+      "13421": "north",
+      "13423": "east",
+      "13424": "northeast"
+    },
+    "timeto": {
+      "13417": 0.2,
+      "13419": 0.2,
+      "13421": 0.2,
+      "13423": 0.2,
+      "13424": 0.2
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      185,
+      205,
+      202,
+      220
+    ],
+    "uid": [
+      13111031
+    ]
+  }
+}

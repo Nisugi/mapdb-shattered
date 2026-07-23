@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20179,
+    "title": [
+      "[Shimmering Mists, Wasteland]"
+    ],
+    "description": [
+      "A thick carpet of ash has turned this small area of jungle into a grey alien wasteland.  Bare and blackened trees stretch towards the hazy sky like scorched fingers, and fronds the size of giantmen lie scattered upon the ground, their surfaces dark and crumbling.  One large tree in particular has been completely split in two from root to top, and a wide circle of pitch black earth surrounds its ruined trunk.  A fallen tree limb arches over a stream, providing dry passage to the other side."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20178": "east",
+      "20180": "go limb",
+      "20182": "west"
+    },
+    "timeto": {
+      "20178": 0.2,
+      "20180": 0.2,
+      "20182": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1840,
+      1739,
+      1860,
+      1758
+    ]
+  }
+}

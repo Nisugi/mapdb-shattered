@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 18820,
+    "title": [
+      "[Spitfire, Cargo Hold Stair]"
+    ],
+    "description": [
+      "The stairs leading down into the hold are narrow, brushing the shoulders of anyone who tries to pass in a group.  Running down each side is a smooth modwir railing, polished by the many hands of past crew and passengers.  Glowing lanterns hang at regular intervals along the stairwell, casting a warm yellow glow on the steps."
+    ],
+    "paths": [
+      "Obvious exits: north, up"
+    ],
+    "location": "the bay",
+    "wayto": {
+      "18819": "up",
+      "18823": "north"
+    },
+    "timeto": {
+      "18819": 0.2,
+      "18823": 0.2
+    },
+    "image": "spitfire-1302895531.jpg",
+    "image_coords": [
+      1286,
+      594,
+      1324,
+      632
+    ]
+  }
+}

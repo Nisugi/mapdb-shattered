@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 6142,
+    "title": [
+      "[Upper Krag Slopes]"
+    ],
+    "description": [
+      "An upheaval deep within the earth has rent the mountainside to form a gaping gorge along the western slope.  Billows of swirling fog rise from the depths of the gorge shielding what lies within it from view.  A decaying log of considerable size is lodged against the sharp rocks near the edge of the precipice."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west, northwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6138": "southwest",
+      "6139": "southeast",
+      "6143": "west",
+      "6146": "northwest"
+    },
+    "timeto": {
+      "6138": 0.2,
+      "6139": 0.2,
+      "6143": 0.2,
+      "6146": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      1094,
+      826,
+      1128,
+      860
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:krag dweller",
+      "creature:krag yeti",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495110
+    ]
+  }
+}

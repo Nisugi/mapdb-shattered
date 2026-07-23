@@ -1,0 +1,111 @@
+{
+  "room": {
+    "id": 4026,
+    "title": [
+      "[Wizard Guild, Courtyard]"
+    ],
+    "description": [
+      "Flanked by a small hill of verdant green grass, a massive spire of silver-sheened crystal rises up amid the tall rooftops of the city, its surface sparkling and pristine.  A white walkway leads up to the base of the tower, yet its flawless walls offer no obvious means of access.  A ring of identical silver monoliths encircle the tower, and a scarlet circle of runes is scribed into the soft earth at the end of the walkway."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "618": "out",
+      "15538": "go tower"
+    },
+    "timeto": {
+      "618": 0.2,
+      "15538": ";e Char.prof == 'Wizard' ? 2.0 : nil"
+    },
+    "image": "en-ta_illistim-new.jpg",
+    "image_coords": [
+      875,
+      143,
+      898,
+      165
+    ],
+    "tags": [
+      "angelica root",
+      "blaestonberry blossom",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "cactacae spine",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "ear of corn",
+      "fennel bulb",
+      "fig",
+      "fire lily",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "green olive",
+      "haphip root",
+      "heath aster",
+      "honeysuckle vine",
+      "hosta flower",
+      "Imaera's Lace",
+      "iris blossom",
+      "juicy plum",
+      "large sunflower",
+      "large white gardenia",
+      "light blue hydrangea",
+      "luckbloom blossom",
+      "motherwort",
+      "mustard seeds",
+      "nightbloom blossom",
+      "onion skin",
+      "orange begonia",
+      "pink begonia",
+      "pink hydrangea",
+      "pink peony",
+      "purple hydrangea",
+      "raspberries",
+      "red begonia",
+      "rose-marrow root",
+      "small anemone",
+      "small apple",
+      "small daisy",
+      "small flower",
+      "small primrose",
+      "small rose",
+      "small turnip",
+      "small violet",
+      "snapdragon stalk",
+      "soft white mushroom",
+      "sovyn clove",
+      "sprig of boxwood",
+      "sprig of clematis",
+      "sprig of foxglove",
+      "sprig of holly",
+      "sprig of jasmine",
+      "sprig of lavender",
+      "sprig of mournbloom",
+      "sprig of wild phlox",
+      "stalk of monkeyflower",
+      "stalk of tuberose",
+      "stalk of wormwood",
+      "stargazer lily",
+      "stem of freesia flowers",
+      "stem of verbena",
+      "tendril of vinca",
+      "thyme",
+      "tiger lily",
+      "trollfear mushroom",
+      "wavepetal blossom",
+      "white begonia",
+      "white hydrangea",
+      "white lily",
+      "white peony",
+      "wild pansy blossom",
+      "withered black mushroom",
+      "wizardguild",
+      "yew twig"
+    ],
+    "uid": [
+      685001
+    ]
+  }
+}

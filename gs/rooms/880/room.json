@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 880,
+    "title": [
+      "[Whistler's Pass]"
+    ],
+    "description": [
+      "The rock-strewn floor of the canyon is cluttered with broken shale, small pieces of gravel, and larger, man-sized stones.  Although many of the smaller stones have long ago been blown away by the raging winds, some pockets of collected dust and sand lie trapped amid the larger rocks.  These few, infrequent deposits are home to small clusters of grass and tiny shrubs, which eke out a living in this sparse region.  The seemingly ill-placed sound of trickling water can be heard from the south."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "879": "north",
+      "881": "south"
+    },
+    "timeto": {
+      "879": 0.2,
+      "881": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      773,
+      1384,
+      783,
+      1394
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "cluster of butterflyweed",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      13015093
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 20144,
+    "title": [
+      "[Cor'rah, Monkey's Arm]"
+    ],
+    "description": [
+      "The quiet hoots of nocturnal birds as they occupy the branches overhead echo against the sound of the river to the southwest.  Rustling leaves herald the presence of the numerous inhabitants of the jungle, and the brightly hued forms of nighttime flowers dotting the landscape contrast strikingly with the deep green of the trees.  The shade of the canopy further enhances the shadows of the area as moonlight barely filters through the leaves to illuminate the humid environment."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south, west, northwest"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20138": "west",
+      "20140": "south",
+      "20143": "east",
+      "20145": "northwest",
+      "20168": "northeast",
+      "20169": "north"
+    },
+    "timeto": {
+      "20138": 0.2,
+      "20140": 0.2,
+      "20143": 0.2,
+      "20145": 0.2,
+      "20168": 0.2,
+      "20169": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1759,
+      1380,
+      1780,
+      1399
+    ]
+  }
+}

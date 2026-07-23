@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 5921,
+    "title": [
+      "[Catacombs, Landfill]"
+    ],
+    "description": [
+      "Various refuse litters the floor, discarded from the city street above.",
+      "Various refuse litters the floor, discarded from the city street above.  Some of the compost has begun to degrade, causing a vile, rotten smell to permeate through the dank air.  Patches of brown moss are scattered along the moist walls, clinging heartily.  Roaches and maggots scurry in and out of large cracks along stone walls."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "5920": "south",
+      "5922": "north"
+    },
+    "timeto": {
+      "5920": 0.2,
+      "5922": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      260,
+      988,
+      268,
+      997
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14009013
+    ]
+  }
+}

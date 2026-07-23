@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22229,
+    "title": [
+      "[Ruins, The Sinuous Stones]"
+    ],
+    "description": [
+      "Carved stone blocks twine sinuously back and forth in every direction, creating a low-lying labyrinth of sorts.  Along the bottom of an overhanging dais on the north side, rune-incised pillars dangle like stalactites above a collection of fresh fish impaled upon a spear.  The blue-green water of the lagoon below is marred by a spiral of red-tinged debris."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22228": "west",
+      "22231": "northeast"
+    },
+    "timeto": {
+      "22228": 0.2,
+      "22231": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      770,
+      489,
+      799,
+      519
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "pandanus twig"
+    ],
+    "uid": [
+      7138207
+    ]
+  }
+}

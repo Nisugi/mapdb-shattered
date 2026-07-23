@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21878,
+    "title": [
+      "[Eastern Harbor, Dolphin Lane]"
+    ],
+    "description": [
+      "Nestled within verdant dog rose bushes, a series of white benches fashioned of wooden slats lines the cobblestone streets amid pillars fitted with frosted globes.  Occupying a space along one of the sidewalks, a young freckled merchant offers treats from her umbrella-covered wooden cart, while to the east, a series of dunes topped with high, green beach grasses provides easy access to the beach."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21874": "southwest",
+      "21875": "go dune",
+      "21876": "northeast"
+    },
+    "timeto": {
+      "21874": 0.2,
+      "21875": 0.2,
+      "21876": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      4031,
+      1885,
+      4063,
+      1913
+    ],
+    "uid": [
+      3223012
+    ]
+  }
+}

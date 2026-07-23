@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 20674,
+    "title": [
+      "[Underground Temple, Threshold]"
+    ],
+    "description": [
+      "Crowded with debris and irregular slabs of granite, the cramped temple entry preserves centuries of history, despite its apparent aging.  Sconces coated with a thick layer of dust emit a faint glow and line the moss-covered walls.  Ancient runic linework fills the center of the room and extends along the ground toward the south."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Duskruin Arena",
+    "wayto": {
+      "20673": "out",
+      "20705": "south"
+    },
+    "timeto": {
+      "20673": 0.2,
+      "20705": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      1334,
+      383,
+      1342,
+      394
+    ],
+    "uid": [
+      8213601
+    ]
+  }
+}

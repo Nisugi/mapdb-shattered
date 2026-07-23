@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23437,
+    "title": [
+      "[Sorcerer Guild, Winding Passage]"
+    ],
+    "description": [
+      "The old riverbed widens here, and as the room widens, so too does the sandstone ceiling lower until the dry channel becomes far too short for anyone to follow its southward course.  A streak of milky quartz cuts through the pale orange stone, its pale whiteness glowing dimly with an unnatural light."
+    ],
+    "paths": [
+      "Obvious exits: northwest"
+    ],
+    "location": "Ta'Vaalor",
+    "wayto": {
+      "23436": "northwest",
+      "23438": ";e loop { wait_until { Spell[704].affordable? }; result = cast(704, 'rock'); break unless result =~ /Spell Hindrance/ } ",
+      "23439": "go opening"
+    },
+    "timeto": {
+      "23436": 0.2,
+      "23438": 5.5,
+      "23439": 0.2
+    },
+    "image": "en-ta_vaalor-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      766,
+      608,
+      804,
+      645
+    ],
+    "uid": [
+      667007
+    ]
+  }
+}

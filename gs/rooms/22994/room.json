@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 22994,
+    "title": [
+      "[Gleyminn Anni River, Bridge]"
+    ],
+    "description": [
+      "A crumbling, moss-covered stone bridge spans a quarter of the distance across the river, the missing sections lost beneath the stirless, inky grey waters.  Flowering vines strung with an assortment of lanterns dangle from the ruins overhead, the flickering flames sending long shadows dancing over the languorous current.  A thrush nightingale atop the viaduct peers curiously down on transit below."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "wayto": {
+      "22993": ";e dothistimeout 'push southwest',5,/you push|you can't push/i;waitrt?",
+      "22995": ";e dothistimeout 'push northeast',5,/you push|you can't push/i;waitrt?"
+    },
+    "timeto": {
+      "22993": 2.2,
+      "22995": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      1561,
+      529,
+      1583,
+      550
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083425
+    ]
+  }
+}

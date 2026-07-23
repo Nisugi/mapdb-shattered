@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21794,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "A sandy coating carpets the floor of the tunnel where crumbling walls have strewn their particulate debris.  Claw-tipped footprints crisscross the floor with long swaths between them marking the dragging of a tail.  A protrusion of roots from the world above has infiltrated through cracks and fissures in the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southeast"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21793": "southeast",
+      "21798": "northeast"
+    },
+    "timeto": {
+      "21793": 0.2,
+      "21798": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      166,
+      152,
+      179,
+      166
+    ],
+    "uid": [
+      7131011
+    ]
+  }
+}

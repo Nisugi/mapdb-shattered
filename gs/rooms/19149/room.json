@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19149,
+    "title": [
+      "[Forest Path]"
+    ],
+    "description": [
+      "The dirt path is lined with tall black willow trees, which are decorated with colorful streamers and pennants.  A colorful wooden kiosk stands in the center of the path.  The sound of music fills the air coming from the tent, which is crowded by a group of street performers."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19146": "northeast",
+      "19148": "south",
+      "19150": "go kiosk",
+      "19151": "northwest"
+    },
+    "timeto": {
+      "19146": 0.2,
+      "19148": 0.2,
+      "19150": 0.2,
+      "19151": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      630,
+      913,
+      668,
+      946
+    ]
+  }
+}

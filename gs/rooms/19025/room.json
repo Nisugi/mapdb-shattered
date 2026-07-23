@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19025,
+    "title": [
+      "[Cavernhold, Woodworks]"
+    ],
+    "description": [
+      "This room is obviously the woodworks.  Workbenches, lathes, saws, planes and other woodworking tools are scattered about the area.  Furniture, barrels and other wood items in different states of repair rest on the benches."
+    ],
+    "paths": [
+      "Obvious exits: north, southwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19024": "north",
+      "19026": "southwest"
+    },
+    "timeto": {
+      "19024": 0.2,
+      "19026": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      1000,
+      771,
+      1012,
+      784
+    ]
+  }
+}

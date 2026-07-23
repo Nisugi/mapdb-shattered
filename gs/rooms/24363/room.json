@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 24363,
+    "title": [
+      "[A Dark Tunnel, Dead End]"
+    ],
+    "description": [
+      "It is pitch black in this part of the tunnel."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24362": "west"
+    },
+    "timeto": {
+      "24362": 0.2
+    },
+    "uid": [
+      13018016
+    ]
+  }
+}

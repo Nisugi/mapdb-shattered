@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 20036,
+    "title": [
+      "[Circle of Trees, Platform Level]"
+    ],
+    "description": [
+      "Platforms at varying heights reside in the branches of the great banyan tree, their surfaces well worn with years of travel.  The branches continue upward toward the thick, leafy canopy, their leaves blocking out the moonlight.  A series of small glowing blue globes illuminate the area with an eerie light.  Several liana vines dangle down from the higher platforms, adding their sweet floral scents to the air.  Twin rope bridges extend in two directions, offering passage to the west and northwest."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20004": "west",
+      "20037": "go branches",
+      "20038": "go hole",
+      "20039": "go ladder",
+      "20040": "northeast"
+    },
+    "timeto": {
+      "20004": 0.2,
+      "20037": 0.2,
+      "20038": 0.2,
+      "20039": 0.2,
+      "20040": 0.2
+    }
+  }
+}

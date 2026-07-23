@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22736,
+    "title": [
+      "[Sewers, The Underside of Health]"
+    ],
+    "description": [
+      "Glass globes housed in copper cages are suspended from the ceiling and provide ample illumination for this section of the tunnel.  Painted bright white, the walls, ceiling, and floor are all uniformly the same and a narrow cot appears to be the only furnishing.  A blackened iron ladder leads upward through a small trapdoor."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "12288": "go ladder",
+      "22735": "north",
+      "22743": "south"
+    },
+    "timeto": {
+      "12288": 0.2,
+      "22735": 0.2,
+      "22743": 0.2
+    },
+    "uid": [
+      265428
+    ]
+  }
+}

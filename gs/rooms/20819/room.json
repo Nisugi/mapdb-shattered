@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20819,
+    "title": [
+      "[Gemysteries]"
+    ],
+    "description": [
+      "Moonlight falling in through the high-set stained glass window casts an array of silvered jewel-toned colors across the bare floor.  In mimicry of the display, each candle on the iron sconces dotting the walls is encased by a bejeweled shade, and the flickering flames set the gemstones alight in a rainbow of color.  At the center of the room rests a tiered rowan table, its lower surface draped in heavy velvet, while the upper are left bare.  Beneath the table sits a small silver chest."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20809": "out",
+      "20831": "south"
+    },
+    "timeto": {
+      "20809": 0.2,
+      "20831": 0.2
+    }
+  }
+}

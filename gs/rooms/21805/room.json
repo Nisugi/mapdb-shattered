@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21805,
+    "title": [
+      "[Hornwort Cavern, Tunnel]"
+    ],
+    "description": [
+      "A narrow cave stream trickles lanquidly across the stone floor.  Roots from unseen flora outside the tunnel have breeched the walls and formed a stable root mat that floats upon the water.  The occasional *pop* of bubbles on the surface reveal the location of hidden amphibians below.  The stifling heat and humidity do little to encourage visitors to linger."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "Hornwort Cavern",
+    "wayto": {
+      "21797": "southeast",
+      "21806": "southwest"
+    },
+    "timeto": {
+      "21797": 0.2,
+      "21806": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      199,
+      152,
+      210,
+      164
+    ],
+    "uid": [
+      7131009
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20304,
+    "title": [
+      "[The Tides That Bind]"
+    ],
+    "description": [
+      "The entry tunnel opens into a large, smoothly hewn room inside a plateau.  Orderly stone columns supported by wooden beams overhead line the sides of the chamber.  Veins of colorful gemstones line the floor in unorderly patterns, snaking from wall to wall.  Set between two supporting columns is an enruned archway with a carved sapphire keystone."
+    ],
+    "paths": [
+      "Obvious exits: east, out"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20302": "out",
+      "20371": "east"
+    },
+    "timeto": {
+      "20302": 0.2,
+      "20371": 0.2
+    }
+  }
+}

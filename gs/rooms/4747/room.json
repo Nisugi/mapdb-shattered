@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 4747,
+    "title": [
+      "[Great Oak, Hall]"
+    ],
+    "description": [
+      "The hollow interior of the great oak expands outward into a roughly circular hall.  The brittle grey wood of the walls and ceiling, once living matter, has splintered and collapsed in upon itself, leaving yawning openings in the chamber.  Dead leaves and wood splinters cover the floor, and the remnants of a long banquet table lie half-buried beneath the debris.  Scattered fragments of colored crystal, perhaps from shattered goblets, glint in the dim light.",
+      "The hollow interior of the great oak expands outward into a roughly circular hall.  The brittle grey wood of the walls and ceiling, once living matter, has splintered and collapsed in upon itself, leaving yawning openings in the chamber.  Dead leaves and wood splinters cover the floor, and the remnants of a long banquet table lie half-buried beneath the debris.  Scattered fragments of colored crystal, perhaps from shattered goblets, glint in the dim moonlight."
+    ],
+    "paths": [
+      "Obvious exits: north, south, west"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4746": "south",
+      "10798": "west",
+      "10799": "north"
+    },
+    "timeto": {
+      "4746": 0.2,
+      "10798": 0.2,
+      "10799": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      887,
+      1013,
+      897,
+      1023
+    ],
+    "tags": [
+      "bolmara lichen",
+      "slender twig",
+      "white hook mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      13031063
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 2991,
+    "title": [
+      "[Abbey Minstrels' Gallery]"
+    ],
+    "description": [
+      "Wooden stools that once provided rest for the musicians who entertained the abbey's guests now lie broken and splintered upon the floor.  The traceries of the parapet are less ornate and intricate than those of the buttery screen below, indicating that this room was perhaps a later addition."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "wayto": {
+      "2990": "down"
+    },
+    "timeto": {
+      "2990": 0.2
+    }
+  }
+}

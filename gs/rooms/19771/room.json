@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19771,
+    "title": [
+      "[Empath Guild, Greenhouse]"
+    ],
+    "description": [
+      "Lush domestic and exotic floras thrive in the humidity of this greenhouse, their verdant forms outstanding against the fogged glass panes.  Vibrant blooms scent the moist air with their heady perfume, overwhelming the more subtle fragrance of the surrounding herb beds.  A simple stone path winds through the greenhouse, leading to a secluded area."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19770": "go door",
+      "19772": "go path"
+    },
+    "timeto": {
+      "19770": 0.2,
+      "19772": 0.2
+    }
+  }
+}

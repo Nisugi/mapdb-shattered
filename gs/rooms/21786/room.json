@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 21786,
+    "title": [
+      "[The Sea Hag's Roost, Pink Room]"
+    ],
+    "description": [
+      "Tasteful splashes of pink, from the embroidered linens to the wash basin, give this otherwise whitewashed bedroom a sunny dose of color.  Even the soft feather bed itself follows the color scheme, with tiny painted pink peonies dotting its white frame.  Some wide windows afford a view of the cliff's face to the east, and the ocean to the west."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21785": "go door"
+    },
+    "timeto": {
+      "21785": 0.2
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24210,
+    "title": [
+      "[Czeroth Subterrane, Tunnels]"
+    ],
+    "description": [
+      "The winding tunnel is graced by the faintest of luminescence from fungi thriving in crags and crevices.  Moisture beads on the black granite as if the walls of the tunnelway were sweating.  The water droplets trickle down the walls' ragged faces, collecting in little pools that have a strong mineral odor.  A faint thrum through the surrounding stone makes the pools' surfaces ripple and dance."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24209": "northwest",
+      "24213": "northeast"
+    },
+    "timeto": {
+      "24209": 0.2,
+      "24213": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1395,
+      211,
+      1421,
+      240
+    ],
+    "uid": [
+      13041024
+    ]
+  }
+}

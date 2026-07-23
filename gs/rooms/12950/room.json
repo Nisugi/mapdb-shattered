@@ -1,0 +1,22 @@
+{
+  "room": {
+    "id": 12950,
+    "title": [
+      "[Velathae, Winter's Ring]"
+    ],
+    "description": [
+      "The paved cobblestone road continues to the east and west, clean and clear of any sort of debris or adornment.  Well-crafted and well-maintained houses line the base of Tower Hill to the south, and a single path leads up toward it, through a thick layer of fog."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "wayto": {
+      "12933": "east",
+      "12966": "south"
+    },
+    "timeto": {
+      "12933": 0.2,
+      "12966": 0.2
+    }
+  }
+}

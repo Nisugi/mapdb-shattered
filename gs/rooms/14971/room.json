@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 14971,
+    "title": [
+      "[Ravenswood, Gates]"
+    ],
+    "description": [
+      "A thick forest of fel, pine, and yew trees lies in both directions down the winding, well-kept path.  A few cottages stand along the border of the dark woods, situated so as to take advantage of the patch of sunlight here.  Wildflowers grow among patches of grass, and clinging vines cover the wrought-iron fence that surrounds the area."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "4134": "go gate",
+      "14972": "southwest",
+      "14976": "east"
+    },
+    "timeto": {
+      "4134": 0.2,
+      "14972": 0.2,
+      "14976": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      877,
+      213,
+      897,
+      231
+    ],
+    "tags": [
+      "some tree bark",
+      "stick",
+      "wild orchid"
+    ],
+    "uid": [
+      701207
+    ]
+  }
+}

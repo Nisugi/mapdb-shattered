@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 3640,
+    "title": [
+      "[Tigerlily Avenue]"
+    ],
+    "description": [
+      "Pale silver moonlight pours down over the cottages here, muting the bright hues of their terra cotta roofs into cool shades of grey.  Candlelight flickers in the mullion-framed windows of the homes, creating dancing shadows upon the cool cobblestone street.  In the distance, the tall facade of the bank can be seen rising above the rest of the structures around it.",
+      "The houses grow fewer in number as the road leads away from the center of town.  Each cottage is freshly whitewashed and trimmed in a colorful stain.  The sunlight warms the thick, terra cotta tiles that cover the homes and causes them to appear as if on fire.  A gentle breeze, laden with the gentle scent of honeysuckle, blows through the area.",
+      "Bright orange terra cotta tiles decorate the houses that line the southern edge of the street, while bright white paints create a uniform look to each of their facades.  Shutters, in a plethora of colors, decorate the homes and are closed to the cooler airs of the night.  Positioned at the end of a stone-lined walkway, a pale coral-tiled office sits in the middle of a manicured lawn of verdant green jungle grass."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Isle of Four Winds",
+    "wayto": {
+      "3638": "west",
+      "3641": "east",
+      "19900": "go office"
+    },
+    "timeto": {
+      "3638": 0.2,
+      "3641": 0.2,
+      "19900": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2910,
+      1040,
+      2951,
+      1081
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      3201040
+    ]
+  }
+}

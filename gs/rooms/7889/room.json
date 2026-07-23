@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 7889,
+    "title": [
+      "[Ruined Potter's Field]"
+    ],
+    "description": [
+      "Branches from the trees arch over the path creating a cave-like tunnel which ends at the foot of a huge oak tree.  A curious relic of petrified wood hangs from one of the oak branches."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7878": "east"
+    },
+    "timeto": {
+      "7878": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      842,
+      1158,
+      852,
+      1168
+    ],
+    "tags": [
+      "creature:zombie",
+      "some valerian root"
+    ]
+  }
+}

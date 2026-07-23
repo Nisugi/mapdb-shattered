@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20505,
+    "title": [
+      "[Caligos Isle, Shadowed Grotto]"
+    ],
+    "description": [
+      "A ring of dying torches flickers through the grotto, the flames casting elongated shadows over the pale greenish waters.  A crumbling curved stairway cuts alongside the underground pool, the ramp briefly concealed as the torches threaten to be extinguished by the rivulets of liquid dripping from the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: west, down"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20506": "go stairway",
+      "20507": "down",
+      "20510": "west"
+    },
+    "timeto": {
+      "20506": 0.2,
+      "20507": 0.2,
+      "20510": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      545,
+      233,
+      556,
+      242
+    ]
+  }
+}

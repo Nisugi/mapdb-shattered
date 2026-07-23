@@ -1,0 +1,60 @@
+{
+  "room": {
+    "id": 10545,
+    "title": [
+      "[Lunule Weald, Knoll]"
+    ],
+    "description": [
+      "The top of this small hill is littered with odd-shaped rocks and boulders, many of them very tall.  Carved into each stone are strange symbols and letters that form no words.  A loud, piercing whistle emanates from a flute-like tube carved into the top of a particularly tall rock formation.  Several clapperless bells are tethered to other rocks and swing soundlessly in the constant breeze."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "the Lunule Weald",
+    "wayto": {
+      "10544": "northwest",
+      "10546": "southwest"
+    },
+    "timeto": {
+      "10544": 0.2,
+      "10546": 0.2
+    },
+    "image": "en-cemetery-1617615116.png",
+    "image_coords": [
+      611,
+      1556,
+      622,
+      1566
+    ],
+    "tags": [
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of blueberries",
+      "handful of currants",
+      "meta:forage-sensed:night:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "some motherwort",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      14016015
+    ]
+  }
+}

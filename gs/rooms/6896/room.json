@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 6896,
+    "title": [
+      "[Smuggling Tunnels, Storage]"
+    ],
+    "description": [
+      "Wooden planks marked with various symbols and halves of words pile into the eastern corners of the room as if swept there.  Tattered bits of textiles, piles of grain, and other odd smuggled bits mix in with the kindling, and a small pile of an unidentifiable ore has tumbled piece by piece into the next room.  A few odd scorch marks line the dirt in the walls."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6891": "north",
+      "6893": "east",
+      "6895": "south",
+      "6897": "west"
+    },
+    "timeto": {
+      "6891": 0.2,
+      "6893": 0.2,
+      "6895": 0.2,
+      "6897": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1075,
+      1301,
+      1085,
+      1311
+    ],
+    "tags": [
+      "cave moss",
+      "creature:giant marmot",
+      "creature:wraith",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37027
+    ]
+  }
+}

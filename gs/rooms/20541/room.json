@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20541,
+    "title": [
+      "[Caligos Isle, Drop Off]"
+    ],
+    "description": [
+      "The immense chamber provides an aerial view of areas further down the path, the cavern's fissures obscuring the finer details in a curtain of humid mist.  The surface below groans as the sound of rumbling echoes off each wall in turn, fading off as the vibrations cease as quickly as they began."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest, down"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20542": "down",
+      "20543": "southwest",
+      "20545": "southeast"
+    },
+    "timeto": {
+      "20542": 0.2,
+      "20543": 0.2,
+      "20545": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      606,
+      50,
+      618,
+      61
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 6893,
+    "title": [
+      "[Smuggling Tunnels, Storage]"
+    ],
+    "description": [
+      "A multitude of small nuggets of ore have rolled in from the room to the west, laying in wait like little caltrops.  Large crates are stacked two and three high against the east wall, marked with a variety of contents.  Four lanterns hang from the ceiling, strangely still burning despite an obvious lack of oil."
+    ],
+    "paths": [
+      "Obvious exits: north, south, west"
+    ],
+    "location": "the smuggling tunnels",
+    "wayto": {
+      "6890": "north",
+      "6894": "south",
+      "6896": "west"
+    },
+    "timeto": {
+      "6890": 0.2,
+      "6894": 0.2,
+      "6896": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1101,
+      1302,
+      1111,
+      1312
+    ],
+    "tags": [
+      "cave moss",
+      "creature:giant marmot",
+      "creature:wraith",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "some bur-clover root",
+      "some cave moss",
+      "some wingstem root",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      37028
+    ]
+  }
+}

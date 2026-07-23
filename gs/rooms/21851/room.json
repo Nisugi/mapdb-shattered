@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21851,
+    "title": [
+      "[Shear Delight, Beach Room]"
+    ],
+    "description": [
+      "Viridian-hued tapestries adorn the walls of this opulent salon, each depicting a humanoid figure in various states of repose.  A woven rug of green, gold, and blue wool runs the length of the floor, toward a pale driftwood hallway flanked by twin interior bronze arches leading to adjacent rooms.  Potted exotic plants line the walls between the tapestries, their green and purple leaves an inviting splash of color, while a tall oak podium stands near the front of the room."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest, out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21850": "out",
+      "21852": "go hallway",
+      "21908": "northwest",
+      "21909": "northeast"
+    },
+    "timeto": {
+      "21850": 0.2,
+      "21852": 0.2,
+      "21908": 0.2,
+      "21909": 0.2
+    },
+    "uid": [
+      3223105
+    ]
+  }
+}

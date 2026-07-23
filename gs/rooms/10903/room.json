@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 10903,
+    "title": [
+      "[Tweedor's Bedding Shop]"
+    ],
+    "description": [
+      "Beds of all shapes and sizes line the walls, one piled atop another.  A copper lantern hangs from a hook on the wall, casting dancing shadows across the furnishings."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "River's Rest",
+    "wayto": {
+      "10902": "south"
+    },
+    "timeto": {
+      "10902": 0.2
+    },
+    "uid": [
+      2300008
+    ]
+  }
+}

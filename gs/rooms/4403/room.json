@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 4403,
+    "title": [
+      "[Ruby Level, Western Access]"
+    ],
+    "description": [
+      "Hanging from one wall is a massive stone sign.  It has been attached to a thick wooden beam and would take several men to remove it.  Just to the north are what appear to be barracks."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "wayto": {
+      "4380": "east",
+      "4395": "west",
+      "4404": "go passage",
+      "4409": "south",
+      "4415": "north"
+    },
+    "timeto": {
+      "4380": 0.2,
+      "4395": 0.2,
+      "4404": 0.2,
+      "4409": 0.2,
+      "4415": 0.2
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11263,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "The tall spires of the citadel itself loom ominously overhead.  Remarkably, the whole structure looks relatively untouched by the raiders when compared to the desolation surrounding it.  Loud claps of thunder and lightning burst above you, the clouds and mists obscuring the uppermost parts of the structure."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11262": "west",
+      "11264": "south"
+    },
+    "timeto": {
+      "11262": 0.2,
+      "11264": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      360,
+      716,
+      370,
+      726
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102047
+    ]
+  }
+}

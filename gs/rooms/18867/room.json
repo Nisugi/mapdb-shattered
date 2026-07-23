@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 18867,
+    "title": [
+      "[Treasure Hunt, Seaside]"
+    ],
+    "description": [
+      "The gentle sounds of waves breaking on a light-colored sand beach fill the air.  A series of small dunes dot the edge of the beach, marking the perimeter.  A cracked and aged wooden signpost leans haphazardly to one side, and the wall into which a hatch is set is a magnificent mural of a wide-open ocean dotted with white clouds.  Brilliant sunlight bombards the beach here through a portal cut into the ceiling.",
+      "The gentle sounds of waves breaking on a light-colored sand beach fill the air.  A series of small dunes dot the edge of the beach, marking the perimeter.  A cracked and aged wooden signpost leans haphazardly to one side, and the wall into which a hatch is set is a magnificent mural of a wide-open ocean dotted with white clouds.  Thin torches line the beach, each about chest high to a halfling."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18860": "go hatch",
+      "18897": "northwest",
+      "18898": "northeast",
+      "18900": "north"
+    },
+    "timeto": {
+      "18860": 0.2,
+      "18897": 0.2,
+      "18898": 0.2,
+      "18900": 0.2
+    }
+  }
+}

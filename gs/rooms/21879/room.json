@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21879,
+    "title": [
+      "[Eastern Harbor, Cormorant Lane]"
+    ],
+    "description": [
+      "Stretching from one end of the block to the other, an enormous warehouse with wide windows faces the waters of the eastern harbor.  Tacked to the face of the building is an elegant painted sign that displays the structure's function, while anchored to the edges of the low roof are several sunlit glass lanterns that cast a series of prismatic swirls across the cobblestone street."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21874": "east",
+      "21880": "go warehouse",
+      "21881": "southwest"
+    },
+    "timeto": {
+      "21874": 0.2,
+      "21880": 0.2,
+      "21881": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      3753,
+      2025,
+      3781,
+      2051
+    ],
+    "uid": [
+      3223014
+    ]
+  }
+}

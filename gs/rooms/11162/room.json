@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11162,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "To the east you can see a huge old oak tree and to the west, the windowless walls of the old building.  The walkway continues to the north and south and seems to be in somewhat better shape than elsewhere."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11161": "south",
+      "11163": "north",
+      "11201": "climb tree"
+    },
+    "timeto": {
+      "11161": 0.2,
+      "11163": 0.2,
+      "11201": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      940,
+      606,
+      950,
+      616
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102025
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20013,
+    "title": [
+      "[Monsoon Jungle, Stepped Valley]"
+    ],
+    "description": [
+      "Though higher than much of the surrounding valley, this small glade stands lower than the distant jungle.  Foothills of various heights mark the crumbling edge of a towering mountain.  The only access across the fast-moving depths of a freshwater river to the northeast is a climb down some snarled banyan roots.  The cirque's slope continues through dense vegetation."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20012": "go roots",
+      "20083": "down"
+    },
+    "timeto": {
+      "20012": 0.2,
+      "20083": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      980,
+      661,
+      1000,
+      681
+    ]
+  }
+}

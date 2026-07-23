@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 13202,
+    "title": [
+      "[Noralgar Hollow, Clearing]"
+    ],
+    "description": [
+      "The path divides at the edge of a clearing serenaded by a waterfall.  The water cascades over the edge of a granite bluff guarding the north edge of a small lake, its confluence fed by a stream which meanders away into the forest.  Water birds feed serenely on the lake's bank, their elongated legs giving them an exaggerated gait, as if they are moving in slow motion."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13251": "east",
+      "13838": "northwest",
+      "14376": "southwest"
+    },
+    "timeto": {
+      "13251": 0.2,
+      "13838": 0.2,
+      "14376": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      265,
+      1233,
+      283,
+      1251
+    ],
+    "tags": [
+      "some acantha leaf",
+      "some basal moss",
+      "some haphip root",
+      "some torban leaf",
+      "stick"
+    ],
+    "uid": [
+      702402
+    ]
+  }
+}

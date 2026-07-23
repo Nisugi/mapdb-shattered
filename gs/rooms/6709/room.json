@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 6709,
+    "title": [
+      "[Ridge Line]"
+    ],
+    "description": [
+      "The ridge continues here.  As you peer down into the crevice below, you can barely make out the floor far below you.  You hear the strange echo of an animal growling nearby."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "6708": "northwest",
+      "6710": "east"
+    },
+    "timeto": {
+      "6708": 0.2,
+      "6710": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      155,
+      1240,
+      165,
+      1250
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "creature:mountain snowcat",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      2121008
+    ]
+  }
+}

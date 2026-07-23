@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 10444,
+    "title": [
+      "[Guardian Keep, Bailey Gate]"
+    ],
+    "description": [
+      "A massive vaalorn gate has been inset into the northern section of the inner keep wall.  The gates are guarded closely by ever vigilant elven militia, who keep a wary eye on all who enter and exit.",
+      "Torches set in brass sconces along the wall illuminate a massive vaalorn gate that has been inset into the northern section of the inner keep wall.  The gates are guarded closely by ever vigilant elven militia, who keep a wary eye on all who enter and exit."
+    ],
+    "paths": [
+      "Obvious paths: east, south, west"
+    ],
+    "wayto": {
+      "10443": "west",
+      "10445": "east",
+      "10449": "south"
+    },
+    "timeto": {
+      "10443": 0.2,
+      "10445": 0.2,
+      "10449": 0.2
+    },
+    "tags": [
+      "crimson dragonstalk",
+      "luckbloom blossom",
+      "some acantha leaf",
+      "some ambrominas leaf",
+      "some sovyn clove",
+      "some wheat grass",
+      "sunburst blossom"
+    ]
+  }
+}

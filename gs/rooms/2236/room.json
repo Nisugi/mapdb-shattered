@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 2236,
+    "title": [
+      "[Glaes Vein]"
+    ],
+    "description": [
+      "After winding and turning for a bit, the tunnel suddenly plunges over an embankment of tumbled boulders.  Their edges are jagged and dangerous, and numerous crevices are created beneath and around the stones where anything could be hiding.  Carried on the humid air moving listlessly from beneath the barrier is the acrid smell of sulfur, strong enough to burn the eyes and parch the throat of any who venture here."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the Eye of V'Tull",
+    "wayto": {
+      "2233": "southeast",
+      "2237": ";e empty_hands\nmove 'climb boulders'\nfill_hands"
+    },
+    "timeto": {
+      "2233": 0.2,
+      "2237": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      38,
+      908,
+      46,
+      916
+    ],
+    "uid": [
+      3051006
+    ]
+  }
+}

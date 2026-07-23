@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 3552,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "Hills of wind-sculpted snow block what little you might be able to see through the blizzard.  Sliding slightly to the north each time you stand still, you conclude that the ground beneath the snow rises in the other direction."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2560": "northeast",
+      "3551": "south",
+      "3553": "northwest"
+    },
+    "timeto": {
+      "2560": 0.2,
+      "3551": 0.2,
+      "3553": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      987,
+      551,
+      997,
+      561
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153014
+    ]
+  }
+}

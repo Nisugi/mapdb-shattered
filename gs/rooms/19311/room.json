@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19311,
+    "title": [
+      "[Gurm's, A Storm of Gourds]"
+    ],
+    "description": [
+      "Protected by bright walls of woven canvas strips, the conjoined tents are warm and marginally dry.  A single mat of coarse, woven wool, frayed at the edges but just as colorful as the tent, sits before a coffer of blond wood."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19309": "go flap",
+      "19313": "west"
+    },
+    "timeto": {
+      "19309": 0.2,
+      "19313": 0.2
+    }
+  }
+}

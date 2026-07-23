@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2132,
+    "title": [
+      "[Lava Flows, Cinder Path]"
+    ],
+    "description": [
+      "The passage of many feet has packed the ash and cinders along here into a firm path, which is the only distinguishable feature in the area."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, southwest"
+    ],
+    "location": "the volcano",
+    "wayto": {
+      "2131": "southwest",
+      "2133": "east",
+      "2134": "northeast"
+    },
+    "timeto": {
+      "2131": 0.2,
+      "2133": 0.2,
+      "2134": 0.2
+    },
+    "image": "ti-vtull-1663120653.png",
+    "image_coords": [
+      1052,
+      543,
+      1062,
+      553
+    ],
+    "tags": [
+      "blue poppy",
+      "stalk of drakefern"
+    ],
+    "uid": [
+      3050015
+    ]
+  }
+}

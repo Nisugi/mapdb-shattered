@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21478,
+    "title": [
+      "[A Dark Cave]"
+    ],
+    "description": [
+      "A pool of mud bubbles in the corner, releasing bursts of warm, sulphurous air.  A single stalagtite hangs over the pool, coated with layers of splashed mud.  Fuzzy algae in a rainbow of colors grows out from the pool, getting darker as it gets farther from the main source of heat and minerals."
+    ],
+    "paths": [
+      "Obvious exits: northeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "21477": "west",
+      "21479": "northeast"
+    },
+    "timeto": {
+      "21477": 0.2,
+      "21479": 0.2
+    }
+  }
+}

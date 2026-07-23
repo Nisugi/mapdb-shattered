@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23591,
+    "title": [
+      "[Endeltime Estates, Brass Lane]"
+    ],
+    "description": [
+      "Twin rows of overgrown topiaries frame the roadway before each dwelling, the former knight-shaped bodies left in a disarray of creepers and decaying foliage.  Each topiary grasps at an iron-tipped spear, the tips snapped off cleanly and scattered amongst the debris gathered beneath the sculptures."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "23587": "north",
+      "23594": "south"
+    },
+    "timeto": {
+      "23587": 0.2,
+      "23594": 0.2
+    },
+    "uid": [
+      8086020
+    ]
+  }
+}

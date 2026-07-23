@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 8437,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "A thick fog clings to Sentoph on this side.  Chilly grey tendrils of fog wind through the rocks and in between the branches of the half-dead trees.  They remind you of ghostly grey tentacles, and send a shiver down your back."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8436": "south",
+      "8438": "northwest"
+    },
+    "timeto": {
+      "8436": 0.2,
+      "8438": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      687,
+      856,
+      697,
+      866
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:grey orc",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      16057
+    ]
+  }
+}

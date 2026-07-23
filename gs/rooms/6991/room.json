@@ -1,0 +1,64 @@
+{
+  "room": {
+    "id": 6991,
+    "title": [
+      "[Darkstone, Derelict Road]"
+    ],
+    "description": [
+      "The edge of the cliff looms just above you as you turn at this switchback.  The stream which flows along the road here falls from the cliff in a fine spray, coating the rocks nearby with a moist sheen.  The road leads up to the top of the cliff to the southwest, and down to the forest below, through a number of switchbacks, to the northwest."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "6990": "northwest",
+      "6992": "southwest"
+    },
+    "timeto": {
+      "6990": 0.2,
+      "6992": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      238,
+      621,
+      248,
+      631
+    ],
+    "tags": [
+      "acantha leaf",
+      "aloeas stem",
+      "banana leaf",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "calamia fruit",
+      "creature:centaur",
+      "creature:roater",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some aloeas stem",
+      "some calamia fruit",
+      "some talneo root",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "sunburst blossom",
+      "talneo root",
+      "vert drake claw root",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "withered black mushroom"
+    ],
+    "uid": [
+      43060
+    ]
+  }
+}

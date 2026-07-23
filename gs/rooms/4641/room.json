@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 4641,
+    "title": [
+      "[Cysaegir, Treetop Platform]"
+    ],
+    "description": [
+      "Hugging the tree's southern side, the platform stretches out eastward over the large supportive branches of the ancient forest.  A hemlock tree pokes through an intentional break in the planking and looks sturdy enough to climb down to get to ground level."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the village of Cysaegir",
+    "wayto": {
+      "4640": "northwest",
+      "4646": "east",
+      "4650": "climb tree"
+    },
+    "timeto": {
+      "4640": 0.2,
+      "4646": 0.2,
+      "4650": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      373,
+      424,
+      397,
+      449
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      14050033
+    ]
+  }
+}

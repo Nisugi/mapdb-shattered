@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20437,
+    "title": [
+      "[Caligos Isle, Boneyard Garden]"
+    ],
+    "description": [
+      "A solid wall of etched stone surrounds this derelict clearing.  Malignant, low hanging fog creates a ceiling of dripping miasma that coats everything in a noisome mist.  Beneath a malformed cocobolo tree lie the shards of tiny, broken headstones, inscribed not with names, but with crude, childlike drawings of small animals."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20417": "east",
+      "20438": "climb wall"
+    },
+    "timeto": {
+      "20417": 0.2,
+      "20438": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      60,
+      354,
+      73,
+      366
+    ]
+  }
+}

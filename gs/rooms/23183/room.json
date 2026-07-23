@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 23183,
+    "title": [
+      "[East Docks, Entry]"
+    ],
+    "description": [
+      "Carefully cut planks of decorative tigerwood create a bridge from land to a series of five floating piers.  Dark chains of wrought iron line either side of the shifting walkway.  A sturdy bronze lantern hangs under a wyvern-carved wooden sign, its flickering light illuminating the wooden surface."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "Elven Nations Port",
+    "wayto": {
+      "23178": "north",
+      "23184": "south",
+      "23193": "west"
+    },
+    "timeto": {
+      "23178": 0.2,
+      "23184": 0.2,
+      "23193": 0.2
+    },
+    "image": "en-ta_vaalor_port-1662946910.png",
+    "image_coords": [
+      807,
+      332,
+      825,
+      350
+    ],
+    "tags": [
+      "dock handler",
+      "handler",
+      "vaalor handler"
+    ],
+    "uid": [
+      7136031
+    ]
+  }
+}

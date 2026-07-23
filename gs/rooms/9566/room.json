@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 9566,
+    "title": [
+      "[Zul Logoth Hall, Cavern]"
+    ],
+    "description": [
+      "A small but well-lit cavern surrounds a building carved from the mountain itself.  A gold-veined rolaren path leads to a large stone entryway in the side of the hall.  Several torches burn brightly along the path, lighting the cavern's smooth walls and ceiling."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "995": "go path"
+    },
+    "timeto": {
+      "995": 0.2
+    },
+    "image": "en-zul_logoth-1639816187.png",
+    "image_coords": [
+      1108,
+      531,
+      1138,
+      561
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      856002
+    ]
+  }
+}

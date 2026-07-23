@@ -1,0 +1,24 @@
+{
+  "room": {
+    "id": 22461,
+    "title": [
+      "[Sebastian House, Dormitory Room]"
+    ],
+    "description": [
+      "Opposite the panelled door, a long carrel desk has been built into the north wall.  Two neatly made beds stand against each of the other two walls, completing the simple functionality of the room."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Summit Academy",
+    "wayto": {
+      "22460": "go door"
+    },
+    "timeto": {
+      "22460": 0.2
+    },
+    "uid": [
+      8211309
+    ]
+  }
+}

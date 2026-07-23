@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22214,
+    "title": [
+      "[Atoll, Ivory Path]"
+    ],
+    "description": [
+      "Several large ships split into multiple sections are crashed against a barely noticeable line of rocks in the water, alternating patches of dark blue and black water surrounding each jagged point.  The ivory path here is stained with an inky black substance."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22201": "south",
+      "22212": "northeast"
+    },
+    "timeto": {
+      "22201": 0.2,
+      "22212": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      151,
+      234,
+      183,
+      263
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138111
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19043,
+    "title": [
+      "[Cavernhold, Main Hall]"
+    ],
+    "description": [
+      "This is the center of the large room that serves as the Entrance Hall to the cave system known as Cavernhold.  The ceiling in this area is slightly higher than the surrounding area, but it is still no more than six and a half feet above the floor."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17100": "north",
+      "19035": "west",
+      "19042": "south",
+      "19048": "east"
+    },
+    "timeto": {
+      "17100": 0.2,
+      "19035": 0.2,
+      "19042": 0.2,
+      "19048": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      582,
+      1122,
+      591,
+      1133
+    ]
+  }
+}

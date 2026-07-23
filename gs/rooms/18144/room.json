@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 18144,
+    "title": [
+      "[Ta'Illistim Keep, Hallway]"
+    ],
+    "description": [
+      "The narrow stone passageway is entirely silvery grey -- floor, ceiling, and walls alike -- save for a peacock blue silk curtain."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "wayto": {
+      "18145": "west"
+    },
+    "timeto": {
+      "18145": 0.2
+    }
+  }
+}

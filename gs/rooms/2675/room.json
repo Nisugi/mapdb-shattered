@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 2675,
+    "title": [
+      "[Antechamber, Hill of Ice]"
+    ],
+    "description": [
+      "An anteroom is flanked with arches to the left and right.  The walls are dark stone, rising overhead to a peak that follows the curve of the vaulting.  Footing is hazardous, owing to the sheet of ice coating everything with its brittle, glistening veneer.  Through the arches, courses of stairs can be glimpsed, composed of the same dark stone and filled with shadows."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "Koar's Shrine",
+    "wayto": {
+      "2674": "northeast",
+      "2676": "northwest",
+      "2677": ";e if checkleft and checkright; empty_hands; need_fill_hands = true; else; need_fill_hands = false; end; result = dothistimeout 'pull ring', 8, /^A deep grinding sound echoes through the sepulchral halls of the shrine.  Slowly, the stone door begins to rise, drawing upwards into the top of its frame.  Inch by inch it crawls, steadily ascending to reveal light beyond.  Within a short time, it has withdrawn completely, leaving an open doorway that beckons you outside\\.|^Gathering your strength, you give the brass ring a mighty tug, but it will not budge an inch\\.|^Gathering your strength, you give the brass ring a mighty tug\\.  Creaking, it gives a little, and you manage to pull it downward some before fatigue forces you to stop\\./ until result =~ /^A deep grinding sound echoes through the sepulchral halls of the shrine.  Slowly, the stone door begins to rise, drawing upwards into the top of its frame.  Inch by inch it crawls, steadily ascending to reveal light beyond.  Within a short time, it has withdrawn completely, leaving an open doorway that beckons you outside\\.|^Gathering your strength, you give the brass ring a mighty tug, but it will not budge an inch\\./; waitrt?; fill_hands if need_fill_hands; move 'go door'"
+    },
+    "timeto": {
+      "2674": 0.2,
+      "2676": 0.2,
+      "2677": 0.2
+    },
+    "image": "imt-pinefar-1264234799.png",
+    "image_coords": [
+      363,
+      728,
+      373,
+      738
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4562001
+    ]
+  }
+}

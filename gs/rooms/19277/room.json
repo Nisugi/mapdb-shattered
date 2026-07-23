@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19277,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "Standing among clumps of wildly tall, arching ferns, the ancient trees that rise up toward the sky all bear char marks.  The thickness of the brush makes it difficult to see in any direction, and it is impossible to tell where the waterline resides.  Echoing through the area, quiet dripping sounds emanate from somewhere on the shore."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19275": "northeast",
+      "19278": "go path",
+      "19279": "southwest"
+    },
+    "timeto": {
+      "19275": 0.2,
+      "19278": 0.2,
+      "19279": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      414,
+      95,
+      451,
+      132
+    ]
+  }
+}

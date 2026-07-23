@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 4203,
+    "title": [
+      "[Upper Trollfang]"
+    ],
+    "description": [
+      "The grass holds fast some larger boulders that have fallen from the start of a ridge line above this trail.  The smell of ocean breezes and the sounds of gulls high above remind you of this land's seafaring heritage."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "4202": "southwest",
+      "4204": "northeast"
+    },
+    "timeto": {
+      "4202": 0.2,
+      "4204": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      344,
+      787,
+      354,
+      797
+    ],
+    "tags": [
+      "banana leaf",
+      "blue passionflower",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:goblin",
+      "creature:kobold",
+      "creature:lesser orc",
+      "fiddlehead fern",
+      "golden hook mushroom",
+      "handful of currants",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white clover blossom",
+      "white passionflower",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wintergreen leaf",
+      "yellow clover blossom",
+      "yellow passionflower"
+    ],
+    "uid": [
+      20009
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 17578,
+    "title": [
+      "[Mist Harbor, Southern Walk]"
+    ],
+    "description": [
+      "A tall fence continues to run southward, separating the dirt pathway from what lies beyond it.  At the top of the fence, scratch marks can be seen just along the rim.  Swarms of flies float in and out, searching through the dark foliage that creeps along the ground."
+    ],
+    "paths": [
+      "Obvious paths: northeast"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "17577": "northeast",
+      "19984": "go fence"
+    },
+    "timeto": {
+      "17577": 0.2,
+      "19984": 0.2
+    },
+    "image": "ifw-isle_of_four_winds-1310232949.png",
+    "image_coords": [
+      2631,
+      2582,
+      2669,
+      2616
+    ],
+    "tags": [
+      "some acantha leaf"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19583,
+    "title": [
+      "[Cleric Guild, Prayer Room]"
+    ],
+    "description": [
+      "Stone statues fill the room, seeming to grow out of the floor.  Each of the Others stands in the room, their expressions mirroring their personalities.  The Huntress and Arachne glower at each other from across the floor, separated by all the rest of their pantheon."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "Kharam-Dzu",
+    "wayto": {
+      "19582": "northeast",
+      "19584": "southwest"
+    },
+    "timeto": {
+      "19582": 0.2,
+      "19584": 0.2
+    }
+  }
+}

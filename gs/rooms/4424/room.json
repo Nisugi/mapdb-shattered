@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4424,
+    "title": [
+      "[Bone Crusher, Alcove]"
+    ],
+    "description": [
+      "Glass lanterns hung from an overhead beam illuminate the fine wares for sale.  Velvet-lined containers carefully display weapons of various styles and metals."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "wayto": {
+      "4423": "east"
+    },
+    "timeto": {
+      "4423": 0.2
+    }
+  }
+}

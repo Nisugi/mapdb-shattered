@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11212,
+    "title": [
+      "[Armory, Armorer Stores]"
+    ],
+    "description": [
+      "Long since looted, the large racks on the wall are the only reminder that heavy armor once hung here.  Bits of cuirbouilli leather are strewn about amongst the litter."
+    ],
+    "paths": [
+      "Obvious exits: northeast"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11211": "northeast"
+    },
+    "timeto": {
+      "11211": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      332,
+      233,
+      342,
+      243
+    ],
+    "tags": [
+      "creature:greater orc",
+      "creature:large ogre"
+    ],
+    "uid": [
+      2100119
+    ]
+  }
+}

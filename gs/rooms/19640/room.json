@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19640,
+    "title": [
+      "[Silverwood Manor, Courtyard]"
+    ],
+    "description": [
+      "Silver-veined grey marble comprises a short wall that lines the entire expanse of the courtyard.  Leading towards the carved haon door of the manor, some short boxwood hedges line the multi-hued cobblestone path.  Azalea bushes with resplendent pink blossoms find root in flowerbeds at the manor's base, and affixed to the structure is a gilded plaque.  Off to the side, partially concealed by the hedges, is a donation bin."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "235": "out",
+      "13532": ";e UserVars.silverwood_manor_town = 'Wehnimer\\'s Landing'; move 'go door'"
+    },
+    "timeto": {
+      "235": 0.2,
+      "13532": ";e if UserVars.silverwood_manor_town.nil?; 0.2; else; nil; end"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20124,
+    "title": [
+      "[Monsoon Jungle, Mist Haven]"
+    ],
+    "description": [
+      "Thick vines hang down from overhead trees, their lengths tangled up with one another to create an extra curtain of green in the already dense jungle.  A heavy mist floats through the air, completely covering the jungle floor, as well as nearly obscuring the montage of mossy trees that clump together and create a barrier in all directions."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "the Monsoon Jungle",
+    "wayto": {
+      "20089": "go opening",
+      "20125": ";e fput 'search';move 'go crevice'"
+    },
+    "timeto": {
+      "20089": 0.2,
+      "20125": 1
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1060,
+      421,
+      1080,
+      440
+    ]
+  }
+}

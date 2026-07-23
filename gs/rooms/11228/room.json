@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 11228,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "Before you stands an old, but relatively intact, building.  The crumbly walls appear to have once been painted white, but have since yellowed with weather and age.  A small door set into the wall hangs on by its rusted hinges, a sharp, distinct odor drifting out from within.  Moss covered walkways lead off in several directions, but the passing mist obscures whatever might lay down them."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south, northwest"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11224": "northeast",
+      "11226": "northwest",
+      "11229": "go door",
+      "11257": "south"
+    },
+    "timeto": {
+      "11224": 0.2,
+      "11226": 0.2,
+      "11229": 0.2,
+      "11257": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      360,
+      606,
+      370,
+      616
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102039
+    ]
+  }
+}

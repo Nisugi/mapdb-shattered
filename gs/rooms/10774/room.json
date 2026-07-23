@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 10774,
+    "title": [
+      "[Calelith Villa, Root Cellar]"
+    ],
+    "description": [
+      "Empty sacks and broken crates cover the floor, the contents long since decomposed.  A chittering noise can be heard coming from behind a stack of crates.  A chill permeates the air."
+    ],
+    "paths": [
+      "Obvious exits: south, west"
+    ],
+    "location": "Gyldemar Forest",
+    "wayto": {
+      "4815": "west",
+      "10775": "south"
+    },
+    "timeto": {
+      "4815": 0.2,
+      "10775": 0.2
+    },
+    "image": "en-gyldemar-1264234799.png",
+    "image_coords": [
+      223,
+      454,
+      233,
+      464
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13028079
+    ]
+  }
+}

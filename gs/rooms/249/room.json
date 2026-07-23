@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 249,
+    "title": [
+      "[Wehnimer's, Bay's Watch West]"
+    ],
+    "description": [
+      "Here at the northern end of Wehnimer's Landing, the fickle waters of the Locksmehr River flow to the east.  The westernmost of the twin guardtowers that keep watch over the river gates into town rises above, casting a dark shadow over the lamplit cobblestones.  The huge ironbound sea gates straddle the river, extending to the matching tower on the eastern bank.",
+      "Here at the northern end of Wehnimer's Landing, the fickle waters of the Locksmehr River flow to the east.  The westernmost of the twin guardtowers that keep watch over the river gates into town rises above, casting a shadow over the cobblestones.  The huge ironbound sea gates, greenish water plants clinging to them at water level, straddle the river, extending to the matching tower on the eastern bank."
+    ],
+    "paths": [
+      "Obvious paths: south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "248": "south",
+      "268": "west",
+      "14135": "go guardtower"
+    },
+    "timeto": {
+      "248": 0.2,
+      "268": 0.2,
+      "14135": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1050,
+      175,
+      1086,
+      211
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7032
+    ]
+  }
+}

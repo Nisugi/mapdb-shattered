@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 21021,
+    "title": [
+      "[The Keep Rooftop, Northeast]"
+    ],
+    "description": [
+      "A sturdy wooden ladder emerges from the rock floor, allowing access back into the keep.  The tall parapet is reinforced here to ensure that access is not blocked by a lucky strike from a besieger's trebuchet, although the thick ramparts below make it unlikely that the precaution will ever be tested.  On the corner of the parapet, a thick pole holds aloft a black flag with a brilliant white shield emblazoned on it."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, west"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21020": "go ladder",
+      "21024": "west",
+      "21025": "southwest",
+      "21026": "south"
+    },
+    "timeto": {
+      "21020": 0.2,
+      "21024": 0.2,
+      "21025": 0.2,
+      "21026": 0.2
+    }
+  }
+}

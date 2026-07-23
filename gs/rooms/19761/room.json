@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 19761,
+    "title": [
+      "[Empath Guild, Training Foyer]"
+    ],
+    "description": [
+      "Intricate marquetry of naturally hued woods, incorporating palest pine, purple-grey haon, vivid red cedar, and dusky ebonwood, forms the walls of this grandly proportioned foyer.  Assorted training rooms and their attendant equipment can be glimpsed further inside the training annex.  The dry, herbal scents of cedar and sandalwood fill the air, the aroma more intense near the lamps set along each wall."
+    ],
+    "paths": [
+      "Obvious exits: west, out"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "19760": "out",
+      "19783": "west"
+    },
+    "timeto": {
+      "19760": 0.2,
+      "19783": 0.2
+    },
+    "tags": [
+      "empath alchemy administrator"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 3631,
+    "title": [
+      "[Screech Owl Table]"
+    ],
+    "description": [
+      "Placed closest to the stage, it is sometimes difficult to hear your own conversation without raising your voice.  Many a guest has left this particular table after enjoying the show, unable to determine why their throat is sore."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "wayto": {
+      "3424": "out"
+    },
+    "timeto": {
+      "3424": 0.2
+    }
+  }
+}

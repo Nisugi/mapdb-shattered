@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21007,
+    "title": [
+      "[Library, Reading Room]"
+    ],
+    "description": [
+      "Several rows of shelving are bracketed at either end with small desks.  The north end of the room has a variety of chairs, desks, and couches set up for perusing the materials on the shelves.  An abstract sculpture stands at the center of the reading area and a large sign has been posted next to the set of double doors that lead back to the main hall."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "near Fearling Pass",
+    "wayto": {
+      "21006": "go doors",
+      "21013": "south"
+    },
+    "timeto": {
+      "21006": 0.2,
+      "21013": 0.2
+    }
+  }
+}

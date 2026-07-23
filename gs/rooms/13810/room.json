@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 13810,
+    "title": [
+      "[Lough Ne'halin, Asrai Dunes]"
+    ],
+    "description": [
+      "Tall dunes rise from the grass, their sides dotted with hardy wildflowers.  The hillside stretches away to the north, angling east to border the lake in a sheer cliff.  Within the protection of the beach and bluff sit a few cottages, constructed in a quaint style that melds gracefully with the dramatic landscape."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "13808": "southwest",
+      "13811": "south"
+    },
+    "timeto": {
+      "13808": 0.2,
+      "13811": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      671,
+      893,
+      689,
+      911
+    ],
+    "uid": [
+      702464
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "room": {
+    "id": 11008,
+    "title": [
+      "[Maelstrom Bay, Bluff]"
+    ],
+    "description": [
+      "This bluff overlooks the vast body of water known to the locals as Maelstrom Bay.  Despite the name, the bay is quite beautiful.  The moonlight reflects off the gentle waves lapping up on shore, and local fishermen practice their trade in the plentiful waters.",
+      "This bluff overlooks the vast body of water known to the locals as Maelstrom Bay.  Despite the name, the bay is quite beautiful.  The sunlight reflects off the gentle waves lapping up on shore, and local fishermen practice their trade in the plentiful waters."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "11007": "northeast",
+      "11009": "go path",
+      "16139": "west"
+    },
+    "timeto": {
+      "11007": 0.2,
+      "11009": 0.2,
+      "16139": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      2140,
+      1724,
+      2162,
+      1747
+    ],
+    "tags": [
+      "bent stick",
+      "blue passionflower",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "brostheras grass",
+      "creature:blood eagle",
+      "creature:rolton",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "heavy stick",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murkweed",
+      "short stick",
+      "slender twig",
+      "soft white mushroom",
+      "some brostheras grass",
+      "some motherwort",
+      "some tree bark",
+      "spotted heart mushroom",
+      "stalk of bluebells",
+      "stick",
+      "sticks",
+      "sunburst blossom",
+      "tree bark",
+      "twisted twig",
+      "white passionflower",
+      "willow twig",
+      "withered black mushroom",
+      "yellow passionflower",
+      "yew twig"
+    ],
+    "uid": [
+      2104017
+    ]
+  }
+}

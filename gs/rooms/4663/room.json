@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 4663,
+    "title": [
+      "[Hihaeim's Locksmithery]"
+    ],
+    "description": [
+      "Plaster and stone walls remain unadorned, along with the majority of the room.  Though vacant, the shop is meticulously clean and nary a speck of dust can be found.  A catalog of wares is prominently displayed upon a smooth granite counter, open for perusal and to facilitate the delivery of orders from the curtained-off backroom.",
+      "Plaster and stone walls remain unadorned, along with the majority of the room.  Though vacant, the shop is meticulously clean and nary a speck of dust can be found.  A bejeweled brass bin is tucked behind a smooth granite counter, prominently displaying a catalog of wares.  Warm light shines through a narrow oak archway draped in pale blue fabric."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Cysaegir",
+    "wayto": {
+      "4661": "out",
+      "20960": "go archway"
+    },
+    "timeto": {
+      "4661": 0.2,
+      "20960": 0.2
+    },
+    "image": "en-cysaegir-1653548250.png",
+    "image_coords": [
+      613,
+      508,
+      638,
+      533
+    ],
+    "tags": [
+      "locksmith",
+      "no forageables"
+    ],
+    "uid": [
+      14051036
+    ]
+  }
+}

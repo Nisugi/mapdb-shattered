@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 6227,
+    "title": [
+      "[Labyrinth]"
+    ],
+    "description": [
+      "The hallway continues onward with no visible end.  A gentle stream of moonlight breaks through the darkness as it shines down on a small path that rises steeply to the west, bringing with it the smell of fresh air.",
+      "The hallway continues onward with no visible end.  A gentle stream of sunlight breaks through the darkness as it shines down on a small path that rises steeply to the west, bringing with it the smell of fresh air."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "The Hidden Plateau",
+    "wayto": {
+      "6226": "east",
+      "6228": ";e move 'climb path'"
+    },
+    "timeto": {
+      "6226": 0.2,
+      "6228": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      843,
+      226,
+      879,
+      262
+    ],
+    "tags": [
+      "black hook mushroom",
+      "creature:minotaur magi",
+      "creature:minotaur warrior",
+      "withered black mushroom"
+    ]
+  }
+}

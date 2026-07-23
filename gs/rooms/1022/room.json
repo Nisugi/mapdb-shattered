@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 1022,
+    "title": [
+      "[Western DragonSpine, Slope]"
+    ],
+    "description": [
+      "The immense mountain range wraps around to the north, west and south to form a large bowl.  The mist in the valley below floats closely to the ground, undisturbed by the heavier winds aloft.  A few treetops protrude from the fog in the northern area of the valley and tops of boulders rise above the mist to the south."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "between Wehnimer's Landing and Zul Logoth",
+    "wayto": {
+      "1021": "southeast",
+      "1023": "northwest"
+    },
+    "timeto": {
+      "1021": 0.2,
+      "1023": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1328,
+      356,
+      1338,
+      366
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:centaur",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      13002010
+    ]
+  }
+}

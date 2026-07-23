@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 16730,
+    "title": [
+      "[Floor of the Ravine]"
+    ],
+    "description": [
+      "The constant dull roar of water echoes loudly, drowning out all ambient sound.  Past flooding is evidenced by faint high water marks on the ravine walls, which rise high above both banks of the fast-moving river.  Aside from debris washed up on the river bank, only scraggly scrub brush has survived to flourish in the immediate area."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Aradhul Road",
+    "wayto": {
+      "16729": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'swim river'; waitrt?",
+      "16731": ";e  resolve = Spell[9704];resolve.cast if resolve.known? && resolve.affordable? && !resolve.active?; fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6); move 'climb ledge'; waitrt?"
+    },
+    "timeto": {
+      "16729": 10.2,
+      "16731": 10.2
+    },
+    "image": "en-aradhul-road-1308194332.png",
+    "image_coords": [
+      427,
+      709,
+      451,
+      729
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21120,
+    "title": [
+      "[Reim Settlement, Road]"
+    ],
+    "description": [
+      "Overlapping layers of charred foliage lead up to a gypsy camp, the path highlighted by strings of half-melted candles hanging from skeletal black willow trees lining the entrance.  Shields of various shapes lean against the trunks of the willows, painted with dirt-covered sanguine symbols, several of which have been gouged and left incomprehensible.  The distinct sounds of crunching echo down the clay-packed pathway."
+    ],
+    "paths": [
+      "Obvious paths: north, west"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21119": "west",
+      "21121": "go camp",
+      "21122": "north"
+    },
+    "timeto": {
+      "21119": 0.2,
+      "21121": 0.2,
+      "21122": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      373,
+      933,
+      386,
+      949
+    ]
+  }
+}

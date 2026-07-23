@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 22582,
+    "title": [
+      "[North 'Haven Quay, Blue Pier]"
+    ],
+    "description": [
+      "Salt-stained oak and fel piers spread across the large docking structure, providing ample portage.  Each ironwood support post has been carved with the image of a peg-legged cat, and the powerful scent of salt water and seaweed drifts in the breeze.  Strung from the hempen railing, a large sign reads, \"North 'Haven Quay, Blue Pier - Slips 1-5.\""
+    ],
+    "paths": [
+      "Obvious paths: southeast, west, northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "22577": "southeast",
+      "22583": "west",
+      "22587": "northwest"
+    },
+    "timeto": {
+      "22577": 0.2,
+      "22583": 0.2,
+      "22587": 0.2
+    },
+    "uid": [
+      7124011
+    ]
+  }
+}

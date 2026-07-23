@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11951,
+    "title": [
+      "[West Woods, River Edge]"
+    ],
+    "description": [
+      "This long trail runs east to west, parallel to a wide, muddy river. Water runs past you, clear and fast, with occasional white-capped waves brushing over submerged stones."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11950": "east",
+      "11952": "west"
+    },
+    "timeto": {
+      "11950": 0.2,
+      "11952": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      251,
+      626,
+      261,
+      636
+    ],
+    "tags": [
+      "some calamia fruit",
+      "some talneo root",
+      "wild chokecherry",
+      "wood violet"
+    ],
+    "uid": [
+      17002312
+    ]
+  }
+}

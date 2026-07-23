@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 14047,
+    "title": [
+      "[Castle Varunar, Outer Ward]"
+    ],
+    "description": [
+      "To the southeast the castle's keep rises high above the inner ward walls.  Skillfully placed stone and mortar give proof that both the inner and outer walls of the castle were constructed to stand the test of time."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "Castle Varunar",
+    "wayto": {
+      "14046": "east",
+      "14048": "south"
+    },
+    "timeto": {
+      "14046": 0.2,
+      "14048": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      486,
+      39,
+      496,
+      49
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:roa'ter",
+      "creature:rotting corpse",
+      "cumin seeds",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some calamia fruit",
+      "some motherwort",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      4750022
+    ]
+  }
+}

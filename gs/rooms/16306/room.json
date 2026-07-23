@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 16306,
+    "title": [
+      "[Boreas Hills, Sundowner Way]"
+    ],
+    "description": [
+      "Slate stairs set into the mountain lead up to the ridge above, while an iron railing gives those venturing upwards something to hold onto.  Several thanot trees grow nearby, ivy winding their way around them and eventually up onto the railing.",
+      "Slate stairs set into the mountain lead up to the ridge above, while an iron railing gives those venturing upwards something to hold onto.  A few lamps have been hung from the railing to provide lighting for the stairs.  Several thanot trees grow nearby, ivy winding their way around them and eventually up onto the railing."
+    ],
+    "paths": [
+      "Obvious paths: south"
+    ],
+    "wayto": {
+      "3867": "go stairs",
+      "16305": "south"
+    },
+    "timeto": {
+      "3867": 0.2,
+      "16305": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      964,
+      155,
+      974,
+      165
+    ],
+    "tags": [
+      "luckbloom blossom"
+    ]
+  }
+}

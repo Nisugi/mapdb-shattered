@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 23465,
+    "title": [
+      "[Sorcerer Guild, Meeting Hall]"
+    ],
+    "description": [
+      "Numerous fluted pillars of inky black marble line the uppermost walkway that runs along the perimeter of the circular meeting hall.  Nondescript stone benches have been arranged in concentric circles, each tier slightly higher than the last.  A prominent lectern stands upon the small dais at the bottom level."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23462": "go doors"
+    },
+    "timeto": {
+      "23462": 0.2
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      762,
+      601,
+      800,
+      639
+    ],
+    "uid": [
+      668007
+    ]
+  }
+}

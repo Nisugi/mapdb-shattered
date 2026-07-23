@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19334,
+    "title": [
+      "[Tug-of-War, Elm Knoll]"
+    ],
+    "description": [
+      "Rows of elm benches are clustered atop a gently sloping knoll, providing a clear view of a span of trenched swampland below.  Bits and pieces of rope and clothing litter the area, each stained with blood, mud, and a multitude of unrecognized substances."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19332": "southeast",
+      "19335": "go field",
+      "19336": "northwest"
+    },
+    "timeto": {
+      "19332": 0.2,
+      "19335": 0.2,
+      "19336": 0.2
+    }
+  }
+}

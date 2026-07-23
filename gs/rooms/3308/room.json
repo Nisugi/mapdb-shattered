@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 3308,
+    "title": [
+      "[Icemule Trace, Exterior]"
+    ],
+    "description": [
+      "A sheer cliff of ice blocks the ice trail.  A crevice opens in the wall, likely leading into and perhaps under the glacier.  The sparkle of the sun on the ice is nearly blinding, making your eyes squint and water.",
+      "A sheer cliff of ice blocks the ice trail.  A crevice opens in the wall, likely leading into and perhaps under the glacier.  Moonlight sparkles on the ice illuminating the area."
+    ],
+    "paths": [
+      "Obvious paths: southwest"
+    ],
+    "location": "the Glacier",
+    "wayto": {
+      "3307": "southwest",
+      "3309": "go gate",
+      "3310": "go crevice"
+    },
+    "timeto": {
+      "3307": 0.2,
+      "3309": 0.2,
+      "3310": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      1131,
+      925,
+      1141,
+      935
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4130023
+    ]
+  }
+}

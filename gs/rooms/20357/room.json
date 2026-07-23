@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20357,
+    "title": [
+      "[Whip and Wight Inn, Hall]"
+    ],
+    "description": [
+      "The upward slope of the hall ends at the base of a set of curved stairs carved directly into the stone wall.  On the opposite wall is a recessed niche that stretches from the floor to a trefoil arch near the ceiling.  Within the depression, dark scenery emerges in earthy pigments blackened by time and moisture.  Wan light trickles down the stairs, along with the faint scent of sea brine and ale."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20340": "southwest",
+      "20358": "go stairs"
+    },
+    "timeto": {
+      "20340": 0.2,
+      "20358": 0.2
+    }
+  }
+}

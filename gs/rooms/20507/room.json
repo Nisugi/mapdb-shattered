@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20507,
+    "title": [
+      "[Caligos Isle, Wall of Despair]"
+    ],
+    "description": [
+      "Thin cracks beneath the rocky surface hiss and vibrate, releasing plumes of steam that surround a large sconce-flanked hole, the heavy haze making proper breathing difficult.  The layered walls of rock have been inscribed with illegible drawings, the dark sanguine ink bleeding down into a puddle of moistened dirt."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20505": "go ladder",
+      "20508": "go hole"
+    },
+    "timeto": {
+      "20505": 0.2,
+      "20508": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      545,
+      265,
+      557,
+      274
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23724,
+    "title": [
+      "[Evermore Hotel, Solarium]"
+    ],
+    "description": [
+      "Sunlight pours through the glass roof onto lush greenery in terra-cotta pots, their waxy leaves and blooming flowers reaching towards the warm rays.  High-backed wicker chairs flank glass-topped sideboards set for tea, while green felted tables display the remains of lost card games and forgotten dice.  A pair of ebonwood doors with hazy window panes opens out onto a patio overlooking the hotel grounds and expansive gardens.",
+      "Moonlight pours through the glass roof onto lush greenery in terra-cotta pots, the petals of the scarlet hibiscus tightly closed for the night.  High-backed wicker chairs flank glass-topped sideboards set with cocktails, while green felted tables host lively card games and rolling dice.  A pair of ebonwood doors with hazy window panes opens out onto a lantern-lit patio overlooking the hotel grounds and expansive gardens."
+    ],
+    "paths": [
+      "Obvious exits: southwest"
+    ],
+    "location": "Naidem",
+    "wayto": {
+      "23711": "southwest"
+    },
+    "timeto": {
+      "23711": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8087162
+    ]
+  }
+}

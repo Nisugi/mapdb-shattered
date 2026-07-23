@@ -1,0 +1,93 @@
+{
+  "room": {
+    "id": 5000,
+    "title": [
+      "[Yegharren Valley, Riverbed]"
+    ],
+    "description": [
+      "Piles of ancient stones, shaded by the overhanging branches of the oak forest and now half-covered with dirt and moss, mark the border of the river that flowed through the valley millions of years before.  Moonlight filters through the branches overhead, dappling the leaf-covered ground in an ever-shifting pattern of faint light and shadow.",
+      "Piles of ancient stones, shaded by the overhanging branches of the oak forest and now half-covered with dirt and moss, mark the border of the river that flowed through the valley millions of years before.  Sunlight filters through the branches overhead, dappling the leaf-covered ground in an ever-shifting pattern of light."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Yegharren Plains",
+    "wayto": {
+      "4999": "southwest",
+      "5014": "northeast"
+    },
+    "timeto": {
+      "4999": 0.2,
+      "5014": 0.2
+    },
+    "image": "en-sylvarraend-1264234799.png",
+    "image_coords": [
+      864,
+      449,
+      874,
+      459
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "basal moss",
+      "bloodwood twig",
+      "blue trafel mushroom",
+      "blue whortleberry",
+      "blueberries",
+      "bolmara lichen",
+      "bright red teaberry",
+      "broken twig",
+      "calamia fruit",
+      "coppery rain lily",
+      "daggerstalk mushroom",
+      "ebony twig",
+      "elderberries",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "golden buttercup",
+      "haphip root",
+      "lady slipper blossom",
+      "luckbloom blossom",
+      "murdroot",
+      "murkweed",
+      "oak twig",
+      "pink rain lily",
+      "silver-edged fern",
+      "slender twig",
+      "small wild rose",
+      "soft white mushroom",
+      "some calamia fruit",
+      "some haphip root",
+      "some torban leaf",
+      "some tree bark",
+      "sprig of mistletoe",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of burdock",
+      "stalk of goldenrod",
+      "sticks",
+      "tkaro root",
+      "torban leaf",
+      "tree bark",
+      "twisted twig",
+      "white baneberry",
+      "white lily",
+      "wild beechnut",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wild orchid",
+      "wild pink geranium",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "wolfsbane root",
+      "wood violet",
+      "yew twig"
+    ],
+    "uid": [
+      13034104
+    ]
+  }
+}

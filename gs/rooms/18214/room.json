@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 18214,
+    "title": [
+      "[Meditation Chamber]"
+    ],
+    "description": [
+      "Muted light, the sharp scent of incense and a deep silence fill this austere place.  Except for some hardwood benches lining the walls facing inward and a candle lit altar in the center of the room, the place is bare.  You feel contemplative as your mind fills with images of the holy struggle to release the poor tormented souls of the undead."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "wayto": {
+      "3684": "go door"
+    },
+    "timeto": {
+      "3684": 0.2
+    }
+  }
+}

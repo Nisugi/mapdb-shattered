@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 19178,
+    "title": [
+      "[Tug-of-War, Aspen Knoll]"
+    ],
+    "description": [
+      "Rows of aspen benches are clustered atop a gently sloping knoll, providing a clear view of a span of trenched swampland below.  Bits and pieces of rope and clothing litter the area, each stained with blood, mud, and a multitude of unrecognized substances."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19177": "go path",
+      "19329": ";e fput 'go field'; move 'go field'",
+      "19330": "northwest"
+    },
+    "timeto": {
+      "19177": 0.2,
+      "19329": 0.2,
+      "19330": 0.2
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 17703,
+    "title": [
+      "[Citadel, Workshop]"
+    ],
+    "description": [
+      "Black scorch marks create a sporadic circle that fills the open floor space of west side of the workshop.  Within the circle, the floor is covered in claw marks and scratches, which end abruptly at the black marks, leaving the remainder of the stone flooring in pristine condition."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "unreachable",
+    "wayto": {
+      "17702": "east",
+      "17704": "go door"
+    },
+    "timeto": {
+      "17702": 0.2,
+      "17704": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      364,
+      1165,
+      374,
+      1175
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "creature:decaying citadel guardsman",
+      "creature:ethereal mage apprentice",
+      "creature:putrified citadel herald",
+      "creature:rotting citadel arbalester"
+    ],
+    "uid": [
+      377325
+    ]
+  }
+}

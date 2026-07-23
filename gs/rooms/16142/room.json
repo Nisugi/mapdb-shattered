@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 16142,
+    "title": [
+      "[Boreas Hills, Etesian Terrace]"
+    ],
+    "description": [
+      "Several well-groomed trees stand here and there, while a plush carpet of grass rests beneath them.  The cobblestone road weaves a course between the trees so that the main traffic can continue on through.  A wooden swing hangs from one of the large trees, providing a place for children to play or one to sit and dream.",
+      "Several well-groomed trees stand here and there, lanterns strung from their branches illuminating the area.  The cobblestone road weaves a course between the trees so that the main traffic can continue on through.  A wooden swing hangs from one of the large trees, providing a place for children to play or one to sit and dream."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "wayto": {
+      "16141": "northeast",
+      "16301": "northwest"
+    },
+    "timeto": {
+      "16141": 0.2,
+      "16301": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1025,
+      234,
+      1035,
+      244
+    ],
+    "tags": [
+      "ayana weed",
+      "luckbloom blossom"
+    ]
+  }
+}

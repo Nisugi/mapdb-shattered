@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24483,
+    "title": [
+      "[Titan's Crown, Tempest Shore]"
+    ],
+    "description": [
+      "Winds howl relentlessly, and bitterly cold rain batters against a massive stone hall with ferocious intensity but rolls off the sides of the domed roof.  Rivulets of water trickle down its walls, scattering the tiny glints of light reflected in flecks of mica trapped in the large, schist flakes.  Built out from the crater wall, it creates the illusion that the hall has always been a part of the landscape and is as natural as the mountain itself."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24484": "go hall",
+      "24482": "southwest",
+      "24485": "east"
+    },
+    "timeto": {
+      "24484": 0.2,
+      "24482": 0.2,
+      "24485": 0.2
+    },
+    "uid": [
+      13150408
+    ]
+  }
+}

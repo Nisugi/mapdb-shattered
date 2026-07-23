@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19282,
+    "title": [
+      "[Feywrot Mire, Black Waters]"
+    ],
+    "description": [
+      "None of the ground here is dry, and wooden slats have been strewn across it in a token attempt to keep people from sinking knee deep in the muck.  To the east is a muddy path leading inland and to the west is a raised plank walkway."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19281": "north",
+      "19283": "go walkway",
+      "19288": "climb path",
+      "19290": "south"
+    },
+    "timeto": {
+      "19281": 0.2,
+      "19283": 0.2,
+      "19288": 0.2,
+      "19290": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      270,
+      384,
+      309,
+      418
+    ]
+  }
+}

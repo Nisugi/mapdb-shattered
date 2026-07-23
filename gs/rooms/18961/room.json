@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 18961,
+    "title": [
+      "[The Palace of the Sun]"
+    ],
+    "description": [
+      "Impassive as a statue, a dark-skinned Tehir woman with intricate facial tattoos and gleaming black twin scimitars stands at the back of the tent.  A veiled Tehir man with similar tattoos around his eyes stands near an ebony weapons rack and a woven undyed linen basket containing jewelry and curious artifacts.  The smell of incense lingers here, wafting in from the west."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18947": "west"
+    },
+    "timeto": {
+      "18947": 0.2
+    }
+  }
+}

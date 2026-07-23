@@ -1,0 +1,29 @@
+{
+  "room": {
+    "id": 16212,
+    "title": [
+      "[Maelstrom Bay, Cemetery]"
+    ],
+    "description": [
+      "Majestic, towering trees that merge into the canopy of the jungle to the south, stand over the long neglected and ruined section of the cemetery.  Dark green moss and vines cover broken statuary, obscure headstones and crypts.  The further south the section goes, the more it disappears into the creep of the forest, leaving under the shaded growth unfathomable bulges of vibrant plant life which fade away into the greenness of the jungle."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the South River Road",
+    "wayto": {
+      "16208": "north"
+    },
+    "timeto": {
+      "16208": 0.2
+    },
+    "tags": [
+      "some murkweed",
+      "some tree bark",
+      "stick"
+    ],
+    "uid": [
+      2104505
+    ]
+  }
+}

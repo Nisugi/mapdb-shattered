@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20433,
+    "title": [
+      "[The Glass Slipper, Alcove]"
+    ],
+    "description": [
+      "Secluded behind a veil of turquoise silks, an airy alcove offers shade and respite.  A row of cushioned chairs partially conceals an open crate, while a dye-splattered tub peeks out from behind a curtain made from seashells strung on translucent silk strands."
+    ],
+    "paths": [
+      "Obvious exits: west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20411": "west"
+    },
+    "timeto": {
+      "20411": 0.2
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 13965,
+    "title": [
+      "[Riverside, Fishing Pier]"
+    ],
+    "description": [
+      "The rope railing continues down this part of the dock, stretching out farther into the river.  Several coils of rope lay forgotten next to a crude wooden bench placed at the end of the pier.  Fish jump about in the water taunting those standing along the water's edge casting their lines out in the river."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the hamlet of Ravelin",
+    "wayto": {
+      "13922": "west"
+    },
+    "timeto": {
+      "13922": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      515,
+      1117,
+      570,
+      1166
+    ],
+    "tags": [
+      "aloeas stem",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "stalk of cattail",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "wild gooseberry",
+      "wood violet"
+    ],
+    "uid": [
+      14200032
+    ]
+  }
+}

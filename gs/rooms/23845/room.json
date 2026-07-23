@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 23845,
+    "title": [
+      "[Moonsedge, Briar Gate]"
+    ],
+    "description": [
+      "Walls twice the height of a giantman loom over the cobblestone road as it winds toward the city.  Ornamental etchings of thorny briars adorn the stone faces, which are hewn from vast cubes of dark basalt.  The wall is unbroken save for a black gate of wrought iron that is adorned with countless wild roses fashioned of dark metal.  From within come none of the sounds of a thriving city, not wagons squeaking, nor the din of a throng."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23844": "north",
+      "23846": "go pavilion",
+      "23847": "go gate"
+    },
+    "timeto": {
+      "23844": 0.2,
+      "23846": 0.2,
+      "23847": 0.2
+    },
+    "image": "imt-Road_to_Moonsedge-1668377644.png",
+    "image_coords": [
+      843,
+      1341,
+      889,
+      1385
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:night:2022-11"
+    ],
+    "uid": [
+      4577003
+    ]
+  }
+}

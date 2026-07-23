@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 21170,
+    "title": [
+      "[Reim Castle, Servant Quarters]"
+    ],
+    "description": [
+      "A row of wood-framed beds line one plain white wall, each with a small metal locker placed in front of it.  A wooden clothing rack filled with serving uniforms hangs beside a plain wooden stand holding a porcelain wash basin and matching water pitcher.  In one corner, a floorboard has been pried up and leans against the wall."
+    ],
+    "paths": [
+      "Obvious exits: northeast, northwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21169": "northeast",
+      "21171": "northwest"
+    },
+    "timeto": {
+      "21169": 0.2,
+      "21171": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      209,
+      407,
+      221,
+      422
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19159,
+    "title": [
+      "[Feywrot Mire, Trail of Hexes]"
+    ],
+    "description": [
+      "The main path widens here as bootprints converge from several points of origin, most showing the direction of travel to be northward towards a large banyan.  A smaller number lead downslope toward the deeper swamp.  The tracks alone would not be disturbing, were it not for the very large, reptilian, claw-tipped tracks overlaying some of the bootprints leading toward the swamp."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19154": "climb slope",
+      "19169": "west",
+      "19180": "east",
+      "19182": "north"
+    },
+    "timeto": {
+      "19154": 0.2,
+      "19169": 0.2,
+      "19180": 0.2,
+      "19182": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      632,
+      670,
+      667,
+      707
+    ]
+  }
+}

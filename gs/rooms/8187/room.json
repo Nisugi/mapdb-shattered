@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 8187,
+    "title": [
+      "[Ridge Line]"
+    ],
+    "description": [
+      "You are grasped by the stiff sea breeze that makes its way along the crest of the ridge you are standing upon.  Sea gulls dance on the sky's waves, their cries from above warn that you approach their hidden nests in the rocks."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the old Mine Road",
+    "wayto": {
+      "7995": "climb treetop",
+      "8188": "east"
+    },
+    "timeto": {
+      "7995": 0.2,
+      "8188": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      368,
+      563,
+      378,
+      573
+    ],
+    "tags": [
+      "acantha leaf",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cinnamon bark",
+      "creature:goblin",
+      "cumin seeds",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pink peppercorn",
+      "pothinir grass",
+      "small wild rose",
+      "some calamia fruit",
+      "some pothinir grass",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      20020
+    ]
+  }
+}

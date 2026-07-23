@@ -1,0 +1,45 @@
+{
+  "room": {
+    "id": 8178,
+    "title": [
+      "[Mine]"
+    ],
+    "description": [
+      "The ledge above the cavern is larger than appeared from the room below.  It continues to the east and appears to be covered with more of the pine branches that you saw at the entrance to the cavern."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the crystal caves",
+    "wayto": {
+      "4321": "go steps",
+      "8179": "east"
+    },
+    "timeto": {
+      "4321": 0.2,
+      "8179": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      886,
+      446,
+      896,
+      456
+    ],
+    "tags": [
+      "cave moss",
+      "creature:cave troll",
+      "creature:cave worm",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      24046
+    ]
+  }
+}

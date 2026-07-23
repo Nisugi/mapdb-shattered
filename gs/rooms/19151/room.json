@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19151,
+    "title": [
+      "[Forest Path]"
+    ],
+    "description": [
+      "Covered by colorful lichen, the remains of a fieldstone walkway line the path.  Barely visible through the foliage, a passage leads toward a cemetery.  Faint glimmers of will-o'-wisps dance around in the surrounding swamp's forest, though they seem to stay well clear of a massive fallen tree."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19149": "southeast",
+      "19153": "northeast",
+      "19506": "go passage"
+    },
+    "timeto": {
+      "19149": 0.2,
+      "19153": 0.2,
+      "19506": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      584,
+      863,
+      620,
+      900
+    ]
+  }
+}

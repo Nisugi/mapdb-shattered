@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 16536,
+    "title": [
+      "[Rogue Guild, Rooftop]"
+    ],
+    "description": [
+      "Smells of cooking and other less appetizing things waft up from the street below.  The deserted rooftop is swept clean but for a few wooden crates arranged near the stone rampart that overlooks the street."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "16534": "climb ladder",
+      "16548": "south",
+      "16569": "north"
+    },
+    "timeto": {
+      "16534": 0.2,
+      "16548": 0.2,
+      "16569": 0.2
+    },
+    "image": "wl-rogue_guild-1665112164.png",
+    "image_coords": [
+      1184,
+      607,
+      1223,
+      645
+    ],
+    "uid": [
+      261031
+    ]
+  }
+}

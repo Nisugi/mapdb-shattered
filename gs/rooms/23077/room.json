@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23077,
+    "title": [
+      "[The Other Daughter, Ingress]"
+    ],
+    "description": [
+      "Candles lit with flickering light overwhelm the majority of the floor space and sit in sconces and niches set along the wall, often with nary a scrap of space between each taper.  The flames regularly splutter out, victims of an ever-present chilly draft, but quickly spring back to life, as if the mausoleum's four stately coffins are unable to bear lingering for too long in darkness.  Barely visible in the warm illumination, hints of a violet glow suffuse thin fissures along the walls."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22937": "out",
+      "23078": "go stairway"
+    },
+    "timeto": {
+      "22937": 0.2,
+      "23078": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084261
+    ]
+  }
+}

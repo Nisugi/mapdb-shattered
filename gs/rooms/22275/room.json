@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22275,
+    "title": [
+      "[Green Geteld, Commons]"
+    ],
+    "description": [
+      "Thick animal pelts cover the floor of the large geteld to keep in the warmth while thick green felt lines the oak-framed walls.  Crafted from stone, a brazier rests in the center of the space, its rounded surface and pedestal carved in the shape of a ram.  A woven wisteria basket filled with dry sticks and tinder is placed near the shelter opening.  Flanking the heat source are a pair of small pine chairs layered with warm sheepskin."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": false,
+    "wayto": {
+      "22274": "out",
+      "22276": "go curtain"
+    },
+    "timeto": {
+      "22274": 0.2,
+      "22276": 0.2
+    },
+    "uid": [
+      8208828
+    ]
+  }
+}

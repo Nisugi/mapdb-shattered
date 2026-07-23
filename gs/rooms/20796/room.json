@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 20796,
+    "title": [
+      "[Stonefinger's Secrets, Cellar]"
+    ],
+    "description": [
+      "Though several feet below the main cellar, this sub-cellar has somehow managed to escape the flooding.  Dark and musty, this small, windowless room is disconcertingly tomblike.  A single oil lamp, atop a large battered desk, provides a meager light source.  Absent any air currents, the twin scents of sulfur and smoke linger."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "20795": "go stairs"
+    },
+    "timeto": {
+      "20795": 0.2
+    }
+  }
+}

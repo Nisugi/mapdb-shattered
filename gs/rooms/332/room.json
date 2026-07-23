@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 332,
+    "title": [
+      "[Wehnimer's, East Ring Rd.]"
+    ],
+    "description": [
+      "There are few buildings in this far corner of the Landing, and the eastern wall of the palisade that separates the streets from the wilderness beyond is so near that it casts a shadow over nearly the entire road.  Clinging precariously to the wide north wall of the sprawling brewery is the more diminutive square form of the cooper's shop."
+    ],
+    "paths": [
+      "Obvious paths: north, south, west"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "331": "west",
+      "333": "north",
+      "334": "south",
+      "383": "go shop"
+    },
+    "timeto": {
+      "331": 0.2,
+      "333": 0.2,
+      "334": 0.2,
+      "383": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      1353,
+      439,
+      1389,
+      475
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7103
+    ]
+  }
+}

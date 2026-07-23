@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 11476,
+    "title": [
+      "[Maelstrom Bay, Under Water]"
+    ],
+    "description": [
+      "Light green water above, deep green water below, green water all around. Organ-pipe sponges grow among the knotted rockweed on the rocky wall to the northeast.  Overhead, the shimmering surface of the bay rolls sinuously."
+    ],
+    "paths": [
+      "Obvious exits: southeast, south, southwest, west, northwest, up, down"
+    ],
+    "location": "Maelstrom Bay",
+    "wayto": {
+      "11453": ";e move 'swim up'; waitrt?",
+      "11469": ";e move 'swim southeast'; waitrt?",
+      "11472": ";e move 'swim south'; waitrt?",
+      "11475": ";e move 'swim west'; waitrt?",
+      "11477": ";e move 'swim down'; waitrt?",
+      "11479": ";e move 'swim northwest'; waitrt?",
+      "16121": ";e move 'swim southwest'; waitrt?"
+    },
+    "timeto": {
+      "11453": 3.0,
+      "11469": 2.0,
+      "11472": 2.0,
+      "11475": 2.0,
+      "11477": 3.0,
+      "11479": 2.0,
+      "16121": 2.0
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      788,
+      1180,
+      798,
+      1190
+    ],
+    "uid": [
+      304131
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": {
+    "id": 11138,
+    "title": [
+      "[River Tunnels]"
+    ],
+    "description": [
+      "It is very hard to keep your footing on this steep section of tunnel, as the ground is covered with very damp moss.  Some small amount of light is provided here though, as the moss underfoot seems to glow with an internal luminescence."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11134": "up",
+      "11139": "down"
+    },
+    "timeto": {
+      "11134": 0.2,
+      "11139": 0.2
+    },
+    "image": "rr-rivers_rest-1618766733.png",
+    "image_coords": [
+      3719,
+      728,
+      3755,
+      765
+    ],
+    "tags": [
+      "bur-clover root",
+      "cave moss",
+      "creature:giant rat",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      2103015
+    ]
+  }
+}

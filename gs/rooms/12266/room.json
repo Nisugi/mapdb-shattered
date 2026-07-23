@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 12266,
+    "title": [
+      "[Heleconia Way]"
+    ],
+    "description": [
+      "A large palm tree has fallen across the pathway, preventing any further progress to the south.  Clumps of dark green grass grow in the middle of the path threatening to overtake the passage.  A long-legged sea bird stands in a nearby pool of rainwater, one leg tucked up underneath its wing.",
+      "A large palm tree has fallen across the pathway, preventing any further progress to the south.  Clumps of dark green grass grow in the middle of the path threatening to overtake the passage.  A single mullein torch has been placed here to help passersby find their way."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "wayto": {
+      "3870": "east",
+      "12273": "north",
+      "16486": "go outpost",
+      "16487": "go store",
+      "16488": "go cabana",
+      "16489": "go cottage",
+      "17524": "go shop"
+    },
+    "timeto": {
+      "3870": 0.2,
+      "12273": 0.2,
+      "16486": 0.2,
+      "16487": 0.2,
+      "16488": 0.2,
+      "16489": 0.2,
+      "17524": 0.2
+    },
+    "image": "isle_of_the_four_winds-1265343037.png",
+    "image_coords": [
+      1120,
+      610,
+      1130,
+      620
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23039,
+    "title": [
+      "[The Haunting Sphere, Entry]"
+    ],
+    "description": [
+      "Creeping vines of blackened ivy engulf the walls of the small shop, the tendrils wrapped tightly along the exposed wooden crossbeams, spilling foliage across the velvet-draped glass counter in the center of the room.  Vellum-cut lanterns of glazed parchment cast uneven shadows across the rune-etched floor, exposing the circular patterns inscribed in faded ebon chalk.  Various sealed glass jars line the back wall, filled with macabre oddities that float suspended in the luminescent liquid."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22760": "out",
+      "23040": "north"
+    },
+    "timeto": {
+      "22760": 0.2,
+      "23040": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084056
+    ]
+  }
+}

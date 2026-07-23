@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 11640,
+    "title": [
+      "[Miasmal Forest]"
+    ],
+    "description": [
+      "The noisome mire to the north stinks of dead and rotting plants.  Except for a few ripples near the trunks of the dead trees which dot the mire, the scummy surface of the water is almost perfectly still and placid.  The fog hovers a few feet above the water, as if reluctant to touch it."
+    ],
+    "paths": [
+      "Obvious paths: east, south, northwest"
+    ],
+    "location": "the Miasmal Forest",
+    "wayto": {
+      "11637": "northwest",
+      "11639": "east"
+    },
+    "timeto": {
+      "11637": 0.2,
+      "11639": 0.2
+    },
+    "image": "rr-maelstrom-1619824696.png",
+    "image_coords": [
+      559,
+      362,
+      569,
+      372
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "creature:bog wraith",
+      "creature:greater bog troll",
+      "creature:greater moor wight",
+      "creature:lesser moor wight",
+      "creature:skeletal soldier",
+      "creature:spectral black warhorse",
+      "meta:forage-sensed:day:2022-09",
+      "mistweed",
+      "murdroot",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "stalk of cattail",
+      "sunburst blossom",
+      "talneo root",
+      "wavepetal blossom",
+      "white hook mushroom",
+      "wild gooseberry",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      5003049
+    ]
+  }
+}

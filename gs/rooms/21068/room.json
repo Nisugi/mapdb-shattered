@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 21068,
+    "title": [
+      "[Reim Settlement, Village]"
+    ],
+    "description": [
+      "A bucket attached to a frayed rope sits on a low stone well in the middle of this corner of the village square.  Carefully laid cobblestones run north and east past small shops.  A glimpse of a bazaar can be spied through the gap between two empty houses, their fronts identical but for the color of the doors."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest"
+    ],
+    "location": "the Settlement of Reim",
+    "wayto": {
+      "21066": "southwest",
+      "21069": "east",
+      "21071": "north"
+    },
+    "timeto": {
+      "21066": 0.2,
+      "21069": 0.2,
+      "21071": 0.2
+    },
+    "image": "imt-Reim-1260914759.png",
+    "image_coords": [
+      668,
+      868,
+      683,
+      883
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22845,
+    "title": [
+      "[Innocent's End, The Enchanted]"
+    ],
+    "description": [
+      "The walkway has been crafted of puffy clouds of bright white and silver, the ethereal forms leading up towards rainbow-encircled bungalows of sparkling glitter-sprinkled glass.  Bushes of colorful spun sugar are scattered along the pathway, the occasional unicorn helping itself before disappearing on feathered wings."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22836": "northwest",
+      "22847": "southeast"
+    },
+    "timeto": {
+      "22836": 0.2,
+      "22847": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      956,
+      839,
+      979,
+      862
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083117
+    ]
+  }
+}

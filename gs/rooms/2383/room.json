@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 2383,
+    "title": [
+      "[Magical Burrow, Tunnelway]"
+    ],
+    "description": [
+      "Roots dangle from the ceiling and from the walls.  As you move they continually brush against you, almost like some small insects were running all over you.  Instinctively, you run a quick hand across your face to brush the imaginary creatures away."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2382": "east",
+      "2384": "north",
+      "9071": "go roots"
+    },
+    "timeto": {
+      "2382": 0.2,
+      "2384": 0.2,
+      "9071": 0.2
+    },
+    "image": "imt-underground-1264234799.png",
+    "image_coords": [
+      1202,
+      145,
+      1212,
+      155
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4042123
+    ]
+  }
+}

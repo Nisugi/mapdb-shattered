@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 23598,
+    "title": [
+      "[Endeltime Estates, Brass Lane]"
+    ],
+    "description": [
+      "Tall hedges form a small maze beyond the house-lined roadway, the untended briars closing in the entry in a thick wall of thorns.  A shattered circle of pale grey benches sits before the maze, the stones covered in rust-colored stains, the markings following the cobblestone trail towards the main path."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "wayto": {
+      "23594": "north",
+      "23601": "south"
+    },
+    "timeto": {
+      "23594": 0.2,
+      "23601": 0.2
+    },
+    "uid": [
+      8086027
+    ]
+  }
+}

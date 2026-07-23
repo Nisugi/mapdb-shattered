@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23793,
+    "title": [
+      "[Frostmain Docks, Greying Pier]"
+    ],
+    "description": [
+      "The skeletal remains of a waterfowl hang in a rusted cage that is suspended from a nearby post.  To the north, the starboard tine of the trident-shaped docks thrusts into the cruel waters of the main.  Set rocking by the breeze, the cage's grating creaks are the only sounds approximating birdsong."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23792": "south",
+      "23794": "north"
+    },
+    "timeto": {
+      "23792": 0.2,
+      "23794": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      1885,
+      349,
+      1960,
+      426
+    ],
+    "uid": [
+      7133017
+    ]
+  }
+}

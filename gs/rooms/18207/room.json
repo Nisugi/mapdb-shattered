@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 18207,
+    "title": [
+      "[Path to Enlightenment]"
+    ],
+    "description": [
+      "Beautiful, stylish landscaping covered in flowers of all kinds and varieties characterize the garden here.  Numerous sweet smells continuously waft by, soothing your body within the folds of their fragrant grace.  In an almost healing way, you drink in what seems to be the promise of eternal peace."
+    ],
+    "paths": [
+      "Obvious exits: north, southeast"
+    ],
+    "wayto": {
+      "18206": "north",
+      "18208": "southeast"
+    },
+    "timeto": {
+      "18206": 0.2,
+      "18208": 0.2
+    },
+    "uid": [
+      312006
+    ]
+  }
+}

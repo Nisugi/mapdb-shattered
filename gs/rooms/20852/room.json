@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 20852,
+    "title": [
+      "[Stone Baths, Nexus]"
+    ],
+    "description": [
+      "The dimly lit hallway opens up into a wide spherical chamber with a smooth, dark slate floor.  Maoral-framed paintings enhance the russet-hued walls, and arched windows provide a profusion of silvery moonlight.  Ceramic pots of white gardenia rest between a silver arch, a brass arch and a gold arch."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "20851": "go hallway",
+      "20853": "go arch"
+    },
+    "timeto": {
+      "20851": 0.2,
+      "20853": 0.2
+    }
+  }
+}

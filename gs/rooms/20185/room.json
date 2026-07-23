@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20185,
+    "title": [
+      "[Shimmering Mists, Narrow Trail]"
+    ],
+    "description": [
+      "Giant fern fronds overlap the narrow trail, while heavy vines dangle low from the treetops, obscuring the path ahead and making movement in this area slow and difficult.  A hazy mist creeps along the muddy ground, disappearing into the heavy undergrowth filled with ferns and flowering shrubs.  The songs of wild birds fill the air from the canopy of trees high above, mingled with the occasional cry of some unknown creature."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20178": "northwest",
+      "20188": "southeast"
+    },
+    "timeto": {
+      "20178": 0.2,
+      "20188": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2000,
+      1819,
+      2020,
+      1839
+    ]
+  }
+}

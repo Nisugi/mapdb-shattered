@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22201,
+    "title": [
+      "[Atoll, Ivory Path]"
+    ],
+    "description": [
+      "Rune-carved ivory blocks rest in a neat stack facing the center of the atoll.  The air surrounding the waters within the atoll shifts with motes of alternating light.  Nestled into the side of the blocks is a pair of rodent skeletons, holding each other in death."
+    ],
+    "paths": [
+      "Obvious paths: north, southeast"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22199": "southeast",
+      "22214": "north"
+    },
+    "timeto": {
+      "22199": 0.2,
+      "22214": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      152,
+      276,
+      183,
+      304
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138112
+    ]
+  }
+}

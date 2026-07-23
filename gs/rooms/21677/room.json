@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 21677,
+    "title": [
+      "[Black Weald, Game Trail]"
+    ],
+    "description": [
+      "The pathway narrows here with the peripheral encroachment of gnarled hardwoods draped in vines.  Little light pierces the darkened canopy above, with only narrow beams of moonlight reaching the shrub-tangled forest floor.  The entwined aromas of stale urine and fresh dung permeate the still air, threatening to precipitate a bout of nausea for those with delicate tummies."
+    ],
+    "paths": [
+      "Obvious paths: south, southwest, northwest"
+    ],
+    "location": "Black Weald",
+    "wayto": {
+      "21676": "southwest",
+      "21678": "northwest",
+      "21683": "south"
+    },
+    "timeto": {
+      "21676": 0.2,
+      "21678": 0.2,
+      "21683": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      627,
+      120,
+      640,
+      133
+    ],
+    "uid": [
+      7130007
+    ]
+  }
+}

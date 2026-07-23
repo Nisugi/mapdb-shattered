@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 4369,
+    "title": [
+      "[Luxury Leathers, Armor]"
+    ],
+    "description": [
+      "Painted in amazing detail along the stone wall is a giant, colorful mural of a huge battle between dwarves and orcs in a gigantic cavern.  Lanterns set into carved niches cast a bright illumination over the leather armors on display."
+    ],
+    "paths": [
+      "Obvious exits: southwest, northwest"
+    ],
+    "wayto": {
+      "4366": "southwest"
+    },
+    "timeto": {
+      "4366": 0.2
+    }
+  }
+}

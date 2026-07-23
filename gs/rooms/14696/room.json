@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 14696,
+    "title": [
+      "[Geyser Flats, Columnar Basalt]"
+    ],
+    "description": [
+      "The trail stops at the foot of a ridge formed of columnar basalt.  Rectangular fingers of stone reach up toward the sky like square tubes of a primitive pipe organ, their dark surfaces tinged in places with bright sienna.  Crevices in the stone make climbing the ridge possible, however easier trails lead off in other directions.",
+      "The trail stops at the foot of a ridge formed of columnar basalt.  Rectangular fingers of stone reach up toward the night sky like square tubes of a primitive pipe organ, their dark surfaces tinged in places with bright sienna.  Crevices in the stone make climbing the ridge possible, however easier trails lead off in other directions."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "14699": "go ridge",
+      "14723": "west",
+      "14727": "southeast"
+    },
+    "timeto": {
+      "14699": 0.2,
+      "14723": 0.2,
+      "14727": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      708,
+      215,
+      719,
+      223
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:ash hag",
+      "creature:fire giant",
+      "creature:fire ogre",
+      "creature:lava troll",
+      "golden hook mushroom",
+      "pothinir grass",
+      "some wingstem root",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "wingstem root"
+    ],
+    "uid": [
+      3023025
+    ]
+  }
+}

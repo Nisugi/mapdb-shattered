@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 1032,
+    "title": [
+      "[Western DragonSpine, Base]"
+    ],
+    "description": [
+      "The whole of Glo'antern Moor stretches out to the west, although much of it is shrouded in a dense layer of fog.  Strange pinpoints of light appear to flicker and dance in the mists.  Where the fog is not present the moor is a dark grey interspersed with small, lighter grey blotches.  A tall range of snow-capped mountains looms to the north, east and southeast, while a broad forest extends along far to the northwest.  In the distance a rock plateau rises above the mists, its top perfectly flat.",
+      "The whole of Glo'antern Moor stretches out to the west, although much of it is shrouded in a dense layer of fog.  Strange pinpoints of light appear to flicker and dance in the mists.  Where the fog is not present the moor is a dark green interspersed with small grey blotches.  A tall range of snow-capped mountains looms to the north, east and southeast, while a broad forest extends along far to the northwest.  In the distance a rock plateau rises above the mists, its top perfectly flat."
+    ],
+    "paths": [
+      "Obvious paths: southwest, up"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1031": "up",
+      "1033": "southwest"
+    },
+    "timeto": {
+      "1031": 0.2,
+      "1033": 0.2
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1346,
+      426,
+      1356,
+      436
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "creature:centaur",
+      "fiddlehead fern",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13001080
+    ]
+  }
+}

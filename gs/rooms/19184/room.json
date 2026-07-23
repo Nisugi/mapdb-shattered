@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 19184,
+    "title": [
+      "[Feywrot Mire, Under the Banyan]"
+    ],
+    "description": [
+      "Diffuse starlight filters down through the canopy overhead, dappling the grassy hillock at its base in shadows.  An open space around the foot of the tree is festooned with flags and rimmed with blazing torches.  Beyond the ring, the ground slopes away and down, bisected by paths cut through the ground-cover and into the moist earth.  Here and there the roots of the looming banyan force the trails to twist sharply, their protrusions forming inescapable obstacles of skyward-reaching wood."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19182": "south",
+      "19185": "climb ramp",
+      "19191": "west",
+      "19224": "east",
+      "19306": "north"
+    },
+    "timeto": {
+      "19182": 0.2,
+      "19185": 0.2,
+      "19191": 0.2,
+      "19224": 0.2,
+      "19306": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      631,
+      383,
+      667,
+      419
+    ]
+  }
+}

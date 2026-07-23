@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3776,
+    "title": [
+      "[Upper Dragonsclaw, Slopes]"
+    ],
+    "description": [
+      "The grass is paler green here, as though the altitude and dearth of sunlight have stunted its growth.  Coarse mosses and lichens hug the ground and form powdery, white crusts upon the rocks scattered about.  The steepness of the slope makes you breathe heavily under the exertion of negotiating it, and you see your breath condense in vapor clouds in the crisp air."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Upper Dragonsclaw",
+    "wayto": {
+      "3773": "north",
+      "3777": "south"
+    },
+    "timeto": {
+      "3773": 0.2,
+      "3777": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      92,
+      979,
+      102,
+      989
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:hobgoblin",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium"
+    ],
+    "uid": [
+      8006
+    ]
+  }
+}

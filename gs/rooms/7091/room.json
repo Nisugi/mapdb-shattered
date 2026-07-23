@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7091,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Eerie shadows flicker through this section of corridor, casting grotesque shapes on the walls and floor.  There are tracks of rats and other things in the dust on the floor, and filmy grey cobwebs swagging from the ceiling."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7090": "west",
+      "7092": "go door",
+      "7104": "east"
+    },
+    "timeto": {
+      "7090": 0.2,
+      "7092": 0.2,
+      "7104": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      976,
+      1051,
+      986,
+      1061
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:huge mein golem",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      44029
+    ]
+  }
+}

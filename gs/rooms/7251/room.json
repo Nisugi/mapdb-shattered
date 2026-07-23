@@ -1,0 +1,70 @@
+{
+  "room": {
+    "id": 7251,
+    "title": [
+      "[Graveyard, Bog]"
+    ],
+    "description": [
+      "The ground is dark and springy, the damp peat concealing the high water table beneath.  Ominous vapors and swamp gases born of rotting vegetation and corpses bubble up through the muck.  Moving in lazy eddies just above the ruined gravesites, the fumes cause you to choke and gag."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west, northwest"
+    ],
+    "location": "the Graveyard",
+    "wayto": {
+      "7203": "go trail",
+      "7252": "north",
+      "7253": "west",
+      "7263": "east",
+      "7272": "northwest"
+    },
+    "timeto": {
+      "7203": 0.2,
+      "7252": 0.2,
+      "7253": 0.2,
+      "7263": 0.2,
+      "7272": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      209,
+      586,
+      219,
+      596
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "bright red cranberry",
+      "brostheras grass",
+      "creature:death dirge",
+      "creature:greater ghoul",
+      "creature:greater spider",
+      "daggerstalk mushroom",
+      "dill",
+      "flathead mushroom",
+      "genkew mushroom",
+      "luckbloom blossom",
+      "meta:forage-sensed:night:2022-10",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nightbloom blossom",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some brostheras grass",
+      "some motherwort",
+      "some murkweed",
+      "sunburst blossom",
+      "tobacco leaves",
+      "trollfear mushroom",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild orchid",
+      "withered black mushroom"
+    ],
+    "uid": [
+      18051
+    ]
+  }
+}

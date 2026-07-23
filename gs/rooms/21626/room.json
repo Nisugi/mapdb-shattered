@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21626,
+    "title": [
+      "[Black Weald, Clearcut]"
+    ],
+    "description": [
+      "Deep ruts scored into the mud and heavily trampled grasses are all that remain of what appears to have once been pristine earth.  Circular stumps, some fairly large and others quite small, jut upwards in their severed stances.  A spindly game trail leads toward a road just visible to the south, and several small paths lead off in northerly directions for those venturing deeper into the forest."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, northwest"
+    ],
+    "location": "Black Weald",
+    "wayto": {
+      "21625": "go trail",
+      "21669": "northwest",
+      "21670": "northeast",
+      "21671": "north"
+    },
+    "timeto": {
+      "21625": 0.2,
+      "21669": 0.2,
+      "21670": 0.2,
+      "21671": 0.2
+    },
+    "image": "kf-widowmakers_road_1648278406.png",
+    "image_coords": [
+      528,
+      219,
+      541,
+      233
+    ],
+    "uid": [
+      7130001
+    ]
+  }
+}

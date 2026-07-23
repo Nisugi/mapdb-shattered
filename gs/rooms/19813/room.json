@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 19813,
+    "title": [
+      "[Foyer]"
+    ],
+    "description": [
+      "A glass ceiling allows the moonlight to penetrate this small foyer.  The accumulation of ice and snow on the glass panes softens the illumination.  Large iron pipes in each corner run from floor to ceiling, gurgling and hissing with the sound of passing steam and radiating warmth into the room.  Colorful trails of arrows applied to the stone floor lead off in different directions.  Two burning torches flank a large sign mounted on the wall."
+    ],
+    "paths": [
+      "Obvious exits: north, west"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "19812": "go door",
+      "19814": "go arch",
+      "19815": "west",
+      "19817": "north"
+    },
+    "timeto": {
+      "19812": 0.2,
+      "19814": 0.2,
+      "19815": 0.2,
+      "19817": 0.2
+    }
+  }
+}

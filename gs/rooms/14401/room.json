@@ -1,0 +1,27 @@
+{
+  "room": {
+    "id": 14401,
+    "title": [
+      "[Eorgina's Temple, Wall Walk]"
+    ],
+    "description": [
+      "The grey stone wall looks out over the ground below, where the whole of Lornon Avenue stretches out, spanning from the crimson arch of flames at one end to the gate at the west wall of Vornavis at the other.  The added advantage of being perched on a hill also offers a view of the bustling city.",
+      "The grey stone wall looks out over the ground below, where the whole of Lornon Avenue stretches out, spanning from the crimson arch of flames at one end to the gate at the west wall of Vornavis at the other.  Flickers of light from the city beyond parallel the sky full of stars above."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "14406": "east",
+      "14425": "west"
+    },
+    "timeto": {
+      "14406": 0.2,
+      "14425": 0.2
+    },
+    "uid": [
+      4900010
+    ]
+  }
+}

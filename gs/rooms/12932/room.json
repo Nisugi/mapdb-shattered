@@ -1,0 +1,20 @@
+{
+  "room": {
+    "id": 12932,
+    "title": [
+      "[Velathae, North Sunset Street]"
+    ],
+    "description": [
+      "A pair of large, stone memorial statues flank a narrow rutted muddy road leading to the graveyard.  The statues depict figures kneeling in humble supplication, and the shattered remnants of a silver-edged onyx sword lie in the path.  To the north, an overgrown path leads to a dark, unmarked building."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, west"
+    ],
+    "wayto": {
+      "12933": "southwest"
+    },
+    "timeto": {
+      "12933": 0.2
+    }
+  }
+}

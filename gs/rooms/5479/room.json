@@ -1,0 +1,76 @@
+{
+  "room": {
+    "id": 5479,
+    "title": [
+      "[Outlands, Rockspawn River]"
+    ],
+    "description": [
+      "An ancient willow straddles the southern bank of the Rockspawn.  The canopy of arched branches and streamered leaves forms a pavilion of living green that stands half on the bank and half on the surface of the river.",
+      "Meadowlarks flash overhead, leaving and returning to an ancient willow.  The canopy of arched branches and streamered leaves forms a pavilion of living green that straddles the water's edge."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "the Outlands",
+    "wayto": {
+      "5478": "west",
+      "5480": "east",
+      "14504": "go leaves"
+    },
+    "timeto": {
+      "5478": 0.2,
+      "5480": 0.2,
+      "14504": 0.2
+    },
+    "image": "vo-outlands-1264234799.png",
+    "image_coords": [
+      523,
+      866,
+      533,
+      876
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some acantha leaf",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      4215711
+    ]
+  }
+}

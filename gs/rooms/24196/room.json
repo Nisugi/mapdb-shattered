@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24196,
+    "title": [
+      "[Czeroth Subterrane, Cavern]"
+    ],
+    "description": [
+      "Water drips in the distance, its beat slow and patient.  The work of the intrusive moisture is evident all around.  White flowstones drip down from higher ledges in the cavern like wax from a spent candle, their moisture-slicked lengths offering no purchase for aspiring climbers.  The silhouettes of stalagmites fill the darkness, lit only by the faint silvery glow of the fungus scaling them."
+    ],
+    "paths": [
+      "Obvious exits: south, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24194": "northwest",
+      "24197": "south"
+    },
+    "timeto": {
+      "24194": 0.2,
+      "24197": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1549,
+      266,
+      1572,
+      290
+    ],
+    "uid": [
+      13041005
+    ]
+  }
+}

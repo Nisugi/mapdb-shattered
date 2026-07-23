@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 19252,
+    "title": [
+      "[Feywrot Mire, Eastern Walkway]"
+    ],
+    "description": [
+      "The crumbled end of the walkway has collapsed into the swamp below, with one piling uprooted and tipped on its side, and leaving no clear path further into the swamp."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19251": "west"
+    },
+    "timeto": {
+      "19251": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      1242,
+      384,
+      1278,
+      418
+    ]
+  }
+}

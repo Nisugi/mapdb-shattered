@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 17099,
+    "title": [
+      "[Glowing Intersection]"
+    ],
+    "description": [
+      "Clumps of an odd fungus cling to the walls and ceiling of this room and glow with a dim greenish-gray light.  Passages lead off in several directions, each one black and silent."
+    ],
+    "paths": [
+      "Obvious exits: north, northeast, east, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "17098": "north",
+      "17100": "go opening",
+      "17101": "northwest",
+      "17103": "east",
+      "17658": "northeast"
+    },
+    "timeto": {
+      "17098": 0.2,
+      "17100": 0.2,
+      "17101": 0.2,
+      "17103": 0.2,
+      "17658": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      581,
+      998,
+      590,
+      1011
+    ]
+  }
+}

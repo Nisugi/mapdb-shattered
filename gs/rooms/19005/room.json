@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19005,
+    "title": [
+      "[Cavernhold, Intersection]"
+    ],
+    "description": [
+      "A large globe hangs in the center of this room.  Within the globe is a large patch of the glowing fungus.  A thin sheet of metal is wrapped around most of the globe, effectively blocking and reflecting the light on to one wall of the room.  On this wall is a vein of odd colored rock which gives this intersection a mottled appearance.  Obviously the Gnolls come here to study and enjoy this interesting formation."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest, northwest"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19004": "northwest",
+      "19006": "southwest",
+      "19011": "northeast"
+    },
+    "timeto": {
+      "19004": 0.2,
+      "19006": 0.2,
+      "19011": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      774,
+      771,
+      785,
+      784
+    ]
+  }
+}

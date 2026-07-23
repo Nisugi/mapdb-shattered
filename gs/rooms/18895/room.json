@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 18895,
+    "title": [
+      "[The S. S. Saulty's Sea Trinkets]"
+    ],
+    "description": [
+      "Sharp-eyed sailors range themselves around this corner of the room, appearing to relax but not taking their eyes off of browsing visitors -- best not try to double-cross this lot!  An important looking sign perches on an easel near a round wooden table sprinkled with a few trinkets."
+    ],
+    "paths": [
+      "Obvious exits: north, east"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18856": "east",
+      "18894": "north"
+    },
+    "timeto": {
+      "18856": 0.2,
+      "18894": 0.2
+    }
+  }
+}

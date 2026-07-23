@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3114,
+    "title": [
+      "[Bramble Ravine]"
+    ],
+    "description": [
+      "A picture of eerie beauty, the white mists curl gently around the trunks of stark black brambles.  Spiked branches twist this way and that, their intertwining limbs creating a mosaic of black against the white."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Abandoned Farm",
+    "wayto": {
+      "3113": "south",
+      "3115": "northwest"
+    },
+    "timeto": {
+      "3113": 0.2,
+      "3115": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      884,
+      380,
+      894,
+      390
+    ],
+    "tags": [
+      "bearberries",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "handful of bearberries",
+      "handful of blueberries",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      4124035
+    ]
+  }
+}

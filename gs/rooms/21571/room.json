@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 21571,
+    "title": [
+      "[Kraken's Fall, North Arm Lane]"
+    ],
+    "description": [
+      "Thatch-roofed buildings cluster together along the edges of the cobblestone road, which follows the eastern edge of a high cliff towards the sea.  Squatting amid smaller structures, a large inn painted with decorative seaweed along its balcony supports and front porch stands open for business.  Somewhere nearby, a group of musicians plays a lively tune on various wind and percussion instruments."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21545": "southwest",
+      "21572": "go inn",
+      "21578": "east"
+    },
+    "timeto": {
+      "21545": 0.2,
+      "21572": 0.2,
+      "21578": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      538,
+      243,
+      551,
+      256
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118203
+    ]
+  }
+}

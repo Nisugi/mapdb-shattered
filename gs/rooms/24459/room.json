@@ -1,0 +1,28 @@
+{
+  "room": {
+    "id": 24459,
+    "title": [
+      "[Thunder Plateau, Northern Mesa]"
+    ],
+    "description": [
+      "Splintered tree branches encased in silver lichen reinforced with bits of dying flora and feathers comprise an enormous nest that partially encompasses this unusually flat plateau.  Two bracing beams support a large wooden column that has been driven through the ground at the eastern edge, and an immense iron wheel guides thick metal cables through an opening at the top and out across the open landscape below.  A sketchy rope bridge connects to another plateau to the south."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24460": "go bridge",
+      "24461": "climb rockface",
+      "24499": "jump hook"
+    },
+    "timeto": {
+      "24460": 0.2,
+      "24461": 0.2,
+      "24499": 0.2
+    },
+    "uid": [
+      13150306
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20277,
+    "title": [
+      "[Caligos Isle, Southern Slope]"
+    ],
+    "description": [
+      "A stagnant, elongated pool makes traversing the area both nauseating and treacherous.  Thick steam reeking of rotten eggs is emitted each time a viscous bubble bursts free from the surface of the water.  Bands of green, blue, and yellow mark the deposits of crystallized minerals around the circumference of the pool's edge.  A quartet of sea stars and one enormous black slug lay dessicated on the path, clearly unsuccessful in their long abandoned efforts to return to the sea.",
+      "A single beam of diffuse, pale light reflects intermittantly off the surface of a large, stagnant pool as moonbeams valiantly attempt to pierce the dense, silvery grey fog.  A wet plop sounds from the direction of the water, followed by an odiferous assault of rotten egg stench.  Crystallized mineral deposits surrounding the pool glitter in bands of green, blue, and yellow, reflecting effervescently in the available light."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Caligos Isle",
+    "wayto": {
+      "20274": "west",
+      "20278": "go tent",
+      "20280": "go sinkhole",
+      "20282": "east"
+    },
+    "timeto": {
+      "20274": 0.2,
+      "20278": 0.2,
+      "20280": 0.2,
+      "20282": 0.2
+    },
+    "image": "Ebon_gate_caligos_isle.png",
+    "image_coords": [
+      364,
+      594,
+      376,
+      608
+    ]
+  }
+}

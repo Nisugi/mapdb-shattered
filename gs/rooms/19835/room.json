@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 19835,
+    "title": [
+      "[Sorcerer Guild, Foyer]"
+    ],
+    "description": [
+      "Thick white polar bear fur covers the floor leading off to the east and west.  The snarling heads of arctic wolverines adorn the ironwood walls, and long slabs of mammoth tusk ivory form floorboards and headboards along each wall section.  Two freestanding candelabras carry ten candles each to illuminate the room.  In one corner a winding staircase leads downward, and frigid air intrudes through a pair of double doors."
+    ],
+    "paths": [
+      "Obvious exits: east, west"
+    ],
+    "location": "the town of Icemule Trace",
+    "wayto": {
+      "19834": "go doors",
+      "19836": "go staircase",
+      "19837": "west",
+      "19838": "go arch",
+      "19842": "east"
+    },
+    "timeto": {
+      "19834": 0.2,
+      "19836": 0.2,
+      "19837": 0.2,
+      "19838": 0.2,
+      "19842": 0.2
+    },
+    "image": "imt-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      781,
+      463,
+      821,
+      502
+    ],
+    "tags": [
+      "sorcerer alchemy administrator",
+      "sorcerer guild administrator"
+    ],
+    "uid": [
+      660003
+    ]
+  }
+}

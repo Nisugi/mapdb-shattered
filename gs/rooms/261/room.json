@@ -1,0 +1,72 @@
+{
+  "room": {
+    "id": 261,
+    "title": [
+      "[Wehnimer's, Mikhail St.]"
+    ],
+    "description": [
+      "Loud clanging noises come from the yard to one side of the road.  The yard is enclosed by a tall iron gate, welded to which is a peculiar sign in the shape of a horseshoe with crossed hammer and tongs upon it.  Along the side of the street, dumped unceremoniously by the gate, is a heap of coal and a pile of dark-colored rocks."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "260": "south",
+      "262": "north",
+      "8615": "go gate"
+    },
+    "timeto": {
+      "260": 0.2,
+      "262": 0.2,
+      "8615": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      583,
+      438,
+      620,
+      472
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7058
+    ]
+  }
+}

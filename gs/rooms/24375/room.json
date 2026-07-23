@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24375,
+    "title": [
+      "[A Narrow Shaft, Ladder]"
+    ],
+    "description": [
+      "The smooth walls of this shaft are slick with ice, and the temperature is almost unbearably cold.  Wind howls down from the opening through the shaft, shaking the ladder slightly."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24373": "down",
+      "24376": "up"
+    },
+    "timeto": {
+      "24373": 0.2,
+      "24376": 0.2
+    },
+    "uid": [
+      13018035
+    ]
+  }
+}

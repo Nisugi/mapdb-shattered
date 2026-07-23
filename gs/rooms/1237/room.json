@@ -1,0 +1,57 @@
+{
+  "room": {
+    "id": 1237,
+    "title": [
+      "[Vipershroud, Brackish Stream]"
+    ],
+    "description": [
+      "The stream widens here, forming a small swamp.  Biting flies latch onto anything remotely alive, sucking the life-giving blood out with gusto.  Although the trees are sparser in this area, those that have survived are huge, continuing to block the moonlight with their spreading upper branches.",
+      "The stream widens here, forming a small swamp.  Biting flies latch onto anything remotely alive, sucking the life-giving blood out with gusto.  Although the trees are sparser in this area, those that have survived are huge, continuing to block the sunlight with their spreading upper branches."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Vipershroud",
+    "wayto": {
+      "1236": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'southwest'; waitrt?",
+      "1238": ";e fput 'incant 506' if !checkspell(506) and Spells.wizard >= 6 and checkmana(6)\nmove 'north'; waitrt?"
+    },
+    "timeto": {
+      "1236": 5.0,
+      "1238": 5.0
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      174,
+      634,
+      184,
+      644
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue water lily",
+      "blue whortleberry",
+      "bolmara lichen",
+      "bur-clover root",
+      "creature:dark panther",
+      "creature:tree viper",
+      "murdroot",
+      "some aloeas stem",
+      "some bur-clover root",
+      "some reeds",
+      "some wingstem root",
+      "stalk of cattail",
+      "strand of seaweed",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "white water lily",
+      "wild gooseberry",
+      "wingstem root",
+      "yellow water lily"
+    ],
+    "uid": [
+      2190030
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19309,
+    "title": [
+      "[Feywrot Mire, Banyan Cirque]"
+    ],
+    "description": [
+      "Small shrubs of dwarven cypress have been trimmed back to demarcate an obstacle-free line of travel.  Wooden planters with fresh coats of blue and white paint line the walkways to small buildings beside the path.  The quaint flower plantings within them, however, might look a bit cheerier were they not filled with the carnivorous blooms of glistening sundews."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19306": "east",
+      "19310": "go building",
+      "19311": "go tent",
+      "19312": "southwest"
+    },
+    "timeto": {
+      "19306": 0.2,
+      "19310": 0.2,
+      "19311": 0.2,
+      "19312": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      559,
+      167,
+      596,
+      203
+    ]
+  }
+}

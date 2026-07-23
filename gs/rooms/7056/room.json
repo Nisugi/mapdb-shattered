@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 7056,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "An occasional hint of fresh air wafts through this section of tunnel, which it stretches off in three directions as far as your eyes can see."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest, northwest"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7055": "northwest",
+      "7057": "east",
+      "7059": "southwest"
+    },
+    "timeto": {
+      "7055": 0.2,
+      "7057": 0.2,
+      "7059": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      377,
+      792,
+      387,
+      802
+    ],
+    "tags": [
+      "cave moss",
+      "creature:roater",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some cave moss",
+      "some wingstem root",
+      "some wolifrew lichen",
+      "wingstem root",
+      "withered black mushroom",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      42517
+    ]
+  }
+}

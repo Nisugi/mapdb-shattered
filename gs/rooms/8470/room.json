@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8470,
+    "title": [
+      "[Twisted Trail]"
+    ],
+    "description": [
+      "A gust of moisture-heavy wind buffets you, nearly knocking you off the ledge you stand on.  Set back on the rock shelf is what appears to be a ruined temple.  The remnants of colored glass hang in the windows, and the doorway is empty.  A warped and faded wooden sign lies on the ground before the building, set at an odd angle that suggests it was ripped from the face of the structure."
+    ],
+    "paths": [
+      "Obvious paths: down"
+    ],
+    "location": "the Temple of Love",
+    "wayto": {
+      "8469": "down",
+      "8471": "go doorway"
+    },
+    "timeto": {
+      "8469": 0.2,
+      "8471": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      305,
+      905,
+      315,
+      915
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:nedum vereri",
+      "creature:wolfshade",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      2155011
+    ]
+  }
+}

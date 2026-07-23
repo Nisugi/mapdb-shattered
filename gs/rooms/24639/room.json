@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24639,
+    "title": [
+      "[Seethe Naedal, Rocky Trail]"
+    ],
+    "description": [
+      "Rough and uneven, the path splits away from the plateau and begins to traverse upward.  Either side is lined with green shrubbery surrounded by a frond of spindly fern.  A few sparce fir trees jut out of the ground at odd angles, breaking up the terrain."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "Ta'Illistim",
+    "wayto": {
+      "4950": "go trail",
+      "24640": "north"
+    },
+    "timeto": {
+      "4950": 0.2,
+      "24640": 0.2
+    },
+    "uid": [
+      13205001
+    ]
+  }
+}

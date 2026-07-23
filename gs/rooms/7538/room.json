@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 7538,
+    "title": [
+      "[Catacombs, Upward Tunnel]"
+    ],
+    "description": [
+      "This chamber seems artificial in some way you can't quite place.  The walls are still smooth, but the whole room is shaped like a teardrop laid sideways, narrowing to a small opening at its eastern end.  In the middle of the western wall is a very small, gothic-style wooden plank door with a brass sign on it."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "7537": "east",
+      "7563": "go door"
+    },
+    "timeto": {
+      "7537": 0.2,
+      "7563": 0.2
+    },
+    "image": "wl-catacombs-1264234799.png",
+    "image_coords": [
+      394,
+      1341,
+      404,
+      1351
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave gnome",
+      "creature:fire salamander",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      46033
+    ]
+  }
+}

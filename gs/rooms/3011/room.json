@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 3011,
+    "title": [
+      "[Arctic Tundra, High Plain]"
+    ],
+    "description": [
+      "Heavy snowdrifts hinder passage along the north side of the snow fort, making each step a worthy task.  Blowing snow covers your tracks behind you, leaving the tundra unmarked."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "the High Plains",
+    "wayto": {
+      "3010": "southwest",
+      "3012": "east"
+    },
+    "timeto": {
+      "3010": 0.2,
+      "3012": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      378,
+      693,
+      388,
+      703
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "azure iceblossom",
+      "bolmara lichen",
+      "bright green iceblossom",
+      "bright red iceblossom",
+      "calamintha blossom",
+      "crowberry",
+      "edelweiss",
+      "fiery red iceblossom",
+      "golden aster",
+      "ice blue iceblossom",
+      "iceblossoms",
+      "ironfern root",
+      "lavender iceblossom",
+      "light red iceblossom",
+      "lingonberry",
+      "orange rowanberry",
+      "pale green iceblossom",
+      "pale thornberry",
+      "pale violet iceblossom",
+      "peach iceblossom",
+      "pennyroyal stem",
+      "pink iceblossom",
+      "red winterberry",
+      "rockberry",
+      "sassafras leaf",
+      "silver iceblossom",
+      "small loganberry",
+      "snow lily",
+      "snowberries",
+      "soft orange iceblossom",
+      "some angelica root",
+      "some pennyroyal stem",
+      "sprig of edelweiss",
+      "sweetfern stalk",
+      "tundra grass",
+      "valerian root",
+      "wingstem root",
+      "winter rose"
+    ],
+    "uid": [
+      4129021
+    ]
+  }
+}

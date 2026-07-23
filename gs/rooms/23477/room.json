@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 23477,
+    "title": [
+      "[Sorcerer Guild, Storeroom]"
+    ],
+    "description": [
+      "Tidy rows of shelving line the walls here, spanning from floor to ceiling and completely stocked with alchemic ingredients.  A pair of giant luminescent toadstools shed a soft white light in opposite corners of the storeroom.  Shadows linger in the area beyond a short tunnel."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "23475": "go tunnel"
+    },
+    "timeto": {
+      "23475": 0.2
+    },
+    "image": "en-zul-sorcerer_guild-1405076623.png",
+    "image_coords": [
+      341,
+      601,
+      380,
+      639
+    ],
+    "tags": [
+      "sorcerer alchemy shop",
+      "Zul Logoth sorcerer alchemy shop"
+    ],
+    "uid": [
+      668019
+    ]
+  }
+}

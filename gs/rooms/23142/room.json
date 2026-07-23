@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23142,
+    "title": [
+      "[Stay Tuned]"
+    ],
+    "description": [
+      "A soft, somber refrain drifts throughout the edifice, originating from a trio of faceless minstrels in the corner of the room.  A lone arrachd figure sits near a high shelf, plucking the strings of his mandolin while resting upon a giant burgundy pillow.  A crystalline red glass display case stands near a warped wooden door."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22815": "go door",
+      "23541": "go partition"
+    },
+    "timeto": {
+      "22815": 0.2,
+      "23541": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084661
+    ]
+  }
+}

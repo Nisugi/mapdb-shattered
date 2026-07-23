@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22385,
+    "title": [
+      "[Jousting Fields, Viewing Stands]"
+    ],
+    "description": [
+      "Plum-stained iron poles along the perimeter tether a variety of silk kites, each one embroidered with the image of a dragon rising high into the air.  The benches have been painted in a similarly vivid palette, the swirls of paint depicting a dragon and unicorn locked in combat, each creature inset with eyes of polished stone.  The continuous barrage of color collides with the additional din of the market and joust, creating an almost overwhelming atmosphere."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22304": "east",
+      "22386": "west"
+    },
+    "timeto": {
+      "22304": 0.2,
+      "22386": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      730,
+      670,
+      774,
+      713
+    ],
+    "uid": [
+      8208721
+    ]
+  }
+}

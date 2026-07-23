@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 3047,
+    "title": [
+      "[Icemule Trace, Exterior]"
+    ],
+    "description": [
+      "Needles of the nearby conifers lie scattered on the otherwise clear path.  A bright yellow scabbard hangs from an exposed limb, swinging gently in the chill wind."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "3041": "north",
+      "3048": "south"
+    },
+    "timeto": {
+      "3041": 0.2,
+      "3048": 0.2
+    },
+    "image": "imt-south_gate-1647231707.png",
+    "image_coords": [
+      560,
+      466,
+      570,
+      476
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      4050315
+    ]
+  }
+}

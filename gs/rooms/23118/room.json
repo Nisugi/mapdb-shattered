@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 23118,
+    "title": [
+      "[The Vamped Vault]"
+    ],
+    "description": [
+      "Dusky, autumnal shades of carnelian, gold, and foxfire green pour through stained glass window panes encircling the elongated vault, the blanched stone flooring dappled in the warm tones.  A raised beveled ledge solidly frames the bare walls, adjacent to a finely woven rowan case and a massive cast iron cauldron resting at the center of the space."
+    ],
+    "paths": [
+      "Obvious exits: north, out"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22945": "out",
+      "23119": "north"
+    },
+    "timeto": {
+      "22945": 0.2,
+      "23119": 0.2
+    },
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8084525
+    ]
+  }
+}

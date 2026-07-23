@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 14871,
+    "title": [
+      "[Meadow, Forest's Edge]"
+    ],
+    "description": [
+      "The meadow fades into forest here as magnificent trees, keepers of ancient secrets, rise up on either side of the trail.  Lush grasses gradually give way to ferns and berry bushes, and the rustling of small animals occasionally breaks the tranquility of the woodland."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "14869": "west",
+      "14872": "go path"
+    },
+    "timeto": {
+      "14869": 0.2,
+      "14872": 0.2
+    },
+    "image": "wl-halcyon_hills-1617459871.png",
+    "image_coords": [
+      533,
+      353,
+      555,
+      377
+    ],
+    "uid": [
+      101133
+    ]
+  }
+}

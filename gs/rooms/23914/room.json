@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23914,
+    "title": [
+      "[Moonsedge Castle, Library]"
+    ],
+    "description": [
+      "Positioned between two wide picture windows is an ancient Olbin spruce scroll rack.  The scrolls within give off a scent that is both acrid and dry, a strange commingling of sour preservative and dusty old parchment.  Sinuous patterns in scarlet swirl through the window panes, making the rack look as if it is at the center of an eruption of color."
+    ],
+    "paths": [
+      "Obvious exits: east, southwest"
+    ],
+    "location": "Moonsedge",
+    "wayto": {
+      "23913": "east",
+      "23915": "southwest"
+    },
+    "timeto": {
+      "23913": 0.2,
+      "23915": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      987,
+      468,
+      1007,
+      485
+    ],
+    "uid": [
+      4577236
+    ]
+  }
+}

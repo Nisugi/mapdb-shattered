@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 20141,
+    "title": [
+      "[Alhan'aht River, Bamboo Corner]"
+    ],
+    "description": [
+      "Dense green shrouds the river path almost into obscurity, where ferns hang down in large clumps and shoots of growth pop up from the moist, mud-ridden soil.  Sailing along smoothly, the river streams past to one side, its calm surface barely marred by the current.  From high up in the canopy, far above the tall bamboo shoots that reach up into the cover of foliage, the sounds of birds calling out fill the air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "the environs of the Saewehna Lagoon",
+    "wayto": {
+      "20140": "west",
+      "20142": "northeast",
+      "20164": "go tree"
+    },
+    "timeto": {
+      "20140": 0.2,
+      "20142": 0.2,
+      "20164": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      1921,
+      1521,
+      1939,
+      1539
+    ]
+  }
+}

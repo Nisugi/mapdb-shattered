@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 6818,
+    "title": [
+      "[Wehntoph, Northern Face]"
+    ],
+    "description": [
+      "The peak of the mountain can be seen from this ledge, still high above you.  The wind comes to greet you, its touch fierce and unwelcome.  An occasional lightning flash fills the sky, though only this mountain peak seems clouded."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest, down"
+    ],
+    "location": "the northern slopes of Wehntoph",
+    "wayto": {
+      "6817": "down",
+      "6819": "southwest",
+      "6820": "southeast"
+    },
+    "timeto": {
+      "6817": 0.2,
+      "6819": 0.2,
+      "6820": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      590,
+      1386,
+      600,
+      1396
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:ogre warrior",
+      "creature:puma",
+      "creature:wind witch",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      4302030
+    ]
+  }
+}

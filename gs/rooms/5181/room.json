@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 5181,
+    "title": [
+      "[Vornavian Coast, North Beach]"
+    ],
+    "description": [
+      "Several large trees lie on the beach near the cliff face, toppled by years of erosion, and eventually brought down by their own weight.  Unseen critters can be heard darting about under cover of the fallen timbers.",
+      "Several large trees lie on the beach near the cliff face, toppled by years of erosion, and eventually brought down by their own weight.  Seagulls and crows fly into and out of the clump of trees, and other unseen critters dart about under cover of the fallen timbers."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "the Vornavian Coast",
+    "wayto": {
+      "5179": "southeast",
+      "5182": "northwest"
+    },
+    "timeto": {
+      "5179": 0.2,
+      "5182": 0.2
+    },
+    "image": "vo-north_beach-1264234799.png",
+    "image_coords": [
+      396,
+      196,
+      406,
+      206
+    ],
+    "tags": [
+      "acantha leaf",
+      "black trafel mushroom",
+      "blue trafel mushroom",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "small wild rose",
+      "soft white mushroom",
+      "sprig of wild lilac",
+      "stalk of cattail",
+      "striped heart mushroom",
+      "wavepetal blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "withered black mushroom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      4202313
+    ]
+  }
+}

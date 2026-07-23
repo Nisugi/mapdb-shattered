@@ -1,0 +1,49 @@
+{
+  "room": {
+    "id": 3027,
+    "title": [
+      "[Arctic Tundra, High Plain]"
+    ],
+    "description": [
+      "Rough tundra grass grows at the base of the south castle wall, sheltered from the elements.  A small pile of stones rests here, carefully arranged into a pyramid of unknown origin."
+    ],
+    "paths": [
+      "Obvious paths: east, northwest"
+    ],
+    "location": "the High Plains",
+    "wayto": {
+      "3010": "northwest",
+      "3028": "east"
+    },
+    "timeto": {
+      "3010": 0.2,
+      "3028": 0.2
+    },
+    "image": "imt-east_west_north_gates-1668398077.png",
+    "image_coords": [
+      376,
+      916,
+      386,
+      926
+    ],
+    "tags": [
+      "angelica root",
+      "arctic moss",
+      "calamintha blossom",
+      "ironfern root",
+      "pale thornberry",
+      "pennyroyal stem",
+      "red winterberry",
+      "sassafras leaf",
+      "small loganberry",
+      "snowberries",
+      "some valerian root",
+      "sweetfern stalk",
+      "valerian root",
+      "winter rose"
+    ],
+    "uid": [
+      4129016
+    ]
+  }
+}

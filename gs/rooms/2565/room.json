@@ -1,0 +1,50 @@
+{
+  "room": {
+    "id": 2565,
+    "title": [
+      "[Glatoph, Glacier]"
+    ],
+    "description": [
+      "Although the flying snow makes it difficult to tell, you seem to be going around a large hill.  Wind whips through the valley, the chill cutting straight to the bone.  You wonder briefly if you still have feet, or if they've frozen off."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest"
+    ],
+    "location": "Glatoph",
+    "wayto": {
+      "2564": "east",
+      "2566": "southwest"
+    },
+    "timeto": {
+      "2564": 0.2,
+      "2566": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      865,
+      483,
+      875,
+      493
+    ],
+    "tags": [
+      "angelica root",
+      "creature:arctic titan",
+      "creature:frost giant",
+      "creature:ice troll",
+      "creature:snow crone",
+      "deep purple shockroot",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some valerian root",
+      "sprig of holly",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root"
+    ],
+    "uid": [
+      2153004
+    ]
+  }
+}

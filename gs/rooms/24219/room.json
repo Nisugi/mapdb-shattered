@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24219,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Cinnabar crystal starbursts bloom like fiery flowers all along the grooved stone passage, though those that cower in the shadows of the uneven walls have fared better than the shattered remnants littering the central path.  Patches of silver-grey ore caught within the surrounding rock sparkle with metallic luster.  The tunnel ceiling rises to the southeast, peaking sharply as it opens into a natural chamber."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24218": "northwest",
+      "24306": "southeast"
+    },
+    "timeto": {
+      "24218": 0.2,
+      "24306": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1147,
+      518,
+      1169,
+      543
+    ],
+    "uid": [
+      13041112
+    ]
+  }
+}

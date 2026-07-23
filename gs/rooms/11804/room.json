@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11804,
+    "title": [
+      "[Ta'Faendryl Approach]"
+    ],
+    "description": [
+      "Two massive granite sentinels reach toward the sky, flanking the road as it moves to the west.  The sentinels are highly weathered, and their surfaces are pitted and cracked.  No method of circumventing the sentinels presents itself if one wishes to continue along the road in a western direction.  One must pass between the sentinels.  To the southeast the road enters a spacious mud plain."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Old Ta'Faendryl",
+    "wayto": {
+      "11805": "southeast"
+    },
+    "timeto": {
+      "11805": 0.2
+    },
+    "image": "en-old_ta_faendryl-1264234799.png",
+    "image_coords": [
+      384,
+      1080,
+      394,
+      1090
+    ],
+    "tags": [
+      "some pothinir grass",
+      "some wingstem root"
+    ],
+    "uid": [
+      17000001
+    ]
+  }
+}

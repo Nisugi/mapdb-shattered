@@ -1,0 +1,62 @@
+{
+  "room": {
+    "id": 6140,
+    "title": [
+      "[Upper Krag Slopes]"
+    ],
+    "description": [
+      "A single, scraggly bush struggles for existence amid the barren rocks littering the mountainside.  As the incline grows steeper, the air becomes colder and clammier.  There is nothing that distinguishes one path from another."
+    ],
+    "paths": [
+      "Obvious paths: northeast, east, west, northwest"
+    ],
+    "location": "the Krag slopes",
+    "wayto": {
+      "6137": "east",
+      "6141": "west",
+      "6144": "northeast",
+      "6145": "northwest"
+    },
+    "timeto": {
+      "6137": 0.2,
+      "6141": 0.2,
+      "6144": 0.2,
+      "6145": 0.2
+    },
+    "image": "wl-wehntoph-1310775397.png",
+    "image_coords": [
+      759,
+      892,
+      795,
+      928
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:krag dweller",
+      "creature:krag yeti",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some bolmara lichen",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      495103
+    ]
+  }
+}

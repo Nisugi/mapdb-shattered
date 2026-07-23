@@ -1,0 +1,67 @@
+{
+  "room": {
+    "id": 6473,
+    "title": [
+      "[Gryphon Holding]"
+    ],
+    "description": [
+      "Marsh grasses and bracken almost hide a half dozen wooden gravemarkers on this slope of the hillock.  The stone tower looms at the top of the rise, but to the south the slope of the hillock appears less steep."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "6472": "northwest",
+      "6474": "climb slope",
+      "6475": "south"
+    },
+    "timeto": {
+      "6472": 0.2,
+      "6474": 0.2,
+      "6475": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      71,
+      694,
+      81,
+      704
+    ],
+    "tags": [
+      "angelica root",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "bright red teaberry",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "marallis berry",
+      "oak twig",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "slender twig",
+      "soft white mushroom",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of chicory",
+      "sticks",
+      "sweetfern stalk",
+      "tkaro root",
+      "tree bark",
+      "twisted twig",
+      "valerian root",
+      "white hook mushroom",
+      "wild pink geranium",
+      "willow twig",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yew twig"
+    ],
+    "uid": [
+      18057005
+    ]
+  }
+}

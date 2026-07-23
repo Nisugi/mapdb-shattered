@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 8290,
+    "title": [
+      "[Lower Trollfang, Clearing]"
+    ],
+    "description": [
+      "Your sense of direction fails you somewhat along this path, caught as you are between the oddly similar thatch-roofed huts that frequently dot the clearing."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southwest, west"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8288": "east",
+      "8291": "go hut",
+      "8292": "west",
+      "8298": "north"
+    },
+    "timeto": {
+      "8288": 0.2,
+      "8291": 0.2,
+      "8292": 0.2,
+      "8298": 0.2
+    },
+    "image": "wl-spider_temple-1264234799.png",
+    "image_coords": [
+      988,
+      853,
+      998,
+      863
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:arachne servant",
+      "creature:major spider",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      12034
+    ]
+  }
+}

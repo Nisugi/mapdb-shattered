@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 858,
+    "title": [
+      "[Whistler's Pass, Talus Slope]"
+    ],
+    "description": [
+      "Navigating along the talus field is treacherous.  The rocks are angular and rendered unstable by the trickle of frigid alpine water that seeps between them."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "Whistler's Pass",
+    "wayto": {
+      "857": "northeast",
+      "859": "south"
+    },
+    "timeto": {
+      "857": 0.2,
+      "859": 0.2
+    },
+    "image": "en-whistlers_pass-1639036092.png",
+    "image_coords": [
+      973,
+      1149,
+      983,
+      1159
+    ],
+    "tags": [
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "fiddlehead fern",
+      "ironfern root",
+      "small wild rose",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild strawberry",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      13016015
+    ]
+  }
+}

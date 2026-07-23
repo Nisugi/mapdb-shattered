@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 22071,
+    "title": [
+      "[Fjallarhaart, Ruins]"
+    ],
+    "description": [
+      "The buzzing of flies is a constant drone in the air.  Bodies of fallen gigas warriors are black with them and seem to move of their own volition as the shiftless swarms fight over the bodies.  Sickly sweet, the melange of rot and burnt flesh is choking despite the open air."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southwest"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "22070": "northeast",
+      "22072": "southwest"
+    },
+    "timeto": {
+      "22070": 0.2,
+      "22072": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      242,
+      760,
+      256,
+      775
+    ],
+    "tags": [
+      "arctic brambles",
+      "bearberries",
+      "blue whortleberry",
+      "blueberries",
+      "bright red teaberry",
+      "broken twig",
+      "cothinar flower",
+      "crowberry",
+      "ironfern root",
+      "lingonberry",
+      "rockberry",
+      "small wild rose",
+      "sprig of larkspur",
+      "sprig of wild lilac",
+      "stalk of chicory",
+      "sunburst blossom",
+      "wild chokecherry",
+      "wild strawberry",
+      "wingstem root",
+      "wintergreen leaf"
+    ],
+    "uid": [
+      7503328
+    ]
+  }
+}

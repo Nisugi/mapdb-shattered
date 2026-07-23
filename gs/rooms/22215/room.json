@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22215,
+    "title": [
+      "[Atoll, Inner Edge]"
+    ],
+    "description": [
+      "Ivory and obsidian stones alternate along a path leading up to a yellow barrier.  The air surrounding the barrier ripples and wavers, distorting the ruins just visible on the other side.  Hollowed out stones stained crimson line the barrier, each holding a humanoid skull as a warning to those who enter.",
+      "Ivory and obsidian stones alternate along a path leading up to a red barrier.  The air surrounding the barrier ripples and wavers, distorting the ruins just visible on the other side.  Hollowed out stones stained crimson line the barrier, each holding a humanoid skull as a warning to those who enter."
+    ],
+    "paths": [
+      "Obvious paths: north"
+    ],
+    "location": "the Atoll",
+    "wayto": {
+      "22210": "north",
+      "22217": ";e color_moves = {'blue' => 'n,sw,sw', 'black' => 'n,sw,sw,sw,s,se', 'red' => 'n,se,se', 'yellow' => 'n,se,se,se,s,sw'};GameObj.room_desc.find { |o| o.name =~ /(blue|black|yellow|red) barrier/ };color = $1;move_order = color_moves[color].split(',');move_order.each { |w| move(w) };move('go grotto');fput 'touch crystal';move('out');move_order.reverse.each { |w| move(reverse_direction(w)) };move('go barrier')"
+    },
+    "timeto": {
+      "22210": 0.2,
+      "22217": 0.2
+    },
+    "image": "kf-atoll-1652294074.jpg",
+    "image_coords": [
+      287,
+      160,
+      318,
+      189
+    ],
+    "tags": [
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "strand of seaweed",
+      "wavepetal blossom",
+      "yabathilium fruit"
+    ],
+    "uid": [
+      7138115
+    ]
+  }
+}

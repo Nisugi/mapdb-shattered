@@ -1,0 +1,43 @@
+{
+  "room": {
+    "id": 12165,
+    "title": [
+      "[The Rift]"
+    ],
+    "description": [
+      "Slime and liquid drip from the close walls of the circular tunnel.  Your footing is precarious, as a rivulet runs through the area.  Low, regular thudding fills your ears, and a smell not unlike a slaughterhouse drifts in on a breeze."
+    ],
+    "paths": [
+      "Obvious paths: north, east, southeast, southwest",
+      "Obvious exits: north, east, southeast, southwest"
+    ],
+    "location": "the Rift",
+    "wayto": {
+      "2579": ";e start_room = [ 12162, 12207, 12170, 12209, 12215, 12210, 12159, 12165, 12206, 12173, 12208, nil, 12160, 12211 ]; dirs = [ 'northwest', 'north', 'northeast', 'northwest', 'northeast', 'northwest', 'northeast', 'north', 'northwest', 'west', 'east', 'northeast', 'northwest', 'northeast' ]; if index = start_room.index(Room.current.id); until checkloot.include?('thread'); move dirs[index]; index += 1; index = 0 if index >= dirs.length; end; move 'climb thread'; waitrt?; fput 'stand'; else; echo 'error: mini-script expected a different room'; end; $go2_restart = true",
+      "12159": "southwest",
+      "12206": "north",
+      "12207": "east",
+      "12208": "southeast"
+    },
+    "timeto": {
+      "2579": 6.8,
+      "12159": 0.2,
+      "12206": 0.2,
+      "12207": 0.2,
+      "12208": 0.2
+    },
+    "image": "imt-rift-1554575848.png",
+    "image_coords": [
+      964,
+      1163,
+      974,
+      1173
+    ],
+    "tags": [
+      "withered deathblossom"
+    ],
+    "uid": [
+      4570002
+    ]
+  }
+}

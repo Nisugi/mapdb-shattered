@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 7670,
+    "title": [
+      "[Sea Cave, Steep Incline]"
+    ],
+    "description": [
+      "Numerous outcroppings on this steep incline provide convenient footholds.  The stone is dry and dusty.  You spot a small beetle scurrying nervously from rock to rock."
+    ],
+    "paths": [
+      "Obvious exits: up, down"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7669": "down",
+      "7671": "up"
+    },
+    "timeto": {
+      "7669": 0.2,
+      "7671": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      952,
+      439,
+      962,
+      449
+    ],
+    "tags": [
+      "creature:shelfae chieftain",
+      "creature:shelfae soldier",
+      "meta:forage-sensed:day:2022-09",
+      "no forageables"
+    ],
+    "uid": [
+      84412
+    ]
+  }
+}

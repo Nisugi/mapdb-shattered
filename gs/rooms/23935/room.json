@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 23935,
+    "title": [
+      "[Moonsedge Castle, Ward]"
+    ],
+    "description": [
+      "The flagstones split into two distinct paths, one bending north toward the mouth of a small training yard sheltered by the castle walls.  Overgrown with grasses and weeds, the pathway is uncertain.  A clearer trail toward the castle's entrance leads past a dark tower stationed along the curtain wall."
+    ],
+    "paths": [
+      "Obvious paths: north, east, west"
+    ],
+    "location": "Moonsedge",
+    "climate": "cold, dry",
+    "terrain": "hard, flat",
+    "wayto": {
+      "23934": "east",
+      "23936": "go tower",
+      "23937": "west",
+      "23939": "north"
+    },
+    "timeto": {
+      "23934": 0.2,
+      "23936": 0.2,
+      "23937": 0.2,
+      "23939": 0.2
+    },
+    "image": "moonsedge.png",
+    "image_coords": [
+      926,
+      827,
+      947,
+      847
+    ],
+    "tags": [
+      "calmintha flower",
+      "meta:forage-sensed",
+      "meta:forage-sensed:day:2023-01"
+    ],
+    "uid": [
+      4577119
+    ]
+  }
+}

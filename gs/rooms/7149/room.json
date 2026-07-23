@@ -1,0 +1,38 @@
+{
+  "room": {
+    "id": 7149,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Sticky cobwebs cling to your face, despite your best efforts to brush them away.  The webbing is tougher and stickier than any you've ever encountered before.  A small pot set high on a wall sheds a flickering light over the area, just enough to turn the webs into shadowy traps.",
+      "Sticky cobwebs cling to your face despite your best efforts to brush them away.  The webbing is tougher and stickier than any you've ever encountered before.  A small pot set high on a wall sheds a flickering light over the area, just enough to turn the webs into shadowy traps."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "7147": "northeast",
+      "7150": "south"
+    },
+    "timeto": {
+      "7147": 0.2,
+      "7150": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      872,
+      527,
+      882,
+      537
+    ],
+    "tags": [
+      "creature:kiramon defender",
+      "creature:kiramon worker"
+    ],
+    "uid": [
+      41013
+    ]
+  }
+}

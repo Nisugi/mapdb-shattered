@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24443,
+    "title": [
+      "[Giant's Ridge, Winding Path]"
+    ],
+    "description": [
+      "Steep rises and severe dips in the rocky hills makes travel along this winding path an exhausting undertaking.  Short-lived periods of moonlight peek through ominous storm clouds and cast an illuminating glow upon the darkened land, only to be eclipsed once again by the monopolizing tempest."
+    ],
+    "paths": [
+      "Obvious paths: southeast, southwest"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24444": "southwest",
+      "24442": "southeast"
+    },
+    "timeto": {
+      "24444": 0.2,
+      "24442": 0.2
+    },
+    "uid": [
+      13150209
+    ]
+  }
+}

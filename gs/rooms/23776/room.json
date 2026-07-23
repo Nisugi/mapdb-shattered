@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 23776,
+    "title": [
+      "[The Frostmain, Shore]"
+    ],
+    "description": [
+      "Frigid winds whip the black sand shoreline as it clings to sheer, dark bluffs of basalt as if pinned between the stone and sea.  Salt is heavy on the icy breeze.  Leading up to an old dock of time-silvered wood, the stone-strewn sands are spattered with white droppings.  A switchback trail climbs to the lip of a ridge crowning the bluffs."
+    ],
+    "paths": [
+      "Obvious paths: none"
+    ],
+    "location": "Frostmain Docks",
+    "wayto": {
+      "23775": "go trail",
+      "23784": "go dock"
+    },
+    "timeto": {
+      "23775": 0.2,
+      "23784": 0.2
+    },
+    "image": "imt_Road_to_Moonsedge_2.png",
+    "image_coords": [
+      2013,
+      1247,
+      2088,
+      1320
+    ],
+    "tags": [
+      "handler"
+    ],
+    "uid": [
+      7133001
+    ]
+  }
+}

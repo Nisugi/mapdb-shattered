@@ -1,0 +1,61 @@
+{
+  "room": {
+    "id": 1328,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "The trail swings eastward around a hill, saving the legs of the oxen pulling the laden wagons from the extra strain the slope would provide.  Moonlight reflects off something on the top of the hill.",
+      "The trail swings eastward around a hill, saving the legs of the oxen pulling the laden wagons from the extra strain the slope would provide.  Sunlight reflects off something on the top of the hill."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest, up"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1327": "northwest",
+      "1329": "southwest",
+      "9318": "up"
+    },
+    "timeto": {
+      "1327": 0.2,
+      "1329": 0.2,
+      "9318": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      233,
+      793,
+      243,
+      803
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024005
+    ]
+  }
+}

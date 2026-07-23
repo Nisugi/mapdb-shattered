@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 3606,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "You are feeling a bit uneasy as you walk around this part of the outer wall.  Glancing up, you notice the reason for this apprehension.  Several of the town militia are staring down at you from their guard posts high on the walls of the barricade.  Though you see no weapons, you are quite sure that each guard has one handy and is well versed in its use."
+    ],
+    "paths": [
+      "Obvious paths: north, southwest"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "3605": "north",
+      "3607": "southwest"
+    },
+    "timeto": {
+      "3605": 0.2,
+      "3607": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      1031,
+      119,
+      1041,
+      129
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "creature:coyote",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      9043
+    ]
+  }
+}

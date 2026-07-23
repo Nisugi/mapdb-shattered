@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 21468,
+    "title": [
+      "[Abbey, High Gallery]"
+    ],
+    "description": [
+      "Pale sunlight glints off the diamond-shaped panes in the windows running along the southern wall of the long gallery.  Bright-pigmented paintings depicting the surrounding lands in different seasons are spaced along the opposite wall.  One depicts the environs in high summer, the greenery verdant and the fields blossoming, with nary a hint of snow to be seen.",
+      "Silvery moonlight glints off the diamond-shaped panes in the windows running along the southern wall of the long gallery.  Bright-pigmented paintings depicting the surrounding lands in different seasons are spaced along the opposite wall.  One depicts the environs in high summer, the greenery verdant and the fields blossoming, with nary a hint of snow to be seen."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Abbey",
+    "wayto": {
+      "21467": "go stairs",
+      "21470": "east"
+    },
+    "timeto": {
+      "21467": 0.2,
+      "21470": 0.2
+    },
+    "image": "imt-Abbey_Map-1652211219.png",
+    "image_coords": [
+      267,
+      418,
+      321,
+      470
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      4132030
+    ]
+  }
+}

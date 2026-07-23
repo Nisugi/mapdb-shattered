@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 2429,
+    "title": [
+      "[Clovertooth Hall, Main Lobby]"
+    ],
+    "description": [
+      "A dark marble statue occupies the center of this expansive public space, its height drawing attention to the dome that rises two stories overhead.  The white stone floor and walls echo with the purposeful footsteps of citizens moving around the building, and with the brisk conversation of those who occupy the benches along the walls.  Two large windows flank the wide entryway, bathing the lobby in a soft and calming light.",
+      "A dark marble statue occupies the center of this expansive public space, its height drawing attention to the dome that rises two stories overhead.  Silence hangs heavy on the night air, and the few citizens moving around the building do so with an air of dour resignation.  A few benches stand empty along the walls, which reflect the silvered moonlight that streams through the two entryside windows.",
+      "A dark riverstone statue occupies the center of the expansive public space, its height drawing attention to the dome that rises two stories overhead.  Silence hangs heavy on the night air, and the few citizens moving around the building do so with an air of dour resignation.  A few benches stand empty along the walls, which reflect the silvered moonlight that streams through the two entryside windows."
+    ],
+    "paths": [
+      "Obvious exits: north, east, west, out"
+    ],
+    "location": "Icemule Trace",
+    "wayto": {
+      "2428": "out",
+      "2430": "west",
+      "23247": "east",
+      "23258": "go staircase",
+      "23267": "north"
+    },
+    "timeto": {
+      "2428": 0.2,
+      "2430": 0.2,
+      "23247": 0.2,
+      "23258": 0.2,
+      "23267": 0.2
+    },
+    "image": "imt-Clovertooth_Hall-1615305972.png",
+    "image_coords": [
+      774,
+      1372,
+      874,
+      1464
+    ],
+    "tags": [
+      "meta:mapcategory:Icemule Trace",
+      "meta:mapname:Icemule Trace - Clovertooth Hall",
+      "meta:mapshortname:Clovertooth Hall",
+      "node"
+    ],
+    "uid": [
+      4043031
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "room": {
+    "id": 7735,
+    "title": [
+      "[Mossy Caverns, Tunnel]"
+    ],
+    "description": [
+      "The tunnel descends gently downwards and to the south.  The walls are covered in a strange green moss, which glows with an eerie luminescence.  Just ahead, the tunnel opens into a brightly-lit cavern."
+    ],
+    "paths": [
+      "Obvious exits: south"
+    ],
+    "location": "the Coastal Cliffs",
+    "wayto": {
+      "7734": "go opening",
+      "7736": "south"
+    },
+    "timeto": {
+      "7734": 0.2,
+      "7736": 0.2
+    },
+    "image": "wl-coastal_cliffs-1264234799.png",
+    "image_coords": [
+      947,
+      1074,
+      957,
+      1084
+    ],
+    "tags": [
+      "black trafel mushroom",
+      "bur-clover root",
+      "cave moss",
+      "creature:dark vysan",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pothinir grass",
+      "some bur-clover root",
+      "some cave moss",
+      "some pothinir grass",
+      "withered black mushroom"
+    ],
+    "uid": [
+      4381002
+    ]
+  }
+}

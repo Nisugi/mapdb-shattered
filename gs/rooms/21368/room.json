@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 21368,
+    "title": [
+      "[Dark Cavern]"
+    ],
+    "description": [
+      "Large torches burn brightly on either side of the walls, illuminating the thin rivulets of water that trickle down silently from tiny cracks upon the ceiling.  Several twisting tunnels branch out in different directions from here, leading into the darkness.  The outlines of shallow footprints dot the earthen floor, trailing off into the winding corridors of stone."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south"
+    ],
+    "location": "the southern part of Solhaven",
+    "wayto": {
+      "21367": "south",
+      "21369": "northeast"
+    },
+    "timeto": {
+      "21367": 0.2,
+      "21369": 0.2
+    }
+  }
+}

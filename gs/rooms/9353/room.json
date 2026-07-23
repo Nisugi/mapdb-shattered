@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 9353,
+    "title": [
+      "[Ravine]"
+    ],
+    "description": [
+      "A glance upwards reveals a steep drop from above to the rocky floor of the ravine.  The sides rise so high that most of the ravine is cast in total darkness.  A small stream trickles past, seemingly in no hurry to get anywhere, though the depth of the ravine attests that this was not always so.",
+      "A glance upwards reveals a steep drop from above to the rocky floor of the ravine.  The sides rise so high that most of the ravine is cast in a murky shade unless at high noon.  A small stream trickles past, seemingly in no hurry to get anywhere, though the depth of the ravine attests that this was not always so."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "the Cairnfang",
+    "wayto": {
+      "9352": "go entrance",
+      "9354": "northwest"
+    },
+    "timeto": {
+      "9352": 0.2,
+      "9354": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      1060,
+      220,
+      1072,
+      232
+    ],
+    "tags": [
+      "acantha leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright red teaberry",
+      "calamia fruit",
+      "creature:mist wraith",
+      "creature:revanant",
+      "daggerstalk mushroom",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "genkew mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "kylan berry",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "some talneo root",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "sunburst blossom",
+      "talneo root",
+      "water chestnut",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild chokecherry",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      630012
+    ]
+  }
+}

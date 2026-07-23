@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 20188,
+    "title": [
+      "[Shimmering Mists, Clearing]"
+    ],
+    "description": [
+      "Five giant pillars of smooth grey stone stand in the center of this circular clearing.  Deep white sand covers the entire area, which is free of the trees and vegetation that grow around the perimeter.  Unlike the rest of the jungle, this area is strangely quiet, with only the occasional cry of birds heard in the distance.  A dense canopy of mist lingers around the pillars, obscuring the sky above."
+    ],
+    "paths": [
+      "Obvious paths: east, southwest, west, northwest"
+    ],
+    "location": "the Shimmering Mists",
+    "wayto": {
+      "20185": "northwest",
+      "20187": "west",
+      "20189": "southwest",
+      "20190": "east"
+    },
+    "timeto": {
+      "20185": 0.2,
+      "20187": 0.2,
+      "20189": 0.2,
+      "20190": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      2079,
+      1899,
+      2100,
+      1919
+    ]
+  }
+}

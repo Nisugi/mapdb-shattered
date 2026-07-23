@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 21517,
+    "title": [
+      "[Wandering Eye Market, West]"
+    ],
+    "description": [
+      "Still busy despite the hour, traffic trickles in from the northwestern road through the cobblestone courtyard.  Wagons, mules, and heavily burdened workers have worn away some of the painting upon the cobblestone of the market, though some of the edges still display the black, cerulean, and azure hues.  A large flat-roofed tent with an enormous wooden sign hanging over its entry stands open for business along the western edges, while opposite a weathered oak building is brightly illuminated from within."
+    ],
+    "paths": [
+      "Obvious paths: north, east, south, northwest"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21488": "north",
+      "21490": "northwest",
+      "21518": "go building",
+      "21519": "go tent",
+      "21521": "south",
+      "21532": "east"
+    },
+    "timeto": {
+      "21488": 0.2,
+      "21490": 0.2,
+      "21518": 0.2,
+      "21519": 0.2,
+      "21521": 0.2,
+      "21532": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      340,
+      375,
+      353,
+      386
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118220
+    ]
+  }
+}

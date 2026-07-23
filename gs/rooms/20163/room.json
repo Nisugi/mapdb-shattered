@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 20163,
+    "title": [
+      "[Cloud Forest, Northern Cliffs]"
+    ],
+    "description": [
+      "Jutting out of the massive sandstone rise that protects the coastline, a spur circles to the east around one edge of a spectacular river-sourced waterfall.  Above that lateral ridge, the cliffs themselves rise in majestic verticality.  Forest trees and underbrush, however, impede full sight of the scope of their grandeur.  Grey eucalypti, perfectly content to stretch long roots into the sedimentary rock of the environs, lend the uniquely crisp scent of their foliage to the moisture-laden air."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Cloud Forest",
+    "wayto": {
+      "20155": "south",
+      "20162": "east"
+    },
+    "timeto": {
+      "20155": 0.2,
+      "20162": 0.2
+    },
+    "image": "ifw-wilds-1368242816.png",
+    "image_coords": [
+      600,
+      1600,
+      620,
+      1618
+    ]
+  }
+}

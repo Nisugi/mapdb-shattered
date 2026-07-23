@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 21817,
+    "title": [
+      "[Czeroth Labyrinth, Tunnel]"
+    ],
+    "description": [
+      "Winding deep into the earth, this tunnel is lined with ragged cracks throughout the strata.  The remnants of unwanted material left behind during excavation crowds the angled floor that winds southeast and southwest.  Inky darkness makes traversing through the area even more difficult and dangerous."
+    ],
+    "paths": [
+      "Obvious exits: southeast, southwest"
+    ],
+    "location": "the Czeroth Caverns",
+    "wayto": {
+      "21815": "southwest",
+      "21818": "southeast"
+    },
+    "timeto": {
+      "21815": 0.2,
+      "21818": 0.2
+    },
+    "image": "en-zul_czeroth.png",
+    "image_coords": [
+      345,
+      177,
+      368,
+      197
+    ],
+    "uid": [
+      13007206
+    ]
+  }
+}

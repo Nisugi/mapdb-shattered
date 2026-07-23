@@ -1,0 +1,21 @@
+{
+  "room": {
+    "id": 19057,
+    "title": [
+      "[In a Tiny Boat]"
+    ],
+    "description": [
+      "You are bobbing along in one of the tiny fishing boats used by the Gnolls."
+    ],
+    "paths": [
+      "Obvious exits: none"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19058": "go shore"
+    },
+    "timeto": {
+      "19058": 0.2
+    }
+  }
+}

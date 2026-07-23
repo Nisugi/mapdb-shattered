@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 18356,
+    "title": [
+      "[South Crossing, Forest]"
+    ],
+    "description": [
+      "The path moves away from the river to the west, wandering haphazardly through the trees.  Darkness permeates the forest, for little illumination is able to filter through the leafy canopy.  Only the areas cleared for homes recieve any light."
+    ],
+    "paths": [
+      "Obvious paths: northeast, west"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "18355": "west",
+      "18357": "northeast"
+    },
+    "timeto": {
+      "18355": 0.2,
+      "18357": 0.2
+    },
+    "image": "wl-homes-2-1264234799.png",
+    "image_coords": [
+      154,
+      766,
+      171,
+      784
+    ],
+    "uid": [
+      702212
+    ]
+  }
+}

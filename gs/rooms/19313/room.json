@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19313,
+    "title": [
+      "[Gurm's, A Dance with Flagons]"
+    ],
+    "description": [
+      "Brightly dyed strips of canvas comprise the walls of the conjoined tents.  Woven together and oiled against the elements, the sharp tang of their sealant is fresh and strong in the air.  A circular oak display rings the tentpole, littered with flagons crafted from wood and metal."
+    ],
+    "paths": [
+      "Obvious exits: east"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19311": "east",
+      "19312": "go flap"
+    },
+    "timeto": {
+      "19311": 0.2,
+      "19312": 0.2
+    }
+  }
+}

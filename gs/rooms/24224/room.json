@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24224,
+    "title": [
+      "[Kresh Warrens, Hewn Tunnel]"
+    ],
+    "description": [
+      "Glistening wetly, pale sediment collects at the lip of a ragged tear along the tunnel wall.  The thrum and roar of an underground watercourse booms and echoes from beyond the breach.  Rough striations of cloudy bluerock mottle the claw-riven stone, their sparkle muted by the heaviness of the misted air."
+    ],
+    "paths": [
+      "Obvious exits: northeast, southwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24225": "southwest",
+      "24223": "northeast"
+    },
+    "timeto": {
+      "24225": 0.2,
+      "24223": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      1045,
+      415,
+      1067,
+      441
+    ],
+    "uid": [
+      13041121
+    ]
+  }
+}

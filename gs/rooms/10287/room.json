@@ -1,0 +1,46 @@
+{
+  "room": {
+    "id": 10287,
+    "title": [
+      "[Briar Thicket]"
+    ],
+    "description": [
+      "Thick wooden planks support the walls of this tiny underground room, trying none too successfully to keep mud and dirt from entering.  The tiny room is cluttered with boxes and barrels, as well as some raggedy patchwork blankets.  Low on the southern wall is a gap in the boards that opens onto a tunnel leading down."
+    ],
+    "paths": [
+      "Obvious exits: down"
+    ],
+    "location": "the briar thicket",
+    "wayto": {
+      "10286": "go trapdoor",
+      "10288": "down"
+    },
+    "timeto": {
+      "10286": 0.2,
+      "10288": 0.2
+    },
+    "image": "en-ta_vaalor-1260914757.png",
+    "image_coords": [
+      123,
+      1031,
+      143,
+      1051
+    ],
+    "tags": [
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "brostheras grass",
+      "daggerstalk mushroom",
+      "flathead mushroom",
+      "genkew mushroom",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "slender twig",
+      "soft white mushroom",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14013017
+    ]
+  }
+}

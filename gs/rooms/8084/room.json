@@ -1,0 +1,55 @@
+{
+  "room": {
+    "id": 8084,
+    "title": [
+      "[Luinne Bheinn, Outside Tower]"
+    ],
+    "description": [
+      "To the east stands the ruins of an old peel, its splintered doorway toothlessly agape.  The massive rock walls must have provided great protection at one time, before something or someone reduced the tower to its present state.  Enough of the tower remains to easily dominate the nearby area, the jagged top of it snapping hungrily at the sky."
+    ],
+    "paths": [
+      "Obvious paths: southwest, northwest"
+    ],
+    "location": "Luinne Bheinn",
+    "wayto": {
+      "8079": "northwest",
+      "8085": "southwest",
+      "8115": "go doorway"
+    },
+    "timeto": {
+      "8079": 0.2,
+      "8085": 0.2,
+      "8115": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      1026,
+      708,
+      1036,
+      718
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:burly reiver",
+      "creature:krolvin warfarer",
+      "creature:mountain rolton",
+      "creature:reiver",
+      "creature:veteran reiver",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4251044
+    ]
+  }
+}

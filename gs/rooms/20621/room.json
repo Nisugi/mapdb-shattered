@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20621,
+    "title": [
+      "[Sigil Shop]"
+    ],
+    "description": [
+      "The solid walls of this room are barely visible through a fog that circulates about, yet brief glimpses reveal various sigils covering the walls, varied in color, shape, and vibrancy.  The haze is in constant motion, forming tendrils which weave in and out of your presence.  An ironwood table and a glowbark display case are neatly centered in the middle of the room, causing any fog near them to dissipate."
+    ],
+    "paths": [
+      "Obvious exits: east, south, out"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20620": "out",
+      "21295": "south",
+      "24183": "east"
+    },
+    "timeto": {
+      "20620": 0.2,
+      "21295": 0.2,
+      "24183": 0.2
+    }
+  }
+}

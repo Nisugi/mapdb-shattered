@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 10135,
+    "title": [
+      "[Fethayl Bog, Sunken Mausoleum]"
+    ],
+    "description": [
+      "A large, grey structure barely peeks above the surface of the black mire.  The rampant growth of moss obscures most of the marble roof.  Two lopsided pillars flank the submerged mausoleum, sentinels to all those who pass over it."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast, southwest"
+    ],
+    "location": "Fethayl Bog",
+    "wayto": {
+      "10133": "northeast",
+      "10136": "southeast",
+      "10140": "southwest"
+    },
+    "timeto": {
+      "10133": 0.2,
+      "10136": 0.2,
+      "10140": 0.2
+    },
+    "image": "en-fearling-1632908688.png",
+    "image_coords": [
+      1134,
+      258,
+      1144,
+      268
+    ],
+    "tags": [
+      "bolmara lichen",
+      "meta:forage-sensed:night:2022-09",
+      "murdroot",
+      "wavepetal blossom"
+    ],
+    "uid": [
+      13038008
+    ]
+  }
+}

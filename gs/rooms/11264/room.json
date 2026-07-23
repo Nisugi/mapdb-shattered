@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 11264,
+    "title": [
+      "[Citadel, Outside]"
+    ],
+    "description": [
+      "Your skin crawls as mist rolls down the sides of the citadel, swirling down and around the tower as if it were trying to smother everything about it, including you.  Bright pulses of light, resembling lightning, flash far above, seemingly flashing between the towers and spires of the structure itself."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11263": "north",
+      "11265": "south"
+    },
+    "timeto": {
+      "11263": 0.2,
+      "11265": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      360,
+      743,
+      370,
+      753
+    ],
+    "tags": [
+      "creature:blood eagle",
+      "creature:brown spinner",
+      "creature:mist wraith",
+      "creature:night golem"
+    ],
+    "uid": [
+      2102048
+    ]
+  }
+}

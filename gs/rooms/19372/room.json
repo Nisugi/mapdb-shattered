@@ -1,0 +1,32 @@
+{
+  "room": {
+    "id": 19372,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "Fetishes and totems dangle high in the branches of the stately water oaks.  Bundles of incense and herbs with charred edges have been laided out in orderly arrangements atop flat rocks placed in circles.  Grim-faced statuettes, lit from within by blood red candles, rest upon each rock, as if guarding the half-burnt offerings."
+    ],
+    "paths": [
+      "Obvious paths: south, northwest"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19242": "south",
+      "19370": "northwest",
+      "19373": "go tent"
+    },
+    "timeto": {
+      "19242": 0.2,
+      "19370": 0.2,
+      "19373": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      920,
+      240,
+      953,
+      275
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "room": {
+    "id": 21975,
+    "title": [
+      "[Ojandhaart, Runed Arch]"
+    ],
+    "description": [
+      "A grand arch of carved granite towers over the wide dirt path leading into the village.  Spacious dwellings with roofs of thatched polar grass and walls of unfinished timber are scattered haphazardly throughout the village, leaving ample avenues connected by the winding path.  Nearby, an oversized cart piled high with goat dung rests in the shadow of one of the tremendous dwellings, filling the air with an earthy and not entirely unpleasant aroma."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Hinterwilds",
+    "wayto": {
+      "21974": "go arch",
+      "21976": "southeast",
+      "21978": "northeast"
+    },
+    "timeto": {
+      "21974": 0.2,
+      "21976": 0.2,
+      "21978": 0.2
+    },
+    "image": "imt-Hinterwilds-1651886165.jpg",
+    "image_coords": [
+      1140,
+      1107,
+      1155,
+      1121
+    ],
+    "tags": [
+      "angelica root",
+      "black acorn",
+      "daggit root",
+      "feverfern stalk",
+      "frostflower",
+      "gok nut",
+      "manroot stalk",
+      "pennyroyal stem",
+      "red lichen",
+      "sassafras leaf",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wavepetal blossom",
+      "wyrmwood bark"
+    ],
+    "uid": [
+      7503301
+    ]
+  }
+}

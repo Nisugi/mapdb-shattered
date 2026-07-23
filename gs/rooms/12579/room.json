@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 12579,
+    "title": [
+      "[Volcanic Slope, Risky Footing]"
+    ],
+    "description": [
+      "The slope is barely passable, so steep is its incline.  Deep cracks in the granite offer a foothold to a few hardy plants able to withstand the high winds of an occasional squall blowing in from the ocean.  To the east, a panoramic moonlit view of an impressive series of seven waterfalls cascading down the craggy mountainside makes the hazardous climb seem worth the effort.  Below, an equally dramatic view of a geyser field, with its rich, undulating concentric rings of color, can be seen.",
+      "The slope is barely passable, so steep is its incline.  Deep cracks in the granite offer a foothold to a few hardy plants able to withstand the high winds of an occasional squall blowing in from the ocean.  To the east, a panoramic view of an impressive series of seven waterfalls cascading down the craggy mountainside makes the hazardous climb seem worth the effort.  Below, an equally dramatic view of a geyser field, with its rich, undulating concentric rings of color, can be seen."
+    ],
+    "paths": [
+      "Obvious paths: northeast, down"
+    ],
+    "location": "the volcanic flats",
+    "wayto": {
+      "12576": "down",
+      "12580": "northeast"
+    },
+    "timeto": {
+      "12576": 0.2,
+      "12580": 0.2
+    },
+    "image": "ti-wilds-1643860469.png",
+    "image_coords": [
+      603,
+      72,
+      613,
+      82
+    ],
+    "tags": [
+      "bolmara lichen",
+      "creature:ash hag",
+      "creature:fire giant",
+      "creature:fire ogre",
+      "creature:lava troll",
+      "golden hook mushroom",
+      "pothinir grass",
+      "some bolmara lichen",
+      "some pothinir grass",
+      "spotted heart mushroom",
+      "sprig of larkspur",
+      "wingstem root"
+    ],
+    "uid": [
+      3023016
+    ]
+  }
+}

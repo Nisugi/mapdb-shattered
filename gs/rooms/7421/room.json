@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 7421,
+    "title": [
+      "[Mine Tunnels]"
+    ],
+    "description": [
+      "Glowing green symbols formed out of luminescent moss blanket the walls.  Curiously most of the symbols seem to follow a pattern, carefully spiraling to a single point near the bottom of the north wall."
+    ],
+    "paths": [
+      "Obvious exits: southeast"
+    ],
+    "location": "the Shadow Valley",
+    "wayto": {
+      "7420": "southeast"
+    },
+    "timeto": {
+      "7420": 0.2
+    },
+    "image": "wl-graveyard-1264234799.png",
+    "image_coords": [
+      1044,
+      109,
+      1054,
+      119
+    ],
+    "tags": [
+      "blackgrove root",
+      "blue moss",
+      "cave moss",
+      "creature:ghostly pooka",
+      "creature:spectral miner",
+      "meta:forage-sensed:day:2022-09",
+      "shadowlace moss"
+    ],
+    "uid": [
+      2158036
+    ]
+  }
+}

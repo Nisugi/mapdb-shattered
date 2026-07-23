@@ -1,0 +1,48 @@
+{
+  "room": {
+    "id": 5922,
+    "title": [
+      "[Catacombs, Tunnel]"
+    ],
+    "description": [
+      "Along the back wall a huge patch of skin, with matted fur still attached, clings to a jagged spot of rocks.",
+      "Along the back wall a huge patch of skin, with matted fur still attached, clings to a jagged spot of rocks.  There is no trace of the wounded animal.  In the distance, the high-pitched metallic ping of hundreds of bats echo and bounce off the walls.  The vibrations cause a small avalanche of dirt and other debris."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "the catacombs",
+    "wayto": {
+      "5921": "south",
+      "5923": "north",
+      "10476": "go niche"
+    },
+    "timeto": {
+      "5921": 0.2,
+      "5923": 0.2,
+      "10476": 0.2
+    },
+    "image": "en-tavaalor-1565907614.png",
+    "image_coords": [
+      261,
+      960,
+      269,
+      969
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "ironfern root",
+      "murdroot",
+      "soft white mushroom",
+      "some bolmara lichen",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      14009014
+    ]
+  }
+}

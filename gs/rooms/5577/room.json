@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 5577,
+    "title": [
+      "[Vornavis Caravansary, Interior]"
+    ],
+    "description": [
+      "From here the more permanent buildings lie to the south, close under the city wall.  To the west huddle the semi-permanent canvas-and-timber tents where the caravan hands bunk during their brief stays.  To the northwest the beast pens line the inside of the caravansary's north wall.  The caravansary entrance lies to the east."
+    ],
+    "paths": [
+      "Obvious paths: south, west, northwest"
+    ],
+    "location": "Solhaven",
+    "wayto": {
+      "4617": "go entrance",
+      "5578": "northwest",
+      "5580": "south",
+      "20715": "west"
+    },
+    "timeto": {
+      "4617": 0.2,
+      "5578": 0.2,
+      "5580": 0.2,
+      "20715": 0.2
+    },
+    "image": "vo-caravansary-1264234799.png",
+    "image_coords": [
+      615,
+      942,
+      625,
+      952
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bur-clover root",
+      "calamia fruit",
+      "heath aster",
+      "ironfern root",
+      "motherwort",
+      "murdroot",
+      "pepperthorn root",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some calamia fruit",
+      "some motherwort",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "white baneberry",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      2120050
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 11278,
+    "title": [
+      "[Zoo, Monkey Cage]"
+    ],
+    "description": [
+      "A small wooden shelter sits to one side of this cage, once home to a family of monkeys, their skeletons now heaped on the floor.  The only bright note of the demise of the monkeys is the full banana tree in this cage.  Unfortunately, the bananas seem to be out of your reach."
+    ],
+    "paths": [
+      "Obvious paths: out"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "11277": "out"
+    },
+    "timeto": {
+      "11277": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      669,
+      843,
+      679,
+      853
+    ],
+    "tags": [
+      "creature:crocodile",
+      "creature:monkey"
+    ],
+    "uid": [
+      377083
+    ]
+  }
+}

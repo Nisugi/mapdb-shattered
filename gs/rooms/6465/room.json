@@ -1,0 +1,44 @@
+{
+  "room": {
+    "id": 6465,
+    "title": [
+      "[Lysierian Hills, Lake Shore]"
+    ],
+    "description": [
+      "Tall grasses and reeds grow at the edge of the lake and you can see fish, frogs and other small creatures living in and around it.  The sounds of the waterfall that feeds the lake makes a low rumble of background noise."
+    ],
+    "paths": [
+      "Obvious paths: northeast, south"
+    ],
+    "location": "the Lysierian Hills",
+    "wayto": {
+      "6464": "northeast",
+      "6466": "south"
+    },
+    "timeto": {
+      "6464": 0.2,
+      "6466": 0.2
+    },
+    "image": "wl-lysierian-1264234799.png",
+    "image_coords": [
+      255,
+      720,
+      265,
+      730
+    ],
+    "tags": [
+      "blue whortleberry",
+      "bolmara lichen",
+      "broken twig",
+      "creature:puma",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "sticks",
+      "wild gooseberry",
+      "yew twig"
+    ],
+    "uid": [
+      92096
+    ]
+  }
+}

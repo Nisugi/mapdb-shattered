@@ -1,0 +1,73 @@
+{
+  "room": {
+    "id": 232,
+    "title": [
+      "[Wehnimer's, Cheridin Ave.]"
+    ],
+    "description": [
+      "On the west side of this narrow stretch of Cheridin Avenue is the unlit back of the Moot Hall, and the dour building that houses the local constabulary and its jail looms along the other side of the street.  To the southeast, a stone dome rises over the compound that surrounds the Landing's largest temple.  Passers-by here move quickly north and south without much pause.",
+      "On the west side of this narrow stretch of Cheridin Avenue is the wooden back of the Moot Hall, and the dour building that houses the local constabulary and its jail looms along the other side of the street.  To the southeast, a stone dome rises over the compound that surrounds the Landing's largest temple.  The traffic here flows quickly north and south without much pause."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the town of Wehnimer's Landing",
+    "wayto": {
+      "231": "north",
+      "233": "south",
+      "8686": "go constabulary"
+    },
+    "timeto": {
+      "231": 0.2,
+      "233": 0.2,
+      "8686": 0.2
+    },
+    "image": "wl-wehnimers-1264234799.png",
+    "image_coords": [
+      509,
+      735,
+      545,
+      771
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some calamia fruit",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      7073
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 8201,
+    "title": [
+      "[Sea Caverns, Low Tunnel]"
+    ],
+    "description": [
+      "The floor of this narrow tunnel is slippery with moss.  Light filters in from a passage to the north and the low opening in the wall to the southwest."
+    ],
+    "paths": [
+      "Obvious exits: north"
+    ],
+    "location": "the sea caverns",
+    "wayto": {
+      "8198": "go opening",
+      "8200": "north"
+    },
+    "timeto": {
+      "8198": 0.2,
+      "8200": 0.2
+    },
+    "image": "wl-mineroad-1264234799.png",
+    "image_coords": [
+      602,
+      104,
+      612,
+      114
+    ],
+    "tags": [
+      "black hook mushroom",
+      "blue trafel mushroom",
+      "bolmara lichen",
+      "cave moss",
+      "creature:cave worm",
+      "creature:goblin",
+      "creature:greater spider",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "red trafel mushroom",
+      "soft white mushroom",
+      "some cave moss",
+      "white hook mushroom",
+      "wingstem root",
+      "withered black mushroom"
+    ],
+    "uid": [
+      391008
+    ]
+  }
+}

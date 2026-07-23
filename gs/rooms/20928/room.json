@@ -1,0 +1,25 @@
+{
+  "room": {
+    "id": 20928,
+    "title": [
+      "[Dollhouse, Kitchen]"
+    ],
+    "description": [
+      "Bright white cabinets hang upon the walls above polished granite countertops, their tiny faces fitted with brass and ivory handles.  Red checkered curtains flank a window that presides over a tiny stonework sink that is filled with miniature cobalt blue and white dishes.  Pantry shelves display a large glass jar filled with eyes, several large cooking pots filled with ears, and a wide porcelain ewer filled with noses."
+    ],
+    "paths": [
+      "Obvious exits: southeast, up, out"
+    ],
+    "location": "Delirium Manor",
+    "wayto": {
+      "20927": "southeast",
+      "20929": "out",
+      "20930": "up"
+    },
+    "timeto": {
+      "20927": 0.2,
+      "20929": 0.2,
+      "20930": 0.2
+    }
+  }
+}

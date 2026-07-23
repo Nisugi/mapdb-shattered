@@ -1,0 +1,31 @@
+{
+  "room": {
+    "id": 12674,
+    "title": [
+      "[Ruined Temple, Approach]"
+    ],
+    "description": [
+      "Grand steps of once pristine white marble climb towards an immense temple that lays in ruin.  The majority of the roof has been ripped off the structure via some terrible force, only the pediment above the entrance remains.  Decimated statuary, toppled columns, and overturned brass fire bowls are among the few identifiable pieces located in the rocky debris strewn about the watery landscape."
+    ],
+    "wayto": {
+      "12662": ";e Room[12677].wayto['12662'].call",
+      "12677": ";e Room[12662].wayto['12677'].call",
+      "22465": ";e Room[12662].wayto['22465'].call"
+    },
+    "timeto": {
+      "12662": 0.2,
+      "12677": 0.2,
+      "22465": 0.2
+    },
+    "image": "ti-nelemar-1262373036.png",
+    "image_coords": [
+      810,
+      1003,
+      830,
+      1023
+    ],
+    "uid": [
+      3031021
+    ]
+  }
+}

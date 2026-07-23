@@ -1,0 +1,74 @@
+{
+  "room": {
+    "id": 21502,
+    "title": [
+      "[Kraken's Fall, Beach]"
+    ],
+    "description": [
+      "Ebbing and flowing, the lapping waves darken the glistening sands as they soak the edges of a beach illuminated by bamboo torches.  Rough stone stairs rise to the northwest providing access to the road above, each smooth stone step cut directly into the cliff face, which gradually descends into dunes to the southeast.  Set back from the water, an enormous circular pedestal supports a large dolphin statue, the back of which is illuminated from light that spills out of a stone-lined angular archway built into the bluff."
+    ],
+    "paths": [
+      "Obvious paths: southeast"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21498": "go stairs",
+      "21503": "go archway",
+      "21511": "southeast"
+    },
+    "timeto": {
+      "21498": 0.2,
+      "21503": 0.2,
+      "21511": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      142,
+      373,
+      154,
+      386
+    ],
+    "tags": [
+      "alpine violet",
+      "banana leaf",
+      "blue trafel mushroom",
+      "blueberries",
+      "bright pink plumeria",
+      "bright red teaberry",
+      "calamia fruit",
+      "daggerstalk mushroom",
+      "dark pink plumeria",
+      "fiddlehead fern",
+      "flathead mushroom",
+      "handful of currants",
+      "Imaera's Lace",
+      "ironfern root",
+      "murdroot",
+      "pepperthorn root",
+      "pink clover blossom",
+      "pristine white plumeria",
+      "purple clover blossom",
+      "red clover blossom",
+      "small wild rose",
+      "soft white mushroom",
+      "soft white plumeria",
+      "sprig of wild lilac",
+      "stalk of bluebells",
+      "stalk of cattail",
+      "stalk of goldenrod",
+      "talneo root",
+      "turquoise plumeria",
+      "vibrant yellow plumeria",
+      "wavepetal blossom",
+      "white clover blossom",
+      "wild gooseberry",
+      "wild grapes",
+      "wintergreen leaf",
+      "withered black mushroom",
+      "yellow clover blossom"
+    ],
+    "uid": [
+      7118218
+    ]
+  }
+}

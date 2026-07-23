@@ -1,0 +1,39 @@
+{
+  "room": {
+    "id": 23301,
+    "title": [
+      "[Mistydeep, South of Ravelin]"
+    ],
+    "description": [
+      "A raucous raven call reverberates through the treetops, its point of origin hard to discern.  Directly southeast, a large island splits the flow of the Mistydeep River.  The western branch runs wide, swift, and deep while its other half progresses at a more leisurely pace, skimming small sandy shoals.  On both sides, clear pebbled basins provide hiding places for crafty fish at the river's bottom.  Far above, a dark granite tor rises sharply from the island's heavily-wooded heart."
+    ],
+    "paths": [
+      "Obvious paths: north, northeast, east, south, northwest, down"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23298": "swim northwest",
+      "23299": "swim north",
+      "23300": "swim northeast",
+      "23302": "swim east",
+      "23303": "swim south"
+    },
+    "timeto": {
+      "23298": 0.2,
+      "23299": 0.2,
+      "23300": 0.2,
+      "23302": 0.2,
+      "23303": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1164,
+      772,
+      1182,
+      790
+    ],
+    "uid": [
+      14117014
+    ]
+  }
+}

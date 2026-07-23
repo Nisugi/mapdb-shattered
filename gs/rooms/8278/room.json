@@ -1,0 +1,75 @@
+{
+  "room": {
+    "id": 8278,
+    "title": [
+      "[Lower Trollfang, Forest]"
+    ],
+    "description": [
+      "The ground rises slightly here, and a subtle breeze causes the needles of the conifers that tower above you to whisper with a soft yet sinister tone.  The path yields underfoot, springy from fallen leaves and twigs which snap and cause you to fear your presence will be detected."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the Lower Trollfang",
+    "wayto": {
+      "8277": "northeast",
+      "8279": "southeast"
+    },
+    "timeto": {
+      "8277": 0.2,
+      "8279": 0.2
+    },
+    "image": "wl-spider_temple-1264234799.png",
+    "image_coords": [
+      248,
+      1361,
+      258,
+      1371
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "black peppercorn",
+      "blue whortleberry",
+      "bur-clover root",
+      "calamia fruit",
+      "cardamom",
+      "cumin seeds",
+      "ginger root",
+      "heath aster",
+      "ironfern root",
+      "meta:forage-sensed:day:2022-09",
+      "motherwort",
+      "murdroot",
+      "murkweed",
+      "nutmeg",
+      "pepperthorn root",
+      "pink peppercorn",
+      "small daisy",
+      "small flower",
+      "small rose",
+      "small wild rose",
+      "some acantha leaf",
+      "some angelica root",
+      "some bur-clover root",
+      "some calamia fruit",
+      "some sovyn clove",
+      "some wingstem root",
+      "sovyn clove",
+      "sprig of alyssum",
+      "stalk of chicory",
+      "stalk of goldenrod",
+      "star anise",
+      "vanilla bean",
+      "white baneberry",
+      "wild carrot",
+      "wild chokecherry",
+      "wingstem root",
+      "withered black mushroom",
+      "yellow primrose"
+    ],
+    "uid": [
+      12049
+    ]
+  }
+}

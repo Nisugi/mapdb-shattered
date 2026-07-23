@@ -1,0 +1,35 @@
+{
+  "room": {
+    "id": 20607,
+    "title": [
+      "[Bloodriven Village, Pell Square]"
+    ],
+    "description": [
+      "Unlike the village's typically narrow thoroughfares, the streets in either direction widen and join to form this comfortably spacious plaza.  The plaster-covered walls of the buildings are in better repair than in other neighborhoods, and the gates around a heavily wooded path leading toward Duskruin Arena are free of rust."
+    ],
+    "paths": [
+      "Obvious paths: southeast, northwest"
+    ],
+    "location": "Bloodriven Village",
+    "wayto": {
+      "20600": "southeast",
+      "20608": "go path",
+      "20615": "northwest"
+    },
+    "timeto": {
+      "20600": 0.2,
+      "20608": 0.2,
+      "20615": 0.2
+    },
+    "image": "fest-duskruin-1644722073.png",
+    "image_coords": [
+      983,
+      602,
+      1011,
+      630
+    ],
+    "uid": [
+      8214514
+    ]
+  }
+}

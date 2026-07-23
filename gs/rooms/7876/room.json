@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 7876,
+    "title": [
+      "[Ruined Potter's Field]"
+    ],
+    "description": [
+      "Dark shapes from towering pines weave their way across the path as it begins bending to the southeast.",
+      "Shadows from towering pines weave their way across the path as it begins bending to the southeast.  The criss-cross of patterns along the ground stirs up memories of stained glass mosaics which lend a certain sad reverence to this forgotten field."
+    ],
+    "paths": [
+      "Obvious paths: southeast, west"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "7875": "west",
+      "7877": "southeast"
+    },
+    "timeto": {
+      "7875": 0.2,
+      "7877": 0.2
+    },
+    "image": "wl-danjirland-1264234799.png",
+    "image_coords": [
+      843,
+      1106,
+      853,
+      1116
+    ],
+    "tags": [
+      "creature:zombie",
+      "some valerian root",
+      "stick"
+    ]
+  }
+}

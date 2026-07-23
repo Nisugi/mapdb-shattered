@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24441,
+    "title": [
+      "[Giant's Ridge, Clearing]"
+    ],
+    "description": [
+      "Built from indigenous trees, a makeshift shelter is barely enough to keep the elements from soaking the ground and everything underneath.  Thick branches, greenery, a bit of mud, and some sizeable sheets of oilcloth have all been applied to the outside to aid with weatherproofing, though heavy winds manage to keep the refuge in a state of constant repair.  Tucked neatly beneath the wood frame, with space leftover for a few travelers, a hollowed-out tree stump and a smooth cottonwood bench offer a few basic amenities."
+    ],
+    "paths": [
+      "Obvious paths: west"
+    ],
+    "location": "Stormpeak",
+    "wayto": {
+      "24440": "jump ledge",
+      "24442": "west"
+    },
+    "timeto": {
+      "24440": 0.2,
+      "24442": 0.2
+    },
+    "uid": [
+      13150207
+    ]
+  }
+}

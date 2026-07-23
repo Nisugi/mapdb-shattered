@@ -1,0 +1,53 @@
+{
+  "room": {
+    "id": 3608,
+    "title": [
+      "[Wehnimer's, Exterior]"
+    ],
+    "description": [
+      "You stand below the top bank of the eastern shore of the Locksmehr River.  From here you have a good view of the many merchant barges and fishing boats that move along the river.  Some move towards the Landing to exchange their goods for silver, while others are working their way upstream to gather new cargo."
+    ],
+    "paths": [
+      "Obvious paths: east, south"
+    ],
+    "location": "the Lower Dragonsclaw",
+    "wayto": {
+      "440": "go bridge",
+      "3607": "east",
+      "3757": "south",
+      "4196": "go bank"
+    },
+    "timeto": {
+      "440": 0.2,
+      "3607": 0.2,
+      "3757": 0.2,
+      "4196": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      977,
+      147,
+      987,
+      157
+    ],
+    "tags": [
+      "aloeas stem",
+      "blue water lily",
+      "creature:coyote",
+      "meta:forage-sensed:day:2022-09",
+      "murdroot",
+      "some aloeas stem",
+      "stalk of cattail",
+      "strand of seaweed",
+      "sunburst blossom",
+      "water chestnut",
+      "wavepetal blossom",
+      "white water lily",
+      "wild gooseberry",
+      "yellow water lily"
+    ],
+    "uid": [
+      9017
+    ]
+  }
+}

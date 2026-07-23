@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 3710,
+    "title": [
+      "[Darkstone, Dungeon]"
+    ],
+    "description": [
+      "Broken crates, decaying cloth sacks, and metal troughs once contained the worm-ridden grains and filthy water upon which the condemned were forced to live or face slow starvation.  A cavernous hearth holds only ashes now, and the rusted hulk of a large, iron cauldron."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Darkstone Castle",
+    "wayto": {
+      "3707": "out"
+    },
+    "timeto": {
+      "3707": 0.2
+    },
+    "image": "wl-darkstone-1264234799.png",
+    "image_coords": [
+      404,
+      1091,
+      414,
+      1101
+    ],
+    "tags": [
+      "creature:banshee",
+      "creature:stone sentinel",
+      "meta:forage-sensed:day:2022-09"
+    ],
+    "uid": [
+      42031
+    ]
+  }
+}

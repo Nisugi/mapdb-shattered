@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22825,
+    "title": [
+      "[Vigil's End, Encampment]"
+    ],
+    "description": [
+      "Skeletal remains of sizeable domed tents, some collapsed into haphazard piles of dry-rotted wood, are arranged in clusters across the roadside field.  Decaying furs and splintered kegs litter the exposed interiors.  Parched, sand-hued grasses obscure deserted, rusty weapons and reveal the occasional glint of a glaes armband.  Only a timeworn leather tent and a crooked hide-wrapped shelter stand intact, set on opposite sides of a burned-out firepit."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22824": "west",
+      "22827": "southwest"
+    },
+    "timeto": {
+      "22824": 0.2,
+      "22827": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1361,
+      334,
+      1383,
+      355
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083097
+    ]
+  }
+}

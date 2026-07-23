@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22835,
+    "title": [
+      "[Vigil's End, Tranquil Point]"
+    ],
+    "description": [
+      "Grey tones wash the neighborhood with a persistent dreariness and dull the pastels of burgeoning blossoms adorning every home.  Like a fluffy, ashen pink cloud floating at the base of the hill, flowering cherry trees separate the houses from tiered rows of buildings rising to a distant peak.  Glowing pale orange windows break the gloom of their cinereous facades.  A half-timbered stucco shop with a steeply pitched roof sits at an angle at the corner of the bifurcated, cobblestone street."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22754": "go wrought gate",
+      "22833": "northwest",
+      "22834": "northeast",
+      "23091": "go stucco shop"
+    },
+    "timeto": {
+      "22754": 0.2,
+      "22833": 0.2,
+      "22834": 0.2,
+      "23091": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1205,
+      488,
+      1228,
+      510
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083107
+    ]
+  }
+}

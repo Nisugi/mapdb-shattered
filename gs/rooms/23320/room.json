@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 23320,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "Massive boulders of dusky granite lie scattered like children's blocks along the bottom.  Deeply buried in the sand to the south, the boulders rise successively higher to the northwest, finally breaking the water's surface overhead."
+    ],
+    "paths": [
+      "Obvious exits: north, south, west, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23306": "swim up",
+      "23318": "swim north",
+      "23319": "swim west",
+      "23321": "swim south"
+    },
+    "timeto": {
+      "23306": 0.2,
+      "23318": 0.2,
+      "23319": 0.2,
+      "23321": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1242,
+      1091,
+      1261,
+      1109
+    ],
+    "uid": [
+      14117119
+    ]
+  }
+}

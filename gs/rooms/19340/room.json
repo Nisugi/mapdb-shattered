@@ -1,0 +1,30 @@
+{
+  "room": {
+    "id": 19340,
+    "title": [
+      "[Feywrot Mire, Highland]"
+    ],
+    "description": [
+      "The decayed skeleton of a large cat rests half in and half out of a small brackish pool beside the main path.  Its jaw is frozen in a silent scream, and bits of leathered skin cling tenuously to its bones.  An odd growth of fungi clutters the surrounding area."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19288": "south",
+      "19359": "north"
+    },
+    "timeto": {
+      "19288": 0.2,
+      "19359": 0.2
+    },
+    "image": "ebon_gate-1320450250.png",
+    "image_coords": [
+      343,
+      311,
+      380,
+      347
+    ]
+  }
+}

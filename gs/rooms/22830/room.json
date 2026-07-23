@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 22830,
+    "title": [
+      "[Vigil's End, Armistice Avenue]"
+    ],
+    "description": [
+      "Hanging ivy drapes like a veil from the terraces of the numerous homes populating the street, dripping crimson-throated flowers down their plaster exteriors.  Iron-caged lanterns hang from posts scattered along a path that cleaves its way through trees in varying stages of rebirth, leading up the hillside to an austere, circular limestone keep.  From the summit, the lofty structure looms forebodingly over the grey-tinted neighborhood.",
+      "Hanging ivy drapes like a veil from the terraces of the numerous homes populating the street, dripping crimson-throated flowers down their plaster exteriors.  Iron-caged lanterns hang from posts scattered along a path that cleaves its way through trees in varying stages of rebirth, leading up the hillside to an austere, rectangular limestone keep.  From the summit, the lofty structure looms forebodingly over the grey-tinted neighborhood."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22829": "west",
+      "22831": "east",
+      "23546": "go limestone keep"
+    },
+    "timeto": {
+      "22829": 0.2,
+      "22831": 0.2,
+      "23546": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1205,
+      411,
+      1229,
+      434
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083102
+    ]
+  }
+}

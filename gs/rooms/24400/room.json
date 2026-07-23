@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 24400,
+    "title": [
+      "[Rocky Trail, Incline]"
+    ],
+    "description": [
+      "The trail continues its sharp slope, and the loose rocks are slippery underfoot.  The surrounding air is almost balmy, and the trees and bushes on either side of the trail look more manicured than wild."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "Zul Logoth",
+    "wayto": {
+      "24399": "south",
+      "24401": "north"
+    },
+    "timeto": {
+      "24399": 0.2,
+      "24401": 0.2
+    },
+    "uid": [
+      13018048
+    ]
+  }
+}

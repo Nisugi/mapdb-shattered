@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 21871,
+    "title": [
+      "[Harbor Bistro, Dining Room]"
+    ],
+    "description": [
+      "Sunlight streams in from the two large windows, brightly illuminating this cheery room.  Painted a sunny yellow, the walls sport several ebonwood-framed landscapes done in oil paint or watercolor.  Smooth, oak floorboards of varying hues lay catercorner to each other in a lovely mosaic design.  Several tables lay host to patrons, while a wooden door leads deeper into the cafe.  Delicious scents linger in the air, as food is being served to the various tables by sure-footed serving staff."
+    ],
+    "paths": [
+      "Obvious exits: out"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "21870": "out",
+      "21872": "go door"
+    },
+    "timeto": {
+      "21870": 0.2,
+      "21872": 0.2
+    },
+    "uid": [
+      3223172
+    ]
+  }
+}

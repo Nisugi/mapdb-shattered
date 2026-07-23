@@ -1,0 +1,37 @@
+{
+  "room": {
+    "id": 22886,
+    "title": [
+      "[Ember Ridge Orchard]"
+    ],
+    "description": [
+      "The split rail fence bordering the path extends straight to the river's edge, thus far hidden by the mists, then levels off to transition into the railing of a shallow but wide dock.  A pair of coils of heavy rope rest near the railing, while the far opposite end of the dock is occupied by a bunch of halved cider barrels.  Twin pendant lanterns dangle from mooring posts on opposite sides of the platform, with a small space to directly access the river left in the middle."
+    ],
+    "paths": [
+      "Obvious paths: northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22884": "northwest",
+      "22959": "go barrels"
+    },
+    "timeto": {
+      "22884": 0.2,
+      "22959": 0.2
+    },
+    "image": "fest-naidem-part2-1665168233.png",
+    "image_coords": [
+      680,
+      343,
+      700,
+      365
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083180
+    ]
+  }
+}

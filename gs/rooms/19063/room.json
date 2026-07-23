@@ -1,0 +1,34 @@
+{
+  "room": {
+    "id": 19063,
+    "title": [
+      "[Cavernhold, Lake Shore]"
+    ],
+    "description": [
+      "This is the southeastern shore of the underground lake.  Several sand castles, in various stages of completion, are scattered about and indicate to you that this area must be a favorite with the younger gnolls."
+    ],
+    "paths": [
+      "Obvious exits: northeast, south, southwest, west"
+    ],
+    "location": "the foothills of Zeltoph",
+    "wayto": {
+      "19054": "south",
+      "19055": "west",
+      "19060": "northeast",
+      "19062": "southwest"
+    },
+    "timeto": {
+      "19054": 0.2,
+      "19055": 0.2,
+      "19060": 0.2,
+      "19062": 0.2
+    },
+    "image": "wl-cavernhold-1295073688.png",
+    "image_coords": [
+      369,
+      658,
+      381,
+      670
+    ]
+  }
+}

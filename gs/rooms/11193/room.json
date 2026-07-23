@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 11193,
+    "title": [
+      "[Garrison, Hallway]"
+    ],
+    "description": [
+      "A glass display case lies overturned, and broken glass covers the floor, along with several dark stains and skeletons.  A porcupine comes to mind as you glance at one troll skeleton, filled with more arrows than most quivers would ever see."
+    ],
+    "paths": [
+      "Obvious exits: north, east, south, west"
+    ],
+    "location": "the Citadel",
+    "wayto": {
+      "3880": "east",
+      "3979": "north",
+      "11192": "south",
+      "11194": "west"
+    },
+    "timeto": {
+      "3880": 0.2,
+      "3979": 0.2,
+      "11192": 0.2,
+      "11194": 0.2
+    },
+    "image": "rr-citadel-1267238976.png",
+    "image_coords": [
+      571,
+      192,
+      581,
+      202
+    ],
+    "tags": [
+      "meta:forage-sensed",
+      "no forageables"
+    ],
+    "uid": [
+      2100037
+    ]
+  }
+}

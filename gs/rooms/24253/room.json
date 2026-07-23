@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 24253,
+    "title": [
+      "[Crystalline Depths, Bridge]"
+    ],
+    "description": [
+      "Spars of gemstone in a variety of colors jab up from the floor of the cavern, flanking the eastern side of the bridge in a multihued vanguard.  The bridge's peculiar stone is carpeted in a fleshy layer of secretions, muddy in hue but streaked through with yellows and repulsive reds.  Blobby growths like tumors blot the surface, and some dangle hideously over the side, swinging in the moist air."
+    ],
+    "paths": [
+      "Obvious exits: southeast, northwest"
+    ],
+    "location": "The Hive",
+    "wayto": {
+      "24252": "northwest",
+      "24275": "southeast"
+    },
+    "timeto": {
+      "24252": 0.2,
+      "24275": 0.2
+    },
+    "image": "zl_hive.png",
+    "image_coords": [
+      48,
+      478,
+      77,
+      505
+    ],
+    "uid": [
+      13041321
+    ]
+  }
+}

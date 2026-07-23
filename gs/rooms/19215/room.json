@@ -1,0 +1,23 @@
+{
+  "room": {
+    "id": 19215,
+    "title": [
+      "[Round 'Em Up, Raceway]"
+    ],
+    "description": [
+      "Bales of hay line twin split-rail fences that run the length of the area creating a long corral.  Colorful pennants painted with comical roltons fly from posts set in the ground at regular intervals.  A bright awning can be seen farther down the raceway.  Leading into the barn, a sliding wooden door stands partly open."
+    ],
+    "paths": [
+      "Obvious paths: east"
+    ],
+    "location": "the Feywrot Mire",
+    "wayto": {
+      "19214": "go door",
+      "19381": "east"
+    },
+    "timeto": {
+      "19214": 0.2,
+      "19381": 0.2
+    }
+  }
+}

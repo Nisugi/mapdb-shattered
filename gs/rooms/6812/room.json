@@ -1,0 +1,63 @@
+{
+  "room": {
+    "id": 6812,
+    "title": [
+      "[Wehntoph, Northern Face]"
+    ],
+    "description": [
+      "To the east is nothing but sky and a long fall downwards.  Chittering barks out from a small burrow, warning you off.  Clearly the creature within the tiny lair is not the one to worry about."
+    ],
+    "paths": [
+      "Obvious paths: southwest, west, up"
+    ],
+    "location": "the northern slopes of Wehntoph",
+    "wayto": {
+      "6811": "west",
+      "6813": "up",
+      "6816": "southwest"
+    },
+    "timeto": {
+      "6811": 0.2,
+      "6813": 0.2,
+      "6816": 0.2
+    },
+    "image": "wl-gates-1264234799.png",
+    "image_coords": [
+      671,
+      1333,
+      681,
+      1343
+    ],
+    "tags": [
+      "alder bark",
+      "angelica root",
+      "bolmara lichen",
+      "creature:ogre warrior",
+      "creature:puma",
+      "creature:wind witch",
+      "deep purple shockroot",
+      "golden aster",
+      "ironfern root",
+      "leek",
+      "meta:forage-sensed:day:2022-09",
+      "pepperthorn root",
+      "rhubarb",
+      "shallot",
+      "small apple",
+      "some angelica root",
+      "some wingstem root",
+      "sprig of holly",
+      "sprig of ivy",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "stalk of celery",
+      "sunburst blossom",
+      "wild pink geranium",
+      "wingstem root",
+      "yellow primrose"
+    ],
+    "uid": [
+      4302027
+    ]
+  }
+}

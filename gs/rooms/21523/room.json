@@ -1,0 +1,40 @@
+{
+  "room": {
+    "id": 21523,
+    "title": [
+      "[Kraken's Fall, Deadeye's Road]"
+    ],
+    "description": [
+      "Moonlight glistens off the sandy dunes to the northwest where shadowy beach grasses sway and bend under the tug of a light breeze that carries the scent of salt and dog rose.  A single lantern marks the entry to a sandy path that cuts through the maze of dark organic blades, while a pair of its brethren lines the cobblestone road where it bends north and east.  Brightly lit, a pub fashioned of golden linden boards and large glaesine windows issues lively music from its open doors."
+    ],
+    "paths": [
+      "Obvious paths: north, east"
+    ],
+    "location": "Kraken's Fall",
+    "wayto": {
+      "21511": "go path",
+      "21515": "north",
+      "21524": "go pub",
+      "21525": "east"
+    },
+    "timeto": {
+      "21511": 0.2,
+      "21515": 0.2,
+      "21524": 0.2,
+      "21525": 0.2
+    },
+    "image": "kf-krakens_fall-1648278406.png",
+    "image_coords": [
+      273,
+      505,
+      288,
+      519
+    ],
+    "tags": [
+      "pandanus twig"
+    ],
+    "uid": [
+      7118236
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 23312,
+    "title": [
+      "[Mistydeep, Underwater]"
+    ],
+    "description": [
+      "The sparking water of the Mistydeep River runs deep, dark, and fast over the clean sand.  Large gneiss boulders provide a refuge from the swift current for smaller denizens of the river, who dart in and out among the grasses that grow there."
+    ],
+    "paths": [
+      "Obvious exits: southeast, up"
+    ],
+    "location": "the northern reaches of the Mistydeep River",
+    "wayto": {
+      "23294": "swim up",
+      "23313": "swim southeast"
+    },
+    "timeto": {
+      "23294": 0.2,
+      "23313": 0.2
+    },
+    "image": "en-ravelin.png",
+    "image_coords": [
+      1083,
+      850,
+      1100,
+      868
+    ],
+    "uid": [
+      14117106
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "room": {
+    "id": 20726,
+    "title": [
+      "[The Wayside Lodge]"
+    ],
+    "description": [
+      "This ramshackle hostel bears the signs of rough use by hard-bitten travellers and headstrong adventurers.  Several blade-scarred tables and low stools are lined up against the walls, while the central area is dominated by a large firepit around which is a low platform covered with a few ratty bearskins.  The clatter of clay tankards and the smell of humble victuals provide some small comfort to the steady stream of wayfarers who pause here to meet and greet one another."
+    ],
+    "paths": [
+      "Obvious exits: south, out"
+    ],
+    "location": "Wehnimer's Landing",
+    "wayto": {
+      "1777": ";e table = \"Crimson\";     fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3620": ";e table = \"Indigo\";      fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3621": ";e table = \"Fragrant\";    fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3625": ";e table = \"Aesthetic\";   fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3732": ";e table = \"Dancing\";     fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3760": ";e table = \"Esculent\";    fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3828": ";e table = \"Jeweled\";     fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3832": ";e table = \"Patient\";     fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3840": ";e table = \"Bleeding\";    fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3841": ";e table = \"Queen\";       fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3908": ";e table = \"Maidenly\";    fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3911": ";e table = \"Lucid\";       fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "3978": ";e table = \"Hardy\";       fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "20239": "out",
+      "20727": "go stair",
+      "20728": "go doorway",
+      "20735": ";e table = \"Graceful\";    fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "20736": ";e table = \"Knotted\";     fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "20737": ";e table = \"Nocuous\";     fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "20738": ";e table = \"Obscure\";     fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "20739": ";e table = \"Rustic\";      fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "20740": ";e table = \"Scented\";     fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/",
+      "20741": ";e table = \"Tantalizing\"; fput \"go #{table} table\" if dothistimeout(\"go #{table} table\", 25, /You (?:and your group )?head over to|waves.*you.*(?:invites|inviting) you(?: and your group)? to (?:join|come sit at)/) =~ /inviting you|invites you/"
+    },
+    "timeto": {
+      "1777": 0.2,
+      "3620": 0.2,
+      "3621": 0.2,
+      "3625": 0.2,
+      "3732": 0.2,
+      "3760": 0.2,
+      "3828": 0.2,
+      "3832": 0.2,
+      "3840": 0.2,
+      "3841": 0.2,
+      "3908": 0.2,
+      "3911": 0.2,
+      "3978": 0.2,
+      "20239": 0.2,
+      "20727": 0.2,
+      "20728": 0.2,
+      "20735": 0.2,
+      "20736": 0.2,
+      "20737": 0.2,
+      "20738": 0.2,
+      "20739": 0.2,
+      "20740": 0.2,
+      "20741": 0.2
+    },
+    "image": "GSF-Shattered-Nexus-1609037072.png",
+    "image_coords": [
+      135,
+      287,
+      173,
+      322
+    ],
+    "tags": [
+      "nexus room",
+      "no forageables"
+    ],
+    "uid": [
+      3003
+    ]
+  }
+}

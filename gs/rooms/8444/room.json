@@ -1,0 +1,56 @@
+{
+  "room": {
+    "id": 8444,
+    "title": [
+      "[Upper Trollfang, Sentoph]"
+    ],
+    "description": [
+      "A chilly breeze whips around the mountainside, frigid gusts finding every chink in your armor and clothing.  You start to daydream about hot fires and hot blankets and hot food and hot baths."
+    ],
+    "paths": [
+      "Obvious paths: northeast, northwest"
+    ],
+    "location": "the Upper Trollfang",
+    "wayto": {
+      "8443": "northwest",
+      "8445": "northeast"
+    },
+    "timeto": {
+      "8443": 0.2,
+      "8445": 0.2
+    },
+    "image": "wl-trollfang-1264234799.png",
+    "image_coords": [
+      545,
+      828,
+      555,
+      838
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:dark shambler",
+      "cuctucae berry",
+      "golden aster",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some angelica root",
+      "some pennyroyal stem",
+      "some valerian root",
+      "some wingstem root",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      16060
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "room": {
+    "id": 1336,
+    "title": [
+      "[Tor Aganrahk, Switchbacks]"
+    ],
+    "description": [
+      "Carved into the shoulder of the mountain, and broadened with the crushed rock, the trail descends to the northeast.  Further upslope the gravel is dusted with snow."
+    ],
+    "paths": [
+      "Obvious paths: northeast, southeast"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1335": "northeast",
+      "1337": "southeast"
+    },
+    "timeto": {
+      "1335": 0.2,
+      "1337": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      102,
+      1002,
+      112,
+      1012
+    ],
+    "tags": [
+      "angelica root",
+      "bolmara lichen",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "ironfern root",
+      "marallis berry",
+      "meta:forage-sensed:day:2022-09",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "sprig of larkspur",
+      "stalk of bluebells",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "wild pink geranium",
+      "wingstem root"
+    ],
+    "uid": [
+      4024014
+    ]
+  }
+}

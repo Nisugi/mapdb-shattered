@@ -1,0 +1,33 @@
+{
+  "room": {
+    "id": 22386,
+    "title": [
+      "[Jousting Fields, Viewing Stands]"
+    ],
+    "description": [
+      "Iron-banded barrels form both temporary dividers and seating in this area of the stands, each one painted with a plum dragon rearing upon the surface of silver-painted wood.  The mixture of muddied grass and straw clings tightly against the stacked planks and stone arranged in a semblance of horizontal rows, although a few of the pieces have been dislodged from use or perhaps by an overly enthusiastic observer."
+    ],
+    "paths": [
+      "Obvious paths: east, west"
+    ],
+    "location": false,
+    "wayto": {
+      "22293": "west",
+      "22385": "east"
+    },
+    "timeto": {
+      "22293": 0.2,
+      "22385": 0.2
+    },
+    "image": "fest-RW2022-1654895280.png",
+    "image_coords": [
+      659,
+      671,
+      699,
+      712
+    ],
+    "uid": [
+      8208720
+    ]
+  }
+}

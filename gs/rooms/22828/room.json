@@ -1,0 +1,41 @@
+{
+  "room": {
+    "id": 22828,
+    "title": [
+      "[Vigil's End, Armistice Avenue]"
+    ],
+    "description": [
+      "Perpendicular to the stone road, a narrow shiplap building spans the back edge of an archery range.  Round targets form an orderly line at the far end, their faces deeply pierced by arrows and spilling straw from old wounds.  Enclosing the grassy yard, a low wattle fence offers an unobstructed view of a sprawling ruin within the trees to the north, the dilapidated state a stark contrast to the neighboring picturesque streets."
+    ],
+    "paths": [
+      "Obvious paths: east, southeast, northwest"
+    ],
+    "location": "Evermore Hollow",
+    "wayto": {
+      "22826": "northwest",
+      "22829": "east",
+      "22833": "southeast",
+      "23133": "go shiplap building"
+    },
+    "timeto": {
+      "22826": 0.2,
+      "22829": 0.2,
+      "22833": 0.2,
+      "23133": 0.2
+    },
+    "image": "fest-naidem-part1-1665168233.png",
+    "image_coords": [
+      1128,
+      411,
+      1150,
+      433
+    ],
+    "tags": [
+      "meta:forage-sensed:night:2022-10",
+      "no forageables"
+    ],
+    "uid": [
+      8083100
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "room": {
+    "id": 1071,
+    "title": [
+      "[Rope Ladder]"
+    ],
+    "description": [
+      "Thick mist fills your vision on three sides, while on the fourth the sheer basalt wall of the cliff looms vertical and close.  Sounds become muffled and distorted by the thick, damp air, preventing their location from being ascertained at all.  Nothing moves in the mist or on the cliff face, and the only thing to do is continue to climb, either up through the mist, or down through the mist."
+    ],
+    "paths": [
+      "Obvious paths: up, down"
+    ],
+    "location": "the Locksmehr Trail",
+    "wayto": {
+      "1070": ";e move 'climb down'\nwaitrt?\nfill_hands\nif $group_members\nclear\necho \"Waiting for your group... To ditch them, ;send go \"\nbegin\nline = get\nif line =~ /^(You reach out and hold )?([A-z][a-z]+)('s hand| joins your group)\\.$/\n$group_members.delete $2\nelsif line == 'go'\nbreak\nend\nend while $group_members.length > 0\nend",
+      "1072": ";e move 'climb up'\nwaitrt?"
+    },
+    "timeto": {
+      "1070": 15.0,
+      "1072": 15.0
+    },
+    "image": "en-trail-1264234799.png",
+    "image_coords": [
+      1247,
+      772,
+      1257,
+      782
+    ],
+    "tags": [
+      "no forageables"
+    ],
+    "uid": [
+      13001041
+    ]
+  }
+}

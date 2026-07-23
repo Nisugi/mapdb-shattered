@@ -1,0 +1,26 @@
+{
+  "room": {
+    "id": 22734,
+    "title": [
+      "[Mist Harbor Proper, Sewers]"
+    ],
+    "description": [
+      "Bright light filters in from the north, its steady glow clearly illuminating the cobblestones of the floor, ceiling, and walls, while also casting the southern end in shadows.  Not a stitch of debris, dust, dirt, or cobwebs litters the floors or clogs the corners and the scent of fresh water mixes heavily with lavender in this section of the passage."
+    ],
+    "paths": [
+      "Obvious exits: north, south"
+    ],
+    "location": "Mist Harbor",
+    "wayto": {
+      "22732": "north",
+      "22735": "south"
+    },
+    "timeto": {
+      "22732": 0.2,
+      "22735": 0.2
+    },
+    "uid": [
+      265426
+    ]
+  }
+}

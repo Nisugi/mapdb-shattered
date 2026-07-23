@@ -1,0 +1,58 @@
+{
+  "room": {
+    "id": 1334,
+    "title": [
+      "[Plateau, Grasslands]"
+    ],
+    "description": [
+      "A discarded wagon wheel lies partially buried in the ground.  A vine has grown through it, intertwining with the remaining spokes.  Some spokes of the wheel point north along the trail, while others point southward towards the gap between Tor Soranrahk and Tor Aganrahk."
+    ],
+    "paths": [
+      "Obvious paths: north, south"
+    ],
+    "location": "the grasslands",
+    "wayto": {
+      "1333": "north",
+      "1335": "south"
+    },
+    "timeto": {
+      "1333": 0.2,
+      "1335": 0.2
+    },
+    "image": "vo-trail-1264234799.png",
+    "image_coords": [
+      129,
+      950,
+      139,
+      960
+    ],
+    "tags": [
+      "acantha leaf",
+      "angelica root",
+      "bright red cranberry",
+      "bright red teaberry",
+      "brostheras grass",
+      "creature:spotted lynx",
+      "cuctucae berry",
+      "heath aster",
+      "ironfern root",
+      "luckbloom blossom",
+      "meta:forage-sensed:day:2022-09",
+      "moonlight cactus-bloom",
+      "pennyroyal stem",
+      "sassafras leaf",
+      "some acantha leaf",
+      "sprig of larkspur",
+      "stalk of chicory",
+      "sunburst blossom",
+      "sweetfern stalk",
+      "valerian root",
+      "white hook mushroom",
+      "wintergreen leaf",
+      "wolifrew lichen"
+    ],
+    "uid": [
+      4024012
+    ]
+  }
+}
